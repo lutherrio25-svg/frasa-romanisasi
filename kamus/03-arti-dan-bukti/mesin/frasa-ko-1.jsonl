@@ -1059,3 +1059,15 @@
 {"kata": "화요일 수요일", "frasa": "화요일 수요일", "padanan": ["selasa rabu", "selasa rabu kamis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "화요일 수요일 목요일", "frasa": "화요일 수요일 목요일", "padanan": ["selasa rabu", "selasa rabu kamis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "화요일 수요일 목요일 금요일", "frasa": "화요일 수요일 목요일 금요일", "padanan": ["selasa rabu kamis jumat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "잘 자요", "pilihan": ["selamat tidur"], "frasa": "잘 자요", "padanan": ["selamat tidur"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "안녕히 가세요", "pilihan": ["selamat jalan"], "frasa": "안녕히 가세요", "padanan": ["selamat jalan"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "안녕히 계세요", "pilihan": ["selamat tinggal"], "frasa": "안녕히 계세요", "padanan": ["selamat tinggal"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "어떻게 지내세요", "pilihan": ["apa kabar"], "frasa": "어떻게 지내세요", "padanan": ["apa kabar"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "걱 정 하지 마세요", "pilihan": ["tenang saja"], "frasa": "걱 정 하지 마세요", "padanan": ["tenang saja"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "괜찮아요", "pilihan": ["baik-baik saja"], "frasa": "괜찮아요", "padanan": ["baik-baik saja"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "맛있게 드세요", "pilihan": ["selamat makan"], "frasa": "맛있게 드세요", "padanan": ["selamat makan"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "다시 만나요", "pilihan": ["sampai jumpa"], "frasa": "다시 만나요", "padanan": ["sampai jumpa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "오 랜만 이 에요", "pilihan": ["sudah lama ya"], "frasa": "오 랜만 이 에요", "padanan": ["sudah lama ya"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "알겠습니다", "pilihan": ["saya mengerti"], "frasa": "알겠습니다", "padanan": ["saya mengerti"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "사 랑 해요", "pilihan": ["aku cinta kamu"], "frasa": "사 랑 해요", "padanan": ["aku cinta kamu"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "생일 축하해요", "pilihan": ["selamat ulang tahun"], "frasa": "생일 축하해요", "padanan": ["selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

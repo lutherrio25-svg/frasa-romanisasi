@@ -3327,3 +3327,7 @@
 {"kata": "waktu di", "frasa": "waktu di", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "waktu di persidangan", "frasa": "waktu di persidangan", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "yang sama", "frasa": "yang sama", "padanan": ["yang sama"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "apa khabar", "pilihan": ["apa kabar"], "frasa": "apa khabar", "padanan": ["apa kabar"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "berapa harga", "pilihan": ["berapa harganya"], "frasa": "berapa harga", "padanan": ["berapa harganya"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "saya tidak faham", "pilihan": ["saya tidak mengerti"], "frasa": "saya tidak faham", "padanan": ["saya tidak mengerti"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "jumpa lagi", "pilihan": ["sampai jumpa"], "frasa": "jumpa lagi", "padanan": ["sampai jumpa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

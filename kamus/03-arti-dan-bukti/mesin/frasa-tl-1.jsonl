@@ -2192,3 +2192,8 @@
 {"kata": "wala akong", "frasa": "wala akong", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "wala po", "frasa": "wala po", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "wala siyang", "frasa": "wala siyang", "padanan": ["dia tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "paalam na", "pilihan": ["sampai jumpa"], "frasa": "paalam na", "padanan": ["sampai jumpa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "ingat ka", "pilihan": ["hati-hati"], "frasa": "ingat ka", "padanan": ["hati-hati"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "magkano ito", "pilihan": ["berapa harganya"], "frasa": "magkano ito", "padanan": ["berapa harganya"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "saan ito", "pilihan": ["di mana ini"], "frasa": "saan ito", "padanan": ["di mana ini"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "ano ito", "pilihan": ["apa ini"], "frasa": "ano ito", "padanan": ["apa ini"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

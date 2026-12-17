@@ -207,7 +207,7 @@
 {"kata": "ภาพ", "frek": 205, "status": "ada-kandidat"}
 {"kata": "ตา", "frek": 206, "status": "TERVERIFIKASI"}
 {"kata": "ผ่าน", "frek": 208, "status": "ada-kandidat"}
-{"kata": "ห้อง", "frek": 209, "status": "ada-kandidat"}
+{"kata": "ห้อง", "frek": 209, "status": "TERVERIFIKASI"}
 {"kata": "หนังสือ", "frek": 210, "status": "TERVERIFIKASI"}
 {"kata": "ข้อมูล", "frek": 211, "status": "TERVERIFIKASI"}
 {"kata": "ดัง", "frek": 213, "status": "TERVERIFIKASI"}
@@ -363,7 +363,7 @@
 {"kata": "แทน", "frek": 374, "status": "ada-kandidat"}
 {"kata": "ที่อยู่", "frek": 375, "status": "TERVERIFIKASI"}
 {"kata": "เชื่อ", "frek": 376, "status": "TERVERIFIKASI"}
-{"kata": "ล้าน", "frek": 377, "status": "ada-kandidat"}
+{"kata": "ล้าน", "frek": 377, "status": "TERVERIFIKASI"}
 {"kata": "ยาว", "frek": 378, "status": "TERVERIFIKASI"}
 {"kata": "ราชการ", "frek": 379, "status": "TERVERIFIKASI"}
 {"kata": "ครอบครัว", "frek": 380, "status": "TERVERIFIKASI"}
@@ -587,7 +587,7 @@
 {"kata": "เพิ่ง", "frek": 621, "status": "TERVERIFIKASI"}
 {"kata": "ที่มา", "frek": 622, "status": "TERVERIFIKASI"}
 {"kata": "ตรวจสอบ", "frek": 623, "status": "TERVERIFIKASI"}
-{"kata": "ร้อย", "frek": 624, "status": "ada-kandidat"}
+{"kata": "ร้อย", "frek": 624, "status": "TERVERIFIKASI"}
 {"kata": "ไม่ค่อย", "frek": 625, "status": "TERVERIFIKASI"}
 {"kata": "ราช", "frek": 626, "status": "ada-kandidat"}
 {"kata": "ระบุ", "frek": 627, "status": "TERVERIFIKASI"}
@@ -654,7 +654,7 @@
 {"kata": "องค์กร", "frek": 695, "status": "ada-kandidat"}
 {"kata": "ชา", "frek": 696, "status": "TERVERIFIKASI"}
 {"kata": "ดําเนิน", "frek": 697, "status": "ada-kandidat"}
-{"kata": "แสน", "frek": 698, "status": "ada-kandidat"}
+{"kata": "แสน", "frek": 698, "status": "TERVERIFIKASI"}
 {"kata": "คนใน", "frek": 700, "status": "kosong"}
 {"kata": "ข้าราชการ", "frek": 701, "status": "ada-kandidat"}
 {"kata": "ขยาย", "frek": 702, "status": "TERVERIFIKASI"}
@@ -669,7 +669,7 @@
 {"kata": "สบาย", "frek": 711, "status": "ada-kandidat"}
 {"kata": "งบประมาณ", "frek": 712, "status": "ada-kandidat"}
 {"kata": "สื่อสาร", "frek": 713, "status": "ada-kandidat"}
-{"kata": "ช่าง", "frek": 714, "status": "ada-kandidat"}
+{"kata": "ช่าง", "frek": 714, "status": "TERVERIFIKASI"}
 {"kata": "เนื้อ", "frek": 715, "status": "TERVERIFIKASI"}
 {"kata": "ในขณะที่", "frek": 716, "status": "ada-kandidat"}
 {"kata": "สา", "frek": 717, "status": "TERVERIFIKASI"}
@@ -817,7 +817,7 @@
 {"kata": "ฐาน", "frek": 881, "status": "ada-kandidat"}
 {"kata": "ซะ", "frek": 882, "status": "ada-kandidat"}
 {"kata": "มติ", "frek": 883, "status": "ada-kandidat"}
-{"kata": "โทรศัพท์", "frek": 884, "status": "ada-kandidat"}
+{"kata": "โทรศัพท์", "frek": 884, "status": "TERVERIFIKASI"}
 {"kata": "ฝึก", "frek": 885, "status": "ada-kandidat"}
 {"kata": "ละคร", "frek": 886, "status": "ada-kandidat"}
 {"kata": "ก้าว", "frek": 887, "status": "ada-kandidat"}
@@ -835,7 +835,7 @@
 {"kata": "ขณะ", "frek": 899, "status": "ada-kandidat"}
 {"kata": "อาคาร", "frek": 900, "status": "ada-kandidat"}
 {"kata": "พอใจ", "frek": 902, "status": "ada-kandidat"}
-{"kata": "ญาติ", "frek": 903, "status": "ada-kandidat"}
+{"kata": "ญาติ", "frek": 903, "status": "TERVERIFIKASI"}
 {"kata": "ส่วนตัว", "frek": 904, "status": "ada-kandidat"}
 {"kata": "ข้าม", "frek": 905, "status": "ada-kandidat"}
 {"kata": "ตี", "frek": 906, "status": "TERVERIFIKASI"}
@@ -901,7 +901,7 @@
 {"kata": "ทํานอง", "frek": 972, "status": "ada-kandidat"}
 {"kata": "หลับ", "frek": 975, "status": "TERVERIFIKASI"}
 {"kata": "ต่อสู้", "frek": 976, "status": "ada-kandidat"}
-{"kata": "หมู่", "frek": 977, "status": "ada-kandidat"}
+{"kata": "หมู่", "frek": 977, "status": "TERVERIFIKASI"}
 {"kata": "สะดวก", "frek": 978, "status": "TERVERIFIKASI"}
 {"kata": "พนักงาน", "frek": 979, "status": "ada-kandidat"}
 {"kata": "แสง", "frek": 980, "status": "TERVERIFIKASI"}
@@ -966,7 +966,7 @@
 {"kata": "สงคราม", "frek": 1048, "status": "ada-kandidat"}
 {"kata": "องค์การ", "frek": 1049, "status": "ada-kandidat"}
 {"kata": "จัดทํา", "frek": 1050, "status": "ada-kandidat"}
-{"kata": "พยาบาล", "frek": 1051, "status": "ada-kandidat"}
+{"kata": "พยาบาล", "frek": 1051, "status": "TERVERIFIKASI"}
 {"kata": "วิ", "frek": 1053, "status": "ada-kandidat"}
 {"kata": "คุ้มครอง", "frek": 1054, "status": "ada-kandidat"}
 {"kata": "หยิบ", "frek": 1055, "status": "ada-kandidat"}
@@ -1052,8 +1052,8 @@
 {"kata": "แม่น้ํา", "frek": 1151, "status": "TERVERIFIKASI"}
 {"kata": "ที่นั่ง", "frek": 1152, "status": "ada-kandidat"}
 {"kata": "ผัก", "frek": 1153, "status": "TERVERIFIKASI"}
-{"kata": "หก", "frek": 1154, "status": "ada-kandidat"}
-{"kata": "ชนะ", "frek": 1156, "status": "ada-kandidat"}
+{"kata": "หก", "frek": 1154, "status": "TERVERIFIKASI"}
+{"kata": "ชนะ", "frek": 1156, "status": "TERVERIFIKASI"}
 {"kata": "ฝาก", "frek": 1157, "status": "ada-kandidat"}
 {"kata": "พิสูจน์", "frek": 1158, "status": "ada-kandidat"}
 {"kata": "เต็มที่", "frek": 1160, "status": "kosong"}
@@ -1087,7 +1087,7 @@
 {"kata": "จี", "frek": 1197, "status": "ada-kandidat"}
 {"kata": "ข่าวสาร", "frek": 1198, "status": "ada-kandidat"}
 {"kata": "พาณิชย์", "frek": 1199, "status": "ada-kandidat"}
-{"kata": "หมื่น", "frek": 1200, "status": "ada-kandidat"}
+{"kata": "หมื่น", "frek": 1200, "status": "TERVERIFIKASI"}
 {"kata": "ลูกสาว", "frek": 1202, "status": "ada-kandidat"}
 {"kata": "ถิ่น", "frek": 1203, "status": "ada-kandidat"}
 {"kata": "ลงโทษ", "frek": 1204, "status": "ada-kandidat"}
@@ -1185,7 +1185,7 @@
 {"kata": "แทนที่", "frek": 1307, "status": "ada-kandidat"}
 {"kata": "ความขัดแย้ง", "frek": 1308, "status": "ada-kandidat"}
 {"kata": "ดังที่", "frek": 1309, "status": "kosong"}
-{"kata": "สัปดาห์", "frek": 1310, "status": "ada-kandidat"}
+{"kata": "สัปดาห์", "frek": 1310, "status": "TERVERIFIKASI"}
 {"kata": "เอเชีย", "frek": 1311, "status": "ada-kandidat"}
 {"kata": "แน่ใจ", "frek": 1312, "status": "TERVERIFIKASI"}
 {"kata": "ตีความ", "frek": 1314, "status": "ada-kandidat"}
@@ -1262,7 +1262,7 @@
 {"kata": "ตกใจ", "frek": 1399, "status": "TERVERIFIKASI"}
 {"kata": "วางแผน", "frek": 1400, "status": "ada-kandidat"}
 {"kata": "สมัยใหม่", "frek": 1401, "status": "ada-kandidat"}
-{"kata": "เท่าไหร่", "frek": 1402, "status": "kosong"}
+{"kata": "เท่าไหร่", "frek": 1402, "status": "TERVERIFIKASI"}
 {"kata": "นอกจากนั้น", "frek": 1403, "status": "kosong"}
 {"kata": "พุทธศาสนา", "frek": 1404, "status": "ada-kandidat"}
 {"kata": "โดยทั่วไป", "frek": 1405, "status": "ada-kandidat"}
@@ -1307,7 +1307,7 @@
 {"kata": "น้ําเสียง", "frek": 1447, "status": "ada-kandidat"}
 {"kata": "ทราย", "frek": 1448, "status": "TERVERIFIKASI"}
 {"kata": "วงการ", "frek": 1449, "status": "ada-kandidat"}
-{"kata": "คอมพิวเตอร์", "frek": 1450, "status": "ada-kandidat"}
+{"kata": "คอมพิวเตอร์", "frek": 1450, "status": "TERVERIFIKASI"}
 {"kata": "ยินดี", "frek": 1451, "status": "ada-kandidat"}
 {"kata": "ขอบ", "frek": 1452, "status": "TERVERIFIKASI"}
 {"kata": "วะ", "frek": 1454, "status": "TERVERIFIKASI"}
@@ -1362,7 +1362,7 @@
 {"kata": "สัญลักษณ์", "frek": 1511, "status": "ada-kandidat"}
 {"kata": "พยัก", "frek": 1512, "status": "ada-kandidat"}
 {"kata": "ก้ม", "frek": 1513, "status": "ada-kandidat"}
-{"kata": "กษัตริย์", "frek": 1514, "status": "ada-kandidat"}
+{"kata": "กษัตริย์", "frek": 1514, "status": "TERVERIFIKASI"}
 {"kata": "รูปร่าง", "frek": 1515, "status": "ada-kandidat"}
 {"kata": "สะสม", "frek": 1516, "status": "ada-kandidat"}
 {"kata": "ใช้งาน", "frek": 1518, "status": "ada-kandidat"}
@@ -1445,7 +1445,7 @@
 {"kata": "ยกเลิก", "frek": 1600, "status": "ada-kandidat"}
 {"kata": "เก้าอี้", "frek": 1602, "status": "TERVERIFIKASI"}
 {"kata": "อักษร", "frek": 1603, "status": "ada-kandidat"}
-{"kata": "แปด", "frek": 1605, "status": "ada-kandidat"}
+{"kata": "แปด", "frek": 1605, "status": "TERVERIFIKASI"}
 {"kata": "ปฏิวัติ", "frek": 1606, "status": "ada-kandidat"}
 {"kata": "ป่วย", "frek": 1607, "status": "TERVERIFIKASI"}
 {"kata": "ซัก", "frek": 1608, "status": "TERVERIFIKASI"}
@@ -1467,7 +1467,7 @@
 {"kata": "พระยา", "frek": 1626, "status": "ada-kandidat"}
 {"kata": "พูดคุย", "frek": 1627, "status": "TERVERIFIKASI"}
 {"kata": "ขยับ", "frek": 1628, "status": "TERVERIFIKASI"}
-{"kata": "เจ็ด", "frek": 1629, "status": "ada-kandidat"}
+{"kata": "เจ็ด", "frek": 1629, "status": "TERVERIFIKASI"}
 {"kata": "เสียก่อน", "frek": 1630, "status": "kosong"}
 {"kata": "ดินแดน", "frek": 1631, "status": "ada-kandidat"}
 {"kata": "ศูนย์กลาง", "frek": 1632, "status": "TERVERIFIKASI"}
@@ -1741,7 +1741,7 @@
 {"kata": "นักวิจัย", "frek": 1944, "status": "ada-kandidat"}
 {"kata": "กริยา", "frek": 1945, "status": "ada-kandidat"}
 {"kata": "ค้นหา", "frek": 1946, "status": "ada-kandidat"}
-{"kata": "เที่ยง", "frek": 1947, "status": "ada-kandidat"}
+{"kata": "เที่ยง", "frek": 1947, "status": "TERVERIFIKASI"}
 {"kata": "บัว", "frek": 1948, "status": "ada-kandidat"}
 {"kata": "ส่วนมาก", "frek": 1949, "status": "ada-kandidat"}
 {"kata": "กระดูก", "frek": 1950, "status": "TERVERIFIKASI"}
@@ -1904,7 +1904,7 @@
 {"kata": "ผสมผสาน", "frek": 2126, "status": "ada-kandidat"}
 {"kata": "อํานวย", "frek": 2128, "status": "ada-kandidat"}
 {"kata": "มณี", "frek": 2129, "status": "ada-kandidat"}
-{"kata": "ผนัง", "frek": 2130, "status": "ada-kandidat"}
+{"kata": "ผนัง", "frek": 2130, "status": "TERVERIFIKASI"}
 {"kata": "ประกาย", "frek": 2131, "status": "ada-kandidat"}
 {"kata": "ประทับใจ", "frek": 2132, "status": "ada-kandidat"}
 {"kata": "สมมติ", "frek": 2134, "status": "ada-kandidat"}
@@ -1928,7 +1928,7 @@
 {"kata": "พงษ์", "frek": 2159, "status": "kosong"}
 {"kata": "วรรณกรรม", "frek": 2161, "status": "ada-kandidat"}
 {"kata": "รายชื่อ", "frek": 2162, "status": "ada-kandidat"}
-{"kata": "วัว", "frek": 2163, "status": "ada-kandidat"}
+{"kata": "วัว", "frek": 2163, "status": "TERVERIFIKASI"}
 {"kata": "ยกย่อง", "frek": 2164, "status": "ada-kandidat"}
 {"kata": "สม่ําเสมอ", "frek": 2166, "status": "ada-kandidat"}
 {"kata": "เลี้ยงดู", "frek": 2167, "status": "ada-kandidat"}
@@ -1962,7 +1962,7 @@
 {"kata": "เกรง", "frek": 2198, "status": "ada-kandidat"}
 {"kata": "บัดนี้", "frek": 2199, "status": "ada-kandidat"}
 {"kata": "กุศล", "frek": 2202, "status": "ada-kandidat"}
-{"kata": "ทารก", "frek": 2204, "status": "ada-kandidat"}
+{"kata": "ทารก", "frek": 2204, "status": "TERVERIFIKASI"}
 {"kata": "มหาดไทย", "frek": 2205, "status": "ada-kandidat"}
 {"kata": "ในที่สุด", "frek": 2206, "status": "ada-kandidat"}
 {"kata": "ต่างชาติ", "frek": 2207, "status": "ada-kandidat"}
@@ -2129,7 +2129,7 @@
 {"kata": "ประกวด", "frek": 2387, "status": "TERVERIFIKASI"}
 {"kata": "กลาย", "frek": 2388, "status": "ada-kandidat"}
 {"kata": "ผิดหวัง", "frek": 2389, "status": "ada-kandidat"}
-{"kata": "แกะ", "frek": 2391, "status": "ada-kandidat"}
+{"kata": "แกะ", "frek": 2391, "status": "TERVERIFIKASI"}
 {"kata": "สําเนา", "frek": 2392, "status": "ada-kandidat"}
 {"kata": "นี่เอง", "frek": 2393, "status": "kosong"}
 {"kata": "สิงหาคม", "frek": 2394, "status": "ada-kandidat"}
@@ -2142,7 +2142,7 @@
 {"kata": "เหมา", "frek": 2402, "status": "ada-kandidat"}
 {"kata": "เงินได้", "frek": 2403, "status": "kosong"}
 {"kata": "หลังคา", "frek": 2404, "status": "TERVERIFIKASI"}
-{"kata": "ควาย", "frek": 2406, "status": "ada-kandidat"}
+{"kata": "ควาย", "frek": 2406, "status": "TERVERIFIKASI"}
 {"kata": "โมฆะ", "frek": 2407, "status": "ada-kandidat"}
 {"kata": "สิงห์", "frek": 2408, "status": "ada-kandidat"}
 {"kata": "จักรยาน", "frek": 2410, "status": "ada-kandidat"}
@@ -2306,7 +2306,7 @@
 {"kata": "ปราสาท", "frek": 2599, "status": "ada-kandidat"}
 {"kata": "ทิพย์", "frek": 2600, "status": "TERVERIFIKASI"}
 {"kata": "ค้าขาย", "frek": 2601, "status": "TERVERIFIKASI"}
-{"kata": "หาด", "frek": 2602, "status": "ada-kandidat"}
+{"kata": "หาด", "frek": 2602, "status": "TERVERIFIKASI"}
 {"kata": "เป็นต้นไป", "frek": 2603, "status": "kosong"}
 {"kata": "นิติบุคคล", "frek": 2604, "status": "ada-kandidat"}
 {"kata": "ชายฝั่ง", "frek": 2605, "status": "ada-kandidat"}
@@ -2382,7 +2382,7 @@
 {"kata": "ใหญ่โต", "frek": 2691, "status": "ada-kandidat"}
 {"kata": "บัณฑิต", "frek": 2692, "status": "ada-kandidat"}
 {"kata": "ทัพ", "frek": 2694, "status": "ada-kandidat"}
-{"kata": "โจร", "frek": 2695, "status": "ada-kandidat"}
+{"kata": "โจร", "frek": 2695, "status": "TERVERIFIKASI"}
 {"kata": "คนร้าย", "frek": 2696, "status": "ada-kandidat"}
 {"kata": "ภริยา", "frek": 2697, "status": "ada-kandidat"}
 {"kata": "ทัวร์", "frek": 2698, "status": "ada-kandidat"}
@@ -2394,7 +2394,7 @@
 {"kata": "เหงา", "frek": 2705, "status": "ada-kandidat"}
 {"kata": "เกล้า", "frek": 2707, "status": "TERVERIFIKASI"}
 {"kata": "งา", "frek": 2708, "status": "ada-kandidat"}
-{"kata": "ดวงจันทร์", "frek": 2710, "status": "ada-kandidat"}
+{"kata": "ดวงจันทร์", "frek": 2710, "status": "TERVERIFIKASI"}
 {"kata": "สงครามโลก", "frek": 2711, "status": "ada-kandidat"}
 {"kata": "เขิน", "frek": 2712, "status": "TERVERIFIKASI"}
 {"kata": "เขมร", "frek": 2714, "status": "ada-kandidat"}
@@ -3208,7 +3208,7 @@
 {"kata": "เกษตรและสหกรณ์", "frek": 3699, "status": "kosong"}
 {"kata": "แวมไพร์", "frek": 3700, "status": "ada-kandidat"}
 {"kata": "ไกร", "frek": 3701, "status": "kosong"}
-{"kata": "เปรี้ยว", "frek": 3703, "status": "ada-kandidat"}
+{"kata": "เปรี้ยว", "frek": 3703, "status": "TERVERIFIKASI"}
 {"kata": "อุทิศ", "frek": 3704, "status": "ada-kandidat"}
 {"kata": "พิษณุโลก", "frek": 3705, "status": "ada-kandidat"}
 {"kata": "แวบ", "frek": 3708, "status": "ada-kandidat"}
@@ -3329,7 +3329,7 @@
 {"kata": "ผู้บัญชาการ", "frek": 3844, "status": "ada-kandidat"}
 {"kata": "ราชโองการ", "frek": 3845, "status": "kosong"}
 {"kata": "ของเล่น", "frek": 3846, "status": "ada-kandidat"}
-{"kata": "เคมี", "frek": 3847, "status": "ada-kandidat"}
+{"kata": "เคมี", "frek": 3847, "status": "TERVERIFIKASI"}
 {"kata": "นายทหาร", "frek": 3848, "status": "ada-kandidat"}
 {"kata": "หลาก", "frek": 3849, "status": "ada-kandidat"}
 {"kata": "ใย", "frek": 3850, "status": "ada-kandidat"}
@@ -3939,7 +3939,7 @@
 {"kata": "พระราชกําหนด", "frek": 4601, "status": "ada-kandidat"}
 {"kata": "ท่านหญิง", "frek": 4602, "status": "kosong"}
 {"kata": "ข้อคิด", "frek": 4603, "status": "kosong"}
-{"kata": "ผีเสื้อ", "frek": 4604, "status": "ada-kandidat"}
+{"kata": "ผีเสื้อ", "frek": 4604, "status": "TERVERIFIKASI"}
 {"kata": "แคนาดา", "frek": 4605, "status": "ada-kandidat"}
 {"kata": "เจ้าแม่", "frek": 4607, "status": "ada-kandidat"}
 {"kata": "มนุษยชาติ", "frek": 4608, "status": "ada-kandidat"}
@@ -3991,7 +3991,7 @@
 {"kata": "นารี", "frek": 4668, "status": "TERVERIFIKASI"}
 {"kata": "เบียด", "frek": 4670, "status": "ada-kandidat"}
 {"kata": "นินทา", "frek": 4671, "status": "ada-kandidat"}
-{"kata": "เผ็ด", "frek": 4672, "status": "ada-kandidat"}
+{"kata": "เผ็ด", "frek": 4672, "status": "TERVERIFIKASI"}
 {"kata": "มนต์", "frek": 4674, "status": "ada-kandidat"}
 {"kata": "ให้อภัย", "frek": 4675, "status": "ada-kandidat"}
 {"kata": "หน้ากาก", "frek": 4676, "status": "ada-kandidat"}
@@ -4033,7 +4033,7 @@
 {"kata": "จอร์จ", "frek": 4720, "status": "ada-kandidat"}
 {"kata": "รําลึก", "frek": 4721, "status": "ada-kandidat"}
 {"kata": "ระแวง", "frek": 4722, "status": "ada-kandidat"}
-{"kata": "ข่ม", "frek": 4723, "status": "ada-kandidat"}
+{"kata": "ข่ม", "frek": 4723, "status": "TERVERIFIKASI"}
 {"kata": "อัธยาศัย", "frek": 4725, "status": "kosong"}
 {"kata": "เก็บเกี่ยว", "frek": 4728, "status": "ada-kandidat"}
 {"kata": "ระเริง", "frek": 4729, "status": "kosong"}
@@ -4340,7 +4340,7 @@
 {"kata": "อาเจียน", "frek": 5092, "status": "TERVERIFIKASI"}
 {"kata": "ไถ", "frek": 5093, "status": "ada-kandidat"}
 {"kata": "หยิบยก", "frek": 5095, "status": "ada-kandidat"}
-{"kata": "สุดา", "frek": 5096, "status": "ada-kandidat"}
+{"kata": "สุดา", "frek": 5096, "status": "TERVERIFIKASI"}
 {"kata": "สาหร่าย", "frek": 5097, "status": "ada-kandidat"}
 {"kata": "อับอาย", "frek": 5098, "status": "kosong"}
 {"kata": "โลกาภิวัตน์", "frek": 5100, "status": "ada-kandidat"}
@@ -4632,7 +4632,7 @@
 {"kata": "ประหนึ่ง", "frek": 5448, "status": "kosong"}
 {"kata": "ปราชญ์", "frek": 5449, "status": "TERVERIFIKASI"}
 {"kata": "แซ่", "frek": 5450, "status": "ada-kandidat"}
-{"kata": "สิงโต", "frek": 5451, "status": "ada-kandidat"}
+{"kata": "สิงโต", "frek": 5451, "status": "TERVERIFIKASI"}
 {"kata": "ข้อควร", "frek": 5452, "status": "kosong"}
 {"kata": "ขนลุก", "frek": 5453, "status": "ada-kandidat"}
 {"kata": "สหพันธ์", "frek": 5455, "status": "ada-kandidat"}
@@ -4842,7 +4842,7 @@
 {"kata": "ตะไคร้", "frek": 5709, "status": "ada-kandidat"}
 {"kata": "จิตแพทย์", "frek": 5710, "status": "ada-kandidat"}
 {"kata": "คราง", "frek": 5711, "status": "ada-kandidat"}
-{"kata": "แพะ", "frek": 5712, "status": "ada-kandidat"}
+{"kata": "แพะ", "frek": 5712, "status": "TERVERIFIKASI"}
 {"kata": "โยม", "frek": 5713, "status": "ada-kandidat"}
 {"kata": "ซ้ําซ้อน", "frek": 5714, "status": "kosong"}
 {"kata": "เอาการ", "frek": 5715, "status": "kosong"}
@@ -5141,7 +5141,7 @@
 {"kata": "หยอก", "frek": 6074, "status": "ada-kandidat"}
 {"kata": "ลามก", "frek": 6075, "status": "ada-kandidat"}
 {"kata": "กฤษฎีกา", "frek": 6076, "status": "ada-kandidat"}
-{"kata": "ราชินี", "frek": 6077, "status": "ada-kandidat"}
+{"kata": "ราชินี", "frek": 6077, "status": "TERVERIFIKASI"}
 {"kata": "คุ้มกัน", "frek": 6078, "status": "ada-kandidat"}
 {"kata": "ของหวาน", "frek": 6080, "status": "ada-kandidat"}
 {"kata": "อมร", "frek": 6081, "status": "TERVERIFIKASI"}
@@ -8063,7 +8063,7 @@
 {"kata": "กระดอง", "frek": 9542, "status": "ada-kandidat"}
 {"kata": "แพลง", "frek": 9543, "status": "ada-kandidat"}
 {"kata": "ลูกกรง", "frek": 9544, "status": "kosong"}
-{"kata": "แมลงวัน", "frek": 9545, "status": "ada-kandidat"}
+{"kata": "แมลงวัน", "frek": 9545, "status": "TERVERIFIKASI"}
 {"kata": "นําเที่ยว", "frek": 9546, "status": "kosong"}
 {"kata": "ใบสั่ง", "frek": 9547, "status": "ada-kandidat"}
 {"kata": "สันหลัง", "frek": 9548, "status": "ada-kandidat"}
@@ -38044,7 +38044,7 @@
 {"kata": "คันธหัตถี", "frek": 999999, "status": "kosong"}
 {"kata": "คันธะ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "คันธาระ", "frek": 999999, "status": "kosong"}
-{"kata": "คืนนี้", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "คืนนี้", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "คันนิงแฮม", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "คนนับคะแนนเลือกตั้ง", "frek": 999999, "status": "kosong"}
 {"kata": "คินนีวูลฟ์", "frek": 999999, "status": "ada-kandidat"}
@@ -89729,7 +89729,7 @@
 {"kata": "วันคล้ายวันเกิด", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันจักรี", "frek": 999999, "status": "kosong"}
 {"kata": "วินิจฉัยโรค", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "วันจันทร์", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันจันทร์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วนจร", "frek": 999999, "status": "kosong"}
 {"kata": "วนจรก", "frek": 999999, "status": "kosong"}
 {"kata": "วันจาตุรงคสันนิบาต", "frek": 999999, "status": "kosong"}
@@ -89806,7 +89806,7 @@
 {"kata": "วันปีใหม่", "frek": 999999, "status": "kosong"}
 {"kata": "วันผ่อน", "frek": 999999, "status": "kosong"}
 {"kata": "วนิพก", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "วันพุธ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันพุธ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันพุธรับเถ้า", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันพิพากษา", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันพิพากษาโลก", "frek": 999999, "status": "ada-kandidat"}
@@ -89816,7 +89816,7 @@
 {"kata": "วันพระราชสมภพ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันพระไม่มีหนเดียว", "frek": 999999, "status": "kosong"}
 {"kata": "วันพฤหัส", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "วันพฤหัสบดี", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันพฤหัสบดี", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันพฤหัสบดีฯ", "frek": 999999, "status": "kosong"}
 {"kata": "วันพฤหัสฯ", "frek": 999999, "status": "kosong"}
 {"kata": "วันพ่อ", "frek": 999999, "status": "ada-kandidat"}
@@ -89856,7 +89856,7 @@
 {"kata": "วันวาน", "frek": 999999, "status": "kosong"}
 {"kata": "วุ่นวายใจ", "frek": 999999, "status": "kosong"}
 {"kata": "วันวาเลนไทน์", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "วันศุกร์", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันศุกร์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันศุกร์ก่อนวันอีสเตอร์", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันศารทวิษุวัต", "frek": 999999, "status": "kosong"}
 {"kata": "วนัส-", "frek": 999999, "status": "kosong"}
@@ -89901,7 +89901,7 @@
 {"kata": "วันหยุดสุดสัปดาห์", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันหยุดได้รับค่างจ้าง", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันหลัง", "frek": 999999, "status": "kosong"}
-{"kata": "วันอังคาร", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันอังคาร", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันอัฐมี", "frek": 999999, "status": "kosong"}
 {"kata": "วันอีดิลฟิตรี", "frek": 999999, "status": "kosong"}
 {"kata": "วันอีดิลอัดฮา", "frek": 999999, "status": "kosong"}
@@ -89911,7 +89911,7 @@
 {"kata": "วันอีสเตอร์", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันออกพรรษา", "frek": 999999, "status": "kosong"}
 {"kata": "วุ้นอะการ์-อะการ์", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "วันอาทิตย์", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันอาทิตย์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันอาทิตย์ถัดจากวันอิสเตอร์", "frek": 999999, "status": "kosong"}
 {"kata": "วันอาทิตย์ที่สองก่อนเทศกาลอีสเตอร์", "frek": 999999, "status": "kosong"}
 {"kata": "วันอาทิตย์แรกของการจุติของพระเยซู", "frek": 999999, "status": "kosong"}
@@ -89964,7 +89964,7 @@
 {"kata": "วันเลี้ยงขอบคุณพระเจ้า", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันเลือกตั้ง", "frek": 999999, "status": "kosong"}
 {"kata": "วันเว้นวัน", "frek": 999999, "status": "kosong"}
-{"kata": "วันเสาร์", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "วันเสาร์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "วันเสาร์ในสัปดาห์ระหว่างเทศกาลอีสเตอร์", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันเหมายัน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "วันเอพริลฟูลเดย์", "frek": 999999, "status": "ada-kandidat"}
@@ -95255,7 +95255,7 @@
 {"kata": "สุขอนามัย", "frek": 999999, "status": "kosong"}
 {"kata": "สขะ", "frek": 999999, "status": "kosong"}
 {"kata": "สิขานล", "frek": 999999, "status": "kosong"}
-{"kata": "สีขาว", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีขาว", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สุขาอยู่ไหน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "สค.", "frek": 999999, "status": "kosong"}
 {"kata": "สู้คดี", "frek": 999999, "status": "kosong"}
@@ -95853,7 +95853,7 @@
 {"kata": "สัชฌายะ", "frek": 999999, "status": "kosong"}
 {"kata": "สีชั้นสุดท้าย", "frek": 999999, "status": "kosong"}
 {"kata": "สุชัมบดี", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "สีชมพู", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีชมพู", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีชมพูดง", "frek": 999999, "status": "kosong"}
 {"kata": "สีชมพูอมม่วง", "frek": 999999, "status": "kosong"}
 {"kata": "สีชอล์ก", "frek": 999999, "status": "ada-kandidat"}
@@ -97134,7 +97134,7 @@
 {"kata": "สนามไดร์ฟกอล์ฟ", "frek": 999999, "status": "kosong"}
 {"kata": "สนามไฟฟ้าสถิต", "frek": 999999, "status": "kosong"}
 {"kata": "สนายุ", "frek": 999999, "status": "kosong"}
-{"kata": "สีน้ําเงิน", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีน้ําเงิน", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีน้ําเงินปรัสเซียน", "frek": 999999, "status": "kosong"}
 {"kata": "สีน้ําเงินพาวเดอร์", "frek": 999999, "status": "kosong"}
 {"kata": "สีน้ําเงินอมม่วง", "frek": 999999, "status": "kosong"}
@@ -99904,7 +99904,7 @@
 {"kata": "สเกลแฟกเตอร์", "frek": 999999, "status": "kosong"}
 {"kata": "สเกลไมเนอร์", "frek": 999999, "status": "kosong"}
 {"kata": "สีเข้ม", "frek": 999999, "status": "kosong"}
-{"kata": "สีเขียว", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีเขียว", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีเขียวน้ําทะเล", "frek": 999999, "status": "kosong"}
 {"kata": "สีเขียวบอตเทิล", "frek": 999999, "status": "kosong"}
 {"kata": "สีเขียวมรกต", "frek": 999999, "status": "kosong"}
@@ -99994,7 +99994,7 @@
 {"kata": "สุเทพ", "frek": 999999, "status": "kosong"}
 {"kata": "สีเทียน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "สีเทอร์คอยซ์", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "สีเทา", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีเทา", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีเทาด่าง", "frek": 999999, "status": "kosong"}
 {"kata": "สีเทาเข้ม", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "สีเทาเงิน", "frek": 999999, "status": "ada-kandidat"}
@@ -100069,7 +100069,7 @@
 {"kata": "สี่เหลี่ยมรูปว่าว", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "สี่เหลี่ยมลูกเต๋า", "frek": 999999, "status": "kosong"}
 {"kata": "สี่เหลี่ยมใดใด", "frek": 999999, "status": "kosong"}
-{"kata": "สีเหลือง", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีเหลือง", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีเหลืองคานารี", "frek": 999999, "status": "kosong"}
 {"kata": "สีเหลืองทอง", "frek": 999999, "status": "kosong"}
 {"kata": "สีเหลืองสดใส", "frek": 999999, "status": "kosong"}
@@ -100089,7 +100089,7 @@
 {"kata": "สแครบเบิล", "frek": 999999, "status": "kosong"}
 {"kata": "สแควร์แดนซ์", "frek": 999999, "status": "kosong"}
 {"kata": "สีแซลมอน", "frek": 999999, "status": "kosong"}
-{"kata": "สีแดง", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "สีแดง", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สีแดงระเรื่อ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "สีแดงอมม่วง", "frek": 999999, "status": "kosong"}
 {"kata": "สีแดงอมส้ม", "frek": 999999, "status": "ada-kandidat"}
@@ -133294,7 +133294,7 @@
 {"kata": "ไม้ใกล้ฝั่ง", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ไม่ใกล้ไม่ไกล", "frek": 999999, "status": "kosong"}
 {"kata": "ไม่ใคร่", "frek": 999999, "status": "kosong"}
-{"kata": "ไม่ใช่", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ไม่ใช่", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ไม่ใช่ขี้ไก่", "frek": 999999, "status": "kosong"}
 {"kata": "ไม่ใช่ย่อย", "frek": 999999, "status": "kosong"}
 {"kata": "ไม่ใช่หยอก", "frek": 999999, "status": "kosong"}

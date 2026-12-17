@@ -32904,3 +32904,6 @@
 {"kata": "языки ты", "frasa": "языки ты", "padanan": ["bahasa apa", "bahasa apa saja"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "японии сейчас", "frasa": "японии сейчас", "padanan": ["jepang sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "японии сейчас три", "frasa": "японии сейчас три", "padanan": ["jepang sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "спасибо большое", "pilihan": ["terima kasih banyak"], "frasa": "спасибо большое", "padanan": ["terima kasih banyak"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "давай пойдём", "pilihan": ["ayo pergi"], "frasa": "давай пойдём", "padanan": ["ayo pergi"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "что это", "pilihan": ["apa ini"], "frasa": "что это", "padanan": ["apa ini"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

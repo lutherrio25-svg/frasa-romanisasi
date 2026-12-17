@@ -3007,3 +3007,11 @@
 {"kata": "ở đâu", "frasa": "ở đâu", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "ở đây", "frasa": "ở đây", "padanan": ["di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "ở đây nhé", "frasa": "ở đây nhé", "padanan": ["di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cảm ơn bạn", "pilihan": ["terima kasih"], "frasa": "cảm ơn bạn", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "không có gì", "pilihan": ["sama-sama"], "frasa": "không có gì", "padanan": ["sama-sama"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "hẹn gặp lại", "pilihan": ["sampai jumpa"], "frasa": "hẹn gặp lại", "padanan": ["sampai jumpa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "ngủ ngon", "pilihan": ["selamat tidur"], "frasa": "ngủ ngon", "padanan": ["selamat tidur"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "bạn khỏe không", "pilihan": ["apa kabar"], "frasa": "bạn khỏe không", "padanan": ["apa kabar"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "bao nhiêu tiền", "pilihan": ["berapa harganya"], "frasa": "bao nhiêu tiền", "padanan": ["berapa harganya"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "chúc may mắn", "pilihan": ["semoga beruntung"], "frasa": "chúc may mắn", "padanan": ["semoga beruntung"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "cẩn thận nhé", "pilihan": ["hati-hati"], "frasa": "cẩn thận nhé", "padanan": ["hati-hati"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

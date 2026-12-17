@@ -13,7 +13,7 @@
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
 > abjad/visi. Angka = verifikasi programatik 2026-12-15.
-> **14 bahasa** · bank **172.357 baris** [142.373 berarti] · kalimat **3.612** ·
+> **14 bahasa** · bank **172.422 baris** [142.373 berarti] · kalimat **3.612** ·
 > label **382.951** · POS **1.636.583** · inventaris **4.459.192** ·
 > bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 
@@ -56,7 +56,7 @@ MASUKAN (teks sumber)
 | **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **382.951** entri [nama/toponim/merek = jangan diterjemahkan] |
 | **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **4.459.192** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
 | **1–2** | [`01-kata/`](01-kata/) **(induk leksikon)** | sumber kata seluruh lapisan turunan [kunci 07 berakar di sini] | **4.459.192 kata** [`№ · Kata · Frek`] |
-| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **172.357 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
+| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **172.422 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
 | **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.583** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
 | **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` **1.914.092** rekaman kandidat PERLU VERIFIKASI · jejak promosi terukur |
 | **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.612 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |

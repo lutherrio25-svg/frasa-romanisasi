@@ -2382,7 +2382,7 @@
 {"kata": "飽き", "frek": 2392, "status": "TERVERIFIKASI"}
 {"kata": "高齢", "frek": 2393, "status": "TERVERIFIKASI"}
 {"kata": "か月", "frek": 2394, "status": "kosong"}
-{"kata": "さあ", "frek": 2395, "status": "ada-kandidat"}
+{"kata": "さあ", "frek": 2395, "status": "TERVERIFIKASI"}
 {"kata": "さくら", "frek": 2396, "status": "TERVERIFIKASI"}
 {"kata": "にゃ", "frek": 2397, "status": "TERVERIFIKASI"}
 {"kata": "ようやく", "frek": 2398, "status": "TERVERIFIKASI"}
@@ -18416,7 +18416,7 @@
 {"kata": "高低", "frek": 18820, "status": "ada-kandidat"}
 {"kata": "鳳凰", "frek": 18821, "status": "TERVERIFIKASI"}
 {"kata": "あずき", "frek": 18822, "status": "kosong"}
-{"kata": "あたたかい", "frek": 18823, "status": "ada-kandidat"}
+{"kata": "あたたかい", "frek": 18823, "status": "TERVERIFIKASI"}
 {"kata": "いひ", "frek": 18824, "status": "kosong"}
 {"kata": "うたっ", "frek": 18825, "status": "kosong"}
 {"kata": "おでこ", "frek": 18826, "status": "ada-kandidat"}
@@ -19713,7 +19713,7 @@
 {"kata": "つきあっ", "frek": 20158, "status": "kosong"}
 {"kata": "つぎ込ん", "frek": 20159, "status": "kosong"}
 {"kata": "つなが", "frek": 20160, "status": "kosong"}
-{"kata": "ながい", "frek": 20161, "status": "kosong"}
+{"kata": "ながい", "frek": 20161, "status": "TERVERIFIKASI"}
 {"kata": "ぬり", "frek": 20163, "status": "kosong"}
 {"kata": "ねっとり", "frek": 20164, "status": "kosong"}
 {"kata": "はと", "frek": 20165, "status": "kosong"}
@@ -21222,7 +21222,7 @@
 {"kata": "飲み込む", "frek": 21717, "status": "TERVERIFIKASI"}
 {"kata": "高地", "frek": 21718, "status": "TERVERIFIKASI"}
 {"kata": "ぁぁぁ", "frek": 21719, "status": "kosong"}
-{"kata": "あたらしい", "frek": 21720, "status": "kosong"}
+{"kata": "あたらしい", "frek": 21720, "status": "TERVERIFIKASI"}
 {"kata": "いただこ", "frek": 21721, "status": "kosong"}
 {"kata": "いっそう", "frek": 21722, "status": "ada-kandidat"}
 {"kata": "いっちょ", "frek": 21723, "status": "kosong"}
@@ -21779,7 +21779,7 @@
 {"kata": "こする", "frek": 22306, "status": "kosong"}
 {"kata": "こたえ", "frek": 22307, "status": "kosong"}
 {"kata": "ごろごろ", "frek": 22308, "status": "ada-kandidat"}
-{"kata": "さむい", "frek": 22309, "status": "kosong"}
+{"kata": "さむい", "frek": 22309, "status": "TERVERIFIKASI"}
 {"kata": "しみる", "frek": 22311, "status": "kosong"}
 {"kata": "すかさず", "frek": 22312, "status": "kosong"}
 {"kata": "すすき", "frek": 22313, "status": "ada-kandidat"}
@@ -32401,7 +32401,7 @@
 {"kata": "たかはし", "frek": 33250, "status": "kosong"}
 {"kata": "たたかい", "frek": 33251, "status": "kosong"}
 {"kata": "たわし", "frek": 33252, "status": "ada-kandidat"}
-{"kata": "ちいさい", "frek": 33253, "status": "kosong"}
+{"kata": "ちいさい", "frek": 33253, "status": "TERVERIFIKASI"}
 {"kata": "てんとう", "frek": 33254, "status": "kosong"}
 {"kata": "とうき", "frek": 33255, "status": "ada-kandidat"}
 {"kata": "どさくさ", "frek": 33256, "status": "ada-kandidat"}
@@ -33112,7 +33112,7 @@
 {"kata": "いちゃつい", "frek": 33975, "status": "kosong"}
 {"kata": "いびつ", "frek": 33976, "status": "kosong"}
 {"kata": "いやがる", "frek": 33977, "status": "kosong"}
-{"kata": "おおきい", "frek": 33978, "status": "kosong"}
+{"kata": "おおきい", "frek": 33978, "status": "TERVERIFIKASI"}
 {"kata": "おおきく", "frek": 33979, "status": "kosong"}
 {"kata": "おこら", "frek": 33980, "status": "kosong"}
 {"kata": "お下がり", "frek": 33981, "status": "ada-kandidat"}
@@ -46667,7 +46667,7 @@
 {"kata": "ちゃめ", "frek": 47982, "status": "kosong"}
 {"kata": "つつみ", "frek": 47983, "status": "ada-kandidat"}
 {"kata": "つづら", "frek": 47984, "status": "kosong"}
-{"kata": "つめたい", "frek": 47985, "status": "kosong"}
+{"kata": "つめたい", "frek": 47985, "status": "TERVERIFIKASI"}
 {"kata": "つり上げ", "frek": 47986, "status": "kosong"}
 {"kata": "てんやわんや", "frek": 47987, "status": "kosong"}
 {"kata": "とかげ", "frek": 47988, "status": "kosong"}
@@ -53648,7 +53648,7 @@
 {"kata": "はまなす", "frek": 55231, "status": "kosong"}
 {"kata": "はみだし", "frek": 55232, "status": "kosong"}
 {"kata": "ぱらだいす", "frek": 55233, "status": "kosong"}
-{"kata": "ひくい", "frek": 55234, "status": "kosong"}
+{"kata": "ひくい", "frek": 55234, "status": "TERVERIFIKASI"}
 {"kata": "ほんに", "frek": 55235, "status": "ada-kandidat"}
 {"kata": "まじえ", "frek": 55236, "status": "kosong"}
 {"kata": "みちびき", "frek": 55237, "status": "kosong"}
@@ -64521,7 +64521,7 @@
 {"kata": "ぺしゃる", "frek": 66549, "status": "kosong"}
 {"kata": "ほくそ笑む", "frek": 66550, "status": "kosong"}
 {"kata": "ほれぼれ", "frek": 66551, "status": "kosong"}
-{"kata": "みじかい", "frek": 66552, "status": "kosong"}
+{"kata": "みじかい", "frek": 66552, "status": "TERVERIFIKASI"}
 {"kata": "むに", "frek": 66553, "status": "kosong"}
 {"kata": "めざましく", "frek": 66554, "status": "kosong"}
 {"kata": "もえる", "frek": 66555, "status": "ada-kandidat"}
@@ -409630,7 +409630,7 @@
 {"kata": "ようぞんさんそ", "frek": 999999, "status": "kosong"}
 {"kata": "ようそんじょう", "frek": 999999, "status": "kosong"}
 {"kata": "ようそポインタ", "frek": 999999, "status": "kosong"}
-{"kata": "ようた", "frek": 999999, "status": "kosong"}
+{"kata": "ようた", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ようだい", "frek": 999999, "status": "kosong"}
 {"kata": "ようだいぶる", "frek": 999999, "status": "kosong"}
 {"kata": "ようたし", "frek": 999999, "status": "kosong"}

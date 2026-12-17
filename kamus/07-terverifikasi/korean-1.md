@@ -11509,5604 +11509,5605 @@
 | 11503 | 이 | i | gigi | 1 |
 | 11504 | 이 갈이 | i gari | bruksisme | 999999 |
 | 11505 | 이 사람 | i saram | dia | 999999 |
-| 11506 | 이거 얼마에요? | igeo eolmaeyo? | berapa harga | 999999 |
-| 11507 | 이거 얼마예요? | igeo eolmayeyo? | berapa harganya? | 999999 |
-| 11508 | 이건 책이야 | igeon chaegiya | ini buku | 999999 |
-| 11509 | 이것 | igeot | ini | 415 |
-| 11510 | 이것은 무엇입니까? | igeoseun mueosipnikka? | apa itu? | 999999 |
-| 11511 | 이것은 책이에요 | igeoseun chaegieyo | ini buku | 999999 |
-| 11512 | 이것은 책입니다 | igeoseun chaegipnida | ini buku | 999999 |
-| 11513 | 이게 뭐야? | ige mwoya? | apa itu? | 999999 |
-| 11514 | 이게 뭐예요? | ige mwoyeyo? | apa itu? | 999999 |
-| 11515 | 이겨내다 | igyeonaeda | mengatasi | 999999 |
-| 11516 | 이곳저곳 | igotjeogot | sekitar | 19207 |
-| 11517 | 이관 | igwan | migrasi | 6478 |
-| 11518 | 이교도 | igyodo | bida'ah | 17029 |
-| 11519 | 이구아나 | iguana | iguana | 999999 |
-| 11520 | 이국인 | igugin | orang asing | 999999 |
-| 11521 | 이국적인 | igukjeogin | eksotis | 999999 |
-| 11522 | 이국풍의 | igukpungui | eksotis | 999999 |
-| 11523 | 이글루 | igeulru | iglo | 999999 |
-| 11524 | 이기다 | igida | menang | 999999 |
-| 11525 | 이끌다 | ikkeulda | timbal | 999999 |
-| 11526 | 이끼 | ikki | lumut | 19491 |
-| 11527 | 이념 | inyeom | ideologi | 4601 |
-| 11528 | 이놈들 | inomdeul | kalian | 999999 |
-| 11529 | 이단 | idan | bidat | 6581 |
-| 11530 | 이단자 | idanja | bida'ah | 999999 |
-| 11531 | 이데올로기 | ideolrogi | ideologi | 13042 |
-| 11532 | 이동 | idong | migrasi | 823 |
-| 11533 | 이동시키다 | idongsikida | pindah | 999999 |
-| 11534 | 이드 | ideu | lebaran | 6102 |
-| 11535 | 이드 알 아드하 | ideu al adeuha | idul adha | 999999 |
-| 11536 | 이디시어 | idisieo | bahasa yiddi | 999999 |
-| 11537 | 이딸리아 | ittalria | itali | 999999 |
-| 11538 | 이라와디 | irawadi | irrawaddy | 999999 |
-| 11539 | 이라크 | irakeu | irak | 4922 |
-| 11540 | 이란 | iran | iran | 1761 |
-| 11541 | 이란 이슬람 공화국 | iran iseulram gonghwaguk | republik islam iran | 999999 |
-| 11542 | 이랑 | irang | dan | 458 |
-| 11543 | 이런 | ireon | ini | 159 |
-| 11544 | 이론 | iron | teori | 1356 |
-| 11545 | 이론가 | ironga | teoretikus | 999999 |
-| 11546 | 이류 | iryu | lumpur longsor | 22704 |
-| 11547 | 이륙 | iryuk | lepas landas | 10230 |
-| 11548 | 이르다 | ireuda | dini | 999999 |
-| 11549 | 이름 | ireum | nama | 189 |
-| 11550 | 이름을 붙이다 | ireumeul butida | menamai | 999999 |
-| 11551 | 이름을 짓다 | ireumeul jitda | menamai | 999999 |
-| 11552 | 이름이 무엇입니까? | ireumi mueosipnikka? | siapa namamu? | 999999 |
-| 11553 | 이름이 뭐예요? | ireumi mwoyeyo? | siapa namamu? | 999999 |
-| 11554 | 이리 | iri | serigala | 2140 |
-| 11555 | 이리의 | iriui | serigala | 999999 |
-| 11556 | 이리호 | iriho | danau erie | 999999 |
-| 11557 | 이마 | ima | dahi | 5172 |
-| 11558 | 이맘 | imam | imam | 999999 |
-| 11559 | 이메일 | imeil | surel | 3209 |
-| 11560 | 이메일 주소 | imeil juso | alamat email | 999999 |
-| 11561 | 이면 | imyeon | belakang | 12481 |
-| 11562 | 이명 | imyeong | tinitus | 11209 |
-| 11563 | 이명법 | imyeongbeop | tatanama biologi | 999999 |
-| 11564 | 이모 | imo | bibi | 5002 |
-| 11565 | 이모님 | imonim | bibi | 999999 |
-| 11566 | 이모지 | imoji | emoji | 999999 |
-| 11567 | 이모티콘 | imotikon | emotikon | 13238 |
-| 11568 | 이물 | imul | haluan | 999999 |
-| 11569 | 이미지 | imiji | gambar | 1027 |
-| 11570 | 이민 | imin | emigrasi | 4772 |
-| 11571 | 이민자 | iminja | imigran | 7605 |
-| 11572 | 이발 | ibal | gaya rambut | 19777 |
-| 11573 | 이발사 | ibalsa | barbir | 999999 |
-| 11574 | 이발소 | ibalso | tempat cukur | 24922 |
-| 11575 | 이번 | ibeon | ini | 280 |
-| 11576 | 이베리아 반도 | iberia bando | semenanjung iberia | 999999 |
-| 11577 | 이벤트 | ibenteu | kejadian | 934 |
-| 11578 | 이북 | ibuk | buku elektronik | 12300 |
-| 11579 | 이분 | ibun | dia | 3695 |
-| 11580 | 이불 | ibul | selimut | 6916 |
-| 11581 | 이브 | ibeu | hava | 3570 |
-| 11582 | 이브라힘 | ibeurahim | abraham | 999999 |
-| 11583 | 이블리스 | ibeulriseu | iblis | 999999 |
-| 11584 | 이비인후과 | ibiinhugwa | otolaringologi | 20623 |
-| 11585 | 이빨 | ippal | gigi | 6277 |
-| 11586 | 이사 | isa | relokasi | 1075 |
-| 11587 | 이사야 | isaya | yesaya | 24576 |
-| 11588 | 이사야서 | isayaseo | yesaya | 999999 |
-| 11589 | 이사하다 | isahada | pindah | 999999 |
-| 11590 | 이사회 | isahoe | dewan komisaris | 999999 |
-| 11591 | 이삭 | isak | bulir | 12482 |
-| 11592 | 이산화물 | isanhwamul | dioksida | 999999 |
-| 11593 | 이산화질소 | isanhwajilso | nitrogen dioksida | 999999 |
-| 11594 | 이산화탄소 | isanhwatanso | karbon dioksida | 999999 |
-| 11595 | 이상 | isang | ideal | 160 |
-| 11596 | 이상적 | isangjeok | ideal | 999999 |
-| 11597 | 이상주의 | isangjuui | idealisme | 999999 |
-| 11598 | 이상하다 | isanghada | aneh | 999999 |
-| 11599 | 이상향 | isanghyang | utopia | 999999 |
-| 11600 | 이상형 | isanghyeong | mengetik | 999999 |
-| 11601 | 이성 | iseong | alasan | 3441 |
-| 11602 | 이성애자 | iseongaeja | heteroseksual | 17277 |
-| 11603 | 이소니아지드 | isoniajideu | isoniazid | 999999 |
-| 11604 | 이스라엘 | iseurael | israel | 2687 |
-| 11605 | 이스라엘국 | iseuraelguk | negara israel | 999999 |
-| 11606 | 이스케이프 | iseukeipeu | kabur | 999999 |
-| 11607 | 이스케이프 키 | iseukeipeu ki | kabur | 999999 |
-| 11608 | 이스탄불 | iseutanbul | istambul | 12301 |
-| 11609 | 이스터 섬 | iseuteo seom | pulau paskah | 999999 |
-| 11610 | 이스파노 아메리카 | iseupano amerika | amerika hispanik | 999999 |
-| 11611 | 이스파한 | iseupahan | isfahan | 999999 |
-| 11612 | 이슬 | iseul | embun | 10231 |
-| 11613 | 이슬라마바드 | iseulramabadeu | islamabad | 999999 |
-| 11614 | 이슬란드 | iseulrandeu | islandia | 999999 |
-| 11615 | 이슬람 혐오증 | iseulram hyeomojeung | islamofobia | 999999 |
-| 11616 | 이슬람교 | iseulramgyo | islam | 19779 |
-| 11617 | 이슬람교도 | iseulramgyodo | orang muslim | 999999 |
-| 11618 | 이슬람교의 | iseulramgyoui | islam | 999999 |
-| 11619 | 이슬람국 | iseulramguk | negara islam | 999999 |
-| 11620 | 이슬람주의 | iseulramjuui | islamisme | 999999 |
-| 11621 | 이슬람화 | iseulramhwa | islamisasi | 999999 |
-| 11622 | 이슬비 | iseulbi | gerimis | 999999 |
-| 11623 | 이승 | iseung | persegi | 19211 |
-| 11624 | 이식 | isik | bunga | 3766 |
-| 11625 | 이신론 | isinron | deisme | 999999 |
-| 11626 | 이십 | isip | dua puluh | 999999 |
-| 11627 | 이십사 | isipsa | dua puluh empat | 999999 |
-| 11628 | 이십삼 | isipsam | dua puluh tiga | 999999 |
-| 11629 | 이십오 | isibo | dua puluh lima | 999999 |
-| 11630 | 이십육 | isibyuk | dua puluh enam | 999999 |
-| 11631 | 이십이 | isibi | dua puluh dua | 999999 |
-| 11632 | 이십일 | isibil | dua puluh satu | 999999 |
-| 11633 | 이십칠 | isipchil | dua puluh tujuh | 999999 |
-| 11634 | 이십팔 | isippal | dua puluh delapan | 999999 |
-| 11635 | 이쑤시개 | issusigae | tusuk gigi | 999999 |
-| 11636 | 이앓이 | iari | sakit gigi | 999999 |
-| 11637 | 이야기 | iyagi | topik perbincangan | 281 |
-| 11638 | 이야기꾼 | iyagikkun | pengisah | 999999 |
-| 11639 | 이야기를 하다 | iyagireul hada | menceritakan | 999999 |
-| 11640 | 이야기하다 | iyagihada | bicara | 999999 |
-| 11641 | 이어링 | ieoring | subang | 999999 |
-| 11642 | 이어폰 | ieopon | penyuara kuping | 7258 |
-| 11643 | 이오니아해 | ioniahae | laut ionia | 999999 |
-| 11644 | 이온 | ion | ion | 4161 |
-| 11645 | 이용 | iyong | pakai | 400 |
-| 11646 | 이용사 | iyongsa | barbir | 999999 |
-| 11647 | 이용자 | iyongja | konsumen | 8128 |
-| 11648 | 이용할 수 없음 | iyonghal su eopseum | tidak tersedia | 999999 |
-| 11649 | 이웃 | iut | tetangga | 2598 |
-| 11650 | 이웃 사람 | iut saram | tetangga | 999999 |
-| 11651 | 이원론 | iwonron | dualisme | 999999 |
-| 11652 | 이월 | iwol | februari | 22710 |
-| 11653 | 이유 | iyu | alasan | 282 |
-| 11654 | 이윤 | iyun | faedah | 10521 |
-| 11655 | 이율 | iyul | suku bunga | 22076 |
-| 11656 | 이윽고 | ieukgo | namun | 19493 |
-| 11657 | 이의 | iui | keberatan | 9354 |
-| 11658 | 이의 요정 | iui yojeong | peri gigi | 999999 |
-| 11659 | 이의 있음 | iui isseum | keberatan | 999999 |
-| 11660 | 이이 | ii | dia | 5924 |
-| 11661 | 이익 | iik | kepentingan | 2247 |
-| 11662 | 이인용 자전거 | iinyong jajeongeo | tandem | 999999 |
-| 11663 | 이인칭 | iinching | orang kedua | 999999 |
-| 11664 | 이자 | ija | bunga | 3767 |
-| 11665 | 이전 유고슬라비아 마께도니아 공화국 | ijeon yugoseulrabia makkedonia gonghwaguk | republik makedonia bekas yugoslavia | 999999 |
-| 11666 | 이전에 | ijeone | sebelum | 999999 |
-| 11667 | 이제 | ije | sekarang | 219 |
-| 11668 | 이제부터 | ijebuteo | untuk kedepannya | 999999 |
-| 11669 | 이주 | iju | hijrah | 7740 |
-| 11670 | 이주자 | ijuja | imigran | 999999 |
-| 11671 | 이중 | ijung | ganda | 4680 |
-| 11672 | 이중모음 | ijungmoeum | diftong | 999999 |
-| 11673 | 이중성 | ijungseong | dualisme | 999999 |
-| 11674 | 이중적 | ijungjeok | munafik | 999999 |
-| 11675 | 이진 | ijin | biner | 20906 |
-| 11676 | 이진법 | ijinbeop | biner | 999999 |
-| 11677 | 이질 | ijil | disentri | 15400 |
-| 11678 | 이집트 | ijipteu | mesir | 3696 |
-| 11679 | 이집트 아랍 공화국 | ijipteu arap gonghwaguk | republik arab mesir | 999999 |
-| 11680 | 이쪽으로 | ijjogeuro | cara ini | 999999 |
-| 11681 | 이차 | icha | kuadratik | 999999 |
-| 11682 | 이층 | icheung | lantai dua | 999999 |
-| 11683 | 이치 | ichi | alasan | 3571 |
-| 11684 | 이케바나 | ikebana | ikebana | 999999 |
-| 11685 | 이콘 | ikon | arca | 23014 |
-| 11686 | 이퀄리티 | ikwolriti | kesamaan | 999999 |
-| 11687 | 이크라 | ikeura | ikura | 999999 |
-| 11688 | 이타 | ita | altruisme | 7041 |
-| 11689 | 이타심 | itasim | altruisme | 999999 |
-| 11690 | 이타주의 | itajuui | altruisme | 999999 |
-| 11691 | 이탈리아 | italria | itali | 2647 |
-| 11692 | 이탈리아 사람 | italria saram | italia | 999999 |
-| 11693 | 이탈리아 왕국 | italria wangguk | kerajaan italia | 999999 |
-| 11694 | 이탈리아반도 | italriabando | semenanjung italia | 999999 |
-| 11695 | 이탈리아어 | italriaeo | bahasa italia | 13653 |
-| 11696 | 이탈리아의 | italriaui | italia | 999999 |
-| 11697 | 이탈리아인 | italriain | italia | 999999 |
-| 11698 | 이태리 | itaeri | itali | 13045 |
-| 11699 | 이태리 사람 | itaeri saram | italia | 999999 |
-| 11700 | 이태리인 | itaeriin | italia | 999999 |
-| 11701 | 이탤리언 웨스턴 | itaelrieon weseuteon | koboi italia | 999999 |
-| 11702 | 이파리 | ipari | daun | 999999 |
-| 11703 | 이프리트 | ipeuriteu | ifrit | 999999 |
-| 11704 | 이해 | ihae | pengertian | 459 |
-| 11705 | 이해 못해요 | ihae mothaeyo | saya tidak mengerti | 999999 |
-| 11706 | 이해가 못 알아들었어요 | ihaega mot aradeureosseoyo | saya tidak mengerti | 999999 |
-| 11707 | 이해가 안 가요 | ihaega an gayo | saya tidak mengerti | 999999 |
-| 11708 | 이해력 | ihaeryeok | kecerdasan | 999999 |
-| 11709 | 이해하겠어요? | ihaehagesseoyo? | apakah anda mengerti? | 999999 |
-| 11710 | 이해하다 | ihaehada | memahami | 999999 |
-| 11711 | 이해하세요? | ihaehaseyo? | apakah anda mengerti? | 999999 |
-| 11712 | 이해하십니까? | ihaehasipnikka? | apakah anda mengerti? | 999999 |
-| 11713 | 이해할 수 있다 | ihaehal su itda | dapat dimengerti | 999999 |
-| 11714 | 이해합니까? | ihaehapnikka? | apakah anda mengerti? | 999999 |
-| 11715 | 이해해? | ihaehae? | apakah anda mengerti? | 999999 |
-| 11716 | 이해해요? | ihaehaeyo? | apakah anda mengerti? | 999999 |
-| 11717 | 이행 | ihaeng | implementasi | 4360 |
-| 11718 | 이혼 | ihon | perceraian | 2648 |
-| 11719 | 이혼하다 | ihonhada | perceraian | 999999 |
-| 11720 | 이혼했다 | ihonhaetda | bercerai | 999999 |
-| 11721 | 이화 | ihwa | katabolisme | 10678 |
-| 11722 | 이화작용 | ihwajagyong | katabolisme | 999999 |
-| 11723 | 이회암 | ihoeam | napal | 999999 |
-| 11724 | 이후 | ihu | lalu | 327 |
-| 11725 | 이후에 | ihue | di dalam | 999999 |
-| 11726 | 익명 | ikmyeong | pseudonim | 5839 |
-| 11727 | 익숙하지 않은 | iksukhaji aneun | aneh | 999999 |
-| 11728 | 익스트림 스포츠 | ikseuteurim seupocheu | olahraga ekstrem | 999999 |
-| 11729 | 인 | in | orang | 38 |
-| 11730 | 인가 | inga | izin | 445 |
-| 11731 | 인간 | ingan | orang | 353 |
-| 11732 | 인간 방패 | ingan bangpae | perisai manusia | 999999 |
-| 11733 | 인간공학 | ingangonghak | ergonomi | 999999 |
-| 11734 | 인간의 | inganui | manusia | 999999 |
-| 11735 | 인간중심주의 | inganjungsimjuui | antroposentrisme | 999999 |
-| 11736 | 인감 | ingam | cap | 25633 |
-| 11737 | 인격 | ingyeok | kepribadian | 5084 |
-| 11738 | 인격장애 | ingyeokjangae | gangguan kepribadian | 999999 |
-| 11739 | 인공두뇌학 | ingongdunoehak | sibernetika | 999999 |
-| 11740 | 인공물 | ingongmul | artefak | 999999 |
-| 11741 | 인공어 | ingongeo | bahasa buatan | 999999 |
-| 11742 | 인공위성 | ingongwiseong | satelit | 15647 |
-| 11743 | 인공유산 | ingongyusan | aborsi | 999999 |
-| 11744 | 인공젖꼭지 | ingongjeotkkokji | dot | 999999 |
-| 11745 | 인공지능 | ingongjineung | akal imitasi | 7875 |
-| 11746 | 인공호흡기 | ingonghoheupgi | penggemar | 24925 |
-| 11747 | 인구 | ingu | populasi | 1644 |
-| 11748 | 인구 밀도 | ingu mildo | kepadatan penduduk | 999999 |
-| 11749 | 인구 피라미드 | ingu piramideu | piramida penduduk | 999999 |
-| 11750 | 인구조사 | ingujosa | sensus | 999999 |
-| 11751 | 인구통계학 | ingutonggyehak | demografi | 999999 |
-| 11752 | 인구학 | inguhak | demografi | 999999 |
-| 11753 | 인권 | ingwon | hak asasi manusia | 1830 |
-| 11754 | 인기 | ingi | popularitas | 953 |
-| 11755 | 인기 있는 | ingi itneun | populer | 999999 |
-| 11756 | 인기(가) 많다 | ingi(ga) manta | panas | 999999 |
-| 11757 | 인내 | innae | kesabaran | 10382 |
-| 11758 | 인내심 있는 | innaesim itneun | sabar | 999999 |
-| 11759 | 인니 | inni | indonesia | 999999 |
-| 11760 | 인더스 강 | indeoseu gang | indus | 999999 |
-| 11761 | 인도 | indo | india | 1290 |
-| 11762 | 인도 공화국 | indo gonghwaguk | republik india | 999999 |
-| 11763 | 인도 대마 | indo daema | ganja | 999999 |
-| 11764 | 인도 사람 | indo saram | orang india | 999999 |
-| 11765 | 인도교 | indogyo | jembatan kaki | 999999 |
-| 11766 | 인도네시아 | indonesia | indonesia | 4025 |
-| 11767 | 인도네시아 공화국 | indonesia gonghwaguk | republik indonesia | 999999 |
-| 11768 | 인도네시아 사람 | indonesia saram | orang indonesia | 999999 |
-| 11769 | 인도네시아어 | indonesiaeo | bahasa indonesia | 999999 |
-| 11770 | 인도네시아의 | indonesiaui | indonesia | 999999 |
-| 11771 | 인도네시아인 | indonesiain | orang indonesia | 999999 |
-| 11772 | 인도보리수 | indoborisu | ara suci | 999999 |
-| 11773 | 인도사자 | indosaja | singa asia | 999999 |
-| 11774 | 인도양 | indoyang | samudra hindia | 999999 |
-| 11775 | 인도에 반한 죄 | indoe banhan joe | kejahatan kemanusiaan | 999999 |
-| 11776 | 인도유럽의 | indoyureobui | rumpun bahasa indo-eropa | 999999 |
-| 11777 | 인도의 | indoui | india | 999999 |
-| 11778 | 인도인 | indoin | orang india | 17979 |
-| 11779 | 인도주의 | indojuui | humanisme | 18483 |
-| 11780 | 인도지나반도 | indojinabando | indochina | 999999 |
-| 11781 | 인도차이나 | indochaina | indochina | 999999 |
-| 11782 | 인돌 | indol | indol | 999999 |
-| 11783 | 인드리 | indeuri | indri | 999999 |
-| 11784 | 인디아 | india | india | 999999 |
-| 11785 | 인디애나폴리스 | indiaenapolriseu | indianapolis | 999999 |
-| 11786 | 인디언 | indieon | indian | 8532 |
-| 11787 | 인디언의 | indieonui | india | 999999 |
-| 11788 | 인디케이터 | indikeiteo | indikator | 999999 |
-| 11789 | 인력 | inryeok | gravitasi | 4361 |
-| 11790 | 인력거 | inryeokgeo | angkong | 999999 |
-| 11791 | 인류 | inryu | orang | 1974 |
-| 11792 | 인류학 | inryuhak | antropologi | 19212 |
-| 11793 | 인맥 | inmaek | jaringan | 11053 |
-| 11794 | 인문주의 | inmunjuui | humanisme | 999999 |
-| 11795 | 인문학 | inmunhak | humaniora | 11054 |
-| 11796 | 인물 | inmul | sosok | 1291 |
-| 11797 | 인민 | inmin | rakyat | 3816 |
-| 11798 | 인민 위원 | inmin wiwon | komisar | 999999 |
-| 11799 | 인민공화국 | inmingonghwaguk | republik rakyat | 14066 |
-| 11800 | 인민당 | inmindang | partai rakyat | 999999 |
-| 11801 | 인보이스 | inboiseu | tagihan | 999999 |
-| 11802 | 인사 | insa | selamat datang | 747 |
-| 11803 | 인사이더 | insaideo | orang dalam | 999999 |
-| 11804 | 인산 | insan | asam fosfat | 999999 |
-| 11805 | 인삼 | insam | ginséng | 11213 |
-| 11806 | 인상 | insang | impresi | 1332 |
-| 11807 | 인상적 | insangjeok | impresif | 999999 |
-| 11808 | 인색한 | insaekhan | pelit | 999999 |
-| 11809 | 인생 | insaeng | kehidupan | 554 |
-| 11810 | 인샬라 | insyalra | insya allah | 999999 |
-| 11811 | 인세 | inse | royalti | 25988 |
-| 11812 | 인쇄공 | inswaegong | pencetak | 999999 |
-| 11813 | 인쇄기 | inswaegi | mesin cetak | 999999 |
-| 11814 | 인쇄자 | inswaeja | pencetak | 999999 |
-| 11815 | 인수 | insu | faktor | 2983 |
-| 11816 | 인슐린 | insyulrin | insulin | 13439 |
-| 11817 | 인스타 | inseuta | instagram | 999999 |
-| 11818 | 인스타그램 | inseutageuraem | instagram | 999999 |
-| 11819 | 인스턴트 | inseuteonteu | instan | 13239 |
-| 11820 | 인스턴트 라면 | inseuteonteu ramyeon | mi instan | 999999 |
-| 11821 | 인스턴트 커피 | inseuteonteu keopi | kopi instan | 999999 |
-| 11822 | 인스턴트의 | inseuteonteuui | instan | 999999 |
-| 11823 | 인식론 | insikron | epistemologi | 999999 |
-| 11824 | 인식표 | insikpyo | tanda pengenal militer | 999999 |
-| 11825 | 인신매매 | insinmaemae | penyelundupan manusia | 18484 |
-| 11826 | 인어 | ineo | putri duyung | 11394 |
-| 11827 | 인용 | inyong | kutipan | 2382 |
-| 11828 | 인용부 | inyongbu | tanda petik | 999999 |
-| 11829 | 인용하다 | inyonghada | mengutip | 999999 |
-| 11830 | 인원 | inwon | personel | 2875 |
-| 11831 | 인자 | inja | faktor | 6690 |
-| 11832 | 인자기 | injagi | mesin tulis | 999999 |
-| 11833 | 인장 | injang | cap | 10077 |
-| 11834 | 인재 | injae | bahan | 5440 |
-| 11835 | 인정 | injeong | akreditasi | 665 |
-| 11836 | 인젝션 | injeksyeon | injeksi | 999999 |
-| 11837 | 인조인간 | injoingan | robot | 999999 |
-| 11838 | 인종 | injong | ras | 3768 |
-| 11839 | 인종차별 | injongchabyeol | rasisme | 999999 |
-| 11840 | 인종차별주의 | injongchabyeoljuui | rasisme | 999999 |
-| 11841 | 인종차별주의자 | injongchabyeoljuuija | rasis | 999999 |
-| 11842 | 인지 | inji | jari telunjuk | 369 |
-| 11843 | 인지세 | injise | bea materai | 999999 |
-| 11844 | 인지심리학 | injisimrihak | psikologi kognitif | 999999 |
-| 11845 | 인질 | injil | sandera | 7609 |
-| 11846 | 인체공학 | inchegonghak | ergonomi | 999999 |
-| 11847 | 인체공학의 | inchegonghagui | érgonomis | 999999 |
-| 11848 | 인치 | inchi | inci | 3944 |
-| 11849 | 인칭 | inching | orang | 11739 |
-| 11850 | 인칭대명사 | inchingdaemyeongsa | kata ganti orang | 999999 |
-| 11851 | 인터내셔널리즘 | inteonaesyeoneolrijeum | internasionalisme | 999999 |
-| 11852 | 인터네트 | inteoneteu | internet | 999999 |
-| 11853 | 인터넷 | inteonet | internet | 483 |
-| 11854 | 인터넷 카페 | inteonet kape | warung internet | 999999 |
-| 11855 | 인터넷 프로토콜 | inteonet peurotokol | protokol internet | 999999 |
-| 11856 | 인터랙티브 | inteoraektibeu | interaktif | 18957 |
-| 11857 | 인터뷰 | inteobyu | wawancara | 1333 |
-| 11858 | 인터슬라빅 | inteoseulrabik | bahasa interslavia | 999999 |
-| 11859 | 인터페이스 | inteopeiseu | antarmuka | 4681 |
-| 11860 | 인터폰 | inteopon | interkom | 999999 |
-| 11861 | 인터프레터 | inteopeureteo | penerjemah | 999999 |
-| 11862 | 인텔리겐치아 | intelrigenchia | inteligensia | 999999 |
-| 11863 | 인포메틱스 | inpometikseu | informatika | 999999 |
-| 11864 | 인프라 | inpeura | infrastruktur | 9213 |
-| 11865 | 인프라스트럭처 | inpeuraseuteureokcheo | infrastruktur | 999999 |
-| 11866 | 인플레 | inpeulre | inflasi | 999999 |
-| 11867 | 인플레이션 | inpeulreisyeon | inflasi | 15858 |
-| 11868 | 인플루언서 | inpeulrueonseo | pemengaruh | 999999 |
-| 11869 | 인플루엔자 | inpeulruenja | influenza | 13655 |
-| 11870 | 인형 | inhyeong | boneka | 2383 |
-| 11871 | 인형의 집 | inhyeongui jip | rumah boneka | 999999 |
-| 11872 | 인호 | inho | siluman harimau | 999999 |
-| 11873 | 인회석 | inhoeseok | apatit | 999999 |
-| 11874 | 인후 | inhu | tenggorokan | 999999 |
-| 11875 | 일 | il | hari | 20 |
-| 11876 | 일각수 | ilgaksu | unikorn | 999999 |
-| 11877 | 일간신문 | ilgansinmun | harian | 999999 |
-| 11878 | 일간지 | ilganji | harian | 14288 |
-| 11879 | 일건서류 | ilgeonseoryu | dosir | 999999 |
-| 11880 | 일격 | ilgyeok | pukul | 23331 |
-| 11881 | 일격이탈 | ilgyeogital | tabrak lari | 999999 |
-| 11882 | 일견 | ilgyeon | pandangi | 999999 |
-| 11883 | 일견하여 | ilgyeonhayeo | pada pandangan pertama | 999999 |
-| 11884 | 일곱 | ilgop | tujuh | 3210 |
-| 11885 | 일곱째 | ilgopjjae | ketujuh | 999999 |
-| 11886 | 일과 | ilgwa | rutin | 12304 |
-| 11887 | 일과의 | ilgwaui | rutin | 999999 |
-| 11888 | 일과표 | ilgwapyo | jadwal | 999999 |
-| 11889 | 일괄 | ilgwal | tumpak | 6281 |
-| 11890 | 일광 | ilgwang | sinar matahari | 18721 |
-| 11891 | 일광 절약 시간 | ilgwang jeoryak sigan | waktu musim panas | 999999 |
-| 11892 | 일기 | ilgi | cuaca | 3373 |
-| 11893 | 일기 예보 | ilgi yebo | prakiraan cuaca | 999999 |
-| 11894 | 일기장 | ilgijang | buku harian | 12484 |
-| 11895 | 일년감 | ilnyeongam | tomat | 999999 |
-| 11896 | 일드 | ildeu | dorama | 999999 |
-| 11897 | 일락 | ilrak | matahari terbenam | 999999 |
-| 11898 | 일란성 쌍둥이 | ilranseong ssangdungi | kembar identik | 999999 |
-| 11899 | 일러스트 | ilreoseuteu | ilustrasi | 6104 |
-| 11900 | 일러스트레이션 | ilreoseuteureisyeon | ilustrasi | 999999 |
-| 11901 | 일레븐 | ilrebeun | sebelas | 14068 |
-| 11902 | 일렉트로닉스 | ilrekteuronikseu | elektronika | 999999 |
-| 11903 | 일렉트릭의 | ilrekteurigui | listrik | 999999 |
-| 11904 | 일로일로 | ilroilro | iloilo | 999999 |
-| 11905 | 일륜차 | ilryuncha | gerobak tangan | 999999 |
-| 11906 | 일률 | ilryul | kekuasaan | 999999 |
-| 11907 | 일문 한자 | ilmun hanja | kanji | 999999 |
-| 11908 | 일반 | ilban | reguler | 512 |
-| 11909 | 일반 상대성이론 | ilban sangdaeseongiron | relativitas umum | 999999 |
-| 11910 | 일반교서 | ilbangyoseo | sidang paripurna mpr | 999999 |
-| 11911 | 일반상대론 | ilbansangdaeron | relativitas umum | 999999 |
-| 11912 | 일보 | ilbo | harian | 7042 |
-| 11913 | 일본 | ilbon | jepang | 228 |
-| 11914 | 일본 드라마 | ilbon deurama | dorama | 999999 |
-| 11915 | 일본 만화 | ilbon manhwa | manga | 999999 |
-| 11916 | 일본 사람 | ilbon saram | orang jepang | 999999 |
-| 11917 | 일본 팝 음악 | ilbon pap eumak | j-pop | 999999 |
-| 11918 | 일본말 | ilbonmal | bahasa jepang | 999999 |
-| 11919 | 일본어 | ilboneo | bahasa jepang | 2535 |
-| 11920 | 일본옷 | ilbonot | kimono | 999999 |
-| 11921 | 일본인 | ilbonin | orang jepang | 4090 |
-| 11922 | 일본주 | ilbonju | sake | 999999 |
-| 11923 | 일부 | ilbu | bagian | 609 |
-| 11924 | 일부의 | ilbuui | parsial | 999999 |
-| 11925 | 일산 | ilsan | parasol | 3945 |
-| 11926 | 일상 회화 사전 | ilsang hoehwa sajeon | buku percakapan | 999999 |
-| 11927 | 일상적인 | ilsangjeogin | rutin | 999999 |
-| 11928 | 일색 | ilsaek | semua | 25989 |
-| 11929 | 일석이조 | ilseogijo | sekali mendayung, dua-tiga pulau terlampaui | 999999 |
-| 11930 | 일시계 | ilsigye | jam matahari | 999999 |
-| 11931 | 일식 | ilsik | gerhana matahari | 11741 |
-| 11932 | 일신교 | ilsingyo | monoteisme | 999999 |
-| 11933 | 일신론 | ilsinron | monoteisme | 999999 |
-| 11934 | 일어 | ireo | bahasa jepang | 12306 |
-| 11935 | 일어나게 하다 | ireonage hada | menyebabkan | 999999 |
-| 11936 | 일어나다 | ireonada | bangun | 999999 |
-| 11937 | 일요 | iryo | minggu | 9356 |
-| 11938 | 일요일 | iryoil | minggu | 2488 |
-| 11939 | 일원제 | irwonje | unikameralisme | 999999 |
-| 11940 | 일월 | irwol | januari | 24927 |
-| 11941 | 일으키다 | ireukida | menyebabkan | 999999 |
-| 11942 | 일인당 | irindang | per kapita | 999999 |
-| 11943 | 일인칭 | irinching | orang pertama | 999999 |
-| 11944 | 일자리 | iljari | pekerjaan | 4682 |
-| 11945 | 일장기 | iljanggi | hinomaru | 999999 |
-| 11946 | 일절 | iljeol | semua | 14939 |
-| 11947 | 일정 | iljeong | jadwal | 1256 |
-| 11948 | 일정하다 | iljeonghada | rata | 999999 |
-| 11949 | 일제 사격 | ilje sagyeok | salvo | 999999 |
-| 11950 | 일주야 | iljuya | hari | 999999 |
-| 11951 | 일찍 | iljjik | dini | 1831 |
-| 11952 | 일찍 일어나는 새가 벌레를 잡는다 | iljjik ireonaneun saega beolrereul japneunda | siapa cepat, dia dapat | 999999 |
-| 11953 | 일체 | ilche | semua | 4519 |
-| 11954 | 일출 | ilchul | matahari terbit | 17980 |
-| 11955 | 일치 | ilchi | kesepakatan | 2345 |
-| 11956 | 일치하다 | ilchihada | menyetujui | 999999 |
-| 11957 | 일터 | ilteo | tempat kerja | 16790 |
-| 11958 | 일하다 | ilhada | tenaga kerja | 999999 |
-| 11959 | 일화 | ilhwa | episode | 6105 |
-| 11960 | 일회용 기저귀 | ilhoeyong gijeogwi | popok sekali pakai | 999999 |
-| 11961 | 일흔 | ilheun | tujuh puluh | 999999 |
-| 11962 | 일흔째 | ilheunjjae | ketujuhpuluh | 999999 |
-| 11963 | 읽기 | ikgi | kemampuan membaca | 999999 |
-| 11964 | 읽다 | ikda | membaca | 999999 |
-| 11965 | 잃다 | ilta | hilang | 999999 |
-| 11966 | 임금 | imgeum | gaji | 2441 |
-| 11967 | 임대 | imdae | sewa | 2774 |
-| 11968 | 임대하다 | imdaehada | sewa | 999999 |
-| 11969 | 임마누엘 | immanuel | imanuel | 999999 |
-| 11970 | 임명하다 | immyeonghada | tahbis | 999999 |
-| 11971 | 임무 | immu | tugas | 2052 |
-| 11972 | 임시 | imsi | ad hoc | 3049 |
-| 11973 | 임신 | imsin | kehamilan | 2179 |
-| 11974 | 임신 진단 검사 | imsin jindan geomsa | uji kehamilan | 999999 |
-| 11975 | 임신하다 | imsinhada | hamil | 999999 |
-| 11976 | 임질 | imjil | kencing nanah | 999999 |
-| 11977 | 입 | ip | mulut | 57 |
-| 11978 | 입구 | ipgu | jalan masuk | 3212 |
-| 11979 | 입력 | ipryeok | memasukkan | 2877 |
-| 11980 | 입력하다 | ipryeokhada | memasukkan | 999999 |
-| 11981 | 입맛 | ipmat | nafsu makan | 6106 |
-| 11982 | 입맞추다 | ipmatchuda | cium | 999999 |
-| 11983 | 입맞춤 | ipmatchum | ciuman | 19216 |
-| 11984 | 입문서 | ipmunseo | bacaan asas | 999999 |
-| 11985 | 입방 | ipbang | kubus | 999999 |
-| 11986 | 입방아 | ipbanga | gosip | 999999 |
-| 11987 | 입방아를 찧다 | ipbangareul jjita | gosip | 999999 |
-| 11988 | 입방체 | ipbangche | kubus | 999999 |
-| 11989 | 입법 | ipbeop | legislasi | 4444 |
-| 11990 | 입법부 | ipbeopbu | legislatur | 23334 |
-| 11991 | 입법자 | ipbeopja | legislator | 999999 |
-| 11992 | 입술 | ipsul | bibir | 4604 |
-| 11993 | 입술연지 | ipsuryeonji | lipstik | 999999 |
-| 11994 | 입씨름 | ipssireum | percekcokan | 999999 |
-| 11995 | 입양 | ibyang | adopsi | 4445 |
-| 11996 | 입양아 | ibyanga | anak angkat | 999999 |
-| 11997 | 입원 | ibwon | hospitalisasi | 4292 |
-| 11998 | 입의 | ibui | lisan | 999999 |
-| 11999 | 입자물리학 | ipjamulrihak | fisika partikel | 999999 |
-| 12000 | 입장 | ipjang | akses | 712 |
-| 12001 | 입장료 | ipjangryo | menutup | 15187 |
-| 12002 | 입증 책임 | ipjeung chaegim | beban bukti | 999999 |
-| 12003 | 입증하다 | ipjeunghada | saksi | 999999 |
-| 12004 | 입체 | ipche | padat | 6692 |
-| 12005 | 입헌 군주제 | ipheon gunjuje | monarki konstitusional | 999999 |
-| 12006 | 잇꽃 | itkkot | kesumba | 999999 |
-| 12007 | 잇몸 | itmom | gusi | 17536 |
-| 12008 | 있다 | itda | punya | 26920 |
-| 12009 | 있었어요 | isseosseoyo | ada | 999999 |
-| 12010 | 있으면 | isseumyeon | jika ada | 999999 |
-| 12011 | 있으시다 | isseusida | punya | 999999 |
-| 12012 | 있음 | isseum | kehadiran | 999999 |
-| 12013 | 잉걸 | inggeol | bara api | 999999 |
-| 12014 | 잉글랜드 | inggeulraendeu | inggris | 5926 |
-| 12015 | 잉글랜드 성공회 | inggeulraendeu seonggonghoe | gereja inggris | 999999 |
-| 12016 | 잉글랜드 왕국 | inggeulraendeu wangguk | kerajaan inggris | 999999 |
-| 12017 | 잉어 | ingeo | ikan mas | 19498 |
-| 12018 | 잉여 | ingyeo | redundansi | 10528 |
-| 12019 | 잉크 | ingkeu | tinta | 6919 |
-| 12020 | 잊다 | itda | lupa | 999999 |
-| 12021 | 잊어버리다 | ijeobeorida | lupa | 999999 |
-| 12022 | 잎 | ip | daun | 3213 |
-| 12023 | 잎겨드랑이 | ipgyeodeurangi | ketiak daun | 999999 |
-| 12024 | 잎궐련 | ipgwolryeon | cerutu | 999999 |
-| 12025 | 잎사귀 | ipsagwi | daun | 24929 |
-| 12026 | 자 | ja | penggaris | 60 |
-| 12027 | 자, 어서 | ja, eoseo | nih | 999999 |
-| 12028 | 자가당착 | jagadangchak | paradoks | 999999 |
-| 12029 | 자가수혈 | jagasuhyeol | autotransfusi | 999999 |
-| 12030 | 자각 | jagak | kesadaran | 8670 |
-| 12031 | 자각몽 | jagakmong | mimpi sadar | 999999 |
-| 12032 | 자간 | jagan | eklamsia | 999999 |
-| 12033 | 자갈 | jagal | kerikil | 16295 |
-| 12034 | 자격 | jagyeok | kualifikasi | 1511 |
-| 12035 | 자결 | jagyeol | bunuh diri | 21219 |
-| 12036 | 자국 | jaguk | jejak | 3262 |
-| 12037 | 자궁 | jagung | rahim | 5176 |
-| 12038 | 자궁 내 장치 | jagung nae jangchi | alat kontrasepsi dalam rahim | 999999 |
-| 12039 | 자궁 내 피임 장치 | jagung nae piim jangchi | alat kontrasepsi dalam rahim | 999999 |
-| 12040 | 자궁경 | jagunggyeong | serviks | 999999 |
-| 12041 | 자궁내막 | jagungnaemak | endometrium | 999999 |
-| 12042 | 자그레브 | jageurebeu | zagreb | 999999 |
-| 12043 | 자그마하다 | jageumahada | kecil | 999999 |
-| 12044 | 자금 | jageum | dana | 2298 |
-| 12045 | 자금세탁 | jageumsetak | pencucian uang | 999999 |
-| 12046 | 자급자족 | jageupjajok | swa sembada | 20320 |
-| 12047 | 자기 | jagi | magnetik | 249 |
-| 12048 | 자기 나라 | jagi nara | tanah air | 999999 |
-| 12049 | 자기돌봄 | jagidolbom | perawatan diri | 999999 |
-| 12050 | 자기방어 | jagibangeo | pembelaan diri | 999999 |
-| 12051 | 자기부상열차 | jagibusangyeolcha | kereta maglev | 999999 |
-| 12052 | 자기소개서 | jagisogaeseo | surat pengantar | 999999 |
-| 12053 | 자기애 | jagiae | narsisisme | 999999 |
-| 12054 | 자기야 | jagiya | sayang | 999999 |
-| 12055 | 자기의 | jagiui | sendiri | 999999 |
-| 12056 | 자기자신 | jagijasin | sendiri | 999999 |
-| 12057 | 자기중심적인 | jagijungsimjeogin | egosentris | 999999 |
-| 12058 | 자꾸 | jakku | resleting | 1706 |
-| 12059 | 자네 | jane | kamu | 5004 |
-| 12060 | 자네들 | janedeul | kamu | 999999 |
-| 12061 | 자다 | jada | tidur | 16296 |
-| 12062 | 자당 | jadang | sukrosa | 999999 |
-| 12063 | 자동 | jadong | auto- | 954 |
-| 12064 | 자동계단 | jadonggyedan | tangga berjalan | 999999 |
-| 12065 | 자동기계 | jadonggigye | otomat | 999999 |
-| 12066 | 자동사 | jadongsa | kata kerja intransitif | 999999 |
-| 12067 | 자동차 | jadongcha | mobil | 955 |
-| 12068 | 자동차 도로 | jadongcha doro | jalur | 999999 |
-| 12069 | 자동차 번호판 | jadongcha beonhopan | pelat | 999999 |
-| 12070 | 자동차 열쇠 | jadongcha yeolsoe | kunci mobil | 999999 |
-| 12071 | 자동차 키 | jadongcha ki | kunci mobil | 999999 |
-| 12072 | 자동판매기 | jadongpanmaegi | mesin jual otomatis | 999999 |
-| 12073 | 자동화 | jadonghwa | otomatisasi | 999999 |
-| 12074 | 자랑 | jarang | angkuh | 1076 |
-| 12075 | 자랑스럽다 | jarangseureopda | bangga | 999999 |
-| 12076 | 자료 | jaryo | data | 638 |
-| 12077 | 자료 구조 | jaryo gujo | struktur data | 999999 |
-| 12078 | 자루 | jaru | tas | 9058 |
-| 12079 | 자르다 | jareuda | memotong | 999999 |
-| 12080 | 자리 | jari | ruang | 446 |
-| 12081 | 자막 | jamak | teks | 2931 |
-| 12082 | 자만 | jaman | angkuh | 16082 |
-| 12083 | 자매 | jamae | saudari | 3050 |
-| 12084 | 자메이카 | jameika | jamaika | 20321 |
-| 12085 | 자명금 | jamyeonggeum | kotak musik | 999999 |
-| 12086 | 자명종 | jamyeongjong | beker | 999999 |
-| 12087 | 자명하다 | jamyeonghada | aksiomatik | 999999 |
-| 12088 | 자몽 | jamong | jeruk bali | 18236 |
-| 12089 | 자문 위원 | jamun wiwon | konsulen | 999999 |
-| 12090 | 자물쇠 | jamulsoe | kunci | 13245 |
-| 12091 | 자물쇠 수리인 | jamulsoe suriin | tukang kunci | 999999 |
-| 12092 | 자물쇠 장수 | jamulsoe jangsu | tukang kunci | 999999 |
-| 12093 | 자바 | jaba | jawa | 5258 |
-| 12094 | 자바애플 | jabaaepeul | jambu semarang | 999999 |
-| 12095 | 자바이칼 | jabaikal | transbaikal | 999999 |
-| 12096 | 자백 | jabaek | pengakuan | 10234 |
-| 12097 | 자본 | jabon | modal | 3769 |
-| 12098 | 자본가 | jabonga | kaum modal | 15651 |
-| 12099 | 자본주의 | jabonjuui | kapitalisme | 4446 |
-| 12100 | 자부심 | jabusim | angkuh | 8401 |
-| 12101 | 자비 | jabi | pinta | 5352 |
-| 12102 | 자산 | jasan | aktiva | 3884 |
-| 12103 | 자살 | jasal | bunuh diri | 1540 |
-| 12104 | 자살골 | jasalgol | gol bunuh diri | 999999 |
-| 12105 | 자살자 | jasalja | pembunuh diri | 999999 |
-| 12106 | 자살하다 | jasalhada | bunuh diri | 999999 |
-| 12107 | 자서 | jaseo | kamus | 22714 |
-| 12108 | 자서전 | jaseojeon | autobiografi | 13447 |
-| 12109 | 자석 | jaseok | magnet | 7263 |
-| 12110 | 자석의 | jaseogui | magnetis | 999999 |
-| 12111 | 자선 | jaseon | amal | 6920 |
-| 12112 | 자세하다 | jasehada | terperinci | 999999 |
-| 12113 | 자세한 정보 | jasehan jeongbo | penyedehanaan kata | 999999 |
-| 12114 | 자손 | jason | keturunan | 8014 |
-| 12115 | 자수 | jasu | sulam | 5005 |
-| 12116 | 자수정 | jasujeong | kecubung | 999999 |
-| 12117 | 자승 | jaseung | persegi | 999999 |
-| 12118 | 자신 | jasin | diri | 182 |
-| 12119 | 자신 있다 | jasin itda | percaya diri | 999999 |
-| 12120 | 자아 | jaa | ego | 4363 |
-| 12121 | 자연 | jayeon | alam | 824 |
-| 12122 | 자연과학 | jayeongwahak | ilmu alam | 999999 |
-| 12123 | 자연도태 | jayeondotae | seleksi alami | 999999 |
-| 12124 | 자연선택 | jayeonseontaek | seleksi alami | 999999 |
-| 12125 | 자연수 | jayeonsu | bilangan asli | 999999 |
-| 12126 | 자연스럽다 | jayeonseureopda | alami | 999999 |
-| 12127 | 자연신론 | jayeonsinron | deisme | 999999 |
-| 12128 | 자연의 | jayeonui | alami | 999999 |
-| 12129 | 자연자원 | jayeonjawon | sumber daya alam | 999999 |
-| 12130 | 자와 | jawa | jawa | 999999 |
-| 12131 | 자와해 | jawahae | laut jawa | 999999 |
-| 12132 | 자외선 차단제 | jaoeseon chadanje | tabir surya | 999999 |
-| 12133 | 자원 | jawon | sumber daya | 1763 |
-| 12134 | 자위 | jawi | onani | 9790 |
-| 12135 | 자위하다 | jawihada | merancap | 999999 |
-| 12136 | 자위행위 | jawihaengwi | onani | 999999 |
-| 12137 | 자위행위를 하다 | jawihaengwireul hada | merancap | 999999 |
-| 12138 | 자유 | jayu | bebas | 513 |
-| 12139 | 자유 소프트웨어 | jayu sopeuteuweeo | peranti bebas | 999999 |
-| 12140 | 자유롭다 | jayuropda | bebas | 999999 |
-| 12141 | 자유민주주의 | jayuminjujuui | demokrasi liberal | 20045 |
-| 12142 | 자유세계 | jayusegye | dunia bebas | 999999 |
-| 12143 | 자유의 여신상 | jayuui yeosinsang | patung liberty | 999999 |
-| 12144 | 자유주의 | jayujuui | liberalisme | 7161 |
-| 12145 | 자유지상적 사회주의 | jayujisangjeok sahoejuui | sosialisme libertarian | 999999 |
-| 12146 | 자유지상주의 | jayujisangjuui | libertarianisme | 999999 |
-| 12147 | 자율 | jayul | otonomi | 4924 |
-| 12148 | 자음 | jaeum | huruf mati | 12486 |
-| 12149 | 자음군 | jaeumgun | deret konsonan | 999999 |
-| 12150 | 자음문자 | jaeummunja | abjad | 999999 |
-| 12151 | 자의 | jaui | bebas | 13048 |
-| 12152 | 자이로스코프 | jairoseukopeu | giroskop | 999999 |
-| 12153 | 자이푸르 | jaipureu | jaipur | 999999 |
-| 12154 | 자인하다 | jainhada | bunuh diri | 999999 |
-| 12155 | 자장 | jajang | medan magnet | 18725 |
-| 12156 | 자장가 | jajangga | nina-bobok | 17744 |
-| 12157 | 자장노래 | jajangnorae | nina-bobok | 999999 |
-| 12158 | 자전 | jajeon | kamus | 11746 |
-| 12159 | 자전거 | jajeongeo | sepeda | 3214 |
-| 12160 | 자전거 이용자 | jajeongeo iyongja | pesepeda | 999999 |
-| 12161 | 자전거 타는 사람 | jajeongeo taneun saram | pesepeda | 999999 |
-| 12162 | 자정 | jajeong | tengah malam | 2932 |
-| 12163 | 자주 | jaju | sering | 937 |
-| 12164 | 자주색 | jajusaek | ungu | 999999 |
-| 12165 | 자주적 | jajujeok | berdaulat | 999999 |
-| 12166 | 자지 | jaji | burung | 7612 |
-| 12167 | 자질 | jajil | watak | 9358 |
-| 12168 | 자책골 | jachaekgol | gol bunuh diri | 999999 |
-| 12169 | 자체 | jache | fon | 843 |
-| 12170 | 자치 | jachi | otonom | 2143 |
-| 12171 | 자치령 | jachiryeong | domini | 999999 |
-| 12172 | 자카르타 | jakareuta | jakarta | 7742 |
-| 12173 | 자카트 | jakateu | zakat | 999999 |
-| 12174 | 자칼 | jakal | jakal | 999999 |
-| 12175 | 자쿠지 | jakuji | jakuzi | 999999 |
-| 12176 | 자타카 | jataka | jataka | 999999 |
-| 12177 | 자판 | japan | papan ketik | 15653 |
-| 12178 | 자판기 | japangi | mesin jual otomatis | 12308 |
-| 12179 | 자폐증 | japyejeung | autisme | 22394 |
-| 12180 | 자형 | jahyeong | fon | 19499 |
-| 12181 | 작 | jak | kerjaan | 335 |
-| 12182 | 작가 | jakga | penulis | 666 |
-| 12183 | 작곡 | jakgok | komposisi | 4447 |
-| 12184 | 작곡가 | jakgokga | komponis | 5841 |
-| 12185 | 작다 | jakda | kecil | 488 |
-| 12186 | 작동 | jakdong | aksi | 1905 |
-| 12187 | 작동하다 | jakdonghada | pergi | 999999 |
-| 12188 | 작물 | jakmul | tembolok | 9922 |
-| 12189 | 작별 | jakbyeol | selamat tinggal | 11396 |
-| 12190 | 작업 | jageop | kerjaan | 844 |
-| 12191 | 작업대 | jageopdae | meja kerja | 999999 |
-| 12192 | 작업실 | jageopsil | bengkel | 12693 |
-| 12193 | 작업장 | jageopjang | bengkel | 16084 |
-| 12194 | 작용 | jagyong | operasi | 1707 |
-| 12195 | 작용기 | jagyonggi | gugus fungsi | 999999 |
-| 12196 | 작용제 | jagyongje | agonis | 999999 |
-| 12197 | 작용하다 | jagyonghada | lari | 999999 |
-| 12198 | 작은 | jageun | kecil | 999999 |
-| 12199 | 작은부레관해파리 | jageunburegwanhaepari | ubur-ubur api | 999999 |
-| 12200 | 작은술 | jageunsul | sendok teh | 999999 |
-| 12201 | 작은창자 | jageunchangja | usus halus | 999999 |
-| 12202 | 작일 | jagil | kemarin | 999999 |
-| 12203 | 작자 | jakja | penulis | 9923 |
-| 12204 | 작전 | jakjeon | operasi | 1448 |
-| 12205 | 작정하다 | jakjeonghada | berencana | 999999 |
-| 12206 | 작품 | jakpum | karya | 530 |
-| 12207 | 작풍 | jakpung | gaya | 999999 |
-| 12208 | 잔 | jan | gelas | 1357 |
-| 12209 | 잔광 | jangwang | layung | 999999 |
-| 12210 | 잔꾀부리다 | jankkoeburida | patah | 999999 |
-| 12211 | 잔돈 | jandon | uang receh | 999999 |
-| 12212 | 잔디깎기 | jandikkakgi | pemotong rumput | 999999 |
-| 12213 | 잔디밭 | jandibat | halaman rumput | 21225 |
-| 12214 | 잔액 | janaek | saldo | 16552 |
-| 12215 | 잔인하다 | janinhada | kejam | 999999 |
-| 12216 | 잔점박이물범 | janjeombagimulbeom | anjing laut | 999999 |
-| 12217 | 잔치 | janchi | pesta | 7613 |
-| 12218 | 잔학 | janhak | kejahatan | 999999 |
-| 12219 | 잔해 | janhae | serpihan | 11057 |
-| 12220 | 잔혹하다 | janhokhada | kejam | 999999 |
-| 12221 | 잘 | jal | sumur | 82 |
-| 12222 | 잘 가 | jal ga | selamat tinggal | 999999 |
-| 12223 | 잘 먹어 | jal meogeo | selamat makan | 999999 |
-| 12224 | 잘 부탁드립니다 | jal butakdeuripnida | senang berkenalan dengan anda | 999999 |
-| 12225 | 잘 오셨습니다 | jal osyeotseupnida | selamat datang | 999999 |
-| 12226 | 잘 있어 | jal isseo | selamat tinggal | 999999 |
-| 12227 | 잘 자 | jal ja | selamat malam | 999999 |
-| 12228 | 잘 자요 | jal jayo | selamat malam | 999999 |
-| 12229 | 잘 잤어? | jal jasseo? | selamat pagi | 999999 |
-| 12230 | 잘 지냈어요? | jal jinaesseoyo? | apa kabar | 999999 |
-| 12231 | 잘 했어요 | jal haesseoyo | kerja bagus | 999999 |
-| 12232 | 잘못 | jalmot | kesalahan | 581 |
-| 12233 | 잘생겼다 | jalsaenggyeotda | seksi | 999999 |
-| 12234 | 잘생기다 | jalsaenggida | ganteng | 999999 |
-| 12235 | 잠 | jam | tidur | 734 |
-| 12236 | 잠그다 | jamgeuda | kunci | 999999 |
-| 12237 | 잠깐 | jamkkan | sebentar | 1482 |
-| 12238 | 잠깐만 | jamkkanman | tunggu sebentar | 999999 |
-| 12239 | 잠들다 | jamdeulda | ketiduran | 999999 |
-| 12240 | 잠망경 | jammanggyeong | periskop | 999999 |
-| 12241 | 잠발라야 | jambalraya | jambalaya | 999999 |
-| 12242 | 잠비아 | jambia | zambia | 999999 |
-| 12243 | 잠수 | jamsu | menyelam | 8534 |
-| 12244 | 잠수시키다 | jamsusikida | menyelam | 999999 |
-| 12245 | 잠수하다 | jamsuhada | menyelam | 999999 |
-| 12246 | 잠수함 | jamsuham | kapal selam | 5929 |
-| 12247 | 잠시만요 | jamsimanyo | permisi | 999999 |
-| 12248 | 잠언 | jameon | amsal | 999999 |
-| 12249 | 잠열 | jamyeol | kalor laten | 999999 |
-| 12250 | 잠옷 | jamot | piyama | 10080 |
-| 12251 | 잠이 들다 | jami deulda | ketiduran | 999999 |
-| 12252 | 잠자는 숲속의 공주 | jamjaneun supsogui gongju | putri tidur | 999999 |
-| 12253 | 잠자는 숲속의 미녀 | jamjaneun supsogui minyeo | putri tidur | 999999 |
-| 12254 | 잠자다 | jamjada | tidur | 999999 |
-| 12255 | 잠자리 | jamjari | ranjang | 7877 |
-| 12256 | 잠잠우물 | jamjamumul | zamzam | 999999 |
-| 12257 | 잠재력 | jamjaeryeok | potensi | 9792 |
-| 12258 | 잠재적 | jamjaejeok | potensi | 999999 |
-| 12259 | 잠정적 | jamjeongjeok | tentatif | 999999 |
-| 12260 | 잡년 | japnyeon | cabo | 999999 |
-| 12261 | 잡다 | japda | ambil | 999999 |
-| 12262 | 잡담 | japdam | obrolan | 14291 |
-| 12263 | 잡담하다 | japdamhada | mengobrol | 999999 |
-| 12264 | 잡소리 | japsori | kebisingan | 999999 |
-| 12265 | 잡수시다 | japsusida | makan | 999999 |
-| 12266 | 잡식동물 | japsikdongmul | omnivor | 999999 |
-| 12267 | 잡신 | japsin | hantu | 999999 |
-| 12268 | 잡언 | jabeon | bahasa kasar | 999999 |
-| 12269 | 잡으려고 | jabeuryeogo | untuk menangkap | 999999 |
-| 12270 | 잡음 | jabeum | kebisingan | 9215 |
-| 12271 | 잡종 | japjong | hibrida | 20048 |
-| 12272 | 잡지 | japji | majalah | 3263 |
-| 12273 | 잡초 | japcho | rumput | 14292 |
-| 12274 | 잣까마귀 | jatkkamagwi | alat pemecah buah keras | 999999 |
-| 12275 | 장 | jang | bab | 241 |
-| 12276 | 장가가다 | janggagada | menikah | 999999 |
-| 12277 | 장갑 | janggap | sarung tangan | 4842 |
-| 12278 | 장갑렬차 | janggapryeolcha | kereta api badja | 999999 |
-| 12279 | 장갑열차 | janggabyeolcha | kereta api badja | 999999 |
-| 12280 | 장과 | janggwa | beri | 26711 |
-| 12281 | 장관 | janggwan | menteri | 1002 |
-| 12282 | 장교 | janggyo | perwira | 4926 |
-| 12283 | 장구벌레 | janggubeolre | jentik-jentik | 999999 |
-| 12284 | 장군 | janggun | jenderal | 2014 |
-| 12285 | 장기 | janggi | sogi | 1609 |
-| 12286 | 장기자랑 | janggijarang | ajang pencarian bakat | 999999 |
-| 12287 | 장난 | jangnan | kerjai | 1292 |
-| 12288 | 장난감 | jangnangam | mainan | 4028 |
-| 12289 | 장난감 가게 | jangnangam gage | toko mainan | 999999 |
-| 12290 | 장난꾸러기의 | jangnankkureogiui | nakal | 999999 |
-| 12291 | 장내독소 | jangnaedokso | enterotoksin | 999999 |
-| 12292 | 장뇌 | jangnoe | kapur barus | 999999 |
-| 12293 | 장단점 | jangdanjeom | pro dan kontra | 22716 |
-| 12294 | 장대 | jangdae | kutub | 12487 |
-| 12295 | 장독소 | jangdokso | enterotoksin | 999999 |
-| 12296 | 장래 | jangrae | masa depan | 6485 |
-| 12297 | 장력 | jangryeok | tegangan | 22086 |
-| 12298 | 장례 | jangrye | pemakaman | 6922 |
-| 12299 | 장례식 | jangryesik | pemakaman | 7162 |
-| 12300 | 장례식장 | jangryesikjang | rumah duka | 14293 |
-| 12301 | 장로 | jangro | tetua | 8016 |
-| 12302 | 장로교 | jangrogyo | presbiterianisme | 17747 |
-| 12303 | 장마 | jangma | muson | 13049 |
-| 12304 | 장면 | jangmyeon | tempat kejadian | 1198 |
-| 12305 | 장모 | jangmo | mertua perempuan | 15193 |
-| 12306 | 장미 | jangmi | bunga mawar | 3885 |
-| 12307 | 장미나무 | jangminamu | mawar | 999999 |
-| 12308 | 장미색 | jangmisaek | merah muda | 999999 |
-| 12309 | 장바구니 | jangbaguni | bakul | 21814 |
-| 12310 | 장방형 | jangbanghyeong | persegi panjang | 999999 |
-| 12311 | 장벽 | jangbyeok | palang | 4683 |
-| 12312 | 장보기 | jangbogi | belanja | 999999 |
-| 12313 | 장보다 | jangboda | toko | 999999 |
-| 12314 | 장비 | jangbi | peralatan | 1512 |
-| 12315 | 장사 | jangsa | pemakaman | 4029 |
-| 12316 | 장서 | jangseo | perpustakaan | 999999 |
-| 12317 | 장석 | jangseok | felspar | 999999 |
-| 12318 | 장소 | jangso | tempat | 880 |
-| 12319 | 장수 | jangsu | panjang umur | 4163 |
-| 12320 | 장시 | jangsi | jiangxi | 20050 |
-| 12321 | 장식용 금속 조각 | jangsigyong geumsok jogak | gaba-gaba | 999999 |
-| 12322 | 장쑤 | jangssu | jiangsu | 999999 |
-| 12323 | 장애 | jangae | rintangan | 748 |
-| 12324 | 장애물 비월 | jangaemul biwol | palang rintang | 999999 |
-| 12325 | 장어 | jangeo | belut | 13051 |
-| 12326 | 장인 | jangin | ayah mertua | 4030 |
-| 12327 | 장작 | jangjak | kayu bakar | 19225 |
-| 12328 | 장작뭇 | jangjakmut | homo | 999999 |
-| 12329 | 장작뭇단 | jangjakmutdan | homo | 999999 |
-| 12330 | 장전 | jangjeon | biaya | 9217 |
-| 12331 | 장절 | jangjeol | bab | 999999 |
-| 12332 | 장치 | jangchi | peranti | 918 |
-| 12333 | 장침 | jangchim | jarum panjang | 999999 |
-| 12334 | 장티푸스 | jangtipuseu | demam tifoid | 999999 |
-| 12335 | 장학금 | janghakgeum | beasiswa | 6923 |
-| 12336 | 장화 | janghwa | bot | 22719 |
-| 12337 | 재 | jae | abu | 347 |
-| 12338 | 재건하다 | jaegeonhada | membangun ulang | 999999 |
-| 12339 | 재고 | jaego | inventaris | 4844 |
-| 12340 | 재규어 | jaegyueo | jaguar | 14717 |
-| 12341 | 재난 | jaenan | bencana | 3152 |
-| 12342 | 재능 | jaeneung | bakat | 2688 |
-| 12343 | 재니등에 | jaenideunge | lalat lebah | 999999 |
-| 12344 | 재다 | jaeda | ukur | 999999 |
-| 12345 | 재단사 | jaedansa | penjahit | 999999 |
-| 12346 | 재떨이 | jaetteori | asbak | 999999 |
-| 12347 | 재료 | jaeryo | bahan | 2538 |
-| 12348 | 재무제표 | jaemujepyo | laporan keuangan | 999999 |
-| 12349 | 재미 | 재미 | kesenangan | 1679 |
-| 12350 | 재미있다 | jaemiitda | lucu | 999999 |
-| 12351 | 재배종 | jaebaejong | kultivar | 999999 |
-| 12352 | 재배지 | jaebaeji | perkebunan | 999999 |
-| 12353 | 재보궐선거 | jaebogwolseongeo | pemilihan sela | 999999 |
-| 12354 | 재봉틀 | jaebongteul | mesin jahit | 999999 |
-| 12355 | 재산 | jaesan | harta | 1938 |
-| 12356 | 재상 | jaesang | kanselir | 18961 |
-| 12357 | 재생 에너지 | jaesaeng eneoji | energi terbarukan | 999999 |
-| 12358 | 재소자 | jaesoja | terpidana | 25276 |
-| 12359 | 재수 | jaesu | keberuntungan | 8403 |
-| 12360 | 재스민 | jaeseumin | melati | 999999 |
-| 12361 | 재스민 쌀 | jaeseumin ssal | beras melati | 999999 |
-| 12362 | 재시동한 위하여 | jaesidonghan wihayeo | menghidupkan ulang | 999999 |
-| 12363 | 재앙 | jaeang | bencana | 6486 |
-| 12364 | 재야당 | jaeyadang | oposisi | 999999 |
-| 12365 | 재위 | jaewi | pemerintahan | 20054 |
-| 12366 | 재의 수요일 | jaeui suyoil | rabu abu | 999999 |
-| 12367 | 재임중인 | jaeimjungin | inkamben | 999999 |
-| 12368 | 재잘거리다 | jaejalgeorida | mengobrol | 999999 |
-| 12369 | 재정 | jaejeong | keuangan | 2539 |
-| 12370 | 재정적 보수주의자 | jaejeongjeok bosujuuija | konservatif | 999999 |
-| 12371 | 재즈 | jaejeu | jaz | 5845 |
-| 12372 | 재지 않는 | jaeji anneun | fana | 999999 |
-| 12373 | 재채기 | jaechaegi | bersin | 17539 |
-| 12374 | 재채기하다 | jaechaegihada | bersin | 999999 |
-| 12375 | 재칼 | jaekal | jakal | 999999 |
-| 12376 | 재킷 | jaekit | jaket | 8265 |
-| 12377 | 재택근무 | jaetaekgeunmu | kerja jarak jauh | 999999 |
-| 12378 | 재판 | jaepan | sidang | 1906 |
-| 12379 | 재판관 | jaepangwan | hakim | 7493 |
-| 12380 | 재판소 | jaepanso | pengadilan | 6694 |
-| 12381 | 재해 | jaehae | bencana | 7047 |
-| 12382 | 재활용하다 | jaehwaryonghada | daur ulang | 999999 |
-| 12383 | 잭 | jaek | dongkrak | 1764 |
-| 12384 | 잭오랜턴 | jaegoraenteon | lentera labu | 999999 |
-| 12385 | 잭프루트 | jaekpeuruteu | nangka | 999999 |
-| 12386 | 잰말놀이 | jaenmalnori | pembelit lidah | 999999 |
-| 12387 | 잼 | jaem | selai | 7048 |
-| 12388 | 잼버리 | jaembeori | jambore | 999999 |
-| 12389 | 잿빛의 | jaetbichui | abu-abu | 999999 |
-| 12390 | 쟁기 | jaenggi | bajak | 999999 |
-| 12391 | 쟁기질하다 | jaenggijilhada | bajak | 999999 |
-| 12392 | 쟁반 | jaengban | nampan | 22090 |
-| 12393 | 쟈까르따 | jyakkareutta | jakarta | 999999 |
-| 12394 | 쟤네 | jyaene | mereka | 999999 |
-| 12395 | 저 | jeo | itu | 78 |
-| 12396 | 저가락 | jeogarak | sumpit | 999999 |
-| 12397 | 저것 | jeogeot | itu | 6378 |
-| 12398 | 저격병 | jeogyeokbyeong | penembak runduk | 999999 |
-| 12399 | 저격소총 | jeogyeoksochong | senapan runduk | 999999 |
-| 12400 | 저격수 | jeogyeoksu | penembak runduk | 14074 |
-| 12401 | 저그 | jeogeu | kendi | 999999 |
-| 12402 | 저금 | jeogeum | tabungan | 999999 |
-| 12403 | 저금통 | jeogeumtong | celengan | 999999 |
-| 12404 | 저기 | jeogi | di sana, di situ | 1645 |
-| 12405 | 저기압 | jeogiap | siklon | 999999 |
-| 12406 | 저기요 | jeogiyo | permisi | 999999 |
-| 12407 | 저널 | jeoneol | jurnal | 6924 |
-| 12408 | 저널리스트 | jeoneolriseuteu | wartawan | 15865 |
-| 12409 | 저널리즘 | jeoneolrijeum | jurnalisme | 14718 |
-| 12410 | 저녁 | jeonyeok | makan malam | 735 |
-| 12411 | 저녁 식사 | jeonyeok siksa | makan malam | 999999 |
-| 12412 | 저녁놀 | jeonyeoknol | senja | 999999 |
-| 12413 | 저녁밥 | jeonyeokbap | makan malam | 999999 |
-| 12414 | 저는 | jeoneun | saya | 26932 |
-| 12415 | 저는 …… 살이에요 | jeoneun ...... sarieyo | saya berumur ... tahun | 999999 |
-| 12416 | 저는 …… 세예요 | jeoneun ...... seyeyo | saya berumur ... tahun | 999999 |
-| 12417 | 저는 ...이라고 합니다 | jeoneun ...irago hapnida | nama saya | 999999 |
-| 12418 | 저는 ...입니다 | jeoneun ...ipnida | nama saya | 999999 |
-| 12419 | 저는 결혼했습니다 | jeoneun gyeolhonhaetseupnida | saya sudah menikah | 999999 |
-| 12420 | 저는 독서를 좋아합니다 | jeoneun dokseoreul joahapnida | saya suka membaca | 999999 |
-| 12421 | 저는 독서를 좋아해요 | jeoneun dokseoreul joahaeyo | saya suka membaca | 999999 |
-| 12422 | 저는 돈이 없습니다 | jeoneun doni eopseupnida | saya tidak punya uang | 999999 |
-| 12423 | 저는 돈이 없어요 | jeoneun doni eopseoyo | saya tidak punya uang | 999999 |
-| 12424 | 저는 미혼이에요 | jeoneun mihonieyo | saya belum menikah | 999999 |
-| 12425 | 저는 수영을 못합니다 | jeoneun suyeongeul mothapnida | saya tidak bisa berenang | 999999 |
-| 12426 | 저는 수영을 할 수 없습니다 | jeoneun suyeongeul hal su eopseupnida | saya tidak bisa berenang | 999999 |
-| 12427 | 저는 스무 살이에요 | jeoneun seumu sarieyo | saya berumur dua puluh tahun | 999999 |
-| 12428 | 저는 스무 살입니다 | jeoneun seumu saripnida | saya berumur dua puluh tahun | 999999 |
-| 12429 | 저는 양성애자예요 | jeoneun yangseongaejayeyo | aku biseksuil | 999999 |
-| 12430 | 저는 양성애자입니다 | jeoneun yangseongaejaipnida | aku biseksuil | 999999 |
-| 12431 | 저는 이슬람 교도예요 | jeoneun iseulram gyodoyeyo | saya seorang muslim | 999999 |
-| 12432 | 저는 이슬람 교도입니다 | jeoneun iseulram gyodoipnida | saya seorang muslim | 999999 |
-| 12433 | 저는 이십 세예요 | jeoneun isip seyeyo | saya berumur dua puluh tahun | 999999 |
-| 12434 | 저는 일자리를 찾고 있습니다 | jeoneun iljarireul chatgo itseupnida | aku cari kerja | 999999 |
-| 12435 | 저는 통역사가 필요합니다 | jeoneun tongyeoksaga piryohapnida | saya membutuhkan penerjemah | 999999 |
-| 12436 | 저당 | jeodang | hipotek | 22721 |
-| 12437 | 저당권 | jeodanggwon | hipotek | 999999 |
-| 12438 | 저도 | jeodo | saya juga | 999999 |
-| 12439 | 저랑 결혼해 주세요 | jeorang gyeolhonhae juseyo | maukah kau menikah denganku? | 999999 |
-| 12440 | 저마늄 | jeomanyum | germanium | 999999 |
-| 12441 | 저서생물 | jeoseosaengmul | bentos | 999999 |
-| 12442 | 저수지 | jeosuji | penampungan | 9925 |
-| 12443 | 저승 | jeoseung | akhirat | 7381 |
-| 12444 | 저승사자 | jeoseungsaja | malaikat maut | 999999 |
-| 12445 | 저울 | jeoul | timbangan | 21537 |
-| 12446 | 저의 | jeoui | saya | 999999 |
-| 12447 | 저의 것 | jeoui geot | tambang | 999999 |
-| 12448 | 저이 | jeoi | dia | 999999 |
-| 12449 | 저자 | jeoja | penulis | 3645 |
-| 12450 | 저작 | jeojak | karya | 2984 |
-| 12451 | 저작권 | jeojakgwon | hak cipta | 999999 |
-| 12452 | 저작권 사용료 | jeojakgwon sayongryo | royalti | 999999 |
-| 12453 | 저작권 침해 | jeojakgwon chimhae | pelanggaran hak cipta | 999999 |
-| 12454 | 저장 | jeojang | zhejiang | 1542 |
-| 12455 | 저주 | jeoju | kata makian | 4220 |
-| 12456 | 저주하다 | jeojuhada | berengsek | 999999 |
-| 12457 | 저지 | jeoji | dataran rendah | 5008 |
-| 12458 | 저쪽 | jeojjok | sana | 7049 |
-| 12459 | 저쪽으로 | jeojjogeuro | ke situ | 999999 |
-| 12460 | 저체온증 | jeocheonjeung | hipotermia | 999999 |
-| 12461 | 저축 | jeochuk | tabungan | 8539 |
-| 12462 | 저크 | jeokeu | bajingan | 999999 |
-| 12463 | 저택 | jeotaek | wastu | 7382 |
-| 12464 | 저품질의 | jeopumjirui | berkualitas rendah | 999999 |
-| 12465 | 저항 | jeohang | penentangan | 2649 |
-| 12466 | 저항기 | jeohanggi | resistor | 999999 |
-| 12467 | 저항력 | jeohangryeok | berlawanan arus | 999999 |
-| 12468 | 저혈당증 | jeohyeoldangjeung | hipoglikemia | 999999 |
-| 12469 | 저희 | jeohui | kami ( exclusive ), kita ( inclusive ) | 640 |
-| 12470 | 적 | jeok | hasil kali | 36 |
-| 12471 | 적국 | jeokguk | musuh | 25651 |
-| 12472 | 적그리스도 | jeokgeuriseudo | anti-kristus | 999999 |
-| 12473 | 적금 | jeokgeum | tembaga | 18729 |
-| 12474 | 적기 | jeokgi | penulisan | 22092 |
-| 12475 | 적다 | jeokda | sedikit | 999999 |
-| 12476 | 적당하다 | jeokdanghada | sesuai | 999999 |
-| 12477 | 적도 | jeokdo | khatulistiwa | 19228 |
-| 12478 | 적도 기니 | jeokdo gini | guinea khatulistiwa | 999999 |
-| 12479 | 적면 | jeokmyeon | tersipu | 999999 |
-| 12480 | 적멸 | jeokmyeol | nirwana | 999999 |
-| 12481 | 적목 | jeokmok | sepang | 999999 |
-| 12482 | 적분 | jeokbun | perpaduan | 25278 |
-| 12483 | 적색 | jeoksaek | merah | 7879 |
-| 12484 | 적색육 | jeoksaegyuk | daging merah | 999999 |
-| 12485 | 적시다 | jeoksida | basah | 999999 |
-| 12486 | 적신월기 | jeoksinwolgi | bulan sabit merah | 999999 |
-| 12487 | 적십자 | jeoksipja | palang merah | 20055 |
-| 12488 | 적십자사 | jeoksipjasa | palang merah | 17542 |
-| 12489 | 적십자회 | jeoksipjahoe | palang merah | 999999 |
-| 12490 | 적어도 | jeogeodo | minimal | 2442 |
-| 12491 | 적외선 | jeogoeseon | inframerah | 11562 |
-| 12492 | 적용 | jeogyong | permintaan | 1257 |
-| 12493 | 적용물 | jeogyongmul | permintaan | 999999 |
-| 12494 | 적용할 수 있는 | jeogyonghal su itneun | berlaku | 999999 |
-| 12495 | 적용형 | jeogyonghyeong | aplikatif | 999999 |
-| 12496 | 적은 | jeogeun | sedikit | 999999 |
-| 12497 | 적응 | jeogeung | adaptasi | 3264 |
-| 12498 | 적자 | jeokja | defisit | 5931 |
-| 12499 | 적절하다 | jeokjeolhada | sesuai | 999999 |
-| 12500 | 적집합 | jeokjiphap | persimpangan | 999999 |
-| 12501 | 적포도주 | jeokpodoju | anggur merah | 999999 |
-| 12502 | 적혈구 | jeokhyeolgu | sel darah merah | 18962 |
-| 12503 | 전 | jeon | semua | 74 |
-| 12504 | 전 당신을 싫어합니다 | jeon dangsineul sireohapnida | aku membencimu | 999999 |
-| 12505 | 전 아파요 | jeon apayo | aku sakit | 999999 |
-| 12506 | 전 양성애자입니다 | jeon yangseongaejaipnida | aku biseksuil | 999999 |
-| 12507 | 전갈 | jeongal | kalajengking | 14298 |
-| 12508 | 전개도 | jeongaedo | jaring | 999999 |
-| 12509 | 전공 | jeongong | jurusan | 1939 |
-| 12510 | 전공하다 | jeongonghada | mayor | 999999 |
-| 12511 | 전과 | jeongwa | catatan kepolisian | 8802 |
-| 12512 | 전구 | jeongu | palagan | 9637 |
-| 12513 | 전구동물 | jeongudongmul | protostomia | 999999 |
-| 12514 | 전구지 | jeonguji | kucai | 999999 |
-| 12515 | 전구체 | jeonguche | prekursor | 999999 |
-| 12516 | 전기 | jeongi | listrik | 956 |
-| 12517 | 전기 기사 | jeongi gisa | tukang listrik | 999999 |
-| 12518 | 전기 동력분산식 열차 | jeongi dongryeokbunsansik yeolcha | kereta rel listrik | 999999 |
-| 12519 | 전기 바이올린 | jeongi baiolrin | biola listrik | 999999 |
-| 12520 | 전기 음성도 | jeongi eumseongdo | elektronegativitas | 999999 |
-| 12521 | 전기공학 | jeongigonghak | teknik elektro | 999999 |
-| 12522 | 전기면도기 | jeongimyeondogi | alat cukur | 999999 |
-| 12523 | 전기뱀장어 | jeongibaemjangeo | belut listrik | 999999 |
-| 12524 | 전기영동 | jeongiyeongdong | elektroforesis | 999999 |
-| 12525 | 전기용량 | jeongiyongryang | kapasitans | 999999 |
-| 12526 | 전기자동차 | jeongijadongcha | mobil listrik | 999999 |
-| 12527 | 전기장 | jeongijang | medan listrik | 999999 |
-| 12528 | 전기차 | jeongicha | mobil listrik | 999999 |
-| 12529 | 전기톱 | jeongitop | gergaji rantai | 999999 |
-| 12530 | 전념 | jeonnyeom | permintaan | 9062 |
-| 12531 | 전달 | jeondal | penerjemahan | 1646 |
-| 12532 | 전달하다 | jeondalhada | menasihati | 999999 |
-| 12533 | 전당포 | jeondangpo | pegadaian | 26717 |
-| 12534 | 전대 | jeondae | skuat | 13667 |
-| 12535 | 전도 | jeondo | tugas | 7264 |
-| 12536 | 전도구 | jeondogu | paroki | 999999 |
-| 12537 | 전도서 | jeondoseo | kitab pengkhotbah | 999999 |
-| 12538 | 전도성 | jeondoseong | daya hantar | 999999 |
-| 12539 | 전동 | jeondong | tarkas | 12861 |
-| 12540 | 전동 어시스트 자전거 | jeondong eosiseuteu jajeongeo | sepeda listrik | 999999 |
-| 12541 | 전등 | jeondeung | lampu | 16304 |
-| 12542 | 전람 | jeonram | kabel | 999999 |
-| 12543 | 전람회 | jeonramhoe | pameran | 999999 |
-| 12544 | 전략 | jeonryak | strategi | 1708 |
-| 12545 | 전략가 | jeonryakga | ahli strategi | 999999 |
-| 12546 | 전력 | jeonryeok | daya | 1543 |
-| 12547 | 전령 | jeonryeong | bel pintu | 17749 |
-| 12548 | 전례 | jeonrye | preseden | 8805 |
-| 12549 | 전류 | jeonryu | arus | 6188 |
-| 12550 | 전류계 | jeonryugye | amperemeter | 999999 |
-| 12551 | 전리층 | jeonricheung | ionosfer | 999999 |
-| 12552 | 전리품 | jeonripum | menjarah | 18730 |
-| 12553 | 전립선 | jeonripseon | prostat | 13668 |
-| 12554 | 전망 | jeonmang | visi | 5443 |
-| 12555 | 전망하다 | jeonmanghada | survei | 999999 |
-| 12556 | 전매 | jeonmae | monopoli | 26358 |
-| 12557 | 전문 용어 | jeonmun yongeo | jargon | 999999 |
-| 12558 | 전문가 | jeonmunga | ahli | 2181 |
-| 12559 | 전문어 | jeonmuneo | jargon | 999999 |
-| 12560 | 전문적 | jeonmunjeok | ahli | 999999 |
-| 12561 | 전문직 종사자 | jeonmunjik jongsaja | praktisi | 999999 |
-| 12562 | 전범 | jeonbeom | penjahat perang | 14301 |
-| 12563 | 전보 | jeonbo | penyurat kawat | 9063 |
-| 12564 | 전복 | jeonbok | mata tujuh | 8541 |
-| 12565 | 전부 | jeonbu | segala sesuatu | 957 |
-| 12566 | 전분 | jeonbun | amilum | 25280 |
-| 12567 | 전사 | jeonsa | pendekar | 2650 |
-| 12568 | 전산학 | jeonsanhak | ilmu komputer | 999999 |
-| 12569 | 전선 | jeonseon | kabel | 3887 |
-| 12570 | 전선군 | jeonseongun | hadapan | 999999 |
-| 12571 | 전선주 | jeonseonju | tiang utilitas | 999999 |
-| 12572 | 전설 | jeonseol | legenda | 2384 |
-| 12573 | 전세계적 | jeonsegyejeok | universal | 999999 |
-| 12574 | 전술 | jeonsul | taktik | 4606 |
-| 12575 | 전시 | jeonsi | televisi | 2015 |
-| 12576 | 전시공산주의 | jeonsigongsanjuui | komunisme perang | 999999 |
-| 12577 | 전시품 | jeonsipum | pameran | 999999 |
-| 12578 | 전시하다 | jeonsihada | tunjuk | 999999 |
-| 12579 | 전시회 | jeonsihoe | pameran | 4031 |
-| 12580 | 전신 | jeonsin | penyurat kawat | 3109 |
-| 12581 | 전신타자기 | jeonsintajagi | teleprinter | 999999 |
-| 12582 | 전압 | jeonap | tegangan | 6797 |
-| 12583 | 전압계 | jeonapgye | voltmeter | 999999 |
-| 12584 | 전언 | jeoneon | pesan | 23024 |
-| 12585 | 전에 | jeone | sebelum | 26934 |
-| 12586 | 전역 | jeonyeok | kampanye | 3948 |
-| 12587 | 전염 | jeonyeom | infeksi | 9222 |
-| 12588 | 전염병 | jeonyeombyeong | wabah | 7050 |
-| 12589 | 전우 | jeonu | kamerad | 14303 |
-| 12590 | 전원 공급 장치 | jeonwon gonggeup jangchi | pencatu daya | 999999 |
-| 12591 | 전위 | jeonwi | kaum perintis | 16797 |
-| 12592 | 전음기 | jeoneumgi | megafon | 999999 |
-| 12593 | 전의 | jeonui | mantan | 25281 |
-| 12594 | 전임자 | jeonimja | pendahulu | 19504 |
-| 12595 | 전자 | jeonja | terdahulu | 1079 |
-| 12596 | 전자 상업 | jeonja sangeop | perdagangan elektronik | 999999 |
-| 12597 | 전자 우편 주소 | jeonja upyeon juso | alamat email | 999999 |
-| 12598 | 전자계산기 | jeonjagyesangi | komputer | 999999 |
-| 12599 | 전자공학 | jeonjagonghak | elektronika | 999999 |
-| 12600 | 전자기 | jeonjagi | elektromagnetisme | 20636 |
-| 12601 | 전자기 스펙트럼 | jeonjagi seupekteureom | spektrum elektromagnetik | 999999 |
-| 12602 | 전자기기 | jeonjagigi | elektronik | 999999 |
-| 12603 | 전자기복사 | jeonjagiboksa | radiasi elektromagnetik | 999999 |
-| 12604 | 전자기파 | jeonjagipa | gelombang elektromagnetik | 999999 |
-| 12605 | 전자기학 | jeonjagihak | elektromagnetisme | 999999 |
-| 12606 | 전자담배 | jeonjadambae | rokok elektronik | 999999 |
-| 12607 | 전자레인지 | jeonjareinji | oven gelombang mikro | 23025 |
-| 12608 | 전자메일 | jeonjameil | surel | 999999 |
-| 12609 | 전자볼트 | jeonjabolteu | elektronvolt | 999999 |
-| 12610 | 전자서적 | jeonjaseojeok | buku elektronik | 999999 |
-| 12611 | 전자우편 | jeonjaupyeon | surel | 999999 |
-| 12612 | 전자장치 | jeonjajangchi | elektronik | 999999 |
-| 12613 | 전자제품 | jeonjajepum | elektronik | 999999 |
-| 12614 | 전자책 | jeonjachaek | buku elektronik | 19229 |
-| 12615 | 전장 | jeonjang | medan tempur | 5444 |
-| 12616 | 전장터 | jeonjangteo | medan tempur | 999999 |
-| 12617 | 전쟁 | jeonjaeng | perang | 582 |
-| 12618 | 전쟁 명분 | jeonjaeng myeongbun | casus belli | 999999 |
-| 12619 | 전쟁 범죄 | jeonjaeng beomjoe | kejahatan perang | 999999 |
-| 12620 | 전쟁 포로 | jeonjaeng poro | tahanan perang | 999999 |
-| 12621 | 전쟁범죄인 | jeonjaengbeomjoein | penjahat perang | 999999 |
-| 12622 | 전쟁을 수행하다 | jeonjaengeul suhaenghada | perang | 999999 |
-| 12623 | 전쟁하다 | jeonjaenghada | perang | 999999 |
-| 12624 | 전적 부패 | jeonjeok bupae | kerusakan total | 999999 |
-| 12625 | 전제 | jeonje | despotisme | 4607 |
-| 12626 | 전제 정치 | jeonje jeongchi | autokrasi | 999999 |
-| 12627 | 전제군주제 | jeonjegunjuje | kerajaan absolut | 999999 |
-| 12628 | 전지 | jeonji | sel | 6487 |
-| 12629 | 전지구적 | jeonjigujeok | universal | 999999 |
-| 12630 | 전차 | jeoncha | mobil baja | 3577 |
-| 12631 | 전철 | jeoncheol | kereta api bawah tanah | 6926 |
-| 12632 | 전체 | jeonche | seluruh | 641 |
-| 12633 | 전체주의 | jeonchejuui | totaliterisme | 22726 |
-| 12634 | 전체주의적 | jeonchejuuijeok | totaliter | 999999 |
-| 12635 | 전치사 | jeonchisa | kata depan | 999999 |
-| 12636 | 전통 | jeontong | tradisional | 1138 |
-| 12637 | 전통의학 | jeontonguihak | obat tradisional | 999999 |
-| 12638 | 전통적 | jeontongjeok | tradisional | 999999 |
-| 12639 | 전통적인 | jeontongjeogin | akademik | 999999 |
-| 12640 | 전투 | jeontu | pertempuran | 1681 |
-| 12641 | 전투기 | jeontugi | pesawat tempur | 6696 |
-| 12642 | 전투식량 | jeontusikryang | ransum tentara | 999999 |
-| 12643 | 전투원 | jeontuwon | kombatan | 999999 |
-| 12644 | 전파 | jeonpa | sinyal | 3375 |
-| 12645 | 전파 망원경 | jeonpa mangwongyeong | teleskop radio | 999999 |
-| 12646 | 전하 | jeonha | biaya | 1647 |
-| 12647 | 전함 | jeonham | kapal perang | 15407 |
-| 12648 | 전형적 | jeonhyeongjeok | wakil | 999999 |
-| 12649 | 전화 | jeonhwa | dering | 425 |
-| 12650 | 전화를 걸다 | jeonhwareul geolda | telepon | 999999 |
-| 12651 | 전화번호 | jeonhwabeonho | nomor telepon | 999999 |
-| 12652 | 전화번호가 몇 번이에요? | jeonhwabeonhoga myeot beonieyo? | apa nomor teleponmu? | 999999 |
-| 12653 | 전화번호가 무엇입니까? | jeonhwabeonhoga mueosipnikka? | apa nomor teleponmu? | 999999 |
-| 12654 | 전화번호가 어떻게 되십니까? | jeonhwabeonhoga eotteoke doesipnikka? | apa nomor teleponmu? | 999999 |
-| 12655 | 전화번호부 | jeonhwabeonhobu | buku telepon | 999999 |
-| 12656 | 전화하다 | jeonhwahada | menelepon | 999999 |
-| 12657 | 절 | jeol | kuil | 919 |
-| 12658 | 절강 | jeolgang | zhejiang | 999999 |
-| 12659 | 절구 | jeolgu | mortar | 999999 |
-| 12660 | 절굿공이 | jeolgutgongi | alu | 999999 |
-| 12661 | 절단 | jeoldan | amputasi | 6283 |
-| 12662 | 절대 | jeoldae | tidak pernah | 881 |
-| 12663 | 절대 영도 | jeoldae yeongdo | nol mutlak | 999999 |
-| 12664 | 절대격 | jeoldaegyeok | absolutivus | 999999 |
-| 12665 | 절대다수 | jeoldaedasu | mayoritas mutlak | 999999 |
-| 12666 | 절대로 | jeoldaero | tidak pernah | 3949 |
-| 12667 | 절도 | jeoldo | pencurian | 9794 |
-| 12668 | 절뚝거리며 | jeolttukgeorimyeo | sambil pincang | 999999 |
-| 12669 | 절망 | jeolmang | putus asa | 4685 |
-| 12670 | 절망적인 | jeolmangjeogin | kebelet | 999999 |
-| 12671 | 절벽 | jeolbyeok | tebing | 7265 |
-| 12672 | 절약 | jeoryak | tabungan | 8542 |
-| 12673 | 절약하다 | jeoryakhada | selamatkan | 999999 |
-| 12674 | 절을 하다 | jeoreul hada | busur | 999999 |
-| 12675 | 절점 | jeoljeom | nodus | 999999 |
-| 12676 | 절제 | jeolje | kelunakan | 7051 |
-| 12677 | 절지동물 | jeoljidongmul | hewan berbuku-buku | 999999 |
-| 12678 | 절차법 | jeolchabeop | hukum acara | 999999 |
-| 12679 | 절친 | jeolchin | sahabat | 6107 |
-| 12680 | 절하다 | jeolhada | busur | 999999 |
-| 12681 | 젊다 | jeomda | muda | 999999 |
-| 12682 | 젊은 사람 | jeolmeun saram | pemuda | 999999 |
-| 12683 | 젊은이 | jeolmeuni | pemuda | 4523 |
-| 12684 | 젊음 | jeolmeum | pemuda | 12313 |
-| 12685 | 점 | jeom | titik | 305 |
-| 12686 | 점검 | jeomgeom | pemeriksaan | 5445 |
-| 12687 | 점령 | jeomryeong | pendudukan | 5178 |
-| 12688 | 점령하다 | jeomryeonghada | ambil | 999999 |
-| 12689 | 점막 분비물 | jeommak bunbimul | selesma | 999999 |
-| 12690 | 점박이물범 | jeombagimulbeom | anjing laut | 999999 |
-| 12691 | 점성 | jeomseong | horoskop | 17043 |
-| 12692 | 점수 | jeomsu | markus | 2491 |
-| 12693 | 점심 | jeomsim | makan siang | 1682 |
-| 12694 | 점심 식사를 하다 | jeomsim siksareul hada | makan siang | 999999 |
-| 12695 | 점심밥을 먹다 | jeomsimbabeul meokda | makan siang | 999999 |
-| 12696 | 점심을 드시다 | jeomsimeul deusida | makan siang | 999999 |
-| 12697 | 점심을 먹다 | jeomsimeul meokda | makan siang | 999999 |
-| 12698 | 점심을 잡수시다 | jeomsimeul japsusida | makan siang | 999999 |
-| 12699 | 점원 | jeomwon | kerani | 12137 |
-| 12700 | 점유자 | jeomyuja | pemilik | 999999 |
-| 12701 | 점점점 | jeomjeomjeom | tanda elipsis | 999999 |
-| 12702 | 점토 | jeomto | tanah liat | 19505 |
-| 12703 | 점포 | jeompo | toko | 8809 |
-| 12704 | 점프 | jeompeu | melompat | 4686 |
-| 12705 | 점프 스케어 | jeompeu seukeeo | lonjak takut | 999999 |
-| 12706 | 점프하다 | jeompeuhada | melompat | 999999 |
-| 12707 | 점화 | jeomhwa | peradangan | 16086 |
-| 12708 | 접근 | jeopgeun | akses | 1104 |
-| 12709 | 접다 | jeopda | lipat | 999999 |
-| 12710 | 접두사 | jeopdusa | awalan | 999999 |
-| 12711 | 접두어 | jeopdueo | awalan | 999999 |
-| 12712 | 접미사 | jeopmisa | akhiran | 999999 |
-| 12713 | 접미어 | jeopmieo | akhiran | 999999 |
-| 12714 | 접사 | jeopsa | imbuhan | 999999 |
-| 12715 | 접속 | jeopsok | sambung | 1798 |
-| 12716 | 접속사 | jeopsoksa | kata penghubung | 999999 |
-| 12717 | 접속어 | jeopsogeo | kata penghubung | 999999 |
-| 12718 | 접수인 | jeopsuin | penerima tamu | 999999 |
-| 12719 | 접수하다 | jeopsuhada | ambil | 999999 |
-| 12720 | 접시 | jeopsi | piring | 6587 |
-| 12721 | 접어 | jeobeo | klitik | 999999 |
-| 12722 | 접종 | jeopjong | inokulasi | 8543 |
-| 12723 | 접지 | jeopji | tanah | 23344 |
-| 12724 | 접지선 | jeopjiseon | tanah | 999999 |
-| 12725 | 접착 테이프 | jeopchak teipeu | selotip | 999999 |
-| 12726 | 접착제 | jeopchakje | lem | 15867 |
-| 12727 | 접촉 | jeopchok | penyentuhan | 2689 |
-| 12728 | 접촉하다 | jeopchokhada | menyentuh | 999999 |
-| 12729 | 접합자 | jeophapja | zigot | 999999 |
-| 12730 | 젓가락 | jeotgarak | sumpit | 15868 |
-| 12731 | 젓다 | jeotda | kayuh | 999999 |
-| 12732 | 정 | jeong | jangkar | 764 |
-| 12733 | 정강이 | jeonggangi | betis depan | 999999 |
-| 12734 | 정강이뼈 | jeonggangippyeo | tulang kering | 999999 |
-| 12735 | 정거장 | jeonggeojang | stasiun | 11567 |
-| 12736 | 정결 | jeonggyeol | kesucian | 23027 |
-| 12737 | 정교 | jeonggyo | ortodoks | 5746 |
-| 12738 | 정교회 | jeonggyohoe | ortodoksi | 26002 |
-| 12739 | 정구 | jeonggu | tenis | 13452 |
-| 12740 | 정권 | jeonggwon | rezim | 1484 |
-| 12741 | 정답 | jeongdap | solusi | 5087 |
-| 12742 | 정당 | jeongdang | partai | 1572 |
-| 12743 | 정당방위 | jeongdangbangwi | pembelaan darurat | 999999 |
-| 12744 | 정도 | jeongdo | sarjana | 237 |
-| 12745 | 정령 | jeongryeong | ruh | 7052 |
-| 12746 | 정령숭배 | jeongryeongsungbae | animisme | 999999 |
-| 12747 | 정령신앙 | jeongryeongsinang | animisme | 999999 |
-| 12748 | 정류소 | jeongryuso | halte bus | 999999 |
-| 12749 | 정류장 | jeongryujang | stasiun | 6489 |
-| 12750 | 정리 | jeongri | teori | 825 |
-| 12751 | 정리하다 | jeongrihada | mengatur | 999999 |
-| 12752 | 정말 | jeongmal | benar-benar | 178 |
-| 12753 | 정맥 | jeongmaek | pembuluh darah | 11059 |
-| 12754 | 정면 | jeongmyeon | fasad | 4927 |
-| 12755 | 정문 | jeongmun | portal | 7164 |
-| 12756 | 정변 | jeongbyeon | kudeta | 999999 |
-| 12757 | 정보 | jeongbo | informasi | 322 |
-| 12758 | 정보 기관 | jeongbo gigwan | badan intelijen | 999999 |
-| 12759 | 정보 보안 | jeongbo boan | keamanan informasi | 999999 |
-| 12760 | 정보 시스템 | jeongbo siseutem | sistem informasi | 999999 |
-| 12761 | 정보기관 | jeongbogigwan | intelijen | 999999 |
-| 12762 | 정보기술 | jeongbogisul | teknologi informasi | 999999 |
-| 12763 | 정보학 | jeongbohak | informatika | 999999 |
-| 12764 | 정복자 | jeongbokja | pemenang | 19231 |
-| 12765 | 정부 | jeongbu | pemerintah | 328 |
-| 12766 | 정비공 | jeongbigong | montir | 999999 |
-| 12767 | 정비소 | jeongbiso | bengkel | 999999 |
-| 12768 | 정사각형 | jeongsagakhyeong | persegi | 23951 |
-| 12769 | 정사면체 | jeongsamyeonche | tetrahedron | 999999 |
-| 12770 | 정상 | jeongsang | konferensi tingkat tinggi | 1046 |
-| 12771 | 정상의 | jeongsangui | normal | 999999 |
-| 12772 | 정상회담 | jeongsanghoedam | konferensi tingkat tinggi | 999999 |
-| 12773 | 정설 | jeongseol | ortodoksi | 20328 |
-| 12774 | 정수 | jeongsu | bilangan bulat | 7165 |
-| 12775 | 정수리 | jeongsuri | mahkota | 23347 |
-| 12776 | 정식의 | jeongsigui | beraturan | 999999 |
-| 12777 | 정신 | jeongsin | jiwa | 566 |
-| 12778 | 정신 질환 | jeongsin jilhwan | gangguan mental | 999999 |
-| 12779 | 정신감응 | jeongsingameung | telepati | 999999 |
-| 12780 | 정신과의 | jeongsingwaui | psikiater | 999999 |
-| 12781 | 정신병 | jeongsinbyeong | psikopati | 11398 |
-| 12782 | 정신병원 | jeongsinbyeongwon | rumah sakit jiwa | 999999 |
-| 12783 | 정신병질자 | jeongsinbyeongjilja | psikopat | 999999 |
-| 12784 | 정신분열증 | jeongsinbunyeoljeung | skizofrenia | 999999 |
-| 12785 | 정신의 | jeongsinui | mental | 999999 |
-| 12786 | 정신적 외상 | jeongsinjeok oesang | trauma | 999999 |
-| 12787 | 정신증 | jeongsinjeung | psikosis | 999999 |
-| 12788 | 정실주의 | jeongsiljuui | kronisme | 999999 |
-| 12789 | 정십이면체 | jeongsibimyeonche | dodekahedron | 999999 |
-| 12790 | 정액 | jeongaek | peju | 9066 |
-| 12791 | 정어리 | jeongeori | sarden | 999999 |
-| 12792 | 정역학 | jeongyeokhak | statika | 999999 |
-| 12793 | 정오 | jeongo | siang | 6798 |
-| 12794 | 정욕 | jeongyok | syahwat | 999999 |
-| 12795 | 정원 | jeongwon | taman | 2301 |
-| 12796 | 정원사 | jeongwonsa | tukang kebun | 24270 |
-| 12797 | 정월 | jeongwol | januari | 19506 |
-| 12798 | 정유 공장 | jeongyu gongjang | kilang minyak | 999999 |
-| 12799 | 정육면체 | jeongyukmyeonche | kubus | 999999 |
-| 12800 | 정의 | jeongui | definisi | 1199 |
-| 12801 | 정의역 | jeonguiyeok | ranah | 999999 |
-| 12802 | 정자 | jeongja | saung | 5848 |
-| 12803 | 정장 | jeongjang | setelan | 6490 |
-| 12804 | 정전 | jeongjeon | peletakan senjata | 5447 |
-| 12805 | 정전용량 | jeongjeonyongryang | kapasitans | 999999 |
-| 12806 | 정정 | jeongjeong | koreksi | 5748 |
-| 12807 | 정정당당한 태도 | jeongjeongdangdanghan taedo | sportivitas | 999999 |
-| 12808 | 정제 | jeongje | pil | 9223 |
-| 12809 | 정조 | jeongjo | kesucian | 11748 |
-| 12810 | 정지하다 | jeongjihada | berhenti | 999999 |
-| 12811 | 정직하다 | jeongjikhada | jujur | 999999 |
-| 12812 | 정착성 | jeongchakseong | sambil duduk | 999999 |
-| 12813 | 정찰 | jeongchal | pengintaian | 8674 |
-| 12814 | 정찰병 | jeongchalbyeong | pramuka | 999999 |
-| 12815 | 정책 | jeongchaek | kebijakan | 696 |
-| 12816 | 정체 | jeongche | stagnasi | 2053 |
-| 12817 | 정치 | jeongchi | politik | 531 |
-| 12818 | 정치가 | jeongchiga | politikus | 14952 |
-| 12819 | 정치국 | jeongchiguk | politbiro | 999999 |
-| 12820 | 정치범 | jeongchibeom | tahanan politik | 25288 |
-| 12821 | 정치범 수용소 | jeongchibeom suyongso | kamp konsentrasi | 999999 |
-| 12822 | 정치인 | jeongchiin | politikus | 3216 |
-| 12823 | 정치적 인터내셔널 | jeongchijeok inteonaesyeoneol | mancanegara | 999999 |
-| 12824 | 정치학 | jeongchihak | ilmu politik | 15410 |
-| 12825 | 정치화 | jeongchihwa | politisasi | 999999 |
-| 12826 | 정크푸드 | jeongkeupudeu | hanya makanan kecil | 999999 |
-| 12827 | 정판 | jeongpan | abakus | 16800 |
-| 12828 | 정하다 | jeonghada | petik | 999999 |
-| 12829 | 정향나무 | jeonghyangnamu | cengkih | 999999 |
-| 12830 | 정현 | jeonghyeon | sinus | 19508 |
-| 12831 | 정화 | jeonghwa | pemurnian | 5088 |
-| 12832 | 정확하게 | jeonghwakhage | tepat | 999999 |
-| 12833 | 정확하다 | jeonghwakhada | tepat | 999999 |
-| 12834 | 정확한 | jeonghwakhan | akurat | 999999 |
-| 12835 | 젖 | jeot | toket | 2541 |
-| 12836 | 젖가루 | jeotgaru | susu bubuk | 999999 |
-| 12837 | 젖꼭지 | jeotkkokji | toket | 14307 |
-| 12838 | 젖다 | jeotda | basah | 999999 |
-| 12839 | 젖당 | jeotdang | laktosa | 999999 |
-| 12840 | 젖먹이 | jeotmeogi | bayi | 999999 |
-| 12841 | 젖샘 | jeotsaem | kelenjar susu | 999999 |
-| 12842 | 젖은 | jeojeun | basah | 999999 |
-| 12843 | 젖을 짜다 | jeojeul jjada | susu | 999999 |
-| 12844 | 젖짜는 여자 | jeotjjaneun yeoja | pemerah susu | 999999 |
-| 12845 | 젖통 | jeottong | toket | 999999 |
-| 12846 | 제 | je | saya | 56 |
-| 12847 | 제 구십 | je gusip | kesembilanpuluh | 999999 |
-| 12848 | 제 버릇 개 못 준다 | je beoreut gae mot junda | rupa boleh berubah, tabiat dibawa mati | 999999 |
-| 12849 | 제 버릇 개 줄까 | je beoreut gae julkka | rupa boleh berubah, tabiat dibawa mati | 999999 |
-| 12850 | 제 이름은 ...예요 | je ireumeun ...yeyo | nama saya | 999999 |
-| 12851 | 제 이름은 ...이에요 | je ireumeun ...ieyo | nama saya | 999999 |
-| 12852 | 제 이름은 ...입니다 | je ireumeun ...ipnida | nama saya | 999999 |
-| 12853 | 제- | je- | ke- | 999999 |
-| 12854 | 제1목뼈 | je1mokppyeo | atlas | 999999 |
-| 12855 | 제1차 세계 대전 | je1cha segye daejeon | perang dunia pertama | 999999 |
-| 12856 | 제2차 세계 대전 | je2cha segye daejeon | perang dunia kedua | 999999 |
-| 12857 | 제가 | jega | saya | 999999 |
-| 12858 | 제고 | jego | relief | 12317 |
-| 12859 | 제곱 | jegop | persegi | 15196 |
-| 12860 | 제곱근 | jegopgeun | akar kuadrat | 999999 |
-| 12861 | 제곱미터 | jegopmiteo | meter persegi | 999999 |
-| 12862 | 제공 | jegong | tawaran | 749 |
-| 12863 | 제공권 | jegonggwon | superioritas udara | 999999 |
-| 12864 | 제과점 | jegwajeom | toko roti | 999999 |
-| 12865 | 제국 | jeguk | kekaisaran | 2934 |
-| 12866 | 제국의 | jegugui | imperial | 999999 |
-| 12867 | 제국주의 | jegukjuui | imperialisme | 10863 |
-| 12868 | 제국주의자 | jegukjuuija | imperialis | 999999 |
-| 12869 | 제기랄 | jegiral | sialan | 999999 |
-| 12870 | 제네바 | jeneba | jenewa | 8132 |
-| 12871 | 제네바 협약 | jeneba hyeobyak | konvensi jenewa | 999999 |
-| 12872 | 제노글로시 | jenogeulrosi | xenoglosia | 999999 |
-| 12873 | 제노바 | jenoba | genoa | 999999 |
-| 12874 | 제노사이드 | jenosaideu | pembantaian | 999999 |
-| 12875 | 제단 | jedan | altar | 13453 |
-| 12876 | 제당소 | jedangso | kilang | 999999 |
-| 12877 | 제대 | jedae | tali pusat | 8267 |
-| 12878 | 제도 | jedo | rezim | 803 |
-| 12879 | 제도법 | jedobeop | grafika | 999999 |
-| 12880 | 제독 | jedok | laksamana | 8810 |
-| 12881 | 제동기 | jedonggi | rem | 999999 |
-| 12882 | 제로 | jero | nol | 999999 |
-| 12883 | 제리캔 | jerikaen | jeriken | 999999 |
-| 12884 | 제멋대로 하다 | jemeotdaero hada | egoistis | 999999 |
-| 12885 | 제목 | jemok | judul | 1513 |
-| 12886 | 제발 | jebal | minta tolong | 642 |
-| 12887 | 제복 | jebok | seragam | 9930 |
-| 12888 | 제분소 | jebunso | kincir | 999999 |
-| 12889 | 제비 | jebi | menelan | 10690 |
-| 12890 | 제빵사 | jeppangsa | tukang roti | 999999 |
-| 12891 | 제사 | jesa | ritual | 6108 |
-| 12892 | 제산 | jesan | divisi | 999999 |
-| 12893 | 제산제 | jesanje | antasid | 999999 |
-| 12894 | 제석 | jeseok | malam tahun baru | 999999 |
-| 12895 | 제석천 | jeseokcheon | indra | 999999 |
-| 12896 | 제세동기 | jesedonggi | defibrilator | 999999 |
-| 12897 | 제수 | jesu | pembagi | 23031 |
-| 12898 | 제안 | jean | tawaran | 1200 |
-| 12899 | 제야 | jeya | malam tahun baru | 999999 |
-| 12900 | 제어 | jeeo | mengendalikan | 2444 |
-| 12901 | 제어 장치 | jeeo jangchi | mengendalikan | 999999 |
-| 12902 | 제어판 | jeeopan | panel kontrol | 999999 |
-| 12903 | 제왕 | jewang | kaisar | 6491 |
-| 12904 | 제왕 절개 | jewang jeolgae | bedah sesar | 999999 |
-| 12905 | 제왕나비 | jewangnabi | raja | 999999 |
-| 12906 | 제외 | jeoe | pengecualian | 1139 |
-| 12907 | 제유소 | jeyuso | kilang | 999999 |
-| 12908 | 제의 | jeui | kasula | 7744 |
-| 12909 | 제의하다 | jeuihada | tawaran | 999999 |
-| 12910 | 제이 | jei | je | 3376 |
-| 12911 | 제이차 세계 대전 | jeicha segye daejeon | perang dunia kedua | 999999 |
-| 12912 | 제이팝 | jeipap | j-pop | 999999 |
-| 12913 | 제인 | 제인 | Jane | 5448 |
-| 12914 | 제일 | jeil | pertama | 826 |
-| 12915 | 제일 좋아하는 | jeil joahaneun | kesukaan | 999999 |
-| 12916 | 제일차 세계 대전 | jeilcha segye daejeon | perang dunia pertama | 999999 |
-| 12917 | 제임스 | jeimseu | dongkrak | 2054 |
-| 12918 | 제자 | jeja | murid | 3377 |
-| 12919 | 제자리에, 차려, 출발! | jejarie, charyeo, chulbal! | bersedia, siap, ya | 999999 |
-| 12920 | 제작자 | jejakja | pembuat | 6697 |
-| 12921 | 제재 | jejae | sanksi | 6285 |
-| 12922 | 제정 | jejeong | kekaisaran | 3153 |
-| 12923 | 제정 러시아 | jejeong reosia | kekaisaran rusia | 999999 |
-| 12924 | 제정 일치 | jejeong ilchi | teokrasi | 999999 |
-| 12925 | 제정신이 아니다 | jejeongsini anida | sinting | 999999 |
-| 12926 | 제조 | jejo | produksi | 1907 |
-| 12927 | 제조자 | jejoja | pabrikan | 999999 |
-| 12928 | 제조하다 | jejohada | manufaktur | 999999 |
-| 12929 | 제초제 | jechoje | herbisida | 999999 |
-| 12930 | 제타- | jeta- | zeta- | 999999 |
-| 12931 | 제트 | jeteu | zet | 9932 |
-| 12932 | 제트기 | jeteugi | pesawat jet | 19510 |
-| 12933 | 제트코스터 | jeteukoseuteo | kereta luncur | 999999 |
-| 12934 | 제품 | jepum | hasil kali | 1140 |
-| 12935 | 제한 | jehan | batas | 1293 |
-| 12936 | 제한 속죄 | jehan sokjoe | penebusan terbatas | 999999 |
-| 12937 | 제한된 | jehandoen | terbatas | 999999 |
-| 12938 | 제한하는 | jehanhaneun | ketat | 999999 |
-| 12939 | 제한하다 | jehanhada | batas | 999999 |
-| 12940 | 제형 | jehyeong | trapesium | 19787 |
-| 12941 | 제휴 | jehyu | koalisi | 3699 |
-| 12942 | 젠더 | jendeo | jenis | 7745 |
-| 12943 | 젤 | jel | gel | 3447 |
-| 12944 | 젤라토 | jelrato | gelato | 999999 |
-| 12945 | 젤라틴 | jelratin | agar | 999999 |
-| 12946 | 젤리 | jelri | jeli | 7885 |
-| 12947 | 젤리빈 | jelribin | kacang jeli | 999999 |
-| 12948 | 져메이커 | jyeomeikeo | jamaika | 999999 |
-| 12949 | 조 | jo | triliun | 238 |
-| 12950 | 조가비 | jogabi | kerang | 999999 |
-| 12951 | 조각 | jogak | fragmen | 1940 |
-| 12952 | 조각가 | jogakga | pemahat | 18735 |
-| 12953 | 조각상 | jogaksang | patung | 11223 |
-| 12954 | 조개 | jogae | kerang | 8676 |
-| 12955 | 조건 | jogeon | kondisi | 866 |
-| 12956 | 조공 | jogong | upeti | 9798 |
-| 12957 | 조국 | joguk | tanah air | 4164 |
-| 12958 | 조금 | jogeum | sedikit | 378 |
-| 12959 | 조끼 | jokki | mok | 11751 |
-| 12960 | 조동사 | jodongsa | kata kerja bantu | 999999 |
-| 12961 | 조랑말 | jorangmal | kuda poni | 999999 |
-| 12962 | 조례 | jorye | ordonansi | 6799 |
-| 12963 | 조로아스터교 | joroaseuteogyo | zoroastrianisme | 999999 |
-| 12964 | 조루 | joru | ejakulasi prematur | 18736 |
-| 12965 | 조류 | joryu | burung | 5749 |
-| 12966 | 조류학 | joryuhak | ornitologi | 999999 |
-| 12967 | 조리 | jori | sandal jepit | 4449 |
-| 12968 | 조리대 | joridae | daun meja | 999999 |
-| 12969 | 조리법 | joribeop | resep | 16310 |
-| 12970 | 조리사 | jorisa | koki | 999999 |
-| 12971 | 조립 | jorip | formasi | 6928 |
-| 12972 | 조만장자 | jomanjangja | trilyuner | 999999 |
-| 12973 | 조명 | jomyeong | iluminasi | 2249 |
-| 12974 | 조물주 | jomulju | kreator | 999999 |
-| 12975 | 조미료 | jomiryo | bumbu | 20640 |
-| 12976 | 조반 | joban | sarapan | 999999 |
-| 12977 | 조부모 | jobumo | kakek | 17757 |
-| 12978 | 조브 | jobeu | pekerjaan | 999999 |
-| 12979 | 조사 | josa | pemeriksaan | 504 |
-| 12980 | 조사관 | josagwan | penyidik | 999999 |
-| 12981 | 조사하다 | josahada | mengkaji | 999999 |
-| 12982 | 조산부 | josanbu | bidan | 999999 |
-| 12983 | 조산사 | josansa | bidan | 999999 |
-| 12984 | 조상 | josang | leluhur | 5091 |
-| 12985 | 조석 | joseok | pasang surut | 17758 |
-| 12986 | 조선 | joseon | korea utara | 938 |
-| 12987 | 조선 사람 | joseon saram | orang korea | 999999 |
-| 12988 | 조선 해협 | joseon haehyeop | selat korea | 999999 |
-| 12989 | 조선글 | joseon geul | abjad korea | 999999 |
-| 12990 | 조선무 | joseonmu | lobak | 999999 |
-| 12991 | 조선민주주의인민공화국 | joseonminjujuuiinmingonghwaguk | republik rakyat demokratik korea | 999999 |
-| 12992 | 조선소 | joseonso | galangan | 13873 |
-| 12993 | 조선어 | joseoneo | bahasa korea | 999999 |
-| 12994 | 조선어를 못합니다 | joseoneoreul mothapnida | saya tidak bisa bicara bahasa indonesia | 999999 |
-| 12995 | 조선옷 | joseonot | hanbok | 999999 |
-| 12996 | 조선의 | joseonui | korea | 999999 |
-| 12997 | 조선인 | joseonin | orang korea | 13673 |
-| 12998 | 조선인민공화국 | joseoninmingonghwaguk | republik rakyat korea | 999999 |
-| 12999 | 조세 | jose | pajak | 7268 |
-| 13000 | 조세 피난처 | jose pinancheo | suaka pajak | 999999 |
-| 13001 | 조세회피 | josehoepi | penghindaran pajak | 999999 |
-| 13002 | 조셉 | josep | yusuf | 8268 |
-| 13003 | 조수 | josu | pembantu | 8409 |
-| 13004 | 조식 | josik | sarapan | 14723 |
-| 13005 | 조심스럽다 | josimseureopda | waspada | 999999 |
-| 13006 | 조심하다 | josimhada | hati-hati | 999999 |
-| 13007 | 조심하세요 | josimhaseyo | hati-hati | 999999 |
-| 13008 | 조심하십시오 | josimhasipsio | hati-hati | 999999 |
-| 13009 | 조심해 | josimhae | hati-hati | 999999 |
-| 13010 | 조약 | joyak | traktat | 5449 |
-| 13011 | 조언 | joeon | advis | 3154 |
-| 13012 | 조언하다 | joeonhada | menasihati | 999999 |
-| 13013 | 조울증 | jouljeung | gangguan bipolar | 26731 |
-| 13014 | 조율 | joyul | penalaan | 10691 |
-| 13015 | 조이스틱 | joiseutik | tuas kendali | 999999 |
-| 13016 | 조인트 벤처 | jointeu bencheo | usaha patungan | 999999 |
-| 13017 | 조작체계 | jojakchegye | sistem operasi | 999999 |
-| 13018 | 조절 | jojeol | kendali | 2603 |
-| 13019 | 조절기 | jojeolgi | pengatur | 999999 |
-| 13020 | 조절하다 | jojeolhada | mengendalikan | 999999 |
-| 13021 | 조정 | jojeong | kalibrasi | 1359 |
-| 13022 | 조제학 | jojehak | farmasi | 999999 |
-| 13023 | 조종사 | jojongsa | pilot | 5750 |
-| 13024 | 조종석 | jojongseok | ruang pilot | 26005 |
-| 13025 | 조종하다 | jojonghada | memanipulasi | 999999 |
-| 13026 | 조준하다 | jojunhada | tujuan | 999999 |
-| 13027 | 조지 | joji | georgius | 1648 |
-| 13028 | 조지아 | jojia | georgia | 11061 |
-| 13029 | 조지아 사람 | jojia saram | bahasa georgia | 999999 |
-| 13030 | 조지아어 | jojiaeo | bahasa georgia | 999999 |
-| 13031 | 조지아의 | jojiaui | georgia | 999999 |
-| 13032 | 조지아인 | jojiain | bahasa georgia | 999999 |
-| 13033 | 조직 | jojik | tisu | 697 |
-| 13034 | 조직도 | jojikdo | bagan organisasi | 999999 |
-| 13035 | 조총 | jochong | senapan kopak | 999999 |
-| 13036 | 조치 | jochi | ukur | 2144 |
-| 13037 | 조카 | joka | keponakan | 3322 |
-| 13038 | 조카딸 | jokattal | keponakan | 22106 |
-| 13039 | 조합 | johap | perkumpulan | 1765 |
-| 13040 | 조합론 | johapron | kombinatorika | 999999 |
-| 13041 | 조합수학 | johapsuhak | kombinatorika | 999999 |
-| 13042 | 조합주의 | johapjuui | korporatisme | 999999 |
-| 13043 | 조항 | johang | pasal | 4524 |
-| 13044 | 조현병 | johyeonbyeong | skizofrenia | 999999 |
-| 13045 | 조화 | johwa | keselarasan | 4451 |
-| 13046 | 조화 평균 | johwa pyeonggyun | rerata harmonik | 999999 |
-| 13047 | 조회 | johoe | pandangan | 6492 |
-| 13048 | 족벌주의 | jokbeoljuui | nepotisme | 999999 |
-| 13049 | 족보 | jokbo | genealogi | 8942 |
-| 13050 | 족자카르타 | jokjakareuta | yogyakarta | 999999 |
-| 13051 | 족장 | jokjang | kepala suku | 12495 |
-| 13052 | 족제비 | jokjebi | cerpelai | 13457 |
-| 13053 | 존 | jon | yohanes | 505 |
-| 13054 | 존경하다 | jongyeonghada | hormat | 999999 |
-| 13055 | 존나 잘 | jonna jal | sumur | 999999 |
-| 13056 | 존엄 | joneom | martabat | 7616 |
-| 13057 | 존엄성 | joneomseong | martabat | 999999 |
-| 13058 | 존재 | jonjae | eksistensi | 497 |
-| 13059 | 존재론 | jonjaeron | ontologi | 999999 |
-| 13060 | 존중 | jonjung | hormat | 2880 |
-| 13061 | 존함 | jonham | nama | 999999 |
-| 13062 | 졸 | jol | bidak | 6109 |
-| 13063 | 졸리다 | jolrida | mengantuk | 999999 |
-| 13064 | 졸부 | jolbu | orang kaya baru | 999999 |
-| 13065 | 졸업 | joreop | kelulusan | 1201 |
-| 13066 | 졸업식 | joreopsik | wisuda | 7166 |
-| 13067 | 졸업장 | joreopjang | ijazah | 18967 |
-| 13068 | 좀 | jom | gegat | 121 |
-| 13069 | 좀 도와 드릴까요? | jom dowa deurilkkayo? | boleh aku membantumu? | 999999 |
-| 13070 | 좀비 | jombi | zombi | 999999 |
-| 13071 | 좀비별 | jombibyeol | bintang zombi | 999999 |
-| 13072 | 좀체로…않게 | jomchero...anke | jarang | 999999 |
-| 13073 | 좁다 | jopda | sempit | 999999 |
-| 13074 | 좁은 | jobeun | sempit | 999999 |
-| 13075 | 좁히다 | jophida | tutup | 999999 |
-| 13076 | 종 | jong | spesies | 827 |
-| 13077 | 종결 | jonggyeol | tamat | 7269 |
-| 13078 | 종결하다 | jonggyeolhada | tutup | 999999 |
-| 13079 | 종교 | jonggyo | agama | 1384 |
-| 13080 | 종교적 | jonggyojeok | keagamaan | 999999 |
-| 13081 | 종기 | jonggi | didih | 21823 |
-| 13082 | 종려주일 | jongryeojuil | minggu palma | 999999 |
-| 13083 | 종렬 | jongryeol | kolone | 999999 |
-| 13084 | 종료 | jongryo | akhir | 2145 |
-| 13085 | 종료하다 | jongryohada | tamat | 999999 |
-| 13086 | 종류 | jongryu | spesies | 1141 |
-| 13087 | 종말론 | jongmalron | eskatologi | 999999 |
-| 13088 | 종소리 | jongsori | loceng | 18968 |
-| 13089 | 종속영양생물 | jongsogyeongyangsaengmul | heterotrof | 999999 |
-| 13090 | 종아리 | jongari | tungkai bawah | 16312 |
-| 13091 | 종양학 | jongyanghak | onkologi | 999999 |
-| 13092 | 종업원 | jongeobwon | pegawai | 8410 |
-| 13093 | 종유석 | jongyuseok | stalaktit | 999999 |
-| 13094 | 종이 | jongi | kertas | 2017 |
-| 13095 | 종이 봉지 | jongi bongji | kantong kertas | 999999 |
-| 13096 | 종이갑 | jongigap | karton | 999999 |
-| 13097 | 종이접기 | jongijeopgi | origami | 24946 |
-| 13098 | 종이팩 | jongipaek | karton | 999999 |
-| 13099 | 종이학 | jongihak | oritsuru | 999999 |
-| 13100 | 종이호랑이 | jongihorangi | harimau kertas | 999999 |
-| 13101 | 종점 | jongjeom | terminus | 19515 |
-| 13102 | 종족 | jongjok | ras | 4846 |
-| 13103 | 종지부 | jongjibu | masa | 25295 |
-| 13104 | 종착역 | jongchagyeok | terminal | 18969 |
-| 13105 | 종파 | jongpa | sekte | 18247 |
-| 13106 | 종합 | jonghap | sintesis | 1028 |
-| 13107 | 종형제 | jonghyeongje | sepupu | 999999 |
-| 13108 | 좆 | jot | burung | 3378 |
-| 13109 | 좆까 | jotkka | persetan | 999999 |
-| 13110 | 좆까라 | jotkkara | ngentot lu! | 999999 |
-| 13111 | 좆대가리 | jotdaegari | palkon | 999999 |
-| 13112 | 좆되다 | jotdoeda | mempersetan | 999999 |
-| 13113 | 좆물 | jotmul | peju | 999999 |
-| 13114 | 좆질 | jotjil | seks | 999999 |
-| 13115 | 좋다 | jota | baik | 245 |
-| 13116 | 좋든 싫든 간에 | joteun silteun gane | suka atau tidak | 999999 |
-| 13117 | 좋아 | joa | suka | 999999 |
-| 13118 | 좋아요 | joayo | suka | 999999 |
-| 13119 | 좋아요하다 | joayohada | suka | 999999 |
-| 13120 | 좋아하다 | joahada | suka | 999999 |
-| 13121 | 좋아해요 | joahaeyo | aku cinta kamu | 999999 |
-| 13122 | 좋은 | joeun | baik | 999999 |
-| 13123 | 좋은 아침 | joeun achim | selamat pagi | 999999 |
-| 13124 | 좋은 아침입니다 | joeun achimipnida | selamat pagi | 999999 |
-| 13125 | 좋은 여행 되세요 | joeun yeohaeng doeseyo | selamat jalan | 999999 |
-| 13126 | 좋은 여행 되십시오 | joeun yeohaeng doesipsio | selamat jalan | 999999 |
-| 13127 | 좋은 오후에요 | joeun ohueyo | selamat siang | 999999 |
-| 13128 | 좋은 저녁이에요 | joeun jeonyeogieyo | selamat malam | 999999 |
-| 13129 | 좋은 저녁입니다 | joeun jeonyeogipnida | selamat malam | 999999 |
-| 13130 | 좋은 하루 되세요 | joeun haru doeseyo | semoga harimu menyenangkan | 999999 |
-| 13131 | 좋은 하루 보내세요 | joeun haru bonaeseyo | semoga harimu menyenangkan | 999999 |
-| 13132 | 좌로들어 총 | jwarodeureo chong | hormat senjata | 999999 |
-| 13133 | 좌석 | jwaseok | tempat | 3646 |
-| 13134 | 좌약 | jwayak | supositoria | 999999 |
-| 13135 | 좌우명 | jwaumyeong | semboyan | 26365 |
-| 13136 | 좌익 | jwaik | sayap kiri | 11403 |
-| 13137 | 좌창 | jwachang | akne | 999999 |
-| 13138 | 좌측 | jwacheuk | kiri | 6493 |
-| 13139 | 좌현 | jwahyeon | pelabuhan | 999999 |
-| 13140 | 좌회전 하세요 | jwahoejeon haseyo | putar ke kiri | 999999 |
-| 13141 | 좡어 | jwangeo | bahasa zhuang | 999999 |
-| 13142 | 좡족 | jwangjok | bahasa zhuang | 999999 |
-| 13143 | 죄 | joe | kejahatan | 1450 |
-| 13144 | 죄를 짓다 | joereul jitda | dosa | 999999 |
-| 13145 | 죄송하다 | joesonghada | maaf | 999999 |
-| 13146 | 죄송합니다 | joesonghapnida | maaf | 999999 |
-| 13147 | 죄송해요 | joesonghaeyo | maaf | 999999 |
-| 13148 | 죄수 | joesu | terpidana | 8411 |
-| 13149 | 죄악 | joeak | cela | 9488 |
-| 13150 | 죄인 | joein | tahanan | 7055 |
-| 13151 | 죄책감 | joechaekgam | kesalahan | 6701 |
-| 13152 | 주 | ju | minggu | 46 |
-| 13153 | 주간 | jugan | hari | 1941 |
-| 13154 | 주검 | jugeom | mayat | 26734 |
-| 13155 | 주고도 | jugodo | lompat tinggi | 999999 |
-| 13156 | 주고받다 | jugobatda | pertukaran | 999999 |
-| 13157 | 주괴 | jugoe | batangan | 999999 |
-| 13158 | 주교 | jugyo | uskup | 8269 |
-| 13159 | 주구 | jugu | jimat | 999999 |
-| 13160 | 주권 | jugwon | kedaulatan | 7748 |
-| 13161 | 주근깨 | jugeunkkae | bintik | 999999 |
-| 13162 | 주기 | jugi | masa | 2385 |
-| 13163 | 주기율표 | jugiyulpyo | tabel periodik | 999999 |
-| 13164 | 주기표 | jugipyo | tabel periodik | 999999 |
-| 13165 | 주년 | junyeon | hari ulang tahun | 1309 |
-| 13166 | 주느비에브 | juneubiebeu | geneveva | 999999 |
-| 13167 | 주님 | junim | roh kudus | 999999 |
-| 13168 | 주님의 기도 | junimui gido | bapa kami | 999999 |
-| 13169 | 주다 | juda | beri | 999999 |
-| 13170 | 주도 | judo | inisiatif | 1684 |
-| 13171 | 주두 | judu | kapital | 999999 |
-| 13172 | 주둔지 | judunji | stasiun | 22415 |
-| 13173 | 주둥아리 | judungari | bacot | 999999 |
-| 13174 | 주둥이 | judungi | jungur | 16092 |
-| 13175 | 주름 | jureum | insang | 5751 |
-| 13176 | 주름지다 | jureumjida | kedut | 999999 |
-| 13177 | 주막 | jumak | rumah inap | 24604 |
-| 13178 | 주말 | jumal | akhir pekan | 1451 |
-| 13179 | 주머니 | jumeoni | saku | 3889 |
-| 13180 | 주먹 | jumeok | tinju | 4525 |
-| 13181 | 주먹가위 | jumeokgawi | gunting, batu, kertas | 999999 |
-| 13182 | 주목 | jumok | siap | 1832 |
-| 13183 | 주무랑마 | jumurangma | gunung everest | 999999 |
-| 13184 | 주무시다 | jumusida | tidur | 999999 |
-| 13185 | 주문 | jumun | mantra | 1259 |
-| 13186 | 주문하다 | jumunhada | aturan | 999999 |
-| 13187 | 주민 | jumin | warga | 1142 |
-| 13188 | 주바 | juba | juba | 999999 |
-| 13189 | 주방 | jubang | dapur | 4928 |
-| 13190 | 주변장치 | jubyeonjangchi | perangkat periferal | 999999 |
-| 13191 | 주보 | jubo | alkoholik | 21238 |
-| 13192 | 주부 | jubu | ibu rumah tangga | 4780 |
-| 13193 | 주사 | jusa | sinabar | 3700 |
-| 13194 | 주사기 | jusagi | semprotan | 22416 |
-| 13195 | 주사위 | jusawi | mati | 13458 |
-| 13196 | 주석 | juseok | ketua | 4689 |
-| 13197 | 주소 | juso | alamat | 845 |
-| 13198 | 주소창 | jusochang | bilah alamat | 999999 |
-| 13199 | 주술사 | jusulsa | dukun santet | 999999 |
-| 13200 | 주스 | juseu | jus | 6017 |
-| 13201 | 주식 | jusik | saham | 2348 |
-| 13202 | 주식시장 | jusiksijang | pasar saham | 999999 |
-| 13203 | 주식회사 | jusikhoesa | perseroan terbatas terbuka | 4526 |
-| 13204 | 주어 | jueo | subyek | 18250 |
-| 13205 | 주옥 | juok | permata | 999999 |
-| 13206 | 주요하다 | juyohada | terutama | 999999 |
-| 13207 | 주유소 | juyuso | stasiun bensin | 8134 |
-| 13208 | 주의 | juui | siap | 1360 |
-| 13209 | 주의깊다 | juuigipda | teliti | 999999 |
-| 13210 | 주의하다 | juuihada | menasihati | 999999 |
-| 13211 | 주인 | juin | tuan rumah | 1260 |
-| 13212 | 주인공 | juingong | protagonis | 1452 |
-| 13213 | 주일 | juil | minggu | 1385 |
-| 13214 | 주장하다 | jujanghada | bersikeras | 999999 |
-| 13215 | 주재관 | jujaegwan | atase | 999999 |
-| 13216 | 주전론 | jujeonron | jingoisme | 999999 |
-| 13217 | 주전자 | jujeonja | ketel | 16558 |
-| 13218 | 주정 | jujeong | jiwa | 23647 |
-| 13219 | 주정꾼 | jujeongkkun | pemabuk | 999999 |
-| 13220 | 주정뱅이 | jujeongbaengi | pemabuk | 999999 |
-| 13221 | 주제 | juje | tema | 1143 |
-| 13222 | 주제가 | jujega | lagu tema | 999999 |
-| 13223 | 주조하다 | jujohada | mint | 999999 |
-| 13224 | 주주 | juju | pemegang saham | 5450 |
-| 13225 | 주중 | jujung | hari biasa | 16803 |
-| 13226 | 주지사 | jujisa | gubernur | 7497 |
-| 13227 | 주차 | jucha | parkir | 4295 |
-| 13228 | 주차장 | juchajang | lapangan parkir | 5011 |
-| 13229 | 주차장 건물 | juchajang geonmul | gedung parkir | 999999 |
-| 13230 | 주차하다 | juchahada | parkir | 999999 |
-| 13231 | 주철 | jucheol | besi tuang | 999999 |
-| 13232 | 주크박스 | jukeubakseu | kotak juke | 999999 |
-| 13233 | 주키니 | jukini | zukini | 999999 |
-| 13234 | 주택 | jutaek | kediaman | 3156 |
-| 13235 | 주파수 변조 | jupasu byeonjo | modulasi frekuensi | 999999 |
-| 13236 | 주판 | jupan | abakus | 999999 |
-| 13237 | 주폭도 | jupokdo | lompat jauh | 999999 |
-| 13238 | 주피터 | jupiteo | yupiter | 999999 |
-| 13239 | 주해 | juhae | anotasi | 999999 |
-| 13240 | 주행거리계 | juhaenggeorigye | odometer | 999999 |
-| 13241 | 주황색 | juhwangsaek | jingga | 13058 |
-| 13242 | 죽 | juk | bubur | 179 |
-| 13243 | 죽고 | jukgo | mati | 999999 |
-| 13244 | 죽다 | jukda | mati | 999999 |
-| 13245 | 죽상동맥경화증 | juksangdongmaekgyeonghwajeung | aterosklerosis | 999999 |
-| 13246 | 죽순 | juksun | rebung | 999999 |
-| 13247 | 죽었나 | jugeotna | mati | 999999 |
-| 13248 | 죽었다 | jugeotda | mati | 999999 |
-| 13249 | 죽여 | 죽여 | membunuh | 3448 |
-| 13250 | 죽은 | jugeun | mati | 999999 |
-| 13251 | 죽은 링크 | jugeun ringkeu | pranala mati | 999999 |
-| 13252 | 죽은 사람 | jugeun saram | almarhum | 999999 |
-| 13253 | 죽음 | jugeum | kematian | 828 |
-| 13254 | 죽음의 파란 화면 | jugeumui paran hwamyeon | layar biru kematian | 999999 |
-| 13255 | 죽이다 | jugida | membunuh | 999999 |
-| 13256 | 준거성 | jungeoseong | subraksasa | 999999 |
-| 13257 | 준비 | junbi | persiapan | 336 |
-| 13258 | 준성 | junseong | kuasar | 999999 |
-| 13259 | 준위 | junwi | bintara tinggi | 999999 |
-| 13260 | 준주 | junju | wilayah | 999999 |
-| 13261 | 줄 | jul | baris | 146 |
-| 13262 | 줄기 | julgi | dahan | 5852 |
-| 13263 | 줄기러기 | julgireogi | angsa kepala bergaris | 999999 |
-| 13264 | 줄기세포 | julgisepo | sel induk | 9801 |
-| 13265 | 줄기차다 | julgichada | teguh | 999999 |
-| 13266 | 줄다리기 | juldarigi | tarik tali | 23352 |
-| 13267 | 줄무늬 | julmunui | grup | 14078 |
-| 13268 | 줄을 서다 | jureul seoda | antre | 999999 |
-| 13269 | 줄이다 | jurida | tutup | 999999 |
-| 13270 | 줄임표 | jurimpyo | tanda elipsis | 999999 |
-| 13271 | 줄자 | julja | pita ukur | 999999 |
-| 13272 | 줄타기 | jultagi | jalan tali | 999999 |
-| 13273 | 줄표 | julpyo | tanda hubung | 999999 |
-| 13274 | 중 | jung | di dalam | 88 |
-| 13275 | 중 하나 | jung hana | di antara | 999999 |
-| 13276 | 중간 | junggan | tengah | 1261 |
-| 13277 | 중간뇌 | junggannoe | otak tengah | 999999 |
-| 13278 | 중개인 | junggaein | makelar | 999999 |
-| 13279 | 중고 | junggo | bekas | 5356 |
-| 13280 | 중공 | junggong | pkc | 21240 |
-| 13281 | 중공업 | junggongeop | industri berat | 7619 |
-| 13282 | 중구 | junggu | eropa tengah | 4033 |
-| 13283 | 중국 | jungguk | tiongkok | 337 |
-| 13284 | 중국 대륙 | jungguk daeryuk | tiongkok daratan | 999999 |
-| 13285 | 중국 드라마 | jungguk deurama | dracin | 999999 |
-| 13286 | 중국 사람 | jungguk saram | orang tiongkok | 999999 |
-| 13287 | 중국말 | junggukmal | bahasa china | 999999 |
-| 13288 | 중국문명 | junggukmunmyeong | tionghoa | 999999 |
-| 13289 | 중국보통어 | junggukbotongeo | putonghua | 999999 |
-| 13290 | 중국식 | jungguksik | makanan tiongkok | 25298 |
-| 13291 | 중국어 | junggugeo | bahasa china | 3702 |
-| 13292 | 중국인 | junggugin | orang tiongkok | 5357 |
-| 13293 | 중국학 | junggukhak | sinologi | 999999 |
-| 13294 | 중금속 | junggeumsok | logam berat | 999999 |
-| 13295 | 중대 | jungdae | kompi | 3379 |
-| 13296 | 중독 | jungdok | adiksi | 2881 |
-| 13297 | 중독자 | jungdokja | pecandu | 15205 |
-| 13298 | 중동 | jungdong | timur tengah | 4527 |
-| 13299 | 중드 | jungdeu | dracin | 999999 |
-| 13300 | 중등학교 | jungdeunghakgyo | sekolah | 999999 |
-| 13301 | 중량 | jungryang | berat | 8414 |
-| 13302 | 중력 | jungryeok | gravitasi | 4296 |
-| 13303 | 중력파 | jungryeokpa | gelombang gravitasi | 999999 |
-| 13304 | 중령 | jungryeong | letnan kolonel | 7270 |
-| 13305 | 중립 | jungrip | netral | 6288 |
-| 13306 | 중립의 | jungribui | netral | 999999 |
-| 13307 | 중매인 | jungmaein | makcomblang | 999999 |
-| 13308 | 중모 | jungmo | bibi | 999999 |
-| 13309 | 중백의 | jungbaegui | superpli | 999999 |
-| 13310 | 중복 | jungbok | redundansi | 3890 |
-| 13311 | 중복성 | jungbokseong | redundansi | 999999 |
-| 13312 | 중사 | jungsa | sersan | 17292 |
-| 13313 | 중산계급 | jungsangyegeup | borjuis | 999999 |
-| 13314 | 중산모 | jungsanmo | topi derbi | 999999 |
-| 13315 | 중산모자 | jungsanmoja | topi derbi | 999999 |
-| 13316 | 중상 | jungsang | defamasi | 13255 |
-| 13317 | 중상주의 | jungsangjuui | merkantilisme | 999999 |
-| 13318 | 중석 | jungseok | wolfram | 999999 |
-| 13319 | 중선 | jungseon | garis berat | 999999 |
-| 13320 | 중성 | jungseong | netral | 11063 |
-| 13321 | 중성미자 | jungseongmija | neutrino | 999999 |
-| 13322 | 중성의 | jungseongui | netral | 999999 |
-| 13323 | 중성자별 | jungseongjabyeol | bintang neutron | 999999 |
-| 13324 | 중세 | jungse | abad pertengahan | 7057 |
-| 13325 | 중식 | jungsik | makanan tiongkok | 23036 |
-| 13326 | 중심 | jungsim | sentral | 649 |
-| 13327 | 중심부 | jungsimbu | inti | 9643 |
-| 13328 | 중압 | jungap | tekanan | 999999 |
-| 13329 | 중앙 | jungang | sentral | 1003 |
-| 13330 | 중앙 처리 장치 | jungang cheori jangchi | unit pengolah pusat | 999999 |
-| 13331 | 중앙아시아 | jungangasia | asia tengah | 23355 |
-| 13332 | 중앙아프리카 공화국 | jungangapeurika gonghwaguk | republik afrika tengah | 999999 |
-| 13333 | 중앙아프리카 제국 | jungangapeurika jeguk | kekaisaran afrika tengah | 999999 |
-| 13334 | 중앙유럽 | jungangyureop | eropa tengah | 999999 |
-| 13335 | 중앙은행 | jungangeunhaeng | bank sentral | 12497 |
-| 13336 | 중앙의 | jungangui | pertengahan | 999999 |
-| 13337 | 중요하다 | jungyohada | penting | 999999 |
-| 13338 | 중우정치 | jungujeongchi | oklokrasi | 999999 |
-| 13339 | 중위 | jungwi | letnan | 5451 |
-| 13340 | 중위수 | jungwisu | median | 999999 |
-| 13341 | 중장 | jungjang | letnan jenderal | 17763 |
-| 13342 | 중재 | jungjae | arbitrase | 6702 |
-| 13343 | 중재자 | jungjaeja | perantara | 25300 |
-| 13344 | 중좌 | jungjwa | letnan kolonel | 999999 |
-| 13345 | 중지 | jungji | jari tengah | 2935 |
-| 13346 | 중추신경계통 | jungchusingyeonggyetong | sistem saraf pusat | 999999 |
-| 13347 | 중탄산 소다 | jungtansan soda | natrium bikarbonat | 999999 |
-| 13348 | 중탄산조달 | jungtansanjodal | natrium bikarbonat | 999999 |
-| 13349 | 중편소설 | jungpyeonsoseol | novela | 999999 |
-| 13350 | 중학교 | junghakgyo | sekolah satu atap | 2691 |
-| 13351 | 중합효소 연쇄 반응 | junghaphyoso yeonswae baneung | reaksi berantai polimerase | 999999 |
-| 13352 | 중화 | junghwa | tionghoa | 8135 |
-| 13353 | 중화 타이베이 | junghwa taibei | tionghoa taipei | 999999 |
-| 13354 | 중화대북 | junghwadaebuk | tionghoa taipei | 999999 |
-| 13355 | 중화민국 | junghwaminguk | republik tiongkok | 999999 |
-| 13356 | 중화인민공화국 | junghwainmingonghwaguk | republik rakyat tiongkok | 999999 |
-| 13357 | 중환자실 | junghwanjasil | ruang perawatan intensif | 18742 |
-| 13358 | 쥐 | jwi | tikus | 1202 |
-| 13359 | 쥐다 | jwida | ambil | 999999 |
-| 13360 | 쥐며느리 | jwimyeoneuri | kutu kayu | 999999 |
-| 13361 | 즉석라면 | jeukseokramyeon | mi instan | 999999 |
-| 13362 | 즉석식품 | jeukseoksikpum | makanan cepat saji | 999999 |
-| 13363 | 즉위식 | jeugwisik | pemahkotaan | 999999 |
-| 13364 | 즐거운 성탄절 | jeulgeoun seongtanjeol | selamat hari natal | 999999 |
-| 13365 | 즐거움 | jeulgeoum | kesenangan | 5853 |
-| 13366 | 즐기다 | jeulgida | menikmati | 999999 |
-| 13367 | 즙 | jeup | getah | 9491 |
-| 13368 | 증강 현실 | jeunggang hyeonsil | realitas tertambah | 999999 |
-| 13369 | 증거 | jeunggeo | bukti | 1709 |
-| 13370 | 증거를 제시할 의무 | jeunggeoreul jesihal uimu | beban bukti | 999999 |
-| 13371 | 증권거래소 | jeunggwongeoraeso | bursa saham | 999999 |
-| 13372 | 증기 | jeunggi | uap | 12702 |
-| 13373 | 증기 터빈 | jeunggi teobin | turbin uap | 999999 |
-| 13374 | 증기선 | jeunggiseon | kapal uap | 999999 |
-| 13375 | 증력 장치 | jeungryeok jangchi | pembelian | 999999 |
-| 13376 | 증류수 | jeungryusu | air suling | 999999 |
-| 13377 | 증명 | jeungmyeong | pengesahan | 1766 |
-| 13378 | 증명서 | jeungmyeongseo | sertifikat | 8944 |
-| 13379 | 증명하다 | jeungmyeonghada | membuktikan | 999999 |
-| 13380 | 증상 | jeungsang | gejala | 2252 |
-| 13381 | 증서 | jeungseo | sertifikat | 12703 |
-| 13382 | 증손 | jeungson | cicit | 999999 |
-| 13383 | 증수회 | jeungsuhoe | gratifikasi | 999999 |
-| 13384 | 증언 | jeungeon | kesaksian | 3380 |
-| 13385 | 증언대 | jeungeondae | berdiri | 999999 |
-| 13386 | 증오 | jeungo | kebencian | 6289 |
-| 13387 | 증오심 | jeungosim | kebencian | 999999 |
-| 13388 | 증인 | jeungin | saksi | 5452 |
-| 13389 | 증조모 | jeungjomo | nenek buyut | 999999 |
-| 13390 | 증조부 | jeungjobu | kakek buyut | 999999 |
-| 13391 | 증폭기 | jeungpokgi | amplifier | 22423 |
-| 13392 | 증회 | jeunghoe | penyuapan | 999999 |
-| 13393 | 증후 | jeunghu | gejala | 999999 |
-| 13394 | 증후군 | jeunghugun | sindrom | 4609 |
-| 13395 | 지 | ji | anggota | 23 |
-| 13396 | 지 말다 | ji malda | jangan | 999999 |
-| 13397 | 지각 | jigak | terlambat | 4297 |
-| 13398 | 지각하다 | jigakhada | terlambat | 999999 |
-| 13399 | 지갑 | jigap | dompet | 3820 |
-| 13400 | 지게차 | jigecha | truk angkat susun | 999999 |
-| 13401 | 지구 | jigu | bumi | 783 |
-| 13402 | 지구 온난화 | jigu onnanhwa | pemanasan global | 999999 |
-| 13403 | 지구물리학 | jigumulrihak | geofisika | 999999 |
-| 13404 | 지구본 | jigubon | globe | 999999 |
-| 13405 | 지구의 | jiguui | globe | 999999 |
-| 13406 | 지구인 | jiguin | makhluk bumi | 26741 |
-| 13407 | 지구조 | jigujo | cahaya bumi | 999999 |
-| 13408 | 지구주의 | jigujuui | globalisme | 999999 |
-| 13409 | 지국 | jiguk | dahan | 18004 |
-| 13410 | 지금 | jigeum | sekarang | 111 |
-| 13411 | 지금부터 | jigeumbuteo | untuk kedepannya | 999999 |
-| 13412 | 지껄이다 | jikkeorida | mengobrol | 999999 |
-| 13413 | 지나가다 | jinagada | masa lalu | 999999 |
-| 13414 | 지나다 | jinada | masa lalu | 999999 |
-| 13415 | 지난 | jinan | terakhir | 765 |
-| 13416 | 지난밤 | jinanbam | kemarin malam | 999999 |
-| 13417 | 지내 | jinae | bertemu | 1262 |
-| 13418 | 지네 | jine | kelabang | 8416 |
-| 13419 | 지느러미 | jineureomi | sirip | 22736 |
-| 13420 | 지능 | jineung | intelek | 5360 |
-| 13421 | 지다 | jida | kalah | 26372 |
-| 13422 | 지대 | jidae | zona | 3217 |
-| 13423 | 지도 | jido | peta | 829 |
-| 13424 | 지도 제작자 | jido jejakja | kartografer | 999999 |
-| 13425 | 지도력 | jidoryeok | kepemimpinan | 21242 |
-| 13426 | 지도자 | jidoja | ketua | 2183 |
-| 13427 | 지도책 | jidochaek | atlas | 999999 |
-| 13428 | 지도학 | jidohak | kartografi | 999999 |
-| 13429 | 지라 | jira | limpa | 11065 |
-| 13430 | 지렁이 | jireongi | cacing tanah | 20654 |
-| 13431 | 지레 | jire | tuas | 999999 |
-| 13432 | 지렛대 | jiretdae | pembelian | 999999 |
-| 13433 | 지력 | jiryeok | intelek | 21243 |
-| 13434 | 지뢰 | jiroe | ranjau | 8272 |
-| 13435 | 지름 | jireum | diameter | 7498 |
-| 13436 | 지리학 | jirihak | geografi | 23040 |
-| 13437 | 지리학의 | jirihagui | geografis | 999999 |
-| 13438 | 지리학자 | jirihakja | ahli geografi | 999999 |
-| 13439 | 지린 | jirin | jilin | 999999 |
-| 13440 | 지명하다 | jimyeonghada | menunjuk | 999999 |
-| 13441 | 지명학 | jimyeonghak | toponimi | 999999 |
-| 13442 | 지문 | jimun | sidik jari | 5753 |
-| 13443 | 지방 | jibang | lemak | 610 |
-| 13444 | 지방간 | jibanggan | perlemakan hati | 999999 |
-| 13445 | 지방산 | jibangsan | asam lemak | 15210 |
-| 13446 | 지방자치제도 | jibangjachijedo | lokalisme | 999999 |
-| 13447 | 지방제도 | jibangjedo | lokalisme | 999999 |
-| 13448 | 지방화 | jibanghwa | pelokalan | 999999 |
-| 13449 | 지배인 | jibaein | manajer | 25666 |
-| 13450 | 지배자 | jibaeja | penguasa | 13258 |
-| 13451 | 지분 | jibun | saham | 5012 |
-| 13452 | 지불 | jibul | pembayaran | 3054 |
-| 13453 | 지불인 | jiburin | pembayar | 999999 |
-| 13454 | 지불하다 | jibulhada | membayar | 999999 |
-| 13455 | 지붕 | jibung | atap | 3578 |
-| 13456 | 지브랄타르 | jibeuraltareu | gibraltar | 999999 |
-| 13457 | 지브롤터 | jibeurolteo | gibraltar | 999999 |
-| 13458 | 지브롤터 해협 | jibeurolteo haehyeop | selat gibraltar | 999999 |
-| 13459 | 지사 | jisa | gubernur | 2349 |
-| 13460 | 지상호케이경기 | jisanghokeigyeonggi | hoki lapangan | 999999 |
-| 13461 | 지성 | jiseong | intelek | 5546 |
-| 13462 | 지세 | jise | topografi | 999999 |
-| 13463 | 지속되다 | jisokdoeda | terakhir | 999999 |
-| 13464 | 지속발기증 | jisokbalgijeung | priapisme | 999999 |
-| 13465 | 지속적으로 | jisokjeogeuro | terus-menerus | 999999 |
-| 13466 | 지수 | jisu | eksponen | 2184 |
-| 13467 | 지수 평활법 | jisu pyeonghwalbeop | penghalusan eksponensial | 999999 |
-| 13468 | 지시약 | jisiyak | indikator | 999999 |
-| 13469 | 지식 | jisik | pengetahuan | 1546 |
-| 13470 | 지식인 | jisigin | cendekiawan | 999999 |
-| 13471 | 지역 | jiyeok | kawasan | 198 |
-| 13472 | 지연 | jiyeon | keterlambatan | 4222 |
-| 13473 | 지연행동 | jiyeonhaengdong | penundaan | 999999 |
-| 13474 | 지오이드 | jioideu | geoid | 999999 |
-| 13475 | 지옥 | jiok | neraka | 2745 |
-| 13476 | 지우개 | jiugae | penghapus | 17051 |
-| 13477 | 지원 | jiwon | tunjangan | 426 |
-| 13478 | 지원군 | jiwongun | sukarelawan | 18005 |
-| 13479 | 지원병 | jiwonbyeong | sukarelawan | 999999 |
-| 13480 | 지원자 | jiwonja | sukarelawan | 9364 |
-| 13481 | 지위 | jiwi | fungsi | 3771 |
-| 13482 | 지은이 | jieuni | pengarang | 999999 |
-| 13483 | 지인 | jiin | kenalan | 3507 |
-| 13484 | 지적 설계 | jijeok seolgye | intelligent design | 999999 |
-| 13485 | 지적재산 | jijeokjaesan | kekayaan intelektual | 999999 |
-| 13486 | 지점 | jijeom | dahan | 1872 |
-| 13487 | 지주 | jiju | labah | 7271 |
-| 13488 | 지주회사 | jijuhoesa | perusahaan pengendali | 19239 |
-| 13489 | 지중해 | jijunghae | laut mediterania | 6933 |
-| 13490 | 지지 | jiji | penyangga | 1264 |
-| 13491 | 지지자 | jijija | pendukung | 5265 |
-| 13492 | 지지하다 | jijihada | mendukung | 999999 |
-| 13493 | 지진 | jijin | gempa bumi | 1685 |
-| 13494 | 지진학 | jijinhak | seismologi | 999999 |
-| 13495 | 지진해일 | jijinhaeil | tsunami | 999999 |
-| 13496 | 지질 | jijil | lipida | 8684 |
-| 13497 | 지질하다 | jijilhada | (orang) brengsek | 999999 |
-| 13498 | 지질학 | jijilhak | geologi | 21245 |
-| 13499 | 지참금 | jichamgeum | harta sesan | 999999 |
-| 13500 | 지천사 | jicheonsa | kerub | 999999 |
-| 13501 | 지철기 | jicheolgi | jepretan | 999999 |
-| 13502 | 지체 | jiche | keterlambatan | 6191 |
-| 13503 | 지층 | jicheung | formasi | 22740 |
-| 13504 | 지치 | jichi | gigi bungsu | 7060 |
-| 13505 | 지침 | jichim | panduan | 7169 |
-| 13506 | 지침서 | jichimseo | panduan | 21552 |
-| 13507 | 지키다 | jikida | simpan | 999999 |
-| 13508 | 지탱축 | jitaengchuk | grup | 999999 |
-| 13509 | 지팡이 | jipangi | tongkat | 8418 |
-| 13510 | 지퍼 | jipeo | resleting | 8685 |
-| 13511 | 지평선 | jipyeongseon | kaki langit | 12498 |
-| 13512 | 지평의 | jipyeongui | horisontal | 999999 |
-| 13513 | 지폐 | jipye | uang kertas | 13260 |
-| 13514 | 지표 | jipyo | pemandu | 5855 |
-| 13515 | 지하도 | jihado | lintas bawah | 999999 |
-| 13516 | 지하드 | jihadeu | jihad | 999999 |
-| 13517 | 지하수 | jihasu | air tanah | 16561 |
-| 13518 | 지하실 | jihasil | bawah tanah | 16562 |
-| 13519 | 지하철 | jihacheol | kereta api bawah tanah | 2018 |
-| 13520 | 지하출입구 | jihachuripgu | kawasan | 999999 |
-| 13521 | 지혈 | jihyeol | hemostasis | 20655 |
-| 13522 | 지협 | jihyeop | daratan sempit | 999999 |
-| 13523 | 지형 | jihyeong | medan | 4610 |
-| 13524 | 지혜 | jihye | kebijaksanaan | 4376 |
-| 13525 | 지혜롭다 | jihyeropda | bijaksana | 999999 |
-| 13526 | 지휘 | jihwi | arah | 3508 |
-| 13527 | 지휘관 | jihwigwan | panglima | 6497 |
-| 13528 | 지휘봉 | jihwibong | pentungan | 999999 |
-| 13529 | 지휘자 | jihwija | konduktor | 9936 |
-| 13530 | 직 | jik | ofisi | 1265 |
-| 13531 | 직감 | jikgam | intuisi | 13261 |
-| 13532 | 직경 | jikgyeong | diameter | 10393 |
-| 13533 | 직관 | jikgwan | intuisi | 9494 |
-| 13534 | 직관적 | jikgwanjeok | intuitif | 999999 |
-| 13535 | 직기 | jikgi | alat tenun | 999999 |
-| 13536 | 직류 | jikryu | arus searah | 24609 |
-| 13537 | 직무 | jikmu | peran | 3822 |
-| 13538 | 직물 | jikmul | kain | 12872 |
-| 13539 | 직분 | jikbun | fungsi | 999999 |
-| 13540 | 직불 카드 | jikbul kadeu | kartu debit | 999999 |
-| 13541 | 직사각형 | jiksagakhyeong | persegi panjang | 999999 |
-| 13542 | 직승기 | jikseunggi | helikopter | 999999 |
-| 13543 | 직승비행기 | jikseungbihaenggi | helikopter | 999999 |
-| 13544 | 직업 | jigeop | kerjaan | 1573 |
-| 13545 | 직업안전보건 | jigeobanjeonbogeon | kesehatan dan keselamatan kerja | 999999 |
-| 13546 | 직원 | jigwon | pegawai | 1361 |
-| 13547 | 직위 | jigwi | fungsi | 10243 |
-| 13548 | 직장 | jikjang | rektum | 1873 |
-| 13549 | 직접의 | jikjeobui | menyutradarai | 999999 |
-| 13550 | 직접적 | jikjeopjeok | menyutradarai | 999999 |
-| 13551 | 직접화법 | jikjeophwabeop | wacana langsung | 999999 |
-| 13552 | 진 | jin | jins | 242 |
-| 13553 | 진가를 알다 | jingareul alda | menghargai | 999999 |
-| 13554 | 진공 | jingong | hampa udara | 8274 |
-| 13555 | 진공청소기 | jingongcheongsogi | penghisap debu | 999999 |
-| 13556 | 진급 | jingeup | kenaikan pangkat | 15419 |
-| 13557 | 진단 | jindan | diagnosis | 2779 |
-| 13558 | 진달래 | jindalrae | saliyah | 18007 |
-| 13559 | 진동 | jindong | vibrasi | 4690 |
-| 13560 | 진동수 | jindongsu | frekuensi | 999999 |
-| 13561 | 진드기 | jindeugi | caplak | 18008 |
-| 13562 | 진리 | jinri | biner | 3647 |
-| 13563 | 진성 | jinseong | merkurius | 11575 |
-| 13564 | 진술 | jinsul | pernyataan | 4223 |
-| 13565 | 진실 | jinsil | kebenaran | 1574 |
-| 13566 | 진실게임 | jinsilgeim | jujur berani | 999999 |
-| 13567 | 진실의 | jinsirui | benar | 999999 |
-| 13568 | 진실하다 | jinsilhada | ikhlas | 999999 |
-| 13569 | 진압 | jinap | represi | 5548 |
-| 13570 | 진앙 | jinang | episenter | 999999 |
-| 13571 | 진원 | jinwon | hiposentrum | 16808 |
-| 13572 | 진자 | jinja | bandul | 17768 |
-| 13573 | 진정제 | jinjeongje | obat penenang | 999999 |
-| 13574 | 진주 | jinju | mutiara | 3707 |
-| 13575 | 진주모 | jinjumo | indung mutiara | 999999 |
-| 13576 | 진주층 | jinjucheung | indung mutiara | 999999 |
-| 13577 | 진지 | jinji | makanan | 2447 |
-| 13578 | 진짜 | jinjja | ajigila! | 221 |
-| 13579 | 진짜의 | jinjjaui | tulen | 999999 |
-| 13580 | 진찰 | jinchal | pemeriksaan | 17053 |
-| 13581 | 진취력 | jinchwiryeok | inisiatif | 999999 |
-| 13582 | 진취성 | jinchwiseong | inisiatif | 999999 |
-| 13583 | 진통제 | jintongje | analgesik | 11928 |
-| 13584 | 진폐 | jinpye | pneumokoniosis | 999999 |
-| 13585 | 진폐증 | jinpyejeung | pneumokoniosis | 999999 |
-| 13586 | 진폭 조음 | jinpok joeum | modulasi amplitudo | 999999 |
-| 13587 | 진핵생물 | jinhaeksaengmul | eukaryota | 999999 |
-| 13588 | 진행자 | jinhaengja | penyiar | 10698 |
-| 13589 | 진형 | jinhyeong | formasi | 23359 |
-| 13590 | 진혼가 | jinhonga | rekuiem | 999999 |
-| 13591 | 진화 | jinhwa | evolusi | 2254 |
-| 13592 | 진화발생생물학 | jinhwabalsaengsaengmulhak | biologi perkembangan evolusioner | 999999 |
-| 13593 | 진화생물학 | jinhwasaengmulhak | biologi evolusioner | 999999 |
-| 13594 | 진흙 | jinheuk | lumpur | 10092 |
-| 13595 | 진흙 사태 | jinheuk satae | lumpur longsor | 999999 |
-| 13596 | 질 | jil | kualitas | 427 |
-| 13597 | 질량 | jilryang | misa | 8813 |
-| 13598 | 질량 중심 | jilryang jungsim | titik berat | 999999 |
-| 13599 | 질량수 | jilryangsu | nomor massa | 999999 |
-| 13600 | 질문 | jilmun | pertanyaan | 611 |
-| 13601 | 질문 있다 | jilmun itda | saya punya pertanyaan | 999999 |
-| 13602 | 질문 있습니다 | jilmun itseupnida | saya punya pertanyaan | 999999 |
-| 13603 | 질문 있어요 | jilmun isseoyo | saya punya pertanyaan | 999999 |
-| 13604 | 질문하다 | jilmunhada | tanya | 999999 |
-| 13605 | 질병 | jilbyeong | penyakit | 2653 |
-| 13606 | 질산 | jilsan | asam nitrat | 999999 |
-| 13607 | 질서 | jilseo | aturan | 3580 |
-| 13608 | 질소 | jilso | nitrogen | 9072 |
-| 13609 | 질책하다 | jilchaekhada | menegur | 999999 |
-| 13610 | 질투 | jiltu | dengki | 4454 |
-| 13611 | 짐 | jim | kekalahan | 1204 |
-| 13612 | 짐바브웨 | jimbabeuwe | zimbabwe | 24286 |
-| 13613 | 짐수레 | jimsure | kereta | 999999 |
-| 13614 | 짐승 | jimseung | buas | 3510 |
-| 13615 | 짐치 | jimchi | kimci | 999999 |
-| 13616 | 집 | jip | rumah | 147 |
-| 13617 | 집게 | jipge | forsep | 21248 |
-| 13618 | 집게발 | jipgebal | cakar | 999999 |
-| 13619 | 집게손가락 | jipgesongarak | jari telunjuk | 999999 |
-| 13620 | 집단 | jipdan | komunitas | 1611 |
-| 13621 | 집단 면역 | jipdan myeonyeok | kekebalan kawanan | 999999 |
-| 13622 | 집단살해 | jipdansalhae | pembantaian | 999999 |
-| 13623 | 집단학살 | jipdanhaksal | pembantaian | 999999 |
-| 13624 | 집도마뱀붙이 | jipdomabaembuti | cecak kayu | 999999 |
-| 13625 | 집도의 | jipdoui | dokter bedah | 999999 |
-| 13626 | 집사 | jipsa | pelayan | 6290 |
-| 13627 | 집사람 | jipsaram | istri | 24962 |
-| 13628 | 집에 | jibe | rumah | 26945 |
-| 13629 | 집으로 | jibeuro | rumah | 999999 |
-| 13630 | 집적 회로 | jipjeok hoero | sirkuit terpadu | 999999 |
-| 13631 | 집전장치 | jipjeonjangchi | pantograf | 999999 |
-| 13632 | 집주인 | jipjuin | tuan tanah | 999999 |
-| 13633 | 집중 | jipjung | pumpunan | 1205 |
-| 13634 | 집중 치료실 | jipjung chiryosil | ruang perawatan intensif | 999999 |
-| 13635 | 집중력 | jipjungryeok | konsentrasi | 10699 |
-| 13636 | 집중하다 | jipjunghada | titik api | 999999 |
-| 13637 | 집쥐 | jipjwi | tikus got | 999999 |
-| 13638 | 집참새 | jipchamsae | burung gereja | 999999 |
-| 13639 | 집필 | jippil | penulisan | 7754 |
-| 13640 | 집합 | jiphap | himpunan | 6499 |
-| 13641 | 집합론 | jiphapron | teori himpunan | 999999 |
-| 13642 | 집행관 | jiphaenggwan | juru sita | 999999 |
-| 13643 | 집회 | jiphoe | unjuk rasa | 2545 |
-| 13644 | 짓다 | jitda | membangun | 999999 |
-| 13645 | 짓이기다 | jisigida | gebetan | 999999 |
-| 13646 | 징 | jing | gong | 3648 |
-| 13647 | 징거미 | jinggeomi | udang | 999999 |
-| 13648 | 징고이즘 | jinggoijeum | jingoisme | 999999 |
-| 13649 | 징벌 | jingbeol | hukuman | 18011 |
-| 13650 | 징벌하다 | jingbeolhada | menghukum | 999999 |
-| 13651 | 징병 | jingbyeong | wajib militer | 999999 |
-| 13652 | 징집병 | jingjipbyeong | rekrut | 999999 |
-| 13653 | 징후 | jinghu | gejala | 8950 |
-| 13654 | 짖다 | jitda | menggonggong | 999999 |
-| 13655 | 짙다 | jitda | kental | 999999 |
-| 13656 | 짚 | jip | jerami | 4455 |
-| 13657 | 짜다 | jjada | menenun | 999999 |
-| 13658 | 짜리 | jjari | tsar | 1979 |
-| 13659 | 짜임새 | jjaimsae | konteks | 26019 |
-| 13660 | 짝맞추기 | jjakmatchugi | tebakan | 999999 |
-| 13661 | 짝사랑 | jjaksarang | cinta tak berbalas | 8814 |
-| 13662 | 짝수의 | jjaksuui | rata | 999999 |
-| 13663 | 짠 | jjan | pelit | 6111 |
-| 13664 | 짠지 | jjanji | kimci | 999999 |
-| 13665 | 짧게 | jjalge | pendek | 999999 |
-| 13666 | 짧다 | jjalda | pendek | 999999 |
-| 13667 | 짧은 | jjalbeun | kependekan (dari) | 999999 |
-| 13668 | 짧은바늘 | jjalbeunbaneul | jarum jam | 999999 |
-| 13669 | 짧은부리참돌고래 | jjalbeunburi chamdolgorae | lumba-lumba | 999999 |
-| 13670 | 짬 | jjam | ruang | 17300 |
-| 13671 | 짬찌 | jjamjji | memek | 999999 |
-| 13672 | 짱깨 | jjangkkae | cina | 999999 |
-| 13673 | 짱꼴라 | jjangkkolra | cina | 999999 |
-| 13674 | 쩐다 | jjeonda | keren | 999999 |
-| 13675 | 쩨마 | jjema | tema | 999999 |
-| 13676 | 쪼리 | jjori | sandal jepit | 999999 |
-| 13677 | 쪽 | jjok | halaman | 514 |
-| 13678 | 쪽빛 | jjokbit | biru | 999999 |
-| 13679 | 쪽쪽이 | jjokjjogi | dot | 999999 |
-| 13680 | 쫄보 | jjolbo | memek | 999999 |
-| 13681 | 쫑즈 | jjongjeu | bacang | 999999 |
-| 13682 | 쫓다 | jjotda | mengejar | 999999 |
-| 13683 | 쭈그리다 | jjugeurida | gesper | 999999 |
-| 13684 | 쭉 | jjuk | sepanjang | 3956 |
-| 13685 | 쯔르나고라 | jjeureunagora | montenegro | 999999 |
-| 13686 | 쯤 | jjeum | sekitar | 687 |
-| 13687 | 쯧쯧 | jjeutjjeut | ckckck | 999999 |
-| 13688 | 찌푸리다 | jjipurida | memotong rumput | 999999 |
-| 13689 | 찍다 | jjikda | foto | 999999 |
-| 13690 | 찜기 | jjimgi | kapal uap | 999999 |
-| 13691 | 찜통 | jjimtong | kapal uap | 999999 |
-| 13692 | 찡그리다 | jjinggeurida | memotong rumput | 999999 |
-| 13693 | 찢기다 | jjitgida | robek | 999999 |
-| 13694 | 찢다 | jjitda | robek | 999999 |
-| 13695 | 찢어내다 | jjijeonaeda | robek | 999999 |
-| 13696 | 차 | cha | mobil | 142 |
-| 13697 | 차 열쇠 | cha yeolsoe | kunci mobil | 999999 |
-| 13698 | 차 의식 | cha uisik | upacara teh | 999999 |
-| 13699 | 차 키 | cha ki | kunci mobil | 999999 |
-| 13700 | 차 한 잔 | cha han jan | teh | 999999 |
-| 13701 | 차가타이 | chagatai | chagatai | 999999 |
-| 13702 | 차가타이어 | chagataieo | chagatai | 999999 |
-| 13703 | 차갑다 | chagapda | dingin | 999999 |
-| 13704 | 차고 | chago | garasi | 14315 |
-| 13705 | 차관 | chagwan | menteri muda | 5932 |
-| 13706 | 차금 | chageum | utang | 999999 |
-| 13707 | 차기 | chagi | tendangan | 4850 |
-| 13708 | 차다 | chada | dingin | 999999 |
-| 13709 | 차단기 | chadangi | pemutus daya | 22115 |
-| 13710 | 차도 | chado | jalur | 17771 |
-| 13711 | 차량 | charyang | kendaraan | 899 |
-| 13712 | 차량 번호판 | charyang beonhopan | pelat | 999999 |
-| 13713 | 차례 | charye | giliran | 1175 |
-| 13714 | 차륜 | charyun | roda | 999999 |
-| 13715 | 차르 | chareu | tsar | 999999 |
-| 13716 | 차마당 | chamadang | lapangan parkir | 999999 |
-| 13717 | 차별 | chabyeol | diskriminasi | 1453 |
-| 13718 | 차수 | chasu | sarjana | 25676 |
-| 13719 | 차슈 | chasyu | babi panggang merah | 999999 |
-| 13720 | 차예단 | chayedan | telur pindang | 999999 |
-| 13721 | 차요테 | chayote | labu siam | 999999 |
-| 13722 | 차용어 | chayongeo | kata serapan | 999999 |
-| 13723 | 차용자 | chayongja | peminjam | 999999 |
-| 13724 | 차원 | chawon | matra | 1575 |
-| 13725 | 차이 | chai | perbedaan | 751 |
-| 13726 | 차이나드레스 | chainadeureseu | congsam | 999999 |
-| 13727 | 차이나타운 | chainataun | pecinan | 18504 |
-| 13728 | 차이니스 타이베이 | chainiseu taibei | tionghoa taipei | 999999 |
-| 13729 | 차이브 | chaibeu | lokio | 999999 |
-| 13730 | 차이콥스키 | chaikopseuki | tchaikovsky | 999999 |
-| 13731 | 차임 | chaim | sewa | 26022 |
-| 13732 | 차장 | chajang | kondektur | 6501 |
-| 13733 | 차점자 | chajeomja | juara kedua | 999999 |
-| 13734 | 차주전자 | chajujeonja | poci | 999999 |
-| 13735 | 차징 | chajing | biaya | 999999 |
-| 13736 | 차축 | chachuk | gandar | 999999 |
-| 13737 | 차크라 | chakeura | cakra | 999999 |
-| 13738 | 차트 | chateu | diagram | 1362 |
-| 13739 | 차표 | chapyo | tiket | 999999 |
-| 13740 | 착각 | chakgak | kesalahan | 3957 |
-| 13741 | 착륙 | chakryuk | pendaratan | 5014 |
-| 13742 | 착수금 | chaksugeum | uang muka | 999999 |
-| 13743 | 착신음 | chaksineum | nada dering | 999999 |
-| 13744 | 착암기 | chagamgi | palu godam | 999999 |
-| 13745 | 착오 | chago | kesalahan | 10093 |
-| 13746 | 착즙기 | chakjeupgi | pengejus | 999999 |
-| 13747 | 착하다 | chakhada | baik | 999999 |
-| 13748 | 착함 | chakham | baik | 999999 |
-| 13749 | 찬가 | changa | gita puja | 999999 |
-| 13750 | 찬미가 | chanmiga | gita puja | 999999 |
-| 13751 | 찬송가 | chansongga | gita puja | 19243 |
-| 13752 | 찬스 | chanseu | kesempatan | 9366 |
-| 13753 | 찬장 | chanjang | lemari | 999999 |
-| 13754 | 찰흙 | chalheuk | tanah liat | 999999 |
-| 13755 | 참 | cham | sangat | 379 |
-| 13756 | 참가 | chamga | keikutsertaan | 1145 |
-| 13757 | 참가자 | chamgaja | peserta | 3266 |
-| 13758 | 참가하다 | chamgahada | ambil bagian | 999999 |
-| 13759 | 참거짓 | chamgeojit | biner | 999999 |
-| 13760 | 참고 | chamgo | rujukan | 766 |
-| 13761 | 참고래 | chamgorae | ikan paus | 999999 |
-| 13762 | 참깨 | chamkkae | wijen | 20659 |
-| 13763 | 참나무속 | chamnamusok | ek | 999999 |
-| 13764 | 참다 | chamda | ambil | 999999 |
-| 13765 | 참대순 | chamdaesun | rebung | 999999 |
-| 13766 | 참되다 | chamdoeda | benar | 999999 |
-| 13767 | 참별고기 | chambyeolgogi | ikan | 999999 |
-| 13768 | 참빗 | cham bit | sisir | 999999 |
-| 13769 | 참사 | chamsa | bencana | 4692 |
-| 13770 | 참새 | chamsae | burung gereja | 15669 |
-| 13771 | 참수 | chamsu | pemancungan | 19530 |
-| 13772 | 참을성 | chameulseong | kesabaran | 23660 |
-| 13773 | 참을성 있는 | chameulseong itneun | sabar | 999999 |
-| 13774 | 참조 | chamjo | rujukan | 2390 |
-| 13775 | 참호 | chamho | palung | 20937 |
-| 13776 | 참회 | chamhoe | pengakuan | 17055 |
-| 13777 | 찹 수이 | chap sui | capcai | 999999 |
-| 13778 | 찹쌀 | chapssal | beras ketan | 22119 |
-| 13779 | 찻숟가락 | chatsutgarak | sendok teh | 999999 |
-| 13780 | 찻잎 | chasip | teh | 999999 |
-| 13781 | 찻잔 | chatjan | cawan | 21555 |
-| 13782 | 찻주전자 | chatjujeonja | poci | 999999 |
-| 13783 | 찻집 | chatjip | kedai teh | 18260 |
-| 13784 | 창 | chang | ventilasi | 1454 |
-| 13785 | 창강 | changgang | sungai panjang | 999999 |
-| 13786 | 창고 | changgo | gudang | 4095 |
-| 13787 | 창공 | changgong | langit | 999999 |
-| 13788 | 창구 | changgu | ventilasi | 9804 |
-| 13789 | 창녀 | changnyeo | pekerja seks komersial | 11409 |
-| 13790 | 창던지기 | changdeonjigi | lempar lembing | 999999 |
-| 13791 | 창립 | changrip | yayasan | 5184 |
-| 13792 | 창립자 | changripja | peletak dasar | 19245 |
-| 13793 | 창문 | changmun | ventilasi | 3584 |
-| 13794 | 창백한 | changbaekhan | pucat | 999999 |
-| 13795 | 창설 | changseol | yayasan | 9367 |
-| 13796 | 창설자 | changseolja | peletak dasar | 999999 |
-| 13797 | 창세기 | changsegi | kitab kejadian | 12875 |
-| 13798 | 창의력 | changuiryeok | kreativitas | 18505 |
-| 13799 | 창자 | changja | usus | 21255 |
-| 13800 | 창작 | changjak | penciptaan | 2991 |
-| 13801 | 창작물 | changjakmul | ciptaan | 16812 |
-| 13802 | 창작품 | changjakpum | ciptaan | 999999 |
-| 13803 | 창조 | changjo | penciptaan | 2097 |
-| 13804 | 창조력 | changjoryeok | kreativitas | 999999 |
-| 13805 | 창조자 | changjoja | kreator | 19806 |
-| 13806 | 창조하다 | changjohada | menciptakan | 999999 |
-| 13807 | 찾기 | chatgi | mencari | 999999 |
-| 13808 | 찾다 | chatda | mencari | 999999 |
-| 13809 | 찾아가다 | chajagada | kunjung | 999999 |
-| 13810 | 채가다 | chaegada | menculik | 999999 |
-| 13811 | 채권 | chaegwon | obligasi | 6112 |
-| 13812 | 채권자 | chaegwonja | kreditor | 11759 |
-| 13813 | 채널 | chaeneol | stasiun | 1421 |
-| 13814 | 채널 제도 | chaeneol jedo | kepulauan channel | 999999 |
-| 13815 | 채석장 | chaeseokjang | tambang | 999999 |
-| 13816 | 채소 | chaeso | sayuran | 6705 |
-| 13817 | 채심 | chaesim | sawi hijau | 999999 |
-| 13818 | 채용 | chaeyong | rekrutmen | 3113 |
-| 13819 | 채우다 | chaeuda | penuh | 999999 |
-| 13820 | 채찍 | chaejjik | cambuk | 12877 |
-| 13821 | 채찍질하다 | chaejjikjilhada | mencambuk | 999999 |
-| 13822 | 채층 | chaecheung | kromosfer | 999999 |
-| 13823 | 채팅 | chaeting | obrolan | 3450 |
-| 13824 | 채팅방 | chaetingbang | ruang ngobrol | 999999 |
-| 13825 | 채플 | chaepeul | kapel | 22120 |
-| 13826 | 책 | chaek | buku | 484 |
-| 13827 | 책꽂이 | chaekkkoji | rak buku | 999999 |
-| 13828 | 책방 | chaekbang | toko buku | 19807 |
-| 13829 | 책벌레 | chaekbeolre | kutu buku | 999999 |
-| 13830 | 책상 | 책상 | meja | 3512 |
-| 13831 | 책을 | chaegeul | buku | 26947 |
-| 13832 | 책의 고정축 | chaegui gojeongchuk | grup | 999999 |
-| 13833 | 책임 | chaegim | tanggung jawab | 882 |
-| 13834 | 책임 있는 | chaegim itneun | bertanggung jawab | 999999 |
-| 13835 | 책장 | chaekjang | rak buku | 9649 |
-| 13836 | 챌린지 | chaelrinji | tantangan | 6113 |
-| 13837 | 챔피언 | chaempieon | pemenang | 2147 |
-| 13838 | 챔피언십 | chaempieonsip | kejuaraan | 8688 |
-| 13839 | 처격 | cheogyeok | lokatif | 999999 |
-| 13840 | 처녀 | cheonyeo | gadis | 5934 |
-| 13841 | 처럼 | cheoreom | seperti | 199 |
-| 13842 | 처리 | cheori | transaksi | 736 |
-| 13843 | 처방 | cheobang | resep | 5186 |
-| 13844 | 처방전 | cheobangjeon | resep dokter | 18262 |
-| 13845 | 처벌 | cheobeol | hukuman | 2654 |
-| 13846 | 처벌하다 | cheobeolhada | menghukum | 999999 |
-| 13847 | 처신하다 | cheosinhada | tindakan | 999999 |
-| 13848 | 처음 | cheoeum | mulai | 275 |
-| 13849 | 처음 뵙겠습니다 | cheoeum boepgetseupnida | apa kabar | 999999 |
-| 13850 | 처음의 | cheoeumui | orisinal | 999999 |
-| 13851 | 처자 | cheoja | gadis | 19532 |
-| 13852 | 처지 | cheoji | situasi | 5935 |
-| 13853 | 처형대 | cheohyeongdae | perancah | 999999 |
-| 13854 | 척도 | cheokdo | tangga nada | 10398 |
-| 13855 | 척수 | cheoksu | sumsum tulang belakang | 13268 |
-| 13856 | 척추 | cheokchu | bertulang belakang | 5550 |
-| 13857 | 척추동물 | cheokchudongmul | vertebrata | 999999 |
-| 13858 | 척후 | cheokhu | pramuka | 999999 |
-| 13859 | 천 | cheon | seribu | 348 |
-| 13860 | 천거 | cheongeo | rekomendasi | 999999 |
-| 13861 | 천구 | cheongu | bola langit | 999999 |
-| 13862 | 천국 | cheonguk | surga | 2351 |
-| 13863 | 천국의 | cheongugui | bagai langit | 999999 |
-| 13864 | 천궁도 | cheongungdo | horoskop | 999999 |
-| 13865 | 천년 | cheonnyeon | milenium | 999999 |
-| 13866 | 천년기 | cheonnyeongi | milenium | 999999 |
-| 13867 | 천당 | cheondang | surga | 999999 |
-| 13868 | 천둥 | cheondung | guntur | 9650 |
-| 13869 | 천둥이 울리다 | cheondungi ulrida | guntur | 999999 |
-| 13870 | 천랑성 | cheonrangseong | sirius | 999999 |
-| 13871 | 천마 | cheonma | kuda semberani | 23980 |
-| 13872 | 천막 | cheonmak | tenda | 15215 |
-| 13873 | 천만에요 | cheonmaneyo | terima kasih kembali | 999999 |
-| 13874 | 천만의 말씀입니다 | cheonmanui malsseumipnida | terima kasih kembali | 999999 |
-| 13875 | 천만장자 | cheonmanjangja | jutawan besar | 999999 |
-| 13876 | 천문관 | cheonmungwan | planetarium | 999999 |
-| 13877 | 천문대 | cheonmundae | observatorium | 21256 |
-| 13878 | 천문학 | cheonmunhak | astronomi | 11580 |
-| 13879 | 천문학자 | cheonmunhakja | astronom | 18978 |
-| 13880 | 천부 | cheonbu | bapa | 22751 |
-| 13881 | 천분 | cheonbun | hadiah | 999999 |
-| 13882 | 천사 | cheonsa | apsari | 2352 |
-| 13883 | 천산갑 | cheonsangap | trenggiling | 999999 |
-| 13884 | 천색 | cheonsaek | biru langit | 999999 |
-| 13885 | 천식 | cheonsik | asma | 11581 |
-| 13886 | 천연가스 | cheonyeongaseu | gas alam | 15216 |
-| 13887 | 천연자원 | cheonyeonjawon | sumber daya alam | 999999 |
-| 13888 | 천왕성 | cheonwangseong | uranus | 999999 |
-| 13889 | 천일염 | cheoniryeom | garam | 999999 |
-| 13890 | 천장 | cheonjang | langit-langit | 5187 |
-| 13891 | 천재 | cheonjae | genius | 2992 |
-| 13892 | 천적 | cheonjeok | pemangsa | 23367 |
-| 13893 | 천주교 | cheonjugyo | gereja katolik | 7892 |
-| 13894 | 천지 | cheonji | oasis | 5270 |
-| 13895 | 천천히 | cheoncheonhi | pelan-pelan | 2391 |
-| 13896 | 천체물리학 | cheonchemulrihak | astrofisika | 999999 |
-| 13897 | 천치 | cheonchi | bodoh | 999999 |
-| 13898 | 천칭 | cheonching | timbangan | 999999 |
-| 13899 | 천황 | cheonhwang | kaisar | 14732 |
-| 13900 | 철 | cheol | musim | 2255 |
-| 13901 | 철갑 | cheolgap | zirah | 999999 |
-| 13902 | 철갑기병 | cheolgapgibyeong | katafrak | 999999 |
-| 13903 | 철갑상어 | cheolgapsangeo | setur | 999999 |
-| 13904 | 철도 | cheoldo | rel | 2993 |
-| 13905 | 철도역 | cheoldoyeok | stasiun kereta api | 999999 |
-| 13906 | 철도차량 | cheoldocharyang | bakal pelanting | 999999 |
-| 13907 | 철사 | cheolsa | kawat | 21257 |
-| 13908 | 철수 | cheolsu | mundur | 3381 |
-| 13909 | 철의 장막 | cheorui jangmak | tirai besi | 999999 |
-| 13910 | 철자법 | cheoljabeop | ortografi | 999999 |
-| 13911 | 철자하다 | cheoljahada | mengeja | 999999 |
-| 13912 | 철조망 | cheoljomang | kawat | 22430 |
-| 13913 | 철학 | cheolhak | filsafat | 2256 |
-| 13914 | 철학자 | cheolhakja | filsuf | 8817 |
-| 13915 | 첨단 | cheomdan | keadaan mutakhir | 6389 |
-| 13916 | 첨단 기술 | cheomdan gisul | keadaan mutakhir | 999999 |
-| 13917 | 첨서 | cheomseo | celurut | 999999 |
-| 13918 | 첩 | cheop | selir | 10541 |
-| 13919 | 첩보 | cheopbo | intelijen | 9369 |
-| 13920 | 첩어 | cheobeo | reduplikasi | 999999 |
-| 13921 | 첩자 | cheopja | mata-mata | 23664 |
-| 13922 | 첫 번째 | cheot beonjjae | pertama | 999999 |
-| 13923 | 첫눈에 반한 사랑 | cheotnune banhan sarang | cinta pada pandangan pertama | 999999 |
-| 13924 | 첫사랑 | cheotsarang | cinta pertama | 999999 |
-| 13925 | 첫째 | cheotjjae | pertama | 3267 |
-| 13926 | 청 | cheong | ofisi | 1266 |
-| 13927 | 청각 | cheonggak | pendengaran | 8279 |
-| 13928 | 청금석 | cheonggeumseok | lazuardi | 999999 |
-| 13929 | 청년 | cheongnyeon | pemuda | 1767 |
-| 13930 | 청년기 | cheongnyeongi | adolesens | 999999 |
-| 13931 | 청능학 | cheongneunghak | audiologi | 999999 |
-| 13932 | 청동 | cheongdong | perunggu | 20942 |
-| 13933 | 청동기 시대 | cheongdonggi sidae | zaman perunggu | 999999 |
-| 13934 | 청동색 | cheongdongsaek | perunggu | 999999 |
-| 13935 | 청량음료 | cheongryangeumryo | minuman ringan | 999999 |
-| 13936 | 청량제 | cheongryangje | angin segar | 999999 |
-| 13937 | 청력 | cheongryeok | pendengaran | 18263 |
-| 13938 | 청록색 | cheongroksaek | nilangsuka | 999999 |
-| 13939 | 청룡열차 | cheongryongyeolcha | kereta luncur | 999999 |
-| 13940 | 청문회 | cheongmunhoe | mendengar | 7391 |
-| 13941 | 청바지 | cheongbaji | jins | 9941 |
-| 13942 | 청새치 | cheongsaechi | setuhuk | 999999 |
-| 13943 | 청색증 | cheongsaekjeung | sianosis | 999999 |
-| 13944 | 청소기 | cheongsogi | penghisap debu | 8953 |
-| 13945 | 청소년 비행 | cheongsonyeon bihaeng | kenakalan remaja | 999999 |
-| 13946 | 청소하다 | cheongsohada | bersih | 999999 |
-| 13947 | 청원 | cheongwon | petisi | 5551 |
-| 13948 | 청진 | cheongjin | auskultasi | 999999 |
-| 13949 | 청진기 | cheongjingi | stetoskop | 999999 |
-| 13950 | 청천벽력 | cheongcheonbyeokryeok | petir di siang bolong | 999999 |
-| 13951 | 청첩 | cheongcheop | undangan | 999999 |
-| 13952 | 청첩장 | cheongcheopjang | undangan | 23668 |
-| 13953 | 청춘 | cheongchun | pemuda | 2883 |
-| 13954 | 청춘기 | cheongchungi | adolesens | 999999 |
-| 13955 | 청취 | cheongchwi | kemampuan mendengar | 13068 |
-| 13956 | 청취자 | cheongchwija | pendengar | 18016 |
-| 13957 | 청하다 | cheonghada | minta | 999999 |
-| 13958 | 청해 | cheonghae | qinghai | 20349 |
-| 13959 | 체 | che | pengayak | 1738 |
-| 13960 | 체격 | chegyeok | sosok | 13683 |
-| 13961 | 체계 | chegye | sistem | 1547 |
-| 13962 | 체다 치즈 | cheda chijeu | keju cheddar | 999999 |
-| 13963 | 체리 | cheri | ceri | 6193 |
-| 13964 | 체면 | chemyeon | muka | 16101 |
-| 13965 | 체면을 잃다 | chemyeoneul ilta | kehilangan muka | 999999 |
-| 13966 | 체벌 | chebeol | hukuman badan | 19247 |
-| 13967 | 체셔 치즈 | chesyeo chijeu | keju cheshire | 999999 |
-| 13968 | 체스 | cheseu | catur | 6194 |
-| 13969 | 체스꼬 | cheseukko | republik ceko | 999999 |
-| 13970 | 체스보드 | cheseubodeu | papan catur | 999999 |
-| 13971 | 체스판 | cheseupan | papan catur | 999999 |
-| 13972 | 체신소 | chesinso | kantor pos | 999999 |
-| 13973 | 체액 | cheaek | cairan tubuh | 17306 |
-| 13974 | 체온계 | cheongye | pengukur suhu | 999999 |
-| 13975 | 체육 | cheyuk | pendidikan jasmani | 2257 |
-| 13976 | 체육관 | cheyukgwan | gimnasium | 2884 |
-| 13977 | 체인 | chein | rantai | 4529 |
-| 13978 | 체인톱 | cheintop | gergaji rantai | 999999 |
-| 13979 | 체재 | chejae | kediaman | 23052 |
-| 13980 | 체제 | cheje | rezim | 1710 |
-| 13981 | 체조 | chejo | senam | 7505 |
-| 13982 | 체중 | chejung | berat | 5756 |
-| 13983 | 체질 | chejil | resam tubuh | 9073 |
-| 13984 | 체질량 지수 | chejilryang jisu | indeks massa tubuh | 999999 |
-| 13985 | 체커 | chekeo | dam | 999999 |
-| 13986 | 체코 | cheko | republik ceko | 9230 |
-| 13987 | 체코 공화국 | cheko gonghwaguk | republik ceko | 999999 |
-| 13988 | 체코 사람 | cheko saram | ceko | 999999 |
-| 13989 | 체코어 | chekoeo | ceko | 999999 |
-| 13990 | 체코인 | chekoin | ceko | 999999 |
-| 13991 | 체크메이트 | chekeumeiteu | syahmat | 25682 |
-| 13992 | 체크인하다 | chekeuinhada | lapor masuk | 999999 |
-| 13993 | 체험 | cheheom | pengalaman | 2302 |
-| 13994 | 첸돌 | chendol | cendol | 999999 |
-| 13995 | 첼라 | chelra | kungris | 999999 |
-| 13996 | 첼로 | chelro | selo | 12503 |
-| 13997 | 첼리스트 | chelriseuteu | selis | 999999 |
-| 13998 | 초 | cho | detik | 387 |
-| 13999 | 초강대국 | chogangdaeguk | adikuasa | 999999 |
-| 14000 | 초강산 | chogangsan | superasam | 999999 |
-| 14001 | 초고층 건물 | chogocheung geonmul | pencakar langit | 999999 |
-| 14002 | 초국가적 | chogukgajeok | supranasional | 999999 |
-| 14003 | 초기화 | chogihwa | inisialisasi | 999999 |
-| 14004 | 초대 | chodae | undangan | 1517 |
-| 14005 | 초대국 | chodaeguk | adikuasa | 999999 |
-| 14006 | 초대장 | chodaejang | undangan | 10875 |
-| 14007 | 초대하다 | chodaehada | mengundang | 999999 |
-| 14008 | 초등학교 | chodeunghakgyo | sekolah dasar | 999999 |
-| 14009 | 초록 | chorok | hijau | 6020 |
-| 14010 | 초록불 | chorokbul | lampu hijau | 999999 |
-| 14011 | 초록색 | choroksaek | hijau | 6806 |
-| 14012 | 초록의 | chorogui | hijau | 999999 |
-| 14013 | 초목 | chomok | pertanaman | 999999 |
-| 14014 | 초밥 | chobap | sushi | 10400 |
-| 14015 | 초보자 | choboja | pemula | 17308 |
-| 14016 | 초산 | chosan | asam nitrat | 999999 |
-| 14017 | 초상 | chosang | potret | 15673 |
-| 14018 | 초상화 | chosanghwa | potret | 11234 |
-| 14019 | 초소형 전자계산기 | chosohyeong jeonjagyesangi | komputer mikro | 999999 |
-| 14020 | 초시계 | chosigye | jam sukat | 999999 |
-| 14021 | 초식동물 | chosikdongmul | herbivor | 999999 |
-| 14022 | 초신성 | chosinseong | supernova | 999999 |
-| 14023 | 초심리학 | chosimrihak | parapsikologi | 999999 |
-| 14024 | 초심자 | chosimja | pemula | 999999 |
-| 14025 | 초월 | chowol | transendental | 5856 |
-| 14026 | 초인종 | choinjong | bel pintu | 19534 |
-| 14027 | 초자연적인 | chojayeonjeogin | adikodrati | 999999 |
-| 14028 | 초점 | chojeom | titik api | 4096 |
-| 14029 | 초지 | choji | halaman rumput | 999999 |
-| 14030 | 초침 | chochim | jarum detik | 999999 |
-| 14031 | 초코 | choko | cokelat | 9653 |
-| 14032 | 초코색 | chokosaek | coklat | 999999 |
-| 14033 | 초콜렛 | chokolret | cokelat | 11584 |
-| 14034 | 초콜릿 | chokolrit | cokelat | 4530 |
-| 14035 | 초콜릿색 | chokolritsaek | coklat | 999999 |
-| 14036 | 초혜 | chohye | sandal | 999999 |
-| 14037 | 촉각 | chokgak | sentuhan | 23369 |
-| 14038 | 촉대 | chokdae | kandil | 999999 |
-| 14039 | 촉매 | chokmae | katalis | 13883 |
-| 14040 | 촉지 | chokji | pedipalpus | 999999 |
-| 14041 | 촌락 | chonrak | desa | 999999 |
-| 14042 | 촌스러운 | chonseureoun | kampungan | 999999 |
-| 14043 | 촌충 | chonchung | cacing pita | 999999 |
-| 14044 | 촛대 | chotdae | kandil | 999999 |
-| 14045 | 촛불 | chotbul | cahaya lilin | 3960 |
-| 14046 | 총 | chong | pistol | 338 |
-| 14047 | 총각 | chonggak | selibat | 12504 |
-| 14048 | 총검 | chonggeom | sangkur | 999999 |
-| 14049 | 총대주교 | chongdaejugyo | patriark | 999999 |
-| 14050 | 총독 | chongdok | gubernur jenderal | 10702 |
-| 14051 | 총력전 | chongryeokjeon | perang total | 999999 |
-| 14052 | 총리 | chongri | perdana menteri | 2548 |
-| 14053 | 총비서 | chongbiseo | sekretaris jenderal | 999999 |
-| 14054 | 총사령관 | chongsaryeonggwan | panglima tertinggi | 21562 |
-| 14055 | 총서기 | chongseogi | sekretaris jenderal | 999999 |
-| 14056 | 총선 | chongseon | pemilihan umum | 4783 |
-| 14057 | 총선거 | chongseongeo | pemilihan umum | 25318 |
-| 14058 | 총성 | chongseong | laporan | 23984 |
-| 14059 | 총신 | chongsin | laras bedil | 24973 |
-| 14060 | 총알 | chongal | peluru | 7507 |
-| 14061 | 총열 | chongyeol | laras bedil | 999999 |
-| 14062 | 총탄 | chongtan | peluru | 24622 |
-| 14063 | 총통 | chongtong | presiden | 9370 |
-| 14064 | 촬영 | chwaryeong | bioskop | 670 |
-| 14065 | 촬영소 | chwaryeongso | apartemen studio | 999999 |
-| 14066 | 촬영하다 | chwaryeonghada | foto | 999999 |
-| 14067 | 최고 | choego | teratas | 330 |
-| 14068 | 최고 기록 | choego girok | rekor | 999999 |
-| 14069 | 최고 법원 | choego beobwon | mahkamah agung | 999999 |
-| 14070 | 최고 재판소 | choego jaepanso | mahkamah agung | 999999 |
-| 14071 | 최고경영자 | choegogyeongyeongja | direktur utama | 999999 |
-| 14072 | 최고경영책임자 | choegogyeongyeongchaegimja | direktur utama | 999999 |
-| 14073 | 최고존재 | choegojonjae | makhluk tertinggi | 999999 |
-| 14074 | 최근 | choegeun | baru saja | 1005 |
-| 14075 | 최대공약수 | choedaegongyaksu | faktor persekutuan terbesar | 999999 |
-| 14076 | 최빈값 | choebingap | modus | 999999 |
-| 14077 | 최상 | choesang | teratas | 7756 |
-| 14078 | 최소공배수 | choesogongbaesu | kelipatan persekutuan terkecil | 999999 |
-| 14079 | 최소한 | choesohan | minimal | 2937 |
-| 14080 | 최신 | choesin | keadaan mutakhir | 3056 |
-| 14081 | 최신 소식 | choesin sosik | pembaruan | 999999 |
-| 14082 | 최애 | choeae | kesukaan | 999999 |
-| 14083 | 최음제 | choeeumje | afrodisiak | 26752 |
-| 14084 | 최저임금 | choejeoimgeum | upah minimum | 999999 |
-| 14085 | 최초 | choecho | pertama | 900 |
-| 14086 | 최후의 만찬 | choehuui manchan | perjamuan terakhir | 999999 |
-| 14087 | 최후의 수단 | choehuui sudan | cara pamungkas | 999999 |
-| 14088 | 최후의 심판 | choehuui simpan | hari kiamat | 999999 |
-| 14089 | 최후통첩 | choehutongcheop | ultimatum | 999999 |
-| 14090 | 쵸콜레트 | chyokolreteu | cokelat | 999999 |
-| 14091 | 추 | chu | pemberat | 2655 |
-| 14092 | 추가 | chuga | penambahan | 568 |
-| 14093 | 추가분 | chugabun | penambahan | 999999 |
-| 14094 | 추격 | chugyeok | pengejaran | 7392 |
-| 14095 | 추계 | chugye | musim gugur | 12880 |
-| 14096 | 추골 | chugol | palu | 999999 |
-| 14097 | 추구 | chugu | mengejar | 3585 |
-| 14098 | 추구하다 | chuguhada | mencari | 999999 |
-| 14099 | 추구하여 | chuguhayeo | setelah | 999999 |
-| 14100 | 추다 | chuda | menari | 999999 |
-| 14101 | 추로 | churo | curo | 999999 |
-| 14102 | 추로스 | churoseu | curo | 999999 |
-| 14103 | 추밀원 | chumirwon | dewan penasihat | 999999 |
-| 14104 | 추방 | chubang | pengasingan | 5758 |
-| 14105 | 추상적 | chusangjeok | ikhtisar | 999999 |
-| 14106 | 추세 | chuse | kecenderungan | 7508 |
-| 14107 | 추악하다 | chuakhada | odoh | 999999 |
-| 14108 | 추억 | chueok | memori | 2393 |
-| 14109 | 추위 | chuwi | dingin | 8281 |
-| 14110 | 추장 | chujang | kepala suku | 20947 |
-| 14111 | 추진기 | chujingi | baling-baling | 999999 |
-| 14112 | 추천 | chucheon | rekomendasi | 506 |
-| 14113 | 추측 | chucheuk | tebakan | 3774 |
-| 14114 | 추측하다 | chucheukhada | kira | 999999 |
-| 14115 | 축 | chuk | poros | 2550 |
-| 14116 | 축구 | chukgu | sepakbola | 737 |
-| 14117 | 축구공 | chukgugong | bola sepak | 24626 |
-| 14118 | 축배 | chukbae | roti panggang | 999999 |
-| 14119 | 축복 | chukbok | karunia | 4034 |
-| 14120 | 축복하다 | chukbokhada | berkat | 999999 |
-| 14121 | 축사 | chuksa | kandang | 17776 |
-| 14122 | 축약 | chugyak | penyingkatan | 999999 |
-| 14123 | 축음기 | chugeumgi | fonograf | 999999 |
-| 14124 | 축일 | chugil | festival | 999999 |
-| 14125 | 축적자 | chukjeokja | akumulator | 999999 |
-| 14126 | 축적하다 | chukjeokhada | akumulasi | 999999 |
-| 14127 | 축전기 | chukjeongi | kapasitor | 999999 |
-| 14128 | 축제 | chukje | festival | 1612 |
-| 14129 | 축제일 | chukjeil | liburan | 999999 |
-| 14130 | 축축하다 | chukchukhada | lembap | 999999 |
-| 14131 | 축축한 | chukchukhan | lembap | 999999 |
-| 14132 | 축치해 | chukchihae | laut chukchi | 999999 |
-| 14133 | 축하하다 | chukhahada | merayakan | 999999 |
-| 14134 | 축하합니다 | chukhahapnida | selamat | 999999 |
-| 14135 | 축하해요 | chukhahaeyo | selamat | 999999 |
-| 14136 | 춘계 | chungye | musim semi | 23672 |
-| 14137 | 춘약 | chunyak | afrodisiak | 999999 |
-| 14138 | 춘절 | chunjeol | sincia | 999999 |
-| 14139 | 출구 | chulgu | jalan keluar | 3586 |
-| 14140 | 출납계 | chulnapgye | bendahara | 999999 |
-| 14141 | 출렁쇠 | chulreongsoe | pegas | 999999 |
-| 14142 | 출마하다 | chulmahada | lari | 999999 |
-| 14143 | 출발 | chulbal | keberangkatan | 1363 |
-| 14144 | 출발하다 | chulbalhada | berangkat | 999999 |
-| 14145 | 출산 | chulsan | pelahiran | 4225 |
-| 14146 | 출산하다 | chulsanhada | punya | 999999 |
-| 14147 | 출생 | chulsaeng | kelahiran | 4855 |
-| 14148 | 출생 증명서 | chulsaeng jeungmyeongseo | akta kelahiran | 999999 |
-| 14149 | 출생지 | chulsaengji | tempat lahir | 999999 |
-| 14150 | 출석 | chulseok | kehadiran | 4614 |
-| 14151 | 출석하다 | chulseokhada | mempersembahkan | 999999 |
-| 14152 | 출신 | chulsin | berasal | 1267 |
-| 14153 | 출애굽기 | churaegupgi | kitab keluaran | 999999 |
-| 14154 | 출처 | chulcheo | sumber | 2354 |
-| 14155 | 출처 필요 | chulcheo piryo | butuh rujukan | 999999 |
-| 14156 | 출판 | chulpan | penerbitan | 3158 |
-| 14157 | 출판물 | chulpanmul | terbitan | 17313 |
-| 14158 | 출판사 | chulpansa | penerbit | 4856 |
-| 14159 | 출혈 | chulhyeol | perdarahan | 7393 |
-| 14160 | 춤 | chum | tari | 1712 |
-| 14161 | 춤군 | chumgun | penari | 999999 |
-| 14162 | 춤꾼 | chumkkun | penari | 999999 |
-| 14163 | 춤을 추다 | chumeul chuda | menari | 999999 |
-| 14164 | 춤추기 | chumchugi | tari | 999999 |
-| 14165 | 춤추다 | chumchuda | menari | 999999 |
-| 14166 | 춥다 | chupda | dingin | 999999 |
-| 14167 | 춥습니다 | chupseupnida | dingin | 999999 |
-| 14168 | 충격 | chunggyeok | syok | 1613 |
-| 14169 | 충격파 | chunggyeokpa | gelombang kejut | 20081 |
-| 14170 | 충고 | chunggo | advis | 8690 |
-| 14171 | 충고하다 | chunggohada | menasihati | 999999 |
-| 14172 | 충돌 | chungdol | konflik | 2394 |
-| 14173 | 충돌구 | chungdolgu | kawah | 999999 |
-| 14174 | 충만되다 | chungmandoeda | penuh | 999999 |
-| 14175 | 충만하다 | chungmanhada | penuh | 999999 |
-| 14176 | 충분 | 충분 | cukup | 1687 |
-| 14177 | 충분히 | chungbunhi | cukup | 1576 |
-| 14178 | 충성 | chungseong | kesetiaan | 4784 |
-| 14179 | 충성심 | chungseongsim | kesetiaan | 15430 |
-| 14180 | 충성하다 | chungseonghada | setia | 999999 |
-| 14181 | 충수 | chungsu | apendiks | 999999 |
-| 14182 | 충수염 | chungsuyeom | apendisitis | 999999 |
-| 14183 | 충수절제술 | chungsujeoljesul | pembedahan usus buntu | 999999 |
-| 14184 | 충실 | chungsil | kesetiaan | 5857 |
-| 14185 | 충실하다 | chungsilhada | setia | 999999 |
-| 14186 | 충적층 | chungjeokcheung | aluvium | 999999 |
-| 14187 | 충족 | chungjok | kebahagiaan | 6021 |
-| 14188 | 충칭 | chungching | chongqing | 18019 |
-| 14189 | 췌장 | chwejang | pankreas | 18981 |
-| 14190 | 취객 | chwigaek | pemabuk | 999999 |
-| 14191 | 취두부 | chwidubu | tahu busuk | 999999 |
-| 14192 | 취미 | chwimi | kegemaran | 3588 |
-| 14193 | 취소 | chwiso | pembatalan | 1800 |
-| 14194 | 취소문화 | chwisomunhwa | budaya pembatalan | 999999 |
-| 14195 | 취소하다 | chwisohada | bungkus | 999999 |
-| 14196 | 취약성 | chwiyakseong | kerentanan | 999999 |
-| 14197 | 취약한 | chwiyakhan | rentan | 999999 |
-| 14198 | 취하다 | chwihada | mabuk | 999999 |
-| 14199 | 츄잉껌 | chyuingkkeom | permen karet | 999999 |
-| 14200 | 측량 | cheukryang | survei | 13686 |
-| 14201 | 측량하다 | cheukryanghada | survei | 999999 |
-| 14202 | 측정 | cheukjeong | ukur | 2259 |
-| 14203 | 츤데레 | cheundere | setelan cuek | 999999 |
-| 14204 | 층 | cheung | tingkat | 583 |
-| 14205 | 층계참 | cheunggyecham | pendaratan | 999999 |
-| 14206 | 층상구조 | cheungsanggujo | stratifikasi | 999999 |
-| 14207 | 치과교정학 | chigwagyojeonghak | ortodonsia | 999999 |
-| 14208 | 치과의사 | chigwauisa | dokter gigi | 999999 |
-| 14209 | 치다 | chida | mengembang-biakkan | 999999 |
-| 14210 | 치료 | chiryo | pengobatan | 713 |
-| 14211 | 치료를 | chiryoreul | pengobatan | 999999 |
-| 14212 | 치료상의 | chiryosangui | terapeutik | 999999 |
-| 14213 | 치료하다 | chiryohada | traktir | 999999 |
-| 14214 | 치마 | chima | rok | 6504 |
-| 14215 | 치명적인 | chimyeongjeogin | letal | 999999 |
-| 14216 | 치사의 | chisaui | letal | 999999 |
-| 14217 | 치세 | chise | pemerintahan | 999999 |
-| 14218 | 치수 | chisu | matra | 12710 |
-| 14219 | 치수를 재다 | chisureul jaeda | ukur | 999999 |
-| 14220 | 치실 | chisil | benang gigi | 999999 |
-| 14221 | 치아 | chia | gigi | 5641 |
-| 14222 | 치아노제 | chianoje | sianosis | 999999 |
-| 14223 | 치약 | chiyak | pasta gigi | 13272 |
-| 14224 | 치외법권 | chioebeopgwon | ekstrateritorialitas | 999999 |
-| 14225 | 치욕 | chiyok | penghinaan | 14738 |
-| 14226 | 치즈 | chijeu | keju | 2656 |
-| 14227 | 치즈케이크 | chijeukeikeu | cheesecake | 999999 |
-| 14228 | 치질 | chijil | ambeien | 999999 |
-| 14229 | 치킨 | chikin | ayam goreng | 3514 |
-| 14230 | 치타 | chita | citah | 9656 |
-| 14231 | 치통 | chitong | sakit gigi | 999999 |
-| 14232 | 치트랄 | chiteural | chitral | 999999 |
-| 14233 | 치트키 | chiteuki | selingkuh | 999999 |
-| 14234 | 치파오 | chipao | congsam | 999999 |
-| 14235 | 치환 | chihwan | permutasi | 15225 |
-| 14236 | 치환 반응 | chihwan baneung | reaksi substitusi | 999999 |
-| 14237 | 칙령 | chikryeong | dekret | 999999 |
-| 14238 | 친구 | chingu | teman | 190 |
-| 14239 | 친권 | chingwon | hak asuh | 999999 |
-| 14240 | 친일성 | chinilseong | japanofilia | 999999 |
-| 14241 | 친전자체 | chinjeonjache | elektrofil | 999999 |
-| 14242 | 친절하다 | chinjeolhada | baik | 999999 |
-| 14243 | 친족 | chinjok | kerabat | 16819 |
-| 14244 | 친족 관계 | chinjok gwangye | kerabat | 999999 |
-| 14245 | 친척 | chincheok | kerabat | 4615 |
-| 14246 | 친할아버지 | chinharabeoji | kakek | 999999 |
-| 14247 | 칠 | chil | tujuh | 1614 |
-| 14248 | 칠각형 | chilgakhyeong | segi tujuh | 999999 |
-| 14249 | 칠년 전쟁 | chilnyeon jeonjaeng | perang tujuh tahun | 999999 |
-| 14250 | 칠레 | chilre | chili | 7897 |
-| 14251 | 칠리 | chilri | cabai | 999999 |
-| 14252 | 칠면조 | chilmyeonjo | kalkun | 23058 |
-| 14253 | 칠십 | chilsip | tujuh puluh | 999999 |
-| 14254 | 칠십년대 | chilsipnyeondae | tahun tujuh puluhan | 999999 |
-| 14255 | 칠십인역 성경 | chilsibinyeok seonggyeong | septuaginta | 999999 |
-| 14256 | 칠월 | chirwol | juli | 999999 |
-| 14257 | 칠판 | chilpan | papan tulis | 14972 |
-| 14258 | 칠하다 | chilhada | mencat | 999999 |
-| 14259 | 침 | chim | ludah | 3775 |
-| 14260 | 침공 | chimgong | invasi | 7173 |
-| 14261 | 침공하다 | chimgonghada | menginvasi | 999999 |
-| 14262 | 침대 | chimdae | ranjang | 1688 |
-| 14263 | 침대깔개 | chimdaekkalgae | kasur | 999999 |
-| 14264 | 침략 | chimryak | agresi | 6594 |
-| 14265 | 침략자 | chimryakja | agresor | 20085 |
-| 14266 | 침략적인 | chimryakjeogin | agresif | 999999 |
-| 14267 | 침략하다 | chimryakhada | menginvasi | 999999 |
-| 14268 | 침례 | chimrye | baptis | 17566 |
-| 14269 | 침묵 | chimmuk | diam! | 4098 |
-| 14270 | 침묵의 탑 | chimmugui tap | menara kesunyian | 999999 |
-| 14271 | 침술 | chimsul | akupunktur | 999999 |
-| 14272 | 침실 | chimsil | kamar tidur | 7395 |
-| 14273 | 침엽수 | chimyeopsu | konifera | 999999 |
-| 14274 | 침울 | chimul | kemurungan | 23675 |
-| 14275 | 침을뱉다 | chimeulbaetda | meludah | 999999 |
-| 14276 | 침입 | chimip | penyusupan | 3452 |
-| 14277 | 침입하다 | chimiphada | menginvasi | 999999 |
-| 14278 | 침체 | chimche | stagnasi | 10402 |
-| 14279 | 침팬지 | chimpaenji | simpanse | 18762 |
-| 14280 | 침향 | chimhyang | alwah | 999999 |
-| 14281 | 칩 | chip | cip | 3384 |
-| 14282 | 칩스 | chipseu | keripik | 999999 |
-| 14283 | 칫솔 | chitsol | sikat gigi | 10878 |
-| 14284 | 칭찬하다 | chingchanhada | pujian | 999999 |
-| 14285 | 칭하이 | chinghai | qinghai | 999999 |
-| 14286 | 칭호 | chingho | judul | 13886 |
-| 14287 | 카가얀 밸리 | kagayan baelri | lembah cagayan | 999999 |
-| 14288 | 카나다 | kanada | kanada | 999999 |
-| 14289 | 카나다의 | kanadaui | orang kanada | 999999 |
-| 14290 | 카나리아 | kanaria | kenari | 999999 |
-| 14291 | 카나페 | kanape | canapé | 999999 |
-| 14292 | 카네이션 | kaneisyeon | bunga anyelir | 24298 |
-| 14293 | 카다몸 | kadamom | kapulaga | 999999 |
-| 14294 | 카드 | kadeu | kartu | 671 |
-| 14295 | 카드 게임 | kadeu geim | permainan kartu | 999999 |
-| 14296 | 카드 놀이 | kadeu nori | permainan kartu | 999999 |
-| 14297 | 카라반 | karaban | kafilah | 999999 |
-| 14298 | 카라칼 | karakal | karakal | 999999 |
-| 14299 | 카라테 | karate | karate | 999999 |
-| 14300 | 카람볼라 | karambolra | belimbing | 999999 |
-| 14301 | 카레 | kare | kari | 7280 |
-| 14302 | 카레 가루 | kare garu | bubuk kari | 999999 |
-| 14303 | 카론 | karon | kharon | 999999 |
-| 14304 | 카르나타카 | kareunataka | karnataka | 999999 |
-| 14305 | 카르나타카 주 | kareunataka ju | karnataka | 999999 |
-| 14306 | 카르보나두 | kareubonadu | karbonado | 999999 |
-| 14307 | 카르보나라 | kareubonara | karbonara | 999999 |
-| 14308 | 카르타고 | kareutago | kartago | 999999 |
-| 14309 | 카르텔 | kareutel | kartel | 17060 |
-| 14310 | 카리브 해 | karibeu hae | laut karibia | 999999 |
-| 14311 | 카메라 | kamera | kamera | 1080 |
-| 14312 | 카메라맨 | kameramaen | kamerawan | 20951 |
-| 14313 | 카멜레온 | kamelreon | bunglon | 999999 |
-| 14314 | 카바레 | kabare | kabaret | 999999 |
-| 14315 | 카바이드 | kabaideu | kalsium karbida | 999999 |
-| 14316 | 카보베르데 | kabobereude | tanjung verde | 999999 |
-| 14317 | 카복실 | kaboksil | karboksilat | 999999 |
-| 14318 | 카복실산 | kaboksilsan | asam karboksilat | 999999 |
-| 14319 | 카불 | kabul | kabul | 23060 |
-| 14320 | 카뷰레터 | kabyureteo | karburator | 999999 |
-| 14321 | 카빈 | kabin | karabin | 999999 |
-| 14322 | 카빈총 | kabinchong | karabin | 999999 |
-| 14323 | 카사바 | kasaba | ubi kayu | 999999 |
-| 14324 | 카세트 | kaseteu | kaset | 20953 |
-| 14325 | 카스트 | kaseuteu | kasta | 21568 |
-| 14326 | 카스트제도 | kaseuteujedo | kasta | 999999 |
-| 14327 | 카스피 해 | kaseupi hae | laut kaspia | 999999 |
-| 14328 | 카아본지 | kaabonji | karbon | 999999 |
-| 14329 | 카약 | kayak | kayak | 999999 |
-| 14330 | 카오스 | kaoseu | kekacauan | 14973 |
-| 14331 | 카오스 이론 | kaoseu iron | teori chaos | 999999 |
-| 14332 | 카우치 | kauchi | sofa | 999999 |
-| 14333 | 카운슬링 | kaunseulring | konseling | 999999 |
-| 14334 | 카운터 | kaunteo | loket | 8819 |
-| 14335 | 카운터톱 | kaunteotop | daun meja | 999999 |
-| 14336 | 카운트다운 | kaunteudaun | hitung mundur | 11940 |
-| 14337 | 카이랄성 | kairalseong | kekiralan | 999999 |
-| 14338 | 카이로 | kairo | kairo | 13687 |
-| 14339 | 카이사르 | kaisareu | caesar | 7624 |
-| 14340 | 카자흐스탄 | kajaheuseutan | kazakhstan | 12887 |
-| 14341 | 카지노 | kajino | kasino | 1311 |
-| 14342 | 카카오 | kakao | kakao | 4099 |
-| 14343 | 카키색 | kakisaek | kaki | 999999 |
-| 14344 | 카타르 | katareu | qatar | 14323 |
-| 14345 | 카탈로그 | katalrogeu | katalog | 13688 |
-| 14346 | 카탈로니아어 | katalroniaeo | katalan | 999999 |
-| 14347 | 카탈루냐인 | katalrunyain | katalan | 999999 |
-| 14348 | 카테터 | kateteo | kateter | 999999 |
-| 14349 | 카트 | kateu | kereta | 6936 |
-| 14350 | 카트리지 | kateuriji | kartrid tinta | 16822 |
-| 14351 | 카트만두 | kateumandu | kathmandu | 999999 |
-| 14352 | 카파르나움 | kapareunaum | kapernaum | 999999 |
-| 14353 | 카페 | kape | warung kopi | 1365 |
-| 14354 | 카페인 | kapein | kafein | 11236 |
-| 14355 | 카페테리아 | kapeteria | kantin | 999999 |
-| 14356 | 카펫 | kapet | karpet | 13476 |
-| 14357 | 카푸치노 | kapuchino | kapucino | 999999 |
-| 14358 | 카프탄 | kapeutan | kaftan | 999999 |
-| 14359 | 카피라이터 | kapiraiteo | penulis wara | 999999 |
-| 14360 | 카피르 | kapireu | kafir | 999999 |
-| 14361 | 카피바라 | kapibara | babi air | 999999 |
-| 14362 | 칵테일 | kakteil | koktail | 7626 |
-| 14363 | 칸 | kan | isian | 1577 |
-| 14364 | 칸나다어 | kannadaeo | bahasa kannada | 999999 |
-| 14365 | 칸델라 | kandelra | kandela | 999999 |
-| 14366 | 칸토팝 | kantopap | pop hong kong | 999999 |
-| 14367 | 칼 | kal | pisau | 1081 |
-| 14368 | 칼데아 가톨릭교회 | kaldea gatolrikgyohoe | gereja katolik kaldea | 999999 |
-| 14369 | 칼라 | kalra | kerah | 8025 |
-| 14370 | 칼럼 | kalreom | kolom | 7174 |
-| 14371 | 칼로리 | kalrori | kalori | 9373 |
-| 14372 | 칼륨 | kalryum | kalium | 13887 |
-| 14373 | 칼리 | kalri | kalium | 7627 |
-| 14374 | 칼리오페 | kalriope | kalliope | 999999 |
-| 14375 | 칼리파 | kalripa | khalifah | 999999 |
-| 14376 | 칼리포르니아만 | kalriporeuniaman | teluk california | 999999 |
-| 14377 | 칼붙이 | kalbuti | alat makan | 999999 |
-| 14378 | 칼새 | kalsae | walet | 999999 |
-| 14379 | 칼슘 | kalsyum | kalsium | 9502 |
-| 14380 | 칼을 | kareul | pisau | 999999 |
-| 14381 | 칼자루 | kaljaru | gagang | 999999 |
-| 14382 | 칼집 | kaljip | sarung pedang | 999999 |
-| 14383 | 칼파스 | kalpaseu | sosis | 999999 |
-| 14384 | 캄보디아 | kambodia | kamboja | 8554 |
-| 14385 | 캄보쟈 | kambojya | kamboja | 999999 |
-| 14386 | 캄브리아기 폭발 | kambeuriagi pokbal | letusan kambrium | 999999 |
-| 14387 | 캅카스 | kapkaseu | kaukasus | 999999 |
-| 14388 | 캉가루 | kanggaru | kanguru | 999999 |
-| 14389 | 캐나다 | kaenada | kanada | 2494 |
-| 14390 | 캐나다 사람 | kaenada saram | orang kanada | 999999 |
-| 14391 | 캐나다의 | kaenadaui | orang kanada | 999999 |
-| 14392 | 캐나다인 | kaenadain | orang kanada | 999999 |
-| 14393 | 캐넌 | kaeneon | meriam | 999999 |
-| 14394 | 캐논 | kaenon | kanon | 10880 |
-| 14395 | 캐디 | kaedi | pramugolf | 20954 |
-| 14396 | 캐러멜 | kaereomel | karamel | 999999 |
-| 14397 | 캐러멜색 | kaereomelsaek | karamel | 999999 |
-| 14398 | 캐러밴서라이 | kaereobaenseorai | karavanserai | 999999 |
-| 14399 | 캐러벨 | kaereobel | karavel | 999999 |
-| 14400 | 캐럭 | kaereok | kerakah | 999999 |
-| 14401 | 캐럿 | kaereot | karat | 16331 |
-| 14402 | 캐리커처 | kaerikeocheo | karikatur | 999999 |
-| 14403 | 캐릭터 | kaerikteo | tokoh | 830 |
-| 14404 | 캐미솔 | kaemisol | kamisol | 999999 |
-| 14405 | 캐빈 | kaebin | kabin | 999999 |
-| 14406 | 캐빈 크루 | kaebin keuru | pramugara | 999999 |
-| 14407 | 캐소드 | kaesodeu | katode | 999999 |
-| 14408 | 캐시 | kaesi | tunai | 4381 |
-| 14409 | 캐시 디스펜서 | kaesi diseupenseo | anjungan tunai mandiri | 999999 |
-| 14410 | 캐치볼 | kaechibol | tangkap | 999999 |
-| 14411 | 캐패시터 | kaepaesiteo | kapasitor | 999999 |
-| 14412 | 캔 | kaen | kaleng | 4459 |
-| 14413 | 캔디 | kaendi | permen | 8555 |
-| 14414 | 캔디 케인 | kaendi kein | permen tongkat | 999999 |
-| 14415 | 캔버라 | kaenbeora | canberra | 999999 |
-| 14416 | 캘린더 | kaelrindeo | kalender | 11075 |
-| 14417 | 캠퍼스 | kaempeoseu | kampus | 3160 |
-| 14418 | 캠페인 | kaempein | kampanye | 3712 |
-| 14419 | 캠프 | kaempeu | kamp | 2396 |
-| 14420 | 캠핑 | kaemping | perkemahan | 8284 |
-| 14421 | 캡 | kaep | kapasitor | 5762 |
-| 14422 | 캡슐 | kaepsyul | kapsul | 9945 |
-| 14423 | 캡틴 | kaeptin | kapten | 5643 |
-| 14424 | 캥거루 | kaenggeoru | kanguru | 15433 |
-| 14425 | 캥거루 재판 | kaenggeoru jaepan | pengadilan kanguru | 999999 |
-| 14426 | 캬라멜 | kyaramel | karamel | 999999 |
-| 14427 | 커널 | keoneol | kernel | 12328 |
-| 14428 | 커넥션 | keoneksyeon | koneksi | 19256 |
-| 14429 | 커녕 | keonyeong | apalagi | 11588 |
-| 14430 | 커리 | keori | kari | 15888 |
-| 14431 | 커리어 | keorieo | karier | 9075 |
-| 14432 | 커맨드 | keomaendeu | aba-aba | 18022 |
-| 14433 | 커뮤니케 | keomyunike | komunike | 999999 |
-| 14434 | 커뮤니케이션 | keomyunikeisyeon | komunikasi | 6506 |
-| 14435 | 커뮤니티 | keomyuniti | komunitas | 3385 |
-| 14436 | 커민 | keomin | jintan putih | 999999 |
-| 14437 | 커버 | keobeo | menutup | 2449 |
-| 14438 | 커스터드 | keoseuteodeu | kustar | 999999 |
-| 14439 | 커스터드 애플 | keoseuteodeu aepeul | buah nona | 999999 |
-| 14440 | 커터 | keoteo | pemotong | 17569 |
-| 14441 | 커튼 | keoteun | tirai | 7510 |
-| 14442 | 커틀러리 | keoteulreori | alat makan | 999999 |
-| 14443 | 커패시터 | keopaesiteo | kapasitor | 999999 |
-| 14444 | 커프스 | keopeuseu | manset | 999999 |
-| 14445 | 커피 | keopi | kopi | 1007 |
-| 14446 | 커피 테이블 | keopi teibeul | meja kopi | 999999 |
-| 14447 | 커피색 | keopisaek | kopi | 999999 |
-| 14448 | 커피숍 | keopisyop | warung kopi | 18518 |
-| 14449 | 커피점 | keopijeom | warung kopi | 999999 |
-| 14450 | 커피집 | keopijip | warung kopi | 999999 |
-| 14451 | 커피콩 | keopikong | biji kopi | 999999 |
-| 14452 | 컨디션 | keondisyeon | kondisi | 7281 |
-| 14453 | 컨설턴트 | keonseolteonteu | konsulen | 14975 |
-| 14454 | 컨셉 | keonsep | konsep | 4382 |
-| 14455 | 컨소시엄 | keonsosieom | konsorsium | 15679 |
-| 14456 | 컨테이너 | keonteineo | kontainer | 7757 |
-| 14457 | 컨테이너선 | keonteineoseon | kapal peti kemas | 999999 |
-| 14458 | 컨트롤 패널 | keonteurol paeneol | panel kontrol | 999999 |
-| 14459 | 컨트롤하다 | keonteurolhada | mengendalikan | 999999 |
-| 14460 | 컨트리 | keonteuri | bangsa | 12510 |
-| 14461 | 컨펌 | keonpeom | konfirmasi | 999999 |
-| 14462 | 컬렉션 | keolreksyeon | koleksi | 5274 |
-| 14463 | 컬트 | keolteu | sekte | 999999 |
-| 14464 | 컴싸 | keomssa | hitam | 999999 |
-| 14465 | 컴파일러 | keompailreo | kompilator | 20355 |
-| 14466 | 컴팩트 디스크 | keompaekteu diseukeu | piringan padat | 999999 |
-| 14467 | 컴퍼스 | keompeoseu | jangka | 999999 |
-| 14468 | 컴페티션 | keompetisyeon | persaingan | 999999 |
-| 14469 | 컴퓨터 | keompyuteo | komputer | 848 |
-| 14470 | 컴퓨터 게임 | keompyuteo geim | permainan video | 999999 |
-| 14471 | 컴퓨터 공학 | keompyuteo gonghak | teknik komputer | 999999 |
-| 14472 | 컴퓨터 과학 | keompyuteo gwahak | ilmu komputer | 999999 |
-| 14473 | 컴퓨터 과학자 | keompyuteo gwahakja | ilmuwan komputer | 999999 |
-| 14474 | 컴퓨터 바이러스 | keompyuteo baireoseu | virus | 999999 |
-| 14475 | 컴퓨터 보안 | keompyuteo boan | keamanan komputer | 999999 |
-| 14476 | 컴퓨터 소양 | keompyuteo soyang | literasi komputer | 999999 |
-| 14477 | 컴퓨터 언어 | keompyuteo eoneo | bahasa komputer | 999999 |
-| 14478 | 컴퓨터 프로그램 | keompyuteo peurogeuraem | program komputer | 999999 |
-| 14479 | 컵 | keop | gelas | 1769 |
-| 14480 | 컵 받침 | keop batchim | alas cangkir | 999999 |
-| 14481 | 컵라면 | keopramyeon | mi instan | 20671 |
-| 14482 | 컵받침 | keopbatchim | takatan | 999999 |
-| 14483 | 컵자리 | keopjari | kawah | 999999 |
-| 14484 | 컷 | keot | potong | 3963 |
-| 14485 | 케냐 | kenya | kenya | 11944 |
-| 14486 | 케니아 | kenia | kenya | 999999 |
-| 14487 | 케레스 | kereseu | ceres | 999999 |
-| 14488 | 케로신 | kerosin | kerosin | 999999 |
-| 14489 | 케미 | kemi | kemistri | 16106 |
-| 14490 | 케밥 | kebap | kebab | 999999 |
-| 14491 | 케사니 | kesani | angsa | 999999 |
-| 14492 | 케손 시티 | keson siti | kota quezon | 999999 |
-| 14493 | 케이 | kei | ka | 2829 |
-| 14494 | 케이맨 제도 | keimaen jedo | kepulauan cayman | 999999 |
-| 14495 | 케이블 | keibeul | tv kabel | 3893 |
-| 14496 | 케이크 | keikeu | kue | 3964 |
-| 14497 | 케이터링 | keiteoring | jasa boga | 999999 |
-| 14498 | 케이팝 | keipap | k-pop | 999999 |
-| 14499 | 케첩 | kecheop | saus tomat | 24987 |
-| 14500 | 케틀벨 | keteulbel | kettlebell | 999999 |
-| 14501 | 켈리비아 해협 | kelribia haehyeop | selat sisilia | 999999 |
-| 14502 | 켈빈 | kelbin | kelvin | 999999 |
-| 14503 | 켈트해 | kelteuhae | laut keltik | 999999 |
-| 14504 | 켈피 | kelpi | kelpi | 999999 |
-| 14505 | 켐니츠 | kemnicheu | chemnitz | 999999 |
-| 14506 | 켜다 | kyeoda | menghidupkan | 999999 |
-| 14507 | 켜지다 | kyeojida | menyala | 999999 |
-| 14508 | 코 | ko | hidung | 498 |
-| 14509 | 코골기 | kogolgi | mendengkur | 999999 |
-| 14510 | 코끼리 | kokkiri | gajah | 5861 |
-| 14511 | 코끼리땃쥐 | kokkirittatjwi | celurut gajah | 999999 |
-| 14512 | 코끼리물범 | kokkirimulbeom | gajah laut | 999999 |
-| 14513 | 코끼리얌 | kokkiriyam | suweg | 999999 |
-| 14514 | 코끼리조개 | kokkirijogae | kerang gajah | 999999 |
-| 14515 | 코냐크 | konyakeu | konyak | 999999 |
-| 14516 | 코냑 | konyak | konyak | 999999 |
-| 14517 | 코드 | kodeu | kitab undang-undang | 804 |
-| 14518 | 코드 스위칭 | kodeu seuwiching | alih kode | 999999 |
-| 14519 | 코디악곰 | kodiakgom | beruang kodiak | 999999 |
-| 14520 | 코딱지 | kottakji | ingus | 999999 |
-| 14521 | 코란 | koran | al-qur'an | 24638 |
-| 14522 | 코로나 | korona | korona | 6023 |
-| 14523 | 코로나바이러스 | koronabaireoseu | koronavirus | 999999 |
-| 14524 | 코로나비루스 | koronabiruseu | koronavirus | 999999 |
-| 14525 | 코르누코피아 | koreunukopia | kornukopia | 999999 |
-| 14526 | 코르스 | koreuseu | korsika | 999999 |
-| 14527 | 코르시카 | koreusika | korsika | 999999 |
-| 14528 | 코르시카어 | koreusikaeo | bahasa korsika | 999999 |
-| 14529 | 코르시카의 | koreusikaui | bahasa korsika | 999999 |
-| 14530 | 코르시카인 | koreusikain | bahasa korsika | 999999 |
-| 14531 | 코르크 | koreukeu | gabus | 999999 |
-| 14532 | 코르크스크루 | koreukeuseukeuru | kotrek | 999999 |
-| 14533 | 코를 골다 | koreul golda | mendengkur | 999999 |
-| 14534 | 코를 파다 | koreul pada | mengupil | 999999 |
-| 14535 | 코를 풀다 | koreul pulda | melesit | 999999 |
-| 14536 | 코리아 | koria | korea selatan | 1551 |
-| 14537 | 코멘트 | komenteu | komentar | 10543 |
-| 14538 | 코미디 | komidi | lawak | 6024 |
-| 14539 | 코미디언 | komidieon | pelawak | 18024 |
-| 14540 | 코미사르 | komisareu | komisar | 999999 |
-| 14541 | 코믹 | komik | lawak | 5554 |
-| 14542 | 코믹스 | komikseu | komik | 7511 |
-| 14543 | 코민테른 | komintereun | komintern | 999999 |
-| 14544 | 코브라 | kobeura | kobra | 16335 |
-| 14545 | 코뿔소 | koppulso | badak | 17570 |
-| 14546 | 코사크여우 | kosakeuyeou | rubah korsak | 999999 |
-| 14547 | 코소보 | kosobo | kosovo | 999999 |
-| 14548 | 코스 | koseu | kursus | 1552 |
-| 14549 | 코스모스 | koseumoseu | kosmos | 14977 |
-| 14550 | 코스어 | koseueo | pemain kostum | 999999 |
-| 14551 | 코스타리카 | koseutarika | kosta rika | 14978 |
-| 14552 | 코스터 | koseuteo | takatan | 23997 |
-| 14553 | 코스플레이어 | koseupeulreieo | pemain kostum | 999999 |
-| 14554 | 코알라 | koalra | koala | 23063 |
-| 14555 | 코요테 | koyote | koyote | 26037 |
-| 14556 | 코인 | koin | keping | 6293 |
-| 14557 | 코임브라 | koimbeura | coimbra | 999999 |
-| 14558 | 코치 | kochi | pelatih | 2996 |
-| 14559 | 코카콜라 | kokakolra | coca-cola | 999999 |
-| 14560 | 코커스 | kokeoseu | kaukus | 999999 |
-| 14561 | 코코넛 | kokoneot | kelapa | 10883 |
-| 14562 | 코코넛밀크 | kokoneotmilkeu | santan | 999999 |
-| 14563 | 코코아 | kokoa | cokelat panas | 16336 |
-| 14564 | 코크 | kokeu | gabus | 19543 |
-| 14565 | 코크스크류 | kokeuseukeuryu | kotrek | 999999 |
-| 14566 | 코타츠 | kotacheu | kotatsu | 999999 |
-| 14567 | 코토레타 | kotoreta | kutlet | 999999 |
-| 14568 | 코트 | koteu | mantel | 3386 |
-| 14569 | 코트디부아르 | koteudibuareu | pantai gading | 999999 |
-| 14570 | 코튼 | koteun | katun | 11590 |
-| 14571 | 코퍼스 | kopeoseu | korpus | 999999 |
-| 14572 | 코펜하겐 | kopenhagen | kopenhagen | 19544 |
-| 14573 | 코퓰러 | kopyulreo | kopula | 999999 |
-| 14574 | 코프타 | kopeuta | kofte | 999999 |
-| 14575 | 코피 | kopi | mimisan | 13692 |
-| 14576 | 코헬렛 | kohelret | kitab pengkhotbah | 999999 |
-| 14577 | 콘도 | kondo | kondominium | 12332 |
-| 14578 | 콘도그 | kondogeu | sosis kentang | 999999 |
-| 14579 | 콘도미니엄 | kondominieom | kondominium | 999999 |
-| 14580 | 콘돔 | kondom | kondom | 8956 |
-| 14581 | 콘드 비프 | kondeu bipeu | kornet | 999999 |
-| 14582 | 콘비프 | konbipeu | kornet | 999999 |
-| 14583 | 콘서트 | konseoteu | konser | 1553 |
-| 14584 | 콘센트 | konsenteu | soket | 22764 |
-| 14585 | 콘셉트 | konsepteu | konsep | 12513 |
-| 14586 | 콘셉트 음반 | konsepteu eumban | album konsep | 999999 |
-| 14587 | 콘스탄티노폴리스 | konseutantinopolriseu | konstantinopel | 999999 |
-| 14588 | 콘크리트 | konkeuriteu | beton | 6937 |
-| 14589 | 콘클라베 | konkeulrabe | konklaf | 999999 |
-| 14590 | 콘테스트 | konteseuteu | pertandingan | 13074 |
-| 14591 | 콘트라베이스 | konteurabeiseu | bas betot | 999999 |
-| 14592 | 콘티 | konti | papan cerita | 17322 |
-| 14593 | 콜라드 | kolradeu | sawi keriting | 999999 |
-| 14594 | 콜라보 | kolrabo | kerja sama | 12158 |
-| 14595 | 콜라보레이션 | kolraboreisyeon | kerja sama | 10405 |
-| 14596 | 콜라주 | kolraju | kolase | 999999 |
-| 14597 | 콜럼버스의 달걀 | kolreombeoseuui dalgyal | telur columbus | 999999 |
-| 14598 | 콜로니 | kolroni | koloni | 999999 |
-| 14599 | 콜로세움 | kolroseum | koloseum | 999999 |
-| 14600 | 콜로키움 | kolrokium | kolokium | 999999 |
-| 14601 | 콜론 | kolron | titik dua | 999999 |
-| 14602 | 콜롬보 | kolrombo | kolombo | 999999 |
-| 14603 | 콜롬비아 | kolrombia | kolombia | 4305 |
-| 14604 | 콜롯세오 | kolrotseo | koloseum | 999999 |
-| 14605 | 콜롯세움 | kolrotseum | koloseum | 999999 |
-| 14606 | 콜리플라워 | kolripeulrawo | blumkol | 999999 |
-| 14607 | 콤마 | komma | koma | 999999 |
-| 14608 | 콤파스 | kompaseu | jangka | 999999 |
-| 14609 | 콤포스트 | komposeuteu | kompos | 999999 |
-| 14610 | 콤퓨터 | kompyuteo | komputer | 999999 |
-| 14611 | 콤퓨터 오락관 | kompyuteo orakgwan | warung internet | 999999 |
-| 14612 | 콤플렉스 | kompeulrekseu | kompleks | 13274 |
-| 14613 | 콧구멍 | kotgumeong | lubang hidung | 19816 |
-| 14614 | 콧물 | kotmul | ingus | 16109 |
-| 14615 | 콧수염 | kotsuyeom | kumis | 24641 |
-| 14616 | 콩 | kong | kacang | 3116 |
-| 14617 | 콩 심은 데 콩 나고 팥 심은 데 팥 난다 | kong simeun de kong nago pat simeun de pat nanda | ada ubi ada talas, ada budi ada balas | 999999 |
-| 14618 | 콩고 민주 공화국 | konggo minju gonghwaguk | republik demokratik kongo | 999999 |
-| 14619 | 콩나물 | kongnamul | tauge | 17061 |
-| 14620 | 콩우유 | konguyu | susu kedelai | 999999 |
-| 14621 | 콩코스 | kongkoseu | terminal | 999999 |
-| 14622 | 콩쿠르 | kongkureu | pertandingan | 14328 |
-| 14623 | 콩테 | kongte | konte | 999999 |
-| 14624 | 콩팥 | kongpat | ginjal | 18769 |
-| 14625 | 쾅 | kwang | dentuman | 15435 |
-| 14626 | 쾌감 | kwaegam | kesenangan | 14329 |
-| 14627 | 쾌락 | kwaerak | kesenangan | 11767 |
-| 14628 | 쾰른 | koelreun | eau de cologne | 22133 |
-| 14629 | 쿠나 | kuna | kuna | 23682 |
-| 14630 | 쿠닐링구스 | kunilringguseu | jilmek | 999999 |
-| 14631 | 쿠데타 | kudeta | kudeta | 9375 |
-| 14632 | 쿠라우카라 | kuraukara | klaukkala | 999999 |
-| 14633 | 쿠르드 | kureudeu | kurdi | 999999 |
-| 14634 | 쿠르드어 | kureudeueo | kurdi | 999999 |
-| 14635 | 쿠르디스탄 | kureudiseutan | kurdistan | 999999 |
-| 14636 | 쿠바 | kuba | kuba | 7513 |
-| 14637 | 쿠션 | kusyeon | bantal | 8026 |
-| 14638 | 쿠알라룸푸르 | kualrarumpureu | kuala lumpur | 24642 |
-| 14639 | 쿠올 | kuol | gumbem | 999999 |
-| 14640 | 쿠웨이트 | kuweiteu | kuwait | 13479 |
-| 14641 | 쿠카부라 | kukabura | kukabura | 999999 |
-| 14642 | 쿠키 | kuki | biskuit | 1740 |
-| 14643 | 쿠폰 | kupon | voucer | 4616 |
-| 14644 | 쿠피얀스크 | kupiyanseukeu | kupyansk | 999999 |
-| 14645 | 쿠피얀스크군 | kupiyanseukeugun | kupyansk | 999999 |
-| 14646 | 쿡 제도 | kuk jedo | kepulauan cook | 999999 |
-| 14647 | 쿨롱 | kulrong | coulomb | 999999 |
-| 14648 | 쿨리 | kulri | kuli | 999999 |
-| 14649 | 쿨링 센터 | kulring senteo | pusat pendingin | 999999 |
-| 14650 | 쿨하다 | kulhada | sejuk | 999999 |
-| 14651 | 쿵후 | kunghu | kungfu | 999999 |
-| 14652 | 쿼리 | kwori | kueri | 19259 |
-| 14653 | 쿼크 | kwokeu | kuark | 999999 |
-| 14654 | 쿼터 | kwoteo | perempat | 10715 |
-| 14655 | 퀘이사 | kweisa | kuasar | 999999 |
-| 14656 | 퀘존 시티 | kwejon siti | kota quezon | 999999 |
-| 14657 | 퀴노아 | kwinoa | kinoa | 999999 |
-| 14658 | 퀴라소 | kwiraso | curaçao | 999999 |
-| 14659 | 퀴륨 | kwiryum | kurium | 999999 |
-| 14660 | 퀴어 퍼레이드 | kwieo peoreideu | pawai kebanggaan | 999999 |
-| 14661 | 퀴즈 | kwijeu | kuis | 4858 |
-| 14662 | 퀴퍼 | kwipeo | pawai kebanggaan | 999999 |
-| 14663 | 퀸 | kwin | menteri | 3387 |
-| 14664 | 퀸텟 | kwintet | kwintet | 999999 |
-| 14665 | 큐 | kyu | ki | 2657 |
-| 14666 | 큐피드 | kyupideu | kupido | 999999 |
-| 14667 | 크게 | keuge | keras | 999999 |
-| 14668 | 크기 | keugi | ukuran | 1294 |
-| 14669 | 크다 | keuda | besar | 17062 |
-| 14670 | 크라스노야르스크 | keuraseunoyareuseukeu | krasnoyarsk | 999999 |
-| 14671 | 크라우드펀딩 | keuraudeupeonding | urun dana | 999999 |
-| 14672 | 크라운 | keuraun | mahkota | 7514 |
-| 14673 | 크레디트 | keurediteu | kredit | 999999 |
-| 14674 | 크레디트 카드 | keurediteu kadeu | kartu kredit | 999999 |
-| 14675 | 크레센트 | keuresenteu | roti bulan sabit | 999999 |
-| 14676 | 크레센트 롤빵 | keuresenteu rolppang | roti bulan sabit | 999999 |
-| 14677 | 크레용 | keureyong | krayon | 999999 |
-| 14678 | 크레이터 | keureiteo | kawah | 999999 |
-| 14679 | 크레인 | keurein | derek | 9948 |
-| 14680 | 크레파스 | keurepaseu | krayon | 999999 |
-| 14681 | 크로노미터 | keuronomiteo | kronometer | 999999 |
-| 14682 | 크로스 | keuroseu | silang | 3713 |
-| 14683 | 크로스드레싱 | keuroseudeuresing | berlintas-busana | 999999 |
-| 14684 | 크로스워드 | keuroseuwodeu | teka-teki silang | 999999 |
-| 14685 | 크로아찌아 | keuroajjia | kroasia | 999999 |
-| 14686 | 크로아티아 | keuroatia | kroasia | 10099 |
-| 14687 | 크로아티아 사람 | keuroatia saram | kroasia | 999999 |
-| 14688 | 크로아티아어 | keuroatiaeo | kroasia | 999999 |
-| 14689 | 크로아티아인 | keuroatiain | kroasia | 999999 |
-| 14690 | 크로우바 | keurouba | linggis | 999999 |
-| 14691 | 크로켓 | keuroket | kroket | 999999 |
-| 14692 | 크루 | keuru | maling | 6196 |
-| 14693 | 크루아상 | keuruasang | roti bulan sabit | 999999 |
-| 14694 | 크루즈 선 | keurujeu seon | kapal pesiar | 999999 |
-| 14695 | 크리소프레이즈 | keurisopeureijeu | krisopras | 999999 |
-| 14696 | 크리슈나 | keurisyuna | kresna | 999999 |
-| 14697 | 크리스마스 | keuriseumaseu | natal | 2940 |
-| 14698 | 크리스마스 섬 | keuriseumaseu seom | pulau natal | 999999 |
-| 14699 | 크리스마스 카드 | keuriseumaseu kadeu | kartu natal | 999999 |
-| 14700 | 크리스마스 트리 | keuriseumaseu teuri | pohon natal | 999999 |
-| 14701 | 크리스마스이브 | keuriseumaseuibeu | malam kudus | 999999 |
-| 14702 | 크리스천 | keuriseucheon | kristen | 14746 |
-| 14703 | 크리스토퍼 | keuriseutopeo | kristofer | 9661 |
-| 14704 | 크리스트교 | keuriseuteugyo | kristen | 999999 |
-| 14705 | 크리스트교의 | keuriseuteugyoui | kristen | 999999 |
-| 14706 | 크리올 | keuriol | bahasa kreol | 999999 |
-| 14707 | 크리처 | keuricheo | makhluk | 999999 |
-| 14708 | 크림 | keurim | krim | 3060 |
-| 14709 | 크림슨 | keurimseun | merah padam | 999999 |
-| 14710 | 크립토 바이러스 | keuripto baireoseu | virus enkripsi | 999999 |
-| 14711 | 크메르 | keumereu | bahasa khmer | 999999 |
-| 14712 | 크메르 루주 | keumereu ruju | khmer merah | 999999 |
-| 14713 | 크메르어 | keumereueo | bahasa khmer | 999999 |
-| 14714 | 크바르크 | keubareukeu | quark | 999999 |
-| 14715 | 크샤트리야 | keusyateuriya | kesatria | 999999 |
-| 14716 | 크세르크세스 | keusereukeuseseu | ahasyweros | 999999 |
-| 14717 | 큰 | keun | besar | 258 |
-| 14718 | 큰 비 | keun bi | hujan lebat | 999999 |
-| 14719 | 큰귀박쥐 | keungwibakjwi | kelelawar | 999999 |
-| 14720 | 큰길 | keungil | jalan utama | 999999 |
-| 14721 | 큰까마귀 | keunkkamagwi | gagak besar | 999999 |
-| 14722 | 큰마름뼈 | keunmareumppyeo | trapesium | 999999 |
-| 14723 | 큰머리돌고래 | keunmeoridolgorae | lumba-lumba | 999999 |
-| 14724 | 큰바다사자 | keunbadasaja | singa laut | 999999 |
-| 14725 | 큰박쥐 | keunbakjwi | codot | 999999 |
-| 14726 | 큰부리새류 | keunburisaeryu | tukan | 999999 |
-| 14727 | 큰불 | keunbul | kebakaran | 999999 |
-| 14728 | 큰술 | keunsul | sendok makan | 999999 |
-| 14729 | 큰어머니 | keuneomeoni | bibi | 999999 |
-| 14730 | 큰어머님 | keuneomeonim | bibi | 999999 |
-| 14731 | 큰어미 | keuneomi | bibi | 999999 |
-| 14732 | 큰엄마 | keuneomma | bibi | 999999 |
-| 14733 | 큰입선농어 | keunipseonnongeo | kakap putih | 999999 |
-| 14734 | 큰창자 | keunchangja | usus besar | 999999 |
-| 14735 | 큰해머 | keunhaemeo | palu godam | 999999 |
-| 14736 | 클라레 | keulrare | claret | 999999 |
-| 14737 | 클라리넷 | keulrarinet | klarinet | 24988 |
-| 14738 | 클라우드 | keulraudeu | awan | 5647 |
-| 14739 | 클라이언트 | keulraieonteu | klien | 8286 |
-| 14740 | 클락션 | keulraksyeon | klakson | 999999 |
-| 14741 | 클란탄 | keulrantan | kelantan | 999999 |
-| 14742 | 클래스 | keulraeseu | kelas | 3515 |
-| 14743 | 클래식 | keulraesik | musik klasik | 3269 |
-| 14744 | 클래식 음악 | keulraesik eumak | musik klasik | 999999 |
-| 14745 | 클러치 | keulreochi | kopling | 16339 |
-| 14746 | 클러치백 | keulreochibaek | kopling | 999999 |
-| 14747 | 클럭 | keulreok | jam | 14747 |
-| 14748 | 클럽 | keulreop | klub | 1048 |
-| 14749 | 클로로필 | keulroropil | klorofil | 999999 |
-| 14750 | 클로버 | keulrobeo | semanggi | 16340 |
-| 14751 | 클론 | keulron | klona | 11241 |
-| 14752 | 클리셰 | keulrisye | klise | 999999 |
-| 14753 | 클리토리스 | keulritoriseu | kelentit | 999999 |
-| 14754 | 클리퍼 | keulripeo | kliper | 999999 |
-| 14755 | 클릭 | keulrik | mengeklik | 1909 |
-| 14756 | 클릭하다 | keulrikhada | mengeklik | 999999 |
-| 14757 | 클린 | keulrin | bersih | 8146 |
-| 14758 | 클립 | keulrip | penjepit kertas | 7900 |
-| 14759 | 클립보드 | keulripbodeu | papan klip | 999999 |
-| 14760 | 클링온 | keulringon | bahasa klingon | 999999 |
-| 14761 | 클링온어 | keulringoneo | bahasa klingon | 999999 |
-| 14762 | 키 | ki | tombol | 286 |
-| 14763 | 키 링 | ki ring | gelang kunci | 999999 |
-| 14764 | 키 체인 | ki chein | gantungan kunci | 999999 |
-| 14765 | 키레네 | kirene | kirene | 999999 |
-| 14766 | 키로 | kiro | kilogram | 999999 |
-| 14767 | 키르기스스탄 | kireugiseuseutan | kirgizstan | 999999 |
-| 14768 | 키르기스스탄공화국 | kireugiseuseutangonghwaguk | republik kirgiz | 999999 |
-| 14769 | 키르기즈 공화국 | kireugijeu gonghwaguk | republik kirgiz | 999999 |
-| 14770 | 키리바시 | kiribasi | kiribati | 999999 |
-| 14771 | 키리바티 | kiribati | kiribati | 999999 |
-| 14772 | 키마이라 | kimaira | khimaira | 999999 |
-| 14773 | 키메라 | kimera | khimaira | 999999 |
-| 14774 | 키보드 | kibodeu | papan ketik | 4100 |
-| 14775 | 키부츠 | kibucheu | kibbutz | 999999 |
-| 14776 | 키블라 | kibeulra | kiblat | 999999 |
-| 14777 | 키스 | kiseu | ciuman | 1312 |
-| 14778 | 키스하다 | kiseuhada | cium | 999999 |
-| 14779 | 키스해 | kiseuhae | cium aku | 999999 |
-| 14780 | 키스해라 | kiseuhaera | cium aku | 999999 |
-| 14781 | 키스해요 | kiseuhaeyo | cium aku | 999999 |
-| 14782 | 키스해줘 | kiseuhaejwo | cium aku | 999999 |
-| 14783 | 키시너우 | kisineou | chișinău | 999999 |
-| 14784 | 키시뇨프 | kisinyopeu | chișinău | 999999 |
-| 14785 | 키싱 구라미 | kising gurami | tambakan | 999999 |
-| 14786 | 키에우바사 | kieubasa | kielbasa | 999999 |
-| 14787 | 키예프 | kiyepeu | kiev | 999999 |
-| 14788 | 키예프 공국 | kiyepeu gongguk | rus kiev | 999999 |
-| 14789 | 키예프 루시 | kiyepeu rusi | rus kiev | 999999 |
-| 14790 | 키워드 | kiwodeu | kata sandi | 6025 |
-| 14791 | 키위 | kiwi | buah kiwi | 16826 |
-| 14792 | 키이우 | kiiu | kiev | 999999 |
-| 14793 | 키케로 | kikero | cicero | 999999 |
-| 14794 | 키틴 | kitin | kitin | 999999 |
-| 14795 | 키파 | kipa | kippah | 999999 |
-| 14796 | 키퍼 | kipeo | penjaga gawang | 15231 |
-| 14797 | 키프로스 | kipeuroseu | siprus | 999999 |
-| 14798 | 킥 스쿠터 | kik seukuteo | skuter | 999999 |
-| 14799 | 킥보드 | kikbodeu | skuter | 999999 |
-| 14800 | 킥복싱 | kikboksing | kickboxing | 999999 |
-| 14801 | 킬로 | kilro | kilogram | 14532 |
-| 14802 | 킬로- | kilro- | kilo- | 999999 |
-| 14803 | 킬로그램 | kilrogeuraem | kilogram | 22136 |
-| 14804 | 킬로미터 | kilromiteo | kilometer | 5940 |
-| 14805 | 킬로초 | kilrocho | kilodetik | 999999 |
-| 14806 | 킹 | king | raja | 1518 |
-| 14807 | 킹코브라 | kingkobeura | ular anang | 999999 |
-| 14808 | 타간로크 | taganrokeu | taganrog | 999999 |
-| 14809 | 타고 | tago | menaiki | 999999 |
-| 14810 | 타는 곳 | taneun got | peron | 999999 |
-| 14811 | 타다 | tada | membakar | 999999 |
-| 14812 | 타대오 | tadaeo | tadeus | 999999 |
-| 14813 | 타래 | tarae | kunci | 999999 |
-| 14814 | 타륜 | taryun | roda | 999999 |
-| 14815 | 타르트 | tareuteu | tar | 20089 |
-| 14816 | 타마린드 | tamarindeu | asam jawa | 999999 |
-| 14817 | 타마젝 | tamajek | tamazight | 999999 |
-| 14818 | 타밀 타이거스 | tamil taigeoseu | macan tamil | 999999 |
-| 14819 | 타밀어 | tamireo | bahasa tamil | 999999 |
-| 14820 | 타바스코 소스 | tabaseuko soseu | tabasco | 999999 |
-| 14821 | 타박상 | tabaksang | kontusio | 999999 |
-| 14822 | 타블로이드 | tabeulroideu | tabloid | 999999 |
-| 14823 | 타슈켄트 | tasyukenteu | tashkent | 999999 |
-| 14824 | 타스비흐 | taseubiheu | tasbih | 999999 |
-| 14825 | 타워 | tawo | menara | 3388 |
-| 14826 | 타월 | tawol | handuk | 17781 |
-| 14827 | 타이 | tai | tailan | 3516 |
-| 14828 | 타이 사람 | tai saram | thai | 999999 |
-| 14829 | 타이가 | taiga | taiga | 23687 |
-| 14830 | 타이만 | taiman | teluk thailand | 999999 |
-| 14831 | 타이베이 | taibei | taipei | 15892 |
-| 14832 | 타이어 | taieo | thai | 5454 |
-| 14833 | 타이완 | taiwan | taiwan | 11594 |
-| 14834 | 타이완 사람 | taiwan saram | orang taiwan | 999999 |
-| 14835 | 타이완들쥐 | taiwandeuljwi | tikus ladang taiwan | 999999 |
-| 14836 | 타이완어 | taiwaneo | bahasa hokkien taiwan | 999999 |
-| 14837 | 타이완의 | taiwanui | orang taiwan | 999999 |
-| 14838 | 타이완인 | taiwanin | orang taiwan | 999999 |
-| 14839 | 타이인 | taiin | thai | 999999 |
-| 14840 | 타이타늄 | taitanyum | titanium | 999999 |
-| 14841 | 타이틀 | taiteul | judul | 2551 |
-| 14842 | 타이페이 | taipei | taipei | 999999 |
-| 14843 | 타이포그라피 | taipogeurapi | tipografi | 999999 |
-| 14844 | 타이포그래피 | taipogeuraepi | tipografi | 999999 |
-| 14845 | 타이프 미스 | taipeu miseu | saltik | 999999 |
-| 14846 | 타이프라이터 | taipeuraiteo | mesin tulis | 999999 |
-| 14847 | 타이피스트 | taipiseuteu | mesin tulis | 999999 |
-| 14848 | 타임 존 | taim jon | zona waktu | 999999 |
-| 14849 | 타임머신 | taimmeosin | mesin waktu | 17576 |
-| 14850 | 타임캡슐 | taimkaepsyul | kapsul waktu | 999999 |
-| 14851 | 타입 | taip | mengetik | 2304 |
-| 14852 | 타자 | taja | lain | 4461 |
-| 14853 | 타자기 | tajagi | mesin tulis | 19548 |
-| 14854 | 타자수 | tajasu | mesin tulis | 999999 |
-| 14855 | 타자하다 | tajahada | mengetik | 999999 |
-| 14856 | 타조 | tajo | burung unta | 22451 |
-| 14857 | 타즈위드 | tajeuwideu | tajwid | 999999 |
-| 14858 | 타지크 사람 | tajikeu saram | bahasa tajik | 999999 |
-| 14859 | 타지크어 | tajikeueo | bahasa tajik | 999999 |
-| 14860 | 타지크의 | tajikeuui | bahasa tajik | 999999 |
-| 14861 | 타지크인 | tajikeuin | bahasa tajik | 999999 |
-| 14862 | 타지키스탄 | tajikiseutan | tajikistan | 999999 |
-| 14863 | 타진 | tajin | tajine | 24310 |
-| 14864 | 타코 | tako | taco | 10716 |
-| 14865 | 타코미터 | takomiteo | takometer | 999999 |
-| 14866 | 타코야끼 | takoyakki | takoyaki | 999999 |
-| 14867 | 타크비르 | takeubireu | takbir | 999999 |
-| 14868 | 타키온 | takion | takhion | 999999 |
-| 14869 | 타타르 | tatareu | bahasa tatar | 999999 |
-| 14870 | 타타르어 | tatareueo | bahasa tatar | 999999 |
-| 14871 | 타태 | tatae | aborsi | 999999 |
-| 14872 | 타투 | tatu | tato | 10886 |
-| 14873 | 타프 | tapeu | terpal | 999999 |
-| 14874 | 타피오카 | tapioka | tapioka | 999999 |
-| 14875 | 타피오카 펄 | tapioka peol | pacar cina | 999999 |
-| 14876 | 타협 | tahyeop | kompromi | 7178 |
-| 14877 | 탁구 | takgu | tenis meja | 7398 |
-| 14878 | 탁발승 | takbalseung | darwis | 999999 |
-| 14879 | 탁상 | taksang | desktop | 999999 |
-| 14880 | 탁자 | takja | meja | 16112 |
-| 14881 | 탄 | tan | sawo matang | 1834 |
-| 14882 | 탄도 미사일 | tando misail | rudal balistik | 999999 |
-| 14883 | 탄도 유도탄 | tando yudotan | rudal balistik | 999999 |
-| 14884 | 탄두 | tandu | hulu ledak | 999999 |
-| 14885 | 탄력성 | tanryeokseong | keelastisan | 999999 |
-| 14886 | 탄산수 | tansansu | air soda | 24646 |
-| 14887 | 탄산수소 나트륨 | tansansuso nateuryum | natrium bikarbonat | 999999 |
-| 14888 | 탄생 | tansaeng | kelahiran | 2020 |
-| 14889 | 탄생석 | tansaengseok | batu lahir | 999999 |
-| 14890 | 탄성 | tanseong | daya lenting | 14535 |
-| 14891 | 탄소 | tanso | karbon | 4462 |
-| 14892 | 탄수화물 | tansuhwamul | karbohidrat | 9662 |
-| 14893 | 탄신 | tansin | ulang tahun | 999999 |
-| 14894 | 탄신일 | tansinil | ulang tahun | 999999 |
-| 14895 | 탄알 | tanal | peluru | 999999 |
-| 14896 | 탄압 | tanap | penggrebekan | 6812 |
-| 14897 | 탄약 | tanyak | amunisi | 9950 |
-| 14898 | 탄약고 | tanyakgo | majalah | 999999 |
-| 14899 | 탄약통 | tanyaktong | patrun | 999999 |
-| 14900 | 탄원하다 | tanwonhada | minta | 999999 |
-| 14901 | 탄자니아 | tanjania | tanzania | 18991 |
-| 14902 | 탄자니아 연합 공화국 | tanjania yeonhap gonghwaguk | republik persatuan tanzania | 999999 |
-| 14903 | 탄저병 | tanjeobyeong | antraks | 999999 |
-| 14904 | 탄창 | tanchang | majalah | 18029 |
-| 14905 | 탄핵 | tanhaek | pemakzulan | 3329 |
-| 14906 | 탄화수소 | tanhwasuso | hidrokarbon | 24993 |
-| 14907 | 탄환 | tanhwan | peluru | 14335 |
-| 14908 | 탈 | tal | topeng | 1455 |
-| 14909 | 탈것 | talgeot | kendaraan | 999999 |
-| 14910 | 탈곡기 | talgokgi | mesin perontok | 999999 |
-| 14911 | 탈구 | talgu | dislokasi | 999999 |
-| 14912 | 탈레반 | talreban | taliban | 13276 |
-| 14913 | 탈레브 | talrebeu | taliban | 999999 |
-| 14914 | 탈리반 | talriban | taliban | 999999 |
-| 14915 | 탈리브 | talribeu | taliban | 999999 |
-| 14916 | 탈린 | talrin | tallinn | 26398 |
-| 14917 | 탈모증 | talmojeung | botak | 999999 |
-| 14918 | 탈바꿈 | talbakkum | metamorfosis | 19550 |
-| 14919 | 탈북자 | talbukja | pembelot | 18276 |
-| 14920 | 탈세 | talse | pengemplangan pajak | 19264 |
-| 14921 | 탈세자 | talseja | pengemplang pajak | 999999 |
-| 14922 | 탈수 | talsu | dehidrasi | 17577 |
-| 14923 | 탈영 | taryeong | desersi | 25335 |
-| 14924 | 탈영병 | taryeongbyeong | desertir | 999999 |
-| 14925 | 탈영자 | taryeongja | desertir | 999999 |
-| 14926 | 탈영하다 | taryeonghada | gurun | 999999 |
-| 14927 | 탈의실 | taruisil | kamar pas | 22137 |
-| 14928 | 탈장대 | taljangdae | rangka batang | 999999 |
-| 14929 | 탈주병 | taljubyeong | desertir | 999999 |
-| 14930 | 탈주자 | taljuja | desertir | 999999 |
-| 14931 | 탈출 | talchul | kabur | 1981 |
-| 14932 | 탈출기 | talchulgi | kitab keluaran | 999999 |
-| 14933 | 탈취제 | talchwije | deodoran | 999999 |
-| 14934 | 탐구 | tamgu | pencarian | 6197 |
-| 14935 | 탐닉 | tamnik | adiksi | 999999 |
-| 14936 | 탐사 | tamsa | eksplorasi | 6116 |
-| 14937 | 탐색 | tamsaek | pencarian | 6813 |
-| 14938 | 탐욕 | tamyok | rakus | 9508 |
-| 14939 | 탐욕스럽다 | tamyokseureopda | rakus | 999999 |
-| 14940 | 탐정 | tamjeong | detektif | 4697 |
-| 14941 | 탐지 | tamji | deteksi | 5765 |
-| 14942 | 탐지기 | tamjigi | radar | 10100 |
-| 14943 | 탐폰 | tampon | tampon | 21858 |
-| 14944 | 탐험 | tamheom | eksplorasi | 7284 |
-| 14945 | 탐험하다 | tamheomhada | eksplorasi | 999999 |
-| 14946 | 탑 | tap | menara | 1554 |
-| 14947 | 탑승구 | tapseunggu | gerbang | 999999 |
-| 14948 | 탑승권 | tapseunggwon | pas naik | 999999 |
-| 14949 | 탑승하다 | tapseunghada | panel | 999999 |
-| 14950 | 탑파 | tappa | pagoda | 999999 |
-| 14951 | 탓 | tat | menuduh | 1802 |
-| 14952 | 탓하다 | tathada | menuduh | 999999 |
-| 14953 | 탕 | tang | sup | 4859 |
-| 14954 | 탕가니카 | tangganika | tanganyika | 999999 |
-| 14955 | 탕가니카 호 | tangganika ho | danau tanganyika | 999999 |
-| 14956 | 탕에랑 | tangerang | tangerang | 999999 |
-| 14957 | 탕위안 | tangwian | ronde | 999999 |
-| 14958 | 탕파 | tangpa | botol air panas | 999999 |
-| 14959 | 태국 | taeguk | tailan | 2610 |
-| 14960 | 태국 사람 | taeguk saram | thai | 999999 |
-| 14961 | 태국만 | taegukman | teluk thailand | 999999 |
-| 14962 | 태국어 | taegugeo | thai | 24311 |
-| 14963 | 태국인 | taegugin | thai | 999999 |
-| 14964 | 태권도 | taegwondo | taekwondo | 11414 |
-| 14965 | 태블릿 | taebeulrit | komputer tablet | 9235 |
-| 14966 | 태블릿 컴퓨터 | taebeulrit keompyuteo | komputer tablet | 999999 |
-| 14967 | 태산 | taesan | gunung | 15234 |
-| 14968 | 태스크포스 | taeseukeuposeu | satuan tugas | 999999 |
-| 14969 | 태아 | taea | janin | 5455 |
-| 14970 | 태양 | taeyang | matahari | 1388 |
-| 14971 | 태양 전지판 | taeyang jeonjipan | panel surya | 999999 |
-| 14972 | 태양계 | taeyanggye | tata surya | 13892 |
-| 14973 | 태양풍 | taeyangpung | angin matahari | 999999 |
-| 14974 | 태양흑점 | taeyangheukjeom | bintik matahari | 999999 |
-| 14975 | 태어나다 | taeeonada | lahir | 999999 |
-| 14976 | 태어난 | taeeonan | lahir | 3271 |
-| 14977 | 태우다 | taeuda | luka bakar | 999999 |
-| 14978 | 태움 | taeum | luka bakar | 999999 |
-| 14979 | 태음 | taeeum | bulan | 999999 |
-| 14980 | 태자 | taeja | putra mahkota | 18030 |
-| 14981 | 태즈먼해 | taejeumeonhae | laut tasman | 999999 |
-| 14982 | 태즈메이니아 | taejeumeinia | tasmania | 999999 |
-| 14983 | 태즈메이니아 데빌 | taejeumeinia debil | setan tasmania | 999999 |
-| 14984 | 태평양 | taepyeongyang | samudra pasifik | 5367 |
-| 14985 | 태평한 | taepyeonghan | periang | 999999 |
-| 14986 | 태풍 | taepung | topan | 1945 |
-| 14987 | 태피터 | taepiteo | taf | 999999 |
-| 14988 | 태후 | taehu | janda permaisuri | 999999 |
-| 14989 | 택시 | taeksi | taksi | 2261 |
-| 14990 | 택시 기사 | taeksi gisa | sopir taksi | 999999 |
-| 14991 | 택시 운전사 | taeksi unjeonsa | sopir taksi | 999999 |
-| 14992 | 택시미터 | taeksimiteo | argometer | 999999 |
-| 14993 | 탤리즈먼 | taelrijeumeon | isim | 999999 |
-| 14994 | 탯줄 | taetjul | tali pusat | 999999 |
-| 14995 | 탱크 | taengkeu | tangki | 4617 |
-| 14996 | 탱크톱 | taengkeutop | baju sangkut | 999999 |
-| 14997 | 터 | teo | tempat | 1030 |
-| 14998 | 터너 증후군 | teoneo jeunghugun | sindrom turner | 999999 |
-| 14999 | 터널 | teoneol | terowongan | 3590 |
-| 15000 | 터미널 | teomineol | terminal | 3966 |
-| 15001 | 터번 | teobeon | serban | 999999 |
-| 15002 | 터부 | teobu | pemali | 999999 |
-| 15003 | 터빈 | teobin | turbin | 14987 |
-| 15004 | 터지다 | teojida | tiup | 999999 |
-| 15005 | 터짐 | teojim | ruptur | 999999 |
-| 15006 | 터치 | teochi | penyentuhan | 3714 |
-| 15007 | 터치 스크린 | teochi seukeurin | layar sentuh | 999999 |
-| 15008 | 터치 패널 | teochi paeneol | layar sentuh | 999999 |
-| 15009 | 터치패드 | teochipaedeu | bantalan sentuh | 999999 |
-| 15010 | 터크스 케이커스 제도 | teokeuseu keikeoseu jedo | kepulauan turks dan caicos | 999999 |
-| 15011 | 터키 | teoki | turki | 4229 |
-| 15012 | 터키 공화국 | teoki gonghwaguk | republik turki | 999999 |
-| 15013 | 터키 사람 | teoki saram | orang turki | 999999 |
-| 15014 | 터키석 | teokiseok | pirus | 999999 |
-| 15015 | 터키어 | teokieo | turki | 999999 |
-| 15016 | 터키옥 | teokiok | pirus | 999999 |
-| 15017 | 터키의 | teokiui | turki | 999999 |
-| 15018 | 터키인 | teokiin | orang turki | 999999 |
-| 15019 | 턱 | teok | dagu | 4101 |
-| 15020 | 턱받이 | teokbadi | oto | 999999 |
-| 15021 | 턱수염 | teoksuyeom | janggut | 999999 |
-| 15022 | 턴온되다 | teonondoeda | menyala | 999999 |
-| 15023 | 턴온하다 | teononhada | menghidupkan | 999999 |
-| 15024 | 털 | teol | rambut | 1651 |
-| 15025 | 털실 | teolsil | wol | 999999 |
-| 15026 | 텅스텐 | teongseuten | wolfram | 999999 |
-| 15027 | 테구시갈파 | tegusigalpa | tegucigalpa | 999999 |
-| 15028 | 테니스 | teniseu | tenis | 4932 |
-| 15029 | 테니스 선수 | teniseu seonsu | pemain tenis | 999999 |
-| 15030 | 테두리 | teduri | tanah | 11082 |
-| 15031 | 테라- | tera- | tera- | 999999 |
-| 15032 | 테라비트 | terabiteu | terabit | 999999 |
-| 15033 | 테러 | tereo | terorisme | 2552 |
-| 15034 | 테러리스트 | tereoriseuteu | teroris | 10550 |
-| 15035 | 테러리즘 | tereorijeum | terorisme | 999999 |
-| 15036 | 테러범 | tereobeom | teroris | 999999 |
-| 15037 | 테레비 | terebi | televisi | 26772 |
-| 15038 | 테레빈유 | terebinyu | terpentin | 999999 |
-| 15039 | 테로 | tero | terorisme | 999999 |
-| 15040 | 테로분자 | terobunja | teroris | 999999 |
-| 15041 | 테르프시코레 | tereupeusikore | terpsikhore | 999999 |
-| 15042 | 테마 | tema | tema | 2612 |
-| 15043 | 테살로니키 | tesalroniki | thessaloniki | 999999 |
-| 15044 | 테스토스테론 | teseutoseuteron | testosteron | 999999 |
-| 15045 | 테스트 | teseuteu | tes | 2100 |
-| 15046 | 테슬라 | teseulra | tesla | 15895 |
-| 15047 | 테이블 | teibeul | meja | 3162 |
-| 15048 | 테이블스푼 | teibeulseupun | sendok makan | 999999 |
-| 15049 | 테이크아웃 | teikeuaut | bawa pulang | 999999 |
-| 15050 | 테이프 | teipeu | selotip | 4230 |
-| 15051 | 테일러 | teilreo | panjaitan | 6027 |
-| 15052 | 테제 | teje | disertasi | 999999 |
-| 15053 | 테크노크라시 | tekeunokeurasi | teknokrasi | 999999 |
-| 15054 | 테크놀러지 | tekeunolreoji | teknologi | 999999 |
-| 15055 | 테크놀로지 | tekeunolroji | teknologi | 11771 |
-| 15056 | 테트레이션 | teteureisyeon | tetrasi | 999999 |
-| 15057 | 텍스트 | tekseuteu | teks | 5277 |
-| 15058 | 텍스트북 | tekseuteubuk | buku pelajaran | 999999 |
-| 15059 | 텐 | ten | sepuluh | 1229 |
-| 15060 | 텐트 | tenteu | tenda | 7630 |
-| 15061 | 텔 아비브 | tel abibeu | tel aviv | 999999 |
-| 15062 | 텔 어빕 | tel eobip | tel aviv | 999999 |
-| 15063 | 텔레비 | telrebi | televisi | 24313 |
-| 15064 | 텔레비전 | telrebijeon | televisi | 6816 |
-| 15065 | 텔레비전 프로그램 | telrebijeon peurogeuraem | acara televisi | 999999 |
-| 15066 | 텔레비죤 | telrebijyon | televisi | 999999 |
-| 15067 | 텔레워크 | telrewokeu | kerja jarak jauh | 999999 |
-| 15068 | 텔레타이프 | telretaipeu | teleprinter | 999999 |
-| 15069 | 텔레파시 | telrepasi | telepati | 19552 |
-| 15070 | 텔레포테이션 | telrepoteisyeon | teleportasi | 999999 |
-| 15071 | 텔레포트 | telrepoteu | teleportasi | 999999 |
-| 15072 | 텔레프롬프터 | telrepeurompeuteo | pengial baca | 999999 |
-| 15073 | 텔렉스 | telrekseu | teleks | 999999 |
-| 15074 | 텔루구어 | telrugueo | bahasa telugu | 999999 |
-| 15075 | 텔아비브 | terabibeu | tel aviv | 999999 |
-| 15076 | 텔펜 | telpen | terpena | 999999 |
-| 15077 | 템페 | tempe | tempe | 999999 |
-| 15078 | 템포 | tempo | tempo | 13694 |
-| 15079 | 템플렛 | tempeulret | templat | 999999 |
-| 15080 | 토끼 | tokki | terwelu | 3061 |
-| 15081 | 토끼굴 | tokkigul | lintas bawah | 999999 |
-| 15082 | 토네이도 | toneido | tornado | 15237 |
-| 15083 | 토대 | todae | yayasan | 5019 |
-| 15084 | 토라 | tora | taurat | 11772 |
-| 15085 | 토란 | toran | keladi | 999999 |
-| 15086 | 토러스 해협 | toreoseu haehyeop | selat torres | 999999 |
-| 15087 | 토론 | toron | debat | 3223 |
-| 15088 | 토론토 | toronto | toronto | 8431 |
-| 15089 | 토론하다 | toronhada | debat | 999999 |
-| 15090 | 토마토 | tomato | tomat | 5278 |
-| 15091 | 토마토 주스 | tomato juseu | jus tomat | 999999 |
-| 15092 | 토마토 페이스트 | tomato peiseuteu | pasta tomat | 999999 |
-| 15093 | 토목공학 | tomokgonghak | teknik sipil | 999999 |
-| 15094 | 토석류 | toseokryu | lumpur longsor | 999999 |
-| 15095 | 토성 | toseong | saturnus | 12336 |
-| 15096 | 토스트 | toseuteu | roti panggang | 10409 |
-| 15097 | 토양 | toyang | tanah | 8291 |
-| 15098 | 토오쿄 | tookyo | tokyo | 999999 |
-| 15099 | 토요 | toyo | sabtu | 11416 |
-| 15100 | 토요일 | toyoil | sabtu | 2613 |
-| 15101 | 토일렛 페이퍼 | toilret peipeo | tisu toilet | 999999 |
-| 15102 | 토지 | toji | tanah | 2998 |
-| 15103 | 토착민 | tochakmin | aborigin | 999999 |
-| 15104 | 토착어 | tochak eo | bahasa daerah | 999999 |
-| 15105 | 토치 | tochi | senter | 23380 |
-| 15106 | 토쿄 | tokyo | tokyo | 999999 |
-| 15107 | 토크 프로 | tokeu peuro | gelar wicara | 999999 |
-| 15108 | 토크 프로그램 | tokeu peurogeuraem | gelar wicara | 999999 |
-| 15109 | 토크쇼 | tokeusyo | gelar wicara | 999999 |
-| 15110 | 토템 숭배 | totem sungbae | totemisme | 999999 |
-| 15111 | 토트백 | toteubaek | tas jinjing | 999999 |
-| 15112 | 토픽 | topik | topik | 20369 |
-| 15113 | 토하다 | tohada | memuntahkan | 999999 |
-| 15114 | 토후국 | tohuguk | keamiran | 999999 |
-| 15115 | 톤 | ton | ton | 1742 |
-| 15116 | 톨게이트 | tolgeiteu | gardu tol | 999999 |
-| 15117 | 톱 | top | gergaji | 4618 |
-| 15118 | 톱니 | topni | gerigi | 23072 |
-| 15119 | 톱니바퀴 | topnibakwi | roda gigi | 25336 |
-| 15120 | 톱밥 | topbap | serbuk gergaji | 999999 |
-| 15121 | 통 | tong | tong | 1835 |
-| 15122 | 통계 | tonggye | statistika | 2262 |
-| 15123 | 통계학 | tonggyehak | statistika | 14100 |
-| 15124 | 통고의 성모 | tonggoui seongmo | bunda dari kesedihan | 999999 |
-| 15125 | 통곡의 벽 | tonggogui byeok | tembok ratapan | 999999 |
-| 15126 | 통과암호 | tonggwaamho | kata sandi | 999999 |
-| 15127 | 통구 | tonggu | semua | 999999 |
-| 15128 | 통금 | tonggeum | jam malam | 999999 |
-| 15129 | 통닭 | tongdak | ayam goreng | 21861 |
-| 15130 | 통보문그림기호 | tongbomungeurimgiho | emotikon | 999999 |
-| 15131 | 통보하다 | tongbohada | memberitahu | 999999 |
-| 15132 | 통사론 | tongsaron | sintaksis | 999999 |
-| 15133 | 통상 | tongsang | umum | 2942 |
-| 15134 | 통솔자 | tongsolja | ketua | 999999 |
-| 15135 | 통신 | tongsin | komunikasi | 1146 |
-| 15136 | 통신사 | tongsinsa | kantor berita | 7907 |
-| 15137 | 통신원 | tongsinwon | koresponden | 999999 |
-| 15138 | 통어론 | tongeoron | sintaksis | 999999 |
-| 15139 | 통역 | tongyeok | penerjemah | 7288 |
-| 15140 | 통역사 | tongyeoksa | penerjemah | 20370 |
-| 15141 | 통역인 | tongyeogin | penerjemah | 999999 |
-| 15142 | 통역자 | tongyeokja | penerjemah | 999999 |
-| 15143 | 통역하다 | tongyeokhada | menafsirkan | 999999 |
-| 15144 | 통역해 | tongyeokhae | menerjemahkan | 999999 |
-| 15145 | 통장 | tongjang | buku tabungan | 5649 |
-| 15146 | 통제 | tongje | kendali | 1556 |
-| 15147 | 통제하다 | tongjehada | mengendalikan | 999999 |
-| 15148 | 통조림 | tongjorim | kaleng | 17324 |
-| 15149 | 통증 | tongjeung | nyeri | 3117 |
-| 15150 | 통지 | tongji | notifikasi | 10553 |
-| 15151 | 통지표 | tongjipyo | rapor | 999999 |
-| 15152 | 통지하다 | tongjihada | menasihati | 999999 |
-| 15153 | 통치 | tongchi | pemerintahan | 4384 |
-| 15154 | 통치기간 | tongchigigan | pemerintahan | 999999 |
-| 15155 | 통치자 | tongchija | penguasa | 11598 |
-| 15156 | 통치하다 | tongchihada | memerintah | 999999 |
-| 15157 | 통풍 | tongpung | asam urat | 21862 |
-| 15158 | 통학 버스 | tonghak beoseu | bus sekolah | 999999 |
-| 15159 | 통합 | tonghap | sintesis | 1031 |
-| 15160 | 통해 | tonghae | lewat | 331 |
-| 15161 | 통행금지령 | tonghaenggeumjiryeong | jam malam | 999999 |
-| 15162 | 통행료 | tonghaengryo | tol | 18034 |
-| 15163 | 통화 | tonghwa | mata uang | 1836 |
-| 15164 | 통화 수축 | tonghwa suchuk | deflasi | 999999 |
-| 15165 | 통화 축소 | tonghwa chukso | deflasi | 999999 |
-| 15166 | 통화 팽창 | tonghwa paengchang | inflasi | 999999 |
-| 15167 | 퇴각 | toegak | mundur | 12520 |
-| 15168 | 퇴비 | toebi | kompos | 999999 |
-| 15169 | 퇴위 | toewi | turun takhta | 999999 |
-| 15170 | 퇴장표 | toejangpyo | kartu merah | 999999 |
-| 15171 | 퇴적암 | toejeogam | batuan sedimen | 999999 |
-| 15172 | 퇴직 | toejik | pensiun | 8030 |
-| 15173 | 투 | tu | dua | 1314 |
-| 15174 | 투계 | tugye | sabung ayam | 999999 |
-| 15175 | 투구 | tugu | helm | 12716 |
-| 15176 | 투구법 | tugubeop | ongkir | 999999 |
-| 15177 | 투기 | tugi | risiko | 9814 |
-| 15178 | 투기꾼 | tugikkun | spekulan | 999999 |
-| 15179 | 투기장 | tugijang | gelanggang | 999999 |
-| 15180 | 투렛 증후군 | turet jeunghugun | sindrom tourette | 999999 |
-| 15181 | 투르크 사람 | tureukeu saram | orang turki | 999999 |
-| 15182 | 투르크메니스탄 | tureukeumeniseutan | turkmenistan | 999999 |
-| 15183 | 투르크인 | tureukeuin | orang turki | 999999 |
-| 15184 | 투르펜틴 | tureupentin | terpentin | 999999 |
-| 15185 | 투명 | tumyeong | bening | 2399 |
-| 15186 | 투명하다 | tumyeonghada | tembus pandang | 999999 |
-| 15187 | 투사지 | tusaji | kalkir | 999999 |
-| 15188 | 투어 | tueo | tur | 1366 |
-| 15189 | 투영기 | tuyeonggi | proyektor | 999999 |
-| 15190 | 투옥 | tuok | hukuman penjara | 13485 |
-| 15191 | 투우사 | tuusa | toreador | 999999 |
-| 15192 | 투입 | tuip | memasukkan | 2658 |
-| 15193 | 투자 | tuja | investasi | 1713 |
-| 15194 | 투자자 | tujaja | investor | 6710 |
-| 15195 | 투자자본수익률 | tujajabonsuikryul | pengembalian investasi | 999999 |
-| 15196 | 투자하다 | tujahada | berinvestasi | 999999 |
-| 15197 | 투쟁 | tujaeng | ulet | 2887 |
-| 15198 | 투즐라 | tujeulra | tuzla | 999999 |
-| 15199 | 투키디데스 | tukidideseu | thukidides | 999999 |
-| 15200 | 투포환 | tupohwan | tolak peluru | 999999 |
-| 15201 | 투표 | tupyo | pemungutan suara | 1147 |
-| 15202 | 투표용지 | tupyoyongji | kertas suara | 999999 |
-| 15203 | 투표자 | tupyoja | pemilih | 999999 |
-| 15204 | 투표지 | tupyoji | kertas suara | 999999 |
-| 15205 | 투표하다 | tupyohada | pemungutan suara | 999999 |
-| 15206 | 투표함 | tupyoham | kotak suara | 999999 |
-| 15207 | 투항 | tuhang | kapitulasi | 17066 |
-| 15208 | 툭툭 | tuktuk | bajaj | 23076 |
-| 15209 | 툰드라 | tundeura | tundra | 999999 |
-| 15210 | 툴 | tul | alat | 5099 |
-| 15211 | 툴륨 | tulryum | thulium | 999999 |
-| 15212 | 툴바 | tulba | bilah alat | 999999 |
-| 15213 | 퉁명스럽다 | tungmyeongseureopda | hantam kromo | 999999 |
-| 15214 | 퉤 | twe | cuih | 999999 |
-| 15215 | 튀기다 | twigida | goreng rendam | 999999 |
-| 15216 | 튀니스 | twiniseu | tunis | 999999 |
-| 15217 | 튀니지 | twiniji | tunisia | 18036 |
-| 15218 | 튀르크 사람 | twireukeu saram | orang turki | 999999 |
-| 15219 | 튀르크인 | twireukeuin | orang turki | 999999 |
-| 15220 | 튀르키예 | twireukiye | turki | 999999 |
-| 15221 | 튀르키예 공화국 | twireukiye gonghwaguk | republik turki | 999999 |
-| 15222 | 튀르키예 사람 | twireukiye saram | orang turki | 999999 |
-| 15223 | 튀르키예인 | twireukiyein | orang turki | 999999 |
-| 15224 | 튜바 | tyuba | tuba | 999999 |
-| 15225 | 튜브 | tyubeu | tabung | 5941 |
-| 15226 | 튜블러 벨 | tyubeulreo bel | lonceng tabung | 999999 |
-| 15227 | 튜토리얼 | tyutorieol | tutorial | 16349 |
-| 15228 | 튤립 | tyulrip | tulip | 17581 |
-| 15229 | 트라우마 | teurauma | trauma | 7763 |
-| 15230 | 트라이앵글 | teuraiaenggeul | segitiga | 22139 |
-| 15231 | 트라이포드 | teuraipodeu | kaki tiga | 999999 |
-| 15232 | 트란스니스트리아 | teuranseuniseuteuria | transnistria | 999999 |
-| 15233 | 트란실바니아 | teuransilbania | transilvania | 999999 |
-| 15234 | 트래픽 | teuraepik | lalu lintas | 14538 |
-| 15235 | 트랙타 | teuraekta | traktor | 999999 |
-| 15236 | 트랙터 | teuraekteo | traktor | 16117 |
-| 15237 | 트랜스 | teuraenseu | trance | 9080 |
-| 15238 | 트랜스젠더 | teuraenseujendeo | transgender | 13083 |
-| 15239 | 트랜스지방 | teuraenseujibang | lemak trans | 999999 |
-| 15240 | 트랜스포비아 | teuraenseupobia | transfobia | 999999 |
-| 15241 | 트랜잭션 | teuraenjaeksyeon | transaksi | 20372 |
-| 15242 | 트랜지스터 | teuraenjiseuteo | transistor | 14990 |
-| 15243 | 트램 | teuraem | trem | 15442 |
-| 15244 | 트램펄린 | teuraempeolrin | trampolin | 999999 |
-| 15245 | 트랩 | teuraep | rampa | 6511 |
-| 15246 | 트러스트 | teureoseuteu | trust | 22458 |
-| 15247 | 트럭 | teureok | truk | 2999 |
-| 15248 | 트럭 운전사 | teureok unjeonsa | sopir truk | 999999 |
-| 15249 | 트럼펫 | teureompet | trompet | 16350 |
-| 15250 | 트럼프 | teureompeu | kartu | 4168 |
-| 15251 | 트렁크 | teureongkeu | bagasi | 10410 |
-| 15252 | 트레마 | teurema | diaresis | 999999 |
-| 15253 | 트레이 | teurei | nampan | 7632 |
-| 15254 | 트레이너 | teureineo | pelatih | 7908 |
-| 15255 | 트레이닝 | teureining | latihan | 8147 |
-| 15256 | 트레이싱 페이퍼 | teureising peipeo | kalkir | 999999 |
-| 15257 | 트레인 | teurein | kereta api | 11776 |
-| 15258 | 트레일러 | teureilreo | pracuplik | 8032 |
-| 15259 | 트렌치 | teurenchi | palung | 999999 |
-| 15260 | 트렝가누 | teurengganu | terengganu | 999999 |
-| 15261 | 트로이 | teuroi | troya | 9511 |
-| 15262 | 트로이 목마 | teuroi mokma | kuda troya | 999999 |
-| 15263 | 트로이목마 | teuroimokma | kuda troya | 999999 |
-| 15264 | 트로이아 전쟁 | teuroia jeonjaeng | perang troya | 999999 |
-| 15265 | 트로이카 | teuroika | troika | 999999 |
-| 15266 | 트로피 | teuropi | trofi | 7068 |
-| 15267 | 트롤 | teurol | troll | 10106 |
-| 15268 | 트롤리버스 | teurolribeoseu | bus troli | 999999 |
-| 15269 | 트롬본 | teurombon | trombon | 999999 |
-| 15270 | 트루바두르 | teurubadureu | penyair keliling | 999999 |
-| 15271 | 트리 | teuri | pohon | 1910 |
-| 15272 | 트리거 | teurigeo | pelatuk | 16831 |
-| 15273 | 트리니다드 토바고 | teurinidadeu tobago | trinidad dan tobago | 999999 |
-| 15274 | 트리니대드 토바고 | teurinidaedeu tobago | trinidad dan tobago | 999999 |
-| 15275 | 트리파노소마증 | teuripanosomajeung | tripanosomiasis | 999999 |
-| 15276 | 트리폴리 | teuripolri | tripoli | 999999 |
-| 15277 | 트릴레마 | teurilrema | trilema | 999999 |
-| 15278 | 트림 | teurim | serdawa | 11600 |
-| 15279 | 트림하다 | teurimhada | beserdawa | 999999 |
-| 15280 | 트빌리시 | teubilrisi | tbilisi | 999999 |
-| 15281 | 트윈 | teuwin | kembar | 7518 |
-| 15282 | 특별하다 | teukbyeolhada | khusus | 999999 |
-| 15283 | 특별한 | teukbyeolhan | luar biasa | 999999 |
-| 15284 | 특별히 | teukbyeolhi | lebih-lebih | 3715 |
-| 15285 | 특성 | teukseong | karakteristik | 2021 |
-| 15286 | 특수군사작전 | teuksugunsajakjeon | operasi militer khusus | 999999 |
-| 15287 | 특수성 | teuksuseong | keistimewaan | 999999 |
-| 15288 | 특수하다 | teuksuhada | khusus | 999999 |
-| 15289 | 특질 | teukjil | atribut | 999999 |
-| 15290 | 특징 | teukjing | karakteristik | 1206 |
-| 15291 | 특파원 | teukpawon | koresponden | 14540 |
-| 15292 | 특허 | teukheo | paten | 4619 |
-| 15293 | 특허권 | teukheogwon | paten | 999999 |
-| 15294 | 특히 | teukhi | lebih-lebih | 584 |
-| 15295 | 튼튼하다 | teunteunhada | kuat | 999999 |
-| 15296 | 틀 | teul | templat | 1652 |
-| 15297 | 틀리다 | teulrida | salah | 999999 |
-| 15298 | 틀림없다 | teulrimeopda | padat | 999999 |
-| 15299 | 틈 | teum | ruang | 3776 |
-| 15300 | 티 | ti | te | 714 |
-| 15301 | 티그리스 강 | tigeuriseu gang | tigris | 999999 |
-| 15302 | 티라나 | tirana | tirana | 999999 |
-| 15303 | 티라미수 | tiramisu | tiramisu | 999999 |
-| 15304 | 티레 | tire | ban | 999999 |
-| 15305 | 티레니아해 | tireniahae | laut tirenia | 999999 |
-| 15306 | 티모르해 | timoreuhae | laut timor | 999999 |
-| 15307 | 티백 | tibaek | kantong teh celup | 999999 |
-| 15308 | 티베리우스 | tiberiuseu | tiberius | 999999 |
-| 15309 | 티베탄 마스티프 | tibetan maseutipeu | mastif tibet | 999999 |
-| 15310 | 티베트불교 티벳불교 | tibeteubulgyo tibetbulgyo | bajrayana | 999999 |
-| 15311 | 티본 스테이크 | tibon seuteikeu | tulang t | 999999 |
-| 15312 | 티뷔 | tibwi | televisi | 999999 |
-| 15313 | 티브이 | tibeui | televisi | 999999 |
-| 15314 | 티비 | tibi | televisi | 5457 |
-| 15315 | 티비 시리즈 | tibi sirijeu | cerbung | 999999 |
-| 15316 | 티샤쯔 | tisyajjeu | kaus | 999999 |
-| 15317 | 티셔츠 | tisyeocheu | kaus | 5370 |
-| 15318 | 티슈 | tisyu | serbet | 17327 |
-| 15319 | 티슈 페이퍼 | tisyu peipeo | serbet | 999999 |
-| 15320 | 티스푼 | tiseupun | sendok teh | 999999 |
-| 15321 | 티저 | tijeo | cuplikan goda | 7764 |
-| 15322 | 티켓 | tiket | karcis | 3330 |
-| 15323 | 티크 | tikeu | jati | 17328 |
-| 15324 | 티타늄 | titanyum | titanium | 16586 |
-| 15325 | 티탄 | titan | titanium | 999999 |
-| 15326 | 티파트 | tipateu | poci | 999999 |
-| 15327 | 티팟 | tipat | poci | 999999 |
-| 15328 | 티포트 | tipoteu | poci | 999999 |
-| 15329 | 티푸스 | tipuseu | tifus | 999999 |
-| 15330 | 틱택토 | tiktaekto | silang-bulat-silang | 999999 |
-| 15331 | 틴에이저 | tineijeo | remaja | 999999 |
-| 15332 | 팀 | tim | tim | 276 |
-| 15333 | 팀 순위 | tim sunwi | klasemen | 999999 |
-| 15334 | 팀부 | timbu | thimphu | 999999 |
-| 15335 | 팀워크 | timwokeu | kerja tim | 19270 |
-| 15336 | 팁 | tip | ujung | 3163 |
-| 15337 | 파 | pa | prei | 672 |
-| 15338 | 파괴자 | pagoeja | perusak | 26408 |
-| 15339 | 파나마 | panama | panama | 13900 |
-| 15340 | 파나마 운하 | panama unha | terusan panama | 999999 |
-| 15341 | 파니푸리 | panipuri | panipuri | 999999 |
-| 15342 | 파다 | pada | gali | 999999 |
-| 15343 | 파다원 | padawon | padawan | 999999 |
-| 15344 | 파단 | padan | ruptur | 999999 |
-| 15345 | 파당 | padang | padang | 999999 |
-| 15346 | 파델 | padel | padel | 999999 |
-| 15347 | 파도 | pado | alun | 4699 |
-| 15348 | 파동함수 | padonghamsu | fungsi gelombang | 999999 |
-| 15349 | 파두츠 | paducheu | vaduz | 999999 |
-| 15350 | 파라과이 | paragwai | paraguay | 24661 |
-| 15351 | 파라노이아 | paranoia | paranoia | 999999 |
-| 15352 | 파라다이스 | paradaiseu | surga | 6029 |
-| 15353 | 파라솔 | parasol | parasol | 999999 |
-| 15354 | 파라슈트 | parasyuteu | parasut | 999999 |
-| 15355 | 파라오 | parao | firaun | 14754 |
-| 15356 | 파란 | paran | biru | 5371 |
-| 15357 | 파란다이커 | parandaikeo | duiker biru | 999999 |
-| 15358 | 파란색 | paransaek | biru | 5652 |
-| 15359 | 파랑 | parang | biru | 4934 |
-| 15360 | 파랗다 | parata | biru | 999999 |
-| 15361 | 파로스어 | paroseueo | faro | 999999 |
-| 15362 | 파르티아 | pareutia | parthia | 999999 |
-| 15363 | 파르페 | pareupe | parfe | 999999 |
-| 15364 | 파리 | pari | lalat | 1771 |
-| 15365 | 파리스 | pariseu | paris | 999999 |
-| 15366 | 파리하다 | parihada | pucat | 999999 |
-| 15367 | 파마 | pama | permanen | 13486 |
-| 15368 | 파문 | pamun | ekskomunikasi | 9382 |
-| 15369 | 파벌 | pabeol | faksi | 23692 |
-| 15370 | 파빌리온 | pabilrion | paviliun | 999999 |
-| 15371 | 파사 | pasa | persia | 999999 |
-| 15372 | 파사드 | pasadeu | fasad | 999999 |
-| 15373 | 파산 | pasan | bangkrut | 5558 |
-| 15374 | 파상풍 | pasangpung | tetanus | 999999 |
-| 15375 | 파생어 | pasaengeo | turunan | 999999 |
-| 15376 | 파샤 | pasya | pasha | 999999 |
-| 15377 | 파손주의 | pasonjuui | rapuh | 999999 |
-| 15378 | 파스칼 | paseukal | pascal | 24315 |
-| 15379 | 파스타 | paseuta | pasta | 7399 |
-| 15380 | 파슬리 | paseulri | peterseli | 999999 |
-| 15381 | 파시스트 | pasiseuteu | fasis | 14103 |
-| 15382 | 파시즘 | pasijeum | fasisme | 20684 |
-| 15383 | 파업 | paeop | mogok | 5766 |
-| 15384 | 파에야 | paeya | paela | 999999 |
-| 15385 | 파열하다 | payeolhada | meletus | 999999 |
-| 15386 | 파운데이션 | paundeisyeon | yayasan | 16834 |
-| 15387 | 파운드 | paundeu | pon | 4464 |
-| 15388 | 파이 | pai | kue pai | 3224 |
-| 15389 | 파이로테크닉스 | pairotekeunikseu | piroteknik | 999999 |
-| 15390 | 파이브 | paibeu | lima | 10262 |
-| 15391 | 파이썬 | paisseon | piton | 15898 |
-| 15392 | 파이의 날 | paiui nal | hari pi | 999999 |
-| 15393 | 파이팅 | paiting | semoga beruntung | 8960 |
-| 15394 | 파이프 | paipeu | pipa | 6398 |
-| 15395 | 파이프 링크 | paipeu ringkeu | pranala pipa | 999999 |
-| 15396 | 파인애플 | painaepeul | nanas | 16121 |
-| 15397 | 파일 | pail | berkas | 1315 |
-| 15398 | 파일 이름 | pail ireum | nama berkas | 999999 |
-| 15399 | 파일럿 | pailreot | pilot | 8829 |
-| 15400 | 파일명 | pailmyeong | nama berkas | 999999 |
-| 15401 | 파자마 | pajama | piyama | 18781 |
-| 15402 | 파장 | pajang | panjang gelombang | 7071 |
-| 15403 | 파종성 혈관 내 응고 | pajongseong hyeolgwan nae eunggo | koagulasi intravaskular diseminata | 999999 |
-| 15404 | 파직 | pajik | pemecatan | 999999 |
-| 15405 | 파출소 | pachulso | kantor polisi | 14343 |
-| 15406 | 파충 | pachung | reptil | 999999 |
-| 15407 | 파충류 | pachungryu | reptil | 19273 |
-| 15408 | 파카 | paka | parka | 20685 |
-| 15409 | 파쿠르 | pakureu | parkur | 999999 |
-| 15410 | 파키스탄 | pakiseutan | pakistan | 6512 |
-| 15411 | 파킨슨병 | pakinseunbyeong | penyakit parkinson | 26054 |
-| 15412 | 파트 | pateu | bagian | 3391 |
-| 15413 | 파트너 | pateuneo | partner | 1946 |
-| 15414 | 파트너십 | pateuneosip | kemitraan | 20097 |
-| 15415 | 파트와 | pateuwa | fatwa | 999999 |
-| 15416 | 파트타임의 | pateutaimui | paruh waktu | 999999 |
-| 15417 | 파티 | pati | pesta | 1316 |
-| 15418 | 파티마 | patima | fatimah | 999999 |
-| 15419 | 파파라치 | paparachi | paparazi | 21284 |
-| 15420 | 파파야 | papaya | pepaya | 999999 |
-| 15421 | 파편 | papyeon | puing | 8562 |
-| 15422 | 파푸아뉴기니 | papuanyugini | papua nugini | 999999 |
-| 15423 | 파푸아뉴기니아 | papuanyuginia | papua nugini | 999999 |
-| 15424 | 파프리카 | papeurika | paprika | 22781 |
-| 15425 | 파피루스 | papiruseu | bardi | 999999 |
-| 15426 | 파피루스학 | papiruseuhak | papirologi | 999999 |
-| 15427 | 파피에마세 | papiemase | bubur kertas | 999999 |
-| 15428 | 판 | pan | versi | 982 |
-| 15429 | 판결 | pangyeol | vonis | 2400 |
-| 15430 | 판관기 | pangwangi | kitab hakim-hakim | 999999 |
-| 15431 | 판다 | panda | panda | 9081 |
-| 15432 | 판도라의 상자 | pandoraui sangja | kotak pandora | 999999 |
-| 15433 | 판도라의 함 | pandoraui ham | kotak pandora | 999999 |
-| 15434 | 판도라의 항아리 | pandoraui hangari | kotak pandora | 999999 |
-| 15435 | 판례 | panrye | preseden | 11602 |
-| 15436 | 판막 | panmak | katup | 999999 |
-| 15437 | 판매 | panmae | penjualan | 499 |
-| 15438 | 판매기 | panmaegi | mesin jual otomatis | 999999 |
-| 15439 | 판매인 | panmaein | penjual | 999999 |
-| 15440 | 판매자 | panmaeja | penjual | 15448 |
-| 15441 | 판매점 | panmaejeom | toko | 15240 |
-| 15442 | 판매하다 | panmaehada | jual | 999999 |
-| 15443 | 판사를 보다 | pansareul boda | hakim | 999999 |
-| 15444 | 판에 박힌 | pane bakhin | rutin | 999999 |
-| 15445 | 판자 | panja | papan | 20375 |
-| 15446 | 판잣집 | panjatjip | gubuk | 999999 |
-| 15447 | 판지 | panji | karton | 999999 |
-| 15448 | 판첸 라마 | panchen rama | panchen lama | 999999 |
-| 15449 | 판촉 | panchok | promosi | 26055 |
-| 15450 | 판타지 | pantaji | fantasi | 3062 |
-| 15451 | 판판하다 | panpanhada | datar | 999999 |
-| 15452 | 판형콤퓨터 | panhyeongkompyuteo | komputer tablet | 999999 |
-| 15453 | 팔 | pal | delapan | 515 |
-| 15454 | 팔각 | palgak | bunga lawang | 999999 |
-| 15455 | 팔각형 | palgakhyeong | segi delapan | 999999 |
-| 15456 | 팔걸이의자 | palgeoriuija | kursi bersandaran | 999999 |
-| 15457 | 팔꿈치 | palkkumchi | siku | 10412 |
-| 15458 | 팔꿈치 인사 | palkkumchi insa | salam siku | 999999 |
-| 15459 | 팔다 | palda | menjual | 999999 |
-| 15460 | 팔다리 | paldari | anggota | 17787 |
-| 15461 | 팔뚝시계 | palttuksigye | jam tangan | 999999 |
-| 15462 | 팔라바 | palraba | pallawa | 999999 |
-| 15463 | 팔라우 | palrau | palau | 999999 |
-| 15464 | 팔레스타인 | palreseutain | palestina | 8961 |
-| 15465 | 팔레스타인국 | palreseutainguk | negara palestina | 999999 |
-| 15466 | 팔레스티나 | palreseutina | palestina | 999999 |
-| 15467 | 팔레스티나국 | palreseutinaguk | negara palestina | 999999 |
-| 15468 | 팔렘방 | palrembang | palembang | 999999 |
-| 15469 | 팔루스 | palruseu | lingga | 999999 |
-| 15470 | 팔리다 | palrida | jual | 999999 |
-| 15471 | 팔리움 | palrium | palium | 999999 |
-| 15472 | 팔면체 | palmyeonche | oktahedron | 999999 |
-| 15473 | 팔목 | palmok | pergelangan tangan | 999999 |
-| 15474 | 팔목시계 | palmoksigye | jam tangan | 999999 |
-| 15475 | 팔십 | palsip | delapan puluh | 999999 |
-| 15476 | 팔십년대 | palsipnyeondae | tahun delapan puluhan | 999999 |
-| 15477 | 팔씨름 | palssireum | panco | 999999 |
-| 15478 | 팔월 | parwol | agustus | 999999 |
-| 15479 | 팔찌 | paljji | gelang | 7400 |
-| 15480 | 팜 파탈 | pam patal | femme fatale | 999999 |
-| 15481 | 팜유 | pamyu | minyak sawit | 999999 |
-| 15482 | 팝 | pap | musik pop | 1911 |
-| 15483 | 팝 음악 | pap eumak | musik pop | 999999 |
-| 15484 | 팝업 | pabeop | jendela sembul | 9384 |
-| 15485 | 팝콘 | papkon | berondong jagung | 10413 |
-| 15486 | 팟캐스트 | patkaeseuteu | siniar | 11603 |
-| 15487 | 팡 | pang | dentuman | 6711 |
-| 15488 | 팡칼피낭 | pangkalpinang | pangkalpinang | 999999 |
-| 15489 | 팡파르 | pangpareu | fanfare | 999999 |
-| 15490 | 패권 | paegwon | supremasi | 11955 |
-| 15491 | 패닉 | paenik | kepanikan | 11249 |
-| 15492 | 패들 | paedeul | kayuh | 25712 |
-| 15493 | 패러글라이딩 | paereogeulraiding | paralayang | 999999 |
-| 15494 | 패러독스 | paereodokseu | paradoks | 999999 |
-| 15495 | 패러디 | paereodi | parodi | 7072 |
-| 15496 | 패럿 | paereot | farad | 999999 |
-| 15497 | 패배 | paebae | kekalahan | 4386 |
-| 15498 | 패배시키다 | paebaesikida | mengalahkan | 999999 |
-| 15499 | 패배하다 | paebaehada | kalah | 999999 |
-| 15500 | 패션 | paesyeon | mode | 2061 |
-| 15501 | 패션프루츠 | paesyeonpeurucheu | markisa | 999999 |
-| 15502 | 패스 | paeseu | jalur | 3274 |
-| 15503 | 패스워드 | paeseuwodeu | kata sandi | 999999 |
-| 15504 | 패스트푸드 | paeseuteupudeu | makanan cepat saji | 18533 |
-| 15505 | 패스포트 | paeseupoteu | paspor | 999999 |
-| 15506 | 패자 | paeja | pecundang | 14105 |
-| 15507 | 패치 | paechi | tambalan | 5559 |
-| 15508 | 패턴 | paeteon | pola | 3225 |
-| 15509 | 패혈증 | paehyeoljeung | sepsis | 20098 |
-| 15510 | 팩스 | paekseu | faks | 12341 |
-| 15511 | 팩시밀리 | paeksimilri | faks | 999999 |
-| 15512 | 팬 | paen | kipas angin | 805 |
-| 15513 | 팬덤 | paendeom | kepenggemaran | 12718 |
-| 15514 | 팬데믹 | paendemik | pandemi | 999999 |
-| 15515 | 팬서비스 | paenseobiseu | fanservis | 999999 |
-| 15516 | 팬케이크 | paenkeikeu | kue dadar | 12719 |
-| 15517 | 팬케이크 데이 | paenkeikeu dei | selasa gemuk | 999999 |
-| 15518 | 팬티 | paenti | celana dalam | 5560 |
-| 15519 | 팸플릿 | paempeulrit | pamflet | 999999 |
-| 15520 | 팽창 | paengchang | pengembangan | 8150 |
-| 15521 | 팽창하다 | paengchanghada | membengkak | 999999 |
-| 15522 | 퍼 | peo | phở | 2698 |
-| 15523 | 퍼레이드 | peoreideu | parade | 9082 |
-| 15524 | 퍼밀 | peomil | permil | 999999 |
-| 15525 | 퍼붓다 | peobutda | ember | 999999 |
-| 15526 | 퍼브 | peobeu | pub | 999999 |
-| 15527 | 퍼블릭 도메인 | peobeulrik domein | domain publik | 999999 |
-| 15528 | 퍼센트 | peosenteu | persen | 4701 |
-| 15529 | 퍼센티지 | peosentiji | persentase | 999999 |
-| 15530 | 퍼슈트 | peosyuteu | fursuit | 999999 |
-| 15531 | 퍼스트 레이디 | peoseuteu reidi | ibu negara | 999999 |
-| 15532 | 퍼시몬 | peosimon | kesemek | 999999 |
-| 15533 | 퍼즐 | peojeul | tebakan | 5654 |
-| 15534 | 퍼텐셜 에너지 | peotensyeol eneoji | energi potensial | 999999 |
-| 15535 | 퍼티 | peoti | dempul | 999999 |
-| 15536 | 퍼펙트 | peopekteu | sempurna | 11250 |
-| 15537 | 퍼프 페이스트리 | peopeu peiseuteuri | keripik pastel | 999999 |
-| 15538 | 퍽 | peok | entot | 7402 |
-| 15539 | 펀치 | peonchi | pukulan | 7633 |
-| 15540 | 펌웨어 | peomweeo | perangkat tegar | 19000 |
-| 15541 | 펌프 | peompeu | pompa | 6513 |
-| 15542 | 펑리수 | peongrisu | kue nanas | 999999 |
-| 15543 | 페가수스 | pegasuseu | kuda semberani | 13086 |
-| 15544 | 페낭 | penang | pulau pinang | 999999 |
-| 15545 | 페니스 | peniseu | penis | 24999 |
-| 15546 | 페니실린 | penisilrin | penisilin | 23083 |
-| 15547 | 페달 | pedal | pedal | 12525 |
-| 15548 | 페도필리아 | pedopilria | pedofilia | 999999 |
-| 15549 | 페디큐어 | pedikyueo | pedikur | 999999 |
-| 15550 | 페레스트로이카 | pereseuteuroika | perestroika | 999999 |
-| 15551 | 페로 제도 | pero jedo | kepulauan faeroe | 999999 |
-| 15552 | 페루 | peru | peru | 9666 |
-| 15553 | 페르소나 논 그라타 | pereusona non geurata | persona non grata | 999999 |
-| 15554 | 페르시아 | pereusia | persia | 11086 |
-| 15555 | 페르시아 만 | pereusia man | teluk persia | 999999 |
-| 15556 | 페름 | pereum | perm | 999999 |
-| 15557 | 페리 | peri | feri | 6296 |
-| 15558 | 페미나치 | peminachi | feminazi | 999999 |
-| 15559 | 페미니스트 | peminiseuteu | feminis | 11780 |
-| 15560 | 페미니즘 | peminijeum | feminisme | 7766 |
-| 15561 | 페시미즘 | pesimijeum | pesimisme | 999999 |
-| 15562 | 페어리 | peeori | peri | 17330 |
-| 15563 | 페어플레이 | peeopeulrei | saling menghormati | 999999 |
-| 15564 | 페이스트리 | peiseuteuri | kue | 999999 |
-| 15565 | 페이스트리 반죽 | peiseuteuri banjuk | kue | 999999 |
-| 15566 | 페이지 | peiji | halaman | 1653 |
-| 15567 | 페인트 | peinteu | cat | 7767 |
-| 15568 | 페즈 | pejeu | fez | 999999 |
-| 15569 | 페지 | peji | halaman | 999999 |
-| 15570 | 페타- | peta- | peta- | 999999 |
-| 15571 | 페퍼민트 | pepeominteu | pepermin | 999999 |
-| 15572 | 펜 | pen | pen | 2187 |
-| 15573 | 펜 프렌드 | pen peurendeu | teman pena | 999999 |
-| 15574 | 펜네임 | penneim | nama samaran | 999999 |
-| 15575 | 펜던트 | pendeonteu | liontin | 999999 |
-| 15576 | 펜션 | pensyeon | pensiun | 16124 |
-| 15577 | 펜싱 | pensing | anggar | 6603 |
-| 15578 | 펜치 | penchi | tang | 999999 |
-| 15579 | 펜타곤 | pentagon | segi lima | 18285 |
-| 15580 | 펜타그램 | pentageuraem | pentagram | 999999 |
-| 15581 | 펜탄 | pentan | pentana | 999999 |
-| 15582 | 펜테인 | pentein | pentana | 999999 |
-| 15583 | 펜트하우스 | penteuhauseu | griya tawang | 999999 |
-| 15584 | 펜팔 | penpal | teman pena | 999999 |
-| 15585 | 펠리컨 | pelrikeon | burung undan | 999999 |
-| 15586 | 펠릭스 | pelrikseu | felix | 20101 |
-| 15587 | 펠트펜 | pelteupen | spidol | 999999 |
-| 15588 | 펨보이 | pemboi | femboy | 999999 |
-| 15589 | 펫 | pet | hewan peliharaan | 5102 |
-| 15590 | 펭귄 | penggwin | angsa gempal | 6200 |
-| 15591 | 펴다 | pyeoda | buka | 999999 |
-| 15592 | 편 | pyeon | bagian | 475 |
-| 15593 | 편 번호 | pyeon beonho | nomor penerbangan | 999999 |
-| 15594 | 편견 | pyeongyeon | prasikap | 5768 |
-| 15595 | 편대 | pyeondae | formasi | 25344 |
-| 15596 | 편도 | pyeondo | buah badam | 16125 |
-| 15597 | 편두 | pyeondu | kacang | 999999 |
-| 15598 | 편두통 | pyeondutong | migrain | 20377 |
-| 15599 | 편람 | pyeonram | buku pegangan | 999999 |
-| 15600 | 편미분방정식 | pyeonmibunbangjeongsik | persamaan diferensial parsial | 999999 |
-| 15601 | 편복 | pyeonbok | kelelawar | 999999 |
-| 15602 | 편성 | pyeonseong | konstitusi | 3968 |
-| 15603 | 편수 냄비 | pyeonsu naembi | panci | 999999 |
-| 15604 | 편의점 | pyeonuijeom | toko kelontong | 4621 |
-| 15605 | 편의주의 | pyeonuijuui | oportunisme | 999999 |
-| 15606 | 편자 | pyeonja | tapal kuda | 999999 |
-| 15607 | 편지 | pyeonji | surat | 1654 |
-| 15608 | 편집 분쟁 | pyeonjip bunjaeng | perang suntingan | 999999 |
-| 15609 | 편집기 | pyeonjipgi | editor | 18045 |
-| 15610 | 편집병 | pyeonjipbyeong | paranoia | 999999 |
-| 15611 | 편집성 성격 장애 | pyeonjipseong seonggyeok jangae | gangguan kepribadian paranoid | 999999 |
-| 15612 | 편집인 | pyeonjibin | editor | 999999 |
-| 15613 | 편집자 | pyeonjipja | editor | 8563 |
-| 15614 | 편집증 | pyeonjipjeung | paranoia | 999999 |
-| 15615 | 편히 쉬소서 | pyeonhi swisoseo | beristirahat dalam damai | 999999 |
-| 15616 | 평가 | pyeongga | evaluasi | 715 |
-| 15617 | 평균 | pyeonggyun | rata-rata | 1487 |
-| 15618 | 평균대 | pyeonggyundae | balok keseimbangan | 999999 |
-| 15619 | 평균의 | pyeonggyunui | rata-rata | 999999 |
-| 15620 | 평등 | pyeongdeung | kesamaan | 3063 |
-| 15621 | 평면 | pyeongmyeon | pesawat | 7769 |
-| 15622 | 평면도 | pyeongmyeondo | denah | 999999 |
-| 15623 | 평민 | pyeongmin | plebian | 16127 |
-| 15624 | 평민주의 | pyeongminjuui | populisme | 999999 |
-| 15625 | 평방 | pyeongbang | persegi | 11957 |
-| 15626 | 평방근 | pyeongbanggeun | akar kuadrat | 999999 |
-| 15627 | 평방메터 | pyeongbangmeteo | meter persegi | 999999 |
-| 15628 | 평방미터 | pyeongbangmiteo | meter persegi | 999999 |
-| 15629 | 평범하다 | pyeongbeomhada | banal | 999999 |
-| 15630 | 평범한 | pyeongbeomhan | rutin | 999999 |
-| 15631 | 평안 | pyeongan | damai | 8564 |
-| 15632 | 평야 | pyeongya | dataran | 21288 |
-| 15633 | 평양 | pyeongyang | pyongyang | 2943 |
-| 15634 | 평의회 | pyeonguihoe | dewan | 15901 |
-| 15635 | 평일 | pyeongil | hari biasa | 5021 |
-| 15636 | 평정 | pyeongjeong | damai | 12899 |
-| 15637 | 평지 | pyeongji | dataran | 14995 |
-| 15638 | 평판 | pyeongpan | reputasi | 7074 |
-| 15639 | 평행사변형 | pyeonghaengsabyeonhyeong | jajar genjang | 999999 |
-| 15640 | 평행의 | pyeonghaengui | paralel | 999999 |
-| 15641 | 평형 | pyeonghyeong | kesetimbangan | 14996 |
-| 15642 | 평화 | pyeonghwa | damai | 1082 |
-| 15643 | 평화 조약 | pyeonghwa joyak | persetujuan damai | 999999 |
-| 15644 | 평화 협상 | pyeonghwa hyeopsang | perundingan damai | 999999 |
-| 15645 | 평화 회담 | pyeonghwa hoedam | perundingan damai | 999999 |
-| 15646 | 폐 | pye | paru-paru | 3333 |
-| 15647 | 폐경기 | pyegyeonggi | menopause | 999999 |
-| 15648 | 폐렴 | pyeryeom | pneumonia | 10414 |
-| 15649 | 폐쇄 | pyeswae | karantina wilayah | 2783 |
-| 15650 | 폐암 | pyeam | kanker paru-paru | 11781 |
-| 15651 | 폐어 | pyeeo | usang | 999999 |
-| 15652 | 폐의 | pyeui | pulmoner | 999999 |
-| 15653 | 폐하 | pyeha | yang mulia | 10264 |
-| 15654 | 폐허 | pyeheo | puing | 12901 |
-| 15655 | 포 | po | empat | 1083 |
-| 15656 | 포경 | pogyeong | fimosis | 22466 |
-| 15657 | 포경수술 | pogyeongsusul | khitan | 999999 |
-| 15658 | 포괄적인 | pogwaljeogin | komprehensif | 999999 |
-| 15659 | 포교 | pogyo | tugas | 18786 |
-| 15660 | 포기하다 | pogihada | berhenti | 999999 |
-| 15661 | 포니테일 | poniteil | kuncir kuda | 999999 |
-| 15662 | 포도 | podo | anggur | 5561 |
-| 15663 | 포도당 | pododang | glukosa | 19563 |
-| 15664 | 포도밭 | podobat | kebun anggur | 26418 |
-| 15665 | 포도색 | podosaek | anggur | 999999 |
-| 15666 | 포도아 | podoa | portugal | 999999 |
-| 15667 | 포도원 | podowon | kebun anggur | 999999 |
-| 15668 | 포도주 | podoju | anggur | 8832 |
-| 15669 | 포도주 빛의 | podoju bichui | anggur | 999999 |
-| 15670 | 포도주색 | podojusaek | anggur | 999999 |
-| 15671 | 포드주의 | podeujuui | fordisme | 999999 |
-| 15672 | 포로 | poro | tahanan perang | 5658 |
-| 15673 | 포르노 | poreuno | pornografi | 3969 |
-| 15674 | 포르노그래피 | poreunogeuraepi | pornografi | 999999 |
-| 15675 | 포르모사숲쥐 | poreumosasupjwi | tikus ladang taiwan | 999999 |
-| 15676 | 포르모자 | poreumoja | taiwan | 999999 |
-| 15677 | 포르투갈 | poreutugal | portugal | 8565 |
-| 15678 | 포르투갈 사람 | poreutugal saram | orang portugal | 999999 |
-| 15679 | 포르투갈 사람의 | poreutugal saramui | portugal | 999999 |
-| 15680 | 포르투갈어 | poreutugareo | bahasa portugal | 18536 |
-| 15681 | 포르투갈어의 | poreutugareoui | portugal | 999999 |
-| 15682 | 포르투갈의 | poreutugarui | portugal | 999999 |
-| 15683 | 포르투갈인 | poreutugarin | orang portugal | 999999 |
-| 15684 | 포르투갈인의 | poreutugarinui | portugal | 999999 |
-| 15685 | 포리지 | poriji | bubur | 999999 |
-| 15686 | 포말경기 | pomalgyeonggi | buih | 999999 |
-| 15687 | 포멜로 | pomelro | jeruk bali | 999999 |
-| 15688 | 포병대 | pobyeongdae | artileri | 999999 |
-| 15689 | 포볼 | pobol | jalan | 999999 |
-| 15690 | 포비아 | pobia | -fobia | 999999 |
-| 15691 | 포스가 함께하길 | poseuga hamkkehagil | semoga anda memperoleh kekuatan | 999999 |
-| 15692 | 포스터 | poseuteo | poster | 3828 |
-| 15693 | 포스트마크 | poseuteumakeu | cap pos | 999999 |
-| 15694 | 포스트모더니즘 | poseuteumodeonijeum | posmodernisme | 999999 |
-| 15695 | 포식 | posik | pemangsaan | 16359 |
-| 15696 | 포어 | poeo | bahasa portugal | 20688 |
-| 15697 | 포옹 | poong | memeluk | 8833 |
-| 15698 | 포옹하다 | poonghada | memeluk | 999999 |
-| 15699 | 포워드 | powodeu | maju | 26419 |
-| 15700 | 포위 | powi | pengepungan | 6400 |
-| 15701 | 포유류 | poyuryu | mamalia | 999999 |
-| 15702 | 포인세티아 | poinsetia | kastuba | 999999 |
-| 15703 | 포인트 | pointeu | wesel | 1557 |
-| 15704 | 포일 | poil | kertas logam | 999999 |
-| 15705 | 포장하다 | pojanghada | bungkus | 999999 |
-| 15706 | 포주 | poju | germo | 14106 |
-| 15707 | 포즈 | pojeu | asana | 5659 |
-| 15708 | 포차 | pocha | pedati meriam | 19564 |
-| 15709 | 포켓 | poket | saku | 6821 |
-| 15710 | 포켓볼 | poketbol | kolam | 999999 |
-| 15711 | 포크 | pokeu | garpu | 6713 |
-| 15712 | 포크레인 | pokeurein | ekskavator | 999999 |
-| 15713 | 포크리프트 | pokeuripeuteu | truk angkat susun | 999999 |
-| 15714 | 포크송 | pokeusong | lagu rakyat | 999999 |
-| 15715 | 포타슘 | potasyum | kalium | 999999 |
-| 15716 | 포탄 | potan | selongsong | 16590 |
-| 15717 | 포터 | poteo | kumbakara | 7914 |
-| 15718 | 포털 | poteol | portal | 6516 |
-| 15719 | 포트 | poteu | pelabuhan | 3334 |
-| 15720 | 포트 와인 | poteu wain | pelabuhan | 999999 |
-| 15721 | 포트폴리오 | poteupolrio | portofolio | 19565 |
-| 15722 | 포팅하다 | potinghada | pelabuhan | 999999 |
-| 15723 | 포퓰리즘 | popyulrijeum | populisme | 21867 |
-| 15724 | 포피 | popi | kulup | 999999 |
-| 15725 | 포피절제 | popijeolje | khitan | 999999 |
-| 15726 | 포학 | pohak | tirani | 999999 |
-| 15727 | 포항 | pohang | pohang | 3454 |
-| 15728 | 포환던지기 | pohwandeonjigi | tolak peluru | 999999 |
-| 15729 | 포획물 | pohoekmul | mangsa | 999999 |
-| 15730 | 폭 | pok | lebar | 1655 |
-| 15731 | 폭동 | pokdong | dahagi | 8295 |
-| 15732 | 폭려 | pokryeo | tirani | 999999 |
-| 15733 | 폭력 | pokryeok | kekerasan | 1616 |
-| 15734 | 폭로 | pokro | wahyu | 6201 |
-| 15735 | 폭로하다 | pokrohada | membeberkan | 999999 |
-| 15736 | 폭발 | pokbal | ledakan | 1617 |
-| 15737 | 폭발적으로 증가하다 | pokbaljeogeuro jeunggahada | meledak | 999999 |
-| 15738 | 폭발하다 | pokbalhada | meledak | 999999 |
-| 15739 | 폭사 | poksa | radiasi | 999999 |
-| 15740 | 폭우 | pogu | hujan lebat | 12903 |
-| 15741 | 폭정 | pokjeong | despotisme | 999999 |
-| 15742 | 폭죽 | pokjuk | air mancur api | 16838 |
-| 15743 | 폭탄 | poktan | bom | 2888 |
-| 15744 | 폭포 | pokpo | air terjun | 6604 |
-| 15745 | 폭풍 | pokpung | badai | 3392 |
-| 15746 | 폭풍우 | pokpungu | hurikan | 17333 |
-| 15747 | 폭행 | pokhaeng | kekerasan | 3593 |
-| 15748 | 폰 | pon | bidak | 1268 |
-| 15749 | 폰트 | ponteu | fon | 7915 |
-| 15750 | 폴더 | poldeo | direktori | 5462 |
-| 15751 | 폴라리스 | polrariseu | polaris | 999999 |
-| 15752 | 폴라츠크 | polracheukeu | polotsk | 999999 |
-| 15753 | 폴란드 | polrandeu | polandia | 5867 |
-| 15754 | 폴란드 공화국 | polrandeu gonghwaguk | republik polandia | 999999 |
-| 15755 | 폴란드 사람 | polrandeu saram | kutub | 999999 |
-| 15756 | 폴란드어 | polrandeueo | bahasa polandia | 999999 |
-| 15757 | 폴란드의 | polrandeuui | bahasa polandia | 999999 |
-| 15758 | 폴란드인 | polrandeuin | kutub | 999999 |
-| 15759 | 폴로츠크 | polrocheukeu | polotsk | 999999 |
-| 15760 | 폴리네시아 | polrinesia | polinesia | 23393 |
-| 15761 | 폴리아모리 | polriamori | poliamori | 999999 |
-| 15762 | 폴리에스터 | polrieseuteo | poliester | 999999 |
-| 15763 | 폴리에스테르 | polrieseutereu | poliester | 999999 |
-| 15764 | 폴리트뷰로 | polriteubyuro | politbiro | 999999 |
-| 15765 | 폼알데하이드 | pomaldehaideu | formaldehida | 999999 |
-| 15766 | 퐁뒤 | pongdwi | fondu | 999999 |
-| 15767 | 표 | pyo | daftar | 959 |
-| 15768 | 표고 | pyogo | hioko | 999999 |
-| 15769 | 표고버섯 | pyogobeoseot | hioko | 999999 |
-| 15770 | 표기법 | pyogibeop | ortografi | 23394 |
-| 15771 | 표를 하다 | pyoreul hada | markus | 999999 |
-| 15772 | 표면 | pyomyeon | permukaan | 2659 |
-| 15773 | 표백제 | pyobaekje | pemutih | 999999 |
-| 15774 | 표범 | pyobeom | macan tutul | 13700 |
-| 15775 | 표본 | pyobon | spesimen | 6517 |
-| 15776 | 표본 공간 | pyobon gonggan | ruang contoh | 999999 |
-| 15777 | 표식 | pyosik | markus | 15691 |
-| 15778 | 표어 | pyoeo | slogan | 26422 |
-| 15779 | 표절 | pyojeol | plagiat | 7075 |
-| 15780 | 표정 | pyojeong | air muka | 2023 |
-| 15781 | 표제 | pyoje | judul | 999999 |
-| 15782 | 표제어 | pyojeeo | lema | 999999 |
-| 15783 | 표준 | pyojun | standar | 1838 |
-| 15784 | 표준 편차 | pyojun pyeoncha | simpangan baku | 999999 |
-| 15785 | 표준시 | pyojunsi | waktu standar | 22470 |
-| 15786 | 표준시간 | pyojunsigan | waktu standar | 999999 |
-| 15787 | 표준어 | pyojuneo | bahasa baku | 18048 |
-| 15788 | 표준화 | pyojunhwa | standardisasi | 999999 |
-| 15789 | 표지 | pyoji | menutup | 3594 |
-| 15790 | 표지판 | pyojipan | plang | 11088 |
-| 15791 | 표현 | pyohyeon | ungkapan | 650 |
-| 15792 | 표현형 | pyohyeonhyeong | fenotipe | 999999 |
-| 15793 | 푯말 | pyotmal | plang | 999999 |
-| 15794 | 푸드코트 | pudeukoteu | pujasera | 999999 |
-| 15795 | 푸들 | pudeul | pudel | 23396 |
-| 15796 | 푸딩 | puding | puding | 9513 |
-| 15797 | 푸르다 | pureuda | biru | 999999 |
-| 15798 | 푸성귀 | puseonggwi | sayuran | 999999 |
-| 15799 | 푸실리 | pusilri | fusili | 999999 |
-| 15800 | 푸에르토 갈레라 | puereuto galrera | puerto galera | 999999 |
-| 15801 | 푸에블라 | puebeulra | puebla | 999999 |
-| 15802 | 푸젠 | pujen | fujian | 999999 |
-| 15803 | 푸주한 | pujuhan | tukang daging | 999999 |
-| 15804 | 푸트라자야 | puteurajaya | putrajaya | 999999 |
-| 15805 | 푸틴 | putin | poutine | 13089 |
-| 15806 | 풀 | pul | rumput | 556 |
-| 15807 | 풀네임 | pulneim | nama lengkap | 999999 |
-| 15808 | 풀림도 | pulrimdo | kelarutan | 999999 |
-| 15809 | 풀무 | pulmu | puputan | 999999 |
-| 15810 | 풀밭 | pulbat | halaman rumput | 22149 |
-| 15811 | 풀오버 | purobeo | switer | 999999 |
-| 15812 | 풀타임으로 | pultaimeuro | purnawaktu | 999999 |
-| 15813 | 풀타임의 | pultaimui | purnawaktu | 999999 |
-| 15814 | 품사 | pumsa | kelas kata | 999999 |
-| 15815 | 품삯 | pumsak | gaji | 999999 |
-| 15816 | 품종 | pumjong | beranak | 7180 |
-| 15817 | 품질 | pumjil | kualitas | 4466 |
-| 15818 | 품질관리 | pumjilgwanri | kendali mutu | 999999 |
-| 15819 | 풋- | put- | hijau | 999999 |
-| 15820 | 풋내기 | putnaegi | hijau | 999999 |
-| 15821 | 풋볼 | putbol | sepakbola | 7770 |
-| 15822 | 풋살 | putsal | futsal | 15003 |
-| 15823 | 풋콩 | putkong | edamame | 999999 |
-| 15824 | 풍경 | punggyeong | lanskap | 4467 |
-| 15825 | 풍금 | punggeum | organ | 999999 |
-| 15826 | 풍력 | pungryeok | angin | 18288 |
-| 15827 | 풍령 | pungryeong | genta angin | 999999 |
-| 15828 | 풍만하다 | pungmanhada | penuh | 999999 |
-| 15829 | 풍문 | pungmun | kabar burung | 19566 |
-| 15830 | 풍부하다 | pungbuhada | kaya | 999999 |
-| 15831 | 풍선 | pungseon | balon | 6032 |
-| 15832 | 풍속 | pungsok | adat | 5660 |
-| 15833 | 풍수 | pungsu | fengsui | 20690 |
-| 15834 | 풍습 | pungseup | adat | 14760 |
-| 15835 | 풍자 | pungja | sarkasme | 10894 |
-| 15836 | 풍차 | pungcha | kincir angin | 23699 |
-| 15837 | 퓌레 | pwire | pure | 999999 |
-| 15838 | 퓨린 | pyurin | purina | 999999 |
-| 15839 | 퓨마 | pyuma | puma | 21291 |
-| 15840 | 퓨즈 | pyujeu | sekring | 19005 |
-| 15841 | 프놈펜 | peunompen | phnom penh | 999999 |
-| 15842 | 프라이드치킨 | peuraideuchikin | ayam goreng | 999999 |
-| 15843 | 프라하 | peuraha | praha | 12723 |
-| 15844 | 프락치 | peurakchi | tumbuhan | 999999 |
-| 15845 | 프랑스 | peurangseu | prancis | 1230 |
-| 15846 | 프랑스 공화국 | peurangseu gonghwaguk | republik perancis | 999999 |
-| 15847 | 프랑스 남자 | peurangseu namja | orang perancis | 999999 |
-| 15848 | 프랑스 사람 | peurangseu saram | orang perancis | 999999 |
-| 15849 | 프랑스 사람의 | peurangseu saramui | bahasa perancis | 999999 |
-| 15850 | 프랑스 여자 | peurangseu yeoja | wanita perancis | 999999 |
-| 15851 | 프랑스 혁명력 | peurangseu hyeokmyeongryeok | kalender revolusi perancis | 999999 |
-| 15852 | 프랑스어 | peurangseueo | bahasa perancis | 8035 |
-| 15853 | 프랑스어의 | peurangseueoui | bahasa perancis | 999999 |
-| 15854 | 프랑스의 | peurangseuui | bahasa perancis | 999999 |
-| 15855 | 프랑스인 | peurangseuin | orang perancis | 14110 |
-| 15856 | 프랑스인의 | peurangseuinui | bahasa perancis | 999999 |
-| 15857 | 프랑크푸르트 | peurangkeupureuteu | frankfurt | 13702 |
-| 15858 | 프래킹 | peuraeking | peretakan | 999999 |
-| 15859 | 프러포즈 | peureopojeu | proposal | 22791 |
-| 15860 | 프러포즈를 하다 | peureopojeureul hada | melamar | 999999 |
-| 15861 | 프러포즈하다 | peureopojeuhada | melamar | 999999 |
-| 15862 | 프런트 | peureonteu | kedok | 14351 |
-| 15863 | 프레스 | peureseu | pres | 6822 |
-| 15864 | 프레이즈 | peureijeu | ungkapan | 999999 |
-| 15865 | 프렌치 키스 | peurenchi kiseu | ciuman perancis | 999999 |
-| 15866 | 프렌치 프라이 | peurenchi peurai | kentang goreng | 999999 |
-| 15867 | 프로 | peuro | persen | 673 |
-| 15868 | 프로그래머 | peurogeuraemeo | pemrogram | 9514 |
-| 15869 | 프로그래밍 | peurogeuraeming | pemrograman | 4861 |
-| 15870 | 프로그래밍 언어 | peurogeuraeming eoneo | bahasa pemrograman | 999999 |
-| 15871 | 프로그램 | peurogeuraem | siaran | 409 |
-| 15872 | 프로듀서 | peurodyuseo | pembuat | 5375 |
-| 15873 | 프로메테우스 | peurometeuseu | prometheus | 21869 |
-| 15874 | 프로메튬 | peurometyum | promethium | 999999 |
-| 15875 | 프로모션 | peuromosyeon | promosi | 6944 |
-| 15876 | 프로방스 | peurobangseu | provence | 999999 |
-| 15877 | 프로세서 | peuroseseo | prosesor | 5281 |
-| 15878 | 프로세스 | peuroseseu | proses | 6033 |
-| 15879 | 프로이센 | peuroisen | prusia | 999999 |
-| 15880 | 프로젝터 | peurojekteo | proyektor | 21582 |
-| 15881 | 프로젝트 | peurojekteu | proyek | 1231 |
-| 15882 | 프로젝트 관리 | peurojekteu gwanri | manajemen proyek | 999999 |
-| 15883 | 프로테스탄트 | peuroteseutanteu | protestantisme | 999999 |
-| 15884 | 프로토어 | peurotoeo | bahasa proto | 999999 |
-| 15885 | 프로토콜 | peurotokol | protokol | 5463 |
-| 15886 | 프로파간다 | peuropaganda | propaganda | 999999 |
-| 15887 | 프로판 | peuropan | propana | 999999 |
-| 15888 | 프로페인 | peuropein | propana | 999999 |
-| 15889 | 프로펠러 | peuropelreo | baling-baling | 18787 |
-| 15890 | 프록시 | peuroksi | proksi | 999999 |
-| 15891 | 프록시 서버 | peuroksi seobeo | proksi | 999999 |
-| 15892 | 프롤레타리아 | peurolretaria | proletariat | 999999 |
-| 15893 | 프롤레타리아 독재 | peurolretaria dokjae | diktator proletariat | 999999 |
-| 15894 | 프롤레타리아트 | peurolretariateu | proletariat | 999999 |
-| 15895 | 프롬프트 | peurompeuteu | wantian | 999999 |
-| 15896 | 프리기아 모자 | peurigia moja | topi frigia | 999999 |
-| 15897 | 프리깃 | peurigit | fregat | 999999 |
-| 15898 | 프리랜서 | peuriraenseo | pekerja lepas | 10560 |
-| 15899 | 프리슈티나 | peurisyutina | pristina | 999999 |
-| 15900 | 프리온 | peurion | prion | 999999 |
-| 15901 | 프리웨어 | peuriweeo | peranti cuma-cuma | 999999 |
-| 15902 | 프리즘 | peurijeum | prisma | 11255 |
-| 15903 | 프리킥 | peurikik | tendangan bebas | 999999 |
-| 15904 | 프리토리아 | peuritoria | pretoria | 999999 |
-| 15905 | 프린터 | peurinteo | pencetak | 9671 |
-| 15906 | 플라네타륨 | peulranetaryum | planetarium | 999999 |
-| 15907 | 플라멩코 | peulramengko | flamenco | 999999 |
-| 15908 | 플라밍고 | peulraminggo | flamingo | 25351 |
-| 15909 | 플라스크 | peulraseukeu | labu | 999999 |
-| 15910 | 플라스티신 | peulraseutisin | plastisin | 999999 |
-| 15911 | 플라이어 | peulraieo | tang | 999999 |
-| 15912 | 플라이우드 | peulraiudeu | kayu lapis | 999999 |
-| 15913 | 플라이휠 | peulraihwil | roda gila | 999999 |
-| 15914 | 플라톤 학파의 | peulraton hakpaui | akademik | 999999 |
-| 15915 | 플랑크 상수 | peulrangkeu sangsu | konstanta planck | 999999 |
-| 15916 | 플랑크톤 | peulrangkeuton | plankton | 25352 |
-| 15917 | 플래그 | peulraegeu | bendera | 10418 |
-| 15918 | 플래시 카드 | peulraesi kadeu | kartu kilas | 999999 |
-| 15919 | 플래시백 | peulraesibaek | kilas balik | 999999 |
-| 15920 | 플래카드 | peulraekadeu | plakat | 999999 |
-| 15921 | 플래트홈 | peulraeteuhom | platform | 999999 |
-| 15922 | 플래티나 | peulraetina | platina | 999999 |
-| 15923 | 플랜테이션 | peulraenteisyeon | perkebunan | 999999 |
-| 15924 | 플랜트 | peulraenteu | tumbuhan | 11257 |
-| 15925 | 플랫 | peulraet | datar | 9673 |
-| 15926 | 플랫트홈 | peulraetteuhom | peron | 999999 |
-| 15927 | 플랫폼 | peulraetpom | peron | 2944 |
-| 15928 | 플랫홈 | peulraethom | peron | 999999 |
-| 15929 | 플랭크 | peulraengkeu | papan | 999999 |
-| 15930 | 플러그 | peulreogeu | steker | 12904 |
-| 15931 | 플러쉬 | peulreoswi | siram | 999999 |
-| 15932 | 플레이 | peulrei | bermain | 1148 |
-| 15933 | 플레이리스트 | peulreiriseuteu | daftar putar | 999999 |
-| 15934 | 플레이아데스성단 | peulreiadeseuseongdan | kartika | 999999 |
-| 15935 | 플레이어 | peulreieo | pemain | 2945 |
-| 15936 | 플레이크 | peulreikeu | serpih | 999999 |
-| 15937 | 플레잉 카드 | peulreing kadeu | kartu | 999999 |
-| 15938 | 플로 차트 | peulro chateu | bagan alir | 999999 |
-| 15939 | 플로스 | peulroseu | benang gigi | 999999 |
-| 15940 | 플로프 | peulropeu | plov | 999999 |
-| 15941 | 플로피 디스크 | peulropi diseukeu | disket | 999999 |
-| 15942 | 플롯 | peulrot | alur | 19836 |
-| 15943 | 플뢰레 | peulroere | floret | 999999 |
-| 15944 | 플루오르 | peulruoreu | fluor | 999999 |
-| 15945 | 플루오린 | peulruorin | fluor | 999999 |
-| 15946 | 플루토 | peulruto | pluto | 21584 |
-| 15947 | 플루트 | peulruteu | suling | 25353 |
-| 15948 | 플립플롭 | peulrippeulrop | sandal jepit | 999999 |
-| 15949 | 피 | pi | darah | 388 |
-| 15950 | 피가수 | pigasu | tinambah | 999999 |
-| 15951 | 피감수 | pigamsu | kinurang | 999999 |
-| 15952 | 피검사 | pigeomsa | uji darah | 999999 |
-| 15953 | 피고 | pigo | terdakwa | 999999 |
-| 15954 | 피고인 | pigoin | tergugat | 6823 |
-| 15955 | 피곤 | pigon | kelelahan | 2101 |
-| 15956 | 피곤한 | pigonhan | lelah | 999999 |
-| 15957 | 피난처 | pinancheo | asilum | 16595 |
-| 15958 | 피노키오 | pinokio | pinokio | 18788 |
-| 15959 | 피닉스 | pinikseu | feniks | 12724 |
-| 15960 | 피다 | pida | berkembang | 999999 |
-| 15961 | 피다고라스 | pidagoraseu | pythagoras | 999999 |
-| 15962 | 피단 | pidan | telur bitan | 999999 |
-| 15963 | 피드 | pideu | pasokan | 13703 |
-| 15964 | 피드백 | pideubaek | umpan balik | 6034 |
-| 15965 | 피라미드 | piramideu | piramida | 8966 |
-| 15966 | 피로 | piro | kelelahan | 5943 |
-| 15967 | 피로스의 승리 | piroseuui seungri | kemenangan piris | 999999 |
-| 15968 | 피뢰침 | piroechim | penangkal petir | 999999 |
-| 15969 | 피리 | piri | pipa | 14353 |
-| 15970 | 피리독신 | piridoksin | piridoksina | 999999 |
-| 15971 | 피막 | pimak | kulit | 999999 |
-| 15972 | 피망 | pimang | paprika | 16362 |
-| 15973 | 피벗 | pibeot | pangsi | 999999 |
-| 15974 | 피부 | pibu | kulit | 1773 |
-| 15975 | 피부색 | pibusaek | warna | 16596 |
-| 15976 | 피부암 | pibuam | kanker kulit | 999999 |
-| 15977 | 피사의 사탑 | pisaui satap | menara miring pisa | 999999 |
-| 15978 | 피스타치오 | piseutachio | kacang fustuk | 999999 |
-| 15979 | 피스타치오 나무 | piseutachio namu | badam hijau | 999999 |
-| 15980 | 피스톤 | piseuton | piston | 20691 |
-| 15981 | 피스톨 | piseutol | pistol | 999999 |
-| 15982 | 피스트볼 | piseuteubol | fistball | 999999 |
-| 15983 | 피승수 | piseungsu | pekali | 999999 |
-| 15984 | 피시 | pisi | komputer pribadi | 13704 |
-| 15985 | 피시방 | pisibang | warung internet | 999999 |
-| 15986 | 피싱 | pising | pengelabuan | 17796 |
-| 15987 | 피아노 | piano | piano | 3164 |
-| 15988 | 피에로 | piero | badut | 24015 |
-| 15989 | 피오르 | pioreu | teluk kutub | 999999 |
-| 15990 | 피오르드 | pioreudeu | teluk kutub | 999999 |
-| 15991 | 피우다 | piuda | rokok | 999999 |
-| 15992 | 피임약 | piimyak | pil | 15243 |
-| 15993 | 피자 | pija | piza | 3336 |
-| 15994 | 피자 세이버 | pija seibeo | pelindung piza | 999999 |
-| 15995 | 피제수 | pijesu | dividen | 999999 |
-| 15996 | 피젯 스피너 | pijet seupineo | pemintal gelisah | 999999 |
-| 15997 | 피지 | piji | fiji | 6606 |
-| 15998 | 피차일반 | pichailban | setali tiga uang | 999999 |
-| 15999 | 피칭 | piching | anggul | 999999 |
-| 16000 | 피카츄 | pikachyu | pikacu | 19008 |
-| 16001 | 피크닉 | pikeunik | botram | 16136 |
-| 16002 | 피타고라스 | pitagoraseu | pythagoras | 999999 |
-| 16003 | 피타야 | pitaya | buah naga | 999999 |
-| 16004 | 피터 | piteo | petrus | 2660 |
-| 16005 | 피통 | pitong | kesehatan | 999999 |
-| 16006 | 피투성이의 | pituseongiui | berengsek | 999999 |
-| 16007 | 피트 | piteu | kaki | 3065 |
-| 16008 | 피하다 | pihada | penaungan | 999999 |
-| 16009 | 피해 | 피해 | korban | 1107 |
-| 16010 | 피해자 | pihaeja | kurban | 1618 |
-| 16011 | 피혁 | pihyeok | kulit | 999999 |
-| 16012 | 픽션 | piksyeon | fiksi | 14354 |
-| 16013 | 픽업 | pigeop | pikap | 8434 |
-| 16014 | 픽업 트럭 | pigeop teureok | pikap | 999999 |
-| 16015 | 픽토그램 | piktogeuraem | piktogram | 999999 |
-| 16016 | 핀 | pin | jarum pentol | 2357 |
-| 16017 | 핀란드 | pinrandeu | finlandia | 8567 |
-| 16018 | 핀란드 만 | pinrandeu man | teluk finlandia | 999999 |
-| 16019 | 핀란드 사람 | pinrandeu saram | orang finlandia | 999999 |
-| 16020 | 핀란드어 | pinrandeueo | bahasa finlandia | 999999 |
-| 16021 | 핀란드어의 | pinrandeueoui | finlandia | 999999 |
-| 16022 | 핀란드의 | pinrandeuui | finlandia | 999999 |
-| 16023 | 핀란드인 | pinrandeuin | orang finlandia | 999999 |
-| 16024 | 필 | pil | sikat | 2306 |
-| 16025 | 필갑 | pilgap | kotak pensil | 999999 |
-| 16026 | 필기체 | pilgiche | huruf sambung | 999999 |
-| 16027 | 필드 | pildeu | bidang | 3455 |
-| 16028 | 필드하키 | pildeuhaki | hoki lapangan | 999999 |
-| 16029 | 필라프 | pilrapeu | plov | 999999 |
-| 16030 | 필레몬 | pilremon | filemon | 999999 |
-| 16031 | 필레몬에게 보낸 편지 | pilremonege bonaen pyeonji | filemon | 999999 |
-| 16032 | 필리핀 | pilripin | filipina | 2450 |
-| 16033 | 필리핀 공화국 | pilripin gonghwaguk | republik filipina | 999999 |
-| 16034 | 필리핀 사람 | pilripin saram | filipina | 999999 |
-| 16035 | 필리핀어 | pilripineo | filipina | 999999 |
-| 16036 | 필리핀의 | pilripinui | filipina | 999999 |
-| 16037 | 필리핀인 | pilripinin | filipina | 999999 |
-| 16038 | 필리핀해 | pilripinhae | laut filipina | 999999 |
-| 16039 | 필립 | pilrip | filipus | 4937 |
-| 16040 | 필립보서 | pilripboseo | filipi | 999999 |
-| 16041 | 필립비인들에게 보낸 서간 | pilripbiindeurege bonaen seogan | filipi | 999999 |
-| 16042 | 필명 | pilmyeong | pseudonim | 23091 |
-| 16043 | 필사적인 | pilsajeogin | kebelet | 999999 |
-| 16044 | 필수적인 | pilsujeogin | esensial | 999999 |
-| 16045 | 필수품 | pilsupum | keperluan | 19284 |
-| 16046 | 필요 | piryo | keperluan | 170 |
-| 16047 | 필요성 | piryoseong | keperluan | 999999 |
-| 16048 | 필요하다 | piryohada | perlu | 999999 |
-| 16049 | 필자 | pilja | penulis | 18293 |
-| 16050 | 필적 | piljeok | tulisan tangan | 24017 |
-| 16051 | 필추 | pilchu | biksu | 999999 |
-| 16052 | 필터 버블 | pilteo beobeul | gelembung tersaring | 999999 |
-| 16053 | 필통 | piltong | kotak pensil | 999999 |
-| 16054 | 필획 | pilhoek | langkah | 999999 |
-| 16055 | 핍박하다 | pipbakhada | menganiaya | 999999 |
-| 16056 | 핏 | pit | fit | 5377 |
-| 16057 | 핏빛 | pitbit | merah darah | 999999 |
-| 16058 | 핏자국이 있는 | pitjagugi itneun | berengsek | 999999 |
-| 16059 | 핑크 | pingkeu | merah muda | 2889 |
-| 16060 | 핑퐁 | pingpong | tenis meja | 999999 |
-| 16061 | 하객 | hagaek | tamu | 17591 |
-| 16062 | 하게하다 | hagehada | menyebabkan | 999999 |
-| 16063 | 하계 | hagye | musim panas | 10420 |
-| 16064 | 하고 | 하고 | melakukan | 26959 |
-| 16065 | 하구 | hagu | muara | 999999 |
-| 16066 | 하극상 | hageuksang | dahagi | 999999 |
-| 16067 | 하기 위해 | hagi wihae | jadi | 999999 |
-| 16068 | 하나 | hana | satu | 125 |
-| 16069 | 하나미 | hanami | hanami | 999999 |
-| 16070 | 하나밖에 없는 | hanabakke eopneun | satu-satunya | 999999 |
-| 16071 | 하난 | hanan | banyak | 20695 |
-| 16072 | 하남 | hanam | henan | 8967 |
-| 16073 | 하내 | hanae | satu | 999999 |
-| 16074 | 하녀 | hanyeo | babu | 13095 |
-| 16075 | 하누카 | hanuka | hanukah | 999999 |
-| 16076 | 하느님 | haneunim | allah | 2661 |
-| 16077 | 하늘 | haneul | langit | 939 |
-| 16078 | 하늘나라 | haneulnara | surga | 999999 |
-| 16079 | 하늘다람쥐 | haneuldaramjwi | tupai terbang | 999999 |
-| 16080 | 하늘색 | haneulsaek | biru langit | 15462 |
-| 16081 | 하늘의 | haneurui | bagai langit | 999999 |
-| 16082 | 하늬 | hanui | barat | 999999 |
-| 16083 | 하다 | hada | buat | 999999 |
-| 16084 | 하드 디스크 | hadeu diseukeu | cakram keras | 999999 |
-| 16085 | 하드웨어 | hadeuweeo | perangkat keras | 5378 |
-| 16086 | 하디스 | hadiseu | hadis | 999999 |
-| 16087 | 하락하다 | harakhada | jatuh | 999999 |
-| 16088 | 하람 | haram | haram | 26427 |
-| 16089 | 하렘 | harem | harem | 999999 |
-| 16090 | 하루 | haru | hari | 440 |
-| 16091 | 하루 종일 | haru jongil | seharian | 999999 |
-| 16092 | 하르마게돈 | hareumagedon | harmagedon | 999999 |
-| 16093 | 하르툼 | hareutum | khartoum | 999999 |
-| 16094 | 하리켄 | hariken | hurikan | 999999 |
-| 16095 | 하마 | hama | kuda nil | 6948 |
-| 16096 | 하마스 | hamaseu | hamas | 999999 |
-| 16097 | 하맘 | hamam | hamam | 999999 |
-| 16098 | 하모니카 | hamonika | harmonika | 24325 |
-| 16099 | 하목층 | hamokcheung | tumbuhan bawah hutan | 999999 |
-| 16100 | 하바롭스크 변경주 | habaropseukeu byeongyeongju | krai khabarovsk | 999999 |
-| 16101 | 하북 | habuk | hebei | 999999 |
-| 16102 | 하상 | hasang | ranjang | 999999 |
-| 16103 | 하수도 | hasudo | selokan | 999999 |
-| 16104 | 하숙집 | hasukjip | pensiun | 23401 |
-| 16105 | 하시나요 | hasinayo | melakukan | 999999 |
-| 16106 | 하얀 | hayan | putih | 4310 |
-| 16107 | 하얀색 | hayansaek | putih | 10898 |
-| 16108 | 하양 | hayang | putih | 17801 |
-| 16109 | 하얗게 하다 | hayake hada | putihkan | 999999 |
-| 16110 | 하얗다 | hayata | putih | 999999 |
-| 16111 | 하얘지다 | hayaejida | memutih | 999999 |
-| 16112 | 하와 | hawa | hawa | 17082 |
-| 16113 | 하와이어 | hawaieo | bahasa hawaii | 999999 |
-| 16114 | 하우스 | hauseu | musik house | 2402 |
-| 16115 | 하우스 음악 | hauseu eumak | musik house | 999999 |
-| 16116 | 하원 | hawon | dewan perwakilan rakyat | 6302 |
-| 16117 | 하위문화 | hawimunhwa | subbudaya | 999999 |
-| 16118 | 하위어 | hawieo | hiponim | 999999 |
-| 16119 | 하의어 | hauieo | hiponim | 999999 |
-| 16120 | 하이난 | hainan | hainan | 999999 |
-| 16121 | 하이난 치킨 라이스 | hainan chikin raiseu | nasi ayam hainan | 999999 |
-| 16122 | 하이드 파크 | haideu pakeu | taman hyde | 999999 |
-| 16123 | 하이라이터 | hairaiteo | penyorot | 999999 |
-| 16124 | 하이브리드 전쟁 | haibeurideu jeonjaeng | perang hibrida | 999999 |
-| 16125 | 하이에나 | haiena | dubuk | 25721 |
-| 16126 | 하이커 | haikeo | pendaki | 999999 |
-| 16127 | 하이쿠 | haiku | haiku | 999999 |
-| 16128 | 하이파이브 | haipaibeu | tos | 15011 |
-| 16129 | 하이퍼링크 | haipeoringkeu | pranala | 999999 |
-| 16130 | 하이퍼마켓 | haipeomaket | pasar raksasa | 999999 |
-| 16131 | 하이퍼인플레이션 | haipeoinpeulreisyeon | hiperinflasi | 999999 |
-| 16132 | 하이픈 | haipeun | tanda hubung | 999999 |
-| 16133 | 하이힐 | haihil | sepatu hak tinggi | 16597 |
-| 16134 | 하인 | hain | pembantu | 8700 |
-| 16135 | 하제 | haje | lega | 999999 |
-| 16136 | 하즈 | hajeu | haji | 999999 |
-| 16137 | 하지 | haji | haji | 26963 |
-| 16138 | 하지만 | hajiman | kecuali | 999999 |
-| 16139 | 하처 | hacheo | ke mana | 999999 |
-| 16140 | 하키 | haki | hoki | 6202 |
-| 16141 | 하퇴 | hatoe | tungkai bawah | 999999 |
-| 16142 | 하트 | hateu | hati | 3520 |
-| 16143 | 하품 | hapum | kuap | 20698 |
-| 16144 | 하품하다 | hapumhada | menguap | 999999 |
-| 16145 | 하프 | hapeu | harpa | 9389 |
-| 16146 | 하하 | haha | wkwkwk | 7523 |
-| 16147 | 학 | hak | -logi | 2499 |
-| 16148 | 학계 | hakgye | civitas academica | 8153 |
-| 16149 | 학과 | hakgwa | mata pelajaran | 2063 |
-| 16150 | 학교 | hakgyo | sekolah | 210 |
-| 16151 | 학교 교장 | hakgyo gyojang | kepala sekolah | 999999 |
-| 16152 | 학교 버스 | hakgyo beoseu | bus sekolah | 999999 |
-| 16153 | 학구적인 | hakgujeogin | akademik | 999999 |
-| 16154 | 학급 | hakgeup | kelas | 8968 |
-| 16155 | 학기 | hakgi | semester | 3001 |
-| 16156 | 학년 | haknyeon | tahun | 1084 |
-| 16157 | 학대 | hakdae | penyalahgunaan | 4705 |
-| 16158 | 학문 | hakmun | disiplin ilmu | 3896 |
-| 16159 | 학문적인 | hakmunjeogin | akademik | 999999 |
-| 16160 | 학번 | hakbeon | tahun | 9090 |
-| 16161 | 학부 | hakbu | fakultas | 3596 |
-| 16162 | 학사 | haksa | sarjana | 6608 |
-| 16163 | 학살 | haksal | pembantaian | 5024 |
-| 16164 | 학생 | haksaeng | siswa | 534 |
-| 16165 | 학설 | hakseol | doktrin | 19842 |
-| 16166 | 학술 위원 | haksul wiwon | akademikus | 999999 |
-| 16167 | 학술도시 | haksuldosi | kota perguruan tinggi | 999999 |
-| 16168 | 학술적인 | haksuljeogin | akademik | 999999 |
-| 16169 | 학습 | hakseup | belajar | 2451 |
-| 16170 | 학습곡선 | hakseupgokseon | kurva belajar | 999999 |
-| 16171 | 학습용 | hakseubyong | tutorial | 999999 |
-| 16172 | 학식 | haksik | beasiswa | 16842 |
-| 16173 | 학원 | hagwon | akademi | 1032 |
-| 16174 | 학위 | hagwi | sarjana | 3276 |
-| 16175 | 학위복 | hagwibok | akademik | 999999 |
-| 16176 | 학위수여식 | hagwisuyeosik | wisuda | 999999 |
-| 16177 | 학자 | hakja | sarjana | 3456 |
-| 16178 | 학질 | hakjil | malaria | 999999 |
-| 16179 | 학파 | hakpa | aliran | 21874 |
-| 16180 | 학회 | hakhoe | akademi | 2403 |
-| 16181 | 한 | han | satu | 14 |
-| 16182 | 한 줌 | han jum | segenggam | 999999 |
-| 16183 | 한- | han- | besar | 999999 |
-| 16184 | 한가 | hanga | waktu luang | 3226 |
-| 16185 | 한국 | hanguk | korea selatan | 126 |
-| 16186 | 한국 드라마 | hanguk deurama | drakor | 999999 |
-| 16187 | 한국 사람 | hanguk saram | orang korea | 999999 |
-| 16188 | 한국 팝 음악 | hanguk pap eumak | k-pop | 999999 |
-| 16189 | 한국말 | hangukmal | bahasa korea | 999999 |
-| 16190 | 한국말 하세요? | hangukmal haseyo? | bisa bahasa indonesia? | 999999 |
-| 16191 | 한국말을 하십니까? | hangukmareul hasipnikka? | bisa bahasa indonesia? | 999999 |
-| 16192 | 한국말을 할 줄 아세요? | hangukmareul hal jul aseyo? | bisa bahasa indonesia? | 999999 |
-| 16193 | 한국말을 할줄 아십니까? | hangukmareul haljul asipnikka? | bisa bahasa indonesia? | 999999 |
-| 16194 | 한국어 | hangugeo | bahasa korea | 1912 |
-| 16195 | 한국어를 못합니다 | hangugeoreul mothapnida | saya tidak bisa bicara bahasa indonesia | 999999 |
-| 16196 | 한국의 | hangugui | korea | 999999 |
-| 16197 | 한국인 | hangugin | orang korea | 2064 |
-| 16198 | 한글 | hangeul | bahasa korea | 2452 |
-| 16199 | 한년풀 | hannyeonpul | urang-aring | 999999 |
-| 16200 | 한담하다 | handamhada | mengobrol | 999999 |
-| 16201 | 한데 | hande | di luar ruangan | 868 |
-| 16202 | 한동안 | handongan | mantra | 999999 |
-| 16203 | 한드 | handeu | drakor | 999999 |
-| 16204 | 한랭사 | hanraengsa | halaman rumput | 999999 |
-| 16205 | 한련초 | hanryeoncho | urang-aring | 999999 |
-| 16206 | 한문 | hanmun | bahasa tionghoa klasik | 12727 |
-| 16207 | 한물 | hanmul | banjir | 999999 |
-| 16208 | 한밤 | hanbam | tengah malam | 999999 |
-| 16209 | 한밤중 | hanbamjung | tengah malam | 999999 |
-| 16210 | 한복 | hanbok | hanbok | 6520 |
-| 16211 | 한사리 | hansari | pasang purnama | 999999 |
-| 16212 | 한산 | hansan | waktu luang | 17593 |
-| 16213 | 한스섬 | hanseuseom | pulau hans | 999999 |
-| 16214 | 한시 | hansi | jam satu | 16843 |
-| 16215 | 한시 반 | hansi ban | setengah dua | 999999 |
-| 16216 | 한시에 | hansie | pada pukul satu | 999999 |
-| 16217 | 한심하다 | hansimhada | payah | 999999 |
-| 16218 | 한어 | haneo | bahasa china | 999999 |
-| 16219 | 한인 | hanin | suku han | 6825 |
-| 16220 | 한인의 | haninui | suku han | 999999 |
-| 16221 | 한자 | hanja | kanji | 4623 |
-| 16222 | 한정사 | hanjeongsa | atribut | 999999 |
-| 16223 | 한정적인 | hanjeongjeogin | ketat | 999999 |
-| 16224 | 한족 | hanjok | suku han | 23403 |
-| 16225 | 한족의 | hanjogui | suku han | 999999 |
-| 16226 | 한쪽 귀로 듣고 한쪽 귀로 흘려버리다 | hanjjok gwiro deutgo hanjjok gwiro heulryeobeorida | masuk kuping kiri, keluar kuping kanan | 999999 |
-| 16227 | 한참 | hancham | sementara | 3166 |
-| 16228 | 한턱내다 | hanteoknaeda | traktir | 999999 |
-| 16229 | 한학 | hanhak | sinologi | 999999 |
-| 16230 | 할 수 있는 | hal su itneun | sanggup | 999999 |
-| 16231 | 할 수 있다 | hal su itda | boleh | 999999 |
-| 16232 | 할랄 | halral | halal | 999999 |
-| 16233 | 할렐루야 | halrelruya | haleluya | 15699 |
-| 16234 | 할례 | halrye | khitan | 22161 |
-| 16235 | 할례를 하다 | halryereul hada | menyunat | 999999 |
-| 16236 | 할머니 | halmeoni | nenek | 1947 |
-| 16237 | 할복 | halbok | harakiri | 24672 |
-| 16238 | 할아버지 | harabeoji | kakek | 2307 |
-| 16239 | 할인 | harin | diskon | 2946 |
-| 16240 | 할인권 | haringwon | voucer | 999999 |
-| 16241 | 할퀴다 | halkwida | garuk | 999999 |
-| 16242 | 핥다 | halda | jilat | 999999 |
-| 16243 | 핥음 | halteum | jilat | 999999 |
-| 16244 | 함께 | hamkke | bersama | 148 |
-| 16245 | 함대 | hamdae | angkatan laut | 7183 |
-| 16246 | 함수 | hamsu | fungsi | 4042 |
-| 16247 | 함수화합물 | hamsuhwahapmul | hidrat | 999999 |
-| 16248 | 함자 | hamja | hamzah | 999999 |
-| 16249 | 함정 | hamjeong | tumbuhan | 5104 |
-| 16250 | 함축 | hamchuk | konotasi | 19288 |
-| 16251 | 합계 | hapgye | jumlah | 8969 |
-| 16252 | 합금 | hapgeum | paduan logam | 11092 |
-| 16253 | 합니까 | hapnikka | melakukan | 4938 |
-| 16254 | 합류하다 | hapryuhada | sambung | 999999 |
-| 16255 | 합리적 | haprijeok | rasional | 999999 |
-| 16256 | 합법적인 | hapbeopjeogin | legal | 999999 |
-| 16257 | 합법화 | hapbeophwa | pengesahan | 16845 |
-| 16258 | 합병 | hapbyeong | penggabungan | 4789 |
-| 16259 | 합선 | hapseon | hubungan pendek | 999999 |
-| 16260 | 합성기 | hapseonggi | penyintesis | 999999 |
-| 16261 | 합성대사 | hapseongdaesa | anabolisme | 999999 |
-| 16262 | 합성어 | hapseongeo | kata majemuk | 17339 |
-| 16263 | 합의 | habui | konsensus | 2102 |
-| 16264 | 합의하다 | habuihada | berjanji | 999999 |
-| 16265 | 합작 | hapjak | kerja sama | 4311 |
-| 16266 | 합작벤처 | hapjakbencheo | usaha patungan | 999999 |
-| 16267 | 합작자 | hapjakja | kolaborator | 999999 |
-| 16268 | 합작투자 | hapjaktuja | usaha patungan | 999999 |
-| 16269 | 합중국 | hapjungguk | negara bagian | 999999 |
-| 16270 | 합집합 | hapjiphap | gabungan | 999999 |
-| 16271 | 합창단 | hapchangdan | kor | 6951 |
-| 16272 | 합판 | happan | kayu lapis | 999999 |
-| 16273 | 핫도그 | hatdogeu | hot dog | 11786 |
-| 16274 | 핫초코 | hatchoko | cokelat panas | 24673 |
-| 16275 | 핫초콜릿 | hatchokolrit | cokelat panas | 999999 |
-| 16276 | 핫하다 | hathada | panas | 999999 |
-| 16277 | 항 | hang | pelabuhan | 1390 |
-| 16278 | 항공 | hanggong | penerbangan | 1913 |
-| 16279 | 항공 승무원 | hanggong seungmuwon | pramugara | 999999 |
-| 16280 | 항공 회사 | hanggong hoesa | maskapai penerbangan | 999999 |
-| 16281 | 항공교통관제 | hanggonggyotonggwanje | pemandu lalu lintas udara | 999999 |
-| 16282 | 항공교통관제사 | hanggonggyotonggwanjesa | pengendali lalu lintas udara | 999999 |
-| 16283 | 항공기 | hanggonggi | pesawat udara | 4312 |
-| 16284 | 항공모함 | hanggongmoham | kapal induk | 19571 |
-| 16285 | 항공사 | hanggongsa | maskapai penerbangan | 4624 |
-| 16286 | 항공서간 | hanggongseogan | aerogram | 999999 |
-| 16287 | 항공역 | hanggongyeok | bandar udara | 999999 |
-| 16288 | 항공우편 | hanggongupyeon | pos udara | 999999 |
-| 16289 | 항공편 | hanggongpyeon | penerbangan | 11426 |
-| 16290 | 항구 | hanggu | pelabuhan | 4538 |
-| 16291 | 항균성 | hanggyunseong | antibakteria | 999999 |
-| 16292 | 항균제 | hanggyunje | antibakteria | 999999 |
-| 16293 | 항렬 | hangryeol | ambalan | 999999 |
-| 16294 | 항로 | hangro | kursus | 7081 |
-| 16295 | 항모 | hangmo | kapal induk | 20700 |
-| 16296 | 항목 | hangmok | lema | 2308 |
-| 16297 | 항문 | hangmun | dubur | 8970 |
-| 16298 | 항법 | hangbeop | navigasi | 16367 |
-| 16299 | 항복 | hangbok | kapitulasi | 4470 |
-| 16300 | 항복하다 | hangbokhada | menyerah | 999999 |
-| 16301 | 항산화제 | hangsanhwaje | antioksidan | 999999 |
-| 16302 | 항상 | hangsang | selalu | 485 |
-| 16303 | 항상성 | hangsangseong | homeostasis | 999999 |
-| 16304 | 항생물질 | hangsaengmuljil | antibiotik | 999999 |
-| 16305 | 항생제 | hangsaengje | antibiotik | 8038 |
-| 16306 | 항성 | hangseong | bintang | 15701 |
-| 16307 | 항성풍 | hangseongpung | angin bintang | 999999 |
-| 16308 | 항우울제 | hanguulje | antidepresan | 22162 |
-| 16309 | 항원 | hangwon | antigen | 20701 |
-| 16310 | 항해 | hanghae | navigasi | 5565 |
-| 16311 | 항행 | hanghaeng | navigasi | 999999 |
-| 16312 | 항히스타민제 | hanghiseutaminje | antihistamina | 999999 |
-| 16313 | 해 | hae | tahun | 26 |
-| 16314 | 해결 | haegyeol | solusi | 767 |
-| 16315 | 해고 | haego | pemecatan | 3971 |
-| 16316 | 해골 | haegol | rangka | 11258 |
-| 16317 | 해군 | haegun | angkatan laut | 3067 |
-| 16318 | 해군부 | haegunbu | angkatan laut | 999999 |
-| 16319 | 해군성 | haegunseong | angkatan laut | 999999 |
-| 16320 | 해기스 | haegiseu | haggis | 999999 |
-| 16321 | 해넘이 | haeneomi | matahari terbenam | 999999 |
-| 16322 | 해답 | haedap | solusi | 9243 |
-| 16323 | 해당 없음 | haedang eopseum | tidak tersedia | 999999 |
-| 16324 | 해독약 | haedogyak | antidot | 999999 |
-| 16325 | 해독제 | haedokje | antidot | 999999 |
-| 16326 | 해돋이 | haedodi | matahari terbit | 999999 |
-| 16327 | 해로운 | haeroun | berbahaya | 17594 |
-| 16328 | 해리 | haeri | mil laut | 3119 |
-| 16329 | 해마 | haema | kuda laut | 20975 |
-| 16330 | 해머 | haemeo | palu | 14359 |
-| 16331 | 해면 | haemyeon | bunga karang | 999999 |
-| 16332 | 해물 | haemul | boga bahari | 21298 |
-| 16333 | 해바라기 | haebaragi | bunga matahari | 9817 |
-| 16334 | 해변 | haebyeon | pantai | 2891 |
-| 16335 | 해병대 | haebyeongdae | korps mariner | 7776 |
-| 16336 | 해부 | haebu | anatomi | 14360 |
-| 16337 | 해부학 | haebuhak | anatomi | 14765 |
-| 16338 | 해산 | haesan | pelahiran | 7410 |
-| 16339 | 해산물 | haesanmul | boga bahari | 13708 |
-| 16340 | 해삼 | haesam | teripang | 999999 |
-| 16341 | 해상도 | haesangdo | resolusi | 10726 |
-| 16342 | 해서 | 해서 | jadi | 122 |
-| 16343 | 해석 | haeseok | analisis | 1423 |
-| 16344 | 해석자 | haeseokja | penerjemah | 999999 |
-| 16345 | 해석하다 | haeseokhada | mengartikan | 999999 |
-| 16346 | 해석학 | haeseokhak | hermeneutik | 999999 |
-| 16347 | 해설자 | haeseolja | penerjemah | 15014 |
-| 16348 | 해성 | haeseong | bintang laut | 999999 |
-| 16349 | 해수 | haesu | air garam | 11787 |
-| 16350 | 해시 | haesi | tanda pagar | 8838 |
-| 16351 | 해시계 | haesigye | jam matahari | 999999 |
-| 16352 | 해시시 | haesisi | hasyis | 999999 |
-| 16353 | 해시태그 | haesitaegeu | tagar | 999999 |
-| 16354 | 해쓱하다 | haesseukhada | pucat | 999999 |
-| 16355 | 해안 | haean | pantai | 3830 |
-| 16356 | 해야 하다 | haeya hada | harus | 999999 |
-| 16357 | 해양 | haeyang | laut | 3719 |
-| 16358 | 해양생물학 | haeyangsaengmulhak | biologi kelautan | 999999 |
-| 16359 | 해양학 | haeyanghak | oseanografi | 999999 |
-| 16360 | 해양학자 | haeyanghakja | oseanografer | 999999 |
-| 16361 | 해오라기 | haeoragi | kuntul | 999999 |
-| 16362 | 해왕성 | haewangseong | neptunus | 999999 |
-| 16363 | 해외 | haeoe | lepas pantai | 585 |
-| 16364 | 해원 | haewon | pelayar | 21879 |
-| 16365 | 해일 | haeil | tsunami | 21594 |
-| 16366 | 해적 | haejeok | bajak laut | 5769 |
-| 16367 | 해적 행위 | haejeok haengwi | pembajakan | 999999 |
-| 16368 | 해적기 | haejeokgi | jolly roger | 999999 |
-| 16369 | 해적선 | haejeokseon | bajak laut | 26432 |
-| 16370 | 해적질 | haejeokjil | pembajakan | 999999 |
-| 16371 | 해제 | haeje | pembatalan | 3168 |
-| 16372 | 해질녘 | haejilnyeok | senjakala | 999999 |
-| 16373 | 해초 | haecho | rumput laut | 23099 |
-| 16374 | 해치다 | haechida | melukai | 999999 |
-| 16375 | 해커 | haekeo | peretas | 7528 |
-| 16376 | 해탈 | haetal | nirwana | 16848 |
-| 16377 | 해태 | haetae | nori | 19013 |
-| 16378 | 해트트릭 | haeteuteurik | trigol | 999999 |
-| 16379 | 해파리 | haepari | ubur-ubur | 15468 |
-| 16380 | 해피 엔딩 | haepi ending | akhir bahagia | 999999 |
-| 16381 | 해학 | haehak | humor | 999999 |
-| 16382 | 해해 | haehae | mengerti | 999999 |
-| 16383 | 해협 | haehyeop | selat | 12907 |
-| 16384 | 핵 | haek | inti | 1424 |
-| 16385 | 핵가족 | haekgajok | keluarga inti | 999999 |
-| 16386 | 핵무기 | haekmugi | senjata nuklir | 6205 |
-| 16387 | 핵산 | haeksan | asam nukleat | 999999 |
-| 16388 | 핵심 | haeksim | inti | 2555 |
-| 16389 | 핵심어 | haeksimeo | kata sandi | 999999 |
-| 16390 | 핵융합 | haegyunghap | fusi | 25012 |
-| 16391 | 핵융합폭탄 | haegyunghappoktan | persenjataan termonuklir | 999999 |
-| 16392 | 핵의학 | haeguihak | kedokteran nuklir | 999999 |
-| 16393 | 핵전쟁 | haekjeonjaeng | perang nuklir | 23706 |
-| 16394 | 핸드백 | haendeubaek | tas tangan | 16370 |
-| 16395 | 핸드북 | haendeubuk | buku pegangan | 999999 |
-| 16396 | 핸드세이크 | haendeuseikeu | jabat tangan | 999999 |
-| 16397 | 핸드셰이크 | haendeusyeikeu | jabat tangan | 999999 |
-| 16398 | 핸드셰이킹 | haendeusyeiking | jabat tangan | 999999 |
-| 16399 | 핸드잡 | haendeujap | coli | 999999 |
-| 16400 | 핸드폰 | haendeupon | telepon selular | 2616 |
-| 16401 | 핸들 | haendeul | setir | 11428 |
-| 16402 | 햄 | haem | ham | 3831 |
-| 16403 | 햄릿 | haemrit | kampung | 24025 |
-| 16404 | 햄버거 | haembeogeo | hamburger | 7083 |
-| 16405 | 햄스터 | haemseuteo | hamster | 15907 |
-| 16406 | 햇빛 | haetbit | sinar matahari | 5665 |
-| 16407 | 행 | haeng | baris | 999999 |
-| 16408 | 행간 | haenggan | interlini | 999999 |
-| 16409 | 행군하다 | haenggunhada | maret | 999999 |
-| 16410 | 행글라이더 | haenggeulraideo | layang gantung | 999999 |
-| 16411 | 행동 | haengdong | aksi | 643 |
-| 16412 | 행동하다 | haengdonghada | tindakan | 999999 |
-| 16413 | 행렬 | haengryeol | matriks | 8039 |
-| 16414 | 행렬식 | haengryeolsik | determinan | 999999 |
-| 16415 | 행복 | haengbok | kebahagiaan | 476 |
-| 16416 | 행복감 | haengbokgam | suka cita | 999999 |
-| 16417 | 행복하다 | haengbokhada | senang | 999999 |
-| 16418 | 행불 | haengbul | dingin | 999999 |
-| 16419 | 행사 | haengsa | kejadian | 1009 |
-| 16420 | 행성 | haengseong | planet | 2103 |
-| 16421 | 행성 직렬 | haengseong jikryeol | sizigi | 999999 |
-| 16422 | 행어 | haengeo | hanggar | 999999 |
-| 16423 | 행운 | haengun | keberuntungan | 3522 |
-| 16424 | 행운을 빈다 | haenguneul binda | semoga beruntung | 999999 |
-| 16425 | 행운을 빌어요 | haenguneul bireoyo | semoga beruntung | 999999 |
-| 16426 | 행운을 빕니다 | haenguneul bipnida | semoga beruntung | 999999 |
-| 16427 | 행원 | haengwon | bankir | 999999 |
-| 16428 | 행위 | haengwi | tindakan | 941 |
-| 16429 | 행장 | haengjang | berita duka | 20385 |
-| 16430 | 행정 | haengjeong | administrasi publik | 1208 |
-| 16431 | 행정법 | haengjeongbeop | undang-undang administrasi | 999999 |
-| 16432 | 행정법원 | haengjeongbeobwon | pengadilan tata usaha negara | 999999 |
-| 16433 | 행정부 수반 | haengjeongbu suban | kepala pemerintahan | 999999 |
-| 16434 | 행진 | haengjin | parade | 5282 |
-| 16435 | 행진곡 | haengjingok | maret | 24026 |
-| 16436 | 행차 | haengcha | ambalan | 19573 |
-| 16437 | 행형학 | haenghyeonghak | penologi | 999999 |
-| 16438 | 향 | hyang | kemenyan | 2024 |
-| 16439 | 향기 | hyanggi | semerbak | 4472 |
-| 16440 | 향기롭다 | hyanggiropda | wangi | 999999 |
-| 16441 | 향로 | hyangro | pedupaan | 999999 |
-| 16442 | 향미 | hyangmi | beras melati | 999999 |
-| 16443 | 향수 | hyangsu | eau de cologne | 5027 |
-| 16444 | 향수하다 | hyangsuhada | menikmati | 999999 |
-| 16445 | 향신료 | hyangsinryo | bumbu | 16372 |
-| 16446 | 향유 | hyangyu | balsem | 19845 |
-| 16447 | 향참외 | hyangchamoe | melon | 999999 |
-| 16448 | 향초 | hyangcho | herba | 999999 |
-| 16449 | 향하다 | hyanghada | pandangi | 999999 |
-| 16450 | 향항 | hyanghang | hong kong | 999999 |
-| 16451 | 향해서 | hyanghaeseo | terhadap | 16603 |
-| 16452 | 허가 | heoga | izin | 2104 |
-| 16453 | 허난 | heonan | henan | 999999 |
-| 16454 | 허니문 | heonimun | bulan madu | 19295 |
-| 16455 | 허드슨만 | heodeuseunman | teluk hudson | 999999 |
-| 16456 | 허락하다 | heorakhada | mengizinkan | 999999 |
-| 16457 | 허리 | heori | pinggang | 3394 |
-| 16458 | 허리띠 | heoritti | sabuk | 21300 |
-| 16459 | 허리케인 | heorikein | hurikan | 12171 |
-| 16460 | 허머스 | heomeoseu | hummus | 999999 |
-| 16461 | 허무주의 | heomujuui | nihilisme | 999999 |
-| 16462 | 허물을 벗다 | heomureul beotda | pergantian kulit | 999999 |
-| 16463 | 허바륨 | heobaryum | herbarium | 999999 |
-| 16464 | 허벅다리 | heobeokdari | paha | 999999 |
-| 16465 | 허벅지 | heobeokji | paha | 8840 |
-| 16466 | 허베이 | heobei | hebei | 999999 |
-| 16467 | 허수아비 | heosuabi | orang-orangan | 17804 |
-| 16468 | 허영 | heoyeong | angkuh | 18053 |
-| 16469 | 허영심 | heoyeongsim | angkuh | 999999 |
-| 16470 | 허옇다 | heoyeota | putih | 999999 |
-| 16471 | 허파 | heopa | paru-paru | 999999 |
-| 16472 | 허풍선이 | heopungseoni | penipu | 999999 |
-| 16473 | 허혈 | heohyeol | iskemia | 25014 |
-| 16474 | 헌법 | heonbeop | konstitusi | 2066 |
-| 16475 | 헌법재판소 | heonbeopjaepanso | mahkamah konstitusi | 999999 |
-| 16476 | 헌병 | heonbyeong | gendarmeri | 21595 |
-| 16477 | 험담 | heomdam | gosip | 25727 |
-| 16478 | 험상 | heomsang | gimbal | 999999 |
-| 16479 | 헛간 | heotgan | gudang pertanian | 999999 |
-| 16480 | 헛되이 | heotdoei | sia-sia | 999999 |
-| 16481 | 헛들음 | heotdeureum | salah dengar | 999999 |
-| 16482 | 헛소리 | heotsori | omong kosong | 999999 |
-| 16483 | 헝 의회 | heong uihoe | parlemen gantung | 999999 |
-| 16484 | 헝가리 | heonggari | hongaria | 10268 |
-| 16485 | 헝가리 사람 | heonggari saram | orang hongaria | 999999 |
-| 16486 | 헝가리어 | heonggarieo | bahasa hongaria | 999999 |
-| 16487 | 헝가리의 | heonggariui | hungaria | 999999 |
-| 16488 | 헝가리인 | heonggariin | orang hongaria | 999999 |
-| 16489 | 헤더 | hedeo | tajukan | 6826 |
-| 16490 | 헤드드레스 | hedeudeureseu | bulang | 999999 |
-| 16491 | 헤드라인 | hedeurain | sari berita | 19847 |
-| 16492 | 헤드폰 | hedeupon | penyuara kuping | 13712 |
-| 16493 | 헤딩 | heding | sundul | 20386 |
-| 16494 | 헤로데 | herode | herodes | 999999 |
-| 16495 | 헤르츠 | hereucheu | hertz | 999999 |
-| 16496 | 헤르츠스프룽러셀 도표 | hereucheuseupeurungreosel dopyo | diagram hertzsprung-russell | 999999 |
-| 16497 | 헤모글로빈 | hemogeulrobin | hemoglobin | 999999 |
-| 16498 | 헤브라이 | hebeurai | orang ibrani | 999999 |
-| 16499 | 헤비 메탈 | hebi metal | logam berat | 999999 |
-| 16500 | 헤어드라이어 | heeodeuraieo | pengering rambut | 999999 |
-| 16501 | 헤어밴드 | heeobaendeu | bando | 999999 |
-| 16502 | 헤어스타일 | heeoseutail | gaya rambut | 999999 |
-| 16503 | 헤어지다 | heeojida | putus | 999999 |
-| 16504 | 헤엄치다 | heeomchida | berenang | 999999 |
-| 16505 | 헤이그 | heigeu | den haag | 999999 |
-| 16506 | 헤이룽장 | heirungjang | heilongjiang | 999999 |
-| 16507 | 헤이즈 | heijeu | jerebu | 19574 |
-| 16508 | 헤이즐넛 | heijeulneot | bunduk | 999999 |
-| 16509 | 헤즈볼라 | hejeubolra | hizbullah | 999999 |
-| 16510 | 헤지라 | hejira | hijrah | 999999 |
-| 16511 | 헤카톰베 | hekatombe | hekatombe | 999999 |
-| 16512 | 헤프다 | hepeuda | gampangan | 999999 |
-| 16513 | 헥산 | heksan | heksana | 999999 |
-| 16514 | 헥세인 | heksein | heksana | 999999 |
-| 16515 | 헥센 | heksen | heksena | 999999 |
-| 16516 | 헥타르 | hektareu | hektare | 999999 |
-| 16517 | 헥토- | hekto- | hekto- | 999999 |
-| 16518 | 헥토르 | hektoreu | hektor | 999999 |
-| 16519 | 헨리 | henri | henry | 2557 |
-| 16520 | 헨타이 | hentai | hentai | 999999 |
-| 16521 | 헨트 | henteu | gent | 999999 |
-| 16522 | 헬기 | helgi | helikopter | 5105 |
-| 16523 | 헬륨 | helryum | helium | 18799 |
-| 16524 | 헬리콥터 | helrikopteo | helikopter | 7641 |
-| 16525 | 헬멧 | helmet | helm | 10426 |
-| 16526 | 헬싱키 | helsingki | helsinki | 24334 |
-| 16527 | 헬싱포스 | helsingposeu | helsinki | 999999 |
-| 16528 | 헬프 데스크 | helpeu deseukeu | pelayanan pelanggan | 999999 |
-| 16529 | 헵탄 | heptan | heptana | 999999 |
-| 16530 | 헵테인 | heptein | heptana | 999999 |
-| 16531 | 혀 | hyeo | lidah | 3069 |
-| 16532 | 혁명 | hyeokmyeong | revolusi | 1488 |
-| 16533 | 혁신 | hyeoksin | inovasi | 3003 |
-| 16534 | 현 | hyeon | prefektur | 849 |
-| 16535 | 현금 | hyeongeum | kas | 2404 |
-| 16536 | 현금 자동 입출금기 | hyeongeum jadong ipchulgeumgi | anjungan tunai mandiri | 999999 |
-| 16537 | 현금인출기 | hyeongeuminchulgi | anjungan tunai mandiri | 999999 |
-| 16538 | 현대성 | hyeondaeseong | modernitas | 999999 |
-| 16539 | 현대의 | hyeondaeui | modern | 999999 |
-| 16540 | 현대적 | hyeondaejeok | kontemporer | 999999 |
-| 16541 | 현명하다 | hyeonmyeonghada | bijaksana | 999999 |
-| 16542 | 현무암 | hyeonmuam | basalt | 999999 |
-| 16543 | 현미 | hyeonmi | beras merah | 24029 |
-| 16544 | 현미경 | hyeonmigyeong | mikroskop | 11094 |
-| 16545 | 현상 | hyeonsang | fenomena | 1489 |
-| 16546 | 현상액 | hyeonsangaek | developer | 999999 |
-| 16547 | 현상학 | hyeonsanghak | fenomenologi | 999999 |
-| 16548 | 현수교 | hyeonsugyo | jembatan gantung | 999999 |
-| 16549 | 현수막 | hyeonsumak | bendera | 10566 |
-| 16550 | 현실 | hyeonsil | realitas | 901 |
-| 16551 | 현실적인 | hyeonsiljeogin | praktis | 999999 |
-| 16552 | 현실정치 | hyeonsiljeongchi | realpolitik | 999999 |
-| 16553 | 현악기 | hyeonakgi | alat musik dawai | 24030 |
-| 16554 | 현월 | hyeonwol | bulan sabit | 999999 |
-| 16555 | 현장부재증명 | hyeonjangbujaejeungmyeong | alibi | 999999 |
-| 16556 | 현재 | hyeonjae | sedang | 298 |
-| 16557 | 현재 시제 | hyeonjae sije | kala kini | 999999 |
-| 16558 | 현저하다 | hyeonjeohada | terkenal | 999999 |
-| 16559 | 현찰 | hyeonchal | tunai | 999999 |
-| 16560 | 혈관 | hyeolgwan | pembuluh darah | 3972 |
-| 16561 | 혈색소 | hyeolsaekso | hemoglobin | 999999 |
-| 16562 | 혈소판 | hyeolsopan | platelet | 14362 |
-| 16563 | 혈소판감소증 | hyeolsopangamsojeung | trombositopenia | 999999 |
-| 16564 | 혈압 | hyeorap | tekanan darah | 4864 |
-| 16565 | 혈액 | hyeoraek | darah | 3278 |
-| 16566 | 혈액검사 | hyeoraekgeomsa | uji darah | 999999 |
-| 16567 | 혈액학 | hyeoraekhak | hematologi | 999999 |
-| 16568 | 혈액형 | hyeoraekhyeong | golongan darah | 6827 |
-| 16569 | 혈연 | hyeoryeon | kerabat | 24031 |
-| 16570 | 혈장 | hyeoljang | plasma darah | 18550 |
-| 16571 | 혈전증 | hyeoljeonjeung | trombosis | 999999 |
-| 16572 | 혈청 | hyeolcheong | serum | 15913 |
-| 16573 | 혈통 | hyeoltong | darah | 9095 |
-| 16574 | 혐기성의 | hyeomgiseongui | anaerob | 999999 |
-| 16575 | 혐오 | hyeomo | aversi | 4627 |
-| 16576 | 혐오증 | hyeomojeung | -fobia | 999999 |
-| 16577 | 협곡 | hyeopgok | ngarai | 10427 |
-| 16578 | 협동조합주의 | hyeopdongjohapjuui | korporatisme | 999999 |
-| 16579 | 협력 | hyeopryeok | kerja sama | 1425 |
-| 16580 | 협력자 | hyeopryeokja | sekutu | 18800 |
-| 16581 | 협력하다 | hyeopryeokhada | berkhianat | 999999 |
-| 16582 | 협만 | hyeopman | teluk kutub | 999999 |
-| 16583 | 협박 | hyeopbak | ancaman | 3721 |
-| 16584 | 협부 | hyeopbu | daratan sempit | 999999 |
-| 16585 | 협상 | hyeopsang | negosiasi | 2025 |
-| 16586 | 협심증 | hyeopsimjeung | angina pektoris | 999999 |
-| 16587 | 협약 | hyeobyak | traktat | 4542 |
-| 16588 | 협업 | hyeobeop | kerja sama | 10118 |
-| 16589 | 협위 | hyeobwi | ancaman | 999999 |
-| 16590 | 협의 | hyeobui | konsultasi | 4865 |
-| 16591 | 협의회 | hyeobuihoe | kongres | 3654 |
-| 16592 | 협정 | hyeopjeong | kesepakatan | 3279 |
-| 16593 | 협조 | hyeopjo | kerja sama | 3338 |
-| 16594 | 협주곡 | hyeopjugok | konserto | 19298 |
-| 16595 | 협회 | hyeophoe | perkumpulan | 1085 |
-| 16596 | 형 | hyeong | saudara | 183 |
-| 16597 | 형광 | hyeonggwang | fluoresen | 9820 |
-| 16598 | 형광등 | hyeonggwangdeung | lampu fluoresen | 999999 |
-| 16599 | 형광펜 | hyeonggwangpen | penyorot | 999999 |
-| 16600 | 형님 | hyeongnim | saudara | 999999 |
-| 16601 | 형무소 | hyeongmuso | penjara | 22485 |
-| 16602 | 형벌 | hyeongbeol | sanksi | 9244 |
-| 16603 | 형법 | hyeongbeop | hukum pidana | 11972 |
-| 16604 | 형법전 | hyeongbeopjeon | kitab undang-undang hukum pidana | 999999 |
-| 16605 | 형사 | hyeongsa | detektif | 1367 |
-| 16606 | 형상 | hyeongsang | formulir | 4473 |
-| 16607 | 형식 | hyeongsik | bentuk | 1983 |
-| 16608 | 형식 언어 | hyeongsik eoneo | bahasa formal | 999999 |
-| 16609 | 형식적인 | hyeongsikjeogin | akademik | 999999 |
-| 16610 | 형용사 | hyeongyongsa | kata sifat | 19299 |
-| 16611 | 형용사의 | hyeongyongsaui | kata sifat | 999999 |
-| 16612 | 형이상학 | hyeongisanghak | metafisika | 999999 |
-| 16613 | 형제 | hyeongje | kakak | 1490 |
-| 16614 | 형제자매 | hyeongjejamae | kakak | 15706 |
-| 16615 | 형태 | hyeongtae | morfologi | 883 |
-| 16616 | 형태론 | hyeongtaeron | morfologi | 999999 |
-| 16617 | 형태소 | hyeongtaeso | morfem | 999999 |
-| 16618 | 형태학 | hyeongtaehak | morfologi | 999999 |
-| 16619 | 혜성 | hyeseong | komet | 7643 |
-| 16620 | 호각 | hogak | peluit | 999999 |
-| 16621 | 호감 | hogam | gebetan | 7529 |
-| 16622 | 호구 | hogu | tolol | 12534 |
-| 16623 | 호기심 | hogisim | keingintahuan | 6828 |
-| 16624 | 호남 | honam | hunan | 4314 |
-| 16625 | 호두까기 | hodukkagi | alat pemecah buah keras | 999999 |
-| 16626 | 호라산 | horasan | khorasan | 999999 |
-| 16627 | 호랑이 | horangi | harimau | 4043 |
-| 16628 | 호랑이도 제 말 하면 온다 | horangido je mal hamyeon onda | panjang umur | 999999 |
-| 16629 | 호러 | horeo | horor | 9682 |
-| 16630 | 호러영화 | horeoyeonghwa | film horor | 999999 |
-| 16631 | 호로파 | horopa | kelabat | 999999 |
-| 16632 | 호루라기 | horuragi | peluit | 999999 |
-| 16633 | 호르몬 | horeumon | hormon | 5666 |
-| 16634 | 호르무즈 해협 | horeumujeu haehyeop | selat hormuz | 999999 |
-| 16635 | 호르바찌아 | horeubajjia | kroasia | 999999 |
-| 16636 | 호모 | homo | homo | 6609 |
-| 16637 | 호모포비아 | homopobia | homofobia | 999999 |
-| 16638 | 호밀 | homil | gandum hitam | 999999 |
-| 16639 | 호박 | hobak | labu | 8441 |
-| 16640 | 호박단 | hobakdan | taf | 999999 |
-| 16641 | 호박등 | hobakdeung | lentera labu | 999999 |
-| 16642 | 호버크래프트 | hobeokeuraepeuteu | kapal katung | 999999 |
-| 16643 | 호북 | hobuk | hubei | 999999 |
-| 16644 | 호빵 | hoppang | bakpao | 22487 |
-| 16645 | 호수 | hosu | danau | 2784 |
-| 16646 | 호스 | hoseu | selang | 9518 |
-| 16647 | 호스테스 | hoseuteseu | hostes | 999999 |
-| 16648 | 호스텔 | hoseutel | losmen | 999999 |
-| 16649 | 호스트 | hoseuteu | hos | 4793 |
-| 16650 | 호스티스 | hoseutiseu | hostes | 999999 |
-| 16651 | 호스피스 | hoseupiseu | hospis | 999999 |
-| 16652 | 호연하다 | hoyeonhada | baik | 999999 |
-| 16653 | 호우 | hou | hujan lebat | 10728 |
-| 16654 | 호자 | hoja | ustaz | 999999 |
-| 16655 | 호저 | hojeo | landak | 999999 |
-| 16656 | 호접 | hojeop | kupu-kupu | 999999 |
-| 16657 | 호주 | hoju | australia | 3458 |
-| 16658 | 호주 연방 | hoju yeonbang | persemakmuran australia | 999999 |
-| 16659 | 호주 원주민 | hoju wonjumin | aborigin | 999999 |
-| 16660 | 호주머니 | hojumeoni | saku | 999999 |
-| 16661 | 호주흰따오기 | hojuhuinttaogi | bis australia | 999999 |
-| 16662 | 호출기 | hochulgi | penyeranta | 999999 |
-| 16663 | 호치키스 | hochikiseu | jepretan | 999999 |
-| 16664 | 호케이 | hokei | hoki | 999999 |
-| 16665 | 호텔 | hotel | hotel | 1086 |
-| 16666 | 호환성 | hohwanseong | kompatibilitas | 999999 |
-| 16667 | 호흡 | hoheup | napas | 3170 |
-| 16668 | 혹 | hok | buhul | 6610 |
-| 16669 | 혹등고래 | hokdeunggorae | ikan paus | 999999 |
-| 16670 | 혹성 직렬 | hokseong jikryeol | sizigi | 999999 |
-| 16671 | 혹시 여기 영어 하시는 분 계시나요? | hoksi yeogi yeongeo hasineun bun gyesinayo? | ada orang yang bisa bahasa inggris? | 999999 |
-| 16672 | 혹은 | hogeun | atau | 983 |
-| 16673 | 혼 | hon | hantu | 2266 |
-| 16674 | 혼계영 | hongyeyeong | empat renang gaya ganti | 999999 |
-| 16675 | 혼돈 | hondon | kekacauan | 8841 |
-| 16676 | 혼돈 이론 | hondon iron | teori chaos | 999999 |
-| 16677 | 혼란 | honran | gangguan | 2310 |
-| 16678 | 혼례 | honrye | pernikahan | 25373 |
-| 16679 | 혼백 | honbaek | ruh | 999999 |
-| 16680 | 혼성곡 | honseonggok | lagu rampai | 999999 |
-| 16681 | 혼성어 | honseongeo | lakuran | 999999 |
-| 16682 | 혼수 | honsu | koma | 13111 |
-| 16683 | 혼약 | honyak | pertunangan | 999999 |
-| 16684 | 혼영 | honyeong | empat renang gaya ganti | 999999 |
-| 16685 | 혼응지 | honeungji | bubur kertas | 999999 |
-| 16686 | 혼인 | honin | uni | 5283 |
-| 16687 | 혼합주 | honhapju | koktail | 999999 |
-| 16688 | 혼합하다 | honhaphada | mencampur | 999999 |
-| 16689 | 홀 | hol | aula | 1715 |
-| 16690 | 홀드 | holdeu | pembelian | 18302 |
-| 16691 | 홀란트 | holranteu | belanda | 999999 |
-| 16692 | 홀로 | holro | sendiri | 3655 |
-| 16693 | 홀로그래피 | holrogeuraepi | holografi | 999999 |
-| 16694 | 홀로그램 | holrogeuraem | hologram | 15019 |
-| 16695 | 홀소리 | holsori | huruf hidup | 999999 |
-| 16696 | 홀수의 | holsuui | gasal | 999999 |
-| 16697 | 홀아비 | horabi | duda | 999999 |
-| 16698 | 홀어미 | horeomi | janda | 999999 |
-| 16699 | 홈 | hom | peron | 1149 |
-| 16700 | 홈페이지 | hompeiji | beranda | 674 |
-| 16701 | 홈페지 | hompeji | beranda | 999999 |
-| 16702 | 홉빡 | hopppak | banyak | 999999 |
-| 16703 | 홋카이도 | hotkaido | hokkaido | 13920 |
-| 16704 | 홍 | hong | pelangi | 1744 |
-| 16705 | 홍당무 | hongdangmu | wortel | 999999 |
-| 16706 | 홍도 | hongdo | tugas | 999999 |
-| 16707 | 홍등가 | hongdeungga | lokalisasi | 999999 |
-| 16708 | 홍머리오리 | hongmeoriori | itik bungalan | 999999 |
-| 16709 | 홍색 | hongsaek | merah | 999999 |
-| 16710 | 홍수 | hongsu | banjir | 5946 |
-| 16711 | 홍아리 | hongari | hongaria | 999999 |
-| 16712 | 홍어 | hongeo | pari | 24339 |
-| 16713 | 홍역 | hongyeok | campak | 23108 |
-| 16714 | 홍예 | hongye | pelangi | 999999 |
-| 16715 | 홍자 | hongja | sepang | 999999 |
-| 16716 | 홍조 | hongjo | tersipu | 14554 |
-| 16717 | 홍차 | hongcha | teh hitam | 13921 |
-| 16718 | 홍콩 | hongkong | hong kong | 1491 |
-| 16719 | 홍콩 달러 | hongkong dalreo | dolar hong kong | 999999 |
-| 16720 | 홍학 | honghak | flamingo | 999999 |
-| 16721 | 홍해 | honghae | laut merah | 999999 |
-| 16722 | 홑이불 | hotibul | seprai | 999999 |
-| 16723 | 화 | hwa | amarah | 120 |
-| 16724 | 화가 | hwaga | seniman | 4543 |
-| 16725 | 화강암 | hwagangam | batu besi | 20130 |
-| 16726 | 화교 | hwagyo | tionghoa perantauan | 26079 |
-| 16727 | 화구 | hwagu | kawah | 999999 |
-| 16728 | 화기 | hwagi | senjata api | 17090 |
-| 16729 | 화나게 하다 | hwanage hada | amarah | 999999 |
-| 16730 | 화나다 | hwanada | gusar | 999999 |
-| 16731 | 화난 | hwanan | marah | 9821 |
-| 16732 | 화단 | hwadan | hamparan bunga | 16853 |
-| 16733 | 화덕 | hwadeok | api | 999999 |
-| 16734 | 화두 | hwadu | setrika | 24036 |
-| 16735 | 화란 | hwaran | belanda | 999999 |
-| 16736 | 화랑 | hwarang | galeri | 6521 |
-| 16737 | 화려한 | hwaryeohan | anggun | 999999 |
-| 16738 | 화류병 | hwaryubyeong | penyakit menular seksual | 999999 |
-| 16739 | 화륜 | hwaryun | bumban | 999999 |
-| 16740 | 화면 | hwamyeon | layar | 1519 |
-| 16741 | 화면반주음악실 | hwamyeonbanjueumaksil | karaoke | 999999 |
-| 16742 | 화목 | hwamok | kedamaian | 15021 |
-| 16743 | 화물 | hwamul | kargo | 4172 |
-| 16744 | 화물 기관차 | hwamul gigwancha | kereta api barang | 999999 |
-| 16745 | 화물열차 | hwamuryeolcha | kereta api barang | 999999 |
-| 16746 | 화병 | hwabyeong | vas | 999999 |
-| 16747 | 화분 | hwabun | pot bunga | 12539 |
-| 16748 | 화산 | hwasan | gunung berapi | 7644 |
-| 16749 | 화산 겨울 | hwasan gyeoul | musim dingin vulkanik | 999999 |
-| 16750 | 화산재 | hwasanjae | abu vulkanik | 999999 |
-| 16751 | 화살 | hwasal | panah | 5567 |
-| 16752 | 화살통 | hwasaltong | tarkas | 999999 |
-| 16753 | 화살표 | hwasalpyo | panah | 12732 |
-| 16754 | 화상 | hwasang | luka bakar | 3656 |
-| 16755 | 화서 | hwaseo | bunga majemuk | 999999 |
-| 16756 | 화석 | hwaseok | fosil | 7531 |
-| 16757 | 화성 | hwaseong | mars | 2702 |
-| 16758 | 화성암 | hwaseongam | batuan beku | 999999 |
-| 16759 | 화성포 | hwaseongpo | rudal balistik | 999999 |
-| 16760 | 화성학 | hwaseonghak | keselarasan | 999999 |
-| 16761 | 화속 | hwasok | buket | 999999 |
-| 16762 | 화식조 | hwasikjo | kasuari | 999999 |
-| 16763 | 화신 | hwasin | inkarnasi | 11791 |
-| 16764 | 화실 | hwasil | atelir | 999999 |
-| 16765 | 화약 | hwayak | bubuk mesiu | 13297 |
-| 16766 | 화염 | hwayeom | nyala | 14556 |
-| 16767 | 화염방사기 | hwayeombangsagi | pelontar api | 999999 |
-| 16768 | 화요 | hwayo | hari selasa | 999999 |
-| 16769 | 화요일 | hwayoil | hari selasa | 5106 |
-| 16770 | 화용학 | hwayonghak | pragmatik | 999999 |
-| 16771 | 화음 | hwaeum | akor | 11975 |
-| 16772 | 화이트 노이즈 | hwaiteu noijeu | derau putih | 999999 |
-| 16773 | 화이트 제노사이드 | hwaiteu jenosaideu | genosida orang kulit putih | 999999 |
-| 16774 | 화이트 하우스 | hwaiteu hauseu | gedung putih | 999999 |
-| 16775 | 화이트칼라 | hwaiteukalra | kerah putih | 999999 |
-| 16776 | 화이팅 | hwaiting | semoga beruntung | 9963 |
-| 16777 | 화자 | hwaja | penutur | 13298 |
-| 16778 | 화장 | hwajang | kremasi | 4109 |
-| 16779 | 화장대 | hwajangdae | meja rias | 999999 |
-| 16780 | 화장실 | hwajangsil | toilet | 1774 |
-| 16781 | 화장실이 어디예요? | hwajangsiri eodiyeyo? | di mana toilet? | 999999 |
-| 16782 | 화장실이 어디입니까? | hwajangsiri eodiipnikka? | di mana toilet? | 999999 |
-| 16783 | 화장지 | hwajangji | serbet | 999999 |
-| 16784 | 화장품 | hwajangpum | kosmetik | 4315 |
-| 16785 | 화재 | hwajae | kebakaran | 2748 |
-| 16786 | 화제 | hwaje | tema | 3459 |
-| 16787 | 화지 | hwaji | wasi | 999999 |
-| 16788 | 화질 | hwajil | resolusi | 8040 |
-| 16789 | 화집합 | hwajiphap | gabungan | 999999 |
-| 16790 | 화창하다 | hwachanghada | cerah | 999999 |
-| 16791 | 화채 | hwachae | pukulan | 999999 |
-| 16792 | 화초 | hwacho | tumbuhan | 20397 |
-| 16793 | 화폐 | hwapye | uang | 4545 |
-| 16794 | 화폐학 | hwapyehak | numismatika | 999999 |
-| 16795 | 화학 | hwahak | kimia | 1775 |
-| 16796 | 화학공학 | hwahakgonghak | teknik kimia | 999999 |
-| 16797 | 화학무기 | hwahakmugi | senjata kimia | 999999 |
-| 16798 | 화학물질 | hwahakmuljil | kimia | 999999 |
-| 16799 | 화학식 | hwahaksik | rumus kimia | 999999 |
-| 16800 | 화학의 | hwahagui | kimia | 999999 |
-| 16801 | 화학자 | hwahakja | kimiawan | 19580 |
-| 16802 | 화학적 | hwahakjeok | kimia | 999999 |
-| 16803 | 화합물 | hwahapmul | senyawa | 8702 |
-| 16804 | 화해 | hwahae | rekonsiliasi | 4941 |
-| 16805 | 화환 | hwahwan | bumban | 16147 |
-| 16806 | 확대경 | hwakdaegyeong | lup | 999999 |
-| 16807 | 확률 | hwakryul | kemungkinan | 2558 |
-| 16808 | 확률론 | hwakryulron | teori peluang | 999999 |
-| 16809 | 확성기 | hwakseonggi | pengeras suara | 25374 |
-| 16810 | 확신 | hwaksin | kepercayaan | 3229 |
-| 16811 | 확신하다 | hwaksinhada | yakin | 999999 |
-| 16812 | 확실 | hwaksil | yakin | 1620 |
-| 16813 | 확인 | hwagin | oke | 349 |
-| 16814 | 확인하다 | hwaginhada | periksa | 999999 |
-| 16815 | 환각 | hwangak | halusinasi | 14364 |
-| 16816 | 환경 | hwangyeong | lingkungan | 961 |
-| 16817 | 환금성 | hwangeumseong | likuiditas | 999999 |
-| 16818 | 환기 | hwangi | ventilasi | 11096 |
-| 16819 | 환락 | hwanrak | kesenangan | 999999 |
-| 16820 | 환류 | hwanryu | refluks | 999999 |
-| 16821 | 환불 | hwanbul | pengembalian uang | 5380 |
-| 16822 | 환불금 | hwanbulgeum | pengembalian uang | 999999 |
-| 16823 | 환불하다 | hwanbulhada | pengembalian uang | 999999 |
-| 16824 | 환상 | hwansang | hantu | 2453 |
-| 16825 | 환상적 | hwansangjeok | khayalan | 999999 |
-| 16826 | 환승 | hwanseung | koneksi | 10121 |
-| 16827 | 환승하다 | hwanseunghada | ubah | 999999 |
-| 16828 | 환시 | hwansi | visi | 999999 |
-| 16829 | 환약 | hwanyak | pil | 999999 |
-| 16830 | 환영 | hwanyeong | hantu | 1880 |
-| 16831 | 환영하다 | hwanyeonghada | menyambut | 999999 |
-| 16832 | 환영합니다 | hwanyeonghapnida | selamat datang | 999999 |
-| 16833 | 환원 | hwanwon | reduksi | 10122 |
-| 16834 | 환율 | hwanyul | nilai tukar | 9822 |
-| 16835 | 환일 | hwanil | parhelion | 999999 |
-| 16836 | 환자 | hwanja | pasien | 721 |
-| 16837 | 환청 | hwancheong | salah dengar | 26805 |
-| 16838 | 환추 | hwanchu | atlas | 999999 |
-| 16839 | 환하다 | hwanhada | pintar | 999999 |
-| 16840 | 활 | hwal | busur | 5285 |
-| 16841 | 활꼴 | hwalkkol | tembereng | 999999 |
-| 16842 | 활동 | hwaldong | kegiatan | 312 |
-| 16843 | 활동가 | hwaldongga | aktivis | 8442 |
-| 16844 | 활석 | hwalseok | talk | 999999 |
-| 16845 | 활성탄 | hwalseongtan | karbon aktif | 999999 |
-| 16846 | 활용 | hwaryong | konjugasi | 1776 |
-| 16847 | 활유 | hwaryu | siput | 999999 |
-| 16848 | 활자체 | hwaljache | huruf cetak | 999999 |
-| 16849 | 활주로 | hwaljuro | landas pacu | 9097 |
-| 16850 | 황 | hwang | belerang | 2662 |
-| 16851 | 황가 | hwangga | wangsa | 999999 |
-| 16852 | 황금 | hwanggeum | mas | 2500 |
-| 16853 | 황금기 | hwanggeumgi | zaman kejayaan | 26448 |
-| 16854 | 황금시대 | hwanggeumsidae | zaman kejayaan | 999999 |
-| 16855 | 황금연휴 | hwanggeumyeonhyu | minggu emas | 999999 |
-| 16856 | 황금의 | hwanggeumui | emas | 999999 |
-| 16857 | 황금의 삼각 지대 | hwanggeumui samgak jidae | segitiga emas | 999999 |
-| 16858 | 황다랑어 | hwangdarangeo | madidihang | 999999 |
-| 16859 | 황달 | hwangdal | sakit kuning | 25736 |
-| 16860 | 황당하다 | hwangdanghada | tak masuk akal | 999999 |
-| 16861 | 황도 | hwangdo | ekliptika | 999999 |
-| 16862 | 황도 십이궁 | hwangdo sibigung | rasi | 999999 |
-| 16863 | 황도대 | hwangdodae | zodiak | 999999 |
-| 16864 | 황마포 | hwangmapo | jute | 999999 |
-| 16865 | 황산 | hwangsan | asam sulfat | 20987 |
-| 16866 | 황산제이구리 | hwangsanjeiguri | terusi | 999999 |
-| 16867 | 황새 | hwangsae | bangau | 20988 |
-| 16868 | 황새치 | hwangsaechi | todak | 999999 |
-| 16869 | 황색 | hwangsaek | kuning | 9964 |
-| 16870 | 황색신문 | hwangsaeksinmun | koran kuning | 999999 |
-| 16871 | 황색언론 | hwangsaegeonron | koran kuning | 999999 |
-| 16872 | 황소 | hwangso | sapi | 12177 |
-| 16873 | 황아 | hwanga | belerang | 999999 |
-| 16874 | 황열 | hwangyeol | demam kuning | 999999 |
-| 16875 | 황위 | hwangwi | takhta krisantemum | 999999 |
-| 16876 | 황제 | hwangje | kaisar | 3832 |
-| 16877 | 황제교황주의 | hwangjegyohwangjuui | kaesaropapisme | 999999 |
-| 16878 | 황족 | hwangjok | royalti | 999999 |
-| 16879 | 황차 | hwangcha | teh kuning | 999999 |
-| 16880 | 황태자 | hwangtaeja | putra mahkota | 19306 |
-| 16881 | 황태후 | hwangtaehu | janda permaisuri | 999999 |
-| 16882 | 황토 | hwangto | oker | 26083 |
-| 16883 | 황해 | hwanghae | laut kuning | 24683 |
-| 16884 | 황혼 | hwanghon | matahari terbenam | 13497 |
-| 16885 | 황후 | hwanghu | ratu | 15709 |
-| 16886 | 횃대 | hwaetdae | hinggap | 999999 |
-| 16887 | 횃불 | hwaetbul | obor | 15253 |
-| 16888 | 회 | hoe | perkumpulan | 223 |
-| 16889 | 회검 | hoegeom | belati | 999999 |
-| 16890 | 회계 | hoegye | akunting | 4866 |
-| 16891 | 회계사 | hoegyesa | akuntan | 16605 |
-| 16892 | 회계연도 | hoegyeyeondo | tahun fiskal | 999999 |
-| 16893 | 회계원 | hoegyewon | bendahara | 999999 |
-| 16894 | 회고록 | hoegorok | memoar | 17092 |
-| 16895 | 회관 | hoegwan | aula | 4390 |
-| 16896 | 회교 | hoegyo | islam | 999999 |
-| 16897 | 회교도 | hoegyodo | orang muslim | 999999 |
-| 16898 | 회교화 | hoegyohwa | islamisasi | 999999 |
-| 16899 | 회귀 | hoegwi | regresi | 11098 |
-| 16900 | 회기 | hoegi | sesi | 14365 |
-| 16901 | 회답 | hoedap | jawaban | 999999 |
-| 16902 | 회랑 | hoerang | koridor | 25377 |
-| 16903 | 회뢰 | hoeroe | suap | 999999 |
-| 16904 | 회문 | hoemun | palindrom | 999999 |
-| 16905 | 회백질 | hoebaekjil | bahan kelabu | 999999 |
-| 16906 | 회복하다 | hoebokhada | sembuh | 999999 |
-| 16907 | 회사 | hoesa | perusahaan | 477 |
-| 16908 | 회사원 | hoesawon | pekerja kantoran | 13301 |
-| 16909 | 회상 | hoesang | memori | 8156 |
-| 16910 | 회상록 | hoesangrok | memoar | 999999 |
-| 16911 | 회상하다 | hoesanghada | menarik | 999999 |
-| 16912 | 회색 | hoesaek | abu-abu | 5381 |
-| 16913 | 회오리바람 | hoeoribaram | langkisau | 999999 |
-| 16914 | 회원 | hoewon | keanggotaan | 1391 |
-| 16915 | 회유 | hoeyu | migrasi | 18303 |
-| 16916 | 회음 절개 | hoeeum jeolgae | episiotomi | 999999 |
-| 16917 | 회의 | hoeui | pertemuan | 942 |
-| 16918 | 회의록 | hoeuirok | notula | 999999 |
-| 16919 | 회장 | hoejang | presiden | 923 |
-| 16920 | 회저 | hoejeo | gangren | 999999 |
-| 16921 | 회전 | hoejeon | revolusi | 3657 |
-| 16922 | 회전계 | hoejeongye | takometer | 999999 |
-| 16923 | 회전교차로 | hoejeongyocharo | bundaran | 999999 |
-| 16924 | 회전놀이기구 | hoejeonnorigigu | bundaran | 999999 |
-| 16925 | 회전목마 | hoejeonmokma | karusel | 19581 |
-| 16926 | 회전무대 | hoejeonmudae | bundaran | 999999 |
-| 16927 | 회전속도계 | hoejeonsokdogye | takometer | 999999 |
-| 16928 | 회합 | hoehap | pertemuan | 23417 |
-| 16929 | 회향 | hoehyang | nostalgia | 999999 |
-| 16930 | 회화 | hoehwa | gambar | 5382 |
-| 16931 | 회화집 | hoehwajip | buku percakapan | 999999 |
-| 16932 | 획 | hoek | langkah | 10907 |
-| 16933 | 획득 | hoekdeuk | akuisisi | 2703 |
-| 16934 | 획득물 | hoekdeukmul | pembelian | 999999 |
-| 16935 | 횡격막 | hoenggyeokmak | diafragma | 999999 |
-| 16936 | 횡단보도 | hoengdanbodo | jalur pejalan kaki | 15916 |
-| 16937 | 횡령 | hoengryeong | penggelapan | 8703 |
-| 16938 | 횡설수설 | hoengseolsuseol | pepesan kosong | 20399 |
-| 16939 | 효 | hyo | berbakti | 4316 |
-| 16940 | 효도 | hyodo | berbakti | 14366 |
-| 16941 | 효모 | hyomo | ragi | 21606 |
-| 16942 | 효소 | hyoso | enzim | 7185 |
-| 16943 | 효심 | hyosim | berbakti | 999999 |
-| 16944 | 효행 | hyohaeng | berbakti | 999999 |
-| 16945 | 후 | hu | sejak | 127 |
-| 16946 | 후각 | hugak | penciuman | 17346 |
-| 16947 | 후계자 | hugyeja | pewaris | 8577 |
-| 16948 | 후궁 | hugung | harem | 23110 |
-| 16949 | 후기 | hugi | anafase | 807 |
-| 16950 | 후난 | hunan | hunan | 999999 |
-| 16951 | 후뇌 | hunoe | rinensefalon | 999999 |
-| 16952 | 후두 | hudu | laring | 25024 |
-| 16953 | 후두개 | hudugae | epiglotis | 999999 |
-| 16954 | 후드 | hudeu | kap | 5286 |
-| 16955 | 후드티 | hudeuti | kap | 999999 |
-| 16956 | 후렴구 | huryeomgu | kait | 999999 |
-| 16957 | 후베이 | hubei | hubei | 999999 |
-| 16958 | 후보 | hubo | kandidat | 644 |
-| 16959 | 후보자 | huboja | kandidat | 15254 |
-| 16960 | 후세 | huse | akhirat | 19019 |
-| 16961 | 후식 | husik | disert | 15711 |
-| 16962 | 후예 | huye | keturunan | 13498 |
-| 16963 | 후임 | huim | pewaris | 10908 |
-| 16964 | 후임자 | huimja | penerus | 26807 |
-| 16965 | 후작 | hujak | tumenggung | 24345 |
-| 16966 | 후장 | hujang | dubur | 19583 |
-| 16967 | 후천성면역결핍증 | hucheonseong myeonyeok gyeolpipjeung | aids | 999999 |
-| 16968 | 후천적 | hucheonjeok | dapatan | 999999 |
-| 16969 | 후추 | huchu | merica | 11102 |
-| 16970 | 후카 | huka | hokah | 999999 |
-| 16971 | 후타나리 | hutanari | futanari | 999999 |
-| 16972 | 후퇴 | hutoe | mundur | 5383 |
-| 16973 | 후퇴하다 | hutoehada | mundur | 999999 |
-| 16974 | 후편 | hupyeon | sekuel | 999999 |
-| 16975 | 후하다 | huhada | dermawan | 999999 |
-| 16976 | 후회 | huhoe | penyesalan | 2189 |
-| 16977 | 후회하다 | huhoehada | menyesal | 999999 |
-| 16978 | 훈계하다 | hungyehada | pelajaran | 999999 |
-| 16979 | 훈련 | hunryeon | latihan | 1209 |
-| 16980 | 훈장 | hunjang | orde | 7298 |
-| 16981 | 훈제 | hunje | asap | 21307 |
-| 16982 | 훈제하다 | hunjehada | asap | 999999 |
-| 16983 | 훈툰 | huntun | pangsit | 999999 |
-| 16984 | 훌륭하다 | hulryunghada | keren | 999999 |
-| 16985 | 훌륭한 | hulryunghan | unggul | 999999 |
-| 16986 | 훔치다 | humchida | menculik | 999999 |
-| 16987 | 훔침 | humchim | pencurian | 999999 |
-| 16988 | 훨씬 | hwolssin | jauh lebih | 1427 |
-| 16989 | 훼방 | hwebang | defamasi | 24042 |
-| 16990 | 훼손하다 | hwesonhada | menodai | 999999 |
-| 16991 | 휘두르지 | hwidureuji | mengayunkan | 999999 |
-| 16992 | 휘발성의 | hwibalseongui | asiri | 999999 |
-| 16993 | 휘발유 | hwibaryu | bensin | 15918 |
-| 16994 | 휘슬 | hwiseul | peluit | 999999 |
-| 16995 | 휘저은 크림 | hwijeoeun keurim | susu kental yg dikocok | 999999 |
-| 16996 | 휘파람 | hwiparam | siulan | 15919 |
-| 16997 | 휘파람을 불다 | hwiparameul bulda | bersiul | 999999 |
-| 16998 | 휠 | hwil | roda | 8973 |
-| 16999 | 휠체어 | hwilcheeo | kursi roda | 6957 |
-| 17000 | 휴가 | hyuga | liburan | 2361 |
-| 17001 | 휴게 | hyuge | beristirahat | 9684 |
-| 17002 | 휴게소 | hyugeso | tempat istirahat | 7413 |
-| 17003 | 휴게실 | hyugesil | ruang tunggu | 15023 |
-| 17004 | 휴대식량 | hyudaesikryang | ransum tentara | 999999 |
-| 17005 | 휴대전화 | hyudaejeonhwa | telepon selular | 999999 |
-| 17006 | 휴런호 | hyureonho | danau huron | 999999 |
-| 17007 | 휴머노이드 | hyumeonoideu | humanoid | 999999 |
-| 17008 | 휴식 | hyusik | istirahat | 4111 |
-| 17009 | 휴양소 | hyuyangso | sanatorium | 999999 |
-| 17010 | 휴일 | hyuil | liburan | 6211 |
-| 17011 | 휴전 | hyujeon | peletakan senjata | 9246 |
-| 17012 | 휴지 | hyuji | serbet | 9685 |
-| 17013 | 흉몽 | hyungmong | mimpi buruk | 999999 |
-| 17014 | 흉부 | hyungbu | dada | 18305 |
-| 17015 | 흉터 | hyungteo | parut | 6958 |
-| 17016 | 흐느끼다 | heuneukkida | tangis | 999999 |
-| 17017 | 흐르다 | heureuda | mengalir | 999999 |
-| 17018 | 흐르바쯔까 | heureubajjeukka | kroasia | 999999 |
-| 17019 | 흐름 | heureum | arus | 2663 |
-| 17020 | 흐름도 | heureumdo | bagan alir | 999999 |
-| 17021 | 흐리다 | heurida | berawan | 999999 |
-| 17022 | 흐릿하다 | heurithada | pingsan | 999999 |
-| 17023 | 흐비도우레 | heubidoure | hvidovre | 999999 |
-| 17024 | 흑고니 | heukgoni | angsa hitam | 999999 |
-| 17025 | 흑룡강 | heukryonggang | heilongjiang | 999999 |
-| 17026 | 흑마술 | heukmasul | ilmu hitam | 999999 |
-| 17027 | 흑사병 | heuksabyeong | kematian hitam | 18805 |
-| 17028 | 흑색 | heuksaek | hitam | 15255 |
-| 17029 | 흑요석 | heugyoseok | obsidian | 999999 |
-| 17030 | 흑인 | heugin | negro | 3171 |
-| 17031 | 흑판 | heukpan | papan tulis | 999999 |
-| 17032 | 흑표 | heukpyo | daftar hitam | 999999 |
-| 17033 | 흑해 | heukhae | laut hitam | 999999 |
-| 17034 | 흑후추 | heukhuchu | lada hitam | 999999 |
-| 17035 | 흔들다 | heundeulda | alun | 999999 |
-| 17036 | 흔들리다 | heundeulrida | alun | 999999 |
-| 17037 | 흔들의자 | heundeuruija | kursi goyang | 999999 |
-| 17038 | 흔적 | heunjeok | jejak | 2219 |
-| 17039 | 흔히 | heunhi | sering | 2947 |
-| 17040 | 흘기 | heulgi | bumi | 999999 |
-| 17041 | 흘러나오다 | heulreonaoda | lari | 999999 |
-| 17042 | 흘림 | heulrim | air | 999999 |
-| 17043 | 흙 | heuk | bumi | 4112 |
-| 17044 | 흠손 | heumson | defisit | 999999 |
-| 17045 | 흠칫함 | heumchitham | mulai | 999999 |
-| 17046 | 흡기 | heupgi | inhalasi | 999999 |
-| 17047 | 흡반 | heupban | tolol | 999999 |
-| 17048 | 흡수 | heupsu | absorpsi | 3777 |
-| 17049 | 흡연 | heubyeon | merokok | 9686 |
-| 17050 | 흡연 금지 | heubyeon geumji | dilarang merokok | 999999 |
-| 17051 | 흡연하다 | heubyeonhada | rokok | 999999 |
-| 17052 | 흡입 | heubip | inhalasi | 9823 |
-| 17053 | 흡혈귀 | heuphyeolgwi | vampir | 13717 |
-| 17054 | 흡혈박쥐 | heuphyeolbakjwi | kelelawar vampir | 999999 |
-| 17055 | 흥미 | heungmi | minat | 1984 |
-| 17056 | 흥미롭다 | heungmiropda | menarik | 999999 |
-| 17057 | 흥미를 끌다 | heungmireul kkeulda | bunga | 999999 |
-| 17058 | 흥청망청 | heungcheongmangcheong | dekaden | 999999 |
-| 17059 | 흥행 | heunghaeng | pertunjukan | 5874 |
-| 17060 | 흩다 | heutda | menyebar | 999999 |
-| 17061 | 흩뜨리다 | heuttteurida | menyebar | 999999 |
-| 17062 | 희곡 | huigok | bermain | 20711 |
-| 17063 | 희극 | huigeuk | lawak | 22495 |
-| 17064 | 희극배우 | huigeukbaeu | pelawak | 999999 |
-| 17065 | 희극인 | huigeugin | pelawak | 999999 |
-| 17066 | 희다 | huida | putih | 999999 |
-| 17067 | 희랍 | huirap | yunani | 999999 |
-| 17068 | 희망 | huimang | mimpi | 1034 |
-| 17069 | 희망하다 | huimanghada | harap | 999999 |
-| 17070 | 희생 | huisaeng | kurban | 3005 |
-| 17071 | 희생물 | huisaengmul | kurban | 999999 |
-| 17072 | 희생양 | huisaengyang | kambing hitam | 17351 |
-| 17073 | 희생자 | huisaengja | kurban | 5109 |
-| 17074 | 희어지다 | huieojida | memutih | 999999 |
-| 17075 | 희열 | huiyeol | kebahagiaan | 22171 |
-| 17076 | 희토류 | huitoryu | tanah jarang | 999999 |
-| 17077 | 희화 | huihwa | karikatur | 25741 |
-| 17078 | 흰 빵 | huin ppang | konde | 999999 |
-| 17079 | 흰개미 | huingaemi | rayap | 999999 |
-| 17080 | 흰고래 | huin gorae | ikan paus beluga | 999999 |
-| 17081 | 흰곰 | huingom | beruang kutub | 999999 |
-| 17082 | 흰배쥐 | huinbaejwi | timpaus | 999999 |
-| 17083 | 흰색 | huinsaek | putih | 4234 |
-| 17084 | 흰자위 | huinjawi | putih telur | 999999 |
-| 17085 | 히라가나 | hiragana | hiragana | 999999 |
-| 17086 | 히로뽕 | hiroppong | metamfetamin | 999999 |
-| 17087 | 히로인 | hiroin | srikandi | 999999 |
-| 17088 | 히브리어 | hibeurieo | ibrani | 999999 |
-| 17089 | 히브리의 | hibeuriui | yahudi | 999999 |
-| 17090 | 히브리인 | hibeuriin | orang ibrani | 999999 |
-| 17091 | 히스타민 | hiseutamin | histamina | 999999 |
-| 17092 | 히스테리 | hiseuteri | histeria | 999999 |
-| 17093 | 히어로 | hieoro | pahlawan | 3901 |
-| 17094 | 히에로글리프 | hierogeulripeu | hieroglif | 999999 |
-| 17095 | 히우데자네이루 | hiudejaneiru | rio de janeiro | 999999 |
-| 17096 | 히잡 | hijap | hijab | 999999 |
-| 17097 | 히키코모리 | hikikomori | hikikomori | 999999 |
-| 17098 | 히트 | hiteu | pukul | 2664 |
-| 17099 | 히트 앤드 런 | hiteu aendeu reon | tabrak lari | 999999 |
-| 17100 | 힌두교 | hindugyo | agama hindu | 19316 |
-| 17101 | 힌디어 | hindieo | hindi | 999999 |
-| 17102 | 힌트 | hinteu | petunjuk | 10272 |
-| 17103 | 힐책하다 | hilchaekhada | menegur | 999999 |
-| 17104 | 힘 | him | kekuatan | 401 |
-| 17105 | 힘들다 | himdeulda | sukar | 999999 |
-| 17106 | 힘줄 | himjul | tendon | 19857 |
+| 11506 | 이거 | 이거 | ini | 304 |
+| 11507 | 이거 얼마에요? | igeo eolmaeyo? | berapa harga | 999999 |
+| 11508 | 이거 얼마예요? | igeo eolmayeyo? | berapa harganya? | 999999 |
+| 11509 | 이건 책이야 | igeon chaegiya | ini buku | 999999 |
+| 11510 | 이것 | igeot | ini | 415 |
+| 11511 | 이것은 무엇입니까? | igeoseun mueosipnikka? | apa itu? | 999999 |
+| 11512 | 이것은 책이에요 | igeoseun chaegieyo | ini buku | 999999 |
+| 11513 | 이것은 책입니다 | igeoseun chaegipnida | ini buku | 999999 |
+| 11514 | 이게 뭐야? | ige mwoya? | apa itu? | 999999 |
+| 11515 | 이게 뭐예요? | ige mwoyeyo? | apa itu? | 999999 |
+| 11516 | 이겨내다 | igyeonaeda | mengatasi | 999999 |
+| 11517 | 이곳저곳 | igotjeogot | sekitar | 19207 |
+| 11518 | 이관 | igwan | migrasi | 6478 |
+| 11519 | 이교도 | igyodo | bida'ah | 17029 |
+| 11520 | 이구아나 | iguana | iguana | 999999 |
+| 11521 | 이국인 | igugin | orang asing | 999999 |
+| 11522 | 이국적인 | igukjeogin | eksotis | 999999 |
+| 11523 | 이국풍의 | igukpungui | eksotis | 999999 |
+| 11524 | 이글루 | igeulru | iglo | 999999 |
+| 11525 | 이기다 | igida | menang | 999999 |
+| 11526 | 이끌다 | ikkeulda | timbal | 999999 |
+| 11527 | 이끼 | ikki | lumut | 19491 |
+| 11528 | 이념 | inyeom | ideologi | 4601 |
+| 11529 | 이놈들 | inomdeul | kalian | 999999 |
+| 11530 | 이단 | idan | bidat | 6581 |
+| 11531 | 이단자 | idanja | bida'ah | 999999 |
+| 11532 | 이데올로기 | ideolrogi | ideologi | 13042 |
+| 11533 | 이동 | idong | migrasi | 823 |
+| 11534 | 이동시키다 | idongsikida | pindah | 999999 |
+| 11535 | 이드 | ideu | lebaran | 6102 |
+| 11536 | 이드 알 아드하 | ideu al adeuha | idul adha | 999999 |
+| 11537 | 이디시어 | idisieo | bahasa yiddi | 999999 |
+| 11538 | 이딸리아 | ittalria | itali | 999999 |
+| 11539 | 이라와디 | irawadi | irrawaddy | 999999 |
+| 11540 | 이라크 | irakeu | irak | 4922 |
+| 11541 | 이란 | iran | iran | 1761 |
+| 11542 | 이란 이슬람 공화국 | iran iseulram gonghwaguk | republik islam iran | 999999 |
+| 11543 | 이랑 | irang | dan | 458 |
+| 11544 | 이런 | ireon | ini | 159 |
+| 11545 | 이론 | iron | teori | 1356 |
+| 11546 | 이론가 | ironga | teoretikus | 999999 |
+| 11547 | 이류 | iryu | lumpur longsor | 22704 |
+| 11548 | 이륙 | iryuk | lepas landas | 10230 |
+| 11549 | 이르다 | ireuda | dini | 999999 |
+| 11550 | 이름 | ireum | nama | 189 |
+| 11551 | 이름을 붙이다 | ireumeul butida | menamai | 999999 |
+| 11552 | 이름을 짓다 | ireumeul jitda | menamai | 999999 |
+| 11553 | 이름이 무엇입니까? | ireumi mueosipnikka? | siapa namamu? | 999999 |
+| 11554 | 이름이 뭐예요? | ireumi mwoyeyo? | siapa namamu? | 999999 |
+| 11555 | 이리 | iri | serigala | 2140 |
+| 11556 | 이리의 | iriui | serigala | 999999 |
+| 11557 | 이리호 | iriho | danau erie | 999999 |
+| 11558 | 이마 | ima | dahi | 5172 |
+| 11559 | 이맘 | imam | imam | 999999 |
+| 11560 | 이메일 | imeil | surel | 3209 |
+| 11561 | 이메일 주소 | imeil juso | alamat email | 999999 |
+| 11562 | 이면 | imyeon | belakang | 12481 |
+| 11563 | 이명 | imyeong | tinitus | 11209 |
+| 11564 | 이명법 | imyeongbeop | tatanama biologi | 999999 |
+| 11565 | 이모 | imo | bibi | 5002 |
+| 11566 | 이모님 | imonim | bibi | 999999 |
+| 11567 | 이모지 | imoji | emoji | 999999 |
+| 11568 | 이모티콘 | imotikon | emotikon | 13238 |
+| 11569 | 이물 | imul | haluan | 999999 |
+| 11570 | 이미지 | imiji | gambar | 1027 |
+| 11571 | 이민 | imin | emigrasi | 4772 |
+| 11572 | 이민자 | iminja | imigran | 7605 |
+| 11573 | 이발 | ibal | gaya rambut | 19777 |
+| 11574 | 이발사 | ibalsa | barbir | 999999 |
+| 11575 | 이발소 | ibalso | tempat cukur | 24922 |
+| 11576 | 이번 | ibeon | ini | 280 |
+| 11577 | 이베리아 반도 | iberia bando | semenanjung iberia | 999999 |
+| 11578 | 이벤트 | ibenteu | kejadian | 934 |
+| 11579 | 이북 | ibuk | buku elektronik | 12300 |
+| 11580 | 이분 | ibun | dia | 3695 |
+| 11581 | 이불 | ibul | selimut | 6916 |
+| 11582 | 이브 | ibeu | hava | 3570 |
+| 11583 | 이브라힘 | ibeurahim | abraham | 999999 |
+| 11584 | 이블리스 | ibeulriseu | iblis | 999999 |
+| 11585 | 이비인후과 | ibiinhugwa | otolaringologi | 20623 |
+| 11586 | 이빨 | ippal | gigi | 6277 |
+| 11587 | 이사 | isa | relokasi | 1075 |
+| 11588 | 이사야 | isaya | yesaya | 24576 |
+| 11589 | 이사야서 | isayaseo | yesaya | 999999 |
+| 11590 | 이사하다 | isahada | pindah | 999999 |
+| 11591 | 이사회 | isahoe | dewan komisaris | 999999 |
+| 11592 | 이삭 | isak | bulir | 12482 |
+| 11593 | 이산화물 | isanhwamul | dioksida | 999999 |
+| 11594 | 이산화질소 | isanhwajilso | nitrogen dioksida | 999999 |
+| 11595 | 이산화탄소 | isanhwatanso | karbon dioksida | 999999 |
+| 11596 | 이상 | isang | ideal | 160 |
+| 11597 | 이상적 | isangjeok | ideal | 999999 |
+| 11598 | 이상주의 | isangjuui | idealisme | 999999 |
+| 11599 | 이상하다 | isanghada | aneh | 999999 |
+| 11600 | 이상향 | isanghyang | utopia | 999999 |
+| 11601 | 이상형 | isanghyeong | mengetik | 999999 |
+| 11602 | 이성 | iseong | alasan | 3441 |
+| 11603 | 이성애자 | iseongaeja | heteroseksual | 17277 |
+| 11604 | 이소니아지드 | isoniajideu | isoniazid | 999999 |
+| 11605 | 이스라엘 | iseurael | israel | 2687 |
+| 11606 | 이스라엘국 | iseuraelguk | negara israel | 999999 |
+| 11607 | 이스케이프 | iseukeipeu | kabur | 999999 |
+| 11608 | 이스케이프 키 | iseukeipeu ki | kabur | 999999 |
+| 11609 | 이스탄불 | iseutanbul | istambul | 12301 |
+| 11610 | 이스터 섬 | iseuteo seom | pulau paskah | 999999 |
+| 11611 | 이스파노 아메리카 | iseupano amerika | amerika hispanik | 999999 |
+| 11612 | 이스파한 | iseupahan | isfahan | 999999 |
+| 11613 | 이슬 | iseul | embun | 10231 |
+| 11614 | 이슬라마바드 | iseulramabadeu | islamabad | 999999 |
+| 11615 | 이슬란드 | iseulrandeu | islandia | 999999 |
+| 11616 | 이슬람 혐오증 | iseulram hyeomojeung | islamofobia | 999999 |
+| 11617 | 이슬람교 | iseulramgyo | islam | 19779 |
+| 11618 | 이슬람교도 | iseulramgyodo | orang muslim | 999999 |
+| 11619 | 이슬람교의 | iseulramgyoui | islam | 999999 |
+| 11620 | 이슬람국 | iseulramguk | negara islam | 999999 |
+| 11621 | 이슬람주의 | iseulramjuui | islamisme | 999999 |
+| 11622 | 이슬람화 | iseulramhwa | islamisasi | 999999 |
+| 11623 | 이슬비 | iseulbi | gerimis | 999999 |
+| 11624 | 이승 | iseung | persegi | 19211 |
+| 11625 | 이식 | isik | bunga | 3766 |
+| 11626 | 이신론 | isinron | deisme | 999999 |
+| 11627 | 이십 | isip | dua puluh | 999999 |
+| 11628 | 이십사 | isipsa | dua puluh empat | 999999 |
+| 11629 | 이십삼 | isipsam | dua puluh tiga | 999999 |
+| 11630 | 이십오 | isibo | dua puluh lima | 999999 |
+| 11631 | 이십육 | isibyuk | dua puluh enam | 999999 |
+| 11632 | 이십이 | isibi | dua puluh dua | 999999 |
+| 11633 | 이십일 | isibil | dua puluh satu | 999999 |
+| 11634 | 이십칠 | isipchil | dua puluh tujuh | 999999 |
+| 11635 | 이십팔 | isippal | dua puluh delapan | 999999 |
+| 11636 | 이쑤시개 | issusigae | tusuk gigi | 999999 |
+| 11637 | 이앓이 | iari | sakit gigi | 999999 |
+| 11638 | 이야기 | iyagi | topik perbincangan | 281 |
+| 11639 | 이야기꾼 | iyagikkun | pengisah | 999999 |
+| 11640 | 이야기를 하다 | iyagireul hada | menceritakan | 999999 |
+| 11641 | 이야기하다 | iyagihada | bicara | 999999 |
+| 11642 | 이어링 | ieoring | subang | 999999 |
+| 11643 | 이어폰 | ieopon | penyuara kuping | 7258 |
+| 11644 | 이오니아해 | ioniahae | laut ionia | 999999 |
+| 11645 | 이온 | ion | ion | 4161 |
+| 11646 | 이용 | iyong | pakai | 400 |
+| 11647 | 이용사 | iyongsa | barbir | 999999 |
+| 11648 | 이용자 | iyongja | konsumen | 8128 |
+| 11649 | 이용할 수 없음 | iyonghal su eopseum | tidak tersedia | 999999 |
+| 11650 | 이웃 | iut | tetangga | 2598 |
+| 11651 | 이웃 사람 | iut saram | tetangga | 999999 |
+| 11652 | 이원론 | iwonron | dualisme | 999999 |
+| 11653 | 이월 | iwol | februari | 22710 |
+| 11654 | 이유 | iyu | alasan | 282 |
+| 11655 | 이윤 | iyun | faedah | 10521 |
+| 11656 | 이율 | iyul | suku bunga | 22076 |
+| 11657 | 이윽고 | ieukgo | namun | 19493 |
+| 11658 | 이의 | iui | keberatan | 9354 |
+| 11659 | 이의 요정 | iui yojeong | peri gigi | 999999 |
+| 11660 | 이의 있음 | iui isseum | keberatan | 999999 |
+| 11661 | 이이 | ii | dia | 5924 |
+| 11662 | 이익 | iik | kepentingan | 2247 |
+| 11663 | 이인용 자전거 | iinyong jajeongeo | tandem | 999999 |
+| 11664 | 이인칭 | iinching | orang kedua | 999999 |
+| 11665 | 이자 | ija | bunga | 3767 |
+| 11666 | 이전 유고슬라비아 마께도니아 공화국 | ijeon yugoseulrabia makkedonia gonghwaguk | republik makedonia bekas yugoslavia | 999999 |
+| 11667 | 이전에 | ijeone | sebelum | 999999 |
+| 11668 | 이제 | ije | sekarang | 219 |
+| 11669 | 이제부터 | ijebuteo | untuk kedepannya | 999999 |
+| 11670 | 이주 | iju | hijrah | 7740 |
+| 11671 | 이주자 | ijuja | imigran | 999999 |
+| 11672 | 이중 | ijung | ganda | 4680 |
+| 11673 | 이중모음 | ijungmoeum | diftong | 999999 |
+| 11674 | 이중성 | ijungseong | dualisme | 999999 |
+| 11675 | 이중적 | ijungjeok | munafik | 999999 |
+| 11676 | 이진 | ijin | biner | 20906 |
+| 11677 | 이진법 | ijinbeop | biner | 999999 |
+| 11678 | 이질 | ijil | disentri | 15400 |
+| 11679 | 이집트 | ijipteu | mesir | 3696 |
+| 11680 | 이집트 아랍 공화국 | ijipteu arap gonghwaguk | republik arab mesir | 999999 |
+| 11681 | 이쪽으로 | ijjogeuro | cara ini | 999999 |
+| 11682 | 이차 | icha | kuadratik | 999999 |
+| 11683 | 이층 | icheung | lantai dua | 999999 |
+| 11684 | 이치 | ichi | alasan | 3571 |
+| 11685 | 이케바나 | ikebana | ikebana | 999999 |
+| 11686 | 이콘 | ikon | arca | 23014 |
+| 11687 | 이퀄리티 | ikwolriti | kesamaan | 999999 |
+| 11688 | 이크라 | ikeura | ikura | 999999 |
+| 11689 | 이타 | ita | altruisme | 7041 |
+| 11690 | 이타심 | itasim | altruisme | 999999 |
+| 11691 | 이타주의 | itajuui | altruisme | 999999 |
+| 11692 | 이탈리아 | italria | itali | 2647 |
+| 11693 | 이탈리아 사람 | italria saram | italia | 999999 |
+| 11694 | 이탈리아 왕국 | italria wangguk | kerajaan italia | 999999 |
+| 11695 | 이탈리아반도 | italriabando | semenanjung italia | 999999 |
+| 11696 | 이탈리아어 | italriaeo | bahasa italia | 13653 |
+| 11697 | 이탈리아의 | italriaui | italia | 999999 |
+| 11698 | 이탈리아인 | italriain | italia | 999999 |
+| 11699 | 이태리 | itaeri | itali | 13045 |
+| 11700 | 이태리 사람 | itaeri saram | italia | 999999 |
+| 11701 | 이태리인 | itaeriin | italia | 999999 |
+| 11702 | 이탤리언 웨스턴 | itaelrieon weseuteon | koboi italia | 999999 |
+| 11703 | 이파리 | ipari | daun | 999999 |
+| 11704 | 이프리트 | ipeuriteu | ifrit | 999999 |
+| 11705 | 이해 | ihae | pengertian | 459 |
+| 11706 | 이해 못해요 | ihae mothaeyo | saya tidak mengerti | 999999 |
+| 11707 | 이해가 못 알아들었어요 | ihaega mot aradeureosseoyo | saya tidak mengerti | 999999 |
+| 11708 | 이해가 안 가요 | ihaega an gayo | saya tidak mengerti | 999999 |
+| 11709 | 이해력 | ihaeryeok | kecerdasan | 999999 |
+| 11710 | 이해하겠어요? | ihaehagesseoyo? | apakah anda mengerti? | 999999 |
+| 11711 | 이해하다 | ihaehada | memahami | 999999 |
+| 11712 | 이해하세요? | ihaehaseyo? | apakah anda mengerti? | 999999 |
+| 11713 | 이해하십니까? | ihaehasipnikka? | apakah anda mengerti? | 999999 |
+| 11714 | 이해할 수 있다 | ihaehal su itda | dapat dimengerti | 999999 |
+| 11715 | 이해합니까? | ihaehapnikka? | apakah anda mengerti? | 999999 |
+| 11716 | 이해해? | ihaehae? | apakah anda mengerti? | 999999 |
+| 11717 | 이해해요? | ihaehaeyo? | apakah anda mengerti? | 999999 |
+| 11718 | 이행 | ihaeng | implementasi | 4360 |
+| 11719 | 이혼 | ihon | perceraian | 2648 |
+| 11720 | 이혼하다 | ihonhada | perceraian | 999999 |
+| 11721 | 이혼했다 | ihonhaetda | bercerai | 999999 |
+| 11722 | 이화 | ihwa | katabolisme | 10678 |
+| 11723 | 이화작용 | ihwajagyong | katabolisme | 999999 |
+| 11724 | 이회암 | ihoeam | napal | 999999 |
+| 11725 | 이후 | ihu | lalu | 327 |
+| 11726 | 이후에 | ihue | di dalam | 999999 |
+| 11727 | 익명 | ikmyeong | pseudonim | 5839 |
+| 11728 | 익숙하지 않은 | iksukhaji aneun | aneh | 999999 |
+| 11729 | 익스트림 스포츠 | ikseuteurim seupocheu | olahraga ekstrem | 999999 |
+| 11730 | 인 | in | orang | 38 |
+| 11731 | 인가 | inga | izin | 445 |
+| 11732 | 인간 | ingan | orang | 353 |
+| 11733 | 인간 방패 | ingan bangpae | perisai manusia | 999999 |
+| 11734 | 인간공학 | ingangonghak | ergonomi | 999999 |
+| 11735 | 인간의 | inganui | manusia | 999999 |
+| 11736 | 인간중심주의 | inganjungsimjuui | antroposentrisme | 999999 |
+| 11737 | 인감 | ingam | cap | 25633 |
+| 11738 | 인격 | ingyeok | kepribadian | 5084 |
+| 11739 | 인격장애 | ingyeokjangae | gangguan kepribadian | 999999 |
+| 11740 | 인공두뇌학 | ingongdunoehak | sibernetika | 999999 |
+| 11741 | 인공물 | ingongmul | artefak | 999999 |
+| 11742 | 인공어 | ingongeo | bahasa buatan | 999999 |
+| 11743 | 인공위성 | ingongwiseong | satelit | 15647 |
+| 11744 | 인공유산 | ingongyusan | aborsi | 999999 |
+| 11745 | 인공젖꼭지 | ingongjeotkkokji | dot | 999999 |
+| 11746 | 인공지능 | ingongjineung | akal imitasi | 7875 |
+| 11747 | 인공호흡기 | ingonghoheupgi | penggemar | 24925 |
+| 11748 | 인구 | ingu | populasi | 1644 |
+| 11749 | 인구 밀도 | ingu mildo | kepadatan penduduk | 999999 |
+| 11750 | 인구 피라미드 | ingu piramideu | piramida penduduk | 999999 |
+| 11751 | 인구조사 | ingujosa | sensus | 999999 |
+| 11752 | 인구통계학 | ingutonggyehak | demografi | 999999 |
+| 11753 | 인구학 | inguhak | demografi | 999999 |
+| 11754 | 인권 | ingwon | hak asasi manusia | 1830 |
+| 11755 | 인기 | ingi | popularitas | 953 |
+| 11756 | 인기 있는 | ingi itneun | populer | 999999 |
+| 11757 | 인기(가) 많다 | ingi(ga) manta | panas | 999999 |
+| 11758 | 인내 | innae | kesabaran | 10382 |
+| 11759 | 인내심 있는 | innaesim itneun | sabar | 999999 |
+| 11760 | 인니 | inni | indonesia | 999999 |
+| 11761 | 인더스 강 | indeoseu gang | indus | 999999 |
+| 11762 | 인도 | indo | india | 1290 |
+| 11763 | 인도 공화국 | indo gonghwaguk | republik india | 999999 |
+| 11764 | 인도 대마 | indo daema | ganja | 999999 |
+| 11765 | 인도 사람 | indo saram | orang india | 999999 |
+| 11766 | 인도교 | indogyo | jembatan kaki | 999999 |
+| 11767 | 인도네시아 | indonesia | indonesia | 4025 |
+| 11768 | 인도네시아 공화국 | indonesia gonghwaguk | republik indonesia | 999999 |
+| 11769 | 인도네시아 사람 | indonesia saram | orang indonesia | 999999 |
+| 11770 | 인도네시아어 | indonesiaeo | bahasa indonesia | 999999 |
+| 11771 | 인도네시아의 | indonesiaui | indonesia | 999999 |
+| 11772 | 인도네시아인 | indonesiain | orang indonesia | 999999 |
+| 11773 | 인도보리수 | indoborisu | ara suci | 999999 |
+| 11774 | 인도사자 | indosaja | singa asia | 999999 |
+| 11775 | 인도양 | indoyang | samudra hindia | 999999 |
+| 11776 | 인도에 반한 죄 | indoe banhan joe | kejahatan kemanusiaan | 999999 |
+| 11777 | 인도유럽의 | indoyureobui | rumpun bahasa indo-eropa | 999999 |
+| 11778 | 인도의 | indoui | india | 999999 |
+| 11779 | 인도인 | indoin | orang india | 17979 |
+| 11780 | 인도주의 | indojuui | humanisme | 18483 |
+| 11781 | 인도지나반도 | indojinabando | indochina | 999999 |
+| 11782 | 인도차이나 | indochaina | indochina | 999999 |
+| 11783 | 인돌 | indol | indol | 999999 |
+| 11784 | 인드리 | indeuri | indri | 999999 |
+| 11785 | 인디아 | india | india | 999999 |
+| 11786 | 인디애나폴리스 | indiaenapolriseu | indianapolis | 999999 |
+| 11787 | 인디언 | indieon | indian | 8532 |
+| 11788 | 인디언의 | indieonui | india | 999999 |
+| 11789 | 인디케이터 | indikeiteo | indikator | 999999 |
+| 11790 | 인력 | inryeok | gravitasi | 4361 |
+| 11791 | 인력거 | inryeokgeo | angkong | 999999 |
+| 11792 | 인류 | inryu | orang | 1974 |
+| 11793 | 인류학 | inryuhak | antropologi | 19212 |
+| 11794 | 인맥 | inmaek | jaringan | 11053 |
+| 11795 | 인문주의 | inmunjuui | humanisme | 999999 |
+| 11796 | 인문학 | inmunhak | humaniora | 11054 |
+| 11797 | 인물 | inmul | sosok | 1291 |
+| 11798 | 인민 | inmin | rakyat | 3816 |
+| 11799 | 인민 위원 | inmin wiwon | komisar | 999999 |
+| 11800 | 인민공화국 | inmingonghwaguk | republik rakyat | 14066 |
+| 11801 | 인민당 | inmindang | partai rakyat | 999999 |
+| 11802 | 인보이스 | inboiseu | tagihan | 999999 |
+| 11803 | 인사 | insa | selamat datang | 747 |
+| 11804 | 인사이더 | insaideo | orang dalam | 999999 |
+| 11805 | 인산 | insan | asam fosfat | 999999 |
+| 11806 | 인삼 | insam | ginséng | 11213 |
+| 11807 | 인상 | insang | impresi | 1332 |
+| 11808 | 인상적 | insangjeok | impresif | 999999 |
+| 11809 | 인색한 | insaekhan | pelit | 999999 |
+| 11810 | 인생 | insaeng | kehidupan | 554 |
+| 11811 | 인샬라 | insyalra | insya allah | 999999 |
+| 11812 | 인세 | inse | royalti | 25988 |
+| 11813 | 인쇄공 | inswaegong | pencetak | 999999 |
+| 11814 | 인쇄기 | inswaegi | mesin cetak | 999999 |
+| 11815 | 인쇄자 | inswaeja | pencetak | 999999 |
+| 11816 | 인수 | insu | faktor | 2983 |
+| 11817 | 인슐린 | insyulrin | insulin | 13439 |
+| 11818 | 인스타 | inseuta | instagram | 999999 |
+| 11819 | 인스타그램 | inseutageuraem | instagram | 999999 |
+| 11820 | 인스턴트 | inseuteonteu | instan | 13239 |
+| 11821 | 인스턴트 라면 | inseuteonteu ramyeon | mi instan | 999999 |
+| 11822 | 인스턴트 커피 | inseuteonteu keopi | kopi instan | 999999 |
+| 11823 | 인스턴트의 | inseuteonteuui | instan | 999999 |
+| 11824 | 인식론 | insikron | epistemologi | 999999 |
+| 11825 | 인식표 | insikpyo | tanda pengenal militer | 999999 |
+| 11826 | 인신매매 | insinmaemae | penyelundupan manusia | 18484 |
+| 11827 | 인어 | ineo | putri duyung | 11394 |
+| 11828 | 인용 | inyong | kutipan | 2382 |
+| 11829 | 인용부 | inyongbu | tanda petik | 999999 |
+| 11830 | 인용하다 | inyonghada | mengutip | 999999 |
+| 11831 | 인원 | inwon | personel | 2875 |
+| 11832 | 인자 | inja | faktor | 6690 |
+| 11833 | 인자기 | injagi | mesin tulis | 999999 |
+| 11834 | 인장 | injang | cap | 10077 |
+| 11835 | 인재 | injae | bahan | 5440 |
+| 11836 | 인정 | injeong | akreditasi | 665 |
+| 11837 | 인젝션 | injeksyeon | injeksi | 999999 |
+| 11838 | 인조인간 | injoingan | robot | 999999 |
+| 11839 | 인종 | injong | ras | 3768 |
+| 11840 | 인종차별 | injongchabyeol | rasisme | 999999 |
+| 11841 | 인종차별주의 | injongchabyeoljuui | rasisme | 999999 |
+| 11842 | 인종차별주의자 | injongchabyeoljuuija | rasis | 999999 |
+| 11843 | 인지 | inji | jari telunjuk | 369 |
+| 11844 | 인지세 | injise | bea materai | 999999 |
+| 11845 | 인지심리학 | injisimrihak | psikologi kognitif | 999999 |
+| 11846 | 인질 | injil | sandera | 7609 |
+| 11847 | 인체공학 | inchegonghak | ergonomi | 999999 |
+| 11848 | 인체공학의 | inchegonghagui | érgonomis | 999999 |
+| 11849 | 인치 | inchi | inci | 3944 |
+| 11850 | 인칭 | inching | orang | 11739 |
+| 11851 | 인칭대명사 | inchingdaemyeongsa | kata ganti orang | 999999 |
+| 11852 | 인터내셔널리즘 | inteonaesyeoneolrijeum | internasionalisme | 999999 |
+| 11853 | 인터네트 | inteoneteu | internet | 999999 |
+| 11854 | 인터넷 | inteonet | internet | 483 |
+| 11855 | 인터넷 카페 | inteonet kape | warung internet | 999999 |
+| 11856 | 인터넷 프로토콜 | inteonet peurotokol | protokol internet | 999999 |
+| 11857 | 인터랙티브 | inteoraektibeu | interaktif | 18957 |
+| 11858 | 인터뷰 | inteobyu | wawancara | 1333 |
+| 11859 | 인터슬라빅 | inteoseulrabik | bahasa interslavia | 999999 |
+| 11860 | 인터페이스 | inteopeiseu | antarmuka | 4681 |
+| 11861 | 인터폰 | inteopon | interkom | 999999 |
+| 11862 | 인터프레터 | inteopeureteo | penerjemah | 999999 |
+| 11863 | 인텔리겐치아 | intelrigenchia | inteligensia | 999999 |
+| 11864 | 인포메틱스 | inpometikseu | informatika | 999999 |
+| 11865 | 인프라 | inpeura | infrastruktur | 9213 |
+| 11866 | 인프라스트럭처 | inpeuraseuteureokcheo | infrastruktur | 999999 |
+| 11867 | 인플레 | inpeulre | inflasi | 999999 |
+| 11868 | 인플레이션 | inpeulreisyeon | inflasi | 15858 |
+| 11869 | 인플루언서 | inpeulrueonseo | pemengaruh | 999999 |
+| 11870 | 인플루엔자 | inpeulruenja | influenza | 13655 |
+| 11871 | 인형 | inhyeong | boneka | 2383 |
+| 11872 | 인형의 집 | inhyeongui jip | rumah boneka | 999999 |
+| 11873 | 인호 | inho | siluman harimau | 999999 |
+| 11874 | 인회석 | inhoeseok | apatit | 999999 |
+| 11875 | 인후 | inhu | tenggorokan | 999999 |
+| 11876 | 일 | il | hari | 20 |
+| 11877 | 일각수 | ilgaksu | unikorn | 999999 |
+| 11878 | 일간신문 | ilgansinmun | harian | 999999 |
+| 11879 | 일간지 | ilganji | harian | 14288 |
+| 11880 | 일건서류 | ilgeonseoryu | dosir | 999999 |
+| 11881 | 일격 | ilgyeok | pukul | 23331 |
+| 11882 | 일격이탈 | ilgyeogital | tabrak lari | 999999 |
+| 11883 | 일견 | ilgyeon | pandangi | 999999 |
+| 11884 | 일견하여 | ilgyeonhayeo | pada pandangan pertama | 999999 |
+| 11885 | 일곱 | ilgop | tujuh | 3210 |
+| 11886 | 일곱째 | ilgopjjae | ketujuh | 999999 |
+| 11887 | 일과 | ilgwa | rutin | 12304 |
+| 11888 | 일과의 | ilgwaui | rutin | 999999 |
+| 11889 | 일과표 | ilgwapyo | jadwal | 999999 |
+| 11890 | 일괄 | ilgwal | tumpak | 6281 |
+| 11891 | 일광 | ilgwang | sinar matahari | 18721 |
+| 11892 | 일광 절약 시간 | ilgwang jeoryak sigan | waktu musim panas | 999999 |
+| 11893 | 일기 | ilgi | cuaca | 3373 |
+| 11894 | 일기 예보 | ilgi yebo | prakiraan cuaca | 999999 |
+| 11895 | 일기장 | ilgijang | buku harian | 12484 |
+| 11896 | 일년감 | ilnyeongam | tomat | 999999 |
+| 11897 | 일드 | ildeu | dorama | 999999 |
+| 11898 | 일락 | ilrak | matahari terbenam | 999999 |
+| 11899 | 일란성 쌍둥이 | ilranseong ssangdungi | kembar identik | 999999 |
+| 11900 | 일러스트 | ilreoseuteu | ilustrasi | 6104 |
+| 11901 | 일러스트레이션 | ilreoseuteureisyeon | ilustrasi | 999999 |
+| 11902 | 일레븐 | ilrebeun | sebelas | 14068 |
+| 11903 | 일렉트로닉스 | ilrekteuronikseu | elektronika | 999999 |
+| 11904 | 일렉트릭의 | ilrekteurigui | listrik | 999999 |
+| 11905 | 일로일로 | ilroilro | iloilo | 999999 |
+| 11906 | 일륜차 | ilryuncha | gerobak tangan | 999999 |
+| 11907 | 일률 | ilryul | kekuasaan | 999999 |
+| 11908 | 일문 한자 | ilmun hanja | kanji | 999999 |
+| 11909 | 일반 | ilban | reguler | 512 |
+| 11910 | 일반 상대성이론 | ilban sangdaeseongiron | relativitas umum | 999999 |
+| 11911 | 일반교서 | ilbangyoseo | sidang paripurna mpr | 999999 |
+| 11912 | 일반상대론 | ilbansangdaeron | relativitas umum | 999999 |
+| 11913 | 일보 | ilbo | harian | 7042 |
+| 11914 | 일본 | ilbon | jepang | 228 |
+| 11915 | 일본 드라마 | ilbon deurama | dorama | 999999 |
+| 11916 | 일본 만화 | ilbon manhwa | manga | 999999 |
+| 11917 | 일본 사람 | ilbon saram | orang jepang | 999999 |
+| 11918 | 일본 팝 음악 | ilbon pap eumak | j-pop | 999999 |
+| 11919 | 일본말 | ilbonmal | bahasa jepang | 999999 |
+| 11920 | 일본어 | ilboneo | bahasa jepang | 2535 |
+| 11921 | 일본옷 | ilbonot | kimono | 999999 |
+| 11922 | 일본인 | ilbonin | orang jepang | 4090 |
+| 11923 | 일본주 | ilbonju | sake | 999999 |
+| 11924 | 일부 | ilbu | bagian | 609 |
+| 11925 | 일부의 | ilbuui | parsial | 999999 |
+| 11926 | 일산 | ilsan | parasol | 3945 |
+| 11927 | 일상 회화 사전 | ilsang hoehwa sajeon | buku percakapan | 999999 |
+| 11928 | 일상적인 | ilsangjeogin | rutin | 999999 |
+| 11929 | 일색 | ilsaek | semua | 25989 |
+| 11930 | 일석이조 | ilseogijo | sekali mendayung, dua-tiga pulau terlampaui | 999999 |
+| 11931 | 일시계 | ilsigye | jam matahari | 999999 |
+| 11932 | 일식 | ilsik | gerhana matahari | 11741 |
+| 11933 | 일신교 | ilsingyo | monoteisme | 999999 |
+| 11934 | 일신론 | ilsinron | monoteisme | 999999 |
+| 11935 | 일어 | ireo | bahasa jepang | 12306 |
+| 11936 | 일어나게 하다 | ireonage hada | menyebabkan | 999999 |
+| 11937 | 일어나다 | ireonada | bangun | 999999 |
+| 11938 | 일요 | iryo | minggu | 9356 |
+| 11939 | 일요일 | iryoil | minggu | 2488 |
+| 11940 | 일원제 | irwonje | unikameralisme | 999999 |
+| 11941 | 일월 | irwol | januari | 24927 |
+| 11942 | 일으키다 | ireukida | menyebabkan | 999999 |
+| 11943 | 일인당 | irindang | per kapita | 999999 |
+| 11944 | 일인칭 | irinching | orang pertama | 999999 |
+| 11945 | 일자리 | iljari | pekerjaan | 4682 |
+| 11946 | 일장기 | iljanggi | hinomaru | 999999 |
+| 11947 | 일절 | iljeol | semua | 14939 |
+| 11948 | 일정 | iljeong | jadwal | 1256 |
+| 11949 | 일정하다 | iljeonghada | rata | 999999 |
+| 11950 | 일제 사격 | ilje sagyeok | salvo | 999999 |
+| 11951 | 일주야 | iljuya | hari | 999999 |
+| 11952 | 일찍 | iljjik | dini | 1831 |
+| 11953 | 일찍 일어나는 새가 벌레를 잡는다 | iljjik ireonaneun saega beolrereul japneunda | siapa cepat, dia dapat | 999999 |
+| 11954 | 일체 | ilche | semua | 4519 |
+| 11955 | 일출 | ilchul | matahari terbit | 17980 |
+| 11956 | 일치 | ilchi | kesepakatan | 2345 |
+| 11957 | 일치하다 | ilchihada | menyetujui | 999999 |
+| 11958 | 일터 | ilteo | tempat kerja | 16790 |
+| 11959 | 일하다 | ilhada | tenaga kerja | 999999 |
+| 11960 | 일화 | ilhwa | episode | 6105 |
+| 11961 | 일회용 기저귀 | ilhoeyong gijeogwi | popok sekali pakai | 999999 |
+| 11962 | 일흔 | ilheun | tujuh puluh | 999999 |
+| 11963 | 일흔째 | ilheunjjae | ketujuhpuluh | 999999 |
+| 11964 | 읽기 | ikgi | kemampuan membaca | 999999 |
+| 11965 | 읽다 | ikda | membaca | 999999 |
+| 11966 | 잃다 | ilta | hilang | 999999 |
+| 11967 | 임금 | imgeum | gaji | 2441 |
+| 11968 | 임대 | imdae | sewa | 2774 |
+| 11969 | 임대하다 | imdaehada | sewa | 999999 |
+| 11970 | 임마누엘 | immanuel | imanuel | 999999 |
+| 11971 | 임명하다 | immyeonghada | tahbis | 999999 |
+| 11972 | 임무 | immu | tugas | 2052 |
+| 11973 | 임시 | imsi | ad hoc | 3049 |
+| 11974 | 임신 | imsin | kehamilan | 2179 |
+| 11975 | 임신 진단 검사 | imsin jindan geomsa | uji kehamilan | 999999 |
+| 11976 | 임신하다 | imsinhada | hamil | 999999 |
+| 11977 | 임질 | imjil | kencing nanah | 999999 |
+| 11978 | 입 | ip | mulut | 57 |
+| 11979 | 입구 | ipgu | jalan masuk | 3212 |
+| 11980 | 입력 | ipryeok | memasukkan | 2877 |
+| 11981 | 입력하다 | ipryeokhada | memasukkan | 999999 |
+| 11982 | 입맛 | ipmat | nafsu makan | 6106 |
+| 11983 | 입맞추다 | ipmatchuda | cium | 999999 |
+| 11984 | 입맞춤 | ipmatchum | ciuman | 19216 |
+| 11985 | 입문서 | ipmunseo | bacaan asas | 999999 |
+| 11986 | 입방 | ipbang | kubus | 999999 |
+| 11987 | 입방아 | ipbanga | gosip | 999999 |
+| 11988 | 입방아를 찧다 | ipbangareul jjita | gosip | 999999 |
+| 11989 | 입방체 | ipbangche | kubus | 999999 |
+| 11990 | 입법 | ipbeop | legislasi | 4444 |
+| 11991 | 입법부 | ipbeopbu | legislatur | 23334 |
+| 11992 | 입법자 | ipbeopja | legislator | 999999 |
+| 11993 | 입술 | ipsul | bibir | 4604 |
+| 11994 | 입술연지 | ipsuryeonji | lipstik | 999999 |
+| 11995 | 입씨름 | ipssireum | percekcokan | 999999 |
+| 11996 | 입양 | ibyang | adopsi | 4445 |
+| 11997 | 입양아 | ibyanga | anak angkat | 999999 |
+| 11998 | 입원 | ibwon | hospitalisasi | 4292 |
+| 11999 | 입의 | ibui | lisan | 999999 |
+| 12000 | 입자물리학 | ipjamulrihak | fisika partikel | 999999 |
+| 12001 | 입장 | ipjang | akses | 712 |
+| 12002 | 입장료 | ipjangryo | menutup | 15187 |
+| 12003 | 입증 책임 | ipjeung chaegim | beban bukti | 999999 |
+| 12004 | 입증하다 | ipjeunghada | saksi | 999999 |
+| 12005 | 입체 | ipche | padat | 6692 |
+| 12006 | 입헌 군주제 | ipheon gunjuje | monarki konstitusional | 999999 |
+| 12007 | 잇꽃 | itkkot | kesumba | 999999 |
+| 12008 | 잇몸 | itmom | gusi | 17536 |
+| 12009 | 있다 | itda | punya | 26920 |
+| 12010 | 있었어요 | isseosseoyo | ada | 999999 |
+| 12011 | 있으면 | isseumyeon | jika ada | 999999 |
+| 12012 | 있으시다 | isseusida | punya | 999999 |
+| 12013 | 있음 | isseum | kehadiran | 999999 |
+| 12014 | 잉걸 | inggeol | bara api | 999999 |
+| 12015 | 잉글랜드 | inggeulraendeu | inggris | 5926 |
+| 12016 | 잉글랜드 성공회 | inggeulraendeu seonggonghoe | gereja inggris | 999999 |
+| 12017 | 잉글랜드 왕국 | inggeulraendeu wangguk | kerajaan inggris | 999999 |
+| 12018 | 잉어 | ingeo | ikan mas | 19498 |
+| 12019 | 잉여 | ingyeo | redundansi | 10528 |
+| 12020 | 잉크 | ingkeu | tinta | 6919 |
+| 12021 | 잊다 | itda | lupa | 999999 |
+| 12022 | 잊어버리다 | ijeobeorida | lupa | 999999 |
+| 12023 | 잎 | ip | daun | 3213 |
+| 12024 | 잎겨드랑이 | ipgyeodeurangi | ketiak daun | 999999 |
+| 12025 | 잎궐련 | ipgwolryeon | cerutu | 999999 |
+| 12026 | 잎사귀 | ipsagwi | daun | 24929 |
+| 12027 | 자 | ja | penggaris | 60 |
+| 12028 | 자, 어서 | ja, eoseo | nih | 999999 |
+| 12029 | 자가당착 | jagadangchak | paradoks | 999999 |
+| 12030 | 자가수혈 | jagasuhyeol | autotransfusi | 999999 |
+| 12031 | 자각 | jagak | kesadaran | 8670 |
+| 12032 | 자각몽 | jagakmong | mimpi sadar | 999999 |
+| 12033 | 자간 | jagan | eklamsia | 999999 |
+| 12034 | 자갈 | jagal | kerikil | 16295 |
+| 12035 | 자격 | jagyeok | kualifikasi | 1511 |
+| 12036 | 자결 | jagyeol | bunuh diri | 21219 |
+| 12037 | 자국 | jaguk | jejak | 3262 |
+| 12038 | 자궁 | jagung | rahim | 5176 |
+| 12039 | 자궁 내 장치 | jagung nae jangchi | alat kontrasepsi dalam rahim | 999999 |
+| 12040 | 자궁 내 피임 장치 | jagung nae piim jangchi | alat kontrasepsi dalam rahim | 999999 |
+| 12041 | 자궁경 | jagunggyeong | serviks | 999999 |
+| 12042 | 자궁내막 | jagungnaemak | endometrium | 999999 |
+| 12043 | 자그레브 | jageurebeu | zagreb | 999999 |
+| 12044 | 자그마하다 | jageumahada | kecil | 999999 |
+| 12045 | 자금 | jageum | dana | 2298 |
+| 12046 | 자금세탁 | jageumsetak | pencucian uang | 999999 |
+| 12047 | 자급자족 | jageupjajok | swa sembada | 20320 |
+| 12048 | 자기 | jagi | magnetik | 249 |
+| 12049 | 자기 나라 | jagi nara | tanah air | 999999 |
+| 12050 | 자기돌봄 | jagidolbom | perawatan diri | 999999 |
+| 12051 | 자기방어 | jagibangeo | pembelaan diri | 999999 |
+| 12052 | 자기부상열차 | jagibusangyeolcha | kereta maglev | 999999 |
+| 12053 | 자기소개서 | jagisogaeseo | surat pengantar | 999999 |
+| 12054 | 자기애 | jagiae | narsisisme | 999999 |
+| 12055 | 자기야 | jagiya | sayang | 999999 |
+| 12056 | 자기의 | jagiui | sendiri | 999999 |
+| 12057 | 자기자신 | jagijasin | sendiri | 999999 |
+| 12058 | 자기중심적인 | jagijungsimjeogin | egosentris | 999999 |
+| 12059 | 자꾸 | jakku | resleting | 1706 |
+| 12060 | 자네 | jane | kamu | 5004 |
+| 12061 | 자네들 | janedeul | kamu | 999999 |
+| 12062 | 자다 | jada | tidur | 16296 |
+| 12063 | 자당 | jadang | sukrosa | 999999 |
+| 12064 | 자동 | jadong | auto- | 954 |
+| 12065 | 자동계단 | jadonggyedan | tangga berjalan | 999999 |
+| 12066 | 자동기계 | jadonggigye | otomat | 999999 |
+| 12067 | 자동사 | jadongsa | kata kerja intransitif | 999999 |
+| 12068 | 자동차 | jadongcha | mobil | 955 |
+| 12069 | 자동차 도로 | jadongcha doro | jalur | 999999 |
+| 12070 | 자동차 번호판 | jadongcha beonhopan | pelat | 999999 |
+| 12071 | 자동차 열쇠 | jadongcha yeolsoe | kunci mobil | 999999 |
+| 12072 | 자동차 키 | jadongcha ki | kunci mobil | 999999 |
+| 12073 | 자동판매기 | jadongpanmaegi | mesin jual otomatis | 999999 |
+| 12074 | 자동화 | jadonghwa | otomatisasi | 999999 |
+| 12075 | 자랑 | jarang | angkuh | 1076 |
+| 12076 | 자랑스럽다 | jarangseureopda | bangga | 999999 |
+| 12077 | 자료 | jaryo | data | 638 |
+| 12078 | 자료 구조 | jaryo gujo | struktur data | 999999 |
+| 12079 | 자루 | jaru | tas | 9058 |
+| 12080 | 자르다 | jareuda | memotong | 999999 |
+| 12081 | 자리 | jari | ruang | 446 |
+| 12082 | 자막 | jamak | teks | 2931 |
+| 12083 | 자만 | jaman | angkuh | 16082 |
+| 12084 | 자매 | jamae | saudari | 3050 |
+| 12085 | 자메이카 | jameika | jamaika | 20321 |
+| 12086 | 자명금 | jamyeonggeum | kotak musik | 999999 |
+| 12087 | 자명종 | jamyeongjong | beker | 999999 |
+| 12088 | 자명하다 | jamyeonghada | aksiomatik | 999999 |
+| 12089 | 자몽 | jamong | jeruk bali | 18236 |
+| 12090 | 자문 위원 | jamun wiwon | konsulen | 999999 |
+| 12091 | 자물쇠 | jamulsoe | kunci | 13245 |
+| 12092 | 자물쇠 수리인 | jamulsoe suriin | tukang kunci | 999999 |
+| 12093 | 자물쇠 장수 | jamulsoe jangsu | tukang kunci | 999999 |
+| 12094 | 자바 | jaba | jawa | 5258 |
+| 12095 | 자바애플 | jabaaepeul | jambu semarang | 999999 |
+| 12096 | 자바이칼 | jabaikal | transbaikal | 999999 |
+| 12097 | 자백 | jabaek | pengakuan | 10234 |
+| 12098 | 자본 | jabon | modal | 3769 |
+| 12099 | 자본가 | jabonga | kaum modal | 15651 |
+| 12100 | 자본주의 | jabonjuui | kapitalisme | 4446 |
+| 12101 | 자부심 | jabusim | angkuh | 8401 |
+| 12102 | 자비 | jabi | pinta | 5352 |
+| 12103 | 자산 | jasan | aktiva | 3884 |
+| 12104 | 자살 | jasal | bunuh diri | 1540 |
+| 12105 | 자살골 | jasalgol | gol bunuh diri | 999999 |
+| 12106 | 자살자 | jasalja | pembunuh diri | 999999 |
+| 12107 | 자살하다 | jasalhada | bunuh diri | 999999 |
+| 12108 | 자서 | jaseo | kamus | 22714 |
+| 12109 | 자서전 | jaseojeon | autobiografi | 13447 |
+| 12110 | 자석 | jaseok | magnet | 7263 |
+| 12111 | 자석의 | jaseogui | magnetis | 999999 |
+| 12112 | 자선 | jaseon | amal | 6920 |
+| 12113 | 자세하다 | jasehada | terperinci | 999999 |
+| 12114 | 자세한 정보 | jasehan jeongbo | penyedehanaan kata | 999999 |
+| 12115 | 자손 | jason | keturunan | 8014 |
+| 12116 | 자수 | jasu | sulam | 5005 |
+| 12117 | 자수정 | jasujeong | kecubung | 999999 |
+| 12118 | 자승 | jaseung | persegi | 999999 |
+| 12119 | 자신 | jasin | diri | 182 |
+| 12120 | 자신 있다 | jasin itda | percaya diri | 999999 |
+| 12121 | 자아 | jaa | ego | 4363 |
+| 12122 | 자연 | jayeon | alam | 824 |
+| 12123 | 자연과학 | jayeongwahak | ilmu alam | 999999 |
+| 12124 | 자연도태 | jayeondotae | seleksi alami | 999999 |
+| 12125 | 자연선택 | jayeonseontaek | seleksi alami | 999999 |
+| 12126 | 자연수 | jayeonsu | bilangan asli | 999999 |
+| 12127 | 자연스럽다 | jayeonseureopda | alami | 999999 |
+| 12128 | 자연신론 | jayeonsinron | deisme | 999999 |
+| 12129 | 자연의 | jayeonui | alami | 999999 |
+| 12130 | 자연자원 | jayeonjawon | sumber daya alam | 999999 |
+| 12131 | 자와 | jawa | jawa | 999999 |
+| 12132 | 자와해 | jawahae | laut jawa | 999999 |
+| 12133 | 자외선 차단제 | jaoeseon chadanje | tabir surya | 999999 |
+| 12134 | 자원 | jawon | sumber daya | 1763 |
+| 12135 | 자위 | jawi | onani | 9790 |
+| 12136 | 자위하다 | jawihada | merancap | 999999 |
+| 12137 | 자위행위 | jawihaengwi | onani | 999999 |
+| 12138 | 자위행위를 하다 | jawihaengwireul hada | merancap | 999999 |
+| 12139 | 자유 | jayu | bebas | 513 |
+| 12140 | 자유 소프트웨어 | jayu sopeuteuweeo | peranti bebas | 999999 |
+| 12141 | 자유롭다 | jayuropda | bebas | 999999 |
+| 12142 | 자유민주주의 | jayuminjujuui | demokrasi liberal | 20045 |
+| 12143 | 자유세계 | jayusegye | dunia bebas | 999999 |
+| 12144 | 자유의 여신상 | jayuui yeosinsang | patung liberty | 999999 |
+| 12145 | 자유주의 | jayujuui | liberalisme | 7161 |
+| 12146 | 자유지상적 사회주의 | jayujisangjeok sahoejuui | sosialisme libertarian | 999999 |
+| 12147 | 자유지상주의 | jayujisangjuui | libertarianisme | 999999 |
+| 12148 | 자율 | jayul | otonomi | 4924 |
+| 12149 | 자음 | jaeum | huruf mati | 12486 |
+| 12150 | 자음군 | jaeumgun | deret konsonan | 999999 |
+| 12151 | 자음문자 | jaeummunja | abjad | 999999 |
+| 12152 | 자의 | jaui | bebas | 13048 |
+| 12153 | 자이로스코프 | jairoseukopeu | giroskop | 999999 |
+| 12154 | 자이푸르 | jaipureu | jaipur | 999999 |
+| 12155 | 자인하다 | jainhada | bunuh diri | 999999 |
+| 12156 | 자장 | jajang | medan magnet | 18725 |
+| 12157 | 자장가 | jajangga | nina-bobok | 17744 |
+| 12158 | 자장노래 | jajangnorae | nina-bobok | 999999 |
+| 12159 | 자전 | jajeon | kamus | 11746 |
+| 12160 | 자전거 | jajeongeo | sepeda | 3214 |
+| 12161 | 자전거 이용자 | jajeongeo iyongja | pesepeda | 999999 |
+| 12162 | 자전거 타는 사람 | jajeongeo taneun saram | pesepeda | 999999 |
+| 12163 | 자정 | jajeong | tengah malam | 2932 |
+| 12164 | 자주 | jaju | sering | 937 |
+| 12165 | 자주색 | jajusaek | ungu | 999999 |
+| 12166 | 자주적 | jajujeok | berdaulat | 999999 |
+| 12167 | 자지 | jaji | burung | 7612 |
+| 12168 | 자질 | jajil | watak | 9358 |
+| 12169 | 자책골 | jachaekgol | gol bunuh diri | 999999 |
+| 12170 | 자체 | jache | fon | 843 |
+| 12171 | 자치 | jachi | otonom | 2143 |
+| 12172 | 자치령 | jachiryeong | domini | 999999 |
+| 12173 | 자카르타 | jakareuta | jakarta | 7742 |
+| 12174 | 자카트 | jakateu | zakat | 999999 |
+| 12175 | 자칼 | jakal | jakal | 999999 |
+| 12176 | 자쿠지 | jakuji | jakuzi | 999999 |
+| 12177 | 자타카 | jataka | jataka | 999999 |
+| 12178 | 자판 | japan | papan ketik | 15653 |
+| 12179 | 자판기 | japangi | mesin jual otomatis | 12308 |
+| 12180 | 자폐증 | japyejeung | autisme | 22394 |
+| 12181 | 자형 | jahyeong | fon | 19499 |
+| 12182 | 작 | jak | kerjaan | 335 |
+| 12183 | 작가 | jakga | penulis | 666 |
+| 12184 | 작곡 | jakgok | komposisi | 4447 |
+| 12185 | 작곡가 | jakgokga | komponis | 5841 |
+| 12186 | 작다 | jakda | kecil | 488 |
+| 12187 | 작동 | jakdong | aksi | 1905 |
+| 12188 | 작동하다 | jakdonghada | pergi | 999999 |
+| 12189 | 작물 | jakmul | tembolok | 9922 |
+| 12190 | 작별 | jakbyeol | selamat tinggal | 11396 |
+| 12191 | 작업 | jageop | kerjaan | 844 |
+| 12192 | 작업대 | jageopdae | meja kerja | 999999 |
+| 12193 | 작업실 | jageopsil | bengkel | 12693 |
+| 12194 | 작업장 | jageopjang | bengkel | 16084 |
+| 12195 | 작용 | jagyong | operasi | 1707 |
+| 12196 | 작용기 | jagyonggi | gugus fungsi | 999999 |
+| 12197 | 작용제 | jagyongje | agonis | 999999 |
+| 12198 | 작용하다 | jagyonghada | lari | 999999 |
+| 12199 | 작은 | jageun | kecil | 999999 |
+| 12200 | 작은부레관해파리 | jageunburegwanhaepari | ubur-ubur api | 999999 |
+| 12201 | 작은술 | jageunsul | sendok teh | 999999 |
+| 12202 | 작은창자 | jageunchangja | usus halus | 999999 |
+| 12203 | 작일 | jagil | kemarin | 999999 |
+| 12204 | 작자 | jakja | penulis | 9923 |
+| 12205 | 작전 | jakjeon | operasi | 1448 |
+| 12206 | 작정하다 | jakjeonghada | berencana | 999999 |
+| 12207 | 작품 | jakpum | karya | 530 |
+| 12208 | 작풍 | jakpung | gaya | 999999 |
+| 12209 | 잔 | jan | gelas | 1357 |
+| 12210 | 잔광 | jangwang | layung | 999999 |
+| 12211 | 잔꾀부리다 | jankkoeburida | patah | 999999 |
+| 12212 | 잔돈 | jandon | uang receh | 999999 |
+| 12213 | 잔디깎기 | jandikkakgi | pemotong rumput | 999999 |
+| 12214 | 잔디밭 | jandibat | halaman rumput | 21225 |
+| 12215 | 잔액 | janaek | saldo | 16552 |
+| 12216 | 잔인하다 | janinhada | kejam | 999999 |
+| 12217 | 잔점박이물범 | janjeombagimulbeom | anjing laut | 999999 |
+| 12218 | 잔치 | janchi | pesta | 7613 |
+| 12219 | 잔학 | janhak | kejahatan | 999999 |
+| 12220 | 잔해 | janhae | serpihan | 11057 |
+| 12221 | 잔혹하다 | janhokhada | kejam | 999999 |
+| 12222 | 잘 | jal | sumur | 82 |
+| 12223 | 잘 가 | jal ga | selamat tinggal | 999999 |
+| 12224 | 잘 먹어 | jal meogeo | selamat makan | 999999 |
+| 12225 | 잘 부탁드립니다 | jal butakdeuripnida | senang berkenalan dengan anda | 999999 |
+| 12226 | 잘 오셨습니다 | jal osyeotseupnida | selamat datang | 999999 |
+| 12227 | 잘 있어 | jal isseo | selamat tinggal | 999999 |
+| 12228 | 잘 자 | jal ja | selamat malam | 999999 |
+| 12229 | 잘 자요 | jal jayo | selamat malam | 999999 |
+| 12230 | 잘 잤어? | jal jasseo? | selamat pagi | 999999 |
+| 12231 | 잘 지냈어요? | jal jinaesseoyo? | apa kabar | 999999 |
+| 12232 | 잘 했어요 | jal haesseoyo | kerja bagus | 999999 |
+| 12233 | 잘못 | jalmot | kesalahan | 581 |
+| 12234 | 잘생겼다 | jalsaenggyeotda | seksi | 999999 |
+| 12235 | 잘생기다 | jalsaenggida | ganteng | 999999 |
+| 12236 | 잠 | jam | tidur | 734 |
+| 12237 | 잠그다 | jamgeuda | kunci | 999999 |
+| 12238 | 잠깐 | jamkkan | sebentar | 1482 |
+| 12239 | 잠깐만 | jamkkanman | tunggu sebentar | 999999 |
+| 12240 | 잠들다 | jamdeulda | ketiduran | 999999 |
+| 12241 | 잠망경 | jammanggyeong | periskop | 999999 |
+| 12242 | 잠발라야 | jambalraya | jambalaya | 999999 |
+| 12243 | 잠비아 | jambia | zambia | 999999 |
+| 12244 | 잠수 | jamsu | menyelam | 8534 |
+| 12245 | 잠수시키다 | jamsusikida | menyelam | 999999 |
+| 12246 | 잠수하다 | jamsuhada | menyelam | 999999 |
+| 12247 | 잠수함 | jamsuham | kapal selam | 5929 |
+| 12248 | 잠시만요 | jamsimanyo | permisi | 999999 |
+| 12249 | 잠언 | jameon | amsal | 999999 |
+| 12250 | 잠열 | jamyeol | kalor laten | 999999 |
+| 12251 | 잠옷 | jamot | piyama | 10080 |
+| 12252 | 잠이 들다 | jami deulda | ketiduran | 999999 |
+| 12253 | 잠자는 숲속의 공주 | jamjaneun supsogui gongju | putri tidur | 999999 |
+| 12254 | 잠자는 숲속의 미녀 | jamjaneun supsogui minyeo | putri tidur | 999999 |
+| 12255 | 잠자다 | jamjada | tidur | 999999 |
+| 12256 | 잠자리 | jamjari | ranjang | 7877 |
+| 12257 | 잠잠우물 | jamjamumul | zamzam | 999999 |
+| 12258 | 잠재력 | jamjaeryeok | potensi | 9792 |
+| 12259 | 잠재적 | jamjaejeok | potensi | 999999 |
+| 12260 | 잠정적 | jamjeongjeok | tentatif | 999999 |
+| 12261 | 잡년 | japnyeon | cabo | 999999 |
+| 12262 | 잡다 | japda | ambil | 999999 |
+| 12263 | 잡담 | japdam | obrolan | 14291 |
+| 12264 | 잡담하다 | japdamhada | mengobrol | 999999 |
+| 12265 | 잡소리 | japsori | kebisingan | 999999 |
+| 12266 | 잡수시다 | japsusida | makan | 999999 |
+| 12267 | 잡식동물 | japsikdongmul | omnivor | 999999 |
+| 12268 | 잡신 | japsin | hantu | 999999 |
+| 12269 | 잡언 | jabeon | bahasa kasar | 999999 |
+| 12270 | 잡으려고 | jabeuryeogo | untuk menangkap | 999999 |
+| 12271 | 잡음 | jabeum | kebisingan | 9215 |
+| 12272 | 잡종 | japjong | hibrida | 20048 |
+| 12273 | 잡지 | japji | majalah | 3263 |
+| 12274 | 잡초 | japcho | rumput | 14292 |
+| 12275 | 잣까마귀 | jatkkamagwi | alat pemecah buah keras | 999999 |
+| 12276 | 장 | jang | bab | 241 |
+| 12277 | 장가가다 | janggagada | menikah | 999999 |
+| 12278 | 장갑 | janggap | sarung tangan | 4842 |
+| 12279 | 장갑렬차 | janggapryeolcha | kereta api badja | 999999 |
+| 12280 | 장갑열차 | janggabyeolcha | kereta api badja | 999999 |
+| 12281 | 장과 | janggwa | beri | 26711 |
+| 12282 | 장관 | janggwan | menteri | 1002 |
+| 12283 | 장교 | janggyo | perwira | 4926 |
+| 12284 | 장구벌레 | janggubeolre | jentik-jentik | 999999 |
+| 12285 | 장군 | janggun | jenderal | 2014 |
+| 12286 | 장기 | janggi | sogi | 1609 |
+| 12287 | 장기자랑 | janggijarang | ajang pencarian bakat | 999999 |
+| 12288 | 장난 | jangnan | kerjai | 1292 |
+| 12289 | 장난감 | jangnangam | mainan | 4028 |
+| 12290 | 장난감 가게 | jangnangam gage | toko mainan | 999999 |
+| 12291 | 장난꾸러기의 | jangnankkureogiui | nakal | 999999 |
+| 12292 | 장내독소 | jangnaedokso | enterotoksin | 999999 |
+| 12293 | 장뇌 | jangnoe | kapur barus | 999999 |
+| 12294 | 장단점 | jangdanjeom | pro dan kontra | 22716 |
+| 12295 | 장대 | jangdae | kutub | 12487 |
+| 12296 | 장독소 | jangdokso | enterotoksin | 999999 |
+| 12297 | 장래 | jangrae | masa depan | 6485 |
+| 12298 | 장력 | jangryeok | tegangan | 22086 |
+| 12299 | 장례 | jangrye | pemakaman | 6922 |
+| 12300 | 장례식 | jangryesik | pemakaman | 7162 |
+| 12301 | 장례식장 | jangryesikjang | rumah duka | 14293 |
+| 12302 | 장로 | jangro | tetua | 8016 |
+| 12303 | 장로교 | jangrogyo | presbiterianisme | 17747 |
+| 12304 | 장마 | jangma | muson | 13049 |
+| 12305 | 장면 | jangmyeon | tempat kejadian | 1198 |
+| 12306 | 장모 | jangmo | mertua perempuan | 15193 |
+| 12307 | 장미 | jangmi | bunga mawar | 3885 |
+| 12308 | 장미나무 | jangminamu | mawar | 999999 |
+| 12309 | 장미색 | jangmisaek | merah muda | 999999 |
+| 12310 | 장바구니 | jangbaguni | bakul | 21814 |
+| 12311 | 장방형 | jangbanghyeong | persegi panjang | 999999 |
+| 12312 | 장벽 | jangbyeok | palang | 4683 |
+| 12313 | 장보기 | jangbogi | belanja | 999999 |
+| 12314 | 장보다 | jangboda | toko | 999999 |
+| 12315 | 장비 | jangbi | peralatan | 1512 |
+| 12316 | 장사 | jangsa | pemakaman | 4029 |
+| 12317 | 장서 | jangseo | perpustakaan | 999999 |
+| 12318 | 장석 | jangseok | felspar | 999999 |
+| 12319 | 장소 | jangso | tempat | 880 |
+| 12320 | 장수 | jangsu | panjang umur | 4163 |
+| 12321 | 장시 | jangsi | jiangxi | 20050 |
+| 12322 | 장식용 금속 조각 | jangsigyong geumsok jogak | gaba-gaba | 999999 |
+| 12323 | 장쑤 | jangssu | jiangsu | 999999 |
+| 12324 | 장애 | jangae | rintangan | 748 |
+| 12325 | 장애물 비월 | jangaemul biwol | palang rintang | 999999 |
+| 12326 | 장어 | jangeo | belut | 13051 |
+| 12327 | 장인 | jangin | ayah mertua | 4030 |
+| 12328 | 장작 | jangjak | kayu bakar | 19225 |
+| 12329 | 장작뭇 | jangjakmut | homo | 999999 |
+| 12330 | 장작뭇단 | jangjakmutdan | homo | 999999 |
+| 12331 | 장전 | jangjeon | biaya | 9217 |
+| 12332 | 장절 | jangjeol | bab | 999999 |
+| 12333 | 장치 | jangchi | peranti | 918 |
+| 12334 | 장침 | jangchim | jarum panjang | 999999 |
+| 12335 | 장티푸스 | jangtipuseu | demam tifoid | 999999 |
+| 12336 | 장학금 | janghakgeum | beasiswa | 6923 |
+| 12337 | 장화 | janghwa | bot | 22719 |
+| 12338 | 재 | jae | abu | 347 |
+| 12339 | 재건하다 | jaegeonhada | membangun ulang | 999999 |
+| 12340 | 재고 | jaego | inventaris | 4844 |
+| 12341 | 재규어 | jaegyueo | jaguar | 14717 |
+| 12342 | 재난 | jaenan | bencana | 3152 |
+| 12343 | 재능 | jaeneung | bakat | 2688 |
+| 12344 | 재니등에 | jaenideunge | lalat lebah | 999999 |
+| 12345 | 재다 | jaeda | ukur | 999999 |
+| 12346 | 재단사 | jaedansa | penjahit | 999999 |
+| 12347 | 재떨이 | jaetteori | asbak | 999999 |
+| 12348 | 재료 | jaeryo | bahan | 2538 |
+| 12349 | 재무제표 | jaemujepyo | laporan keuangan | 999999 |
+| 12350 | 재미 | 재미 | kesenangan | 1679 |
+| 12351 | 재미있다 | jaemiitda | lucu | 999999 |
+| 12352 | 재배종 | jaebaejong | kultivar | 999999 |
+| 12353 | 재배지 | jaebaeji | perkebunan | 999999 |
+| 12354 | 재보궐선거 | jaebogwolseongeo | pemilihan sela | 999999 |
+| 12355 | 재봉틀 | jaebongteul | mesin jahit | 999999 |
+| 12356 | 재산 | jaesan | harta | 1938 |
+| 12357 | 재상 | jaesang | kanselir | 18961 |
+| 12358 | 재생 에너지 | jaesaeng eneoji | energi terbarukan | 999999 |
+| 12359 | 재소자 | jaesoja | terpidana | 25276 |
+| 12360 | 재수 | jaesu | keberuntungan | 8403 |
+| 12361 | 재스민 | jaeseumin | melati | 999999 |
+| 12362 | 재스민 쌀 | jaeseumin ssal | beras melati | 999999 |
+| 12363 | 재시동한 위하여 | jaesidonghan wihayeo | menghidupkan ulang | 999999 |
+| 12364 | 재앙 | jaeang | bencana | 6486 |
+| 12365 | 재야당 | jaeyadang | oposisi | 999999 |
+| 12366 | 재위 | jaewi | pemerintahan | 20054 |
+| 12367 | 재의 수요일 | jaeui suyoil | rabu abu | 999999 |
+| 12368 | 재임중인 | jaeimjungin | inkamben | 999999 |
+| 12369 | 재잘거리다 | jaejalgeorida | mengobrol | 999999 |
+| 12370 | 재정 | jaejeong | keuangan | 2539 |
+| 12371 | 재정적 보수주의자 | jaejeongjeok bosujuuija | konservatif | 999999 |
+| 12372 | 재즈 | jaejeu | jaz | 5845 |
+| 12373 | 재지 않는 | jaeji anneun | fana | 999999 |
+| 12374 | 재채기 | jaechaegi | bersin | 17539 |
+| 12375 | 재채기하다 | jaechaegihada | bersin | 999999 |
+| 12376 | 재칼 | jaekal | jakal | 999999 |
+| 12377 | 재킷 | jaekit | jaket | 8265 |
+| 12378 | 재택근무 | jaetaekgeunmu | kerja jarak jauh | 999999 |
+| 12379 | 재판 | jaepan | sidang | 1906 |
+| 12380 | 재판관 | jaepangwan | hakim | 7493 |
+| 12381 | 재판소 | jaepanso | pengadilan | 6694 |
+| 12382 | 재해 | jaehae | bencana | 7047 |
+| 12383 | 재활용하다 | jaehwaryonghada | daur ulang | 999999 |
+| 12384 | 잭 | jaek | dongkrak | 1764 |
+| 12385 | 잭오랜턴 | jaegoraenteon | lentera labu | 999999 |
+| 12386 | 잭프루트 | jaekpeuruteu | nangka | 999999 |
+| 12387 | 잰말놀이 | jaenmalnori | pembelit lidah | 999999 |
+| 12388 | 잼 | jaem | selai | 7048 |
+| 12389 | 잼버리 | jaembeori | jambore | 999999 |
+| 12390 | 잿빛의 | jaetbichui | abu-abu | 999999 |
+| 12391 | 쟁기 | jaenggi | bajak | 999999 |
+| 12392 | 쟁기질하다 | jaenggijilhada | bajak | 999999 |
+| 12393 | 쟁반 | jaengban | nampan | 22090 |
+| 12394 | 쟈까르따 | jyakkareutta | jakarta | 999999 |
+| 12395 | 쟤네 | jyaene | mereka | 999999 |
+| 12396 | 저 | jeo | itu | 78 |
+| 12397 | 저가락 | jeogarak | sumpit | 999999 |
+| 12398 | 저것 | jeogeot | itu | 6378 |
+| 12399 | 저격병 | jeogyeokbyeong | penembak runduk | 999999 |
+| 12400 | 저격소총 | jeogyeoksochong | senapan runduk | 999999 |
+| 12401 | 저격수 | jeogyeoksu | penembak runduk | 14074 |
+| 12402 | 저그 | jeogeu | kendi | 999999 |
+| 12403 | 저금 | jeogeum | tabungan | 999999 |
+| 12404 | 저금통 | jeogeumtong | celengan | 999999 |
+| 12405 | 저기 | jeogi | di sana, di situ | 1645 |
+| 12406 | 저기압 | jeogiap | siklon | 999999 |
+| 12407 | 저기요 | jeogiyo | permisi | 999999 |
+| 12408 | 저널 | jeoneol | jurnal | 6924 |
+| 12409 | 저널리스트 | jeoneolriseuteu | wartawan | 15865 |
+| 12410 | 저널리즘 | jeoneolrijeum | jurnalisme | 14718 |
+| 12411 | 저녁 | jeonyeok | makan malam | 735 |
+| 12412 | 저녁 식사 | jeonyeok siksa | makan malam | 999999 |
+| 12413 | 저녁놀 | jeonyeoknol | senja | 999999 |
+| 12414 | 저녁밥 | jeonyeokbap | makan malam | 999999 |
+| 12415 | 저는 | jeoneun | saya | 26932 |
+| 12416 | 저는 …… 살이에요 | jeoneun ...... sarieyo | saya berumur ... tahun | 999999 |
+| 12417 | 저는 …… 세예요 | jeoneun ...... seyeyo | saya berumur ... tahun | 999999 |
+| 12418 | 저는 ...이라고 합니다 | jeoneun ...irago hapnida | nama saya | 999999 |
+| 12419 | 저는 ...입니다 | jeoneun ...ipnida | nama saya | 999999 |
+| 12420 | 저는 결혼했습니다 | jeoneun gyeolhonhaetseupnida | saya sudah menikah | 999999 |
+| 12421 | 저는 독서를 좋아합니다 | jeoneun dokseoreul joahapnida | saya suka membaca | 999999 |
+| 12422 | 저는 독서를 좋아해요 | jeoneun dokseoreul joahaeyo | saya suka membaca | 999999 |
+| 12423 | 저는 돈이 없습니다 | jeoneun doni eopseupnida | saya tidak punya uang | 999999 |
+| 12424 | 저는 돈이 없어요 | jeoneun doni eopseoyo | saya tidak punya uang | 999999 |
+| 12425 | 저는 미혼이에요 | jeoneun mihonieyo | saya belum menikah | 999999 |
+| 12426 | 저는 수영을 못합니다 | jeoneun suyeongeul mothapnida | saya tidak bisa berenang | 999999 |
+| 12427 | 저는 수영을 할 수 없습니다 | jeoneun suyeongeul hal su eopseupnida | saya tidak bisa berenang | 999999 |
+| 12428 | 저는 스무 살이에요 | jeoneun seumu sarieyo | saya berumur dua puluh tahun | 999999 |
+| 12429 | 저는 스무 살입니다 | jeoneun seumu saripnida | saya berumur dua puluh tahun | 999999 |
+| 12430 | 저는 양성애자예요 | jeoneun yangseongaejayeyo | aku biseksuil | 999999 |
+| 12431 | 저는 양성애자입니다 | jeoneun yangseongaejaipnida | aku biseksuil | 999999 |
+| 12432 | 저는 이슬람 교도예요 | jeoneun iseulram gyodoyeyo | saya seorang muslim | 999999 |
+| 12433 | 저는 이슬람 교도입니다 | jeoneun iseulram gyodoipnida | saya seorang muslim | 999999 |
+| 12434 | 저는 이십 세예요 | jeoneun isip seyeyo | saya berumur dua puluh tahun | 999999 |
+| 12435 | 저는 일자리를 찾고 있습니다 | jeoneun iljarireul chatgo itseupnida | aku cari kerja | 999999 |
+| 12436 | 저는 통역사가 필요합니다 | jeoneun tongyeoksaga piryohapnida | saya membutuhkan penerjemah | 999999 |
+| 12437 | 저당 | jeodang | hipotek | 22721 |
+| 12438 | 저당권 | jeodanggwon | hipotek | 999999 |
+| 12439 | 저도 | jeodo | saya juga | 999999 |
+| 12440 | 저랑 결혼해 주세요 | jeorang gyeolhonhae juseyo | maukah kau menikah denganku? | 999999 |
+| 12441 | 저마늄 | jeomanyum | germanium | 999999 |
+| 12442 | 저서생물 | jeoseosaengmul | bentos | 999999 |
+| 12443 | 저수지 | jeosuji | penampungan | 9925 |
+| 12444 | 저승 | jeoseung | akhirat | 7381 |
+| 12445 | 저승사자 | jeoseungsaja | malaikat maut | 999999 |
+| 12446 | 저울 | jeoul | timbangan | 21537 |
+| 12447 | 저의 | jeoui | saya | 999999 |
+| 12448 | 저의 것 | jeoui geot | tambang | 999999 |
+| 12449 | 저이 | jeoi | dia | 999999 |
+| 12450 | 저자 | jeoja | penulis | 3645 |
+| 12451 | 저작 | jeojak | karya | 2984 |
+| 12452 | 저작권 | jeojakgwon | hak cipta | 999999 |
+| 12453 | 저작권 사용료 | jeojakgwon sayongryo | royalti | 999999 |
+| 12454 | 저작권 침해 | jeojakgwon chimhae | pelanggaran hak cipta | 999999 |
+| 12455 | 저장 | jeojang | zhejiang | 1542 |
+| 12456 | 저주 | jeoju | kata makian | 4220 |
+| 12457 | 저주하다 | jeojuhada | berengsek | 999999 |
+| 12458 | 저지 | jeoji | dataran rendah | 5008 |
+| 12459 | 저쪽 | jeojjok | sana | 7049 |
+| 12460 | 저쪽으로 | jeojjogeuro | ke situ | 999999 |
+| 12461 | 저체온증 | jeocheonjeung | hipotermia | 999999 |
+| 12462 | 저축 | jeochuk | tabungan | 8539 |
+| 12463 | 저크 | jeokeu | bajingan | 999999 |
+| 12464 | 저택 | jeotaek | wastu | 7382 |
+| 12465 | 저품질의 | jeopumjirui | berkualitas rendah | 999999 |
+| 12466 | 저항 | jeohang | penentangan | 2649 |
+| 12467 | 저항기 | jeohanggi | resistor | 999999 |
+| 12468 | 저항력 | jeohangryeok | berlawanan arus | 999999 |
+| 12469 | 저혈당증 | jeohyeoldangjeung | hipoglikemia | 999999 |
+| 12470 | 저희 | jeohui | kami ( exclusive ), kita ( inclusive ) | 640 |
+| 12471 | 적 | jeok | hasil kali | 36 |
+| 12472 | 적국 | jeokguk | musuh | 25651 |
+| 12473 | 적그리스도 | jeokgeuriseudo | anti-kristus | 999999 |
+| 12474 | 적금 | jeokgeum | tembaga | 18729 |
+| 12475 | 적기 | jeokgi | penulisan | 22092 |
+| 12476 | 적다 | jeokda | sedikit | 999999 |
+| 12477 | 적당하다 | jeokdanghada | sesuai | 999999 |
+| 12478 | 적도 | jeokdo | khatulistiwa | 19228 |
+| 12479 | 적도 기니 | jeokdo gini | guinea khatulistiwa | 999999 |
+| 12480 | 적면 | jeokmyeon | tersipu | 999999 |
+| 12481 | 적멸 | jeokmyeol | nirwana | 999999 |
+| 12482 | 적목 | jeokmok | sepang | 999999 |
+| 12483 | 적분 | jeokbun | perpaduan | 25278 |
+| 12484 | 적색 | jeoksaek | merah | 7879 |
+| 12485 | 적색육 | jeoksaegyuk | daging merah | 999999 |
+| 12486 | 적시다 | jeoksida | basah | 999999 |
+| 12487 | 적신월기 | jeoksinwolgi | bulan sabit merah | 999999 |
+| 12488 | 적십자 | jeoksipja | palang merah | 20055 |
+| 12489 | 적십자사 | jeoksipjasa | palang merah | 17542 |
+| 12490 | 적십자회 | jeoksipjahoe | palang merah | 999999 |
+| 12491 | 적어도 | jeogeodo | minimal | 2442 |
+| 12492 | 적외선 | jeogoeseon | inframerah | 11562 |
+| 12493 | 적용 | jeogyong | permintaan | 1257 |
+| 12494 | 적용물 | jeogyongmul | permintaan | 999999 |
+| 12495 | 적용할 수 있는 | jeogyonghal su itneun | berlaku | 999999 |
+| 12496 | 적용형 | jeogyonghyeong | aplikatif | 999999 |
+| 12497 | 적은 | jeogeun | sedikit | 999999 |
+| 12498 | 적응 | jeogeung | adaptasi | 3264 |
+| 12499 | 적자 | jeokja | defisit | 5931 |
+| 12500 | 적절하다 | jeokjeolhada | sesuai | 999999 |
+| 12501 | 적집합 | jeokjiphap | persimpangan | 999999 |
+| 12502 | 적포도주 | jeokpodoju | anggur merah | 999999 |
+| 12503 | 적혈구 | jeokhyeolgu | sel darah merah | 18962 |
+| 12504 | 전 | jeon | semua | 74 |
+| 12505 | 전 당신을 싫어합니다 | jeon dangsineul sireohapnida | aku membencimu | 999999 |
+| 12506 | 전 아파요 | jeon apayo | aku sakit | 999999 |
+| 12507 | 전 양성애자입니다 | jeon yangseongaejaipnida | aku biseksuil | 999999 |
+| 12508 | 전갈 | jeongal | kalajengking | 14298 |
+| 12509 | 전개도 | jeongaedo | jaring | 999999 |
+| 12510 | 전공 | jeongong | jurusan | 1939 |
+| 12511 | 전공하다 | jeongonghada | mayor | 999999 |
+| 12512 | 전과 | jeongwa | catatan kepolisian | 8802 |
+| 12513 | 전구 | jeongu | palagan | 9637 |
+| 12514 | 전구동물 | jeongudongmul | protostomia | 999999 |
+| 12515 | 전구지 | jeonguji | kucai | 999999 |
+| 12516 | 전구체 | jeonguche | prekursor | 999999 |
+| 12517 | 전기 | jeongi | listrik | 956 |
+| 12518 | 전기 기사 | jeongi gisa | tukang listrik | 999999 |
+| 12519 | 전기 동력분산식 열차 | jeongi dongryeokbunsansik yeolcha | kereta rel listrik | 999999 |
+| 12520 | 전기 바이올린 | jeongi baiolrin | biola listrik | 999999 |
+| 12521 | 전기 음성도 | jeongi eumseongdo | elektronegativitas | 999999 |
+| 12522 | 전기공학 | jeongigonghak | teknik elektro | 999999 |
+| 12523 | 전기면도기 | jeongimyeondogi | alat cukur | 999999 |
+| 12524 | 전기뱀장어 | jeongibaemjangeo | belut listrik | 999999 |
+| 12525 | 전기영동 | jeongiyeongdong | elektroforesis | 999999 |
+| 12526 | 전기용량 | jeongiyongryang | kapasitans | 999999 |
+| 12527 | 전기자동차 | jeongijadongcha | mobil listrik | 999999 |
+| 12528 | 전기장 | jeongijang | medan listrik | 999999 |
+| 12529 | 전기차 | jeongicha | mobil listrik | 999999 |
+| 12530 | 전기톱 | jeongitop | gergaji rantai | 999999 |
+| 12531 | 전념 | jeonnyeom | permintaan | 9062 |
+| 12532 | 전달 | jeondal | penerjemahan | 1646 |
+| 12533 | 전달하다 | jeondalhada | menasihati | 999999 |
+| 12534 | 전당포 | jeondangpo | pegadaian | 26717 |
+| 12535 | 전대 | jeondae | skuat | 13667 |
+| 12536 | 전도 | jeondo | tugas | 7264 |
+| 12537 | 전도구 | jeondogu | paroki | 999999 |
+| 12538 | 전도서 | jeondoseo | kitab pengkhotbah | 999999 |
+| 12539 | 전도성 | jeondoseong | daya hantar | 999999 |
+| 12540 | 전동 | jeondong | tarkas | 12861 |
+| 12541 | 전동 어시스트 자전거 | jeondong eosiseuteu jajeongeo | sepeda listrik | 999999 |
+| 12542 | 전등 | jeondeung | lampu | 16304 |
+| 12543 | 전람 | jeonram | kabel | 999999 |
+| 12544 | 전람회 | jeonramhoe | pameran | 999999 |
+| 12545 | 전략 | jeonryak | strategi | 1708 |
+| 12546 | 전략가 | jeonryakga | ahli strategi | 999999 |
+| 12547 | 전력 | jeonryeok | daya | 1543 |
+| 12548 | 전령 | jeonryeong | bel pintu | 17749 |
+| 12549 | 전례 | jeonrye | preseden | 8805 |
+| 12550 | 전류 | jeonryu | arus | 6188 |
+| 12551 | 전류계 | jeonryugye | amperemeter | 999999 |
+| 12552 | 전리층 | jeonricheung | ionosfer | 999999 |
+| 12553 | 전리품 | jeonripum | menjarah | 18730 |
+| 12554 | 전립선 | jeonripseon | prostat | 13668 |
+| 12555 | 전망 | jeonmang | visi | 5443 |
+| 12556 | 전망하다 | jeonmanghada | survei | 999999 |
+| 12557 | 전매 | jeonmae | monopoli | 26358 |
+| 12558 | 전문 용어 | jeonmun yongeo | jargon | 999999 |
+| 12559 | 전문가 | jeonmunga | ahli | 2181 |
+| 12560 | 전문어 | jeonmuneo | jargon | 999999 |
+| 12561 | 전문적 | jeonmunjeok | ahli | 999999 |
+| 12562 | 전문직 종사자 | jeonmunjik jongsaja | praktisi | 999999 |
+| 12563 | 전범 | jeonbeom | penjahat perang | 14301 |
+| 12564 | 전보 | jeonbo | penyurat kawat | 9063 |
+| 12565 | 전복 | jeonbok | mata tujuh | 8541 |
+| 12566 | 전부 | jeonbu | segala sesuatu | 957 |
+| 12567 | 전분 | jeonbun | amilum | 25280 |
+| 12568 | 전사 | jeonsa | pendekar | 2650 |
+| 12569 | 전산학 | jeonsanhak | ilmu komputer | 999999 |
+| 12570 | 전선 | jeonseon | kabel | 3887 |
+| 12571 | 전선군 | jeonseongun | hadapan | 999999 |
+| 12572 | 전선주 | jeonseonju | tiang utilitas | 999999 |
+| 12573 | 전설 | jeonseol | legenda | 2384 |
+| 12574 | 전세계적 | jeonsegyejeok | universal | 999999 |
+| 12575 | 전술 | jeonsul | taktik | 4606 |
+| 12576 | 전시 | jeonsi | televisi | 2015 |
+| 12577 | 전시공산주의 | jeonsigongsanjuui | komunisme perang | 999999 |
+| 12578 | 전시품 | jeonsipum | pameran | 999999 |
+| 12579 | 전시하다 | jeonsihada | tunjuk | 999999 |
+| 12580 | 전시회 | jeonsihoe | pameran | 4031 |
+| 12581 | 전신 | jeonsin | penyurat kawat | 3109 |
+| 12582 | 전신타자기 | jeonsintajagi | teleprinter | 999999 |
+| 12583 | 전압 | jeonap | tegangan | 6797 |
+| 12584 | 전압계 | jeonapgye | voltmeter | 999999 |
+| 12585 | 전언 | jeoneon | pesan | 23024 |
+| 12586 | 전에 | jeone | sebelum | 26934 |
+| 12587 | 전역 | jeonyeok | kampanye | 3948 |
+| 12588 | 전염 | jeonyeom | infeksi | 9222 |
+| 12589 | 전염병 | jeonyeombyeong | wabah | 7050 |
+| 12590 | 전우 | jeonu | kamerad | 14303 |
+| 12591 | 전원 공급 장치 | jeonwon gonggeup jangchi | pencatu daya | 999999 |
+| 12592 | 전위 | jeonwi | kaum perintis | 16797 |
+| 12593 | 전음기 | jeoneumgi | megafon | 999999 |
+| 12594 | 전의 | jeonui | mantan | 25281 |
+| 12595 | 전임자 | jeonimja | pendahulu | 19504 |
+| 12596 | 전자 | jeonja | terdahulu | 1079 |
+| 12597 | 전자 상업 | jeonja sangeop | perdagangan elektronik | 999999 |
+| 12598 | 전자 우편 주소 | jeonja upyeon juso | alamat email | 999999 |
+| 12599 | 전자계산기 | jeonjagyesangi | komputer | 999999 |
+| 12600 | 전자공학 | jeonjagonghak | elektronika | 999999 |
+| 12601 | 전자기 | jeonjagi | elektromagnetisme | 20636 |
+| 12602 | 전자기 스펙트럼 | jeonjagi seupekteureom | spektrum elektromagnetik | 999999 |
+| 12603 | 전자기기 | jeonjagigi | elektronik | 999999 |
+| 12604 | 전자기복사 | jeonjagiboksa | radiasi elektromagnetik | 999999 |
+| 12605 | 전자기파 | jeonjagipa | gelombang elektromagnetik | 999999 |
+| 12606 | 전자기학 | jeonjagihak | elektromagnetisme | 999999 |
+| 12607 | 전자담배 | jeonjadambae | rokok elektronik | 999999 |
+| 12608 | 전자레인지 | jeonjareinji | oven gelombang mikro | 23025 |
+| 12609 | 전자메일 | jeonjameil | surel | 999999 |
+| 12610 | 전자볼트 | jeonjabolteu | elektronvolt | 999999 |
+| 12611 | 전자서적 | jeonjaseojeok | buku elektronik | 999999 |
+| 12612 | 전자우편 | jeonjaupyeon | surel | 999999 |
+| 12613 | 전자장치 | jeonjajangchi | elektronik | 999999 |
+| 12614 | 전자제품 | jeonjajepum | elektronik | 999999 |
+| 12615 | 전자책 | jeonjachaek | buku elektronik | 19229 |
+| 12616 | 전장 | jeonjang | medan tempur | 5444 |
+| 12617 | 전장터 | jeonjangteo | medan tempur | 999999 |
+| 12618 | 전쟁 | jeonjaeng | perang | 582 |
+| 12619 | 전쟁 명분 | jeonjaeng myeongbun | casus belli | 999999 |
+| 12620 | 전쟁 범죄 | jeonjaeng beomjoe | kejahatan perang | 999999 |
+| 12621 | 전쟁 포로 | jeonjaeng poro | tahanan perang | 999999 |
+| 12622 | 전쟁범죄인 | jeonjaengbeomjoein | penjahat perang | 999999 |
+| 12623 | 전쟁을 수행하다 | jeonjaengeul suhaenghada | perang | 999999 |
+| 12624 | 전쟁하다 | jeonjaenghada | perang | 999999 |
+| 12625 | 전적 부패 | jeonjeok bupae | kerusakan total | 999999 |
+| 12626 | 전제 | jeonje | despotisme | 4607 |
+| 12627 | 전제 정치 | jeonje jeongchi | autokrasi | 999999 |
+| 12628 | 전제군주제 | jeonjegunjuje | kerajaan absolut | 999999 |
+| 12629 | 전지 | jeonji | sel | 6487 |
+| 12630 | 전지구적 | jeonjigujeok | universal | 999999 |
+| 12631 | 전차 | jeoncha | mobil baja | 3577 |
+| 12632 | 전철 | jeoncheol | kereta api bawah tanah | 6926 |
+| 12633 | 전체 | jeonche | seluruh | 641 |
+| 12634 | 전체주의 | jeonchejuui | totaliterisme | 22726 |
+| 12635 | 전체주의적 | jeonchejuuijeok | totaliter | 999999 |
+| 12636 | 전치사 | jeonchisa | kata depan | 999999 |
+| 12637 | 전통 | jeontong | tradisional | 1138 |
+| 12638 | 전통의학 | jeontonguihak | obat tradisional | 999999 |
+| 12639 | 전통적 | jeontongjeok | tradisional | 999999 |
+| 12640 | 전통적인 | jeontongjeogin | akademik | 999999 |
+| 12641 | 전투 | jeontu | pertempuran | 1681 |
+| 12642 | 전투기 | jeontugi | pesawat tempur | 6696 |
+| 12643 | 전투식량 | jeontusikryang | ransum tentara | 999999 |
+| 12644 | 전투원 | jeontuwon | kombatan | 999999 |
+| 12645 | 전파 | jeonpa | sinyal | 3375 |
+| 12646 | 전파 망원경 | jeonpa mangwongyeong | teleskop radio | 999999 |
+| 12647 | 전하 | jeonha | biaya | 1647 |
+| 12648 | 전함 | jeonham | kapal perang | 15407 |
+| 12649 | 전형적 | jeonhyeongjeok | wakil | 999999 |
+| 12650 | 전화 | jeonhwa | dering | 425 |
+| 12651 | 전화를 걸다 | jeonhwareul geolda | telepon | 999999 |
+| 12652 | 전화번호 | jeonhwabeonho | nomor telepon | 999999 |
+| 12653 | 전화번호가 몇 번이에요? | jeonhwabeonhoga myeot beonieyo? | apa nomor teleponmu? | 999999 |
+| 12654 | 전화번호가 무엇입니까? | jeonhwabeonhoga mueosipnikka? | apa nomor teleponmu? | 999999 |
+| 12655 | 전화번호가 어떻게 되십니까? | jeonhwabeonhoga eotteoke doesipnikka? | apa nomor teleponmu? | 999999 |
+| 12656 | 전화번호부 | jeonhwabeonhobu | buku telepon | 999999 |
+| 12657 | 전화하다 | jeonhwahada | menelepon | 999999 |
+| 12658 | 절 | jeol | kuil | 919 |
+| 12659 | 절강 | jeolgang | zhejiang | 999999 |
+| 12660 | 절구 | jeolgu | mortar | 999999 |
+| 12661 | 절굿공이 | jeolgutgongi | alu | 999999 |
+| 12662 | 절단 | jeoldan | amputasi | 6283 |
+| 12663 | 절대 | jeoldae | tidak pernah | 881 |
+| 12664 | 절대 영도 | jeoldae yeongdo | nol mutlak | 999999 |
+| 12665 | 절대격 | jeoldaegyeok | absolutivus | 999999 |
+| 12666 | 절대다수 | jeoldaedasu | mayoritas mutlak | 999999 |
+| 12667 | 절대로 | jeoldaero | tidak pernah | 3949 |
+| 12668 | 절도 | jeoldo | pencurian | 9794 |
+| 12669 | 절뚝거리며 | jeolttukgeorimyeo | sambil pincang | 999999 |
+| 12670 | 절망 | jeolmang | putus asa | 4685 |
+| 12671 | 절망적인 | jeolmangjeogin | kebelet | 999999 |
+| 12672 | 절벽 | jeolbyeok | tebing | 7265 |
+| 12673 | 절약 | jeoryak | tabungan | 8542 |
+| 12674 | 절약하다 | jeoryakhada | selamatkan | 999999 |
+| 12675 | 절을 하다 | jeoreul hada | busur | 999999 |
+| 12676 | 절점 | jeoljeom | nodus | 999999 |
+| 12677 | 절제 | jeolje | kelunakan | 7051 |
+| 12678 | 절지동물 | jeoljidongmul | hewan berbuku-buku | 999999 |
+| 12679 | 절차법 | jeolchabeop | hukum acara | 999999 |
+| 12680 | 절친 | jeolchin | sahabat | 6107 |
+| 12681 | 절하다 | jeolhada | busur | 999999 |
+| 12682 | 젊다 | jeomda | muda | 999999 |
+| 12683 | 젊은 사람 | jeolmeun saram | pemuda | 999999 |
+| 12684 | 젊은이 | jeolmeuni | pemuda | 4523 |
+| 12685 | 젊음 | jeolmeum | pemuda | 12313 |
+| 12686 | 점 | jeom | titik | 305 |
+| 12687 | 점검 | jeomgeom | pemeriksaan | 5445 |
+| 12688 | 점령 | jeomryeong | pendudukan | 5178 |
+| 12689 | 점령하다 | jeomryeonghada | ambil | 999999 |
+| 12690 | 점막 분비물 | jeommak bunbimul | selesma | 999999 |
+| 12691 | 점박이물범 | jeombagimulbeom | anjing laut | 999999 |
+| 12692 | 점성 | jeomseong | horoskop | 17043 |
+| 12693 | 점수 | jeomsu | markus | 2491 |
+| 12694 | 점심 | jeomsim | makan siang | 1682 |
+| 12695 | 점심 식사를 하다 | jeomsim siksareul hada | makan siang | 999999 |
+| 12696 | 점심밥을 먹다 | jeomsimbabeul meokda | makan siang | 999999 |
+| 12697 | 점심을 드시다 | jeomsimeul deusida | makan siang | 999999 |
+| 12698 | 점심을 먹다 | jeomsimeul meokda | makan siang | 999999 |
+| 12699 | 점심을 잡수시다 | jeomsimeul japsusida | makan siang | 999999 |
+| 12700 | 점원 | jeomwon | kerani | 12137 |
+| 12701 | 점유자 | jeomyuja | pemilik | 999999 |
+| 12702 | 점점점 | jeomjeomjeom | tanda elipsis | 999999 |
+| 12703 | 점토 | jeomto | tanah liat | 19505 |
+| 12704 | 점포 | jeompo | toko | 8809 |
+| 12705 | 점프 | jeompeu | melompat | 4686 |
+| 12706 | 점프 스케어 | jeompeu seukeeo | lonjak takut | 999999 |
+| 12707 | 점프하다 | jeompeuhada | melompat | 999999 |
+| 12708 | 점화 | jeomhwa | peradangan | 16086 |
+| 12709 | 접근 | jeopgeun | akses | 1104 |
+| 12710 | 접다 | jeopda | lipat | 999999 |
+| 12711 | 접두사 | jeopdusa | awalan | 999999 |
+| 12712 | 접두어 | jeopdueo | awalan | 999999 |
+| 12713 | 접미사 | jeopmisa | akhiran | 999999 |
+| 12714 | 접미어 | jeopmieo | akhiran | 999999 |
+| 12715 | 접사 | jeopsa | imbuhan | 999999 |
+| 12716 | 접속 | jeopsok | sambung | 1798 |
+| 12717 | 접속사 | jeopsoksa | kata penghubung | 999999 |
+| 12718 | 접속어 | jeopsogeo | kata penghubung | 999999 |
+| 12719 | 접수인 | jeopsuin | penerima tamu | 999999 |
+| 12720 | 접수하다 | jeopsuhada | ambil | 999999 |
+| 12721 | 접시 | jeopsi | piring | 6587 |
+| 12722 | 접어 | jeobeo | klitik | 999999 |
+| 12723 | 접종 | jeopjong | inokulasi | 8543 |
+| 12724 | 접지 | jeopji | tanah | 23344 |
+| 12725 | 접지선 | jeopjiseon | tanah | 999999 |
+| 12726 | 접착 테이프 | jeopchak teipeu | selotip | 999999 |
+| 12727 | 접착제 | jeopchakje | lem | 15867 |
+| 12728 | 접촉 | jeopchok | penyentuhan | 2689 |
+| 12729 | 접촉하다 | jeopchokhada | menyentuh | 999999 |
+| 12730 | 접합자 | jeophapja | zigot | 999999 |
+| 12731 | 젓가락 | jeotgarak | sumpit | 15868 |
+| 12732 | 젓다 | jeotda | kayuh | 999999 |
+| 12733 | 정 | jeong | jangkar | 764 |
+| 12734 | 정강이 | jeonggangi | betis depan | 999999 |
+| 12735 | 정강이뼈 | jeonggangippyeo | tulang kering | 999999 |
+| 12736 | 정거장 | jeonggeojang | stasiun | 11567 |
+| 12737 | 정결 | jeonggyeol | kesucian | 23027 |
+| 12738 | 정교 | jeonggyo | ortodoks | 5746 |
+| 12739 | 정교회 | jeonggyohoe | ortodoksi | 26002 |
+| 12740 | 정구 | jeonggu | tenis | 13452 |
+| 12741 | 정권 | jeonggwon | rezim | 1484 |
+| 12742 | 정답 | jeongdap | solusi | 5087 |
+| 12743 | 정당 | jeongdang | partai | 1572 |
+| 12744 | 정당방위 | jeongdangbangwi | pembelaan darurat | 999999 |
+| 12745 | 정도 | jeongdo | sarjana | 237 |
+| 12746 | 정령 | jeongryeong | ruh | 7052 |
+| 12747 | 정령숭배 | jeongryeongsungbae | animisme | 999999 |
+| 12748 | 정령신앙 | jeongryeongsinang | animisme | 999999 |
+| 12749 | 정류소 | jeongryuso | halte bus | 999999 |
+| 12750 | 정류장 | jeongryujang | stasiun | 6489 |
+| 12751 | 정리 | jeongri | teori | 825 |
+| 12752 | 정리하다 | jeongrihada | mengatur | 999999 |
+| 12753 | 정말 | jeongmal | benar-benar | 178 |
+| 12754 | 정맥 | jeongmaek | pembuluh darah | 11059 |
+| 12755 | 정면 | jeongmyeon | fasad | 4927 |
+| 12756 | 정문 | jeongmun | portal | 7164 |
+| 12757 | 정변 | jeongbyeon | kudeta | 999999 |
+| 12758 | 정보 | jeongbo | informasi | 322 |
+| 12759 | 정보 기관 | jeongbo gigwan | badan intelijen | 999999 |
+| 12760 | 정보 보안 | jeongbo boan | keamanan informasi | 999999 |
+| 12761 | 정보 시스템 | jeongbo siseutem | sistem informasi | 999999 |
+| 12762 | 정보기관 | jeongbogigwan | intelijen | 999999 |
+| 12763 | 정보기술 | jeongbogisul | teknologi informasi | 999999 |
+| 12764 | 정보학 | jeongbohak | informatika | 999999 |
+| 12765 | 정복자 | jeongbokja | pemenang | 19231 |
+| 12766 | 정부 | jeongbu | pemerintah | 328 |
+| 12767 | 정비공 | jeongbigong | montir | 999999 |
+| 12768 | 정비소 | jeongbiso | bengkel | 999999 |
+| 12769 | 정사각형 | jeongsagakhyeong | persegi | 23951 |
+| 12770 | 정사면체 | jeongsamyeonche | tetrahedron | 999999 |
+| 12771 | 정상 | jeongsang | konferensi tingkat tinggi | 1046 |
+| 12772 | 정상의 | jeongsangui | normal | 999999 |
+| 12773 | 정상회담 | jeongsanghoedam | konferensi tingkat tinggi | 999999 |
+| 12774 | 정설 | jeongseol | ortodoksi | 20328 |
+| 12775 | 정수 | jeongsu | bilangan bulat | 7165 |
+| 12776 | 정수리 | jeongsuri | mahkota | 23347 |
+| 12777 | 정식의 | jeongsigui | beraturan | 999999 |
+| 12778 | 정신 | jeongsin | jiwa | 566 |
+| 12779 | 정신 질환 | jeongsin jilhwan | gangguan mental | 999999 |
+| 12780 | 정신감응 | jeongsingameung | telepati | 999999 |
+| 12781 | 정신과의 | jeongsingwaui | psikiater | 999999 |
+| 12782 | 정신병 | jeongsinbyeong | psikopati | 11398 |
+| 12783 | 정신병원 | jeongsinbyeongwon | rumah sakit jiwa | 999999 |
+| 12784 | 정신병질자 | jeongsinbyeongjilja | psikopat | 999999 |
+| 12785 | 정신분열증 | jeongsinbunyeoljeung | skizofrenia | 999999 |
+| 12786 | 정신의 | jeongsinui | mental | 999999 |
+| 12787 | 정신적 외상 | jeongsinjeok oesang | trauma | 999999 |
+| 12788 | 정신증 | jeongsinjeung | psikosis | 999999 |
+| 12789 | 정실주의 | jeongsiljuui | kronisme | 999999 |
+| 12790 | 정십이면체 | jeongsibimyeonche | dodekahedron | 999999 |
+| 12791 | 정액 | jeongaek | peju | 9066 |
+| 12792 | 정어리 | jeongeori | sarden | 999999 |
+| 12793 | 정역학 | jeongyeokhak | statika | 999999 |
+| 12794 | 정오 | jeongo | siang | 6798 |
+| 12795 | 정욕 | jeongyok | syahwat | 999999 |
+| 12796 | 정원 | jeongwon | taman | 2301 |
+| 12797 | 정원사 | jeongwonsa | tukang kebun | 24270 |
+| 12798 | 정월 | jeongwol | januari | 19506 |
+| 12799 | 정유 공장 | jeongyu gongjang | kilang minyak | 999999 |
+| 12800 | 정육면체 | jeongyukmyeonche | kubus | 999999 |
+| 12801 | 정의 | jeongui | definisi | 1199 |
+| 12802 | 정의역 | jeonguiyeok | ranah | 999999 |
+| 12803 | 정자 | jeongja | saung | 5848 |
+| 12804 | 정장 | jeongjang | setelan | 6490 |
+| 12805 | 정전 | jeongjeon | peletakan senjata | 5447 |
+| 12806 | 정전용량 | jeongjeonyongryang | kapasitans | 999999 |
+| 12807 | 정정 | jeongjeong | koreksi | 5748 |
+| 12808 | 정정당당한 태도 | jeongjeongdangdanghan taedo | sportivitas | 999999 |
+| 12809 | 정제 | jeongje | pil | 9223 |
+| 12810 | 정조 | jeongjo | kesucian | 11748 |
+| 12811 | 정지하다 | jeongjihada | berhenti | 999999 |
+| 12812 | 정직하다 | jeongjikhada | jujur | 999999 |
+| 12813 | 정착성 | jeongchakseong | sambil duduk | 999999 |
+| 12814 | 정찰 | jeongchal | pengintaian | 8674 |
+| 12815 | 정찰병 | jeongchalbyeong | pramuka | 999999 |
+| 12816 | 정책 | jeongchaek | kebijakan | 696 |
+| 12817 | 정체 | jeongche | stagnasi | 2053 |
+| 12818 | 정치 | jeongchi | politik | 531 |
+| 12819 | 정치가 | jeongchiga | politikus | 14952 |
+| 12820 | 정치국 | jeongchiguk | politbiro | 999999 |
+| 12821 | 정치범 | jeongchibeom | tahanan politik | 25288 |
+| 12822 | 정치범 수용소 | jeongchibeom suyongso | kamp konsentrasi | 999999 |
+| 12823 | 정치인 | jeongchiin | politikus | 3216 |
+| 12824 | 정치적 인터내셔널 | jeongchijeok inteonaesyeoneol | mancanegara | 999999 |
+| 12825 | 정치학 | jeongchihak | ilmu politik | 15410 |
+| 12826 | 정치화 | jeongchihwa | politisasi | 999999 |
+| 12827 | 정크푸드 | jeongkeupudeu | hanya makanan kecil | 999999 |
+| 12828 | 정판 | jeongpan | abakus | 16800 |
+| 12829 | 정하다 | jeonghada | petik | 999999 |
+| 12830 | 정향나무 | jeonghyangnamu | cengkih | 999999 |
+| 12831 | 정현 | jeonghyeon | sinus | 19508 |
+| 12832 | 정화 | jeonghwa | pemurnian | 5088 |
+| 12833 | 정확하게 | jeonghwakhage | tepat | 999999 |
+| 12834 | 정확하다 | jeonghwakhada | tepat | 999999 |
+| 12835 | 정확한 | jeonghwakhan | akurat | 999999 |
+| 12836 | 젖 | jeot | toket | 2541 |
+| 12837 | 젖가루 | jeotgaru | susu bubuk | 999999 |
+| 12838 | 젖꼭지 | jeotkkokji | toket | 14307 |
+| 12839 | 젖다 | jeotda | basah | 999999 |
+| 12840 | 젖당 | jeotdang | laktosa | 999999 |
+| 12841 | 젖먹이 | jeotmeogi | bayi | 999999 |
+| 12842 | 젖샘 | jeotsaem | kelenjar susu | 999999 |
+| 12843 | 젖은 | jeojeun | basah | 999999 |
+| 12844 | 젖을 짜다 | jeojeul jjada | susu | 999999 |
+| 12845 | 젖짜는 여자 | jeotjjaneun yeoja | pemerah susu | 999999 |
+| 12846 | 젖통 | jeottong | toket | 999999 |
+| 12847 | 제 | je | saya | 56 |
+| 12848 | 제 구십 | je gusip | kesembilanpuluh | 999999 |
+| 12849 | 제 버릇 개 못 준다 | je beoreut gae mot junda | rupa boleh berubah, tabiat dibawa mati | 999999 |
+| 12850 | 제 버릇 개 줄까 | je beoreut gae julkka | rupa boleh berubah, tabiat dibawa mati | 999999 |
+| 12851 | 제 이름은 ...예요 | je ireumeun ...yeyo | nama saya | 999999 |
+| 12852 | 제 이름은 ...이에요 | je ireumeun ...ieyo | nama saya | 999999 |
+| 12853 | 제 이름은 ...입니다 | je ireumeun ...ipnida | nama saya | 999999 |
+| 12854 | 제- | je- | ke- | 999999 |
+| 12855 | 제1목뼈 | je1mokppyeo | atlas | 999999 |
+| 12856 | 제1차 세계 대전 | je1cha segye daejeon | perang dunia pertama | 999999 |
+| 12857 | 제2차 세계 대전 | je2cha segye daejeon | perang dunia kedua | 999999 |
+| 12858 | 제가 | jega | saya | 999999 |
+| 12859 | 제고 | jego | relief | 12317 |
+| 12860 | 제곱 | jegop | persegi | 15196 |
+| 12861 | 제곱근 | jegopgeun | akar kuadrat | 999999 |
+| 12862 | 제곱미터 | jegopmiteo | meter persegi | 999999 |
+| 12863 | 제공 | jegong | tawaran | 749 |
+| 12864 | 제공권 | jegonggwon | superioritas udara | 999999 |
+| 12865 | 제과점 | jegwajeom | toko roti | 999999 |
+| 12866 | 제국 | jeguk | kekaisaran | 2934 |
+| 12867 | 제국의 | jegugui | imperial | 999999 |
+| 12868 | 제국주의 | jegukjuui | imperialisme | 10863 |
+| 12869 | 제국주의자 | jegukjuuija | imperialis | 999999 |
+| 12870 | 제기랄 | jegiral | sialan | 999999 |
+| 12871 | 제네바 | jeneba | jenewa | 8132 |
+| 12872 | 제네바 협약 | jeneba hyeobyak | konvensi jenewa | 999999 |
+| 12873 | 제노글로시 | jenogeulrosi | xenoglosia | 999999 |
+| 12874 | 제노바 | jenoba | genoa | 999999 |
+| 12875 | 제노사이드 | jenosaideu | pembantaian | 999999 |
+| 12876 | 제단 | jedan | altar | 13453 |
+| 12877 | 제당소 | jedangso | kilang | 999999 |
+| 12878 | 제대 | jedae | tali pusat | 8267 |
+| 12879 | 제도 | jedo | rezim | 803 |
+| 12880 | 제도법 | jedobeop | grafika | 999999 |
+| 12881 | 제독 | jedok | laksamana | 8810 |
+| 12882 | 제동기 | jedonggi | rem | 999999 |
+| 12883 | 제로 | jero | nol | 999999 |
+| 12884 | 제리캔 | jerikaen | jeriken | 999999 |
+| 12885 | 제멋대로 하다 | jemeotdaero hada | egoistis | 999999 |
+| 12886 | 제목 | jemok | judul | 1513 |
+| 12887 | 제발 | jebal | minta tolong | 642 |
+| 12888 | 제복 | jebok | seragam | 9930 |
+| 12889 | 제분소 | jebunso | kincir | 999999 |
+| 12890 | 제비 | jebi | menelan | 10690 |
+| 12891 | 제빵사 | jeppangsa | tukang roti | 999999 |
+| 12892 | 제사 | jesa | ritual | 6108 |
+| 12893 | 제산 | jesan | divisi | 999999 |
+| 12894 | 제산제 | jesanje | antasid | 999999 |
+| 12895 | 제석 | jeseok | malam tahun baru | 999999 |
+| 12896 | 제석천 | jeseokcheon | indra | 999999 |
+| 12897 | 제세동기 | jesedonggi | defibrilator | 999999 |
+| 12898 | 제수 | jesu | pembagi | 23031 |
+| 12899 | 제안 | jean | tawaran | 1200 |
+| 12900 | 제야 | jeya | malam tahun baru | 999999 |
+| 12901 | 제어 | jeeo | mengendalikan | 2444 |
+| 12902 | 제어 장치 | jeeo jangchi | mengendalikan | 999999 |
+| 12903 | 제어판 | jeeopan | panel kontrol | 999999 |
+| 12904 | 제왕 | jewang | kaisar | 6491 |
+| 12905 | 제왕 절개 | jewang jeolgae | bedah sesar | 999999 |
+| 12906 | 제왕나비 | jewangnabi | raja | 999999 |
+| 12907 | 제외 | jeoe | pengecualian | 1139 |
+| 12908 | 제유소 | jeyuso | kilang | 999999 |
+| 12909 | 제의 | jeui | kasula | 7744 |
+| 12910 | 제의하다 | jeuihada | tawaran | 999999 |
+| 12911 | 제이 | jei | je | 3376 |
+| 12912 | 제이차 세계 대전 | jeicha segye daejeon | perang dunia kedua | 999999 |
+| 12913 | 제이팝 | jeipap | j-pop | 999999 |
+| 12914 | 제인 | 제인 | Jane | 5448 |
+| 12915 | 제일 | jeil | pertama | 826 |
+| 12916 | 제일 좋아하는 | jeil joahaneun | kesukaan | 999999 |
+| 12917 | 제일차 세계 대전 | jeilcha segye daejeon | perang dunia pertama | 999999 |
+| 12918 | 제임스 | jeimseu | dongkrak | 2054 |
+| 12919 | 제자 | jeja | murid | 3377 |
+| 12920 | 제자리에, 차려, 출발! | jejarie, charyeo, chulbal! | bersedia, siap, ya | 999999 |
+| 12921 | 제작자 | jejakja | pembuat | 6697 |
+| 12922 | 제재 | jejae | sanksi | 6285 |
+| 12923 | 제정 | jejeong | kekaisaran | 3153 |
+| 12924 | 제정 러시아 | jejeong reosia | kekaisaran rusia | 999999 |
+| 12925 | 제정 일치 | jejeong ilchi | teokrasi | 999999 |
+| 12926 | 제정신이 아니다 | jejeongsini anida | sinting | 999999 |
+| 12927 | 제조 | jejo | produksi | 1907 |
+| 12928 | 제조자 | jejoja | pabrikan | 999999 |
+| 12929 | 제조하다 | jejohada | manufaktur | 999999 |
+| 12930 | 제초제 | jechoje | herbisida | 999999 |
+| 12931 | 제타- | jeta- | zeta- | 999999 |
+| 12932 | 제트 | jeteu | zet | 9932 |
+| 12933 | 제트기 | jeteugi | pesawat jet | 19510 |
+| 12934 | 제트코스터 | jeteukoseuteo | kereta luncur | 999999 |
+| 12935 | 제품 | jepum | hasil kali | 1140 |
+| 12936 | 제한 | jehan | batas | 1293 |
+| 12937 | 제한 속죄 | jehan sokjoe | penebusan terbatas | 999999 |
+| 12938 | 제한된 | jehandoen | terbatas | 999999 |
+| 12939 | 제한하는 | jehanhaneun | ketat | 999999 |
+| 12940 | 제한하다 | jehanhada | batas | 999999 |
+| 12941 | 제형 | jehyeong | trapesium | 19787 |
+| 12942 | 제휴 | jehyu | koalisi | 3699 |
+| 12943 | 젠더 | jendeo | jenis | 7745 |
+| 12944 | 젤 | jel | gel | 3447 |
+| 12945 | 젤라토 | jelrato | gelato | 999999 |
+| 12946 | 젤라틴 | jelratin | agar | 999999 |
+| 12947 | 젤리 | jelri | jeli | 7885 |
+| 12948 | 젤리빈 | jelribin | kacang jeli | 999999 |
+| 12949 | 져메이커 | jyeomeikeo | jamaika | 999999 |
+| 12950 | 조 | jo | triliun | 238 |
+| 12951 | 조가비 | jogabi | kerang | 999999 |
+| 12952 | 조각 | jogak | fragmen | 1940 |
+| 12953 | 조각가 | jogakga | pemahat | 18735 |
+| 12954 | 조각상 | jogaksang | patung | 11223 |
+| 12955 | 조개 | jogae | kerang | 8676 |
+| 12956 | 조건 | jogeon | kondisi | 866 |
+| 12957 | 조공 | jogong | upeti | 9798 |
+| 12958 | 조국 | joguk | tanah air | 4164 |
+| 12959 | 조금 | jogeum | sedikit | 378 |
+| 12960 | 조끼 | jokki | mok | 11751 |
+| 12961 | 조동사 | jodongsa | kata kerja bantu | 999999 |
+| 12962 | 조랑말 | jorangmal | kuda poni | 999999 |
+| 12963 | 조례 | jorye | ordonansi | 6799 |
+| 12964 | 조로아스터교 | joroaseuteogyo | zoroastrianisme | 999999 |
+| 12965 | 조루 | joru | ejakulasi prematur | 18736 |
+| 12966 | 조류 | joryu | burung | 5749 |
+| 12967 | 조류학 | joryuhak | ornitologi | 999999 |
+| 12968 | 조리 | jori | sandal jepit | 4449 |
+| 12969 | 조리대 | joridae | daun meja | 999999 |
+| 12970 | 조리법 | joribeop | resep | 16310 |
+| 12971 | 조리사 | jorisa | koki | 999999 |
+| 12972 | 조립 | jorip | formasi | 6928 |
+| 12973 | 조만장자 | jomanjangja | trilyuner | 999999 |
+| 12974 | 조명 | jomyeong | iluminasi | 2249 |
+| 12975 | 조물주 | jomulju | kreator | 999999 |
+| 12976 | 조미료 | jomiryo | bumbu | 20640 |
+| 12977 | 조반 | joban | sarapan | 999999 |
+| 12978 | 조부모 | jobumo | kakek | 17757 |
+| 12979 | 조브 | jobeu | pekerjaan | 999999 |
+| 12980 | 조사 | josa | pemeriksaan | 504 |
+| 12981 | 조사관 | josagwan | penyidik | 999999 |
+| 12982 | 조사하다 | josahada | mengkaji | 999999 |
+| 12983 | 조산부 | josanbu | bidan | 999999 |
+| 12984 | 조산사 | josansa | bidan | 999999 |
+| 12985 | 조상 | josang | leluhur | 5091 |
+| 12986 | 조석 | joseok | pasang surut | 17758 |
+| 12987 | 조선 | joseon | korea utara | 938 |
+| 12988 | 조선 사람 | joseon saram | orang korea | 999999 |
+| 12989 | 조선 해협 | joseon haehyeop | selat korea | 999999 |
+| 12990 | 조선글 | joseon geul | abjad korea | 999999 |
+| 12991 | 조선무 | joseonmu | lobak | 999999 |
+| 12992 | 조선민주주의인민공화국 | joseonminjujuuiinmingonghwaguk | republik rakyat demokratik korea | 999999 |
+| 12993 | 조선소 | joseonso | galangan | 13873 |
+| 12994 | 조선어 | joseoneo | bahasa korea | 999999 |
+| 12995 | 조선어를 못합니다 | joseoneoreul mothapnida | saya tidak bisa bicara bahasa indonesia | 999999 |
+| 12996 | 조선옷 | joseonot | hanbok | 999999 |
+| 12997 | 조선의 | joseonui | korea | 999999 |
+| 12998 | 조선인 | joseonin | orang korea | 13673 |
+| 12999 | 조선인민공화국 | joseoninmingonghwaguk | republik rakyat korea | 999999 |
+| 13000 | 조세 | jose | pajak | 7268 |
+| 13001 | 조세 피난처 | jose pinancheo | suaka pajak | 999999 |
+| 13002 | 조세회피 | josehoepi | penghindaran pajak | 999999 |
+| 13003 | 조셉 | josep | yusuf | 8268 |
+| 13004 | 조수 | josu | pembantu | 8409 |
+| 13005 | 조식 | josik | sarapan | 14723 |
+| 13006 | 조심스럽다 | josimseureopda | waspada | 999999 |
+| 13007 | 조심하다 | josimhada | hati-hati | 999999 |
+| 13008 | 조심하세요 | josimhaseyo | hati-hati | 999999 |
+| 13009 | 조심하십시오 | josimhasipsio | hati-hati | 999999 |
+| 13010 | 조심해 | josimhae | hati-hati | 999999 |
+| 13011 | 조약 | joyak | traktat | 5449 |
+| 13012 | 조언 | joeon | advis | 3154 |
+| 13013 | 조언하다 | joeonhada | menasihati | 999999 |
+| 13014 | 조울증 | jouljeung | gangguan bipolar | 26731 |
+| 13015 | 조율 | joyul | penalaan | 10691 |
+| 13016 | 조이스틱 | joiseutik | tuas kendali | 999999 |
+| 13017 | 조인트 벤처 | jointeu bencheo | usaha patungan | 999999 |
+| 13018 | 조작체계 | jojakchegye | sistem operasi | 999999 |
+| 13019 | 조절 | jojeol | kendali | 2603 |
+| 13020 | 조절기 | jojeolgi | pengatur | 999999 |
+| 13021 | 조절하다 | jojeolhada | mengendalikan | 999999 |
+| 13022 | 조정 | jojeong | kalibrasi | 1359 |
+| 13023 | 조제학 | jojehak | farmasi | 999999 |
+| 13024 | 조종사 | jojongsa | pilot | 5750 |
+| 13025 | 조종석 | jojongseok | ruang pilot | 26005 |
+| 13026 | 조종하다 | jojonghada | memanipulasi | 999999 |
+| 13027 | 조준하다 | jojunhada | tujuan | 999999 |
+| 13028 | 조지 | joji | georgius | 1648 |
+| 13029 | 조지아 | jojia | georgia | 11061 |
+| 13030 | 조지아 사람 | jojia saram | bahasa georgia | 999999 |
+| 13031 | 조지아어 | jojiaeo | bahasa georgia | 999999 |
+| 13032 | 조지아의 | jojiaui | georgia | 999999 |
+| 13033 | 조지아인 | jojiain | bahasa georgia | 999999 |
+| 13034 | 조직 | jojik | tisu | 697 |
+| 13035 | 조직도 | jojikdo | bagan organisasi | 999999 |
+| 13036 | 조총 | jochong | senapan kopak | 999999 |
+| 13037 | 조치 | jochi | ukur | 2144 |
+| 13038 | 조카 | joka | keponakan | 3322 |
+| 13039 | 조카딸 | jokattal | keponakan | 22106 |
+| 13040 | 조합 | johap | perkumpulan | 1765 |
+| 13041 | 조합론 | johapron | kombinatorika | 999999 |
+| 13042 | 조합수학 | johapsuhak | kombinatorika | 999999 |
+| 13043 | 조합주의 | johapjuui | korporatisme | 999999 |
+| 13044 | 조항 | johang | pasal | 4524 |
+| 13045 | 조현병 | johyeonbyeong | skizofrenia | 999999 |
+| 13046 | 조화 | johwa | keselarasan | 4451 |
+| 13047 | 조화 평균 | johwa pyeonggyun | rerata harmonik | 999999 |
+| 13048 | 조회 | johoe | pandangan | 6492 |
+| 13049 | 족벌주의 | jokbeoljuui | nepotisme | 999999 |
+| 13050 | 족보 | jokbo | genealogi | 8942 |
+| 13051 | 족자카르타 | jokjakareuta | yogyakarta | 999999 |
+| 13052 | 족장 | jokjang | kepala suku | 12495 |
+| 13053 | 족제비 | jokjebi | cerpelai | 13457 |
+| 13054 | 존 | jon | yohanes | 505 |
+| 13055 | 존경하다 | jongyeonghada | hormat | 999999 |
+| 13056 | 존나 잘 | jonna jal | sumur | 999999 |
+| 13057 | 존엄 | joneom | martabat | 7616 |
+| 13058 | 존엄성 | joneomseong | martabat | 999999 |
+| 13059 | 존재 | jonjae | eksistensi | 497 |
+| 13060 | 존재론 | jonjaeron | ontologi | 999999 |
+| 13061 | 존중 | jonjung | hormat | 2880 |
+| 13062 | 존함 | jonham | nama | 999999 |
+| 13063 | 졸 | jol | bidak | 6109 |
+| 13064 | 졸리다 | jolrida | mengantuk | 999999 |
+| 13065 | 졸부 | jolbu | orang kaya baru | 999999 |
+| 13066 | 졸업 | joreop | kelulusan | 1201 |
+| 13067 | 졸업식 | joreopsik | wisuda | 7166 |
+| 13068 | 졸업장 | joreopjang | ijazah | 18967 |
+| 13069 | 좀 | jom | gegat | 121 |
+| 13070 | 좀 도와 드릴까요? | jom dowa deurilkkayo? | boleh aku membantumu? | 999999 |
+| 13071 | 좀비 | jombi | zombi | 999999 |
+| 13072 | 좀비별 | jombibyeol | bintang zombi | 999999 |
+| 13073 | 좀체로…않게 | jomchero...anke | jarang | 999999 |
+| 13074 | 좁다 | jopda | sempit | 999999 |
+| 13075 | 좁은 | jobeun | sempit | 999999 |
+| 13076 | 좁히다 | jophida | tutup | 999999 |
+| 13077 | 종 | jong | spesies | 827 |
+| 13078 | 종결 | jonggyeol | tamat | 7269 |
+| 13079 | 종결하다 | jonggyeolhada | tutup | 999999 |
+| 13080 | 종교 | jonggyo | agama | 1384 |
+| 13081 | 종교적 | jonggyojeok | keagamaan | 999999 |
+| 13082 | 종기 | jonggi | didih | 21823 |
+| 13083 | 종려주일 | jongryeojuil | minggu palma | 999999 |
+| 13084 | 종렬 | jongryeol | kolone | 999999 |
+| 13085 | 종료 | jongryo | akhir | 2145 |
+| 13086 | 종료하다 | jongryohada | tamat | 999999 |
+| 13087 | 종류 | jongryu | spesies | 1141 |
+| 13088 | 종말론 | jongmalron | eskatologi | 999999 |
+| 13089 | 종소리 | jongsori | loceng | 18968 |
+| 13090 | 종속영양생물 | jongsogyeongyangsaengmul | heterotrof | 999999 |
+| 13091 | 종아리 | jongari | tungkai bawah | 16312 |
+| 13092 | 종양학 | jongyanghak | onkologi | 999999 |
+| 13093 | 종업원 | jongeobwon | pegawai | 8410 |
+| 13094 | 종유석 | jongyuseok | stalaktit | 999999 |
+| 13095 | 종이 | jongi | kertas | 2017 |
+| 13096 | 종이 봉지 | jongi bongji | kantong kertas | 999999 |
+| 13097 | 종이갑 | jongigap | karton | 999999 |
+| 13098 | 종이접기 | jongijeopgi | origami | 24946 |
+| 13099 | 종이팩 | jongipaek | karton | 999999 |
+| 13100 | 종이학 | jongihak | oritsuru | 999999 |
+| 13101 | 종이호랑이 | jongihorangi | harimau kertas | 999999 |
+| 13102 | 종점 | jongjeom | terminus | 19515 |
+| 13103 | 종족 | jongjok | ras | 4846 |
+| 13104 | 종지부 | jongjibu | masa | 25295 |
+| 13105 | 종착역 | jongchagyeok | terminal | 18969 |
+| 13106 | 종파 | jongpa | sekte | 18247 |
+| 13107 | 종합 | jonghap | sintesis | 1028 |
+| 13108 | 종형제 | jonghyeongje | sepupu | 999999 |
+| 13109 | 좆 | jot | burung | 3378 |
+| 13110 | 좆까 | jotkka | persetan | 999999 |
+| 13111 | 좆까라 | jotkkara | ngentot lu! | 999999 |
+| 13112 | 좆대가리 | jotdaegari | palkon | 999999 |
+| 13113 | 좆되다 | jotdoeda | mempersetan | 999999 |
+| 13114 | 좆물 | jotmul | peju | 999999 |
+| 13115 | 좆질 | jotjil | seks | 999999 |
+| 13116 | 좋다 | jota | baik | 245 |
+| 13117 | 좋든 싫든 간에 | joteun silteun gane | suka atau tidak | 999999 |
+| 13118 | 좋아 | joa | suka | 999999 |
+| 13119 | 좋아요 | joayo | suka | 999999 |
+| 13120 | 좋아요하다 | joayohada | suka | 999999 |
+| 13121 | 좋아하다 | joahada | suka | 999999 |
+| 13122 | 좋아해요 | joahaeyo | aku cinta kamu | 999999 |
+| 13123 | 좋은 | joeun | baik | 999999 |
+| 13124 | 좋은 아침 | joeun achim | selamat pagi | 999999 |
+| 13125 | 좋은 아침입니다 | joeun achimipnida | selamat pagi | 999999 |
+| 13126 | 좋은 여행 되세요 | joeun yeohaeng doeseyo | selamat jalan | 999999 |
+| 13127 | 좋은 여행 되십시오 | joeun yeohaeng doesipsio | selamat jalan | 999999 |
+| 13128 | 좋은 오후에요 | joeun ohueyo | selamat siang | 999999 |
+| 13129 | 좋은 저녁이에요 | joeun jeonyeogieyo | selamat malam | 999999 |
+| 13130 | 좋은 저녁입니다 | joeun jeonyeogipnida | selamat malam | 999999 |
+| 13131 | 좋은 하루 되세요 | joeun haru doeseyo | semoga harimu menyenangkan | 999999 |
+| 13132 | 좋은 하루 보내세요 | joeun haru bonaeseyo | semoga harimu menyenangkan | 999999 |
+| 13133 | 좌로들어 총 | jwarodeureo chong | hormat senjata | 999999 |
+| 13134 | 좌석 | jwaseok | tempat | 3646 |
+| 13135 | 좌약 | jwayak | supositoria | 999999 |
+| 13136 | 좌우명 | jwaumyeong | semboyan | 26365 |
+| 13137 | 좌익 | jwaik | sayap kiri | 11403 |
+| 13138 | 좌창 | jwachang | akne | 999999 |
+| 13139 | 좌측 | jwacheuk | kiri | 6493 |
+| 13140 | 좌현 | jwahyeon | pelabuhan | 999999 |
+| 13141 | 좌회전 하세요 | jwahoejeon haseyo | putar ke kiri | 999999 |
+| 13142 | 좡어 | jwangeo | bahasa zhuang | 999999 |
+| 13143 | 좡족 | jwangjok | bahasa zhuang | 999999 |
+| 13144 | 죄 | joe | kejahatan | 1450 |
+| 13145 | 죄를 짓다 | joereul jitda | dosa | 999999 |
+| 13146 | 죄송하다 | joesonghada | maaf | 999999 |
+| 13147 | 죄송합니다 | joesonghapnida | maaf | 999999 |
+| 13148 | 죄송해요 | joesonghaeyo | maaf | 999999 |
+| 13149 | 죄수 | joesu | terpidana | 8411 |
+| 13150 | 죄악 | joeak | cela | 9488 |
+| 13151 | 죄인 | joein | tahanan | 7055 |
+| 13152 | 죄책감 | joechaekgam | kesalahan | 6701 |
+| 13153 | 주 | ju | minggu | 46 |
+| 13154 | 주간 | jugan | hari | 1941 |
+| 13155 | 주검 | jugeom | mayat | 26734 |
+| 13156 | 주고도 | jugodo | lompat tinggi | 999999 |
+| 13157 | 주고받다 | jugobatda | pertukaran | 999999 |
+| 13158 | 주괴 | jugoe | batangan | 999999 |
+| 13159 | 주교 | jugyo | uskup | 8269 |
+| 13160 | 주구 | jugu | jimat | 999999 |
+| 13161 | 주권 | jugwon | kedaulatan | 7748 |
+| 13162 | 주근깨 | jugeunkkae | bintik | 999999 |
+| 13163 | 주기 | jugi | masa | 2385 |
+| 13164 | 주기율표 | jugiyulpyo | tabel periodik | 999999 |
+| 13165 | 주기표 | jugipyo | tabel periodik | 999999 |
+| 13166 | 주년 | junyeon | hari ulang tahun | 1309 |
+| 13167 | 주느비에브 | juneubiebeu | geneveva | 999999 |
+| 13168 | 주님 | junim | roh kudus | 999999 |
+| 13169 | 주님의 기도 | junimui gido | bapa kami | 999999 |
+| 13170 | 주다 | juda | beri | 999999 |
+| 13171 | 주도 | judo | inisiatif | 1684 |
+| 13172 | 주두 | judu | kapital | 999999 |
+| 13173 | 주둔지 | judunji | stasiun | 22415 |
+| 13174 | 주둥아리 | judungari | bacot | 999999 |
+| 13175 | 주둥이 | judungi | jungur | 16092 |
+| 13176 | 주름 | jureum | insang | 5751 |
+| 13177 | 주름지다 | jureumjida | kedut | 999999 |
+| 13178 | 주막 | jumak | rumah inap | 24604 |
+| 13179 | 주말 | jumal | akhir pekan | 1451 |
+| 13180 | 주머니 | jumeoni | saku | 3889 |
+| 13181 | 주먹 | jumeok | tinju | 4525 |
+| 13182 | 주먹가위 | jumeokgawi | gunting, batu, kertas | 999999 |
+| 13183 | 주목 | jumok | siap | 1832 |
+| 13184 | 주무랑마 | jumurangma | gunung everest | 999999 |
+| 13185 | 주무시다 | jumusida | tidur | 999999 |
+| 13186 | 주문 | jumun | mantra | 1259 |
+| 13187 | 주문하다 | jumunhada | aturan | 999999 |
+| 13188 | 주민 | jumin | warga | 1142 |
+| 13189 | 주바 | juba | juba | 999999 |
+| 13190 | 주방 | jubang | dapur | 4928 |
+| 13191 | 주변장치 | jubyeonjangchi | perangkat periferal | 999999 |
+| 13192 | 주보 | jubo | alkoholik | 21238 |
+| 13193 | 주부 | jubu | ibu rumah tangga | 4780 |
+| 13194 | 주사 | jusa | sinabar | 3700 |
+| 13195 | 주사기 | jusagi | semprotan | 22416 |
+| 13196 | 주사위 | jusawi | mati | 13458 |
+| 13197 | 주석 | juseok | ketua | 4689 |
+| 13198 | 주소 | juso | alamat | 845 |
+| 13199 | 주소창 | jusochang | bilah alamat | 999999 |
+| 13200 | 주술사 | jusulsa | dukun santet | 999999 |
+| 13201 | 주스 | juseu | jus | 6017 |
+| 13202 | 주식 | jusik | saham | 2348 |
+| 13203 | 주식시장 | jusiksijang | pasar saham | 999999 |
+| 13204 | 주식회사 | jusikhoesa | perseroan terbatas terbuka | 4526 |
+| 13205 | 주어 | jueo | subyek | 18250 |
+| 13206 | 주옥 | juok | permata | 999999 |
+| 13207 | 주요하다 | juyohada | terutama | 999999 |
+| 13208 | 주유소 | juyuso | stasiun bensin | 8134 |
+| 13209 | 주의 | juui | siap | 1360 |
+| 13210 | 주의깊다 | juuigipda | teliti | 999999 |
+| 13211 | 주의하다 | juuihada | menasihati | 999999 |
+| 13212 | 주인 | juin | tuan rumah | 1260 |
+| 13213 | 주인공 | juingong | protagonis | 1452 |
+| 13214 | 주일 | juil | minggu | 1385 |
+| 13215 | 주장하다 | jujanghada | bersikeras | 999999 |
+| 13216 | 주재관 | jujaegwan | atase | 999999 |
+| 13217 | 주전론 | jujeonron | jingoisme | 999999 |
+| 13218 | 주전자 | jujeonja | ketel | 16558 |
+| 13219 | 주정 | jujeong | jiwa | 23647 |
+| 13220 | 주정꾼 | jujeongkkun | pemabuk | 999999 |
+| 13221 | 주정뱅이 | jujeongbaengi | pemabuk | 999999 |
+| 13222 | 주제 | juje | tema | 1143 |
+| 13223 | 주제가 | jujega | lagu tema | 999999 |
+| 13224 | 주조하다 | jujohada | mint | 999999 |
+| 13225 | 주주 | juju | pemegang saham | 5450 |
+| 13226 | 주중 | jujung | hari biasa | 16803 |
+| 13227 | 주지사 | jujisa | gubernur | 7497 |
+| 13228 | 주차 | jucha | parkir | 4295 |
+| 13229 | 주차장 | juchajang | lapangan parkir | 5011 |
+| 13230 | 주차장 건물 | juchajang geonmul | gedung parkir | 999999 |
+| 13231 | 주차하다 | juchahada | parkir | 999999 |
+| 13232 | 주철 | jucheol | besi tuang | 999999 |
+| 13233 | 주크박스 | jukeubakseu | kotak juke | 999999 |
+| 13234 | 주키니 | jukini | zukini | 999999 |
+| 13235 | 주택 | jutaek | kediaman | 3156 |
+| 13236 | 주파수 변조 | jupasu byeonjo | modulasi frekuensi | 999999 |
+| 13237 | 주판 | jupan | abakus | 999999 |
+| 13238 | 주폭도 | jupokdo | lompat jauh | 999999 |
+| 13239 | 주피터 | jupiteo | yupiter | 999999 |
+| 13240 | 주해 | juhae | anotasi | 999999 |
+| 13241 | 주행거리계 | juhaenggeorigye | odometer | 999999 |
+| 13242 | 주황색 | juhwangsaek | jingga | 13058 |
+| 13243 | 죽 | juk | bubur | 179 |
+| 13244 | 죽고 | jukgo | mati | 999999 |
+| 13245 | 죽다 | jukda | mati | 999999 |
+| 13246 | 죽상동맥경화증 | juksangdongmaekgyeonghwajeung | aterosklerosis | 999999 |
+| 13247 | 죽순 | juksun | rebung | 999999 |
+| 13248 | 죽었나 | jugeotna | mati | 999999 |
+| 13249 | 죽었다 | jugeotda | mati | 999999 |
+| 13250 | 죽여 | 죽여 | membunuh | 3448 |
+| 13251 | 죽은 | jugeun | mati | 999999 |
+| 13252 | 죽은 링크 | jugeun ringkeu | pranala mati | 999999 |
+| 13253 | 죽은 사람 | jugeun saram | almarhum | 999999 |
+| 13254 | 죽음 | jugeum | kematian | 828 |
+| 13255 | 죽음의 파란 화면 | jugeumui paran hwamyeon | layar biru kematian | 999999 |
+| 13256 | 죽이다 | jugida | membunuh | 999999 |
+| 13257 | 준거성 | jungeoseong | subraksasa | 999999 |
+| 13258 | 준비 | junbi | persiapan | 336 |
+| 13259 | 준성 | junseong | kuasar | 999999 |
+| 13260 | 준위 | junwi | bintara tinggi | 999999 |
+| 13261 | 준주 | junju | wilayah | 999999 |
+| 13262 | 줄 | jul | baris | 146 |
+| 13263 | 줄기 | julgi | dahan | 5852 |
+| 13264 | 줄기러기 | julgireogi | angsa kepala bergaris | 999999 |
+| 13265 | 줄기세포 | julgisepo | sel induk | 9801 |
+| 13266 | 줄기차다 | julgichada | teguh | 999999 |
+| 13267 | 줄다리기 | juldarigi | tarik tali | 23352 |
+| 13268 | 줄무늬 | julmunui | grup | 14078 |
+| 13269 | 줄을 서다 | jureul seoda | antre | 999999 |
+| 13270 | 줄이다 | jurida | tutup | 999999 |
+| 13271 | 줄임표 | jurimpyo | tanda elipsis | 999999 |
+| 13272 | 줄자 | julja | pita ukur | 999999 |
+| 13273 | 줄타기 | jultagi | jalan tali | 999999 |
+| 13274 | 줄표 | julpyo | tanda hubung | 999999 |
+| 13275 | 중 | jung | di dalam | 88 |
+| 13276 | 중 하나 | jung hana | di antara | 999999 |
+| 13277 | 중간 | junggan | tengah | 1261 |
+| 13278 | 중간뇌 | junggannoe | otak tengah | 999999 |
+| 13279 | 중개인 | junggaein | makelar | 999999 |
+| 13280 | 중고 | junggo | bekas | 5356 |
+| 13281 | 중공 | junggong | pkc | 21240 |
+| 13282 | 중공업 | junggongeop | industri berat | 7619 |
+| 13283 | 중구 | junggu | eropa tengah | 4033 |
+| 13284 | 중국 | jungguk | tiongkok | 337 |
+| 13285 | 중국 대륙 | jungguk daeryuk | tiongkok daratan | 999999 |
+| 13286 | 중국 드라마 | jungguk deurama | dracin | 999999 |
+| 13287 | 중국 사람 | jungguk saram | orang tiongkok | 999999 |
+| 13288 | 중국말 | junggukmal | bahasa china | 999999 |
+| 13289 | 중국문명 | junggukmunmyeong | tionghoa | 999999 |
+| 13290 | 중국보통어 | junggukbotongeo | putonghua | 999999 |
+| 13291 | 중국식 | jungguksik | makanan tiongkok | 25298 |
+| 13292 | 중국어 | junggugeo | bahasa china | 3702 |
+| 13293 | 중국인 | junggugin | orang tiongkok | 5357 |
+| 13294 | 중국학 | junggukhak | sinologi | 999999 |
+| 13295 | 중금속 | junggeumsok | logam berat | 999999 |
+| 13296 | 중대 | jungdae | kompi | 3379 |
+| 13297 | 중독 | jungdok | adiksi | 2881 |
+| 13298 | 중독자 | jungdokja | pecandu | 15205 |
+| 13299 | 중동 | jungdong | timur tengah | 4527 |
+| 13300 | 중드 | jungdeu | dracin | 999999 |
+| 13301 | 중등학교 | jungdeunghakgyo | sekolah | 999999 |
+| 13302 | 중량 | jungryang | berat | 8414 |
+| 13303 | 중력 | jungryeok | gravitasi | 4296 |
+| 13304 | 중력파 | jungryeokpa | gelombang gravitasi | 999999 |
+| 13305 | 중령 | jungryeong | letnan kolonel | 7270 |
+| 13306 | 중립 | jungrip | netral | 6288 |
+| 13307 | 중립의 | jungribui | netral | 999999 |
+| 13308 | 중매인 | jungmaein | makcomblang | 999999 |
+| 13309 | 중모 | jungmo | bibi | 999999 |
+| 13310 | 중백의 | jungbaegui | superpli | 999999 |
+| 13311 | 중복 | jungbok | redundansi | 3890 |
+| 13312 | 중복성 | jungbokseong | redundansi | 999999 |
+| 13313 | 중사 | jungsa | sersan | 17292 |
+| 13314 | 중산계급 | jungsangyegeup | borjuis | 999999 |
+| 13315 | 중산모 | jungsanmo | topi derbi | 999999 |
+| 13316 | 중산모자 | jungsanmoja | topi derbi | 999999 |
+| 13317 | 중상 | jungsang | defamasi | 13255 |
+| 13318 | 중상주의 | jungsangjuui | merkantilisme | 999999 |
+| 13319 | 중석 | jungseok | wolfram | 999999 |
+| 13320 | 중선 | jungseon | garis berat | 999999 |
+| 13321 | 중성 | jungseong | netral | 11063 |
+| 13322 | 중성미자 | jungseongmija | neutrino | 999999 |
+| 13323 | 중성의 | jungseongui | netral | 999999 |
+| 13324 | 중성자별 | jungseongjabyeol | bintang neutron | 999999 |
+| 13325 | 중세 | jungse | abad pertengahan | 7057 |
+| 13326 | 중식 | jungsik | makanan tiongkok | 23036 |
+| 13327 | 중심 | jungsim | sentral | 649 |
+| 13328 | 중심부 | jungsimbu | inti | 9643 |
+| 13329 | 중압 | jungap | tekanan | 999999 |
+| 13330 | 중앙 | jungang | sentral | 1003 |
+| 13331 | 중앙 처리 장치 | jungang cheori jangchi | unit pengolah pusat | 999999 |
+| 13332 | 중앙아시아 | jungangasia | asia tengah | 23355 |
+| 13333 | 중앙아프리카 공화국 | jungangapeurika gonghwaguk | republik afrika tengah | 999999 |
+| 13334 | 중앙아프리카 제국 | jungangapeurika jeguk | kekaisaran afrika tengah | 999999 |
+| 13335 | 중앙유럽 | jungangyureop | eropa tengah | 999999 |
+| 13336 | 중앙은행 | jungangeunhaeng | bank sentral | 12497 |
+| 13337 | 중앙의 | jungangui | pertengahan | 999999 |
+| 13338 | 중요하다 | jungyohada | penting | 999999 |
+| 13339 | 중우정치 | jungujeongchi | oklokrasi | 999999 |
+| 13340 | 중위 | jungwi | letnan | 5451 |
+| 13341 | 중위수 | jungwisu | median | 999999 |
+| 13342 | 중장 | jungjang | letnan jenderal | 17763 |
+| 13343 | 중재 | jungjae | arbitrase | 6702 |
+| 13344 | 중재자 | jungjaeja | perantara | 25300 |
+| 13345 | 중좌 | jungjwa | letnan kolonel | 999999 |
+| 13346 | 중지 | jungji | jari tengah | 2935 |
+| 13347 | 중추신경계통 | jungchusingyeonggyetong | sistem saraf pusat | 999999 |
+| 13348 | 중탄산 소다 | jungtansan soda | natrium bikarbonat | 999999 |
+| 13349 | 중탄산조달 | jungtansanjodal | natrium bikarbonat | 999999 |
+| 13350 | 중편소설 | jungpyeonsoseol | novela | 999999 |
+| 13351 | 중학교 | junghakgyo | sekolah satu atap | 2691 |
+| 13352 | 중합효소 연쇄 반응 | junghaphyoso yeonswae baneung | reaksi berantai polimerase | 999999 |
+| 13353 | 중화 | junghwa | tionghoa | 8135 |
+| 13354 | 중화 타이베이 | junghwa taibei | tionghoa taipei | 999999 |
+| 13355 | 중화대북 | junghwadaebuk | tionghoa taipei | 999999 |
+| 13356 | 중화민국 | junghwaminguk | republik tiongkok | 999999 |
+| 13357 | 중화인민공화국 | junghwainmingonghwaguk | republik rakyat tiongkok | 999999 |
+| 13358 | 중환자실 | junghwanjasil | ruang perawatan intensif | 18742 |
+| 13359 | 쥐 | jwi | tikus | 1202 |
+| 13360 | 쥐다 | jwida | ambil | 999999 |
+| 13361 | 쥐며느리 | jwimyeoneuri | kutu kayu | 999999 |
+| 13362 | 즉석라면 | jeukseokramyeon | mi instan | 999999 |
+| 13363 | 즉석식품 | jeukseoksikpum | makanan cepat saji | 999999 |
+| 13364 | 즉위식 | jeugwisik | pemahkotaan | 999999 |
+| 13365 | 즐거운 성탄절 | jeulgeoun seongtanjeol | selamat hari natal | 999999 |
+| 13366 | 즐거움 | jeulgeoum | kesenangan | 5853 |
+| 13367 | 즐기다 | jeulgida | menikmati | 999999 |
+| 13368 | 즙 | jeup | getah | 9491 |
+| 13369 | 증강 현실 | jeunggang hyeonsil | realitas tertambah | 999999 |
+| 13370 | 증거 | jeunggeo | bukti | 1709 |
+| 13371 | 증거를 제시할 의무 | jeunggeoreul jesihal uimu | beban bukti | 999999 |
+| 13372 | 증권거래소 | jeunggwongeoraeso | bursa saham | 999999 |
+| 13373 | 증기 | jeunggi | uap | 12702 |
+| 13374 | 증기 터빈 | jeunggi teobin | turbin uap | 999999 |
+| 13375 | 증기선 | jeunggiseon | kapal uap | 999999 |
+| 13376 | 증력 장치 | jeungryeok jangchi | pembelian | 999999 |
+| 13377 | 증류수 | jeungryusu | air suling | 999999 |
+| 13378 | 증명 | jeungmyeong | pengesahan | 1766 |
+| 13379 | 증명서 | jeungmyeongseo | sertifikat | 8944 |
+| 13380 | 증명하다 | jeungmyeonghada | membuktikan | 999999 |
+| 13381 | 증상 | jeungsang | gejala | 2252 |
+| 13382 | 증서 | jeungseo | sertifikat | 12703 |
+| 13383 | 증손 | jeungson | cicit | 999999 |
+| 13384 | 증수회 | jeungsuhoe | gratifikasi | 999999 |
+| 13385 | 증언 | jeungeon | kesaksian | 3380 |
+| 13386 | 증언대 | jeungeondae | berdiri | 999999 |
+| 13387 | 증오 | jeungo | kebencian | 6289 |
+| 13388 | 증오심 | jeungosim | kebencian | 999999 |
+| 13389 | 증인 | jeungin | saksi | 5452 |
+| 13390 | 증조모 | jeungjomo | nenek buyut | 999999 |
+| 13391 | 증조부 | jeungjobu | kakek buyut | 999999 |
+| 13392 | 증폭기 | jeungpokgi | amplifier | 22423 |
+| 13393 | 증회 | jeunghoe | penyuapan | 999999 |
+| 13394 | 증후 | jeunghu | gejala | 999999 |
+| 13395 | 증후군 | jeunghugun | sindrom | 4609 |
+| 13396 | 지 | ji | anggota | 23 |
+| 13397 | 지 말다 | ji malda | jangan | 999999 |
+| 13398 | 지각 | jigak | terlambat | 4297 |
+| 13399 | 지각하다 | jigakhada | terlambat | 999999 |
+| 13400 | 지갑 | jigap | dompet | 3820 |
+| 13401 | 지게차 | jigecha | truk angkat susun | 999999 |
+| 13402 | 지구 | jigu | bumi | 783 |
+| 13403 | 지구 온난화 | jigu onnanhwa | pemanasan global | 999999 |
+| 13404 | 지구물리학 | jigumulrihak | geofisika | 999999 |
+| 13405 | 지구본 | jigubon | globe | 999999 |
+| 13406 | 지구의 | jiguui | globe | 999999 |
+| 13407 | 지구인 | jiguin | makhluk bumi | 26741 |
+| 13408 | 지구조 | jigujo | cahaya bumi | 999999 |
+| 13409 | 지구주의 | jigujuui | globalisme | 999999 |
+| 13410 | 지국 | jiguk | dahan | 18004 |
+| 13411 | 지금 | jigeum | sekarang | 111 |
+| 13412 | 지금부터 | jigeumbuteo | untuk kedepannya | 999999 |
+| 13413 | 지껄이다 | jikkeorida | mengobrol | 999999 |
+| 13414 | 지나가다 | jinagada | masa lalu | 999999 |
+| 13415 | 지나다 | jinada | masa lalu | 999999 |
+| 13416 | 지난 | jinan | terakhir | 765 |
+| 13417 | 지난밤 | jinanbam | kemarin malam | 999999 |
+| 13418 | 지내 | jinae | bertemu | 1262 |
+| 13419 | 지네 | jine | kelabang | 8416 |
+| 13420 | 지느러미 | jineureomi | sirip | 22736 |
+| 13421 | 지능 | jineung | intelek | 5360 |
+| 13422 | 지다 | jida | kalah | 26372 |
+| 13423 | 지대 | jidae | zona | 3217 |
+| 13424 | 지도 | jido | peta | 829 |
+| 13425 | 지도 제작자 | jido jejakja | kartografer | 999999 |
+| 13426 | 지도력 | jidoryeok | kepemimpinan | 21242 |
+| 13427 | 지도자 | jidoja | ketua | 2183 |
+| 13428 | 지도책 | jidochaek | atlas | 999999 |
+| 13429 | 지도학 | jidohak | kartografi | 999999 |
+| 13430 | 지라 | jira | limpa | 11065 |
+| 13431 | 지렁이 | jireongi | cacing tanah | 20654 |
+| 13432 | 지레 | jire | tuas | 999999 |
+| 13433 | 지렛대 | jiretdae | pembelian | 999999 |
+| 13434 | 지력 | jiryeok | intelek | 21243 |
+| 13435 | 지뢰 | jiroe | ranjau | 8272 |
+| 13436 | 지름 | jireum | diameter | 7498 |
+| 13437 | 지리학 | jirihak | geografi | 23040 |
+| 13438 | 지리학의 | jirihagui | geografis | 999999 |
+| 13439 | 지리학자 | jirihakja | ahli geografi | 999999 |
+| 13440 | 지린 | jirin | jilin | 999999 |
+| 13441 | 지명하다 | jimyeonghada | menunjuk | 999999 |
+| 13442 | 지명학 | jimyeonghak | toponimi | 999999 |
+| 13443 | 지문 | jimun | sidik jari | 5753 |
+| 13444 | 지방 | jibang | lemak | 610 |
+| 13445 | 지방간 | jibanggan | perlemakan hati | 999999 |
+| 13446 | 지방산 | jibangsan | asam lemak | 15210 |
+| 13447 | 지방자치제도 | jibangjachijedo | lokalisme | 999999 |
+| 13448 | 지방제도 | jibangjedo | lokalisme | 999999 |
+| 13449 | 지방화 | jibanghwa | pelokalan | 999999 |
+| 13450 | 지배인 | jibaein | manajer | 25666 |
+| 13451 | 지배자 | jibaeja | penguasa | 13258 |
+| 13452 | 지분 | jibun | saham | 5012 |
+| 13453 | 지불 | jibul | pembayaran | 3054 |
+| 13454 | 지불인 | jiburin | pembayar | 999999 |
+| 13455 | 지불하다 | jibulhada | membayar | 999999 |
+| 13456 | 지붕 | jibung | atap | 3578 |
+| 13457 | 지브랄타르 | jibeuraltareu | gibraltar | 999999 |
+| 13458 | 지브롤터 | jibeurolteo | gibraltar | 999999 |
+| 13459 | 지브롤터 해협 | jibeurolteo haehyeop | selat gibraltar | 999999 |
+| 13460 | 지사 | jisa | gubernur | 2349 |
+| 13461 | 지상호케이경기 | jisanghokeigyeonggi | hoki lapangan | 999999 |
+| 13462 | 지성 | jiseong | intelek | 5546 |
+| 13463 | 지세 | jise | topografi | 999999 |
+| 13464 | 지속되다 | jisokdoeda | terakhir | 999999 |
+| 13465 | 지속발기증 | jisokbalgijeung | priapisme | 999999 |
+| 13466 | 지속적으로 | jisokjeogeuro | terus-menerus | 999999 |
+| 13467 | 지수 | jisu | eksponen | 2184 |
+| 13468 | 지수 평활법 | jisu pyeonghwalbeop | penghalusan eksponensial | 999999 |
+| 13469 | 지시약 | jisiyak | indikator | 999999 |
+| 13470 | 지식 | jisik | pengetahuan | 1546 |
+| 13471 | 지식인 | jisigin | cendekiawan | 999999 |
+| 13472 | 지역 | jiyeok | kawasan | 198 |
+| 13473 | 지연 | jiyeon | keterlambatan | 4222 |
+| 13474 | 지연행동 | jiyeonhaengdong | penundaan | 999999 |
+| 13475 | 지오이드 | jioideu | geoid | 999999 |
+| 13476 | 지옥 | jiok | neraka | 2745 |
+| 13477 | 지우개 | jiugae | penghapus | 17051 |
+| 13478 | 지원 | jiwon | tunjangan | 426 |
+| 13479 | 지원군 | jiwongun | sukarelawan | 18005 |
+| 13480 | 지원병 | jiwonbyeong | sukarelawan | 999999 |
+| 13481 | 지원자 | jiwonja | sukarelawan | 9364 |
+| 13482 | 지위 | jiwi | fungsi | 3771 |
+| 13483 | 지은이 | jieuni | pengarang | 999999 |
+| 13484 | 지인 | jiin | kenalan | 3507 |
+| 13485 | 지적 설계 | jijeok seolgye | intelligent design | 999999 |
+| 13486 | 지적재산 | jijeokjaesan | kekayaan intelektual | 999999 |
+| 13487 | 지점 | jijeom | dahan | 1872 |
+| 13488 | 지주 | jiju | labah | 7271 |
+| 13489 | 지주회사 | jijuhoesa | perusahaan pengendali | 19239 |
+| 13490 | 지중해 | jijunghae | laut mediterania | 6933 |
+| 13491 | 지지 | jiji | penyangga | 1264 |
+| 13492 | 지지자 | jijija | pendukung | 5265 |
+| 13493 | 지지하다 | jijihada | mendukung | 999999 |
+| 13494 | 지진 | jijin | gempa bumi | 1685 |
+| 13495 | 지진학 | jijinhak | seismologi | 999999 |
+| 13496 | 지진해일 | jijinhaeil | tsunami | 999999 |
+| 13497 | 지질 | jijil | lipida | 8684 |
+| 13498 | 지질하다 | jijilhada | (orang) brengsek | 999999 |
+| 13499 | 지질학 | jijilhak | geologi | 21245 |
+| 13500 | 지참금 | jichamgeum | harta sesan | 999999 |
+| 13501 | 지천사 | jicheonsa | kerub | 999999 |
+| 13502 | 지철기 | jicheolgi | jepretan | 999999 |
+| 13503 | 지체 | jiche | keterlambatan | 6191 |
+| 13504 | 지층 | jicheung | formasi | 22740 |
+| 13505 | 지치 | jichi | gigi bungsu | 7060 |
+| 13506 | 지침 | jichim | panduan | 7169 |
+| 13507 | 지침서 | jichimseo | panduan | 21552 |
+| 13508 | 지키다 | jikida | simpan | 999999 |
+| 13509 | 지탱축 | jitaengchuk | grup | 999999 |
+| 13510 | 지팡이 | jipangi | tongkat | 8418 |
+| 13511 | 지퍼 | jipeo | resleting | 8685 |
+| 13512 | 지평선 | jipyeongseon | kaki langit | 12498 |
+| 13513 | 지평의 | jipyeongui | horisontal | 999999 |
+| 13514 | 지폐 | jipye | uang kertas | 13260 |
+| 13515 | 지표 | jipyo | pemandu | 5855 |
+| 13516 | 지하도 | jihado | lintas bawah | 999999 |
+| 13517 | 지하드 | jihadeu | jihad | 999999 |
+| 13518 | 지하수 | jihasu | air tanah | 16561 |
+| 13519 | 지하실 | jihasil | bawah tanah | 16562 |
+| 13520 | 지하철 | jihacheol | kereta api bawah tanah | 2018 |
+| 13521 | 지하출입구 | jihachuripgu | kawasan | 999999 |
+| 13522 | 지혈 | jihyeol | hemostasis | 20655 |
+| 13523 | 지협 | jihyeop | daratan sempit | 999999 |
+| 13524 | 지형 | jihyeong | medan | 4610 |
+| 13525 | 지혜 | jihye | kebijaksanaan | 4376 |
+| 13526 | 지혜롭다 | jihyeropda | bijaksana | 999999 |
+| 13527 | 지휘 | jihwi | arah | 3508 |
+| 13528 | 지휘관 | jihwigwan | panglima | 6497 |
+| 13529 | 지휘봉 | jihwibong | pentungan | 999999 |
+| 13530 | 지휘자 | jihwija | konduktor | 9936 |
+| 13531 | 직 | jik | ofisi | 1265 |
+| 13532 | 직감 | jikgam | intuisi | 13261 |
+| 13533 | 직경 | jikgyeong | diameter | 10393 |
+| 13534 | 직관 | jikgwan | intuisi | 9494 |
+| 13535 | 직관적 | jikgwanjeok | intuitif | 999999 |
+| 13536 | 직기 | jikgi | alat tenun | 999999 |
+| 13537 | 직류 | jikryu | arus searah | 24609 |
+| 13538 | 직무 | jikmu | peran | 3822 |
+| 13539 | 직물 | jikmul | kain | 12872 |
+| 13540 | 직분 | jikbun | fungsi | 999999 |
+| 13541 | 직불 카드 | jikbul kadeu | kartu debit | 999999 |
+| 13542 | 직사각형 | jiksagakhyeong | persegi panjang | 999999 |
+| 13543 | 직승기 | jikseunggi | helikopter | 999999 |
+| 13544 | 직승비행기 | jikseungbihaenggi | helikopter | 999999 |
+| 13545 | 직업 | jigeop | kerjaan | 1573 |
+| 13546 | 직업안전보건 | jigeobanjeonbogeon | kesehatan dan keselamatan kerja | 999999 |
+| 13547 | 직원 | jigwon | pegawai | 1361 |
+| 13548 | 직위 | jigwi | fungsi | 10243 |
+| 13549 | 직장 | jikjang | rektum | 1873 |
+| 13550 | 직접의 | jikjeobui | menyutradarai | 999999 |
+| 13551 | 직접적 | jikjeopjeok | menyutradarai | 999999 |
+| 13552 | 직접화법 | jikjeophwabeop | wacana langsung | 999999 |
+| 13553 | 진 | jin | jins | 242 |
+| 13554 | 진가를 알다 | jingareul alda | menghargai | 999999 |
+| 13555 | 진공 | jingong | hampa udara | 8274 |
+| 13556 | 진공청소기 | jingongcheongsogi | penghisap debu | 999999 |
+| 13557 | 진급 | jingeup | kenaikan pangkat | 15419 |
+| 13558 | 진단 | jindan | diagnosis | 2779 |
+| 13559 | 진달래 | jindalrae | saliyah | 18007 |
+| 13560 | 진동 | jindong | vibrasi | 4690 |
+| 13561 | 진동수 | jindongsu | frekuensi | 999999 |
+| 13562 | 진드기 | jindeugi | caplak | 18008 |
+| 13563 | 진리 | jinri | biner | 3647 |
+| 13564 | 진성 | jinseong | merkurius | 11575 |
+| 13565 | 진술 | jinsul | pernyataan | 4223 |
+| 13566 | 진실 | jinsil | kebenaran | 1574 |
+| 13567 | 진실게임 | jinsilgeim | jujur berani | 999999 |
+| 13568 | 진실의 | jinsirui | benar | 999999 |
+| 13569 | 진실하다 | jinsilhada | ikhlas | 999999 |
+| 13570 | 진압 | jinap | represi | 5548 |
+| 13571 | 진앙 | jinang | episenter | 999999 |
+| 13572 | 진원 | jinwon | hiposentrum | 16808 |
+| 13573 | 진자 | jinja | bandul | 17768 |
+| 13574 | 진정제 | jinjeongje | obat penenang | 999999 |
+| 13575 | 진주 | jinju | mutiara | 3707 |
+| 13576 | 진주모 | jinjumo | indung mutiara | 999999 |
+| 13577 | 진주층 | jinjucheung | indung mutiara | 999999 |
+| 13578 | 진지 | jinji | makanan | 2447 |
+| 13579 | 진짜 | jinjja | ajigila! | 221 |
+| 13580 | 진짜의 | jinjjaui | tulen | 999999 |
+| 13581 | 진찰 | jinchal | pemeriksaan | 17053 |
+| 13582 | 진취력 | jinchwiryeok | inisiatif | 999999 |
+| 13583 | 진취성 | jinchwiseong | inisiatif | 999999 |
+| 13584 | 진통제 | jintongje | analgesik | 11928 |
+| 13585 | 진폐 | jinpye | pneumokoniosis | 999999 |
+| 13586 | 진폐증 | jinpyejeung | pneumokoniosis | 999999 |
+| 13587 | 진폭 조음 | jinpok joeum | modulasi amplitudo | 999999 |
+| 13588 | 진핵생물 | jinhaeksaengmul | eukaryota | 999999 |
+| 13589 | 진행자 | jinhaengja | penyiar | 10698 |
+| 13590 | 진형 | jinhyeong | formasi | 23359 |
+| 13591 | 진혼가 | jinhonga | rekuiem | 999999 |
+| 13592 | 진화 | jinhwa | evolusi | 2254 |
+| 13593 | 진화발생생물학 | jinhwabalsaengsaengmulhak | biologi perkembangan evolusioner | 999999 |
+| 13594 | 진화생물학 | jinhwasaengmulhak | biologi evolusioner | 999999 |
+| 13595 | 진흙 | jinheuk | lumpur | 10092 |
+| 13596 | 진흙 사태 | jinheuk satae | lumpur longsor | 999999 |
+| 13597 | 질 | jil | kualitas | 427 |
+| 13598 | 질량 | jilryang | misa | 8813 |
+| 13599 | 질량 중심 | jilryang jungsim | titik berat | 999999 |
+| 13600 | 질량수 | jilryangsu | nomor massa | 999999 |
+| 13601 | 질문 | jilmun | pertanyaan | 611 |
+| 13602 | 질문 있다 | jilmun itda | saya punya pertanyaan | 999999 |
+| 13603 | 질문 있습니다 | jilmun itseupnida | saya punya pertanyaan | 999999 |
+| 13604 | 질문 있어요 | jilmun isseoyo | saya punya pertanyaan | 999999 |
+| 13605 | 질문하다 | jilmunhada | tanya | 999999 |
+| 13606 | 질병 | jilbyeong | penyakit | 2653 |
+| 13607 | 질산 | jilsan | asam nitrat | 999999 |
+| 13608 | 질서 | jilseo | aturan | 3580 |
+| 13609 | 질소 | jilso | nitrogen | 9072 |
+| 13610 | 질책하다 | jilchaekhada | menegur | 999999 |
+| 13611 | 질투 | jiltu | dengki | 4454 |
+| 13612 | 짐 | jim | kekalahan | 1204 |
+| 13613 | 짐바브웨 | jimbabeuwe | zimbabwe | 24286 |
+| 13614 | 짐수레 | jimsure | kereta | 999999 |
+| 13615 | 짐승 | jimseung | buas | 3510 |
+| 13616 | 짐치 | jimchi | kimci | 999999 |
+| 13617 | 집 | jip | rumah | 147 |
+| 13618 | 집게 | jipge | forsep | 21248 |
+| 13619 | 집게발 | jipgebal | cakar | 999999 |
+| 13620 | 집게손가락 | jipgesongarak | jari telunjuk | 999999 |
+| 13621 | 집단 | jipdan | komunitas | 1611 |
+| 13622 | 집단 면역 | jipdan myeonyeok | kekebalan kawanan | 999999 |
+| 13623 | 집단살해 | jipdansalhae | pembantaian | 999999 |
+| 13624 | 집단학살 | jipdanhaksal | pembantaian | 999999 |
+| 13625 | 집도마뱀붙이 | jipdomabaembuti | cecak kayu | 999999 |
+| 13626 | 집도의 | jipdoui | dokter bedah | 999999 |
+| 13627 | 집사 | jipsa | pelayan | 6290 |
+| 13628 | 집사람 | jipsaram | istri | 24962 |
+| 13629 | 집에 | jibe | rumah | 26945 |
+| 13630 | 집으로 | jibeuro | rumah | 999999 |
+| 13631 | 집적 회로 | jipjeok hoero | sirkuit terpadu | 999999 |
+| 13632 | 집전장치 | jipjeonjangchi | pantograf | 999999 |
+| 13633 | 집주인 | jipjuin | tuan tanah | 999999 |
+| 13634 | 집중 | jipjung | pumpunan | 1205 |
+| 13635 | 집중 치료실 | jipjung chiryosil | ruang perawatan intensif | 999999 |
+| 13636 | 집중력 | jipjungryeok | konsentrasi | 10699 |
+| 13637 | 집중하다 | jipjunghada | titik api | 999999 |
+| 13638 | 집쥐 | jipjwi | tikus got | 999999 |
+| 13639 | 집참새 | jipchamsae | burung gereja | 999999 |
+| 13640 | 집필 | jippil | penulisan | 7754 |
+| 13641 | 집합 | jiphap | himpunan | 6499 |
+| 13642 | 집합론 | jiphapron | teori himpunan | 999999 |
+| 13643 | 집행관 | jiphaenggwan | juru sita | 999999 |
+| 13644 | 집회 | jiphoe | unjuk rasa | 2545 |
+| 13645 | 짓다 | jitda | membangun | 999999 |
+| 13646 | 짓이기다 | jisigida | gebetan | 999999 |
+| 13647 | 징 | jing | gong | 3648 |
+| 13648 | 징거미 | jinggeomi | udang | 999999 |
+| 13649 | 징고이즘 | jinggoijeum | jingoisme | 999999 |
+| 13650 | 징벌 | jingbeol | hukuman | 18011 |
+| 13651 | 징벌하다 | jingbeolhada | menghukum | 999999 |
+| 13652 | 징병 | jingbyeong | wajib militer | 999999 |
+| 13653 | 징집병 | jingjipbyeong | rekrut | 999999 |
+| 13654 | 징후 | jinghu | gejala | 8950 |
+| 13655 | 짖다 | jitda | menggonggong | 999999 |
+| 13656 | 짙다 | jitda | kental | 999999 |
+| 13657 | 짚 | jip | jerami | 4455 |
+| 13658 | 짜다 | jjada | menenun | 999999 |
+| 13659 | 짜리 | jjari | tsar | 1979 |
+| 13660 | 짜임새 | jjaimsae | konteks | 26019 |
+| 13661 | 짝맞추기 | jjakmatchugi | tebakan | 999999 |
+| 13662 | 짝사랑 | jjaksarang | cinta tak berbalas | 8814 |
+| 13663 | 짝수의 | jjaksuui | rata | 999999 |
+| 13664 | 짠 | jjan | pelit | 6111 |
+| 13665 | 짠지 | jjanji | kimci | 999999 |
+| 13666 | 짧게 | jjalge | pendek | 999999 |
+| 13667 | 짧다 | jjalda | pendek | 999999 |
+| 13668 | 짧은 | jjalbeun | kependekan (dari) | 999999 |
+| 13669 | 짧은바늘 | jjalbeunbaneul | jarum jam | 999999 |
+| 13670 | 짧은부리참돌고래 | jjalbeunburi chamdolgorae | lumba-lumba | 999999 |
+| 13671 | 짬 | jjam | ruang | 17300 |
+| 13672 | 짬찌 | jjamjji | memek | 999999 |
+| 13673 | 짱깨 | jjangkkae | cina | 999999 |
+| 13674 | 짱꼴라 | jjangkkolra | cina | 999999 |
+| 13675 | 쩐다 | jjeonda | keren | 999999 |
+| 13676 | 쩨마 | jjema | tema | 999999 |
+| 13677 | 쪼리 | jjori | sandal jepit | 999999 |
+| 13678 | 쪽 | jjok | halaman | 514 |
+| 13679 | 쪽빛 | jjokbit | biru | 999999 |
+| 13680 | 쪽쪽이 | jjokjjogi | dot | 999999 |
+| 13681 | 쫄보 | jjolbo | memek | 999999 |
+| 13682 | 쫑즈 | jjongjeu | bacang | 999999 |
+| 13683 | 쫓다 | jjotda | mengejar | 999999 |
+| 13684 | 쭈그리다 | jjugeurida | gesper | 999999 |
+| 13685 | 쭉 | jjuk | sepanjang | 3956 |
+| 13686 | 쯔르나고라 | jjeureunagora | montenegro | 999999 |
+| 13687 | 쯤 | jjeum | sekitar | 687 |
+| 13688 | 쯧쯧 | jjeutjjeut | ckckck | 999999 |
+| 13689 | 찌푸리다 | jjipurida | memotong rumput | 999999 |
+| 13690 | 찍다 | jjikda | foto | 999999 |
+| 13691 | 찜기 | jjimgi | kapal uap | 999999 |
+| 13692 | 찜통 | jjimtong | kapal uap | 999999 |
+| 13693 | 찡그리다 | jjinggeurida | memotong rumput | 999999 |
+| 13694 | 찢기다 | jjitgida | robek | 999999 |
+| 13695 | 찢다 | jjitda | robek | 999999 |
+| 13696 | 찢어내다 | jjijeonaeda | robek | 999999 |
+| 13697 | 차 | cha | mobil | 142 |
+| 13698 | 차 열쇠 | cha yeolsoe | kunci mobil | 999999 |
+| 13699 | 차 의식 | cha uisik | upacara teh | 999999 |
+| 13700 | 차 키 | cha ki | kunci mobil | 999999 |
+| 13701 | 차 한 잔 | cha han jan | teh | 999999 |
+| 13702 | 차가타이 | chagatai | chagatai | 999999 |
+| 13703 | 차가타이어 | chagataieo | chagatai | 999999 |
+| 13704 | 차갑다 | chagapda | dingin | 999999 |
+| 13705 | 차고 | chago | garasi | 14315 |
+| 13706 | 차관 | chagwan | menteri muda | 5932 |
+| 13707 | 차금 | chageum | utang | 999999 |
+| 13708 | 차기 | chagi | tendangan | 4850 |
+| 13709 | 차다 | chada | dingin | 999999 |
+| 13710 | 차단기 | chadangi | pemutus daya | 22115 |
+| 13711 | 차도 | chado | jalur | 17771 |
+| 13712 | 차량 | charyang | kendaraan | 899 |
+| 13713 | 차량 번호판 | charyang beonhopan | pelat | 999999 |
+| 13714 | 차례 | charye | giliran | 1175 |
+| 13715 | 차륜 | charyun | roda | 999999 |
+| 13716 | 차르 | chareu | tsar | 999999 |
+| 13717 | 차마당 | chamadang | lapangan parkir | 999999 |
+| 13718 | 차별 | chabyeol | diskriminasi | 1453 |
+| 13719 | 차수 | chasu | sarjana | 25676 |
+| 13720 | 차슈 | chasyu | babi panggang merah | 999999 |
+| 13721 | 차예단 | chayedan | telur pindang | 999999 |
+| 13722 | 차요테 | chayote | labu siam | 999999 |
+| 13723 | 차용어 | chayongeo | kata serapan | 999999 |
+| 13724 | 차용자 | chayongja | peminjam | 999999 |
+| 13725 | 차원 | chawon | matra | 1575 |
+| 13726 | 차이 | chai | perbedaan | 751 |
+| 13727 | 차이나드레스 | chainadeureseu | congsam | 999999 |
+| 13728 | 차이나타운 | chainataun | pecinan | 18504 |
+| 13729 | 차이니스 타이베이 | chainiseu taibei | tionghoa taipei | 999999 |
+| 13730 | 차이브 | chaibeu | lokio | 999999 |
+| 13731 | 차이콥스키 | chaikopseuki | tchaikovsky | 999999 |
+| 13732 | 차임 | chaim | sewa | 26022 |
+| 13733 | 차장 | chajang | kondektur | 6501 |
+| 13734 | 차점자 | chajeomja | juara kedua | 999999 |
+| 13735 | 차주전자 | chajujeonja | poci | 999999 |
+| 13736 | 차징 | chajing | biaya | 999999 |
+| 13737 | 차축 | chachuk | gandar | 999999 |
+| 13738 | 차크라 | chakeura | cakra | 999999 |
+| 13739 | 차트 | chateu | diagram | 1362 |
+| 13740 | 차표 | chapyo | tiket | 999999 |
+| 13741 | 착각 | chakgak | kesalahan | 3957 |
+| 13742 | 착륙 | chakryuk | pendaratan | 5014 |
+| 13743 | 착수금 | chaksugeum | uang muka | 999999 |
+| 13744 | 착신음 | chaksineum | nada dering | 999999 |
+| 13745 | 착암기 | chagamgi | palu godam | 999999 |
+| 13746 | 착오 | chago | kesalahan | 10093 |
+| 13747 | 착즙기 | chakjeupgi | pengejus | 999999 |
+| 13748 | 착하다 | chakhada | baik | 999999 |
+| 13749 | 착함 | chakham | baik | 999999 |
+| 13750 | 찬가 | changa | gita puja | 999999 |
+| 13751 | 찬미가 | chanmiga | gita puja | 999999 |
+| 13752 | 찬송가 | chansongga | gita puja | 19243 |
+| 13753 | 찬스 | chanseu | kesempatan | 9366 |
+| 13754 | 찬장 | chanjang | lemari | 999999 |
+| 13755 | 찰흙 | chalheuk | tanah liat | 999999 |
+| 13756 | 참 | cham | sangat | 379 |
+| 13757 | 참가 | chamga | keikutsertaan | 1145 |
+| 13758 | 참가자 | chamgaja | peserta | 3266 |
+| 13759 | 참가하다 | chamgahada | ambil bagian | 999999 |
+| 13760 | 참거짓 | chamgeojit | biner | 999999 |
+| 13761 | 참고 | chamgo | rujukan | 766 |
+| 13762 | 참고래 | chamgorae | ikan paus | 999999 |
+| 13763 | 참깨 | chamkkae | wijen | 20659 |
+| 13764 | 참나무속 | chamnamusok | ek | 999999 |
+| 13765 | 참다 | chamda | ambil | 999999 |
+| 13766 | 참대순 | chamdaesun | rebung | 999999 |
+| 13767 | 참되다 | chamdoeda | benar | 999999 |
+| 13768 | 참별고기 | chambyeolgogi | ikan | 999999 |
+| 13769 | 참빗 | cham bit | sisir | 999999 |
+| 13770 | 참사 | chamsa | bencana | 4692 |
+| 13771 | 참새 | chamsae | burung gereja | 15669 |
+| 13772 | 참수 | chamsu | pemancungan | 19530 |
+| 13773 | 참을성 | chameulseong | kesabaran | 23660 |
+| 13774 | 참을성 있는 | chameulseong itneun | sabar | 999999 |
+| 13775 | 참조 | chamjo | rujukan | 2390 |
+| 13776 | 참호 | chamho | palung | 20937 |
+| 13777 | 참회 | chamhoe | pengakuan | 17055 |
+| 13778 | 찹 수이 | chap sui | capcai | 999999 |
+| 13779 | 찹쌀 | chapssal | beras ketan | 22119 |
+| 13780 | 찻숟가락 | chatsutgarak | sendok teh | 999999 |
+| 13781 | 찻잎 | chasip | teh | 999999 |
+| 13782 | 찻잔 | chatjan | cawan | 21555 |
+| 13783 | 찻주전자 | chatjujeonja | poci | 999999 |
+| 13784 | 찻집 | chatjip | kedai teh | 18260 |
+| 13785 | 창 | chang | ventilasi | 1454 |
+| 13786 | 창강 | changgang | sungai panjang | 999999 |
+| 13787 | 창고 | changgo | gudang | 4095 |
+| 13788 | 창공 | changgong | langit | 999999 |
+| 13789 | 창구 | changgu | ventilasi | 9804 |
+| 13790 | 창녀 | changnyeo | pekerja seks komersial | 11409 |
+| 13791 | 창던지기 | changdeonjigi | lempar lembing | 999999 |
+| 13792 | 창립 | changrip | yayasan | 5184 |
+| 13793 | 창립자 | changripja | peletak dasar | 19245 |
+| 13794 | 창문 | changmun | ventilasi | 3584 |
+| 13795 | 창백한 | changbaekhan | pucat | 999999 |
+| 13796 | 창설 | changseol | yayasan | 9367 |
+| 13797 | 창설자 | changseolja | peletak dasar | 999999 |
+| 13798 | 창세기 | changsegi | kitab kejadian | 12875 |
+| 13799 | 창의력 | changuiryeok | kreativitas | 18505 |
+| 13800 | 창자 | changja | usus | 21255 |
+| 13801 | 창작 | changjak | penciptaan | 2991 |
+| 13802 | 창작물 | changjakmul | ciptaan | 16812 |
+| 13803 | 창작품 | changjakpum | ciptaan | 999999 |
+| 13804 | 창조 | changjo | penciptaan | 2097 |
+| 13805 | 창조력 | changjoryeok | kreativitas | 999999 |
+| 13806 | 창조자 | changjoja | kreator | 19806 |
+| 13807 | 창조하다 | changjohada | menciptakan | 999999 |
+| 13808 | 찾기 | chatgi | mencari | 999999 |
+| 13809 | 찾다 | chatda | mencari | 999999 |
+| 13810 | 찾아가다 | chajagada | kunjung | 999999 |
+| 13811 | 채가다 | chaegada | menculik | 999999 |
+| 13812 | 채권 | chaegwon | obligasi | 6112 |
+| 13813 | 채권자 | chaegwonja | kreditor | 11759 |
+| 13814 | 채널 | chaeneol | stasiun | 1421 |
+| 13815 | 채널 제도 | chaeneol jedo | kepulauan channel | 999999 |
+| 13816 | 채석장 | chaeseokjang | tambang | 999999 |
+| 13817 | 채소 | chaeso | sayuran | 6705 |
+| 13818 | 채심 | chaesim | sawi hijau | 999999 |
+| 13819 | 채용 | chaeyong | rekrutmen | 3113 |
+| 13820 | 채우다 | chaeuda | penuh | 999999 |
+| 13821 | 채찍 | chaejjik | cambuk | 12877 |
+| 13822 | 채찍질하다 | chaejjikjilhada | mencambuk | 999999 |
+| 13823 | 채층 | chaecheung | kromosfer | 999999 |
+| 13824 | 채팅 | chaeting | obrolan | 3450 |
+| 13825 | 채팅방 | chaetingbang | ruang ngobrol | 999999 |
+| 13826 | 채플 | chaepeul | kapel | 22120 |
+| 13827 | 책 | chaek | buku | 484 |
+| 13828 | 책꽂이 | chaekkkoji | rak buku | 999999 |
+| 13829 | 책방 | chaekbang | toko buku | 19807 |
+| 13830 | 책벌레 | chaekbeolre | kutu buku | 999999 |
+| 13831 | 책상 | 책상 | meja | 3512 |
+| 13832 | 책을 | chaegeul | buku | 26947 |
+| 13833 | 책의 고정축 | chaegui gojeongchuk | grup | 999999 |
+| 13834 | 책임 | chaegim | tanggung jawab | 882 |
+| 13835 | 책임 있는 | chaegim itneun | bertanggung jawab | 999999 |
+| 13836 | 책장 | chaekjang | rak buku | 9649 |
+| 13837 | 챌린지 | chaelrinji | tantangan | 6113 |
+| 13838 | 챔피언 | chaempieon | pemenang | 2147 |
+| 13839 | 챔피언십 | chaempieonsip | kejuaraan | 8688 |
+| 13840 | 처격 | cheogyeok | lokatif | 999999 |
+| 13841 | 처녀 | cheonyeo | gadis | 5934 |
+| 13842 | 처럼 | cheoreom | seperti | 199 |
+| 13843 | 처리 | cheori | transaksi | 736 |
+| 13844 | 처방 | cheobang | resep | 5186 |
+| 13845 | 처방전 | cheobangjeon | resep dokter | 18262 |
+| 13846 | 처벌 | cheobeol | hukuman | 2654 |
+| 13847 | 처벌하다 | cheobeolhada | menghukum | 999999 |
+| 13848 | 처신하다 | cheosinhada | tindakan | 999999 |
+| 13849 | 처음 | cheoeum | mulai | 275 |
+| 13850 | 처음 뵙겠습니다 | cheoeum boepgetseupnida | apa kabar | 999999 |
+| 13851 | 처음의 | cheoeumui | orisinal | 999999 |
+| 13852 | 처자 | cheoja | gadis | 19532 |
+| 13853 | 처지 | cheoji | situasi | 5935 |
+| 13854 | 처형대 | cheohyeongdae | perancah | 999999 |
+| 13855 | 척도 | cheokdo | tangga nada | 10398 |
+| 13856 | 척수 | cheoksu | sumsum tulang belakang | 13268 |
+| 13857 | 척추 | cheokchu | bertulang belakang | 5550 |
+| 13858 | 척추동물 | cheokchudongmul | vertebrata | 999999 |
+| 13859 | 척후 | cheokhu | pramuka | 999999 |
+| 13860 | 천 | cheon | seribu | 348 |
+| 13861 | 천거 | cheongeo | rekomendasi | 999999 |
+| 13862 | 천구 | cheongu | bola langit | 999999 |
+| 13863 | 천국 | cheonguk | surga | 2351 |
+| 13864 | 천국의 | cheongugui | bagai langit | 999999 |
+| 13865 | 천궁도 | cheongungdo | horoskop | 999999 |
+| 13866 | 천년 | cheonnyeon | milenium | 999999 |
+| 13867 | 천년기 | cheonnyeongi | milenium | 999999 |
+| 13868 | 천당 | cheondang | surga | 999999 |
+| 13869 | 천둥 | cheondung | guntur | 9650 |
+| 13870 | 천둥이 울리다 | cheondungi ulrida | guntur | 999999 |
+| 13871 | 천랑성 | cheonrangseong | sirius | 999999 |
+| 13872 | 천마 | cheonma | kuda semberani | 23980 |
+| 13873 | 천막 | cheonmak | tenda | 15215 |
+| 13874 | 천만에요 | cheonmaneyo | terima kasih kembali | 999999 |
+| 13875 | 천만의 말씀입니다 | cheonmanui malsseumipnida | terima kasih kembali | 999999 |
+| 13876 | 천만장자 | cheonmanjangja | jutawan besar | 999999 |
+| 13877 | 천문관 | cheonmungwan | planetarium | 999999 |
+| 13878 | 천문대 | cheonmundae | observatorium | 21256 |
+| 13879 | 천문학 | cheonmunhak | astronomi | 11580 |
+| 13880 | 천문학자 | cheonmunhakja | astronom | 18978 |
+| 13881 | 천부 | cheonbu | bapa | 22751 |
+| 13882 | 천분 | cheonbun | hadiah | 999999 |
+| 13883 | 천사 | cheonsa | apsari | 2352 |
+| 13884 | 천산갑 | cheonsangap | trenggiling | 999999 |
+| 13885 | 천색 | cheonsaek | biru langit | 999999 |
+| 13886 | 천식 | cheonsik | asma | 11581 |
+| 13887 | 천연가스 | cheonyeongaseu | gas alam | 15216 |
+| 13888 | 천연자원 | cheonyeonjawon | sumber daya alam | 999999 |
+| 13889 | 천왕성 | cheonwangseong | uranus | 999999 |
+| 13890 | 천일염 | cheoniryeom | garam | 999999 |
+| 13891 | 천장 | cheonjang | langit-langit | 5187 |
+| 13892 | 천재 | cheonjae | genius | 2992 |
+| 13893 | 천적 | cheonjeok | pemangsa | 23367 |
+| 13894 | 천주교 | cheonjugyo | gereja katolik | 7892 |
+| 13895 | 천지 | cheonji | oasis | 5270 |
+| 13896 | 천천히 | cheoncheonhi | pelan-pelan | 2391 |
+| 13897 | 천체물리학 | cheonchemulrihak | astrofisika | 999999 |
+| 13898 | 천치 | cheonchi | bodoh | 999999 |
+| 13899 | 천칭 | cheonching | timbangan | 999999 |
+| 13900 | 천황 | cheonhwang | kaisar | 14732 |
+| 13901 | 철 | cheol | musim | 2255 |
+| 13902 | 철갑 | cheolgap | zirah | 999999 |
+| 13903 | 철갑기병 | cheolgapgibyeong | katafrak | 999999 |
+| 13904 | 철갑상어 | cheolgapsangeo | setur | 999999 |
+| 13905 | 철도 | cheoldo | rel | 2993 |
+| 13906 | 철도역 | cheoldoyeok | stasiun kereta api | 999999 |
+| 13907 | 철도차량 | cheoldocharyang | bakal pelanting | 999999 |
+| 13908 | 철사 | cheolsa | kawat | 21257 |
+| 13909 | 철수 | cheolsu | mundur | 3381 |
+| 13910 | 철의 장막 | cheorui jangmak | tirai besi | 999999 |
+| 13911 | 철자법 | cheoljabeop | ortografi | 999999 |
+| 13912 | 철자하다 | cheoljahada | mengeja | 999999 |
+| 13913 | 철조망 | cheoljomang | kawat | 22430 |
+| 13914 | 철학 | cheolhak | filsafat | 2256 |
+| 13915 | 철학자 | cheolhakja | filsuf | 8817 |
+| 13916 | 첨단 | cheomdan | keadaan mutakhir | 6389 |
+| 13917 | 첨단 기술 | cheomdan gisul | keadaan mutakhir | 999999 |
+| 13918 | 첨서 | cheomseo | celurut | 999999 |
+| 13919 | 첩 | cheop | selir | 10541 |
+| 13920 | 첩보 | cheopbo | intelijen | 9369 |
+| 13921 | 첩어 | cheobeo | reduplikasi | 999999 |
+| 13922 | 첩자 | cheopja | mata-mata | 23664 |
+| 13923 | 첫 번째 | cheot beonjjae | pertama | 999999 |
+| 13924 | 첫눈에 반한 사랑 | cheotnune banhan sarang | cinta pada pandangan pertama | 999999 |
+| 13925 | 첫사랑 | cheotsarang | cinta pertama | 999999 |
+| 13926 | 첫째 | cheotjjae | pertama | 3267 |
+| 13927 | 청 | cheong | ofisi | 1266 |
+| 13928 | 청각 | cheonggak | pendengaran | 8279 |
+| 13929 | 청금석 | cheonggeumseok | lazuardi | 999999 |
+| 13930 | 청년 | cheongnyeon | pemuda | 1767 |
+| 13931 | 청년기 | cheongnyeongi | adolesens | 999999 |
+| 13932 | 청능학 | cheongneunghak | audiologi | 999999 |
+| 13933 | 청동 | cheongdong | perunggu | 20942 |
+| 13934 | 청동기 시대 | cheongdonggi sidae | zaman perunggu | 999999 |
+| 13935 | 청동색 | cheongdongsaek | perunggu | 999999 |
+| 13936 | 청량음료 | cheongryangeumryo | minuman ringan | 999999 |
+| 13937 | 청량제 | cheongryangje | angin segar | 999999 |
+| 13938 | 청력 | cheongryeok | pendengaran | 18263 |
+| 13939 | 청록색 | cheongroksaek | nilangsuka | 999999 |
+| 13940 | 청룡열차 | cheongryongyeolcha | kereta luncur | 999999 |
+| 13941 | 청문회 | cheongmunhoe | mendengar | 7391 |
+| 13942 | 청바지 | cheongbaji | jins | 9941 |
+| 13943 | 청새치 | cheongsaechi | setuhuk | 999999 |
+| 13944 | 청색증 | cheongsaekjeung | sianosis | 999999 |
+| 13945 | 청소기 | cheongsogi | penghisap debu | 8953 |
+| 13946 | 청소년 비행 | cheongsonyeon bihaeng | kenakalan remaja | 999999 |
+| 13947 | 청소하다 | cheongsohada | bersih | 999999 |
+| 13948 | 청원 | cheongwon | petisi | 5551 |
+| 13949 | 청진 | cheongjin | auskultasi | 999999 |
+| 13950 | 청진기 | cheongjingi | stetoskop | 999999 |
+| 13951 | 청천벽력 | cheongcheonbyeokryeok | petir di siang bolong | 999999 |
+| 13952 | 청첩 | cheongcheop | undangan | 999999 |
+| 13953 | 청첩장 | cheongcheopjang | undangan | 23668 |
+| 13954 | 청춘 | cheongchun | pemuda | 2883 |
+| 13955 | 청춘기 | cheongchungi | adolesens | 999999 |
+| 13956 | 청취 | cheongchwi | kemampuan mendengar | 13068 |
+| 13957 | 청취자 | cheongchwija | pendengar | 18016 |
+| 13958 | 청하다 | cheonghada | minta | 999999 |
+| 13959 | 청해 | cheonghae | qinghai | 20349 |
+| 13960 | 체 | che | pengayak | 1738 |
+| 13961 | 체격 | chegyeok | sosok | 13683 |
+| 13962 | 체계 | chegye | sistem | 1547 |
+| 13963 | 체다 치즈 | cheda chijeu | keju cheddar | 999999 |
+| 13964 | 체리 | cheri | ceri | 6193 |
+| 13965 | 체면 | chemyeon | muka | 16101 |
+| 13966 | 체면을 잃다 | chemyeoneul ilta | kehilangan muka | 999999 |
+| 13967 | 체벌 | chebeol | hukuman badan | 19247 |
+| 13968 | 체셔 치즈 | chesyeo chijeu | keju cheshire | 999999 |
+| 13969 | 체스 | cheseu | catur | 6194 |
+| 13970 | 체스꼬 | cheseukko | republik ceko | 999999 |
+| 13971 | 체스보드 | cheseubodeu | papan catur | 999999 |
+| 13972 | 체스판 | cheseupan | papan catur | 999999 |
+| 13973 | 체신소 | chesinso | kantor pos | 999999 |
+| 13974 | 체액 | cheaek | cairan tubuh | 17306 |
+| 13975 | 체온계 | cheongye | pengukur suhu | 999999 |
+| 13976 | 체육 | cheyuk | pendidikan jasmani | 2257 |
+| 13977 | 체육관 | cheyukgwan | gimnasium | 2884 |
+| 13978 | 체인 | chein | rantai | 4529 |
+| 13979 | 체인톱 | cheintop | gergaji rantai | 999999 |
+| 13980 | 체재 | chejae | kediaman | 23052 |
+| 13981 | 체제 | cheje | rezim | 1710 |
+| 13982 | 체조 | chejo | senam | 7505 |
+| 13983 | 체중 | chejung | berat | 5756 |
+| 13984 | 체질 | chejil | resam tubuh | 9073 |
+| 13985 | 체질량 지수 | chejilryang jisu | indeks massa tubuh | 999999 |
+| 13986 | 체커 | chekeo | dam | 999999 |
+| 13987 | 체코 | cheko | republik ceko | 9230 |
+| 13988 | 체코 공화국 | cheko gonghwaguk | republik ceko | 999999 |
+| 13989 | 체코 사람 | cheko saram | ceko | 999999 |
+| 13990 | 체코어 | chekoeo | ceko | 999999 |
+| 13991 | 체코인 | chekoin | ceko | 999999 |
+| 13992 | 체크메이트 | chekeumeiteu | syahmat | 25682 |
+| 13993 | 체크인하다 | chekeuinhada | lapor masuk | 999999 |
+| 13994 | 체험 | cheheom | pengalaman | 2302 |
+| 13995 | 첸돌 | chendol | cendol | 999999 |
+| 13996 | 첼라 | chelra | kungris | 999999 |
+| 13997 | 첼로 | chelro | selo | 12503 |
+| 13998 | 첼리스트 | chelriseuteu | selis | 999999 |
+| 13999 | 초 | cho | detik | 387 |
+| 14000 | 초강대국 | chogangdaeguk | adikuasa | 999999 |
+| 14001 | 초강산 | chogangsan | superasam | 999999 |
+| 14002 | 초고층 건물 | chogocheung geonmul | pencakar langit | 999999 |
+| 14003 | 초국가적 | chogukgajeok | supranasional | 999999 |
+| 14004 | 초기화 | chogihwa | inisialisasi | 999999 |
+| 14005 | 초대 | chodae | undangan | 1517 |
+| 14006 | 초대국 | chodaeguk | adikuasa | 999999 |
+| 14007 | 초대장 | chodaejang | undangan | 10875 |
+| 14008 | 초대하다 | chodaehada | mengundang | 999999 |
+| 14009 | 초등학교 | chodeunghakgyo | sekolah dasar | 999999 |
+| 14010 | 초록 | chorok | hijau | 6020 |
+| 14011 | 초록불 | chorokbul | lampu hijau | 999999 |
+| 14012 | 초록색 | choroksaek | hijau | 6806 |
+| 14013 | 초록의 | chorogui | hijau | 999999 |
+| 14014 | 초목 | chomok | pertanaman | 999999 |
+| 14015 | 초밥 | chobap | sushi | 10400 |
+| 14016 | 초보자 | choboja | pemula | 17308 |
+| 14017 | 초산 | chosan | asam nitrat | 999999 |
+| 14018 | 초상 | chosang | potret | 15673 |
+| 14019 | 초상화 | chosanghwa | potret | 11234 |
+| 14020 | 초소형 전자계산기 | chosohyeong jeonjagyesangi | komputer mikro | 999999 |
+| 14021 | 초시계 | chosigye | jam sukat | 999999 |
+| 14022 | 초식동물 | chosikdongmul | herbivor | 999999 |
+| 14023 | 초신성 | chosinseong | supernova | 999999 |
+| 14024 | 초심리학 | chosimrihak | parapsikologi | 999999 |
+| 14025 | 초심자 | chosimja | pemula | 999999 |
+| 14026 | 초월 | chowol | transendental | 5856 |
+| 14027 | 초인종 | choinjong | bel pintu | 19534 |
+| 14028 | 초자연적인 | chojayeonjeogin | adikodrati | 999999 |
+| 14029 | 초점 | chojeom | titik api | 4096 |
+| 14030 | 초지 | choji | halaman rumput | 999999 |
+| 14031 | 초침 | chochim | jarum detik | 999999 |
+| 14032 | 초코 | choko | cokelat | 9653 |
+| 14033 | 초코색 | chokosaek | coklat | 999999 |
+| 14034 | 초콜렛 | chokolret | cokelat | 11584 |
+| 14035 | 초콜릿 | chokolrit | cokelat | 4530 |
+| 14036 | 초콜릿색 | chokolritsaek | coklat | 999999 |
+| 14037 | 초혜 | chohye | sandal | 999999 |
+| 14038 | 촉각 | chokgak | sentuhan | 23369 |
+| 14039 | 촉대 | chokdae | kandil | 999999 |
+| 14040 | 촉매 | chokmae | katalis | 13883 |
+| 14041 | 촉지 | chokji | pedipalpus | 999999 |
+| 14042 | 촌락 | chonrak | desa | 999999 |
+| 14043 | 촌스러운 | chonseureoun | kampungan | 999999 |
+| 14044 | 촌충 | chonchung | cacing pita | 999999 |
+| 14045 | 촛대 | chotdae | kandil | 999999 |
+| 14046 | 촛불 | chotbul | cahaya lilin | 3960 |
+| 14047 | 총 | chong | pistol | 338 |
+| 14048 | 총각 | chonggak | selibat | 12504 |
+| 14049 | 총검 | chonggeom | sangkur | 999999 |
+| 14050 | 총대주교 | chongdaejugyo | patriark | 999999 |
+| 14051 | 총독 | chongdok | gubernur jenderal | 10702 |
+| 14052 | 총력전 | chongryeokjeon | perang total | 999999 |
+| 14053 | 총리 | chongri | perdana menteri | 2548 |
+| 14054 | 총비서 | chongbiseo | sekretaris jenderal | 999999 |
+| 14055 | 총사령관 | chongsaryeonggwan | panglima tertinggi | 21562 |
+| 14056 | 총서기 | chongseogi | sekretaris jenderal | 999999 |
+| 14057 | 총선 | chongseon | pemilihan umum | 4783 |
+| 14058 | 총선거 | chongseongeo | pemilihan umum | 25318 |
+| 14059 | 총성 | chongseong | laporan | 23984 |
+| 14060 | 총신 | chongsin | laras bedil | 24973 |
+| 14061 | 총알 | chongal | peluru | 7507 |
+| 14062 | 총열 | chongyeol | laras bedil | 999999 |
+| 14063 | 총탄 | chongtan | peluru | 24622 |
+| 14064 | 총통 | chongtong | presiden | 9370 |
+| 14065 | 촬영 | chwaryeong | bioskop | 670 |
+| 14066 | 촬영소 | chwaryeongso | apartemen studio | 999999 |
+| 14067 | 촬영하다 | chwaryeonghada | foto | 999999 |
+| 14068 | 최고 | choego | teratas | 330 |
+| 14069 | 최고 기록 | choego girok | rekor | 999999 |
+| 14070 | 최고 법원 | choego beobwon | mahkamah agung | 999999 |
+| 14071 | 최고 재판소 | choego jaepanso | mahkamah agung | 999999 |
+| 14072 | 최고경영자 | choegogyeongyeongja | direktur utama | 999999 |
+| 14073 | 최고경영책임자 | choegogyeongyeongchaegimja | direktur utama | 999999 |
+| 14074 | 최고존재 | choegojonjae | makhluk tertinggi | 999999 |
+| 14075 | 최근 | choegeun | baru saja | 1005 |
+| 14076 | 최대공약수 | choedaegongyaksu | faktor persekutuan terbesar | 999999 |
+| 14077 | 최빈값 | choebingap | modus | 999999 |
+| 14078 | 최상 | choesang | teratas | 7756 |
+| 14079 | 최소공배수 | choesogongbaesu | kelipatan persekutuan terkecil | 999999 |
+| 14080 | 최소한 | choesohan | minimal | 2937 |
+| 14081 | 최신 | choesin | keadaan mutakhir | 3056 |
+| 14082 | 최신 소식 | choesin sosik | pembaruan | 999999 |
+| 14083 | 최애 | choeae | kesukaan | 999999 |
+| 14084 | 최음제 | choeeumje | afrodisiak | 26752 |
+| 14085 | 최저임금 | choejeoimgeum | upah minimum | 999999 |
+| 14086 | 최초 | choecho | pertama | 900 |
+| 14087 | 최후의 만찬 | choehuui manchan | perjamuan terakhir | 999999 |
+| 14088 | 최후의 수단 | choehuui sudan | cara pamungkas | 999999 |
+| 14089 | 최후의 심판 | choehuui simpan | hari kiamat | 999999 |
+| 14090 | 최후통첩 | choehutongcheop | ultimatum | 999999 |
+| 14091 | 쵸콜레트 | chyokolreteu | cokelat | 999999 |
+| 14092 | 추 | chu | pemberat | 2655 |
+| 14093 | 추가 | chuga | penambahan | 568 |
+| 14094 | 추가분 | chugabun | penambahan | 999999 |
+| 14095 | 추격 | chugyeok | pengejaran | 7392 |
+| 14096 | 추계 | chugye | musim gugur | 12880 |
+| 14097 | 추골 | chugol | palu | 999999 |
+| 14098 | 추구 | chugu | mengejar | 3585 |
+| 14099 | 추구하다 | chuguhada | mencari | 999999 |
+| 14100 | 추구하여 | chuguhayeo | setelah | 999999 |
+| 14101 | 추다 | chuda | menari | 999999 |
+| 14102 | 추로 | churo | curo | 999999 |
+| 14103 | 추로스 | churoseu | curo | 999999 |
+| 14104 | 추밀원 | chumirwon | dewan penasihat | 999999 |
+| 14105 | 추방 | chubang | pengasingan | 5758 |
+| 14106 | 추상적 | chusangjeok | ikhtisar | 999999 |
+| 14107 | 추세 | chuse | kecenderungan | 7508 |
+| 14108 | 추악하다 | chuakhada | odoh | 999999 |
+| 14109 | 추억 | chueok | memori | 2393 |
+| 14110 | 추위 | chuwi | dingin | 8281 |
+| 14111 | 추장 | chujang | kepala suku | 20947 |
+| 14112 | 추진기 | chujingi | baling-baling | 999999 |
+| 14113 | 추천 | chucheon | rekomendasi | 506 |
+| 14114 | 추측 | chucheuk | tebakan | 3774 |
+| 14115 | 추측하다 | chucheukhada | kira | 999999 |
+| 14116 | 축 | chuk | poros | 2550 |
+| 14117 | 축구 | chukgu | sepakbola | 737 |
+| 14118 | 축구공 | chukgugong | bola sepak | 24626 |
+| 14119 | 축배 | chukbae | roti panggang | 999999 |
+| 14120 | 축복 | chukbok | karunia | 4034 |
+| 14121 | 축복하다 | chukbokhada | berkat | 999999 |
+| 14122 | 축사 | chuksa | kandang | 17776 |
+| 14123 | 축약 | chugyak | penyingkatan | 999999 |
+| 14124 | 축음기 | chugeumgi | fonograf | 999999 |
+| 14125 | 축일 | chugil | festival | 999999 |
+| 14126 | 축적자 | chukjeokja | akumulator | 999999 |
+| 14127 | 축적하다 | chukjeokhada | akumulasi | 999999 |
+| 14128 | 축전기 | chukjeongi | kapasitor | 999999 |
+| 14129 | 축제 | chukje | festival | 1612 |
+| 14130 | 축제일 | chukjeil | liburan | 999999 |
+| 14131 | 축축하다 | chukchukhada | lembap | 999999 |
+| 14132 | 축축한 | chukchukhan | lembap | 999999 |
+| 14133 | 축치해 | chukchihae | laut chukchi | 999999 |
+| 14134 | 축하하다 | chukhahada | merayakan | 999999 |
+| 14135 | 축하합니다 | chukhahapnida | selamat | 999999 |
+| 14136 | 축하해요 | chukhahaeyo | selamat | 999999 |
+| 14137 | 춘계 | chungye | musim semi | 23672 |
+| 14138 | 춘약 | chunyak | afrodisiak | 999999 |
+| 14139 | 춘절 | chunjeol | sincia | 999999 |
+| 14140 | 출구 | chulgu | jalan keluar | 3586 |
+| 14141 | 출납계 | chulnapgye | bendahara | 999999 |
+| 14142 | 출렁쇠 | chulreongsoe | pegas | 999999 |
+| 14143 | 출마하다 | chulmahada | lari | 999999 |
+| 14144 | 출발 | chulbal | keberangkatan | 1363 |
+| 14145 | 출발하다 | chulbalhada | berangkat | 999999 |
+| 14146 | 출산 | chulsan | pelahiran | 4225 |
+| 14147 | 출산하다 | chulsanhada | punya | 999999 |
+| 14148 | 출생 | chulsaeng | kelahiran | 4855 |
+| 14149 | 출생 증명서 | chulsaeng jeungmyeongseo | akta kelahiran | 999999 |
+| 14150 | 출생지 | chulsaengji | tempat lahir | 999999 |
+| 14151 | 출석 | chulseok | kehadiran | 4614 |
+| 14152 | 출석하다 | chulseokhada | mempersembahkan | 999999 |
+| 14153 | 출신 | chulsin | berasal | 1267 |
+| 14154 | 출애굽기 | churaegupgi | kitab keluaran | 999999 |
+| 14155 | 출처 | chulcheo | sumber | 2354 |
+| 14156 | 출처 필요 | chulcheo piryo | butuh rujukan | 999999 |
+| 14157 | 출판 | chulpan | penerbitan | 3158 |
+| 14158 | 출판물 | chulpanmul | terbitan | 17313 |
+| 14159 | 출판사 | chulpansa | penerbit | 4856 |
+| 14160 | 출혈 | chulhyeol | perdarahan | 7393 |
+| 14161 | 춤 | chum | tari | 1712 |
+| 14162 | 춤군 | chumgun | penari | 999999 |
+| 14163 | 춤꾼 | chumkkun | penari | 999999 |
+| 14164 | 춤을 추다 | chumeul chuda | menari | 999999 |
+| 14165 | 춤추기 | chumchugi | tari | 999999 |
+| 14166 | 춤추다 | chumchuda | menari | 999999 |
+| 14167 | 춥다 | chupda | dingin | 999999 |
+| 14168 | 춥습니다 | chupseupnida | dingin | 999999 |
+| 14169 | 충격 | chunggyeok | syok | 1613 |
+| 14170 | 충격파 | chunggyeokpa | gelombang kejut | 20081 |
+| 14171 | 충고 | chunggo | advis | 8690 |
+| 14172 | 충고하다 | chunggohada | menasihati | 999999 |
+| 14173 | 충돌 | chungdol | konflik | 2394 |
+| 14174 | 충돌구 | chungdolgu | kawah | 999999 |
+| 14175 | 충만되다 | chungmandoeda | penuh | 999999 |
+| 14176 | 충만하다 | chungmanhada | penuh | 999999 |
+| 14177 | 충분 | 충분 | cukup | 1687 |
+| 14178 | 충분히 | chungbunhi | cukup | 1576 |
+| 14179 | 충성 | chungseong | kesetiaan | 4784 |
+| 14180 | 충성심 | chungseongsim | kesetiaan | 15430 |
+| 14181 | 충성하다 | chungseonghada | setia | 999999 |
+| 14182 | 충수 | chungsu | apendiks | 999999 |
+| 14183 | 충수염 | chungsuyeom | apendisitis | 999999 |
+| 14184 | 충수절제술 | chungsujeoljesul | pembedahan usus buntu | 999999 |
+| 14185 | 충실 | chungsil | kesetiaan | 5857 |
+| 14186 | 충실하다 | chungsilhada | setia | 999999 |
+| 14187 | 충적층 | chungjeokcheung | aluvium | 999999 |
+| 14188 | 충족 | chungjok | kebahagiaan | 6021 |
+| 14189 | 충칭 | chungching | chongqing | 18019 |
+| 14190 | 췌장 | chwejang | pankreas | 18981 |
+| 14191 | 취객 | chwigaek | pemabuk | 999999 |
+| 14192 | 취두부 | chwidubu | tahu busuk | 999999 |
+| 14193 | 취미 | chwimi | kegemaran | 3588 |
+| 14194 | 취소 | chwiso | pembatalan | 1800 |
+| 14195 | 취소문화 | chwisomunhwa | budaya pembatalan | 999999 |
+| 14196 | 취소하다 | chwisohada | bungkus | 999999 |
+| 14197 | 취약성 | chwiyakseong | kerentanan | 999999 |
+| 14198 | 취약한 | chwiyakhan | rentan | 999999 |
+| 14199 | 취하다 | chwihada | mabuk | 999999 |
+| 14200 | 츄잉껌 | chyuingkkeom | permen karet | 999999 |
+| 14201 | 측량 | cheukryang | survei | 13686 |
+| 14202 | 측량하다 | cheukryanghada | survei | 999999 |
+| 14203 | 측정 | cheukjeong | ukur | 2259 |
+| 14204 | 츤데레 | cheundere | setelan cuek | 999999 |
+| 14205 | 층 | cheung | tingkat | 583 |
+| 14206 | 층계참 | cheunggyecham | pendaratan | 999999 |
+| 14207 | 층상구조 | cheungsanggujo | stratifikasi | 999999 |
+| 14208 | 치과교정학 | chigwagyojeonghak | ortodonsia | 999999 |
+| 14209 | 치과의사 | chigwauisa | dokter gigi | 999999 |
+| 14210 | 치다 | chida | mengembang-biakkan | 999999 |
+| 14211 | 치료 | chiryo | pengobatan | 713 |
+| 14212 | 치료를 | chiryoreul | pengobatan | 999999 |
+| 14213 | 치료상의 | chiryosangui | terapeutik | 999999 |
+| 14214 | 치료하다 | chiryohada | traktir | 999999 |
+| 14215 | 치마 | chima | rok | 6504 |
+| 14216 | 치명적인 | chimyeongjeogin | letal | 999999 |
+| 14217 | 치사의 | chisaui | letal | 999999 |
+| 14218 | 치세 | chise | pemerintahan | 999999 |
+| 14219 | 치수 | chisu | matra | 12710 |
+| 14220 | 치수를 재다 | chisureul jaeda | ukur | 999999 |
+| 14221 | 치실 | chisil | benang gigi | 999999 |
+| 14222 | 치아 | chia | gigi | 5641 |
+| 14223 | 치아노제 | chianoje | sianosis | 999999 |
+| 14224 | 치약 | chiyak | pasta gigi | 13272 |
+| 14225 | 치외법권 | chioebeopgwon | ekstrateritorialitas | 999999 |
+| 14226 | 치욕 | chiyok | penghinaan | 14738 |
+| 14227 | 치즈 | chijeu | keju | 2656 |
+| 14228 | 치즈케이크 | chijeukeikeu | cheesecake | 999999 |
+| 14229 | 치질 | chijil | ambeien | 999999 |
+| 14230 | 치킨 | chikin | ayam goreng | 3514 |
+| 14231 | 치타 | chita | citah | 9656 |
+| 14232 | 치통 | chitong | sakit gigi | 999999 |
+| 14233 | 치트랄 | chiteural | chitral | 999999 |
+| 14234 | 치트키 | chiteuki | selingkuh | 999999 |
+| 14235 | 치파오 | chipao | congsam | 999999 |
+| 14236 | 치환 | chihwan | permutasi | 15225 |
+| 14237 | 치환 반응 | chihwan baneung | reaksi substitusi | 999999 |
+| 14238 | 칙령 | chikryeong | dekret | 999999 |
+| 14239 | 친구 | chingu | teman | 190 |
+| 14240 | 친권 | chingwon | hak asuh | 999999 |
+| 14241 | 친일성 | chinilseong | japanofilia | 999999 |
+| 14242 | 친전자체 | chinjeonjache | elektrofil | 999999 |
+| 14243 | 친절하다 | chinjeolhada | baik | 999999 |
+| 14244 | 친족 | chinjok | kerabat | 16819 |
+| 14245 | 친족 관계 | chinjok gwangye | kerabat | 999999 |
+| 14246 | 친척 | chincheok | kerabat | 4615 |
+| 14247 | 친할아버지 | chinharabeoji | kakek | 999999 |
+| 14248 | 칠 | chil | tujuh | 1614 |
+| 14249 | 칠각형 | chilgakhyeong | segi tujuh | 999999 |
+| 14250 | 칠년 전쟁 | chilnyeon jeonjaeng | perang tujuh tahun | 999999 |
+| 14251 | 칠레 | chilre | chili | 7897 |
+| 14252 | 칠리 | chilri | cabai | 999999 |
+| 14253 | 칠면조 | chilmyeonjo | kalkun | 23058 |
+| 14254 | 칠십 | chilsip | tujuh puluh | 999999 |
+| 14255 | 칠십년대 | chilsipnyeondae | tahun tujuh puluhan | 999999 |
+| 14256 | 칠십인역 성경 | chilsibinyeok seonggyeong | septuaginta | 999999 |
+| 14257 | 칠월 | chirwol | juli | 999999 |
+| 14258 | 칠판 | chilpan | papan tulis | 14972 |
+| 14259 | 칠하다 | chilhada | mencat | 999999 |
+| 14260 | 침 | chim | ludah | 3775 |
+| 14261 | 침공 | chimgong | invasi | 7173 |
+| 14262 | 침공하다 | chimgonghada | menginvasi | 999999 |
+| 14263 | 침대 | chimdae | ranjang | 1688 |
+| 14264 | 침대깔개 | chimdaekkalgae | kasur | 999999 |
+| 14265 | 침략 | chimryak | agresi | 6594 |
+| 14266 | 침략자 | chimryakja | agresor | 20085 |
+| 14267 | 침략적인 | chimryakjeogin | agresif | 999999 |
+| 14268 | 침략하다 | chimryakhada | menginvasi | 999999 |
+| 14269 | 침례 | chimrye | baptis | 17566 |
+| 14270 | 침묵 | chimmuk | diam! | 4098 |
+| 14271 | 침묵의 탑 | chimmugui tap | menara kesunyian | 999999 |
+| 14272 | 침술 | chimsul | akupunktur | 999999 |
+| 14273 | 침실 | chimsil | kamar tidur | 7395 |
+| 14274 | 침엽수 | chimyeopsu | konifera | 999999 |
+| 14275 | 침울 | chimul | kemurungan | 23675 |
+| 14276 | 침을뱉다 | chimeulbaetda | meludah | 999999 |
+| 14277 | 침입 | chimip | penyusupan | 3452 |
+| 14278 | 침입하다 | chimiphada | menginvasi | 999999 |
+| 14279 | 침체 | chimche | stagnasi | 10402 |
+| 14280 | 침팬지 | chimpaenji | simpanse | 18762 |
+| 14281 | 침향 | chimhyang | alwah | 999999 |
+| 14282 | 칩 | chip | cip | 3384 |
+| 14283 | 칩스 | chipseu | keripik | 999999 |
+| 14284 | 칫솔 | chitsol | sikat gigi | 10878 |
+| 14285 | 칭찬하다 | chingchanhada | pujian | 999999 |
+| 14286 | 칭하이 | chinghai | qinghai | 999999 |
+| 14287 | 칭호 | chingho | judul | 13886 |
+| 14288 | 카가얀 밸리 | kagayan baelri | lembah cagayan | 999999 |
+| 14289 | 카나다 | kanada | kanada | 999999 |
+| 14290 | 카나다의 | kanadaui | orang kanada | 999999 |
+| 14291 | 카나리아 | kanaria | kenari | 999999 |
+| 14292 | 카나페 | kanape | canapé | 999999 |
+| 14293 | 카네이션 | kaneisyeon | bunga anyelir | 24298 |
+| 14294 | 카다몸 | kadamom | kapulaga | 999999 |
+| 14295 | 카드 | kadeu | kartu | 671 |
+| 14296 | 카드 게임 | kadeu geim | permainan kartu | 999999 |
+| 14297 | 카드 놀이 | kadeu nori | permainan kartu | 999999 |
+| 14298 | 카라반 | karaban | kafilah | 999999 |
+| 14299 | 카라칼 | karakal | karakal | 999999 |
+| 14300 | 카라테 | karate | karate | 999999 |
+| 14301 | 카람볼라 | karambolra | belimbing | 999999 |
+| 14302 | 카레 | kare | kari | 7280 |
+| 14303 | 카레 가루 | kare garu | bubuk kari | 999999 |
+| 14304 | 카론 | karon | kharon | 999999 |
+| 14305 | 카르나타카 | kareunataka | karnataka | 999999 |
+| 14306 | 카르나타카 주 | kareunataka ju | karnataka | 999999 |
+| 14307 | 카르보나두 | kareubonadu | karbonado | 999999 |
+| 14308 | 카르보나라 | kareubonara | karbonara | 999999 |
+| 14309 | 카르타고 | kareutago | kartago | 999999 |
+| 14310 | 카르텔 | kareutel | kartel | 17060 |
+| 14311 | 카리브 해 | karibeu hae | laut karibia | 999999 |
+| 14312 | 카메라 | kamera | kamera | 1080 |
+| 14313 | 카메라맨 | kameramaen | kamerawan | 20951 |
+| 14314 | 카멜레온 | kamelreon | bunglon | 999999 |
+| 14315 | 카바레 | kabare | kabaret | 999999 |
+| 14316 | 카바이드 | kabaideu | kalsium karbida | 999999 |
+| 14317 | 카보베르데 | kabobereude | tanjung verde | 999999 |
+| 14318 | 카복실 | kaboksil | karboksilat | 999999 |
+| 14319 | 카복실산 | kaboksilsan | asam karboksilat | 999999 |
+| 14320 | 카불 | kabul | kabul | 23060 |
+| 14321 | 카뷰레터 | kabyureteo | karburator | 999999 |
+| 14322 | 카빈 | kabin | karabin | 999999 |
+| 14323 | 카빈총 | kabinchong | karabin | 999999 |
+| 14324 | 카사바 | kasaba | ubi kayu | 999999 |
+| 14325 | 카세트 | kaseteu | kaset | 20953 |
+| 14326 | 카스트 | kaseuteu | kasta | 21568 |
+| 14327 | 카스트제도 | kaseuteujedo | kasta | 999999 |
+| 14328 | 카스피 해 | kaseupi hae | laut kaspia | 999999 |
+| 14329 | 카아본지 | kaabonji | karbon | 999999 |
+| 14330 | 카약 | kayak | kayak | 999999 |
+| 14331 | 카오스 | kaoseu | kekacauan | 14973 |
+| 14332 | 카오스 이론 | kaoseu iron | teori chaos | 999999 |
+| 14333 | 카우치 | kauchi | sofa | 999999 |
+| 14334 | 카운슬링 | kaunseulring | konseling | 999999 |
+| 14335 | 카운터 | kaunteo | loket | 8819 |
+| 14336 | 카운터톱 | kaunteotop | daun meja | 999999 |
+| 14337 | 카운트다운 | kaunteudaun | hitung mundur | 11940 |
+| 14338 | 카이랄성 | kairalseong | kekiralan | 999999 |
+| 14339 | 카이로 | kairo | kairo | 13687 |
+| 14340 | 카이사르 | kaisareu | caesar | 7624 |
+| 14341 | 카자흐스탄 | kajaheuseutan | kazakhstan | 12887 |
+| 14342 | 카지노 | kajino | kasino | 1311 |
+| 14343 | 카카오 | kakao | kakao | 4099 |
+| 14344 | 카키색 | kakisaek | kaki | 999999 |
+| 14345 | 카타르 | katareu | qatar | 14323 |
+| 14346 | 카탈로그 | katalrogeu | katalog | 13688 |
+| 14347 | 카탈로니아어 | katalroniaeo | katalan | 999999 |
+| 14348 | 카탈루냐인 | katalrunyain | katalan | 999999 |
+| 14349 | 카테터 | kateteo | kateter | 999999 |
+| 14350 | 카트 | kateu | kereta | 6936 |
+| 14351 | 카트리지 | kateuriji | kartrid tinta | 16822 |
+| 14352 | 카트만두 | kateumandu | kathmandu | 999999 |
+| 14353 | 카파르나움 | kapareunaum | kapernaum | 999999 |
+| 14354 | 카페 | kape | warung kopi | 1365 |
+| 14355 | 카페인 | kapein | kafein | 11236 |
+| 14356 | 카페테리아 | kapeteria | kantin | 999999 |
+| 14357 | 카펫 | kapet | karpet | 13476 |
+| 14358 | 카푸치노 | kapuchino | kapucino | 999999 |
+| 14359 | 카프탄 | kapeutan | kaftan | 999999 |
+| 14360 | 카피라이터 | kapiraiteo | penulis wara | 999999 |
+| 14361 | 카피르 | kapireu | kafir | 999999 |
+| 14362 | 카피바라 | kapibara | babi air | 999999 |
+| 14363 | 칵테일 | kakteil | koktail | 7626 |
+| 14364 | 칸 | kan | isian | 1577 |
+| 14365 | 칸나다어 | kannadaeo | bahasa kannada | 999999 |
+| 14366 | 칸델라 | kandelra | kandela | 999999 |
+| 14367 | 칸토팝 | kantopap | pop hong kong | 999999 |
+| 14368 | 칼 | kal | pisau | 1081 |
+| 14369 | 칼데아 가톨릭교회 | kaldea gatolrikgyohoe | gereja katolik kaldea | 999999 |
+| 14370 | 칼라 | kalra | kerah | 8025 |
+| 14371 | 칼럼 | kalreom | kolom | 7174 |
+| 14372 | 칼로리 | kalrori | kalori | 9373 |
+| 14373 | 칼륨 | kalryum | kalium | 13887 |
+| 14374 | 칼리 | kalri | kalium | 7627 |
+| 14375 | 칼리오페 | kalriope | kalliope | 999999 |
+| 14376 | 칼리파 | kalripa | khalifah | 999999 |
+| 14377 | 칼리포르니아만 | kalriporeuniaman | teluk california | 999999 |
+| 14378 | 칼붙이 | kalbuti | alat makan | 999999 |
+| 14379 | 칼새 | kalsae | walet | 999999 |
+| 14380 | 칼슘 | kalsyum | kalsium | 9502 |
+| 14381 | 칼을 | kareul | pisau | 999999 |
+| 14382 | 칼자루 | kaljaru | gagang | 999999 |
+| 14383 | 칼집 | kaljip | sarung pedang | 999999 |
+| 14384 | 칼파스 | kalpaseu | sosis | 999999 |
+| 14385 | 캄보디아 | kambodia | kamboja | 8554 |
+| 14386 | 캄보쟈 | kambojya | kamboja | 999999 |
+| 14387 | 캄브리아기 폭발 | kambeuriagi pokbal | letusan kambrium | 999999 |
+| 14388 | 캅카스 | kapkaseu | kaukasus | 999999 |
+| 14389 | 캉가루 | kanggaru | kanguru | 999999 |
+| 14390 | 캐나다 | kaenada | kanada | 2494 |
+| 14391 | 캐나다 사람 | kaenada saram | orang kanada | 999999 |
+| 14392 | 캐나다의 | kaenadaui | orang kanada | 999999 |
+| 14393 | 캐나다인 | kaenadain | orang kanada | 999999 |
+| 14394 | 캐넌 | kaeneon | meriam | 999999 |
+| 14395 | 캐논 | kaenon | kanon | 10880 |
+| 14396 | 캐디 | kaedi | pramugolf | 20954 |
+| 14397 | 캐러멜 | kaereomel | karamel | 999999 |
+| 14398 | 캐러멜색 | kaereomelsaek | karamel | 999999 |
+| 14399 | 캐러밴서라이 | kaereobaenseorai | karavanserai | 999999 |
+| 14400 | 캐러벨 | kaereobel | karavel | 999999 |
+| 14401 | 캐럭 | kaereok | kerakah | 999999 |
+| 14402 | 캐럿 | kaereot | karat | 16331 |
+| 14403 | 캐리커처 | kaerikeocheo | karikatur | 999999 |
+| 14404 | 캐릭터 | kaerikteo | tokoh | 830 |
+| 14405 | 캐미솔 | kaemisol | kamisol | 999999 |
+| 14406 | 캐빈 | kaebin | kabin | 999999 |
+| 14407 | 캐빈 크루 | kaebin keuru | pramugara | 999999 |
+| 14408 | 캐소드 | kaesodeu | katode | 999999 |
+| 14409 | 캐시 | kaesi | tunai | 4381 |
+| 14410 | 캐시 디스펜서 | kaesi diseupenseo | anjungan tunai mandiri | 999999 |
+| 14411 | 캐치볼 | kaechibol | tangkap | 999999 |
+| 14412 | 캐패시터 | kaepaesiteo | kapasitor | 999999 |
+| 14413 | 캔 | kaen | kaleng | 4459 |
+| 14414 | 캔디 | kaendi | permen | 8555 |
+| 14415 | 캔디 케인 | kaendi kein | permen tongkat | 999999 |
+| 14416 | 캔버라 | kaenbeora | canberra | 999999 |
+| 14417 | 캘린더 | kaelrindeo | kalender | 11075 |
+| 14418 | 캠퍼스 | kaempeoseu | kampus | 3160 |
+| 14419 | 캠페인 | kaempein | kampanye | 3712 |
+| 14420 | 캠프 | kaempeu | kamp | 2396 |
+| 14421 | 캠핑 | kaemping | perkemahan | 8284 |
+| 14422 | 캡 | kaep | kapasitor | 5762 |
+| 14423 | 캡슐 | kaepsyul | kapsul | 9945 |
+| 14424 | 캡틴 | kaeptin | kapten | 5643 |
+| 14425 | 캥거루 | kaenggeoru | kanguru | 15433 |
+| 14426 | 캥거루 재판 | kaenggeoru jaepan | pengadilan kanguru | 999999 |
+| 14427 | 캬라멜 | kyaramel | karamel | 999999 |
+| 14428 | 커널 | keoneol | kernel | 12328 |
+| 14429 | 커넥션 | keoneksyeon | koneksi | 19256 |
+| 14430 | 커녕 | keonyeong | apalagi | 11588 |
+| 14431 | 커리 | keori | kari | 15888 |
+| 14432 | 커리어 | keorieo | karier | 9075 |
+| 14433 | 커맨드 | keomaendeu | aba-aba | 18022 |
+| 14434 | 커뮤니케 | keomyunike | komunike | 999999 |
+| 14435 | 커뮤니케이션 | keomyunikeisyeon | komunikasi | 6506 |
+| 14436 | 커뮤니티 | keomyuniti | komunitas | 3385 |
+| 14437 | 커민 | keomin | jintan putih | 999999 |
+| 14438 | 커버 | keobeo | menutup | 2449 |
+| 14439 | 커스터드 | keoseuteodeu | kustar | 999999 |
+| 14440 | 커스터드 애플 | keoseuteodeu aepeul | buah nona | 999999 |
+| 14441 | 커터 | keoteo | pemotong | 17569 |
+| 14442 | 커튼 | keoteun | tirai | 7510 |
+| 14443 | 커틀러리 | keoteulreori | alat makan | 999999 |
+| 14444 | 커패시터 | keopaesiteo | kapasitor | 999999 |
+| 14445 | 커프스 | keopeuseu | manset | 999999 |
+| 14446 | 커피 | keopi | kopi | 1007 |
+| 14447 | 커피 테이블 | keopi teibeul | meja kopi | 999999 |
+| 14448 | 커피색 | keopisaek | kopi | 999999 |
+| 14449 | 커피숍 | keopisyop | warung kopi | 18518 |
+| 14450 | 커피점 | keopijeom | warung kopi | 999999 |
+| 14451 | 커피집 | keopijip | warung kopi | 999999 |
+| 14452 | 커피콩 | keopikong | biji kopi | 999999 |
+| 14453 | 컨디션 | keondisyeon | kondisi | 7281 |
+| 14454 | 컨설턴트 | keonseolteonteu | konsulen | 14975 |
+| 14455 | 컨셉 | keonsep | konsep | 4382 |
+| 14456 | 컨소시엄 | keonsosieom | konsorsium | 15679 |
+| 14457 | 컨테이너 | keonteineo | kontainer | 7757 |
+| 14458 | 컨테이너선 | keonteineoseon | kapal peti kemas | 999999 |
+| 14459 | 컨트롤 패널 | keonteurol paeneol | panel kontrol | 999999 |
+| 14460 | 컨트롤하다 | keonteurolhada | mengendalikan | 999999 |
+| 14461 | 컨트리 | keonteuri | bangsa | 12510 |
+| 14462 | 컨펌 | keonpeom | konfirmasi | 999999 |
+| 14463 | 컬렉션 | keolreksyeon | koleksi | 5274 |
+| 14464 | 컬트 | keolteu | sekte | 999999 |
+| 14465 | 컴싸 | keomssa | hitam | 999999 |
+| 14466 | 컴파일러 | keompailreo | kompilator | 20355 |
+| 14467 | 컴팩트 디스크 | keompaekteu diseukeu | piringan padat | 999999 |
+| 14468 | 컴퍼스 | keompeoseu | jangka | 999999 |
+| 14469 | 컴페티션 | keompetisyeon | persaingan | 999999 |
+| 14470 | 컴퓨터 | keompyuteo | komputer | 848 |
+| 14471 | 컴퓨터 게임 | keompyuteo geim | permainan video | 999999 |
+| 14472 | 컴퓨터 공학 | keompyuteo gonghak | teknik komputer | 999999 |
+| 14473 | 컴퓨터 과학 | keompyuteo gwahak | ilmu komputer | 999999 |
+| 14474 | 컴퓨터 과학자 | keompyuteo gwahakja | ilmuwan komputer | 999999 |
+| 14475 | 컴퓨터 바이러스 | keompyuteo baireoseu | virus | 999999 |
+| 14476 | 컴퓨터 보안 | keompyuteo boan | keamanan komputer | 999999 |
+| 14477 | 컴퓨터 소양 | keompyuteo soyang | literasi komputer | 999999 |
+| 14478 | 컴퓨터 언어 | keompyuteo eoneo | bahasa komputer | 999999 |
+| 14479 | 컴퓨터 프로그램 | keompyuteo peurogeuraem | program komputer | 999999 |
+| 14480 | 컵 | keop | gelas | 1769 |
+| 14481 | 컵 받침 | keop batchim | alas cangkir | 999999 |
+| 14482 | 컵라면 | keopramyeon | mi instan | 20671 |
+| 14483 | 컵받침 | keopbatchim | takatan | 999999 |
+| 14484 | 컵자리 | keopjari | kawah | 999999 |
+| 14485 | 컷 | keot | potong | 3963 |
+| 14486 | 케냐 | kenya | kenya | 11944 |
+| 14487 | 케니아 | kenia | kenya | 999999 |
+| 14488 | 케레스 | kereseu | ceres | 999999 |
+| 14489 | 케로신 | kerosin | kerosin | 999999 |
+| 14490 | 케미 | kemi | kemistri | 16106 |
+| 14491 | 케밥 | kebap | kebab | 999999 |
+| 14492 | 케사니 | kesani | angsa | 999999 |
+| 14493 | 케손 시티 | keson siti | kota quezon | 999999 |
+| 14494 | 케이 | kei | ka | 2829 |
+| 14495 | 케이맨 제도 | keimaen jedo | kepulauan cayman | 999999 |
+| 14496 | 케이블 | keibeul | tv kabel | 3893 |
+| 14497 | 케이크 | keikeu | kue | 3964 |
+| 14498 | 케이터링 | keiteoring | jasa boga | 999999 |
+| 14499 | 케이팝 | keipap | k-pop | 999999 |
+| 14500 | 케첩 | kecheop | saus tomat | 24987 |
+| 14501 | 케틀벨 | keteulbel | kettlebell | 999999 |
+| 14502 | 켈리비아 해협 | kelribia haehyeop | selat sisilia | 999999 |
+| 14503 | 켈빈 | kelbin | kelvin | 999999 |
+| 14504 | 켈트해 | kelteuhae | laut keltik | 999999 |
+| 14505 | 켈피 | kelpi | kelpi | 999999 |
+| 14506 | 켐니츠 | kemnicheu | chemnitz | 999999 |
+| 14507 | 켜다 | kyeoda | menghidupkan | 999999 |
+| 14508 | 켜지다 | kyeojida | menyala | 999999 |
+| 14509 | 코 | ko | hidung | 498 |
+| 14510 | 코골기 | kogolgi | mendengkur | 999999 |
+| 14511 | 코끼리 | kokkiri | gajah | 5861 |
+| 14512 | 코끼리땃쥐 | kokkirittatjwi | celurut gajah | 999999 |
+| 14513 | 코끼리물범 | kokkirimulbeom | gajah laut | 999999 |
+| 14514 | 코끼리얌 | kokkiriyam | suweg | 999999 |
+| 14515 | 코끼리조개 | kokkirijogae | kerang gajah | 999999 |
+| 14516 | 코냐크 | konyakeu | konyak | 999999 |
+| 14517 | 코냑 | konyak | konyak | 999999 |
+| 14518 | 코드 | kodeu | kitab undang-undang | 804 |
+| 14519 | 코드 스위칭 | kodeu seuwiching | alih kode | 999999 |
+| 14520 | 코디악곰 | kodiakgom | beruang kodiak | 999999 |
+| 14521 | 코딱지 | kottakji | ingus | 999999 |
+| 14522 | 코란 | koran | al-qur'an | 24638 |
+| 14523 | 코로나 | korona | korona | 6023 |
+| 14524 | 코로나바이러스 | koronabaireoseu | koronavirus | 999999 |
+| 14525 | 코로나비루스 | koronabiruseu | koronavirus | 999999 |
+| 14526 | 코르누코피아 | koreunukopia | kornukopia | 999999 |
+| 14527 | 코르스 | koreuseu | korsika | 999999 |
+| 14528 | 코르시카 | koreusika | korsika | 999999 |
+| 14529 | 코르시카어 | koreusikaeo | bahasa korsika | 999999 |
+| 14530 | 코르시카의 | koreusikaui | bahasa korsika | 999999 |
+| 14531 | 코르시카인 | koreusikain | bahasa korsika | 999999 |
+| 14532 | 코르크 | koreukeu | gabus | 999999 |
+| 14533 | 코르크스크루 | koreukeuseukeuru | kotrek | 999999 |
+| 14534 | 코를 골다 | koreul golda | mendengkur | 999999 |
+| 14535 | 코를 파다 | koreul pada | mengupil | 999999 |
+| 14536 | 코를 풀다 | koreul pulda | melesit | 999999 |
+| 14537 | 코리아 | koria | korea selatan | 1551 |
+| 14538 | 코멘트 | komenteu | komentar | 10543 |
+| 14539 | 코미디 | komidi | lawak | 6024 |
+| 14540 | 코미디언 | komidieon | pelawak | 18024 |
+| 14541 | 코미사르 | komisareu | komisar | 999999 |
+| 14542 | 코믹 | komik | lawak | 5554 |
+| 14543 | 코믹스 | komikseu | komik | 7511 |
+| 14544 | 코민테른 | komintereun | komintern | 999999 |
+| 14545 | 코브라 | kobeura | kobra | 16335 |
+| 14546 | 코뿔소 | koppulso | badak | 17570 |
+| 14547 | 코사크여우 | kosakeuyeou | rubah korsak | 999999 |
+| 14548 | 코소보 | kosobo | kosovo | 999999 |
+| 14549 | 코스 | koseu | kursus | 1552 |
+| 14550 | 코스모스 | koseumoseu | kosmos | 14977 |
+| 14551 | 코스어 | koseueo | pemain kostum | 999999 |
+| 14552 | 코스타리카 | koseutarika | kosta rika | 14978 |
+| 14553 | 코스터 | koseuteo | takatan | 23997 |
+| 14554 | 코스플레이어 | koseupeulreieo | pemain kostum | 999999 |
+| 14555 | 코알라 | koalra | koala | 23063 |
+| 14556 | 코요테 | koyote | koyote | 26037 |
+| 14557 | 코인 | koin | keping | 6293 |
+| 14558 | 코임브라 | koimbeura | coimbra | 999999 |
+| 14559 | 코치 | kochi | pelatih | 2996 |
+| 14560 | 코카콜라 | kokakolra | coca-cola | 999999 |
+| 14561 | 코커스 | kokeoseu | kaukus | 999999 |
+| 14562 | 코코넛 | kokoneot | kelapa | 10883 |
+| 14563 | 코코넛밀크 | kokoneotmilkeu | santan | 999999 |
+| 14564 | 코코아 | kokoa | cokelat panas | 16336 |
+| 14565 | 코크 | kokeu | gabus | 19543 |
+| 14566 | 코크스크류 | kokeuseukeuryu | kotrek | 999999 |
+| 14567 | 코타츠 | kotacheu | kotatsu | 999999 |
+| 14568 | 코토레타 | kotoreta | kutlet | 999999 |
+| 14569 | 코트 | koteu | mantel | 3386 |
+| 14570 | 코트디부아르 | koteudibuareu | pantai gading | 999999 |
+| 14571 | 코튼 | koteun | katun | 11590 |
+| 14572 | 코퍼스 | kopeoseu | korpus | 999999 |
+| 14573 | 코펜하겐 | kopenhagen | kopenhagen | 19544 |
+| 14574 | 코퓰러 | kopyulreo | kopula | 999999 |
+| 14575 | 코프타 | kopeuta | kofte | 999999 |
+| 14576 | 코피 | kopi | mimisan | 13692 |
+| 14577 | 코헬렛 | kohelret | kitab pengkhotbah | 999999 |
+| 14578 | 콘도 | kondo | kondominium | 12332 |
+| 14579 | 콘도그 | kondogeu | sosis kentang | 999999 |
+| 14580 | 콘도미니엄 | kondominieom | kondominium | 999999 |
+| 14581 | 콘돔 | kondom | kondom | 8956 |
+| 14582 | 콘드 비프 | kondeu bipeu | kornet | 999999 |
+| 14583 | 콘비프 | konbipeu | kornet | 999999 |
+| 14584 | 콘서트 | konseoteu | konser | 1553 |
+| 14585 | 콘센트 | konsenteu | soket | 22764 |
+| 14586 | 콘셉트 | konsepteu | konsep | 12513 |
+| 14587 | 콘셉트 음반 | konsepteu eumban | album konsep | 999999 |
+| 14588 | 콘스탄티노폴리스 | konseutantinopolriseu | konstantinopel | 999999 |
+| 14589 | 콘크리트 | konkeuriteu | beton | 6937 |
+| 14590 | 콘클라베 | konkeulrabe | konklaf | 999999 |
+| 14591 | 콘테스트 | konteseuteu | pertandingan | 13074 |
+| 14592 | 콘트라베이스 | konteurabeiseu | bas betot | 999999 |
+| 14593 | 콘티 | konti | papan cerita | 17322 |
+| 14594 | 콜라드 | kolradeu | sawi keriting | 999999 |
+| 14595 | 콜라보 | kolrabo | kerja sama | 12158 |
+| 14596 | 콜라보레이션 | kolraboreisyeon | kerja sama | 10405 |
+| 14597 | 콜라주 | kolraju | kolase | 999999 |
+| 14598 | 콜럼버스의 달걀 | kolreombeoseuui dalgyal | telur columbus | 999999 |
+| 14599 | 콜로니 | kolroni | koloni | 999999 |
+| 14600 | 콜로세움 | kolroseum | koloseum | 999999 |
+| 14601 | 콜로키움 | kolrokium | kolokium | 999999 |
+| 14602 | 콜론 | kolron | titik dua | 999999 |
+| 14603 | 콜롬보 | kolrombo | kolombo | 999999 |
+| 14604 | 콜롬비아 | kolrombia | kolombia | 4305 |
+| 14605 | 콜롯세오 | kolrotseo | koloseum | 999999 |
+| 14606 | 콜롯세움 | kolrotseum | koloseum | 999999 |
+| 14607 | 콜리플라워 | kolripeulrawo | blumkol | 999999 |
+| 14608 | 콤마 | komma | koma | 999999 |
+| 14609 | 콤파스 | kompaseu | jangka | 999999 |
+| 14610 | 콤포스트 | komposeuteu | kompos | 999999 |
+| 14611 | 콤퓨터 | kompyuteo | komputer | 999999 |
+| 14612 | 콤퓨터 오락관 | kompyuteo orakgwan | warung internet | 999999 |
+| 14613 | 콤플렉스 | kompeulrekseu | kompleks | 13274 |
+| 14614 | 콧구멍 | kotgumeong | lubang hidung | 19816 |
+| 14615 | 콧물 | kotmul | ingus | 16109 |
+| 14616 | 콧수염 | kotsuyeom | kumis | 24641 |
+| 14617 | 콩 | kong | kacang | 3116 |
+| 14618 | 콩 심은 데 콩 나고 팥 심은 데 팥 난다 | kong simeun de kong nago pat simeun de pat nanda | ada ubi ada talas, ada budi ada balas | 999999 |
+| 14619 | 콩고 민주 공화국 | konggo minju gonghwaguk | republik demokratik kongo | 999999 |
+| 14620 | 콩나물 | kongnamul | tauge | 17061 |
+| 14621 | 콩우유 | konguyu | susu kedelai | 999999 |
+| 14622 | 콩코스 | kongkoseu | terminal | 999999 |
+| 14623 | 콩쿠르 | kongkureu | pertandingan | 14328 |
+| 14624 | 콩테 | kongte | konte | 999999 |
+| 14625 | 콩팥 | kongpat | ginjal | 18769 |
+| 14626 | 쾅 | kwang | dentuman | 15435 |
+| 14627 | 쾌감 | kwaegam | kesenangan | 14329 |
+| 14628 | 쾌락 | kwaerak | kesenangan | 11767 |
+| 14629 | 쾰른 | koelreun | eau de cologne | 22133 |
+| 14630 | 쿠나 | kuna | kuna | 23682 |
+| 14631 | 쿠닐링구스 | kunilringguseu | jilmek | 999999 |
+| 14632 | 쿠데타 | kudeta | kudeta | 9375 |
+| 14633 | 쿠라우카라 | kuraukara | klaukkala | 999999 |
+| 14634 | 쿠르드 | kureudeu | kurdi | 999999 |
+| 14635 | 쿠르드어 | kureudeueo | kurdi | 999999 |
+| 14636 | 쿠르디스탄 | kureudiseutan | kurdistan | 999999 |
+| 14637 | 쿠바 | kuba | kuba | 7513 |
+| 14638 | 쿠션 | kusyeon | bantal | 8026 |
+| 14639 | 쿠알라룸푸르 | kualrarumpureu | kuala lumpur | 24642 |
+| 14640 | 쿠올 | kuol | gumbem | 999999 |
+| 14641 | 쿠웨이트 | kuweiteu | kuwait | 13479 |
+| 14642 | 쿠카부라 | kukabura | kukabura | 999999 |
+| 14643 | 쿠키 | kuki | biskuit | 1740 |
+| 14644 | 쿠폰 | kupon | voucer | 4616 |
+| 14645 | 쿠피얀스크 | kupiyanseukeu | kupyansk | 999999 |
+| 14646 | 쿠피얀스크군 | kupiyanseukeugun | kupyansk | 999999 |
+| 14647 | 쿡 제도 | kuk jedo | kepulauan cook | 999999 |
+| 14648 | 쿨롱 | kulrong | coulomb | 999999 |
+| 14649 | 쿨리 | kulri | kuli | 999999 |
+| 14650 | 쿨링 센터 | kulring senteo | pusat pendingin | 999999 |
+| 14651 | 쿨하다 | kulhada | sejuk | 999999 |
+| 14652 | 쿵후 | kunghu | kungfu | 999999 |
+| 14653 | 쿼리 | kwori | kueri | 19259 |
+| 14654 | 쿼크 | kwokeu | kuark | 999999 |
+| 14655 | 쿼터 | kwoteo | perempat | 10715 |
+| 14656 | 퀘이사 | kweisa | kuasar | 999999 |
+| 14657 | 퀘존 시티 | kwejon siti | kota quezon | 999999 |
+| 14658 | 퀴노아 | kwinoa | kinoa | 999999 |
+| 14659 | 퀴라소 | kwiraso | curaçao | 999999 |
+| 14660 | 퀴륨 | kwiryum | kurium | 999999 |
+| 14661 | 퀴어 퍼레이드 | kwieo peoreideu | pawai kebanggaan | 999999 |
+| 14662 | 퀴즈 | kwijeu | kuis | 4858 |
+| 14663 | 퀴퍼 | kwipeo | pawai kebanggaan | 999999 |
+| 14664 | 퀸 | kwin | menteri | 3387 |
+| 14665 | 퀸텟 | kwintet | kwintet | 999999 |
+| 14666 | 큐 | kyu | ki | 2657 |
+| 14667 | 큐피드 | kyupideu | kupido | 999999 |
+| 14668 | 크게 | keuge | keras | 999999 |
+| 14669 | 크기 | keugi | ukuran | 1294 |
+| 14670 | 크다 | keuda | besar | 17062 |
+| 14671 | 크라스노야르스크 | keuraseunoyareuseukeu | krasnoyarsk | 999999 |
+| 14672 | 크라우드펀딩 | keuraudeupeonding | urun dana | 999999 |
+| 14673 | 크라운 | keuraun | mahkota | 7514 |
+| 14674 | 크레디트 | keurediteu | kredit | 999999 |
+| 14675 | 크레디트 카드 | keurediteu kadeu | kartu kredit | 999999 |
+| 14676 | 크레센트 | keuresenteu | roti bulan sabit | 999999 |
+| 14677 | 크레센트 롤빵 | keuresenteu rolppang | roti bulan sabit | 999999 |
+| 14678 | 크레용 | keureyong | krayon | 999999 |
+| 14679 | 크레이터 | keureiteo | kawah | 999999 |
+| 14680 | 크레인 | keurein | derek | 9948 |
+| 14681 | 크레파스 | keurepaseu | krayon | 999999 |
+| 14682 | 크로노미터 | keuronomiteo | kronometer | 999999 |
+| 14683 | 크로스 | keuroseu | silang | 3713 |
+| 14684 | 크로스드레싱 | keuroseudeuresing | berlintas-busana | 999999 |
+| 14685 | 크로스워드 | keuroseuwodeu | teka-teki silang | 999999 |
+| 14686 | 크로아찌아 | keuroajjia | kroasia | 999999 |
+| 14687 | 크로아티아 | keuroatia | kroasia | 10099 |
+| 14688 | 크로아티아 사람 | keuroatia saram | kroasia | 999999 |
+| 14689 | 크로아티아어 | keuroatiaeo | kroasia | 999999 |
+| 14690 | 크로아티아인 | keuroatiain | kroasia | 999999 |
+| 14691 | 크로우바 | keurouba | linggis | 999999 |
+| 14692 | 크로켓 | keuroket | kroket | 999999 |
+| 14693 | 크루 | keuru | maling | 6196 |
+| 14694 | 크루아상 | keuruasang | roti bulan sabit | 999999 |
+| 14695 | 크루즈 선 | keurujeu seon | kapal pesiar | 999999 |
+| 14696 | 크리소프레이즈 | keurisopeureijeu | krisopras | 999999 |
+| 14697 | 크리슈나 | keurisyuna | kresna | 999999 |
+| 14698 | 크리스마스 | keuriseumaseu | natal | 2940 |
+| 14699 | 크리스마스 섬 | keuriseumaseu seom | pulau natal | 999999 |
+| 14700 | 크리스마스 카드 | keuriseumaseu kadeu | kartu natal | 999999 |
+| 14701 | 크리스마스 트리 | keuriseumaseu teuri | pohon natal | 999999 |
+| 14702 | 크리스마스이브 | keuriseumaseuibeu | malam kudus | 999999 |
+| 14703 | 크리스천 | keuriseucheon | kristen | 14746 |
+| 14704 | 크리스토퍼 | keuriseutopeo | kristofer | 9661 |
+| 14705 | 크리스트교 | keuriseuteugyo | kristen | 999999 |
+| 14706 | 크리스트교의 | keuriseuteugyoui | kristen | 999999 |
+| 14707 | 크리올 | keuriol | bahasa kreol | 999999 |
+| 14708 | 크리처 | keuricheo | makhluk | 999999 |
+| 14709 | 크림 | keurim | krim | 3060 |
+| 14710 | 크림슨 | keurimseun | merah padam | 999999 |
+| 14711 | 크립토 바이러스 | keuripto baireoseu | virus enkripsi | 999999 |
+| 14712 | 크메르 | keumereu | bahasa khmer | 999999 |
+| 14713 | 크메르 루주 | keumereu ruju | khmer merah | 999999 |
+| 14714 | 크메르어 | keumereueo | bahasa khmer | 999999 |
+| 14715 | 크바르크 | keubareukeu | quark | 999999 |
+| 14716 | 크샤트리야 | keusyateuriya | kesatria | 999999 |
+| 14717 | 크세르크세스 | keusereukeuseseu | ahasyweros | 999999 |
+| 14718 | 큰 | keun | besar | 258 |
+| 14719 | 큰 비 | keun bi | hujan lebat | 999999 |
+| 14720 | 큰귀박쥐 | keungwibakjwi | kelelawar | 999999 |
+| 14721 | 큰길 | keungil | jalan utama | 999999 |
+| 14722 | 큰까마귀 | keunkkamagwi | gagak besar | 999999 |
+| 14723 | 큰마름뼈 | keunmareumppyeo | trapesium | 999999 |
+| 14724 | 큰머리돌고래 | keunmeoridolgorae | lumba-lumba | 999999 |
+| 14725 | 큰바다사자 | keunbadasaja | singa laut | 999999 |
+| 14726 | 큰박쥐 | keunbakjwi | codot | 999999 |
+| 14727 | 큰부리새류 | keunburisaeryu | tukan | 999999 |
+| 14728 | 큰불 | keunbul | kebakaran | 999999 |
+| 14729 | 큰술 | keunsul | sendok makan | 999999 |
+| 14730 | 큰어머니 | keuneomeoni | bibi | 999999 |
+| 14731 | 큰어머님 | keuneomeonim | bibi | 999999 |
+| 14732 | 큰어미 | keuneomi | bibi | 999999 |
+| 14733 | 큰엄마 | keuneomma | bibi | 999999 |
+| 14734 | 큰입선농어 | keunipseonnongeo | kakap putih | 999999 |
+| 14735 | 큰창자 | keunchangja | usus besar | 999999 |
+| 14736 | 큰해머 | keunhaemeo | palu godam | 999999 |
+| 14737 | 클라레 | keulrare | claret | 999999 |
+| 14738 | 클라리넷 | keulrarinet | klarinet | 24988 |
+| 14739 | 클라우드 | keulraudeu | awan | 5647 |
+| 14740 | 클라이언트 | keulraieonteu | klien | 8286 |
+| 14741 | 클락션 | keulraksyeon | klakson | 999999 |
+| 14742 | 클란탄 | keulrantan | kelantan | 999999 |
+| 14743 | 클래스 | keulraeseu | kelas | 3515 |
+| 14744 | 클래식 | keulraesik | musik klasik | 3269 |
+| 14745 | 클래식 음악 | keulraesik eumak | musik klasik | 999999 |
+| 14746 | 클러치 | keulreochi | kopling | 16339 |
+| 14747 | 클러치백 | keulreochibaek | kopling | 999999 |
+| 14748 | 클럭 | keulreok | jam | 14747 |
+| 14749 | 클럽 | keulreop | klub | 1048 |
+| 14750 | 클로로필 | keulroropil | klorofil | 999999 |
+| 14751 | 클로버 | keulrobeo | semanggi | 16340 |
+| 14752 | 클론 | keulron | klona | 11241 |
+| 14753 | 클리셰 | keulrisye | klise | 999999 |
+| 14754 | 클리토리스 | keulritoriseu | kelentit | 999999 |
+| 14755 | 클리퍼 | keulripeo | kliper | 999999 |
+| 14756 | 클릭 | keulrik | mengeklik | 1909 |
+| 14757 | 클릭하다 | keulrikhada | mengeklik | 999999 |
+| 14758 | 클린 | keulrin | bersih | 8146 |
+| 14759 | 클립 | keulrip | penjepit kertas | 7900 |
+| 14760 | 클립보드 | keulripbodeu | papan klip | 999999 |
+| 14761 | 클링온 | keulringon | bahasa klingon | 999999 |
+| 14762 | 클링온어 | keulringoneo | bahasa klingon | 999999 |
+| 14763 | 키 | ki | tombol | 286 |
+| 14764 | 키 링 | ki ring | gelang kunci | 999999 |
+| 14765 | 키 체인 | ki chein | gantungan kunci | 999999 |
+| 14766 | 키레네 | kirene | kirene | 999999 |
+| 14767 | 키로 | kiro | kilogram | 999999 |
+| 14768 | 키르기스스탄 | kireugiseuseutan | kirgizstan | 999999 |
+| 14769 | 키르기스스탄공화국 | kireugiseuseutangonghwaguk | republik kirgiz | 999999 |
+| 14770 | 키르기즈 공화국 | kireugijeu gonghwaguk | republik kirgiz | 999999 |
+| 14771 | 키리바시 | kiribasi | kiribati | 999999 |
+| 14772 | 키리바티 | kiribati | kiribati | 999999 |
+| 14773 | 키마이라 | kimaira | khimaira | 999999 |
+| 14774 | 키메라 | kimera | khimaira | 999999 |
+| 14775 | 키보드 | kibodeu | papan ketik | 4100 |
+| 14776 | 키부츠 | kibucheu | kibbutz | 999999 |
+| 14777 | 키블라 | kibeulra | kiblat | 999999 |
+| 14778 | 키스 | kiseu | ciuman | 1312 |
+| 14779 | 키스하다 | kiseuhada | cium | 999999 |
+| 14780 | 키스해 | kiseuhae | cium aku | 999999 |
+| 14781 | 키스해라 | kiseuhaera | cium aku | 999999 |
+| 14782 | 키스해요 | kiseuhaeyo | cium aku | 999999 |
+| 14783 | 키스해줘 | kiseuhaejwo | cium aku | 999999 |
+| 14784 | 키시너우 | kisineou | chișinău | 999999 |
+| 14785 | 키시뇨프 | kisinyopeu | chișinău | 999999 |
+| 14786 | 키싱 구라미 | kising gurami | tambakan | 999999 |
+| 14787 | 키에우바사 | kieubasa | kielbasa | 999999 |
+| 14788 | 키예프 | kiyepeu | kiev | 999999 |
+| 14789 | 키예프 공국 | kiyepeu gongguk | rus kiev | 999999 |
+| 14790 | 키예프 루시 | kiyepeu rusi | rus kiev | 999999 |
+| 14791 | 키워드 | kiwodeu | kata sandi | 6025 |
+| 14792 | 키위 | kiwi | buah kiwi | 16826 |
+| 14793 | 키이우 | kiiu | kiev | 999999 |
+| 14794 | 키케로 | kikero | cicero | 999999 |
+| 14795 | 키틴 | kitin | kitin | 999999 |
+| 14796 | 키파 | kipa | kippah | 999999 |
+| 14797 | 키퍼 | kipeo | penjaga gawang | 15231 |
+| 14798 | 키프로스 | kipeuroseu | siprus | 999999 |
+| 14799 | 킥 스쿠터 | kik seukuteo | skuter | 999999 |
+| 14800 | 킥보드 | kikbodeu | skuter | 999999 |
+| 14801 | 킥복싱 | kikboksing | kickboxing | 999999 |
+| 14802 | 킬로 | kilro | kilogram | 14532 |
+| 14803 | 킬로- | kilro- | kilo- | 999999 |
+| 14804 | 킬로그램 | kilrogeuraem | kilogram | 22136 |
+| 14805 | 킬로미터 | kilromiteo | kilometer | 5940 |
+| 14806 | 킬로초 | kilrocho | kilodetik | 999999 |
+| 14807 | 킹 | king | raja | 1518 |
+| 14808 | 킹코브라 | kingkobeura | ular anang | 999999 |
+| 14809 | 타간로크 | taganrokeu | taganrog | 999999 |
+| 14810 | 타고 | tago | menaiki | 999999 |
+| 14811 | 타는 곳 | taneun got | peron | 999999 |
+| 14812 | 타다 | tada | membakar | 999999 |
+| 14813 | 타대오 | tadaeo | tadeus | 999999 |
+| 14814 | 타래 | tarae | kunci | 999999 |
+| 14815 | 타륜 | taryun | roda | 999999 |
+| 14816 | 타르트 | tareuteu | tar | 20089 |
+| 14817 | 타마린드 | tamarindeu | asam jawa | 999999 |
+| 14818 | 타마젝 | tamajek | tamazight | 999999 |
+| 14819 | 타밀 타이거스 | tamil taigeoseu | macan tamil | 999999 |
+| 14820 | 타밀어 | tamireo | bahasa tamil | 999999 |
+| 14821 | 타바스코 소스 | tabaseuko soseu | tabasco | 999999 |
+| 14822 | 타박상 | tabaksang | kontusio | 999999 |
+| 14823 | 타블로이드 | tabeulroideu | tabloid | 999999 |
+| 14824 | 타슈켄트 | tasyukenteu | tashkent | 999999 |
+| 14825 | 타스비흐 | taseubiheu | tasbih | 999999 |
+| 14826 | 타워 | tawo | menara | 3388 |
+| 14827 | 타월 | tawol | handuk | 17781 |
+| 14828 | 타이 | tai | tailan | 3516 |
+| 14829 | 타이 사람 | tai saram | thai | 999999 |
+| 14830 | 타이가 | taiga | taiga | 23687 |
+| 14831 | 타이만 | taiman | teluk thailand | 999999 |
+| 14832 | 타이베이 | taibei | taipei | 15892 |
+| 14833 | 타이어 | taieo | thai | 5454 |
+| 14834 | 타이완 | taiwan | taiwan | 11594 |
+| 14835 | 타이완 사람 | taiwan saram | orang taiwan | 999999 |
+| 14836 | 타이완들쥐 | taiwandeuljwi | tikus ladang taiwan | 999999 |
+| 14837 | 타이완어 | taiwaneo | bahasa hokkien taiwan | 999999 |
+| 14838 | 타이완의 | taiwanui | orang taiwan | 999999 |
+| 14839 | 타이완인 | taiwanin | orang taiwan | 999999 |
+| 14840 | 타이인 | taiin | thai | 999999 |
+| 14841 | 타이타늄 | taitanyum | titanium | 999999 |
+| 14842 | 타이틀 | taiteul | judul | 2551 |
+| 14843 | 타이페이 | taipei | taipei | 999999 |
+| 14844 | 타이포그라피 | taipogeurapi | tipografi | 999999 |
+| 14845 | 타이포그래피 | taipogeuraepi | tipografi | 999999 |
+| 14846 | 타이프 미스 | taipeu miseu | saltik | 999999 |
+| 14847 | 타이프라이터 | taipeuraiteo | mesin tulis | 999999 |
+| 14848 | 타이피스트 | taipiseuteu | mesin tulis | 999999 |
+| 14849 | 타임 존 | taim jon | zona waktu | 999999 |
+| 14850 | 타임머신 | taimmeosin | mesin waktu | 17576 |
+| 14851 | 타임캡슐 | taimkaepsyul | kapsul waktu | 999999 |
+| 14852 | 타입 | taip | mengetik | 2304 |
+| 14853 | 타자 | taja | lain | 4461 |
+| 14854 | 타자기 | tajagi | mesin tulis | 19548 |
+| 14855 | 타자수 | tajasu | mesin tulis | 999999 |
+| 14856 | 타자하다 | tajahada | mengetik | 999999 |
+| 14857 | 타조 | tajo | burung unta | 22451 |
+| 14858 | 타즈위드 | tajeuwideu | tajwid | 999999 |
+| 14859 | 타지크 사람 | tajikeu saram | bahasa tajik | 999999 |
+| 14860 | 타지크어 | tajikeueo | bahasa tajik | 999999 |
+| 14861 | 타지크의 | tajikeuui | bahasa tajik | 999999 |
+| 14862 | 타지크인 | tajikeuin | bahasa tajik | 999999 |
+| 14863 | 타지키스탄 | tajikiseutan | tajikistan | 999999 |
+| 14864 | 타진 | tajin | tajine | 24310 |
+| 14865 | 타코 | tako | taco | 10716 |
+| 14866 | 타코미터 | takomiteo | takometer | 999999 |
+| 14867 | 타코야끼 | takoyakki | takoyaki | 999999 |
+| 14868 | 타크비르 | takeubireu | takbir | 999999 |
+| 14869 | 타키온 | takion | takhion | 999999 |
+| 14870 | 타타르 | tatareu | bahasa tatar | 999999 |
+| 14871 | 타타르어 | tatareueo | bahasa tatar | 999999 |
+| 14872 | 타태 | tatae | aborsi | 999999 |
+| 14873 | 타투 | tatu | tato | 10886 |
+| 14874 | 타프 | tapeu | terpal | 999999 |
+| 14875 | 타피오카 | tapioka | tapioka | 999999 |
+| 14876 | 타피오카 펄 | tapioka peol | pacar cina | 999999 |
+| 14877 | 타협 | tahyeop | kompromi | 7178 |
+| 14878 | 탁구 | takgu | tenis meja | 7398 |
+| 14879 | 탁발승 | takbalseung | darwis | 999999 |
+| 14880 | 탁상 | taksang | desktop | 999999 |
+| 14881 | 탁자 | takja | meja | 16112 |
+| 14882 | 탄 | tan | sawo matang | 1834 |
+| 14883 | 탄도 미사일 | tando misail | rudal balistik | 999999 |
+| 14884 | 탄도 유도탄 | tando yudotan | rudal balistik | 999999 |
+| 14885 | 탄두 | tandu | hulu ledak | 999999 |
+| 14886 | 탄력성 | tanryeokseong | keelastisan | 999999 |
+| 14887 | 탄산수 | tansansu | air soda | 24646 |
+| 14888 | 탄산수소 나트륨 | tansansuso nateuryum | natrium bikarbonat | 999999 |
+| 14889 | 탄생 | tansaeng | kelahiran | 2020 |
+| 14890 | 탄생석 | tansaengseok | batu lahir | 999999 |
+| 14891 | 탄성 | tanseong | daya lenting | 14535 |
+| 14892 | 탄소 | tanso | karbon | 4462 |
+| 14893 | 탄수화물 | tansuhwamul | karbohidrat | 9662 |
+| 14894 | 탄신 | tansin | ulang tahun | 999999 |
+| 14895 | 탄신일 | tansinil | ulang tahun | 999999 |
+| 14896 | 탄알 | tanal | peluru | 999999 |
+| 14897 | 탄압 | tanap | penggrebekan | 6812 |
+| 14898 | 탄약 | tanyak | amunisi | 9950 |
+| 14899 | 탄약고 | tanyakgo | majalah | 999999 |
+| 14900 | 탄약통 | tanyaktong | patrun | 999999 |
+| 14901 | 탄원하다 | tanwonhada | minta | 999999 |
+| 14902 | 탄자니아 | tanjania | tanzania | 18991 |
+| 14903 | 탄자니아 연합 공화국 | tanjania yeonhap gonghwaguk | republik persatuan tanzania | 999999 |
+| 14904 | 탄저병 | tanjeobyeong | antraks | 999999 |
+| 14905 | 탄창 | tanchang | majalah | 18029 |
+| 14906 | 탄핵 | tanhaek | pemakzulan | 3329 |
+| 14907 | 탄화수소 | tanhwasuso | hidrokarbon | 24993 |
+| 14908 | 탄환 | tanhwan | peluru | 14335 |
+| 14909 | 탈 | tal | topeng | 1455 |
+| 14910 | 탈것 | talgeot | kendaraan | 999999 |
+| 14911 | 탈곡기 | talgokgi | mesin perontok | 999999 |
+| 14912 | 탈구 | talgu | dislokasi | 999999 |
+| 14913 | 탈레반 | talreban | taliban | 13276 |
+| 14914 | 탈레브 | talrebeu | taliban | 999999 |
+| 14915 | 탈리반 | talriban | taliban | 999999 |
+| 14916 | 탈리브 | talribeu | taliban | 999999 |
+| 14917 | 탈린 | talrin | tallinn | 26398 |
+| 14918 | 탈모증 | talmojeung | botak | 999999 |
+| 14919 | 탈바꿈 | talbakkum | metamorfosis | 19550 |
+| 14920 | 탈북자 | talbukja | pembelot | 18276 |
+| 14921 | 탈세 | talse | pengemplangan pajak | 19264 |
+| 14922 | 탈세자 | talseja | pengemplang pajak | 999999 |
+| 14923 | 탈수 | talsu | dehidrasi | 17577 |
+| 14924 | 탈영 | taryeong | desersi | 25335 |
+| 14925 | 탈영병 | taryeongbyeong | desertir | 999999 |
+| 14926 | 탈영자 | taryeongja | desertir | 999999 |
+| 14927 | 탈영하다 | taryeonghada | gurun | 999999 |
+| 14928 | 탈의실 | taruisil | kamar pas | 22137 |
+| 14929 | 탈장대 | taljangdae | rangka batang | 999999 |
+| 14930 | 탈주병 | taljubyeong | desertir | 999999 |
+| 14931 | 탈주자 | taljuja | desertir | 999999 |
+| 14932 | 탈출 | talchul | kabur | 1981 |
+| 14933 | 탈출기 | talchulgi | kitab keluaran | 999999 |
+| 14934 | 탈취제 | talchwije | deodoran | 999999 |
+| 14935 | 탐구 | tamgu | pencarian | 6197 |
+| 14936 | 탐닉 | tamnik | adiksi | 999999 |
+| 14937 | 탐사 | tamsa | eksplorasi | 6116 |
+| 14938 | 탐색 | tamsaek | pencarian | 6813 |
+| 14939 | 탐욕 | tamyok | rakus | 9508 |
+| 14940 | 탐욕스럽다 | tamyokseureopda | rakus | 999999 |
+| 14941 | 탐정 | tamjeong | detektif | 4697 |
+| 14942 | 탐지 | tamji | deteksi | 5765 |
+| 14943 | 탐지기 | tamjigi | radar | 10100 |
+| 14944 | 탐폰 | tampon | tampon | 21858 |
+| 14945 | 탐험 | tamheom | eksplorasi | 7284 |
+| 14946 | 탐험하다 | tamheomhada | eksplorasi | 999999 |
+| 14947 | 탑 | tap | menara | 1554 |
+| 14948 | 탑승구 | tapseunggu | gerbang | 999999 |
+| 14949 | 탑승권 | tapseunggwon | pas naik | 999999 |
+| 14950 | 탑승하다 | tapseunghada | panel | 999999 |
+| 14951 | 탑파 | tappa | pagoda | 999999 |
+| 14952 | 탓 | tat | menuduh | 1802 |
+| 14953 | 탓하다 | tathada | menuduh | 999999 |
+| 14954 | 탕 | tang | sup | 4859 |
+| 14955 | 탕가니카 | tangganika | tanganyika | 999999 |
+| 14956 | 탕가니카 호 | tangganika ho | danau tanganyika | 999999 |
+| 14957 | 탕에랑 | tangerang | tangerang | 999999 |
+| 14958 | 탕위안 | tangwian | ronde | 999999 |
+| 14959 | 탕파 | tangpa | botol air panas | 999999 |
+| 14960 | 태국 | taeguk | tailan | 2610 |
+| 14961 | 태국 사람 | taeguk saram | thai | 999999 |
+| 14962 | 태국만 | taegukman | teluk thailand | 999999 |
+| 14963 | 태국어 | taegugeo | thai | 24311 |
+| 14964 | 태국인 | taegugin | thai | 999999 |
+| 14965 | 태권도 | taegwondo | taekwondo | 11414 |
+| 14966 | 태블릿 | taebeulrit | komputer tablet | 9235 |
+| 14967 | 태블릿 컴퓨터 | taebeulrit keompyuteo | komputer tablet | 999999 |
+| 14968 | 태산 | taesan | gunung | 15234 |
+| 14969 | 태스크포스 | taeseukeuposeu | satuan tugas | 999999 |
+| 14970 | 태아 | taea | janin | 5455 |
+| 14971 | 태양 | taeyang | matahari | 1388 |
+| 14972 | 태양 전지판 | taeyang jeonjipan | panel surya | 999999 |
+| 14973 | 태양계 | taeyanggye | tata surya | 13892 |
+| 14974 | 태양풍 | taeyangpung | angin matahari | 999999 |
+| 14975 | 태양흑점 | taeyangheukjeom | bintik matahari | 999999 |
+| 14976 | 태어나다 | taeeonada | lahir | 999999 |
+| 14977 | 태어난 | taeeonan | lahir | 3271 |
+| 14978 | 태우다 | taeuda | luka bakar | 999999 |
+| 14979 | 태움 | taeum | luka bakar | 999999 |
+| 14980 | 태음 | taeeum | bulan | 999999 |
+| 14981 | 태자 | taeja | putra mahkota | 18030 |
+| 14982 | 태즈먼해 | taejeumeonhae | laut tasman | 999999 |
+| 14983 | 태즈메이니아 | taejeumeinia | tasmania | 999999 |
+| 14984 | 태즈메이니아 데빌 | taejeumeinia debil | setan tasmania | 999999 |
+| 14985 | 태평양 | taepyeongyang | samudra pasifik | 5367 |
+| 14986 | 태평한 | taepyeonghan | periang | 999999 |
+| 14987 | 태풍 | taepung | topan | 1945 |
+| 14988 | 태피터 | taepiteo | taf | 999999 |
+| 14989 | 태후 | taehu | janda permaisuri | 999999 |
+| 14990 | 택시 | taeksi | taksi | 2261 |
+| 14991 | 택시 기사 | taeksi gisa | sopir taksi | 999999 |
+| 14992 | 택시 운전사 | taeksi unjeonsa | sopir taksi | 999999 |
+| 14993 | 택시미터 | taeksimiteo | argometer | 999999 |
+| 14994 | 탤리즈먼 | taelrijeumeon | isim | 999999 |
+| 14995 | 탯줄 | taetjul | tali pusat | 999999 |
+| 14996 | 탱크 | taengkeu | tangki | 4617 |
+| 14997 | 탱크톱 | taengkeutop | baju sangkut | 999999 |
+| 14998 | 터 | teo | tempat | 1030 |
+| 14999 | 터너 증후군 | teoneo jeunghugun | sindrom turner | 999999 |
+| 15000 | 터널 | teoneol | terowongan | 3590 |
+| 15001 | 터미널 | teomineol | terminal | 3966 |
+| 15002 | 터번 | teobeon | serban | 999999 |
+| 15003 | 터부 | teobu | pemali | 999999 |
+| 15004 | 터빈 | teobin | turbin | 14987 |
+| 15005 | 터지다 | teojida | tiup | 999999 |
+| 15006 | 터짐 | teojim | ruptur | 999999 |
+| 15007 | 터치 | teochi | penyentuhan | 3714 |
+| 15008 | 터치 스크린 | teochi seukeurin | layar sentuh | 999999 |
+| 15009 | 터치 패널 | teochi paeneol | layar sentuh | 999999 |
+| 15010 | 터치패드 | teochipaedeu | bantalan sentuh | 999999 |
+| 15011 | 터크스 케이커스 제도 | teokeuseu keikeoseu jedo | kepulauan turks dan caicos | 999999 |
+| 15012 | 터키 | teoki | turki | 4229 |
+| 15013 | 터키 공화국 | teoki gonghwaguk | republik turki | 999999 |
+| 15014 | 터키 사람 | teoki saram | orang turki | 999999 |
+| 15015 | 터키석 | teokiseok | pirus | 999999 |
+| 15016 | 터키어 | teokieo | turki | 999999 |
+| 15017 | 터키옥 | teokiok | pirus | 999999 |
+| 15018 | 터키의 | teokiui | turki | 999999 |
+| 15019 | 터키인 | teokiin | orang turki | 999999 |
+| 15020 | 턱 | teok | dagu | 4101 |
+| 15021 | 턱받이 | teokbadi | oto | 999999 |
+| 15022 | 턱수염 | teoksuyeom | janggut | 999999 |
+| 15023 | 턴온되다 | teonondoeda | menyala | 999999 |
+| 15024 | 턴온하다 | teononhada | menghidupkan | 999999 |
+| 15025 | 털 | teol | rambut | 1651 |
+| 15026 | 털실 | teolsil | wol | 999999 |
+| 15027 | 텅스텐 | teongseuten | wolfram | 999999 |
+| 15028 | 테구시갈파 | tegusigalpa | tegucigalpa | 999999 |
+| 15029 | 테니스 | teniseu | tenis | 4932 |
+| 15030 | 테니스 선수 | teniseu seonsu | pemain tenis | 999999 |
+| 15031 | 테두리 | teduri | tanah | 11082 |
+| 15032 | 테라- | tera- | tera- | 999999 |
+| 15033 | 테라비트 | terabiteu | terabit | 999999 |
+| 15034 | 테러 | tereo | terorisme | 2552 |
+| 15035 | 테러리스트 | tereoriseuteu | teroris | 10550 |
+| 15036 | 테러리즘 | tereorijeum | terorisme | 999999 |
+| 15037 | 테러범 | tereobeom | teroris | 999999 |
+| 15038 | 테레비 | terebi | televisi | 26772 |
+| 15039 | 테레빈유 | terebinyu | terpentin | 999999 |
+| 15040 | 테로 | tero | terorisme | 999999 |
+| 15041 | 테로분자 | terobunja | teroris | 999999 |
+| 15042 | 테르프시코레 | tereupeusikore | terpsikhore | 999999 |
+| 15043 | 테마 | tema | tema | 2612 |
+| 15044 | 테살로니키 | tesalroniki | thessaloniki | 999999 |
+| 15045 | 테스토스테론 | teseutoseuteron | testosteron | 999999 |
+| 15046 | 테스트 | teseuteu | tes | 2100 |
+| 15047 | 테슬라 | teseulra | tesla | 15895 |
+| 15048 | 테이블 | teibeul | meja | 3162 |
+| 15049 | 테이블스푼 | teibeulseupun | sendok makan | 999999 |
+| 15050 | 테이크아웃 | teikeuaut | bawa pulang | 999999 |
+| 15051 | 테이프 | teipeu | selotip | 4230 |
+| 15052 | 테일러 | teilreo | panjaitan | 6027 |
+| 15053 | 테제 | teje | disertasi | 999999 |
+| 15054 | 테크노크라시 | tekeunokeurasi | teknokrasi | 999999 |
+| 15055 | 테크놀러지 | tekeunolreoji | teknologi | 999999 |
+| 15056 | 테크놀로지 | tekeunolroji | teknologi | 11771 |
+| 15057 | 테트레이션 | teteureisyeon | tetrasi | 999999 |
+| 15058 | 텍스트 | tekseuteu | teks | 5277 |
+| 15059 | 텍스트북 | tekseuteubuk | buku pelajaran | 999999 |
+| 15060 | 텐 | ten | sepuluh | 1229 |
+| 15061 | 텐트 | tenteu | tenda | 7630 |
+| 15062 | 텔 아비브 | tel abibeu | tel aviv | 999999 |
+| 15063 | 텔 어빕 | tel eobip | tel aviv | 999999 |
+| 15064 | 텔레비 | telrebi | televisi | 24313 |
+| 15065 | 텔레비전 | telrebijeon | televisi | 6816 |
+| 15066 | 텔레비전 프로그램 | telrebijeon peurogeuraem | acara televisi | 999999 |
+| 15067 | 텔레비죤 | telrebijyon | televisi | 999999 |
+| 15068 | 텔레워크 | telrewokeu | kerja jarak jauh | 999999 |
+| 15069 | 텔레타이프 | telretaipeu | teleprinter | 999999 |
+| 15070 | 텔레파시 | telrepasi | telepati | 19552 |
+| 15071 | 텔레포테이션 | telrepoteisyeon | teleportasi | 999999 |
+| 15072 | 텔레포트 | telrepoteu | teleportasi | 999999 |
+| 15073 | 텔레프롬프터 | telrepeurompeuteo | pengial baca | 999999 |
+| 15074 | 텔렉스 | telrekseu | teleks | 999999 |
+| 15075 | 텔루구어 | telrugueo | bahasa telugu | 999999 |
+| 15076 | 텔아비브 | terabibeu | tel aviv | 999999 |
+| 15077 | 텔펜 | telpen | terpena | 999999 |
+| 15078 | 템페 | tempe | tempe | 999999 |
+| 15079 | 템포 | tempo | tempo | 13694 |
+| 15080 | 템플렛 | tempeulret | templat | 999999 |
+| 15081 | 토끼 | tokki | terwelu | 3061 |
+| 15082 | 토끼굴 | tokkigul | lintas bawah | 999999 |
+| 15083 | 토네이도 | toneido | tornado | 15237 |
+| 15084 | 토대 | todae | yayasan | 5019 |
+| 15085 | 토라 | tora | taurat | 11772 |
+| 15086 | 토란 | toran | keladi | 999999 |
+| 15087 | 토러스 해협 | toreoseu haehyeop | selat torres | 999999 |
+| 15088 | 토론 | toron | debat | 3223 |
+| 15089 | 토론토 | toronto | toronto | 8431 |
+| 15090 | 토론하다 | toronhada | debat | 999999 |
+| 15091 | 토마토 | tomato | tomat | 5278 |
+| 15092 | 토마토 주스 | tomato juseu | jus tomat | 999999 |
+| 15093 | 토마토 페이스트 | tomato peiseuteu | pasta tomat | 999999 |
+| 15094 | 토목공학 | tomokgonghak | teknik sipil | 999999 |
+| 15095 | 토석류 | toseokryu | lumpur longsor | 999999 |
+| 15096 | 토성 | toseong | saturnus | 12336 |
+| 15097 | 토스트 | toseuteu | roti panggang | 10409 |
+| 15098 | 토양 | toyang | tanah | 8291 |
+| 15099 | 토오쿄 | tookyo | tokyo | 999999 |
+| 15100 | 토요 | toyo | sabtu | 11416 |
+| 15101 | 토요일 | toyoil | sabtu | 2613 |
+| 15102 | 토일렛 페이퍼 | toilret peipeo | tisu toilet | 999999 |
+| 15103 | 토지 | toji | tanah | 2998 |
+| 15104 | 토착민 | tochakmin | aborigin | 999999 |
+| 15105 | 토착어 | tochak eo | bahasa daerah | 999999 |
+| 15106 | 토치 | tochi | senter | 23380 |
+| 15107 | 토쿄 | tokyo | tokyo | 999999 |
+| 15108 | 토크 프로 | tokeu peuro | gelar wicara | 999999 |
+| 15109 | 토크 프로그램 | tokeu peurogeuraem | gelar wicara | 999999 |
+| 15110 | 토크쇼 | tokeusyo | gelar wicara | 999999 |
+| 15111 | 토템 숭배 | totem sungbae | totemisme | 999999 |
+| 15112 | 토트백 | toteubaek | tas jinjing | 999999 |
+| 15113 | 토픽 | topik | topik | 20369 |
+| 15114 | 토하다 | tohada | memuntahkan | 999999 |
+| 15115 | 토후국 | tohuguk | keamiran | 999999 |
+| 15116 | 톤 | ton | ton | 1742 |
+| 15117 | 톨게이트 | tolgeiteu | gardu tol | 999999 |
+| 15118 | 톱 | top | gergaji | 4618 |
+| 15119 | 톱니 | topni | gerigi | 23072 |
+| 15120 | 톱니바퀴 | topnibakwi | roda gigi | 25336 |
+| 15121 | 톱밥 | topbap | serbuk gergaji | 999999 |
+| 15122 | 통 | tong | tong | 1835 |
+| 15123 | 통계 | tonggye | statistika | 2262 |
+| 15124 | 통계학 | tonggyehak | statistika | 14100 |
+| 15125 | 통고의 성모 | tonggoui seongmo | bunda dari kesedihan | 999999 |
+| 15126 | 통곡의 벽 | tonggogui byeok | tembok ratapan | 999999 |
+| 15127 | 통과암호 | tonggwaamho | kata sandi | 999999 |
+| 15128 | 통구 | tonggu | semua | 999999 |
+| 15129 | 통금 | tonggeum | jam malam | 999999 |
+| 15130 | 통닭 | tongdak | ayam goreng | 21861 |
+| 15131 | 통보문그림기호 | tongbomungeurimgiho | emotikon | 999999 |
+| 15132 | 통보하다 | tongbohada | memberitahu | 999999 |
+| 15133 | 통사론 | tongsaron | sintaksis | 999999 |
+| 15134 | 통상 | tongsang | umum | 2942 |
+| 15135 | 통솔자 | tongsolja | ketua | 999999 |
+| 15136 | 통신 | tongsin | komunikasi | 1146 |
+| 15137 | 통신사 | tongsinsa | kantor berita | 7907 |
+| 15138 | 통신원 | tongsinwon | koresponden | 999999 |
+| 15139 | 통어론 | tongeoron | sintaksis | 999999 |
+| 15140 | 통역 | tongyeok | penerjemah | 7288 |
+| 15141 | 통역사 | tongyeoksa | penerjemah | 20370 |
+| 15142 | 통역인 | tongyeogin | penerjemah | 999999 |
+| 15143 | 통역자 | tongyeokja | penerjemah | 999999 |
+| 15144 | 통역하다 | tongyeokhada | menafsirkan | 999999 |
+| 15145 | 통역해 | tongyeokhae | menerjemahkan | 999999 |
+| 15146 | 통장 | tongjang | buku tabungan | 5649 |
+| 15147 | 통제 | tongje | kendali | 1556 |
+| 15148 | 통제하다 | tongjehada | mengendalikan | 999999 |
+| 15149 | 통조림 | tongjorim | kaleng | 17324 |
+| 15150 | 통증 | tongjeung | nyeri | 3117 |
+| 15151 | 통지 | tongji | notifikasi | 10553 |
+| 15152 | 통지표 | tongjipyo | rapor | 999999 |
+| 15153 | 통지하다 | tongjihada | menasihati | 999999 |
+| 15154 | 통치 | tongchi | pemerintahan | 4384 |
+| 15155 | 통치기간 | tongchigigan | pemerintahan | 999999 |
+| 15156 | 통치자 | tongchija | penguasa | 11598 |
+| 15157 | 통치하다 | tongchihada | memerintah | 999999 |
+| 15158 | 통풍 | tongpung | asam urat | 21862 |
+| 15159 | 통학 버스 | tonghak beoseu | bus sekolah | 999999 |
+| 15160 | 통합 | tonghap | sintesis | 1031 |
+| 15161 | 통해 | tonghae | lewat | 331 |
+| 15162 | 통행금지령 | tonghaenggeumjiryeong | jam malam | 999999 |
+| 15163 | 통행료 | tonghaengryo | tol | 18034 |
+| 15164 | 통화 | tonghwa | mata uang | 1836 |
+| 15165 | 통화 수축 | tonghwa suchuk | deflasi | 999999 |
+| 15166 | 통화 축소 | tonghwa chukso | deflasi | 999999 |
+| 15167 | 통화 팽창 | tonghwa paengchang | inflasi | 999999 |
+| 15168 | 퇴각 | toegak | mundur | 12520 |
+| 15169 | 퇴비 | toebi | kompos | 999999 |
+| 15170 | 퇴위 | toewi | turun takhta | 999999 |
+| 15171 | 퇴장표 | toejangpyo | kartu merah | 999999 |
+| 15172 | 퇴적암 | toejeogam | batuan sedimen | 999999 |
+| 15173 | 퇴직 | toejik | pensiun | 8030 |
+| 15174 | 투 | tu | dua | 1314 |
+| 15175 | 투계 | tugye | sabung ayam | 999999 |
+| 15176 | 투구 | tugu | helm | 12716 |
+| 15177 | 투구법 | tugubeop | ongkir | 999999 |
+| 15178 | 투기 | tugi | risiko | 9814 |
+| 15179 | 투기꾼 | tugikkun | spekulan | 999999 |
+| 15180 | 투기장 | tugijang | gelanggang | 999999 |
+| 15181 | 투렛 증후군 | turet jeunghugun | sindrom tourette | 999999 |
+| 15182 | 투르크 사람 | tureukeu saram | orang turki | 999999 |
+| 15183 | 투르크메니스탄 | tureukeumeniseutan | turkmenistan | 999999 |
+| 15184 | 투르크인 | tureukeuin | orang turki | 999999 |
+| 15185 | 투르펜틴 | tureupentin | terpentin | 999999 |
+| 15186 | 투명 | tumyeong | bening | 2399 |
+| 15187 | 투명하다 | tumyeonghada | tembus pandang | 999999 |
+| 15188 | 투사지 | tusaji | kalkir | 999999 |
+| 15189 | 투어 | tueo | tur | 1366 |
+| 15190 | 투영기 | tuyeonggi | proyektor | 999999 |
+| 15191 | 투옥 | tuok | hukuman penjara | 13485 |
+| 15192 | 투우사 | tuusa | toreador | 999999 |
+| 15193 | 투입 | tuip | memasukkan | 2658 |
+| 15194 | 투자 | tuja | investasi | 1713 |
+| 15195 | 투자자 | tujaja | investor | 6710 |
+| 15196 | 투자자본수익률 | tujajabonsuikryul | pengembalian investasi | 999999 |
+| 15197 | 투자하다 | tujahada | berinvestasi | 999999 |
+| 15198 | 투쟁 | tujaeng | ulet | 2887 |
+| 15199 | 투즐라 | tujeulra | tuzla | 999999 |
+| 15200 | 투키디데스 | tukidideseu | thukidides | 999999 |
+| 15201 | 투포환 | tupohwan | tolak peluru | 999999 |
+| 15202 | 투표 | tupyo | pemungutan suara | 1147 |
+| 15203 | 투표용지 | tupyoyongji | kertas suara | 999999 |
+| 15204 | 투표자 | tupyoja | pemilih | 999999 |
+| 15205 | 투표지 | tupyoji | kertas suara | 999999 |
+| 15206 | 투표하다 | tupyohada | pemungutan suara | 999999 |
+| 15207 | 투표함 | tupyoham | kotak suara | 999999 |
+| 15208 | 투항 | tuhang | kapitulasi | 17066 |
+| 15209 | 툭툭 | tuktuk | bajaj | 23076 |
+| 15210 | 툰드라 | tundeura | tundra | 999999 |
+| 15211 | 툴 | tul | alat | 5099 |
+| 15212 | 툴륨 | tulryum | thulium | 999999 |
+| 15213 | 툴바 | tulba | bilah alat | 999999 |
+| 15214 | 퉁명스럽다 | tungmyeongseureopda | hantam kromo | 999999 |
+| 15215 | 퉤 | twe | cuih | 999999 |
+| 15216 | 튀기다 | twigida | goreng rendam | 999999 |
+| 15217 | 튀니스 | twiniseu | tunis | 999999 |
+| 15218 | 튀니지 | twiniji | tunisia | 18036 |
+| 15219 | 튀르크 사람 | twireukeu saram | orang turki | 999999 |
+| 15220 | 튀르크인 | twireukeuin | orang turki | 999999 |
+| 15221 | 튀르키예 | twireukiye | turki | 999999 |
+| 15222 | 튀르키예 공화국 | twireukiye gonghwaguk | republik turki | 999999 |
+| 15223 | 튀르키예 사람 | twireukiye saram | orang turki | 999999 |
+| 15224 | 튀르키예인 | twireukiyein | orang turki | 999999 |
+| 15225 | 튜바 | tyuba | tuba | 999999 |
+| 15226 | 튜브 | tyubeu | tabung | 5941 |
+| 15227 | 튜블러 벨 | tyubeulreo bel | lonceng tabung | 999999 |
+| 15228 | 튜토리얼 | tyutorieol | tutorial | 16349 |
+| 15229 | 튤립 | tyulrip | tulip | 17581 |
+| 15230 | 트라우마 | teurauma | trauma | 7763 |
+| 15231 | 트라이앵글 | teuraiaenggeul | segitiga | 22139 |
+| 15232 | 트라이포드 | teuraipodeu | kaki tiga | 999999 |
+| 15233 | 트란스니스트리아 | teuranseuniseuteuria | transnistria | 999999 |
+| 15234 | 트란실바니아 | teuransilbania | transilvania | 999999 |
+| 15235 | 트래픽 | teuraepik | lalu lintas | 14538 |
+| 15236 | 트랙타 | teuraekta | traktor | 999999 |
+| 15237 | 트랙터 | teuraekteo | traktor | 16117 |
+| 15238 | 트랜스 | teuraenseu | trance | 9080 |
+| 15239 | 트랜스젠더 | teuraenseujendeo | transgender | 13083 |
+| 15240 | 트랜스지방 | teuraenseujibang | lemak trans | 999999 |
+| 15241 | 트랜스포비아 | teuraenseupobia | transfobia | 999999 |
+| 15242 | 트랜잭션 | teuraenjaeksyeon | transaksi | 20372 |
+| 15243 | 트랜지스터 | teuraenjiseuteo | transistor | 14990 |
+| 15244 | 트램 | teuraem | trem | 15442 |
+| 15245 | 트램펄린 | teuraempeolrin | trampolin | 999999 |
+| 15246 | 트랩 | teuraep | rampa | 6511 |
+| 15247 | 트러스트 | teureoseuteu | trust | 22458 |
+| 15248 | 트럭 | teureok | truk | 2999 |
+| 15249 | 트럭 운전사 | teureok unjeonsa | sopir truk | 999999 |
+| 15250 | 트럼펫 | teureompet | trompet | 16350 |
+| 15251 | 트럼프 | teureompeu | kartu | 4168 |
+| 15252 | 트렁크 | teureongkeu | bagasi | 10410 |
+| 15253 | 트레마 | teurema | diaresis | 999999 |
+| 15254 | 트레이 | teurei | nampan | 7632 |
+| 15255 | 트레이너 | teureineo | pelatih | 7908 |
+| 15256 | 트레이닝 | teureining | latihan | 8147 |
+| 15257 | 트레이싱 페이퍼 | teureising peipeo | kalkir | 999999 |
+| 15258 | 트레인 | teurein | kereta api | 11776 |
+| 15259 | 트레일러 | teureilreo | pracuplik | 8032 |
+| 15260 | 트렌치 | teurenchi | palung | 999999 |
+| 15261 | 트렝가누 | teurengganu | terengganu | 999999 |
+| 15262 | 트로이 | teuroi | troya | 9511 |
+| 15263 | 트로이 목마 | teuroi mokma | kuda troya | 999999 |
+| 15264 | 트로이목마 | teuroimokma | kuda troya | 999999 |
+| 15265 | 트로이아 전쟁 | teuroia jeonjaeng | perang troya | 999999 |
+| 15266 | 트로이카 | teuroika | troika | 999999 |
+| 15267 | 트로피 | teuropi | trofi | 7068 |
+| 15268 | 트롤 | teurol | troll | 10106 |
+| 15269 | 트롤리버스 | teurolribeoseu | bus troli | 999999 |
+| 15270 | 트롬본 | teurombon | trombon | 999999 |
+| 15271 | 트루바두르 | teurubadureu | penyair keliling | 999999 |
+| 15272 | 트리 | teuri | pohon | 1910 |
+| 15273 | 트리거 | teurigeo | pelatuk | 16831 |
+| 15274 | 트리니다드 토바고 | teurinidadeu tobago | trinidad dan tobago | 999999 |
+| 15275 | 트리니대드 토바고 | teurinidaedeu tobago | trinidad dan tobago | 999999 |
+| 15276 | 트리파노소마증 | teuripanosomajeung | tripanosomiasis | 999999 |
+| 15277 | 트리폴리 | teuripolri | tripoli | 999999 |
+| 15278 | 트릴레마 | teurilrema | trilema | 999999 |
+| 15279 | 트림 | teurim | serdawa | 11600 |
+| 15280 | 트림하다 | teurimhada | beserdawa | 999999 |
+| 15281 | 트빌리시 | teubilrisi | tbilisi | 999999 |
+| 15282 | 트윈 | teuwin | kembar | 7518 |
+| 15283 | 특별하다 | teukbyeolhada | khusus | 999999 |
+| 15284 | 특별한 | teukbyeolhan | luar biasa | 999999 |
+| 15285 | 특별히 | teukbyeolhi | lebih-lebih | 3715 |
+| 15286 | 특성 | teukseong | karakteristik | 2021 |
+| 15287 | 특수군사작전 | teuksugunsajakjeon | operasi militer khusus | 999999 |
+| 15288 | 특수성 | teuksuseong | keistimewaan | 999999 |
+| 15289 | 특수하다 | teuksuhada | khusus | 999999 |
+| 15290 | 특질 | teukjil | atribut | 999999 |
+| 15291 | 특징 | teukjing | karakteristik | 1206 |
+| 15292 | 특파원 | teukpawon | koresponden | 14540 |
+| 15293 | 특허 | teukheo | paten | 4619 |
+| 15294 | 특허권 | teukheogwon | paten | 999999 |
+| 15295 | 특히 | teukhi | lebih-lebih | 584 |
+| 15296 | 튼튼하다 | teunteunhada | kuat | 999999 |
+| 15297 | 틀 | teul | templat | 1652 |
+| 15298 | 틀리다 | teulrida | salah | 999999 |
+| 15299 | 틀림없다 | teulrimeopda | padat | 999999 |
+| 15300 | 틈 | teum | ruang | 3776 |
+| 15301 | 티 | ti | te | 714 |
+| 15302 | 티그리스 강 | tigeuriseu gang | tigris | 999999 |
+| 15303 | 티라나 | tirana | tirana | 999999 |
+| 15304 | 티라미수 | tiramisu | tiramisu | 999999 |
+| 15305 | 티레 | tire | ban | 999999 |
+| 15306 | 티레니아해 | tireniahae | laut tirenia | 999999 |
+| 15307 | 티모르해 | timoreuhae | laut timor | 999999 |
+| 15308 | 티백 | tibaek | kantong teh celup | 999999 |
+| 15309 | 티베리우스 | tiberiuseu | tiberius | 999999 |
+| 15310 | 티베탄 마스티프 | tibetan maseutipeu | mastif tibet | 999999 |
+| 15311 | 티베트불교 티벳불교 | tibeteubulgyo tibetbulgyo | bajrayana | 999999 |
+| 15312 | 티본 스테이크 | tibon seuteikeu | tulang t | 999999 |
+| 15313 | 티뷔 | tibwi | televisi | 999999 |
+| 15314 | 티브이 | tibeui | televisi | 999999 |
+| 15315 | 티비 | tibi | televisi | 5457 |
+| 15316 | 티비 시리즈 | tibi sirijeu | cerbung | 999999 |
+| 15317 | 티샤쯔 | tisyajjeu | kaus | 999999 |
+| 15318 | 티셔츠 | tisyeocheu | kaus | 5370 |
+| 15319 | 티슈 | tisyu | serbet | 17327 |
+| 15320 | 티슈 페이퍼 | tisyu peipeo | serbet | 999999 |
+| 15321 | 티스푼 | tiseupun | sendok teh | 999999 |
+| 15322 | 티저 | tijeo | cuplikan goda | 7764 |
+| 15323 | 티켓 | tiket | karcis | 3330 |
+| 15324 | 티크 | tikeu | jati | 17328 |
+| 15325 | 티타늄 | titanyum | titanium | 16586 |
+| 15326 | 티탄 | titan | titanium | 999999 |
+| 15327 | 티파트 | tipateu | poci | 999999 |
+| 15328 | 티팟 | tipat | poci | 999999 |
+| 15329 | 티포트 | tipoteu | poci | 999999 |
+| 15330 | 티푸스 | tipuseu | tifus | 999999 |
+| 15331 | 틱택토 | tiktaekto | silang-bulat-silang | 999999 |
+| 15332 | 틴에이저 | tineijeo | remaja | 999999 |
+| 15333 | 팀 | tim | tim | 276 |
+| 15334 | 팀 순위 | tim sunwi | klasemen | 999999 |
+| 15335 | 팀부 | timbu | thimphu | 999999 |
+| 15336 | 팀워크 | timwokeu | kerja tim | 19270 |
+| 15337 | 팁 | tip | ujung | 3163 |
+| 15338 | 파 | pa | prei | 672 |
+| 15339 | 파괴자 | pagoeja | perusak | 26408 |
+| 15340 | 파나마 | panama | panama | 13900 |
+| 15341 | 파나마 운하 | panama unha | terusan panama | 999999 |
+| 15342 | 파니푸리 | panipuri | panipuri | 999999 |
+| 15343 | 파다 | pada | gali | 999999 |
+| 15344 | 파다원 | padawon | padawan | 999999 |
+| 15345 | 파단 | padan | ruptur | 999999 |
+| 15346 | 파당 | padang | padang | 999999 |
+| 15347 | 파델 | padel | padel | 999999 |
+| 15348 | 파도 | pado | alun | 4699 |
+| 15349 | 파동함수 | padonghamsu | fungsi gelombang | 999999 |
+| 15350 | 파두츠 | paducheu | vaduz | 999999 |
+| 15351 | 파라과이 | paragwai | paraguay | 24661 |
+| 15352 | 파라노이아 | paranoia | paranoia | 999999 |
+| 15353 | 파라다이스 | paradaiseu | surga | 6029 |
+| 15354 | 파라솔 | parasol | parasol | 999999 |
+| 15355 | 파라슈트 | parasyuteu | parasut | 999999 |
+| 15356 | 파라오 | parao | firaun | 14754 |
+| 15357 | 파란 | paran | biru | 5371 |
+| 15358 | 파란다이커 | parandaikeo | duiker biru | 999999 |
+| 15359 | 파란색 | paransaek | biru | 5652 |
+| 15360 | 파랑 | parang | biru | 4934 |
+| 15361 | 파랗다 | parata | biru | 999999 |
+| 15362 | 파로스어 | paroseueo | faro | 999999 |
+| 15363 | 파르티아 | pareutia | parthia | 999999 |
+| 15364 | 파르페 | pareupe | parfe | 999999 |
+| 15365 | 파리 | pari | lalat | 1771 |
+| 15366 | 파리스 | pariseu | paris | 999999 |
+| 15367 | 파리하다 | parihada | pucat | 999999 |
+| 15368 | 파마 | pama | permanen | 13486 |
+| 15369 | 파문 | pamun | ekskomunikasi | 9382 |
+| 15370 | 파벌 | pabeol | faksi | 23692 |
+| 15371 | 파빌리온 | pabilrion | paviliun | 999999 |
+| 15372 | 파사 | pasa | persia | 999999 |
+| 15373 | 파사드 | pasadeu | fasad | 999999 |
+| 15374 | 파산 | pasan | bangkrut | 5558 |
+| 15375 | 파상풍 | pasangpung | tetanus | 999999 |
+| 15376 | 파생어 | pasaengeo | turunan | 999999 |
+| 15377 | 파샤 | pasya | pasha | 999999 |
+| 15378 | 파손주의 | pasonjuui | rapuh | 999999 |
+| 15379 | 파스칼 | paseukal | pascal | 24315 |
+| 15380 | 파스타 | paseuta | pasta | 7399 |
+| 15381 | 파슬리 | paseulri | peterseli | 999999 |
+| 15382 | 파시스트 | pasiseuteu | fasis | 14103 |
+| 15383 | 파시즘 | pasijeum | fasisme | 20684 |
+| 15384 | 파업 | paeop | mogok | 5766 |
+| 15385 | 파에야 | paeya | paela | 999999 |
+| 15386 | 파열하다 | payeolhada | meletus | 999999 |
+| 15387 | 파운데이션 | paundeisyeon | yayasan | 16834 |
+| 15388 | 파운드 | paundeu | pon | 4464 |
+| 15389 | 파이 | pai | kue pai | 3224 |
+| 15390 | 파이로테크닉스 | pairotekeunikseu | piroteknik | 999999 |
+| 15391 | 파이브 | paibeu | lima | 10262 |
+| 15392 | 파이썬 | paisseon | piton | 15898 |
+| 15393 | 파이의 날 | paiui nal | hari pi | 999999 |
+| 15394 | 파이팅 | paiting | semoga beruntung | 8960 |
+| 15395 | 파이프 | paipeu | pipa | 6398 |
+| 15396 | 파이프 링크 | paipeu ringkeu | pranala pipa | 999999 |
+| 15397 | 파인애플 | painaepeul | nanas | 16121 |
+| 15398 | 파일 | pail | berkas | 1315 |
+| 15399 | 파일 이름 | pail ireum | nama berkas | 999999 |
+| 15400 | 파일럿 | pailreot | pilot | 8829 |
+| 15401 | 파일명 | pailmyeong | nama berkas | 999999 |
+| 15402 | 파자마 | pajama | piyama | 18781 |
+| 15403 | 파장 | pajang | panjang gelombang | 7071 |
+| 15404 | 파종성 혈관 내 응고 | pajongseong hyeolgwan nae eunggo | koagulasi intravaskular diseminata | 999999 |
+| 15405 | 파직 | pajik | pemecatan | 999999 |
+| 15406 | 파출소 | pachulso | kantor polisi | 14343 |
+| 15407 | 파충 | pachung | reptil | 999999 |
+| 15408 | 파충류 | pachungryu | reptil | 19273 |
+| 15409 | 파카 | paka | parka | 20685 |
+| 15410 | 파쿠르 | pakureu | parkur | 999999 |
+| 15411 | 파키스탄 | pakiseutan | pakistan | 6512 |
+| 15412 | 파킨슨병 | pakinseunbyeong | penyakit parkinson | 26054 |
+| 15413 | 파트 | pateu | bagian | 3391 |
+| 15414 | 파트너 | pateuneo | partner | 1946 |
+| 15415 | 파트너십 | pateuneosip | kemitraan | 20097 |
+| 15416 | 파트와 | pateuwa | fatwa | 999999 |
+| 15417 | 파트타임의 | pateutaimui | paruh waktu | 999999 |
+| 15418 | 파티 | pati | pesta | 1316 |
+| 15419 | 파티마 | patima | fatimah | 999999 |
+| 15420 | 파파라치 | paparachi | paparazi | 21284 |
+| 15421 | 파파야 | papaya | pepaya | 999999 |
+| 15422 | 파편 | papyeon | puing | 8562 |
+| 15423 | 파푸아뉴기니 | papuanyugini | papua nugini | 999999 |
+| 15424 | 파푸아뉴기니아 | papuanyuginia | papua nugini | 999999 |
+| 15425 | 파프리카 | papeurika | paprika | 22781 |
+| 15426 | 파피루스 | papiruseu | bardi | 999999 |
+| 15427 | 파피루스학 | papiruseuhak | papirologi | 999999 |
+| 15428 | 파피에마세 | papiemase | bubur kertas | 999999 |
+| 15429 | 판 | pan | versi | 982 |
+| 15430 | 판결 | pangyeol | vonis | 2400 |
+| 15431 | 판관기 | pangwangi | kitab hakim-hakim | 999999 |
+| 15432 | 판다 | panda | panda | 9081 |
+| 15433 | 판도라의 상자 | pandoraui sangja | kotak pandora | 999999 |
+| 15434 | 판도라의 함 | pandoraui ham | kotak pandora | 999999 |
+| 15435 | 판도라의 항아리 | pandoraui hangari | kotak pandora | 999999 |
+| 15436 | 판례 | panrye | preseden | 11602 |
+| 15437 | 판막 | panmak | katup | 999999 |
+| 15438 | 판매 | panmae | penjualan | 499 |
+| 15439 | 판매기 | panmaegi | mesin jual otomatis | 999999 |
+| 15440 | 판매인 | panmaein | penjual | 999999 |
+| 15441 | 판매자 | panmaeja | penjual | 15448 |
+| 15442 | 판매점 | panmaejeom | toko | 15240 |
+| 15443 | 판매하다 | panmaehada | jual | 999999 |
+| 15444 | 판사를 보다 | pansareul boda | hakim | 999999 |
+| 15445 | 판에 박힌 | pane bakhin | rutin | 999999 |
+| 15446 | 판자 | panja | papan | 20375 |
+| 15447 | 판잣집 | panjatjip | gubuk | 999999 |
+| 15448 | 판지 | panji | karton | 999999 |
+| 15449 | 판첸 라마 | panchen rama | panchen lama | 999999 |
+| 15450 | 판촉 | panchok | promosi | 26055 |
+| 15451 | 판타지 | pantaji | fantasi | 3062 |
+| 15452 | 판판하다 | panpanhada | datar | 999999 |
+| 15453 | 판형콤퓨터 | panhyeongkompyuteo | komputer tablet | 999999 |
+| 15454 | 팔 | pal | delapan | 515 |
+| 15455 | 팔각 | palgak | bunga lawang | 999999 |
+| 15456 | 팔각형 | palgakhyeong | segi delapan | 999999 |
+| 15457 | 팔걸이의자 | palgeoriuija | kursi bersandaran | 999999 |
+| 15458 | 팔꿈치 | palkkumchi | siku | 10412 |
+| 15459 | 팔꿈치 인사 | palkkumchi insa | salam siku | 999999 |
+| 15460 | 팔다 | palda | menjual | 999999 |
+| 15461 | 팔다리 | paldari | anggota | 17787 |
+| 15462 | 팔뚝시계 | palttuksigye | jam tangan | 999999 |
+| 15463 | 팔라바 | palraba | pallawa | 999999 |
+| 15464 | 팔라우 | palrau | palau | 999999 |
+| 15465 | 팔레스타인 | palreseutain | palestina | 8961 |
+| 15466 | 팔레스타인국 | palreseutainguk | negara palestina | 999999 |
+| 15467 | 팔레스티나 | palreseutina | palestina | 999999 |
+| 15468 | 팔레스티나국 | palreseutinaguk | negara palestina | 999999 |
+| 15469 | 팔렘방 | palrembang | palembang | 999999 |
+| 15470 | 팔루스 | palruseu | lingga | 999999 |
+| 15471 | 팔리다 | palrida | jual | 999999 |
+| 15472 | 팔리움 | palrium | palium | 999999 |
+| 15473 | 팔면체 | palmyeonche | oktahedron | 999999 |
+| 15474 | 팔목 | palmok | pergelangan tangan | 999999 |
+| 15475 | 팔목시계 | palmoksigye | jam tangan | 999999 |
+| 15476 | 팔십 | palsip | delapan puluh | 999999 |
+| 15477 | 팔십년대 | palsipnyeondae | tahun delapan puluhan | 999999 |
+| 15478 | 팔씨름 | palssireum | panco | 999999 |
+| 15479 | 팔월 | parwol | agustus | 999999 |
+| 15480 | 팔찌 | paljji | gelang | 7400 |
+| 15481 | 팜 파탈 | pam patal | femme fatale | 999999 |
+| 15482 | 팜유 | pamyu | minyak sawit | 999999 |
+| 15483 | 팝 | pap | musik pop | 1911 |
+| 15484 | 팝 음악 | pap eumak | musik pop | 999999 |
+| 15485 | 팝업 | pabeop | jendela sembul | 9384 |
+| 15486 | 팝콘 | papkon | berondong jagung | 10413 |
+| 15487 | 팟캐스트 | patkaeseuteu | siniar | 11603 |
+| 15488 | 팡 | pang | dentuman | 6711 |
+| 15489 | 팡칼피낭 | pangkalpinang | pangkalpinang | 999999 |
+| 15490 | 팡파르 | pangpareu | fanfare | 999999 |
+| 15491 | 패권 | paegwon | supremasi | 11955 |
+| 15492 | 패닉 | paenik | kepanikan | 11249 |
+| 15493 | 패들 | paedeul | kayuh | 25712 |
+| 15494 | 패러글라이딩 | paereogeulraiding | paralayang | 999999 |
+| 15495 | 패러독스 | paereodokseu | paradoks | 999999 |
+| 15496 | 패러디 | paereodi | parodi | 7072 |
+| 15497 | 패럿 | paereot | farad | 999999 |
+| 15498 | 패배 | paebae | kekalahan | 4386 |
+| 15499 | 패배시키다 | paebaesikida | mengalahkan | 999999 |
+| 15500 | 패배하다 | paebaehada | kalah | 999999 |
+| 15501 | 패션 | paesyeon | mode | 2061 |
+| 15502 | 패션프루츠 | paesyeonpeurucheu | markisa | 999999 |
+| 15503 | 패스 | paeseu | jalur | 3274 |
+| 15504 | 패스워드 | paeseuwodeu | kata sandi | 999999 |
+| 15505 | 패스트푸드 | paeseuteupudeu | makanan cepat saji | 18533 |
+| 15506 | 패스포트 | paeseupoteu | paspor | 999999 |
+| 15507 | 패자 | paeja | pecundang | 14105 |
+| 15508 | 패치 | paechi | tambalan | 5559 |
+| 15509 | 패턴 | paeteon | pola | 3225 |
+| 15510 | 패혈증 | paehyeoljeung | sepsis | 20098 |
+| 15511 | 팩스 | paekseu | faks | 12341 |
+| 15512 | 팩시밀리 | paeksimilri | faks | 999999 |
+| 15513 | 팬 | paen | kipas angin | 805 |
+| 15514 | 팬덤 | paendeom | kepenggemaran | 12718 |
+| 15515 | 팬데믹 | paendemik | pandemi | 999999 |
+| 15516 | 팬서비스 | paenseobiseu | fanservis | 999999 |
+| 15517 | 팬케이크 | paenkeikeu | kue dadar | 12719 |
+| 15518 | 팬케이크 데이 | paenkeikeu dei | selasa gemuk | 999999 |
+| 15519 | 팬티 | paenti | celana dalam | 5560 |
+| 15520 | 팸플릿 | paempeulrit | pamflet | 999999 |
+| 15521 | 팽창 | paengchang | pengembangan | 8150 |
+| 15522 | 팽창하다 | paengchanghada | membengkak | 999999 |
+| 15523 | 퍼 | peo | phở | 2698 |
+| 15524 | 퍼레이드 | peoreideu | parade | 9082 |
+| 15525 | 퍼밀 | peomil | permil | 999999 |
+| 15526 | 퍼붓다 | peobutda | ember | 999999 |
+| 15527 | 퍼브 | peobeu | pub | 999999 |
+| 15528 | 퍼블릭 도메인 | peobeulrik domein | domain publik | 999999 |
+| 15529 | 퍼센트 | peosenteu | persen | 4701 |
+| 15530 | 퍼센티지 | peosentiji | persentase | 999999 |
+| 15531 | 퍼슈트 | peosyuteu | fursuit | 999999 |
+| 15532 | 퍼스트 레이디 | peoseuteu reidi | ibu negara | 999999 |
+| 15533 | 퍼시몬 | peosimon | kesemek | 999999 |
+| 15534 | 퍼즐 | peojeul | tebakan | 5654 |
+| 15535 | 퍼텐셜 에너지 | peotensyeol eneoji | energi potensial | 999999 |
+| 15536 | 퍼티 | peoti | dempul | 999999 |
+| 15537 | 퍼펙트 | peopekteu | sempurna | 11250 |
+| 15538 | 퍼프 페이스트리 | peopeu peiseuteuri | keripik pastel | 999999 |
+| 15539 | 퍽 | peok | entot | 7402 |
+| 15540 | 펀치 | peonchi | pukulan | 7633 |
+| 15541 | 펌웨어 | peomweeo | perangkat tegar | 19000 |
+| 15542 | 펌프 | peompeu | pompa | 6513 |
+| 15543 | 펑리수 | peongrisu | kue nanas | 999999 |
+| 15544 | 페가수스 | pegasuseu | kuda semberani | 13086 |
+| 15545 | 페낭 | penang | pulau pinang | 999999 |
+| 15546 | 페니스 | peniseu | penis | 24999 |
+| 15547 | 페니실린 | penisilrin | penisilin | 23083 |
+| 15548 | 페달 | pedal | pedal | 12525 |
+| 15549 | 페도필리아 | pedopilria | pedofilia | 999999 |
+| 15550 | 페디큐어 | pedikyueo | pedikur | 999999 |
+| 15551 | 페레스트로이카 | pereseuteuroika | perestroika | 999999 |
+| 15552 | 페로 제도 | pero jedo | kepulauan faeroe | 999999 |
+| 15553 | 페루 | peru | peru | 9666 |
+| 15554 | 페르소나 논 그라타 | pereusona non geurata | persona non grata | 999999 |
+| 15555 | 페르시아 | pereusia | persia | 11086 |
+| 15556 | 페르시아 만 | pereusia man | teluk persia | 999999 |
+| 15557 | 페름 | pereum | perm | 999999 |
+| 15558 | 페리 | peri | feri | 6296 |
+| 15559 | 페미나치 | peminachi | feminazi | 999999 |
+| 15560 | 페미니스트 | peminiseuteu | feminis | 11780 |
+| 15561 | 페미니즘 | peminijeum | feminisme | 7766 |
+| 15562 | 페시미즘 | pesimijeum | pesimisme | 999999 |
+| 15563 | 페어리 | peeori | peri | 17330 |
+| 15564 | 페어플레이 | peeopeulrei | saling menghormati | 999999 |
+| 15565 | 페이스트리 | peiseuteuri | kue | 999999 |
+| 15566 | 페이스트리 반죽 | peiseuteuri banjuk | kue | 999999 |
+| 15567 | 페이지 | peiji | halaman | 1653 |
+| 15568 | 페인트 | peinteu | cat | 7767 |
+| 15569 | 페즈 | pejeu | fez | 999999 |
+| 15570 | 페지 | peji | halaman | 999999 |
+| 15571 | 페타- | peta- | peta- | 999999 |
+| 15572 | 페퍼민트 | pepeominteu | pepermin | 999999 |
+| 15573 | 펜 | pen | pen | 2187 |
+| 15574 | 펜 프렌드 | pen peurendeu | teman pena | 999999 |
+| 15575 | 펜네임 | penneim | nama samaran | 999999 |
+| 15576 | 펜던트 | pendeonteu | liontin | 999999 |
+| 15577 | 펜션 | pensyeon | pensiun | 16124 |
+| 15578 | 펜싱 | pensing | anggar | 6603 |
+| 15579 | 펜치 | penchi | tang | 999999 |
+| 15580 | 펜타곤 | pentagon | segi lima | 18285 |
+| 15581 | 펜타그램 | pentageuraem | pentagram | 999999 |
+| 15582 | 펜탄 | pentan | pentana | 999999 |
+| 15583 | 펜테인 | pentein | pentana | 999999 |
+| 15584 | 펜트하우스 | penteuhauseu | griya tawang | 999999 |
+| 15585 | 펜팔 | penpal | teman pena | 999999 |
+| 15586 | 펠리컨 | pelrikeon | burung undan | 999999 |
+| 15587 | 펠릭스 | pelrikseu | felix | 20101 |
+| 15588 | 펠트펜 | pelteupen | spidol | 999999 |
+| 15589 | 펨보이 | pemboi | femboy | 999999 |
+| 15590 | 펫 | pet | hewan peliharaan | 5102 |
+| 15591 | 펭귄 | penggwin | angsa gempal | 6200 |
+| 15592 | 펴다 | pyeoda | buka | 999999 |
+| 15593 | 편 | pyeon | bagian | 475 |
+| 15594 | 편 번호 | pyeon beonho | nomor penerbangan | 999999 |
+| 15595 | 편견 | pyeongyeon | prasikap | 5768 |
+| 15596 | 편대 | pyeondae | formasi | 25344 |
+| 15597 | 편도 | pyeondo | buah badam | 16125 |
+| 15598 | 편두 | pyeondu | kacang | 999999 |
+| 15599 | 편두통 | pyeondutong | migrain | 20377 |
+| 15600 | 편람 | pyeonram | buku pegangan | 999999 |
+| 15601 | 편미분방정식 | pyeonmibunbangjeongsik | persamaan diferensial parsial | 999999 |
+| 15602 | 편복 | pyeonbok | kelelawar | 999999 |
+| 15603 | 편성 | pyeonseong | konstitusi | 3968 |
+| 15604 | 편수 냄비 | pyeonsu naembi | panci | 999999 |
+| 15605 | 편의점 | pyeonuijeom | toko kelontong | 4621 |
+| 15606 | 편의주의 | pyeonuijuui | oportunisme | 999999 |
+| 15607 | 편자 | pyeonja | tapal kuda | 999999 |
+| 15608 | 편지 | pyeonji | surat | 1654 |
+| 15609 | 편집 분쟁 | pyeonjip bunjaeng | perang suntingan | 999999 |
+| 15610 | 편집기 | pyeonjipgi | editor | 18045 |
+| 15611 | 편집병 | pyeonjipbyeong | paranoia | 999999 |
+| 15612 | 편집성 성격 장애 | pyeonjipseong seonggyeok jangae | gangguan kepribadian paranoid | 999999 |
+| 15613 | 편집인 | pyeonjibin | editor | 999999 |
+| 15614 | 편집자 | pyeonjipja | editor | 8563 |
+| 15615 | 편집증 | pyeonjipjeung | paranoia | 999999 |
+| 15616 | 편히 쉬소서 | pyeonhi swisoseo | beristirahat dalam damai | 999999 |
+| 15617 | 평가 | pyeongga | evaluasi | 715 |
+| 15618 | 평균 | pyeonggyun | rata-rata | 1487 |
+| 15619 | 평균대 | pyeonggyundae | balok keseimbangan | 999999 |
+| 15620 | 평균의 | pyeonggyunui | rata-rata | 999999 |
+| 15621 | 평등 | pyeongdeung | kesamaan | 3063 |
+| 15622 | 평면 | pyeongmyeon | pesawat | 7769 |
+| 15623 | 평면도 | pyeongmyeondo | denah | 999999 |
+| 15624 | 평민 | pyeongmin | plebian | 16127 |
+| 15625 | 평민주의 | pyeongminjuui | populisme | 999999 |
+| 15626 | 평방 | pyeongbang | persegi | 11957 |
+| 15627 | 평방근 | pyeongbanggeun | akar kuadrat | 999999 |
+| 15628 | 평방메터 | pyeongbangmeteo | meter persegi | 999999 |
+| 15629 | 평방미터 | pyeongbangmiteo | meter persegi | 999999 |
+| 15630 | 평범하다 | pyeongbeomhada | banal | 999999 |
+| 15631 | 평범한 | pyeongbeomhan | rutin | 999999 |
+| 15632 | 평안 | pyeongan | damai | 8564 |
+| 15633 | 평야 | pyeongya | dataran | 21288 |
+| 15634 | 평양 | pyeongyang | pyongyang | 2943 |
+| 15635 | 평의회 | pyeonguihoe | dewan | 15901 |
+| 15636 | 평일 | pyeongil | hari biasa | 5021 |
+| 15637 | 평정 | pyeongjeong | damai | 12899 |
+| 15638 | 평지 | pyeongji | dataran | 14995 |
+| 15639 | 평판 | pyeongpan | reputasi | 7074 |
+| 15640 | 평행사변형 | pyeonghaengsabyeonhyeong | jajar genjang | 999999 |
+| 15641 | 평행의 | pyeonghaengui | paralel | 999999 |
+| 15642 | 평형 | pyeonghyeong | kesetimbangan | 14996 |
+| 15643 | 평화 | pyeonghwa | damai | 1082 |
+| 15644 | 평화 조약 | pyeonghwa joyak | persetujuan damai | 999999 |
+| 15645 | 평화 협상 | pyeonghwa hyeopsang | perundingan damai | 999999 |
+| 15646 | 평화 회담 | pyeonghwa hoedam | perundingan damai | 999999 |
+| 15647 | 폐 | pye | paru-paru | 3333 |
+| 15648 | 폐경기 | pyegyeonggi | menopause | 999999 |
+| 15649 | 폐렴 | pyeryeom | pneumonia | 10414 |
+| 15650 | 폐쇄 | pyeswae | karantina wilayah | 2783 |
+| 15651 | 폐암 | pyeam | kanker paru-paru | 11781 |
+| 15652 | 폐어 | pyeeo | usang | 999999 |
+| 15653 | 폐의 | pyeui | pulmoner | 999999 |
+| 15654 | 폐하 | pyeha | yang mulia | 10264 |
+| 15655 | 폐허 | pyeheo | puing | 12901 |
+| 15656 | 포 | po | empat | 1083 |
+| 15657 | 포경 | pogyeong | fimosis | 22466 |
+| 15658 | 포경수술 | pogyeongsusul | khitan | 999999 |
+| 15659 | 포괄적인 | pogwaljeogin | komprehensif | 999999 |
+| 15660 | 포교 | pogyo | tugas | 18786 |
+| 15661 | 포기하다 | pogihada | berhenti | 999999 |
+| 15662 | 포니테일 | poniteil | kuncir kuda | 999999 |
+| 15663 | 포도 | podo | anggur | 5561 |
+| 15664 | 포도당 | pododang | glukosa | 19563 |
+| 15665 | 포도밭 | podobat | kebun anggur | 26418 |
+| 15666 | 포도색 | podosaek | anggur | 999999 |
+| 15667 | 포도아 | podoa | portugal | 999999 |
+| 15668 | 포도원 | podowon | kebun anggur | 999999 |
+| 15669 | 포도주 | podoju | anggur | 8832 |
+| 15670 | 포도주 빛의 | podoju bichui | anggur | 999999 |
+| 15671 | 포도주색 | podojusaek | anggur | 999999 |
+| 15672 | 포드주의 | podeujuui | fordisme | 999999 |
+| 15673 | 포로 | poro | tahanan perang | 5658 |
+| 15674 | 포르노 | poreuno | pornografi | 3969 |
+| 15675 | 포르노그래피 | poreunogeuraepi | pornografi | 999999 |
+| 15676 | 포르모사숲쥐 | poreumosasupjwi | tikus ladang taiwan | 999999 |
+| 15677 | 포르모자 | poreumoja | taiwan | 999999 |
+| 15678 | 포르투갈 | poreutugal | portugal | 8565 |
+| 15679 | 포르투갈 사람 | poreutugal saram | orang portugal | 999999 |
+| 15680 | 포르투갈 사람의 | poreutugal saramui | portugal | 999999 |
+| 15681 | 포르투갈어 | poreutugareo | bahasa portugal | 18536 |
+| 15682 | 포르투갈어의 | poreutugareoui | portugal | 999999 |
+| 15683 | 포르투갈의 | poreutugarui | portugal | 999999 |
+| 15684 | 포르투갈인 | poreutugarin | orang portugal | 999999 |
+| 15685 | 포르투갈인의 | poreutugarinui | portugal | 999999 |
+| 15686 | 포리지 | poriji | bubur | 999999 |
+| 15687 | 포말경기 | pomalgyeonggi | buih | 999999 |
+| 15688 | 포멜로 | pomelro | jeruk bali | 999999 |
+| 15689 | 포병대 | pobyeongdae | artileri | 999999 |
+| 15690 | 포볼 | pobol | jalan | 999999 |
+| 15691 | 포비아 | pobia | -fobia | 999999 |
+| 15692 | 포스가 함께하길 | poseuga hamkkehagil | semoga anda memperoleh kekuatan | 999999 |
+| 15693 | 포스터 | poseuteo | poster | 3828 |
+| 15694 | 포스트마크 | poseuteumakeu | cap pos | 999999 |
+| 15695 | 포스트모더니즘 | poseuteumodeonijeum | posmodernisme | 999999 |
+| 15696 | 포식 | posik | pemangsaan | 16359 |
+| 15697 | 포어 | poeo | bahasa portugal | 20688 |
+| 15698 | 포옹 | poong | memeluk | 8833 |
+| 15699 | 포옹하다 | poonghada | memeluk | 999999 |
+| 15700 | 포워드 | powodeu | maju | 26419 |
+| 15701 | 포위 | powi | pengepungan | 6400 |
+| 15702 | 포유류 | poyuryu | mamalia | 999999 |
+| 15703 | 포인세티아 | poinsetia | kastuba | 999999 |
+| 15704 | 포인트 | pointeu | wesel | 1557 |
+| 15705 | 포일 | poil | kertas logam | 999999 |
+| 15706 | 포장하다 | pojanghada | bungkus | 999999 |
+| 15707 | 포주 | poju | germo | 14106 |
+| 15708 | 포즈 | pojeu | asana | 5659 |
+| 15709 | 포차 | pocha | pedati meriam | 19564 |
+| 15710 | 포켓 | poket | saku | 6821 |
+| 15711 | 포켓볼 | poketbol | kolam | 999999 |
+| 15712 | 포크 | pokeu | garpu | 6713 |
+| 15713 | 포크레인 | pokeurein | ekskavator | 999999 |
+| 15714 | 포크리프트 | pokeuripeuteu | truk angkat susun | 999999 |
+| 15715 | 포크송 | pokeusong | lagu rakyat | 999999 |
+| 15716 | 포타슘 | potasyum | kalium | 999999 |
+| 15717 | 포탄 | potan | selongsong | 16590 |
+| 15718 | 포터 | poteo | kumbakara | 7914 |
+| 15719 | 포털 | poteol | portal | 6516 |
+| 15720 | 포트 | poteu | pelabuhan | 3334 |
+| 15721 | 포트 와인 | poteu wain | pelabuhan | 999999 |
+| 15722 | 포트폴리오 | poteupolrio | portofolio | 19565 |
+| 15723 | 포팅하다 | potinghada | pelabuhan | 999999 |
+| 15724 | 포퓰리즘 | popyulrijeum | populisme | 21867 |
+| 15725 | 포피 | popi | kulup | 999999 |
+| 15726 | 포피절제 | popijeolje | khitan | 999999 |
+| 15727 | 포학 | pohak | tirani | 999999 |
+| 15728 | 포항 | pohang | pohang | 3454 |
+| 15729 | 포환던지기 | pohwandeonjigi | tolak peluru | 999999 |
+| 15730 | 포획물 | pohoekmul | mangsa | 999999 |
+| 15731 | 폭 | pok | lebar | 1655 |
+| 15732 | 폭동 | pokdong | dahagi | 8295 |
+| 15733 | 폭려 | pokryeo | tirani | 999999 |
+| 15734 | 폭력 | pokryeok | kekerasan | 1616 |
+| 15735 | 폭로 | pokro | wahyu | 6201 |
+| 15736 | 폭로하다 | pokrohada | membeberkan | 999999 |
+| 15737 | 폭발 | pokbal | ledakan | 1617 |
+| 15738 | 폭발적으로 증가하다 | pokbaljeogeuro jeunggahada | meledak | 999999 |
+| 15739 | 폭발하다 | pokbalhada | meledak | 999999 |
+| 15740 | 폭사 | poksa | radiasi | 999999 |
+| 15741 | 폭우 | pogu | hujan lebat | 12903 |
+| 15742 | 폭정 | pokjeong | despotisme | 999999 |
+| 15743 | 폭죽 | pokjuk | air mancur api | 16838 |
+| 15744 | 폭탄 | poktan | bom | 2888 |
+| 15745 | 폭포 | pokpo | air terjun | 6604 |
+| 15746 | 폭풍 | pokpung | badai | 3392 |
+| 15747 | 폭풍우 | pokpungu | hurikan | 17333 |
+| 15748 | 폭행 | pokhaeng | kekerasan | 3593 |
+| 15749 | 폰 | pon | bidak | 1268 |
+| 15750 | 폰트 | ponteu | fon | 7915 |
+| 15751 | 폴더 | poldeo | direktori | 5462 |
+| 15752 | 폴라리스 | polrariseu | polaris | 999999 |
+| 15753 | 폴라츠크 | polracheukeu | polotsk | 999999 |
+| 15754 | 폴란드 | polrandeu | polandia | 5867 |
+| 15755 | 폴란드 공화국 | polrandeu gonghwaguk | republik polandia | 999999 |
+| 15756 | 폴란드 사람 | polrandeu saram | kutub | 999999 |
+| 15757 | 폴란드어 | polrandeueo | bahasa polandia | 999999 |
+| 15758 | 폴란드의 | polrandeuui | bahasa polandia | 999999 |
+| 15759 | 폴란드인 | polrandeuin | kutub | 999999 |
+| 15760 | 폴로츠크 | polrocheukeu | polotsk | 999999 |
+| 15761 | 폴리네시아 | polrinesia | polinesia | 23393 |
+| 15762 | 폴리아모리 | polriamori | poliamori | 999999 |
+| 15763 | 폴리에스터 | polrieseuteo | poliester | 999999 |
+| 15764 | 폴리에스테르 | polrieseutereu | poliester | 999999 |
+| 15765 | 폴리트뷰로 | polriteubyuro | politbiro | 999999 |
+| 15766 | 폼알데하이드 | pomaldehaideu | formaldehida | 999999 |
+| 15767 | 퐁뒤 | pongdwi | fondu | 999999 |
+| 15768 | 표 | pyo | daftar | 959 |
+| 15769 | 표고 | pyogo | hioko | 999999 |
+| 15770 | 표고버섯 | pyogobeoseot | hioko | 999999 |
+| 15771 | 표기법 | pyogibeop | ortografi | 23394 |
+| 15772 | 표를 하다 | pyoreul hada | markus | 999999 |
+| 15773 | 표면 | pyomyeon | permukaan | 2659 |
+| 15774 | 표백제 | pyobaekje | pemutih | 999999 |
+| 15775 | 표범 | pyobeom | macan tutul | 13700 |
+| 15776 | 표본 | pyobon | spesimen | 6517 |
+| 15777 | 표본 공간 | pyobon gonggan | ruang contoh | 999999 |
+| 15778 | 표식 | pyosik | markus | 15691 |
+| 15779 | 표어 | pyoeo | slogan | 26422 |
+| 15780 | 표절 | pyojeol | plagiat | 7075 |
+| 15781 | 표정 | pyojeong | air muka | 2023 |
+| 15782 | 표제 | pyoje | judul | 999999 |
+| 15783 | 표제어 | pyojeeo | lema | 999999 |
+| 15784 | 표준 | pyojun | standar | 1838 |
+| 15785 | 표준 편차 | pyojun pyeoncha | simpangan baku | 999999 |
+| 15786 | 표준시 | pyojunsi | waktu standar | 22470 |
+| 15787 | 표준시간 | pyojunsigan | waktu standar | 999999 |
+| 15788 | 표준어 | pyojuneo | bahasa baku | 18048 |
+| 15789 | 표준화 | pyojunhwa | standardisasi | 999999 |
+| 15790 | 표지 | pyoji | menutup | 3594 |
+| 15791 | 표지판 | pyojipan | plang | 11088 |
+| 15792 | 표현 | pyohyeon | ungkapan | 650 |
+| 15793 | 표현형 | pyohyeonhyeong | fenotipe | 999999 |
+| 15794 | 푯말 | pyotmal | plang | 999999 |
+| 15795 | 푸드코트 | pudeukoteu | pujasera | 999999 |
+| 15796 | 푸들 | pudeul | pudel | 23396 |
+| 15797 | 푸딩 | puding | puding | 9513 |
+| 15798 | 푸르다 | pureuda | biru | 999999 |
+| 15799 | 푸성귀 | puseonggwi | sayuran | 999999 |
+| 15800 | 푸실리 | pusilri | fusili | 999999 |
+| 15801 | 푸에르토 갈레라 | puereuto galrera | puerto galera | 999999 |
+| 15802 | 푸에블라 | puebeulra | puebla | 999999 |
+| 15803 | 푸젠 | pujen | fujian | 999999 |
+| 15804 | 푸주한 | pujuhan | tukang daging | 999999 |
+| 15805 | 푸트라자야 | puteurajaya | putrajaya | 999999 |
+| 15806 | 푸틴 | putin | poutine | 13089 |
+| 15807 | 풀 | pul | rumput | 556 |
+| 15808 | 풀네임 | pulneim | nama lengkap | 999999 |
+| 15809 | 풀림도 | pulrimdo | kelarutan | 999999 |
+| 15810 | 풀무 | pulmu | puputan | 999999 |
+| 15811 | 풀밭 | pulbat | halaman rumput | 22149 |
+| 15812 | 풀오버 | purobeo | switer | 999999 |
+| 15813 | 풀타임으로 | pultaimeuro | purnawaktu | 999999 |
+| 15814 | 풀타임의 | pultaimui | purnawaktu | 999999 |
+| 15815 | 품사 | pumsa | kelas kata | 999999 |
+| 15816 | 품삯 | pumsak | gaji | 999999 |
+| 15817 | 품종 | pumjong | beranak | 7180 |
+| 15818 | 품질 | pumjil | kualitas | 4466 |
+| 15819 | 품질관리 | pumjilgwanri | kendali mutu | 999999 |
+| 15820 | 풋- | put- | hijau | 999999 |
+| 15821 | 풋내기 | putnaegi | hijau | 999999 |
+| 15822 | 풋볼 | putbol | sepakbola | 7770 |
+| 15823 | 풋살 | putsal | futsal | 15003 |
+| 15824 | 풋콩 | putkong | edamame | 999999 |
+| 15825 | 풍경 | punggyeong | lanskap | 4467 |
+| 15826 | 풍금 | punggeum | organ | 999999 |
+| 15827 | 풍력 | pungryeok | angin | 18288 |
+| 15828 | 풍령 | pungryeong | genta angin | 999999 |
+| 15829 | 풍만하다 | pungmanhada | penuh | 999999 |
+| 15830 | 풍문 | pungmun | kabar burung | 19566 |
+| 15831 | 풍부하다 | pungbuhada | kaya | 999999 |
+| 15832 | 풍선 | pungseon | balon | 6032 |
+| 15833 | 풍속 | pungsok | adat | 5660 |
+| 15834 | 풍수 | pungsu | fengsui | 20690 |
+| 15835 | 풍습 | pungseup | adat | 14760 |
+| 15836 | 풍자 | pungja | sarkasme | 10894 |
+| 15837 | 풍차 | pungcha | kincir angin | 23699 |
+| 15838 | 퓌레 | pwire | pure | 999999 |
+| 15839 | 퓨린 | pyurin | purina | 999999 |
+| 15840 | 퓨마 | pyuma | puma | 21291 |
+| 15841 | 퓨즈 | pyujeu | sekring | 19005 |
+| 15842 | 프놈펜 | peunompen | phnom penh | 999999 |
+| 15843 | 프라이드치킨 | peuraideuchikin | ayam goreng | 999999 |
+| 15844 | 프라하 | peuraha | praha | 12723 |
+| 15845 | 프락치 | peurakchi | tumbuhan | 999999 |
+| 15846 | 프랑스 | peurangseu | prancis | 1230 |
+| 15847 | 프랑스 공화국 | peurangseu gonghwaguk | republik perancis | 999999 |
+| 15848 | 프랑스 남자 | peurangseu namja | orang perancis | 999999 |
+| 15849 | 프랑스 사람 | peurangseu saram | orang perancis | 999999 |
+| 15850 | 프랑스 사람의 | peurangseu saramui | bahasa perancis | 999999 |
+| 15851 | 프랑스 여자 | peurangseu yeoja | wanita perancis | 999999 |
+| 15852 | 프랑스 혁명력 | peurangseu hyeokmyeongryeok | kalender revolusi perancis | 999999 |
+| 15853 | 프랑스어 | peurangseueo | bahasa perancis | 8035 |
+| 15854 | 프랑스어의 | peurangseueoui | bahasa perancis | 999999 |
+| 15855 | 프랑스의 | peurangseuui | bahasa perancis | 999999 |
+| 15856 | 프랑스인 | peurangseuin | orang perancis | 14110 |
+| 15857 | 프랑스인의 | peurangseuinui | bahasa perancis | 999999 |
+| 15858 | 프랑크푸르트 | peurangkeupureuteu | frankfurt | 13702 |
+| 15859 | 프래킹 | peuraeking | peretakan | 999999 |
+| 15860 | 프러포즈 | peureopojeu | proposal | 22791 |
+| 15861 | 프러포즈를 하다 | peureopojeureul hada | melamar | 999999 |
+| 15862 | 프러포즈하다 | peureopojeuhada | melamar | 999999 |
+| 15863 | 프런트 | peureonteu | kedok | 14351 |
+| 15864 | 프레스 | peureseu | pres | 6822 |
+| 15865 | 프레이즈 | peureijeu | ungkapan | 999999 |
+| 15866 | 프렌치 키스 | peurenchi kiseu | ciuman perancis | 999999 |
+| 15867 | 프렌치 프라이 | peurenchi peurai | kentang goreng | 999999 |
+| 15868 | 프로 | peuro | persen | 673 |
+| 15869 | 프로그래머 | peurogeuraemeo | pemrogram | 9514 |
+| 15870 | 프로그래밍 | peurogeuraeming | pemrograman | 4861 |
+| 15871 | 프로그래밍 언어 | peurogeuraeming eoneo | bahasa pemrograman | 999999 |
+| 15872 | 프로그램 | peurogeuraem | siaran | 409 |
+| 15873 | 프로듀서 | peurodyuseo | pembuat | 5375 |
+| 15874 | 프로메테우스 | peurometeuseu | prometheus | 21869 |
+| 15875 | 프로메튬 | peurometyum | promethium | 999999 |
+| 15876 | 프로모션 | peuromosyeon | promosi | 6944 |
+| 15877 | 프로방스 | peurobangseu | provence | 999999 |
+| 15878 | 프로세서 | peuroseseo | prosesor | 5281 |
+| 15879 | 프로세스 | peuroseseu | proses | 6033 |
+| 15880 | 프로이센 | peuroisen | prusia | 999999 |
+| 15881 | 프로젝터 | peurojekteo | proyektor | 21582 |
+| 15882 | 프로젝트 | peurojekteu | proyek | 1231 |
+| 15883 | 프로젝트 관리 | peurojekteu gwanri | manajemen proyek | 999999 |
+| 15884 | 프로테스탄트 | peuroteseutanteu | protestantisme | 999999 |
+| 15885 | 프로토어 | peurotoeo | bahasa proto | 999999 |
+| 15886 | 프로토콜 | peurotokol | protokol | 5463 |
+| 15887 | 프로파간다 | peuropaganda | propaganda | 999999 |
+| 15888 | 프로판 | peuropan | propana | 999999 |
+| 15889 | 프로페인 | peuropein | propana | 999999 |
+| 15890 | 프로펠러 | peuropelreo | baling-baling | 18787 |
+| 15891 | 프록시 | peuroksi | proksi | 999999 |
+| 15892 | 프록시 서버 | peuroksi seobeo | proksi | 999999 |
+| 15893 | 프롤레타리아 | peurolretaria | proletariat | 999999 |
+| 15894 | 프롤레타리아 독재 | peurolretaria dokjae | diktator proletariat | 999999 |
+| 15895 | 프롤레타리아트 | peurolretariateu | proletariat | 999999 |
+| 15896 | 프롬프트 | peurompeuteu | wantian | 999999 |
+| 15897 | 프리기아 모자 | peurigia moja | topi frigia | 999999 |
+| 15898 | 프리깃 | peurigit | fregat | 999999 |
+| 15899 | 프리랜서 | peuriraenseo | pekerja lepas | 10560 |
+| 15900 | 프리슈티나 | peurisyutina | pristina | 999999 |
+| 15901 | 프리온 | peurion | prion | 999999 |
+| 15902 | 프리웨어 | peuriweeo | peranti cuma-cuma | 999999 |
+| 15903 | 프리즘 | peurijeum | prisma | 11255 |
+| 15904 | 프리킥 | peurikik | tendangan bebas | 999999 |
+| 15905 | 프리토리아 | peuritoria | pretoria | 999999 |
+| 15906 | 프린터 | peurinteo | pencetak | 9671 |
+| 15907 | 플라네타륨 | peulranetaryum | planetarium | 999999 |
+| 15908 | 플라멩코 | peulramengko | flamenco | 999999 |
+| 15909 | 플라밍고 | peulraminggo | flamingo | 25351 |
+| 15910 | 플라스크 | peulraseukeu | labu | 999999 |
+| 15911 | 플라스티신 | peulraseutisin | plastisin | 999999 |
+| 15912 | 플라이어 | peulraieo | tang | 999999 |
+| 15913 | 플라이우드 | peulraiudeu | kayu lapis | 999999 |
+| 15914 | 플라이휠 | peulraihwil | roda gila | 999999 |
+| 15915 | 플라톤 학파의 | peulraton hakpaui | akademik | 999999 |
+| 15916 | 플랑크 상수 | peulrangkeu sangsu | konstanta planck | 999999 |
+| 15917 | 플랑크톤 | peulrangkeuton | plankton | 25352 |
+| 15918 | 플래그 | peulraegeu | bendera | 10418 |
+| 15919 | 플래시 카드 | peulraesi kadeu | kartu kilas | 999999 |
+| 15920 | 플래시백 | peulraesibaek | kilas balik | 999999 |
+| 15921 | 플래카드 | peulraekadeu | plakat | 999999 |
+| 15922 | 플래트홈 | peulraeteuhom | platform | 999999 |
+| 15923 | 플래티나 | peulraetina | platina | 999999 |
+| 15924 | 플랜테이션 | peulraenteisyeon | perkebunan | 999999 |
+| 15925 | 플랜트 | peulraenteu | tumbuhan | 11257 |
+| 15926 | 플랫 | peulraet | datar | 9673 |
+| 15927 | 플랫트홈 | peulraetteuhom | peron | 999999 |
+| 15928 | 플랫폼 | peulraetpom | peron | 2944 |
+| 15929 | 플랫홈 | peulraethom | peron | 999999 |
+| 15930 | 플랭크 | peulraengkeu | papan | 999999 |
+| 15931 | 플러그 | peulreogeu | steker | 12904 |
+| 15932 | 플러쉬 | peulreoswi | siram | 999999 |
+| 15933 | 플레이 | peulrei | bermain | 1148 |
+| 15934 | 플레이리스트 | peulreiriseuteu | daftar putar | 999999 |
+| 15935 | 플레이아데스성단 | peulreiadeseuseongdan | kartika | 999999 |
+| 15936 | 플레이어 | peulreieo | pemain | 2945 |
+| 15937 | 플레이크 | peulreikeu | serpih | 999999 |
+| 15938 | 플레잉 카드 | peulreing kadeu | kartu | 999999 |
+| 15939 | 플로 차트 | peulro chateu | bagan alir | 999999 |
+| 15940 | 플로스 | peulroseu | benang gigi | 999999 |
+| 15941 | 플로프 | peulropeu | plov | 999999 |
+| 15942 | 플로피 디스크 | peulropi diseukeu | disket | 999999 |
+| 15943 | 플롯 | peulrot | alur | 19836 |
+| 15944 | 플뢰레 | peulroere | floret | 999999 |
+| 15945 | 플루오르 | peulruoreu | fluor | 999999 |
+| 15946 | 플루오린 | peulruorin | fluor | 999999 |
+| 15947 | 플루토 | peulruto | pluto | 21584 |
+| 15948 | 플루트 | peulruteu | suling | 25353 |
+| 15949 | 플립플롭 | peulrippeulrop | sandal jepit | 999999 |
+| 15950 | 피 | pi | darah | 388 |
+| 15951 | 피가수 | pigasu | tinambah | 999999 |
+| 15952 | 피감수 | pigamsu | kinurang | 999999 |
+| 15953 | 피검사 | pigeomsa | uji darah | 999999 |
+| 15954 | 피고 | pigo | terdakwa | 999999 |
+| 15955 | 피고인 | pigoin | tergugat | 6823 |
+| 15956 | 피곤 | pigon | kelelahan | 2101 |
+| 15957 | 피곤한 | pigonhan | lelah | 999999 |
+| 15958 | 피난처 | pinancheo | asilum | 16595 |
+| 15959 | 피노키오 | pinokio | pinokio | 18788 |
+| 15960 | 피닉스 | pinikseu | feniks | 12724 |
+| 15961 | 피다 | pida | berkembang | 999999 |
+| 15962 | 피다고라스 | pidagoraseu | pythagoras | 999999 |
+| 15963 | 피단 | pidan | telur bitan | 999999 |
+| 15964 | 피드 | pideu | pasokan | 13703 |
+| 15965 | 피드백 | pideubaek | umpan balik | 6034 |
+| 15966 | 피라미드 | piramideu | piramida | 8966 |
+| 15967 | 피로 | piro | kelelahan | 5943 |
+| 15968 | 피로스의 승리 | piroseuui seungri | kemenangan piris | 999999 |
+| 15969 | 피뢰침 | piroechim | penangkal petir | 999999 |
+| 15970 | 피리 | piri | pipa | 14353 |
+| 15971 | 피리독신 | piridoksin | piridoksina | 999999 |
+| 15972 | 피막 | pimak | kulit | 999999 |
+| 15973 | 피망 | pimang | paprika | 16362 |
+| 15974 | 피벗 | pibeot | pangsi | 999999 |
+| 15975 | 피부 | pibu | kulit | 1773 |
+| 15976 | 피부색 | pibusaek | warna | 16596 |
+| 15977 | 피부암 | pibuam | kanker kulit | 999999 |
+| 15978 | 피사의 사탑 | pisaui satap | menara miring pisa | 999999 |
+| 15979 | 피스타치오 | piseutachio | kacang fustuk | 999999 |
+| 15980 | 피스타치오 나무 | piseutachio namu | badam hijau | 999999 |
+| 15981 | 피스톤 | piseuton | piston | 20691 |
+| 15982 | 피스톨 | piseutol | pistol | 999999 |
+| 15983 | 피스트볼 | piseuteubol | fistball | 999999 |
+| 15984 | 피승수 | piseungsu | pekali | 999999 |
+| 15985 | 피시 | pisi | komputer pribadi | 13704 |
+| 15986 | 피시방 | pisibang | warung internet | 999999 |
+| 15987 | 피싱 | pising | pengelabuan | 17796 |
+| 15988 | 피아노 | piano | piano | 3164 |
+| 15989 | 피에로 | piero | badut | 24015 |
+| 15990 | 피오르 | pioreu | teluk kutub | 999999 |
+| 15991 | 피오르드 | pioreudeu | teluk kutub | 999999 |
+| 15992 | 피우다 | piuda | rokok | 999999 |
+| 15993 | 피임약 | piimyak | pil | 15243 |
+| 15994 | 피자 | pija | piza | 3336 |
+| 15995 | 피자 세이버 | pija seibeo | pelindung piza | 999999 |
+| 15996 | 피제수 | pijesu | dividen | 999999 |
+| 15997 | 피젯 스피너 | pijet seupineo | pemintal gelisah | 999999 |
+| 15998 | 피지 | piji | fiji | 6606 |
+| 15999 | 피차일반 | pichailban | setali tiga uang | 999999 |
+| 16000 | 피칭 | piching | anggul | 999999 |
+| 16001 | 피카츄 | pikachyu | pikacu | 19008 |
+| 16002 | 피크닉 | pikeunik | botram | 16136 |
+| 16003 | 피타고라스 | pitagoraseu | pythagoras | 999999 |
+| 16004 | 피타야 | pitaya | buah naga | 999999 |
+| 16005 | 피터 | piteo | petrus | 2660 |
+| 16006 | 피통 | pitong | kesehatan | 999999 |
+| 16007 | 피투성이의 | pituseongiui | berengsek | 999999 |
+| 16008 | 피트 | piteu | kaki | 3065 |
+| 16009 | 피하다 | pihada | penaungan | 999999 |
+| 16010 | 피해 | 피해 | korban | 1107 |
+| 16011 | 피해자 | pihaeja | kurban | 1618 |
+| 16012 | 피혁 | pihyeok | kulit | 999999 |
+| 16013 | 픽션 | piksyeon | fiksi | 14354 |
+| 16014 | 픽업 | pigeop | pikap | 8434 |
+| 16015 | 픽업 트럭 | pigeop teureok | pikap | 999999 |
+| 16016 | 픽토그램 | piktogeuraem | piktogram | 999999 |
+| 16017 | 핀 | pin | jarum pentol | 2357 |
+| 16018 | 핀란드 | pinrandeu | finlandia | 8567 |
+| 16019 | 핀란드 만 | pinrandeu man | teluk finlandia | 999999 |
+| 16020 | 핀란드 사람 | pinrandeu saram | orang finlandia | 999999 |
+| 16021 | 핀란드어 | pinrandeueo | bahasa finlandia | 999999 |
+| 16022 | 핀란드어의 | pinrandeueoui | finlandia | 999999 |
+| 16023 | 핀란드의 | pinrandeuui | finlandia | 999999 |
+| 16024 | 핀란드인 | pinrandeuin | orang finlandia | 999999 |
+| 16025 | 필 | pil | sikat | 2306 |
+| 16026 | 필갑 | pilgap | kotak pensil | 999999 |
+| 16027 | 필기체 | pilgiche | huruf sambung | 999999 |
+| 16028 | 필드 | pildeu | bidang | 3455 |
+| 16029 | 필드하키 | pildeuhaki | hoki lapangan | 999999 |
+| 16030 | 필라프 | pilrapeu | plov | 999999 |
+| 16031 | 필레몬 | pilremon | filemon | 999999 |
+| 16032 | 필레몬에게 보낸 편지 | pilremonege bonaen pyeonji | filemon | 999999 |
+| 16033 | 필리핀 | pilripin | filipina | 2450 |
+| 16034 | 필리핀 공화국 | pilripin gonghwaguk | republik filipina | 999999 |
+| 16035 | 필리핀 사람 | pilripin saram | filipina | 999999 |
+| 16036 | 필리핀어 | pilripineo | filipina | 999999 |
+| 16037 | 필리핀의 | pilripinui | filipina | 999999 |
+| 16038 | 필리핀인 | pilripinin | filipina | 999999 |
+| 16039 | 필리핀해 | pilripinhae | laut filipina | 999999 |
+| 16040 | 필립 | pilrip | filipus | 4937 |
+| 16041 | 필립보서 | pilripboseo | filipi | 999999 |
+| 16042 | 필립비인들에게 보낸 서간 | pilripbiindeurege bonaen seogan | filipi | 999999 |
+| 16043 | 필명 | pilmyeong | pseudonim | 23091 |
+| 16044 | 필사적인 | pilsajeogin | kebelet | 999999 |
+| 16045 | 필수적인 | pilsujeogin | esensial | 999999 |
+| 16046 | 필수품 | pilsupum | keperluan | 19284 |
+| 16047 | 필요 | piryo | keperluan | 170 |
+| 16048 | 필요성 | piryoseong | keperluan | 999999 |
+| 16049 | 필요하다 | piryohada | perlu | 999999 |
+| 16050 | 필자 | pilja | penulis | 18293 |
+| 16051 | 필적 | piljeok | tulisan tangan | 24017 |
+| 16052 | 필추 | pilchu | biksu | 999999 |
+| 16053 | 필터 버블 | pilteo beobeul | gelembung tersaring | 999999 |
+| 16054 | 필통 | piltong | kotak pensil | 999999 |
+| 16055 | 필획 | pilhoek | langkah | 999999 |
+| 16056 | 핍박하다 | pipbakhada | menganiaya | 999999 |
+| 16057 | 핏 | pit | fit | 5377 |
+| 16058 | 핏빛 | pitbit | merah darah | 999999 |
+| 16059 | 핏자국이 있는 | pitjagugi itneun | berengsek | 999999 |
+| 16060 | 핑크 | pingkeu | merah muda | 2889 |
+| 16061 | 핑퐁 | pingpong | tenis meja | 999999 |
+| 16062 | 하객 | hagaek | tamu | 17591 |
+| 16063 | 하게하다 | hagehada | menyebabkan | 999999 |
+| 16064 | 하계 | hagye | musim panas | 10420 |
+| 16065 | 하고 | 하고 | melakukan | 26959 |
+| 16066 | 하구 | hagu | muara | 999999 |
+| 16067 | 하극상 | hageuksang | dahagi | 999999 |
+| 16068 | 하기 위해 | hagi wihae | jadi | 999999 |
+| 16069 | 하나 | hana | satu | 125 |
+| 16070 | 하나미 | hanami | hanami | 999999 |
+| 16071 | 하나밖에 없는 | hanabakke eopneun | satu-satunya | 999999 |
+| 16072 | 하난 | hanan | banyak | 20695 |
+| 16073 | 하남 | hanam | henan | 8967 |
+| 16074 | 하내 | hanae | satu | 999999 |
+| 16075 | 하녀 | hanyeo | babu | 13095 |
+| 16076 | 하누카 | hanuka | hanukah | 999999 |
+| 16077 | 하느님 | haneunim | allah | 2661 |
+| 16078 | 하늘 | haneul | langit | 939 |
+| 16079 | 하늘나라 | haneulnara | surga | 999999 |
+| 16080 | 하늘다람쥐 | haneuldaramjwi | tupai terbang | 999999 |
+| 16081 | 하늘색 | haneulsaek | biru langit | 15462 |
+| 16082 | 하늘의 | haneurui | bagai langit | 999999 |
+| 16083 | 하늬 | hanui | barat | 999999 |
+| 16084 | 하다 | hada | buat | 999999 |
+| 16085 | 하드 디스크 | hadeu diseukeu | cakram keras | 999999 |
+| 16086 | 하드웨어 | hadeuweeo | perangkat keras | 5378 |
+| 16087 | 하디스 | hadiseu | hadis | 999999 |
+| 16088 | 하락하다 | harakhada | jatuh | 999999 |
+| 16089 | 하람 | haram | haram | 26427 |
+| 16090 | 하렘 | harem | harem | 999999 |
+| 16091 | 하루 | haru | hari | 440 |
+| 16092 | 하루 종일 | haru jongil | seharian | 999999 |
+| 16093 | 하르마게돈 | hareumagedon | harmagedon | 999999 |
+| 16094 | 하르툼 | hareutum | khartoum | 999999 |
+| 16095 | 하리켄 | hariken | hurikan | 999999 |
+| 16096 | 하마 | hama | kuda nil | 6948 |
+| 16097 | 하마스 | hamaseu | hamas | 999999 |
+| 16098 | 하맘 | hamam | hamam | 999999 |
+| 16099 | 하모니카 | hamonika | harmonika | 24325 |
+| 16100 | 하목층 | hamokcheung | tumbuhan bawah hutan | 999999 |
+| 16101 | 하바롭스크 변경주 | habaropseukeu byeongyeongju | krai khabarovsk | 999999 |
+| 16102 | 하북 | habuk | hebei | 999999 |
+| 16103 | 하상 | hasang | ranjang | 999999 |
+| 16104 | 하수도 | hasudo | selokan | 999999 |
+| 16105 | 하숙집 | hasukjip | pensiun | 23401 |
+| 16106 | 하시나요 | hasinayo | melakukan | 999999 |
+| 16107 | 하얀 | hayan | putih | 4310 |
+| 16108 | 하얀색 | hayansaek | putih | 10898 |
+| 16109 | 하양 | hayang | putih | 17801 |
+| 16110 | 하얗게 하다 | hayake hada | putihkan | 999999 |
+| 16111 | 하얗다 | hayata | putih | 999999 |
+| 16112 | 하얘지다 | hayaejida | memutih | 999999 |
+| 16113 | 하와 | hawa | hawa | 17082 |
+| 16114 | 하와이어 | hawaieo | bahasa hawaii | 999999 |
+| 16115 | 하우스 | hauseu | musik house | 2402 |
+| 16116 | 하우스 음악 | hauseu eumak | musik house | 999999 |
+| 16117 | 하원 | hawon | dewan perwakilan rakyat | 6302 |
+| 16118 | 하위문화 | hawimunhwa | subbudaya | 999999 |
+| 16119 | 하위어 | hawieo | hiponim | 999999 |
+| 16120 | 하의어 | hauieo | hiponim | 999999 |
+| 16121 | 하이난 | hainan | hainan | 999999 |
+| 16122 | 하이난 치킨 라이스 | hainan chikin raiseu | nasi ayam hainan | 999999 |
+| 16123 | 하이드 파크 | haideu pakeu | taman hyde | 999999 |
+| 16124 | 하이라이터 | hairaiteo | penyorot | 999999 |
+| 16125 | 하이브리드 전쟁 | haibeurideu jeonjaeng | perang hibrida | 999999 |
+| 16126 | 하이에나 | haiena | dubuk | 25721 |
+| 16127 | 하이커 | haikeo | pendaki | 999999 |
+| 16128 | 하이쿠 | haiku | haiku | 999999 |
+| 16129 | 하이파이브 | haipaibeu | tos | 15011 |
+| 16130 | 하이퍼링크 | haipeoringkeu | pranala | 999999 |
+| 16131 | 하이퍼마켓 | haipeomaket | pasar raksasa | 999999 |
+| 16132 | 하이퍼인플레이션 | haipeoinpeulreisyeon | hiperinflasi | 999999 |
+| 16133 | 하이픈 | haipeun | tanda hubung | 999999 |
+| 16134 | 하이힐 | haihil | sepatu hak tinggi | 16597 |
+| 16135 | 하인 | hain | pembantu | 8700 |
+| 16136 | 하제 | haje | lega | 999999 |
+| 16137 | 하즈 | hajeu | haji | 999999 |
+| 16138 | 하지 | haji | haji | 26963 |
+| 16139 | 하지만 | hajiman | kecuali | 999999 |
+| 16140 | 하처 | hacheo | ke mana | 999999 |
+| 16141 | 하키 | haki | hoki | 6202 |
+| 16142 | 하퇴 | hatoe | tungkai bawah | 999999 |
+| 16143 | 하트 | hateu | hati | 3520 |
+| 16144 | 하품 | hapum | kuap | 20698 |
+| 16145 | 하품하다 | hapumhada | menguap | 999999 |
+| 16146 | 하프 | hapeu | harpa | 9389 |
+| 16147 | 하하 | haha | wkwkwk | 7523 |
+| 16148 | 학 | hak | -logi | 2499 |
+| 16149 | 학계 | hakgye | civitas academica | 8153 |
+| 16150 | 학과 | hakgwa | mata pelajaran | 2063 |
+| 16151 | 학교 | hakgyo | sekolah | 210 |
+| 16152 | 학교 교장 | hakgyo gyojang | kepala sekolah | 999999 |
+| 16153 | 학교 버스 | hakgyo beoseu | bus sekolah | 999999 |
+| 16154 | 학구적인 | hakgujeogin | akademik | 999999 |
+| 16155 | 학급 | hakgeup | kelas | 8968 |
+| 16156 | 학기 | hakgi | semester | 3001 |
+| 16157 | 학년 | haknyeon | tahun | 1084 |
+| 16158 | 학대 | hakdae | penyalahgunaan | 4705 |
+| 16159 | 학문 | hakmun | disiplin ilmu | 3896 |
+| 16160 | 학문적인 | hakmunjeogin | akademik | 999999 |
+| 16161 | 학번 | hakbeon | tahun | 9090 |
+| 16162 | 학부 | hakbu | fakultas | 3596 |
+| 16163 | 학사 | haksa | sarjana | 6608 |
+| 16164 | 학살 | haksal | pembantaian | 5024 |
+| 16165 | 학생 | haksaeng | siswa | 534 |
+| 16166 | 학설 | hakseol | doktrin | 19842 |
+| 16167 | 학술 위원 | haksul wiwon | akademikus | 999999 |
+| 16168 | 학술도시 | haksuldosi | kota perguruan tinggi | 999999 |
+| 16169 | 학술적인 | haksuljeogin | akademik | 999999 |
+| 16170 | 학습 | hakseup | belajar | 2451 |
+| 16171 | 학습곡선 | hakseupgokseon | kurva belajar | 999999 |
+| 16172 | 학습용 | hakseubyong | tutorial | 999999 |
+| 16173 | 학식 | haksik | beasiswa | 16842 |
+| 16174 | 학원 | hagwon | akademi | 1032 |
+| 16175 | 학위 | hagwi | sarjana | 3276 |
+| 16176 | 학위복 | hagwibok | akademik | 999999 |
+| 16177 | 학위수여식 | hagwisuyeosik | wisuda | 999999 |
+| 16178 | 학자 | hakja | sarjana | 3456 |
+| 16179 | 학질 | hakjil | malaria | 999999 |
+| 16180 | 학파 | hakpa | aliran | 21874 |
+| 16181 | 학회 | hakhoe | akademi | 2403 |
+| 16182 | 한 | han | satu | 14 |
+| 16183 | 한 줌 | han jum | segenggam | 999999 |
+| 16184 | 한- | han- | besar | 999999 |
+| 16185 | 한가 | hanga | waktu luang | 3226 |
+| 16186 | 한국 | hanguk | korea selatan | 126 |
+| 16187 | 한국 드라마 | hanguk deurama | drakor | 999999 |
+| 16188 | 한국 사람 | hanguk saram | orang korea | 999999 |
+| 16189 | 한국 팝 음악 | hanguk pap eumak | k-pop | 999999 |
+| 16190 | 한국말 | hangukmal | bahasa korea | 999999 |
+| 16191 | 한국말 하세요? | hangukmal haseyo? | bisa bahasa indonesia? | 999999 |
+| 16192 | 한국말을 하십니까? | hangukmareul hasipnikka? | bisa bahasa indonesia? | 999999 |
+| 16193 | 한국말을 할 줄 아세요? | hangukmareul hal jul aseyo? | bisa bahasa indonesia? | 999999 |
+| 16194 | 한국말을 할줄 아십니까? | hangukmareul haljul asipnikka? | bisa bahasa indonesia? | 999999 |
+| 16195 | 한국어 | hangugeo | bahasa korea | 1912 |
+| 16196 | 한국어를 못합니다 | hangugeoreul mothapnida | saya tidak bisa bicara bahasa indonesia | 999999 |
+| 16197 | 한국의 | hangugui | korea | 999999 |
+| 16198 | 한국인 | hangugin | orang korea | 2064 |
+| 16199 | 한글 | hangeul | bahasa korea | 2452 |
+| 16200 | 한년풀 | hannyeonpul | urang-aring | 999999 |
+| 16201 | 한담하다 | handamhada | mengobrol | 999999 |
+| 16202 | 한데 | hande | di luar ruangan | 868 |
+| 16203 | 한동안 | handongan | mantra | 999999 |
+| 16204 | 한드 | handeu | drakor | 999999 |
+| 16205 | 한랭사 | hanraengsa | halaman rumput | 999999 |
+| 16206 | 한련초 | hanryeoncho | urang-aring | 999999 |
+| 16207 | 한문 | hanmun | bahasa tionghoa klasik | 12727 |
+| 16208 | 한물 | hanmul | banjir | 999999 |
+| 16209 | 한밤 | hanbam | tengah malam | 999999 |
+| 16210 | 한밤중 | hanbamjung | tengah malam | 999999 |
+| 16211 | 한복 | hanbok | hanbok | 6520 |
+| 16212 | 한사리 | hansari | pasang purnama | 999999 |
+| 16213 | 한산 | hansan | waktu luang | 17593 |
+| 16214 | 한스섬 | hanseuseom | pulau hans | 999999 |
+| 16215 | 한시 | hansi | jam satu | 16843 |
+| 16216 | 한시 반 | hansi ban | setengah dua | 999999 |
+| 16217 | 한시에 | hansie | pada pukul satu | 999999 |
+| 16218 | 한심하다 | hansimhada | payah | 999999 |
+| 16219 | 한어 | haneo | bahasa china | 999999 |
+| 16220 | 한인 | hanin | suku han | 6825 |
+| 16221 | 한인의 | haninui | suku han | 999999 |
+| 16222 | 한자 | hanja | kanji | 4623 |
+| 16223 | 한정사 | hanjeongsa | atribut | 999999 |
+| 16224 | 한정적인 | hanjeongjeogin | ketat | 999999 |
+| 16225 | 한족 | hanjok | suku han | 23403 |
+| 16226 | 한족의 | hanjogui | suku han | 999999 |
+| 16227 | 한쪽 귀로 듣고 한쪽 귀로 흘려버리다 | hanjjok gwiro deutgo hanjjok gwiro heulryeobeorida | masuk kuping kiri, keluar kuping kanan | 999999 |
+| 16228 | 한참 | hancham | sementara | 3166 |
+| 16229 | 한턱내다 | hanteoknaeda | traktir | 999999 |
+| 16230 | 한학 | hanhak | sinologi | 999999 |
+| 16231 | 할 수 있는 | hal su itneun | sanggup | 999999 |
+| 16232 | 할 수 있다 | hal su itda | boleh | 999999 |
+| 16233 | 할랄 | halral | halal | 999999 |
+| 16234 | 할렐루야 | halrelruya | haleluya | 15699 |
+| 16235 | 할례 | halrye | khitan | 22161 |
+| 16236 | 할례를 하다 | halryereul hada | menyunat | 999999 |
+| 16237 | 할머니 | halmeoni | nenek | 1947 |
+| 16238 | 할복 | halbok | harakiri | 24672 |
+| 16239 | 할아버지 | harabeoji | kakek | 2307 |
+| 16240 | 할인 | harin | diskon | 2946 |
+| 16241 | 할인권 | haringwon | voucer | 999999 |
+| 16242 | 할퀴다 | halkwida | garuk | 999999 |
+| 16243 | 핥다 | halda | jilat | 999999 |
+| 16244 | 핥음 | halteum | jilat | 999999 |
+| 16245 | 함께 | hamkke | bersama | 148 |
+| 16246 | 함대 | hamdae | angkatan laut | 7183 |
+| 16247 | 함수 | hamsu | fungsi | 4042 |
+| 16248 | 함수화합물 | hamsuhwahapmul | hidrat | 999999 |
+| 16249 | 함자 | hamja | hamzah | 999999 |
+| 16250 | 함정 | hamjeong | tumbuhan | 5104 |
+| 16251 | 함축 | hamchuk | konotasi | 19288 |
+| 16252 | 합계 | hapgye | jumlah | 8969 |
+| 16253 | 합금 | hapgeum | paduan logam | 11092 |
+| 16254 | 합니까 | hapnikka | melakukan | 4938 |
+| 16255 | 합류하다 | hapryuhada | sambung | 999999 |
+| 16256 | 합리적 | haprijeok | rasional | 999999 |
+| 16257 | 합법적인 | hapbeopjeogin | legal | 999999 |
+| 16258 | 합법화 | hapbeophwa | pengesahan | 16845 |
+| 16259 | 합병 | hapbyeong | penggabungan | 4789 |
+| 16260 | 합선 | hapseon | hubungan pendek | 999999 |
+| 16261 | 합성기 | hapseonggi | penyintesis | 999999 |
+| 16262 | 합성대사 | hapseongdaesa | anabolisme | 999999 |
+| 16263 | 합성어 | hapseongeo | kata majemuk | 17339 |
+| 16264 | 합의 | habui | konsensus | 2102 |
+| 16265 | 합의하다 | habuihada | berjanji | 999999 |
+| 16266 | 합작 | hapjak | kerja sama | 4311 |
+| 16267 | 합작벤처 | hapjakbencheo | usaha patungan | 999999 |
+| 16268 | 합작자 | hapjakja | kolaborator | 999999 |
+| 16269 | 합작투자 | hapjaktuja | usaha patungan | 999999 |
+| 16270 | 합중국 | hapjungguk | negara bagian | 999999 |
+| 16271 | 합집합 | hapjiphap | gabungan | 999999 |
+| 16272 | 합창단 | hapchangdan | kor | 6951 |
+| 16273 | 합판 | happan | kayu lapis | 999999 |
+| 16274 | 핫도그 | hatdogeu | hot dog | 11786 |
+| 16275 | 핫초코 | hatchoko | cokelat panas | 24673 |
+| 16276 | 핫초콜릿 | hatchokolrit | cokelat panas | 999999 |
+| 16277 | 핫하다 | hathada | panas | 999999 |
+| 16278 | 항 | hang | pelabuhan | 1390 |
+| 16279 | 항공 | hanggong | penerbangan | 1913 |
+| 16280 | 항공 승무원 | hanggong seungmuwon | pramugara | 999999 |
+| 16281 | 항공 회사 | hanggong hoesa | maskapai penerbangan | 999999 |
+| 16282 | 항공교통관제 | hanggonggyotonggwanje | pemandu lalu lintas udara | 999999 |
+| 16283 | 항공교통관제사 | hanggonggyotonggwanjesa | pengendali lalu lintas udara | 999999 |
+| 16284 | 항공기 | hanggonggi | pesawat udara | 4312 |
+| 16285 | 항공모함 | hanggongmoham | kapal induk | 19571 |
+| 16286 | 항공사 | hanggongsa | maskapai penerbangan | 4624 |
+| 16287 | 항공서간 | hanggongseogan | aerogram | 999999 |
+| 16288 | 항공역 | hanggongyeok | bandar udara | 999999 |
+| 16289 | 항공우편 | hanggongupyeon | pos udara | 999999 |
+| 16290 | 항공편 | hanggongpyeon | penerbangan | 11426 |
+| 16291 | 항구 | hanggu | pelabuhan | 4538 |
+| 16292 | 항균성 | hanggyunseong | antibakteria | 999999 |
+| 16293 | 항균제 | hanggyunje | antibakteria | 999999 |
+| 16294 | 항렬 | hangryeol | ambalan | 999999 |
+| 16295 | 항로 | hangro | kursus | 7081 |
+| 16296 | 항모 | hangmo | kapal induk | 20700 |
+| 16297 | 항목 | hangmok | lema | 2308 |
+| 16298 | 항문 | hangmun | dubur | 8970 |
+| 16299 | 항법 | hangbeop | navigasi | 16367 |
+| 16300 | 항복 | hangbok | kapitulasi | 4470 |
+| 16301 | 항복하다 | hangbokhada | menyerah | 999999 |
+| 16302 | 항산화제 | hangsanhwaje | antioksidan | 999999 |
+| 16303 | 항상 | hangsang | selalu | 485 |
+| 16304 | 항상성 | hangsangseong | homeostasis | 999999 |
+| 16305 | 항생물질 | hangsaengmuljil | antibiotik | 999999 |
+| 16306 | 항생제 | hangsaengje | antibiotik | 8038 |
+| 16307 | 항성 | hangseong | bintang | 15701 |
+| 16308 | 항성풍 | hangseongpung | angin bintang | 999999 |
+| 16309 | 항우울제 | hanguulje | antidepresan | 22162 |
+| 16310 | 항원 | hangwon | antigen | 20701 |
+| 16311 | 항해 | hanghae | navigasi | 5565 |
+| 16312 | 항행 | hanghaeng | navigasi | 999999 |
+| 16313 | 항히스타민제 | hanghiseutaminje | antihistamina | 999999 |
+| 16314 | 해 | hae | tahun | 26 |
+| 16315 | 해결 | haegyeol | solusi | 767 |
+| 16316 | 해고 | haego | pemecatan | 3971 |
+| 16317 | 해골 | haegol | rangka | 11258 |
+| 16318 | 해군 | haegun | angkatan laut | 3067 |
+| 16319 | 해군부 | haegunbu | angkatan laut | 999999 |
+| 16320 | 해군성 | haegunseong | angkatan laut | 999999 |
+| 16321 | 해기스 | haegiseu | haggis | 999999 |
+| 16322 | 해넘이 | haeneomi | matahari terbenam | 999999 |
+| 16323 | 해답 | haedap | solusi | 9243 |
+| 16324 | 해당 없음 | haedang eopseum | tidak tersedia | 999999 |
+| 16325 | 해독약 | haedogyak | antidot | 999999 |
+| 16326 | 해독제 | haedokje | antidot | 999999 |
+| 16327 | 해돋이 | haedodi | matahari terbit | 999999 |
+| 16328 | 해로운 | haeroun | berbahaya | 17594 |
+| 16329 | 해리 | haeri | mil laut | 3119 |
+| 16330 | 해마 | haema | kuda laut | 20975 |
+| 16331 | 해머 | haemeo | palu | 14359 |
+| 16332 | 해면 | haemyeon | bunga karang | 999999 |
+| 16333 | 해물 | haemul | boga bahari | 21298 |
+| 16334 | 해바라기 | haebaragi | bunga matahari | 9817 |
+| 16335 | 해변 | haebyeon | pantai | 2891 |
+| 16336 | 해병대 | haebyeongdae | korps mariner | 7776 |
+| 16337 | 해부 | haebu | anatomi | 14360 |
+| 16338 | 해부학 | haebuhak | anatomi | 14765 |
+| 16339 | 해산 | haesan | pelahiran | 7410 |
+| 16340 | 해산물 | haesanmul | boga bahari | 13708 |
+| 16341 | 해삼 | haesam | teripang | 999999 |
+| 16342 | 해상도 | haesangdo | resolusi | 10726 |
+| 16343 | 해서 | 해서 | jadi | 122 |
+| 16344 | 해석 | haeseok | analisis | 1423 |
+| 16345 | 해석자 | haeseokja | penerjemah | 999999 |
+| 16346 | 해석하다 | haeseokhada | mengartikan | 999999 |
+| 16347 | 해석학 | haeseokhak | hermeneutik | 999999 |
+| 16348 | 해설자 | haeseolja | penerjemah | 15014 |
+| 16349 | 해성 | haeseong | bintang laut | 999999 |
+| 16350 | 해수 | haesu | air garam | 11787 |
+| 16351 | 해시 | haesi | tanda pagar | 8838 |
+| 16352 | 해시계 | haesigye | jam matahari | 999999 |
+| 16353 | 해시시 | haesisi | hasyis | 999999 |
+| 16354 | 해시태그 | haesitaegeu | tagar | 999999 |
+| 16355 | 해쓱하다 | haesseukhada | pucat | 999999 |
+| 16356 | 해안 | haean | pantai | 3830 |
+| 16357 | 해야 하다 | haeya hada | harus | 999999 |
+| 16358 | 해양 | haeyang | laut | 3719 |
+| 16359 | 해양생물학 | haeyangsaengmulhak | biologi kelautan | 999999 |
+| 16360 | 해양학 | haeyanghak | oseanografi | 999999 |
+| 16361 | 해양학자 | haeyanghakja | oseanografer | 999999 |
+| 16362 | 해오라기 | haeoragi | kuntul | 999999 |
+| 16363 | 해왕성 | haewangseong | neptunus | 999999 |
+| 16364 | 해외 | haeoe | lepas pantai | 585 |
+| 16365 | 해원 | haewon | pelayar | 21879 |
+| 16366 | 해일 | haeil | tsunami | 21594 |
+| 16367 | 해적 | haejeok | bajak laut | 5769 |
+| 16368 | 해적 행위 | haejeok haengwi | pembajakan | 999999 |
+| 16369 | 해적기 | haejeokgi | jolly roger | 999999 |
+| 16370 | 해적선 | haejeokseon | bajak laut | 26432 |
+| 16371 | 해적질 | haejeokjil | pembajakan | 999999 |
+| 16372 | 해제 | haeje | pembatalan | 3168 |
+| 16373 | 해질녘 | haejilnyeok | senjakala | 999999 |
+| 16374 | 해초 | haecho | rumput laut | 23099 |
+| 16375 | 해치다 | haechida | melukai | 999999 |
+| 16376 | 해커 | haekeo | peretas | 7528 |
+| 16377 | 해탈 | haetal | nirwana | 16848 |
+| 16378 | 해태 | haetae | nori | 19013 |
+| 16379 | 해트트릭 | haeteuteurik | trigol | 999999 |
+| 16380 | 해파리 | haepari | ubur-ubur | 15468 |
+| 16381 | 해피 엔딩 | haepi ending | akhir bahagia | 999999 |
+| 16382 | 해학 | haehak | humor | 999999 |
+| 16383 | 해해 | haehae | mengerti | 999999 |
+| 16384 | 해협 | haehyeop | selat | 12907 |
+| 16385 | 핵 | haek | inti | 1424 |
+| 16386 | 핵가족 | haekgajok | keluarga inti | 999999 |
+| 16387 | 핵무기 | haekmugi | senjata nuklir | 6205 |
+| 16388 | 핵산 | haeksan | asam nukleat | 999999 |
+| 16389 | 핵심 | haeksim | inti | 2555 |
+| 16390 | 핵심어 | haeksimeo | kata sandi | 999999 |
+| 16391 | 핵융합 | haegyunghap | fusi | 25012 |
+| 16392 | 핵융합폭탄 | haegyunghappoktan | persenjataan termonuklir | 999999 |
+| 16393 | 핵의학 | haeguihak | kedokteran nuklir | 999999 |
+| 16394 | 핵전쟁 | haekjeonjaeng | perang nuklir | 23706 |
+| 16395 | 핸드백 | haendeubaek | tas tangan | 16370 |
+| 16396 | 핸드북 | haendeubuk | buku pegangan | 999999 |
+| 16397 | 핸드세이크 | haendeuseikeu | jabat tangan | 999999 |
+| 16398 | 핸드셰이크 | haendeusyeikeu | jabat tangan | 999999 |
+| 16399 | 핸드셰이킹 | haendeusyeiking | jabat tangan | 999999 |
+| 16400 | 핸드잡 | haendeujap | coli | 999999 |
+| 16401 | 핸드폰 | haendeupon | telepon selular | 2616 |
+| 16402 | 핸들 | haendeul | setir | 11428 |
+| 16403 | 햄 | haem | ham | 3831 |
+| 16404 | 햄릿 | haemrit | kampung | 24025 |
+| 16405 | 햄버거 | haembeogeo | hamburger | 7083 |
+| 16406 | 햄스터 | haemseuteo | hamster | 15907 |
+| 16407 | 햇빛 | haetbit | sinar matahari | 5665 |
+| 16408 | 행 | haeng | baris | 999999 |
+| 16409 | 행간 | haenggan | interlini | 999999 |
+| 16410 | 행군하다 | haenggunhada | maret | 999999 |
+| 16411 | 행글라이더 | haenggeulraideo | layang gantung | 999999 |
+| 16412 | 행동 | haengdong | aksi | 643 |
+| 16413 | 행동하다 | haengdonghada | tindakan | 999999 |
+| 16414 | 행렬 | haengryeol | matriks | 8039 |
+| 16415 | 행렬식 | haengryeolsik | determinan | 999999 |
+| 16416 | 행복 | haengbok | kebahagiaan | 476 |
+| 16417 | 행복감 | haengbokgam | suka cita | 999999 |
+| 16418 | 행복하다 | haengbokhada | senang | 999999 |
+| 16419 | 행불 | haengbul | dingin | 999999 |
+| 16420 | 행사 | haengsa | kejadian | 1009 |
+| 16421 | 행성 | haengseong | planet | 2103 |
+| 16422 | 행성 직렬 | haengseong jikryeol | sizigi | 999999 |
+| 16423 | 행어 | haengeo | hanggar | 999999 |
+| 16424 | 행운 | haengun | keberuntungan | 3522 |
+| 16425 | 행운을 빈다 | haenguneul binda | semoga beruntung | 999999 |
+| 16426 | 행운을 빌어요 | haenguneul bireoyo | semoga beruntung | 999999 |
+| 16427 | 행운을 빕니다 | haenguneul bipnida | semoga beruntung | 999999 |
+| 16428 | 행원 | haengwon | bankir | 999999 |
+| 16429 | 행위 | haengwi | tindakan | 941 |
+| 16430 | 행장 | haengjang | berita duka | 20385 |
+| 16431 | 행정 | haengjeong | administrasi publik | 1208 |
+| 16432 | 행정법 | haengjeongbeop | undang-undang administrasi | 999999 |
+| 16433 | 행정법원 | haengjeongbeobwon | pengadilan tata usaha negara | 999999 |
+| 16434 | 행정부 수반 | haengjeongbu suban | kepala pemerintahan | 999999 |
+| 16435 | 행진 | haengjin | parade | 5282 |
+| 16436 | 행진곡 | haengjingok | maret | 24026 |
+| 16437 | 행차 | haengcha | ambalan | 19573 |
+| 16438 | 행형학 | haenghyeonghak | penologi | 999999 |
+| 16439 | 향 | hyang | kemenyan | 2024 |
+| 16440 | 향기 | hyanggi | semerbak | 4472 |
+| 16441 | 향기롭다 | hyanggiropda | wangi | 999999 |
+| 16442 | 향로 | hyangro | pedupaan | 999999 |
+| 16443 | 향미 | hyangmi | beras melati | 999999 |
+| 16444 | 향수 | hyangsu | eau de cologne | 5027 |
+| 16445 | 향수하다 | hyangsuhada | menikmati | 999999 |
+| 16446 | 향신료 | hyangsinryo | bumbu | 16372 |
+| 16447 | 향유 | hyangyu | balsem | 19845 |
+| 16448 | 향참외 | hyangchamoe | melon | 999999 |
+| 16449 | 향초 | hyangcho | herba | 999999 |
+| 16450 | 향하다 | hyanghada | pandangi | 999999 |
+| 16451 | 향항 | hyanghang | hong kong | 999999 |
+| 16452 | 향해서 | hyanghaeseo | terhadap | 16603 |
+| 16453 | 허가 | heoga | izin | 2104 |
+| 16454 | 허난 | heonan | henan | 999999 |
+| 16455 | 허니문 | heonimun | bulan madu | 19295 |
+| 16456 | 허드슨만 | heodeuseunman | teluk hudson | 999999 |
+| 16457 | 허락하다 | heorakhada | mengizinkan | 999999 |
+| 16458 | 허리 | heori | pinggang | 3394 |
+| 16459 | 허리띠 | heoritti | sabuk | 21300 |
+| 16460 | 허리케인 | heorikein | hurikan | 12171 |
+| 16461 | 허머스 | heomeoseu | hummus | 999999 |
+| 16462 | 허무주의 | heomujuui | nihilisme | 999999 |
+| 16463 | 허물을 벗다 | heomureul beotda | pergantian kulit | 999999 |
+| 16464 | 허바륨 | heobaryum | herbarium | 999999 |
+| 16465 | 허벅다리 | heobeokdari | paha | 999999 |
+| 16466 | 허벅지 | heobeokji | paha | 8840 |
+| 16467 | 허베이 | heobei | hebei | 999999 |
+| 16468 | 허수아비 | heosuabi | orang-orangan | 17804 |
+| 16469 | 허영 | heoyeong | angkuh | 18053 |
+| 16470 | 허영심 | heoyeongsim | angkuh | 999999 |
+| 16471 | 허옇다 | heoyeota | putih | 999999 |
+| 16472 | 허파 | heopa | paru-paru | 999999 |
+| 16473 | 허풍선이 | heopungseoni | penipu | 999999 |
+| 16474 | 허혈 | heohyeol | iskemia | 25014 |
+| 16475 | 헌법 | heonbeop | konstitusi | 2066 |
+| 16476 | 헌법재판소 | heonbeopjaepanso | mahkamah konstitusi | 999999 |
+| 16477 | 헌병 | heonbyeong | gendarmeri | 21595 |
+| 16478 | 험담 | heomdam | gosip | 25727 |
+| 16479 | 험상 | heomsang | gimbal | 999999 |
+| 16480 | 헛간 | heotgan | gudang pertanian | 999999 |
+| 16481 | 헛되이 | heotdoei | sia-sia | 999999 |
+| 16482 | 헛들음 | heotdeureum | salah dengar | 999999 |
+| 16483 | 헛소리 | heotsori | omong kosong | 999999 |
+| 16484 | 헝 의회 | heong uihoe | parlemen gantung | 999999 |
+| 16485 | 헝가리 | heonggari | hongaria | 10268 |
+| 16486 | 헝가리 사람 | heonggari saram | orang hongaria | 999999 |
+| 16487 | 헝가리어 | heonggarieo | bahasa hongaria | 999999 |
+| 16488 | 헝가리의 | heonggariui | hungaria | 999999 |
+| 16489 | 헝가리인 | heonggariin | orang hongaria | 999999 |
+| 16490 | 헤더 | hedeo | tajukan | 6826 |
+| 16491 | 헤드드레스 | hedeudeureseu | bulang | 999999 |
+| 16492 | 헤드라인 | hedeurain | sari berita | 19847 |
+| 16493 | 헤드폰 | hedeupon | penyuara kuping | 13712 |
+| 16494 | 헤딩 | heding | sundul | 20386 |
+| 16495 | 헤로데 | herode | herodes | 999999 |
+| 16496 | 헤르츠 | hereucheu | hertz | 999999 |
+| 16497 | 헤르츠스프룽러셀 도표 | hereucheuseupeurungreosel dopyo | diagram hertzsprung-russell | 999999 |
+| 16498 | 헤모글로빈 | hemogeulrobin | hemoglobin | 999999 |
+| 16499 | 헤브라이 | hebeurai | orang ibrani | 999999 |
+| 16500 | 헤비 메탈 | hebi metal | logam berat | 999999 |
+| 16501 | 헤어드라이어 | heeodeuraieo | pengering rambut | 999999 |
+| 16502 | 헤어밴드 | heeobaendeu | bando | 999999 |
+| 16503 | 헤어스타일 | heeoseutail | gaya rambut | 999999 |
+| 16504 | 헤어지다 | heeojida | putus | 999999 |
+| 16505 | 헤엄치다 | heeomchida | berenang | 999999 |
+| 16506 | 헤이그 | heigeu | den haag | 999999 |
+| 16507 | 헤이룽장 | heirungjang | heilongjiang | 999999 |
+| 16508 | 헤이즈 | heijeu | jerebu | 19574 |
+| 16509 | 헤이즐넛 | heijeulneot | bunduk | 999999 |
+| 16510 | 헤즈볼라 | hejeubolra | hizbullah | 999999 |
+| 16511 | 헤지라 | hejira | hijrah | 999999 |
+| 16512 | 헤카톰베 | hekatombe | hekatombe | 999999 |
+| 16513 | 헤프다 | hepeuda | gampangan | 999999 |
+| 16514 | 헥산 | heksan | heksana | 999999 |
+| 16515 | 헥세인 | heksein | heksana | 999999 |
+| 16516 | 헥센 | heksen | heksena | 999999 |
+| 16517 | 헥타르 | hektareu | hektare | 999999 |
+| 16518 | 헥토- | hekto- | hekto- | 999999 |
+| 16519 | 헥토르 | hektoreu | hektor | 999999 |
+| 16520 | 헨리 | henri | henry | 2557 |
+| 16521 | 헨타이 | hentai | hentai | 999999 |
+| 16522 | 헨트 | henteu | gent | 999999 |
+| 16523 | 헬기 | helgi | helikopter | 5105 |
+| 16524 | 헬륨 | helryum | helium | 18799 |
+| 16525 | 헬리콥터 | helrikopteo | helikopter | 7641 |
+| 16526 | 헬멧 | helmet | helm | 10426 |
+| 16527 | 헬싱키 | helsingki | helsinki | 24334 |
+| 16528 | 헬싱포스 | helsingposeu | helsinki | 999999 |
+| 16529 | 헬프 데스크 | helpeu deseukeu | pelayanan pelanggan | 999999 |
+| 16530 | 헵탄 | heptan | heptana | 999999 |
+| 16531 | 헵테인 | heptein | heptana | 999999 |
+| 16532 | 혀 | hyeo | lidah | 3069 |
+| 16533 | 혁명 | hyeokmyeong | revolusi | 1488 |
+| 16534 | 혁신 | hyeoksin | inovasi | 3003 |
+| 16535 | 현 | hyeon | prefektur | 849 |
+| 16536 | 현금 | hyeongeum | kas | 2404 |
+| 16537 | 현금 자동 입출금기 | hyeongeum jadong ipchulgeumgi | anjungan tunai mandiri | 999999 |
+| 16538 | 현금인출기 | hyeongeuminchulgi | anjungan tunai mandiri | 999999 |
+| 16539 | 현대성 | hyeondaeseong | modernitas | 999999 |
+| 16540 | 현대의 | hyeondaeui | modern | 999999 |
+| 16541 | 현대적 | hyeondaejeok | kontemporer | 999999 |
+| 16542 | 현명하다 | hyeonmyeonghada | bijaksana | 999999 |
+| 16543 | 현무암 | hyeonmuam | basalt | 999999 |
+| 16544 | 현미 | hyeonmi | beras merah | 24029 |
+| 16545 | 현미경 | hyeonmigyeong | mikroskop | 11094 |
+| 16546 | 현상 | hyeonsang | fenomena | 1489 |
+| 16547 | 현상액 | hyeonsangaek | developer | 999999 |
+| 16548 | 현상학 | hyeonsanghak | fenomenologi | 999999 |
+| 16549 | 현수교 | hyeonsugyo | jembatan gantung | 999999 |
+| 16550 | 현수막 | hyeonsumak | bendera | 10566 |
+| 16551 | 현실 | hyeonsil | realitas | 901 |
+| 16552 | 현실적인 | hyeonsiljeogin | praktis | 999999 |
+| 16553 | 현실정치 | hyeonsiljeongchi | realpolitik | 999999 |
+| 16554 | 현악기 | hyeonakgi | alat musik dawai | 24030 |
+| 16555 | 현월 | hyeonwol | bulan sabit | 999999 |
+| 16556 | 현장부재증명 | hyeonjangbujaejeungmyeong | alibi | 999999 |
+| 16557 | 현재 | hyeonjae | sedang | 298 |
+| 16558 | 현재 시제 | hyeonjae sije | kala kini | 999999 |
+| 16559 | 현저하다 | hyeonjeohada | terkenal | 999999 |
+| 16560 | 현찰 | hyeonchal | tunai | 999999 |
+| 16561 | 혈관 | hyeolgwan | pembuluh darah | 3972 |
+| 16562 | 혈색소 | hyeolsaekso | hemoglobin | 999999 |
+| 16563 | 혈소판 | hyeolsopan | platelet | 14362 |
+| 16564 | 혈소판감소증 | hyeolsopangamsojeung | trombositopenia | 999999 |
+| 16565 | 혈압 | hyeorap | tekanan darah | 4864 |
+| 16566 | 혈액 | hyeoraek | darah | 3278 |
+| 16567 | 혈액검사 | hyeoraekgeomsa | uji darah | 999999 |
+| 16568 | 혈액학 | hyeoraekhak | hematologi | 999999 |
+| 16569 | 혈액형 | hyeoraekhyeong | golongan darah | 6827 |
+| 16570 | 혈연 | hyeoryeon | kerabat | 24031 |
+| 16571 | 혈장 | hyeoljang | plasma darah | 18550 |
+| 16572 | 혈전증 | hyeoljeonjeung | trombosis | 999999 |
+| 16573 | 혈청 | hyeolcheong | serum | 15913 |
+| 16574 | 혈통 | hyeoltong | darah | 9095 |
+| 16575 | 혐기성의 | hyeomgiseongui | anaerob | 999999 |
+| 16576 | 혐오 | hyeomo | aversi | 4627 |
+| 16577 | 혐오증 | hyeomojeung | -fobia | 999999 |
+| 16578 | 협곡 | hyeopgok | ngarai | 10427 |
+| 16579 | 협동조합주의 | hyeopdongjohapjuui | korporatisme | 999999 |
+| 16580 | 협력 | hyeopryeok | kerja sama | 1425 |
+| 16581 | 협력자 | hyeopryeokja | sekutu | 18800 |
+| 16582 | 협력하다 | hyeopryeokhada | berkhianat | 999999 |
+| 16583 | 협만 | hyeopman | teluk kutub | 999999 |
+| 16584 | 협박 | hyeopbak | ancaman | 3721 |
+| 16585 | 협부 | hyeopbu | daratan sempit | 999999 |
+| 16586 | 협상 | hyeopsang | negosiasi | 2025 |
+| 16587 | 협심증 | hyeopsimjeung | angina pektoris | 999999 |
+| 16588 | 협약 | hyeobyak | traktat | 4542 |
+| 16589 | 협업 | hyeobeop | kerja sama | 10118 |
+| 16590 | 협위 | hyeobwi | ancaman | 999999 |
+| 16591 | 협의 | hyeobui | konsultasi | 4865 |
+| 16592 | 협의회 | hyeobuihoe | kongres | 3654 |
+| 16593 | 협정 | hyeopjeong | kesepakatan | 3279 |
+| 16594 | 협조 | hyeopjo | kerja sama | 3338 |
+| 16595 | 협주곡 | hyeopjugok | konserto | 19298 |
+| 16596 | 협회 | hyeophoe | perkumpulan | 1085 |
+| 16597 | 형 | hyeong | saudara | 183 |
+| 16598 | 형광 | hyeonggwang | fluoresen | 9820 |
+| 16599 | 형광등 | hyeonggwangdeung | lampu fluoresen | 999999 |
+| 16600 | 형광펜 | hyeonggwangpen | penyorot | 999999 |
+| 16601 | 형님 | hyeongnim | saudara | 999999 |
+| 16602 | 형무소 | hyeongmuso | penjara | 22485 |
+| 16603 | 형벌 | hyeongbeol | sanksi | 9244 |
+| 16604 | 형법 | hyeongbeop | hukum pidana | 11972 |
+| 16605 | 형법전 | hyeongbeopjeon | kitab undang-undang hukum pidana | 999999 |
+| 16606 | 형사 | hyeongsa | detektif | 1367 |
+| 16607 | 형상 | hyeongsang | formulir | 4473 |
+| 16608 | 형식 | hyeongsik | bentuk | 1983 |
+| 16609 | 형식 언어 | hyeongsik eoneo | bahasa formal | 999999 |
+| 16610 | 형식적인 | hyeongsikjeogin | akademik | 999999 |
+| 16611 | 형용사 | hyeongyongsa | kata sifat | 19299 |
+| 16612 | 형용사의 | hyeongyongsaui | kata sifat | 999999 |
+| 16613 | 형이상학 | hyeongisanghak | metafisika | 999999 |
+| 16614 | 형제 | hyeongje | kakak | 1490 |
+| 16615 | 형제자매 | hyeongjejamae | kakak | 15706 |
+| 16616 | 형태 | hyeongtae | morfologi | 883 |
+| 16617 | 형태론 | hyeongtaeron | morfologi | 999999 |
+| 16618 | 형태소 | hyeongtaeso | morfem | 999999 |
+| 16619 | 형태학 | hyeongtaehak | morfologi | 999999 |
+| 16620 | 혜성 | hyeseong | komet | 7643 |
+| 16621 | 호각 | hogak | peluit | 999999 |
+| 16622 | 호감 | hogam | gebetan | 7529 |
+| 16623 | 호구 | hogu | tolol | 12534 |
+| 16624 | 호기심 | hogisim | keingintahuan | 6828 |
+| 16625 | 호남 | honam | hunan | 4314 |
+| 16626 | 호두까기 | hodukkagi | alat pemecah buah keras | 999999 |
+| 16627 | 호라산 | horasan | khorasan | 999999 |
+| 16628 | 호랑이 | horangi | harimau | 4043 |
+| 16629 | 호랑이도 제 말 하면 온다 | horangido je mal hamyeon onda | panjang umur | 999999 |
+| 16630 | 호러 | horeo | horor | 9682 |
+| 16631 | 호러영화 | horeoyeonghwa | film horor | 999999 |
+| 16632 | 호로파 | horopa | kelabat | 999999 |
+| 16633 | 호루라기 | horuragi | peluit | 999999 |
+| 16634 | 호르몬 | horeumon | hormon | 5666 |
+| 16635 | 호르무즈 해협 | horeumujeu haehyeop | selat hormuz | 999999 |
+| 16636 | 호르바찌아 | horeubajjia | kroasia | 999999 |
+| 16637 | 호모 | homo | homo | 6609 |
+| 16638 | 호모포비아 | homopobia | homofobia | 999999 |
+| 16639 | 호밀 | homil | gandum hitam | 999999 |
+| 16640 | 호박 | hobak | labu | 8441 |
+| 16641 | 호박단 | hobakdan | taf | 999999 |
+| 16642 | 호박등 | hobakdeung | lentera labu | 999999 |
+| 16643 | 호버크래프트 | hobeokeuraepeuteu | kapal katung | 999999 |
+| 16644 | 호북 | hobuk | hubei | 999999 |
+| 16645 | 호빵 | hoppang | bakpao | 22487 |
+| 16646 | 호수 | hosu | danau | 2784 |
+| 16647 | 호스 | hoseu | selang | 9518 |
+| 16648 | 호스테스 | hoseuteseu | hostes | 999999 |
+| 16649 | 호스텔 | hoseutel | losmen | 999999 |
+| 16650 | 호스트 | hoseuteu | hos | 4793 |
+| 16651 | 호스티스 | hoseutiseu | hostes | 999999 |
+| 16652 | 호스피스 | hoseupiseu | hospis | 999999 |
+| 16653 | 호연하다 | hoyeonhada | baik | 999999 |
+| 16654 | 호우 | hou | hujan lebat | 10728 |
+| 16655 | 호자 | hoja | ustaz | 999999 |
+| 16656 | 호저 | hojeo | landak | 999999 |
+| 16657 | 호접 | hojeop | kupu-kupu | 999999 |
+| 16658 | 호주 | hoju | australia | 3458 |
+| 16659 | 호주 연방 | hoju yeonbang | persemakmuran australia | 999999 |
+| 16660 | 호주 원주민 | hoju wonjumin | aborigin | 999999 |
+| 16661 | 호주머니 | hojumeoni | saku | 999999 |
+| 16662 | 호주흰따오기 | hojuhuinttaogi | bis australia | 999999 |
+| 16663 | 호출기 | hochulgi | penyeranta | 999999 |
+| 16664 | 호치키스 | hochikiseu | jepretan | 999999 |
+| 16665 | 호케이 | hokei | hoki | 999999 |
+| 16666 | 호텔 | hotel | hotel | 1086 |
+| 16667 | 호환성 | hohwanseong | kompatibilitas | 999999 |
+| 16668 | 호흡 | hoheup | napas | 3170 |
+| 16669 | 혹 | hok | buhul | 6610 |
+| 16670 | 혹등고래 | hokdeunggorae | ikan paus | 999999 |
+| 16671 | 혹성 직렬 | hokseong jikryeol | sizigi | 999999 |
+| 16672 | 혹시 여기 영어 하시는 분 계시나요? | hoksi yeogi yeongeo hasineun bun gyesinayo? | ada orang yang bisa bahasa inggris? | 999999 |
+| 16673 | 혹은 | hogeun | atau | 983 |
+| 16674 | 혼 | hon | hantu | 2266 |
+| 16675 | 혼계영 | hongyeyeong | empat renang gaya ganti | 999999 |
+| 16676 | 혼돈 | hondon | kekacauan | 8841 |
+| 16677 | 혼돈 이론 | hondon iron | teori chaos | 999999 |
+| 16678 | 혼란 | honran | gangguan | 2310 |
+| 16679 | 혼례 | honrye | pernikahan | 25373 |
+| 16680 | 혼백 | honbaek | ruh | 999999 |
+| 16681 | 혼성곡 | honseonggok | lagu rampai | 999999 |
+| 16682 | 혼성어 | honseongeo | lakuran | 999999 |
+| 16683 | 혼수 | honsu | koma | 13111 |
+| 16684 | 혼약 | honyak | pertunangan | 999999 |
+| 16685 | 혼영 | honyeong | empat renang gaya ganti | 999999 |
+| 16686 | 혼응지 | honeungji | bubur kertas | 999999 |
+| 16687 | 혼인 | honin | uni | 5283 |
+| 16688 | 혼합주 | honhapju | koktail | 999999 |
+| 16689 | 혼합하다 | honhaphada | mencampur | 999999 |
+| 16690 | 홀 | hol | aula | 1715 |
+| 16691 | 홀드 | holdeu | pembelian | 18302 |
+| 16692 | 홀란트 | holranteu | belanda | 999999 |
+| 16693 | 홀로 | holro | sendiri | 3655 |
+| 16694 | 홀로그래피 | holrogeuraepi | holografi | 999999 |
+| 16695 | 홀로그램 | holrogeuraem | hologram | 15019 |
+| 16696 | 홀소리 | holsori | huruf hidup | 999999 |
+| 16697 | 홀수의 | holsuui | gasal | 999999 |
+| 16698 | 홀아비 | horabi | duda | 999999 |
+| 16699 | 홀어미 | horeomi | janda | 999999 |
+| 16700 | 홈 | hom | peron | 1149 |
+| 16701 | 홈페이지 | hompeiji | beranda | 674 |
+| 16702 | 홈페지 | hompeji | beranda | 999999 |
+| 16703 | 홉빡 | hopppak | banyak | 999999 |
+| 16704 | 홋카이도 | hotkaido | hokkaido | 13920 |
+| 16705 | 홍 | hong | pelangi | 1744 |
+| 16706 | 홍당무 | hongdangmu | wortel | 999999 |
+| 16707 | 홍도 | hongdo | tugas | 999999 |
+| 16708 | 홍등가 | hongdeungga | lokalisasi | 999999 |
+| 16709 | 홍머리오리 | hongmeoriori | itik bungalan | 999999 |
+| 16710 | 홍색 | hongsaek | merah | 999999 |
+| 16711 | 홍수 | hongsu | banjir | 5946 |
+| 16712 | 홍아리 | hongari | hongaria | 999999 |
+| 16713 | 홍어 | hongeo | pari | 24339 |
+| 16714 | 홍역 | hongyeok | campak | 23108 |
+| 16715 | 홍예 | hongye | pelangi | 999999 |
+| 16716 | 홍자 | hongja | sepang | 999999 |
+| 16717 | 홍조 | hongjo | tersipu | 14554 |
+| 16718 | 홍차 | hongcha | teh hitam | 13921 |
+| 16719 | 홍콩 | hongkong | hong kong | 1491 |
+| 16720 | 홍콩 달러 | hongkong dalreo | dolar hong kong | 999999 |
+| 16721 | 홍학 | honghak | flamingo | 999999 |
+| 16722 | 홍해 | honghae | laut merah | 999999 |
+| 16723 | 홑이불 | hotibul | seprai | 999999 |
+| 16724 | 화 | hwa | amarah | 120 |
+| 16725 | 화가 | hwaga | seniman | 4543 |
+| 16726 | 화강암 | hwagangam | batu besi | 20130 |
+| 16727 | 화교 | hwagyo | tionghoa perantauan | 26079 |
+| 16728 | 화구 | hwagu | kawah | 999999 |
+| 16729 | 화기 | hwagi | senjata api | 17090 |
+| 16730 | 화나게 하다 | hwanage hada | amarah | 999999 |
+| 16731 | 화나다 | hwanada | gusar | 999999 |
+| 16732 | 화난 | hwanan | marah | 9821 |
+| 16733 | 화단 | hwadan | hamparan bunga | 16853 |
+| 16734 | 화덕 | hwadeok | api | 999999 |
+| 16735 | 화두 | hwadu | setrika | 24036 |
+| 16736 | 화란 | hwaran | belanda | 999999 |
+| 16737 | 화랑 | hwarang | galeri | 6521 |
+| 16738 | 화려한 | hwaryeohan | anggun | 999999 |
+| 16739 | 화류병 | hwaryubyeong | penyakit menular seksual | 999999 |
+| 16740 | 화륜 | hwaryun | bumban | 999999 |
+| 16741 | 화면 | hwamyeon | layar | 1519 |
+| 16742 | 화면반주음악실 | hwamyeonbanjueumaksil | karaoke | 999999 |
+| 16743 | 화목 | hwamok | kedamaian | 15021 |
+| 16744 | 화물 | hwamul | kargo | 4172 |
+| 16745 | 화물 기관차 | hwamul gigwancha | kereta api barang | 999999 |
+| 16746 | 화물열차 | hwamuryeolcha | kereta api barang | 999999 |
+| 16747 | 화병 | hwabyeong | vas | 999999 |
+| 16748 | 화분 | hwabun | pot bunga | 12539 |
+| 16749 | 화산 | hwasan | gunung berapi | 7644 |
+| 16750 | 화산 겨울 | hwasan gyeoul | musim dingin vulkanik | 999999 |
+| 16751 | 화산재 | hwasanjae | abu vulkanik | 999999 |
+| 16752 | 화살 | hwasal | panah | 5567 |
+| 16753 | 화살통 | hwasaltong | tarkas | 999999 |
+| 16754 | 화살표 | hwasalpyo | panah | 12732 |
+| 16755 | 화상 | hwasang | luka bakar | 3656 |
+| 16756 | 화서 | hwaseo | bunga majemuk | 999999 |
+| 16757 | 화석 | hwaseok | fosil | 7531 |
+| 16758 | 화성 | hwaseong | mars | 2702 |
+| 16759 | 화성암 | hwaseongam | batuan beku | 999999 |
+| 16760 | 화성포 | hwaseongpo | rudal balistik | 999999 |
+| 16761 | 화성학 | hwaseonghak | keselarasan | 999999 |
+| 16762 | 화속 | hwasok | buket | 999999 |
+| 16763 | 화식조 | hwasikjo | kasuari | 999999 |
+| 16764 | 화신 | hwasin | inkarnasi | 11791 |
+| 16765 | 화실 | hwasil | atelir | 999999 |
+| 16766 | 화약 | hwayak | bubuk mesiu | 13297 |
+| 16767 | 화염 | hwayeom | nyala | 14556 |
+| 16768 | 화염방사기 | hwayeombangsagi | pelontar api | 999999 |
+| 16769 | 화요 | hwayo | hari selasa | 999999 |
+| 16770 | 화요일 | hwayoil | hari selasa | 5106 |
+| 16771 | 화용학 | hwayonghak | pragmatik | 999999 |
+| 16772 | 화음 | hwaeum | akor | 11975 |
+| 16773 | 화이트 노이즈 | hwaiteu noijeu | derau putih | 999999 |
+| 16774 | 화이트 제노사이드 | hwaiteu jenosaideu | genosida orang kulit putih | 999999 |
+| 16775 | 화이트 하우스 | hwaiteu hauseu | gedung putih | 999999 |
+| 16776 | 화이트칼라 | hwaiteukalra | kerah putih | 999999 |
+| 16777 | 화이팅 | hwaiting | semoga beruntung | 9963 |
+| 16778 | 화자 | hwaja | penutur | 13298 |
+| 16779 | 화장 | hwajang | kremasi | 4109 |
+| 16780 | 화장대 | hwajangdae | meja rias | 999999 |
+| 16781 | 화장실 | hwajangsil | toilet | 1774 |
+| 16782 | 화장실이 어디예요? | hwajangsiri eodiyeyo? | di mana toilet? | 999999 |
+| 16783 | 화장실이 어디입니까? | hwajangsiri eodiipnikka? | di mana toilet? | 999999 |
+| 16784 | 화장지 | hwajangji | serbet | 999999 |
+| 16785 | 화장품 | hwajangpum | kosmetik | 4315 |
+| 16786 | 화재 | hwajae | kebakaran | 2748 |
+| 16787 | 화제 | hwaje | tema | 3459 |
+| 16788 | 화지 | hwaji | wasi | 999999 |
+| 16789 | 화질 | hwajil | resolusi | 8040 |
+| 16790 | 화집합 | hwajiphap | gabungan | 999999 |
+| 16791 | 화창하다 | hwachanghada | cerah | 999999 |
+| 16792 | 화채 | hwachae | pukulan | 999999 |
+| 16793 | 화초 | hwacho | tumbuhan | 20397 |
+| 16794 | 화폐 | hwapye | uang | 4545 |
+| 16795 | 화폐학 | hwapyehak | numismatika | 999999 |
+| 16796 | 화학 | hwahak | kimia | 1775 |
+| 16797 | 화학공학 | hwahakgonghak | teknik kimia | 999999 |
+| 16798 | 화학무기 | hwahakmugi | senjata kimia | 999999 |
+| 16799 | 화학물질 | hwahakmuljil | kimia | 999999 |
+| 16800 | 화학식 | hwahaksik | rumus kimia | 999999 |
+| 16801 | 화학의 | hwahagui | kimia | 999999 |
+| 16802 | 화학자 | hwahakja | kimiawan | 19580 |
+| 16803 | 화학적 | hwahakjeok | kimia | 999999 |
+| 16804 | 화합물 | hwahapmul | senyawa | 8702 |
+| 16805 | 화해 | hwahae | rekonsiliasi | 4941 |
+| 16806 | 화환 | hwahwan | bumban | 16147 |
+| 16807 | 확대경 | hwakdaegyeong | lup | 999999 |
+| 16808 | 확률 | hwakryul | kemungkinan | 2558 |
+| 16809 | 확률론 | hwakryulron | teori peluang | 999999 |
+| 16810 | 확성기 | hwakseonggi | pengeras suara | 25374 |
+| 16811 | 확신 | hwaksin | kepercayaan | 3229 |
+| 16812 | 확신하다 | hwaksinhada | yakin | 999999 |
+| 16813 | 확실 | hwaksil | yakin | 1620 |
+| 16814 | 확인 | hwagin | oke | 349 |
+| 16815 | 확인하다 | hwaginhada | periksa | 999999 |
+| 16816 | 환각 | hwangak | halusinasi | 14364 |
+| 16817 | 환경 | hwangyeong | lingkungan | 961 |
+| 16818 | 환금성 | hwangeumseong | likuiditas | 999999 |
+| 16819 | 환기 | hwangi | ventilasi | 11096 |
+| 16820 | 환락 | hwanrak | kesenangan | 999999 |
+| 16821 | 환류 | hwanryu | refluks | 999999 |
+| 16822 | 환불 | hwanbul | pengembalian uang | 5380 |
+| 16823 | 환불금 | hwanbulgeum | pengembalian uang | 999999 |
+| 16824 | 환불하다 | hwanbulhada | pengembalian uang | 999999 |
+| 16825 | 환상 | hwansang | hantu | 2453 |
+| 16826 | 환상적 | hwansangjeok | khayalan | 999999 |
+| 16827 | 환승 | hwanseung | koneksi | 10121 |
+| 16828 | 환승하다 | hwanseunghada | ubah | 999999 |
+| 16829 | 환시 | hwansi | visi | 999999 |
+| 16830 | 환약 | hwanyak | pil | 999999 |
+| 16831 | 환영 | hwanyeong | hantu | 1880 |
+| 16832 | 환영하다 | hwanyeonghada | menyambut | 999999 |
+| 16833 | 환영합니다 | hwanyeonghapnida | selamat datang | 999999 |
+| 16834 | 환원 | hwanwon | reduksi | 10122 |
+| 16835 | 환율 | hwanyul | nilai tukar | 9822 |
+| 16836 | 환일 | hwanil | parhelion | 999999 |
+| 16837 | 환자 | hwanja | pasien | 721 |
+| 16838 | 환청 | hwancheong | salah dengar | 26805 |
+| 16839 | 환추 | hwanchu | atlas | 999999 |
+| 16840 | 환하다 | hwanhada | pintar | 999999 |
+| 16841 | 활 | hwal | busur | 5285 |
+| 16842 | 활꼴 | hwalkkol | tembereng | 999999 |
+| 16843 | 활동 | hwaldong | kegiatan | 312 |
+| 16844 | 활동가 | hwaldongga | aktivis | 8442 |
+| 16845 | 활석 | hwalseok | talk | 999999 |
+| 16846 | 활성탄 | hwalseongtan | karbon aktif | 999999 |
+| 16847 | 활용 | hwaryong | konjugasi | 1776 |
+| 16848 | 활유 | hwaryu | siput | 999999 |
+| 16849 | 활자체 | hwaljache | huruf cetak | 999999 |
+| 16850 | 활주로 | hwaljuro | landas pacu | 9097 |
+| 16851 | 황 | hwang | belerang | 2662 |
+| 16852 | 황가 | hwangga | wangsa | 999999 |
+| 16853 | 황금 | hwanggeum | mas | 2500 |
+| 16854 | 황금기 | hwanggeumgi | zaman kejayaan | 26448 |
+| 16855 | 황금시대 | hwanggeumsidae | zaman kejayaan | 999999 |
+| 16856 | 황금연휴 | hwanggeumyeonhyu | minggu emas | 999999 |
+| 16857 | 황금의 | hwanggeumui | emas | 999999 |
+| 16858 | 황금의 삼각 지대 | hwanggeumui samgak jidae | segitiga emas | 999999 |
+| 16859 | 황다랑어 | hwangdarangeo | madidihang | 999999 |
+| 16860 | 황달 | hwangdal | sakit kuning | 25736 |
+| 16861 | 황당하다 | hwangdanghada | tak masuk akal | 999999 |
+| 16862 | 황도 | hwangdo | ekliptika | 999999 |
+| 16863 | 황도 십이궁 | hwangdo sibigung | rasi | 999999 |
+| 16864 | 황도대 | hwangdodae | zodiak | 999999 |
+| 16865 | 황마포 | hwangmapo | jute | 999999 |
+| 16866 | 황산 | hwangsan | asam sulfat | 20987 |
+| 16867 | 황산제이구리 | hwangsanjeiguri | terusi | 999999 |
+| 16868 | 황새 | hwangsae | bangau | 20988 |
+| 16869 | 황새치 | hwangsaechi | todak | 999999 |
+| 16870 | 황색 | hwangsaek | kuning | 9964 |
+| 16871 | 황색신문 | hwangsaeksinmun | koran kuning | 999999 |
+| 16872 | 황색언론 | hwangsaegeonron | koran kuning | 999999 |
+| 16873 | 황소 | hwangso | sapi | 12177 |
+| 16874 | 황아 | hwanga | belerang | 999999 |
+| 16875 | 황열 | hwangyeol | demam kuning | 999999 |
+| 16876 | 황위 | hwangwi | takhta krisantemum | 999999 |
+| 16877 | 황제 | hwangje | kaisar | 3832 |
+| 16878 | 황제교황주의 | hwangjegyohwangjuui | kaesaropapisme | 999999 |
+| 16879 | 황족 | hwangjok | royalti | 999999 |
+| 16880 | 황차 | hwangcha | teh kuning | 999999 |
+| 16881 | 황태자 | hwangtaeja | putra mahkota | 19306 |
+| 16882 | 황태후 | hwangtaehu | janda permaisuri | 999999 |
+| 16883 | 황토 | hwangto | oker | 26083 |
+| 16884 | 황해 | hwanghae | laut kuning | 24683 |
+| 16885 | 황혼 | hwanghon | matahari terbenam | 13497 |
+| 16886 | 황후 | hwanghu | ratu | 15709 |
+| 16887 | 횃대 | hwaetdae | hinggap | 999999 |
+| 16888 | 횃불 | hwaetbul | obor | 15253 |
+| 16889 | 회 | hoe | perkumpulan | 223 |
+| 16890 | 회검 | hoegeom | belati | 999999 |
+| 16891 | 회계 | hoegye | akunting | 4866 |
+| 16892 | 회계사 | hoegyesa | akuntan | 16605 |
+| 16893 | 회계연도 | hoegyeyeondo | tahun fiskal | 999999 |
+| 16894 | 회계원 | hoegyewon | bendahara | 999999 |
+| 16895 | 회고록 | hoegorok | memoar | 17092 |
+| 16896 | 회관 | hoegwan | aula | 4390 |
+| 16897 | 회교 | hoegyo | islam | 999999 |
+| 16898 | 회교도 | hoegyodo | orang muslim | 999999 |
+| 16899 | 회교화 | hoegyohwa | islamisasi | 999999 |
+| 16900 | 회귀 | hoegwi | regresi | 11098 |
+| 16901 | 회기 | hoegi | sesi | 14365 |
+| 16902 | 회답 | hoedap | jawaban | 999999 |
+| 16903 | 회랑 | hoerang | koridor | 25377 |
+| 16904 | 회뢰 | hoeroe | suap | 999999 |
+| 16905 | 회문 | hoemun | palindrom | 999999 |
+| 16906 | 회백질 | hoebaekjil | bahan kelabu | 999999 |
+| 16907 | 회복하다 | hoebokhada | sembuh | 999999 |
+| 16908 | 회사 | hoesa | perusahaan | 477 |
+| 16909 | 회사원 | hoesawon | pekerja kantoran | 13301 |
+| 16910 | 회상 | hoesang | memori | 8156 |
+| 16911 | 회상록 | hoesangrok | memoar | 999999 |
+| 16912 | 회상하다 | hoesanghada | menarik | 999999 |
+| 16913 | 회색 | hoesaek | abu-abu | 5381 |
+| 16914 | 회오리바람 | hoeoribaram | langkisau | 999999 |
+| 16915 | 회원 | hoewon | keanggotaan | 1391 |
+| 16916 | 회유 | hoeyu | migrasi | 18303 |
+| 16917 | 회음 절개 | hoeeum jeolgae | episiotomi | 999999 |
+| 16918 | 회의 | hoeui | pertemuan | 942 |
+| 16919 | 회의록 | hoeuirok | notula | 999999 |
+| 16920 | 회장 | hoejang | presiden | 923 |
+| 16921 | 회저 | hoejeo | gangren | 999999 |
+| 16922 | 회전 | hoejeon | revolusi | 3657 |
+| 16923 | 회전계 | hoejeongye | takometer | 999999 |
+| 16924 | 회전교차로 | hoejeongyocharo | bundaran | 999999 |
+| 16925 | 회전놀이기구 | hoejeonnorigigu | bundaran | 999999 |
+| 16926 | 회전목마 | hoejeonmokma | karusel | 19581 |
+| 16927 | 회전무대 | hoejeonmudae | bundaran | 999999 |
+| 16928 | 회전속도계 | hoejeonsokdogye | takometer | 999999 |
+| 16929 | 회합 | hoehap | pertemuan | 23417 |
+| 16930 | 회향 | hoehyang | nostalgia | 999999 |
+| 16931 | 회화 | hoehwa | gambar | 5382 |
+| 16932 | 회화집 | hoehwajip | buku percakapan | 999999 |
+| 16933 | 획 | hoek | langkah | 10907 |
+| 16934 | 획득 | hoekdeuk | akuisisi | 2703 |
+| 16935 | 획득물 | hoekdeukmul | pembelian | 999999 |
+| 16936 | 횡격막 | hoenggyeokmak | diafragma | 999999 |
+| 16937 | 횡단보도 | hoengdanbodo | jalur pejalan kaki | 15916 |
+| 16938 | 횡령 | hoengryeong | penggelapan | 8703 |
+| 16939 | 횡설수설 | hoengseolsuseol | pepesan kosong | 20399 |
+| 16940 | 효 | hyo | berbakti | 4316 |
+| 16941 | 효도 | hyodo | berbakti | 14366 |
+| 16942 | 효모 | hyomo | ragi | 21606 |
+| 16943 | 효소 | hyoso | enzim | 7185 |
+| 16944 | 효심 | hyosim | berbakti | 999999 |
+| 16945 | 효행 | hyohaeng | berbakti | 999999 |
+| 16946 | 후 | hu | sejak | 127 |
+| 16947 | 후각 | hugak | penciuman | 17346 |
+| 16948 | 후계자 | hugyeja | pewaris | 8577 |
+| 16949 | 후궁 | hugung | harem | 23110 |
+| 16950 | 후기 | hugi | anafase | 807 |
+| 16951 | 후난 | hunan | hunan | 999999 |
+| 16952 | 후뇌 | hunoe | rinensefalon | 999999 |
+| 16953 | 후두 | hudu | laring | 25024 |
+| 16954 | 후두개 | hudugae | epiglotis | 999999 |
+| 16955 | 후드 | hudeu | kap | 5286 |
+| 16956 | 후드티 | hudeuti | kap | 999999 |
+| 16957 | 후렴구 | huryeomgu | kait | 999999 |
+| 16958 | 후베이 | hubei | hubei | 999999 |
+| 16959 | 후보 | hubo | kandidat | 644 |
+| 16960 | 후보자 | huboja | kandidat | 15254 |
+| 16961 | 후세 | huse | akhirat | 19019 |
+| 16962 | 후식 | husik | disert | 15711 |
+| 16963 | 후예 | huye | keturunan | 13498 |
+| 16964 | 후임 | huim | pewaris | 10908 |
+| 16965 | 후임자 | huimja | penerus | 26807 |
+| 16966 | 후작 | hujak | tumenggung | 24345 |
+| 16967 | 후장 | hujang | dubur | 19583 |
+| 16968 | 후천성면역결핍증 | hucheonseong myeonyeok gyeolpipjeung | aids | 999999 |
+| 16969 | 후천적 | hucheonjeok | dapatan | 999999 |
+| 16970 | 후추 | huchu | merica | 11102 |
+| 16971 | 후카 | huka | hokah | 999999 |
+| 16972 | 후타나리 | hutanari | futanari | 999999 |
+| 16973 | 후퇴 | hutoe | mundur | 5383 |
+| 16974 | 후퇴하다 | hutoehada | mundur | 999999 |
+| 16975 | 후편 | hupyeon | sekuel | 999999 |
+| 16976 | 후하다 | huhada | dermawan | 999999 |
+| 16977 | 후회 | huhoe | penyesalan | 2189 |
+| 16978 | 후회하다 | huhoehada | menyesal | 999999 |
+| 16979 | 훈계하다 | hungyehada | pelajaran | 999999 |
+| 16980 | 훈련 | hunryeon | latihan | 1209 |
+| 16981 | 훈장 | hunjang | orde | 7298 |
+| 16982 | 훈제 | hunje | asap | 21307 |
+| 16983 | 훈제하다 | hunjehada | asap | 999999 |
+| 16984 | 훈툰 | huntun | pangsit | 999999 |
+| 16985 | 훌륭하다 | hulryunghada | keren | 999999 |
+| 16986 | 훌륭한 | hulryunghan | unggul | 999999 |
+| 16987 | 훔치다 | humchida | menculik | 999999 |
+| 16988 | 훔침 | humchim | pencurian | 999999 |
+| 16989 | 훨씬 | hwolssin | jauh lebih | 1427 |
+| 16990 | 훼방 | hwebang | defamasi | 24042 |
+| 16991 | 훼손하다 | hwesonhada | menodai | 999999 |
+| 16992 | 휘두르지 | hwidureuji | mengayunkan | 999999 |
+| 16993 | 휘발성의 | hwibalseongui | asiri | 999999 |
+| 16994 | 휘발유 | hwibaryu | bensin | 15918 |
+| 16995 | 휘슬 | hwiseul | peluit | 999999 |
+| 16996 | 휘저은 크림 | hwijeoeun keurim | susu kental yg dikocok | 999999 |
+| 16997 | 휘파람 | hwiparam | siulan | 15919 |
+| 16998 | 휘파람을 불다 | hwiparameul bulda | bersiul | 999999 |
+| 16999 | 휠 | hwil | roda | 8973 |
+| 17000 | 휠체어 | hwilcheeo | kursi roda | 6957 |
+| 17001 | 휴가 | hyuga | liburan | 2361 |
+| 17002 | 휴게 | hyuge | beristirahat | 9684 |
+| 17003 | 휴게소 | hyugeso | tempat istirahat | 7413 |
+| 17004 | 휴게실 | hyugesil | ruang tunggu | 15023 |
+| 17005 | 휴대식량 | hyudaesikryang | ransum tentara | 999999 |
+| 17006 | 휴대전화 | hyudaejeonhwa | telepon selular | 999999 |
+| 17007 | 휴런호 | hyureonho | danau huron | 999999 |
+| 17008 | 휴머노이드 | hyumeonoideu | humanoid | 999999 |
+| 17009 | 휴식 | hyusik | istirahat | 4111 |
+| 17010 | 휴양소 | hyuyangso | sanatorium | 999999 |
+| 17011 | 휴일 | hyuil | liburan | 6211 |
+| 17012 | 휴전 | hyujeon | peletakan senjata | 9246 |
+| 17013 | 휴지 | hyuji | serbet | 9685 |
+| 17014 | 흉몽 | hyungmong | mimpi buruk | 999999 |
+| 17015 | 흉부 | hyungbu | dada | 18305 |
+| 17016 | 흉터 | hyungteo | parut | 6958 |
+| 17017 | 흐느끼다 | heuneukkida | tangis | 999999 |
+| 17018 | 흐르다 | heureuda | mengalir | 999999 |
+| 17019 | 흐르바쯔까 | heureubajjeukka | kroasia | 999999 |
+| 17020 | 흐름 | heureum | arus | 2663 |
+| 17021 | 흐름도 | heureumdo | bagan alir | 999999 |
+| 17022 | 흐리다 | heurida | berawan | 999999 |
+| 17023 | 흐릿하다 | heurithada | pingsan | 999999 |
+| 17024 | 흐비도우레 | heubidoure | hvidovre | 999999 |
+| 17025 | 흑고니 | heukgoni | angsa hitam | 999999 |
+| 17026 | 흑룡강 | heukryonggang | heilongjiang | 999999 |
+| 17027 | 흑마술 | heukmasul | ilmu hitam | 999999 |
+| 17028 | 흑사병 | heuksabyeong | kematian hitam | 18805 |
+| 17029 | 흑색 | heuksaek | hitam | 15255 |
+| 17030 | 흑요석 | heugyoseok | obsidian | 999999 |
+| 17031 | 흑인 | heugin | negro | 3171 |
+| 17032 | 흑판 | heukpan | papan tulis | 999999 |
+| 17033 | 흑표 | heukpyo | daftar hitam | 999999 |
+| 17034 | 흑해 | heukhae | laut hitam | 999999 |
+| 17035 | 흑후추 | heukhuchu | lada hitam | 999999 |
+| 17036 | 흔들다 | heundeulda | alun | 999999 |
+| 17037 | 흔들리다 | heundeulrida | alun | 999999 |
+| 17038 | 흔들의자 | heundeuruija | kursi goyang | 999999 |
+| 17039 | 흔적 | heunjeok | jejak | 2219 |
+| 17040 | 흔히 | heunhi | sering | 2947 |
+| 17041 | 흘기 | heulgi | bumi | 999999 |
+| 17042 | 흘러나오다 | heulreonaoda | lari | 999999 |
+| 17043 | 흘림 | heulrim | air | 999999 |
+| 17044 | 흙 | heuk | bumi | 4112 |
+| 17045 | 흠손 | heumson | defisit | 999999 |
+| 17046 | 흠칫함 | heumchitham | mulai | 999999 |
+| 17047 | 흡기 | heupgi | inhalasi | 999999 |
+| 17048 | 흡반 | heupban | tolol | 999999 |
+| 17049 | 흡수 | heupsu | absorpsi | 3777 |
+| 17050 | 흡연 | heubyeon | merokok | 9686 |
+| 17051 | 흡연 금지 | heubyeon geumji | dilarang merokok | 999999 |
+| 17052 | 흡연하다 | heubyeonhada | rokok | 999999 |
+| 17053 | 흡입 | heubip | inhalasi | 9823 |
+| 17054 | 흡혈귀 | heuphyeolgwi | vampir | 13717 |
+| 17055 | 흡혈박쥐 | heuphyeolbakjwi | kelelawar vampir | 999999 |
+| 17056 | 흥미 | heungmi | minat | 1984 |
+| 17057 | 흥미롭다 | heungmiropda | menarik | 999999 |
+| 17058 | 흥미를 끌다 | heungmireul kkeulda | bunga | 999999 |
+| 17059 | 흥청망청 | heungcheongmangcheong | dekaden | 999999 |
+| 17060 | 흥행 | heunghaeng | pertunjukan | 5874 |
+| 17061 | 흩다 | heutda | menyebar | 999999 |
+| 17062 | 흩뜨리다 | heuttteurida | menyebar | 999999 |
+| 17063 | 희곡 | huigok | bermain | 20711 |
+| 17064 | 희극 | huigeuk | lawak | 22495 |
+| 17065 | 희극배우 | huigeukbaeu | pelawak | 999999 |
+| 17066 | 희극인 | huigeugin | pelawak | 999999 |
+| 17067 | 희다 | huida | putih | 999999 |
+| 17068 | 희랍 | huirap | yunani | 999999 |
+| 17069 | 희망 | huimang | mimpi | 1034 |
+| 17070 | 희망하다 | huimanghada | harap | 999999 |
+| 17071 | 희생 | huisaeng | kurban | 3005 |
+| 17072 | 희생물 | huisaengmul | kurban | 999999 |
+| 17073 | 희생양 | huisaengyang | kambing hitam | 17351 |
+| 17074 | 희생자 | huisaengja | kurban | 5109 |
+| 17075 | 희어지다 | huieojida | memutih | 999999 |
+| 17076 | 희열 | huiyeol | kebahagiaan | 22171 |
+| 17077 | 희토류 | huitoryu | tanah jarang | 999999 |
+| 17078 | 희화 | huihwa | karikatur | 25741 |
+| 17079 | 흰 빵 | huin ppang | konde | 999999 |
+| 17080 | 흰개미 | huingaemi | rayap | 999999 |
+| 17081 | 흰고래 | huin gorae | ikan paus beluga | 999999 |
+| 17082 | 흰곰 | huingom | beruang kutub | 999999 |
+| 17083 | 흰배쥐 | huinbaejwi | timpaus | 999999 |
+| 17084 | 흰색 | huinsaek | putih | 4234 |
+| 17085 | 흰자위 | huinjawi | putih telur | 999999 |
+| 17086 | 히라가나 | hiragana | hiragana | 999999 |
+| 17087 | 히로뽕 | hiroppong | metamfetamin | 999999 |
+| 17088 | 히로인 | hiroin | srikandi | 999999 |
+| 17089 | 히브리어 | hibeurieo | ibrani | 999999 |
+| 17090 | 히브리의 | hibeuriui | yahudi | 999999 |
+| 17091 | 히브리인 | hibeuriin | orang ibrani | 999999 |
+| 17092 | 히스타민 | hiseutamin | histamina | 999999 |
+| 17093 | 히스테리 | hiseuteri | histeria | 999999 |
+| 17094 | 히어로 | hieoro | pahlawan | 3901 |
+| 17095 | 히에로글리프 | hierogeulripeu | hieroglif | 999999 |
+| 17096 | 히우데자네이루 | hiudejaneiru | rio de janeiro | 999999 |
+| 17097 | 히잡 | hijap | hijab | 999999 |
+| 17098 | 히키코모리 | hikikomori | hikikomori | 999999 |
+| 17099 | 히트 | hiteu | pukul | 2664 |
+| 17100 | 히트 앤드 런 | hiteu aendeu reon | tabrak lari | 999999 |
+| 17101 | 힌두교 | hindugyo | agama hindu | 19316 |
+| 17102 | 힌디어 | hindieo | hindi | 999999 |
+| 17103 | 힌트 | hinteu | petunjuk | 10272 |
+| 17104 | 힐책하다 | hilchaekhada | menegur | 999999 |
+| 17105 | 힘 | him | kekuatan | 401 |
+| 17106 | 힘들다 | himdeulda | sukar | 999999 |
+| 17107 | 힘줄 | himjul | tendon | 19857 |

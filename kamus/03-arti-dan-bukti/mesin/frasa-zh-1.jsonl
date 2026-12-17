@@ -7967,3 +7967,13 @@
 {"kata": "麼 事 。", "frasa": "麼 事 。", "padanan": ["terjadi di", "terjadi di masa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
 {"kata": "默 感", "frasa": "默 感", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
 {"kata": "默 感 。", "frasa": "默 感 。", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "对不起", "pilihan": ["maaf"], "frasa": "对不起", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "没关系", "pilihan": ["tidak apa-apa"], "frasa": "没关系", "padanan": ["tidak apa-apa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "早上好", "pilihan": ["selamat pagi"], "frasa": "早上好", "padanan": ["selamat pagi"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "晚安", "pilihan": ["selamat tidur"], "frasa": "晚安", "padanan": ["selamat tidur"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "你好 吗", "pilihan": ["apa kabar"], "frasa": "你好 吗", "padanan": ["apa kabar"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "我 不 明白", "pilihan": ["aku tidak mengerti"], "frasa": "我 不 明白", "padanan": ["aku tidak mengerti"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "再见", "pilihan": ["sampai jumpa"], "frasa": "再见", "padanan": ["sampai jumpa"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "一路 平安", "pilihan": ["hati-hati di jalan"], "frasa": "一路 平安", "padanan": ["hati-hati di jalan"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "认识 你 很 高兴", "pilihan": ["senang berkenalan"], "frasa": "认识 你 很 高兴", "padanan": ["senang berkenalan"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}
+{"kata": "生日快乐", "pilihan": ["selamat ulang tahun"], "frasa": "生日快乐", "padanan": ["selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "kurasi-gelombang-a2", "catatan": "frasa multi-kata gagal terpecah - siklus 2"}}

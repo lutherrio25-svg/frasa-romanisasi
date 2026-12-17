@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| mesin romanisasi & terjemahan · 11 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 172.357 baris [142.373 berarti] 14 bahasa · label 382.951 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
+| mesin romanisasi & terjemahan · 11 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 172.422 baris [142.373 berarti] 14 bahasa · label 382.951 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
 
 **Sumber / bukti:** tabel **Sumber data** di bawah [lisensi per sumber] · provenans per lapisan di `kamus/`
 
@@ -38,7 +38,7 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
    (`alat/uji_terjemahan.py`) — recall 0,404 / precision 0,375.
-3. **`kamus/` + laboratorium ukur** — bank 172.357 baris [142.373 berarti] 14 bahasa + inventaris 4.459.192 kata
+3. **`kamus/` + laboratorium ukur** — bank 172.422 baris [142.373 berarti] 14 bahasa + inventaris 4.459.192 kata
    (Arti 142.373 sah + 1.914.092 kandidat terkelola; inventaris penuh di 05/) +
    label jenis 382.951 + POS 1.636.583 rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
@@ -282,13 +282,13 @@ Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
 
 ## Riwayat pembaruan dokumen 2026-12-17 [tahap 1-7]
-- **Tahap 1** — sinkronisasi angka README dengan disk (bank 172.357 · label 382.951 · POS 1.636.583 · inventaris 4.459.192).
+- **Tahap 1** — sinkronisasi angka README dengan disk (bank 172.422 · label 382.951 · POS 1.636.583 · inventaris 4.459.192).
 - **Tahap 2** — rapikan struktur & narasi 20 README, tautan silang antar file dibenarkan.
 - **Tahap 3** — verifikasi silang antar README: 5 inkonsisten klaim ditemukan & diperbaiki.
 - **Tahap 4** — dokumentasi kemampuan mesin & cara pakai di 20 README (fitur, sakelar env, perintah inti).
 - **Tahap 5** — daftar file README akurat vs disk [+234 entri · -0 entri].
 - **Tahap 6** — contoh & perintah README diuji nyata [7 contoh diperbaiki].
-- **Tahap 7** — verifikasi final: 41 perbaikan minor (tabel pecah, klaim gelombang O "+172357"→"+341", ambang T2 ≤50.000, hasil gerbang basi 4/4→3/4 & 24/24→27/27, kata terpotong), tautan 0 mati, `blocks_tmp.json` dibersihkan, matriks `uji_tahap1..7` + `uji_e2e` **GAGAL: 0**.
+- **Tahap 7** — verifikasi final: 41 perbaikan minor (tabel pecah, klaim gelombang O "+172422"→"+341", ambang T2 ≤50.000, hasil gerbang basi 4/4→3/4 & 24/24→27/27, kata terpotong), tautan 0 mati, `blocks_tmp.json` dibersihkan, matriks `uji_tahap1..7` + `uji_e2e` **GAGAL: 0**.
 
 ## Daftar file (sinkron disk 2026-12-17)
 

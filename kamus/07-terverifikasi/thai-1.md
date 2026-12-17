@@ -168,2102 +168,2155 @@
 | 162 | กว่า | kwa | daripada | 60 |
 | 163 | กว้าง | kwang | lebar | 733 |
 | 164 | กว้าน | kwan | single-storey terraced house | 4409 |
-| 165 | กีฬา | กีฬา | olahraga | 1288 |
-| 166 | ก้อง | kong | to echo | 816 |
-| 167 | กองกลาง | kongklang | central office, public state | 8248 |
-| 168 | กองกำลัง | kongkamlang | pasukan | 4279 |
-| 169 | ก่อน | kon | sebelum | 1723 |
-| 170 | กะรัง | karang | coral | 19983 |
-| 171 | กะละมัง | kalamang | bowl, basin, or similar container | 9141 |
-| 172 | กะละแม | kalamae | dodol (confection) | 18632 |
-| 173 | กะหรี่ปั๊บ | karipap | curry puff | 18578 |
-| 174 | กะหล่ำ | kalam | wild cabbage | 8924 |
-| 175 | ก้าง | kang | tulang | 10807 |
-| 176 | กางเกง | kangkeng | celana | 1644 |
-| 177 | กางเขน | kangkhen | cross | 11400 |
-| 178 | กาญจน | ka yachon | gold | 5807 |
-| 179 | กานน | kann | forest | 4105 |
-| 180 | กาพย์ | kap | a type of thai verse form | 5650 |
-| 181 | การ | kan | pe- | 2 |
-| 182 | การขัดกันด้วยอาวุธ | kankhatkan duai aot | konflik bersenjata | 999999 |
-| 183 | การดู | kan du | abstract noun of ดู (duu) | 3539 |
-| 184 | การบาน | kan ban | abstract noun of บาน (baan): blossoming | 6348 |
-| 185 | การผิดประเวณี | kan phitpraweni | perzinahan | 999999 |
-| 186 | การยกเลิก | kan yakloek | pembatalan | 999999 |
-| 187 | การเดิน | kan doen | abstract noun of เดิน (dəən): walking | 19514 |
-| 188 | การเต้นรำ | kantenram | tarian | 999999 |
-| 189 | การแสดง | kansaetng | pertunjukan | 999999 |
-| 190 | กาลกิณี | kankini | buruk | 15773 |
-| 191 | กำลัง | kamlang | sedang | 135 |
-| 192 | กาสาวพัสตร์ | kasaophat | robe, kasaya | 18000 |
-| 193 | กำหนด | kamnt | menetapkan | 9613 |
-| 194 | กำแพง | kamphaeng | dinding | 999999 |
-| 195 | กิโลกรัม | kilokram | kilogram | 3735 |
-| 196 | ขี่ | khi | menaiki | 1638 |
-| 197 | ขณะที่ | khanathi | sementara | 617 |
-| 198 | ขณะนี้ | khanani | saat ini | 1189 |
-| 199 | ขุด | khut | gali, menggali | 2312 |
-| 200 | ขูดเกล็ด | khut kelt | mengerik sisik | 999999 |
-| 201 | ขน | khon | rambut | 1099 |
-| 202 | ขึ้นฉ่าย | khuenchai | chinese celery | 7177 |
-| 203 | ขนุน | khanun | jackfruit | 6780 |
-| 204 | ขนมเข่ง | khanamakheng | chinese new year's cake | 17601 |
-| 205 | ขนส่ง | khanasong | pengiriman | 1135 |
-| 206 | ขับขี่ | khapkhi | mengemudikan | 4779 |
-| 207 | ขับขาน | khapkhan | to sing elegantly | 12816 |
-| 208 | ขบวน | ขบวน | barisan | 2221 |
-| 209 | ขมขื่น | khamakhuen | pahit | 3086 |
-| 210 | ข่มขืนกระทำชำเรา | khamakhuenkrathamchamrao | to rape (to violate sexually) | 8530 |
-| 211 | ขยับ | khayap | bergerak | 1628 |
-| 212 | ขยิบตา | khayipta | mengedipkan mata | 999999 |
-| 213 | ขยม | khayom | servant, slave | 12460 |
-| 214 | ขยาย | khayai | memperluas | 702 |
-| 215 | ขริบ | khrip | to cut with scissors | 13212 |
-| 216 | ขฺลา | kh la | tiger | 21163 |
-| 217 | ขวด | khuat | botol | 1912 |
-| 218 | ขวบ | khuap | tahun | 1864 |
-| 219 | ขวา | khwa | kanan | 1521 |
-| 220 | ขว้าง | khwang | lempar, melempar | 3828 |
-| 221 | ขว้าว | khwao | yellow teak, saffron teak, adina cordifolia | 21920 |
-| 222 | ขี้หน้า | khina | face of a person | 10440 |
-| 223 | ขอ | kho | meminta | 143 |
-| 224 | ของ | khong | milik | 5 |
-| 225 | ของชำ | khongcham | dry foodstuff | 8828 |
-| 226 | ของโจร | khongchon | stolen goods | 11481 |
-| 227 | ข้อจำกัด | khochamkat | batasan | 2535 |
-| 228 | ขอดเกล็ด | khotkelt | mengerik sisik | 999999 |
-| 229 | ขอบ | khop | tepi | 1452 |
-| 230 | ขอบคุณ | khopkhun | terima kasih | 1284 |
-| 231 | ขอบพระคุณ | khopprakhun | thank you | 7746 |
-| 232 | ขอบใจ | khopchai | terima kasih | 3745 |
-| 233 | ข้อมูล | ข้อมูล | data | 211 |
-| 234 | ข่อย | khoi | a kind of tree, streblus asper | 12746 |
-| 235 | ขอยืม | ขอยืม | meminjam | 5849 |
-| 236 | ขอร้อง | ขอร้อง | memohon | 2740 |
-| 237 | ขอโทษ | khothot | maaf | 1654 |
-| 238 | ขา | kha | tungkai | 720 |
-| 239 | ขาก | khak | berdeham | 11089 |
-| 240 | ข้าง | khang | sisi | 358 |
-| 241 | ข้างหน้า | khangna | depan | 1362 |
-| 242 | ข้างหลัง | khanglang | belakang | 2936 |
-| 243 | ขาดดุล | khatdun | defisit | 4363 |
-| 244 | ขาดแคลน | khatkhaenn | kekurangan | 2425 |
-| 245 | ขาดใจ | khatchai | to die | 7661 |
-| 246 | ข้าน้อย | khanoi | saya | 12642 |
-| 247 | ขาบ | khap | dark blue | 19866 |
-| 248 | ขาย | khai | menjual | 269 |
-| 249 | ขายหน้า | khaina | to feel ashamed | 7457 |
-| 250 | ข้าราชการตุลาการ | kharatkan tulakan | petugas yudisial | 999999 |
-| 251 | ข่าว | khao | berita | 485 |
-| 252 | ข้าวปั้น | khaopan | rice ball | 17252 |
-| 253 | ข้าวเม่า | khaomao | flattened rice | 12959 |
-| 254 | ข้าวเสวย | khao seo | nasi | 999999 |
-| 255 | ขี้เกียจ | khikiat | malas | 3663 |
-| 256 | ขี้เถ้า | khithao | abu | 10210 |
-| 257 | ขี้เหร่ | khihen | ugly, unattractive | 8971 |
-| 258 | ขโมย | ขโมย | mencuri | 2209 |
-| 259 | คู่ | khu | pasang | 396 |
-| 260 | คุกคาม | khukkham | mengancam | 3178 |
-| 261 | คั่ง | khang | macet | 126 |
-| 262 | คช | khot | elephant | 11632 |
-| 263 | คชา | kh cha | gajah | 999999 |
-| 264 | คชาชาติ | khachachati | gajah | 999999 |
-| 265 | คุณ | khun | kamu, engkau, kau, Anda | 66 |
-| 266 | คณิกา | khanika | (นาง, หญิง~) female prostitute | 17264 |
-| 267 | คณิตศาสตร์ | khanitsat | matematika | 3876 |
-| 268 | คณาจารย์ | khanachan | teaching faculty | 6031 |
-| 269 | คิด | khit | pikir, berpikir | 104 |
-| 270 | คิดถึง | khitthueng | rindu | 1191 |
-| 271 | คูถ | khut | feces | 18396 |
-| 272 | คน | khon | orang, manusia, pribadi | 5873 |
-| 273 | คืนหมาหอน | khuen ma on | malam sebelum pemilihan | 999999 |
-| 274 | คบชู้ | khabachu | to commit adultery | 14309 |
-| 275 | คบเพลิง | khabapheling | torch (on fire) | 12573 |
-| 276 | คบไฟ | khabafai | torch (on fire) | 13605 |
-| 277 | คม | khom | tajam | 1746 |
-| 278 | คุ้ย | khui | menggali | 543 |
-| 279 | คีย์บอร์ด | khibot | keyboard | 9982 |
-| 280 | ครู | khru | guru | 347 |
-| 281 | ครั้ง | khrang | kali | 836 |
-| 282 | ครุ่น | khrun | often, always | 2246 |
-| 283 | ครบ | khrop | lengkap | 199 |
-| 284 | ครัว | khrua | dapur | 1775 |
-| 285 | ครัวไฟ | khruafai | kitchen | 17043 |
-| 286 | คริสตัง | khrittang | roman catholic | 20098 |
-| 287 | ครอบครัว | ครอบครัว | keluarga | 380 |
-| 288 | คราใด | khradai | when, whenever | 13074 |
-| 289 | คลุก | khluk | mengaduk | 5057 |
-| 290 | คลื่น | khluen | ombak | 1412 |
-| 291 | คลาด | khlat | to miss | 8620 |
-| 292 | คลาย | khlai | melonggarkan | 719 |
-| 293 | ควัน | khwan | asap | 2476 |
-| 294 | ควร | khuan | seharusnya | 157 |
-| 295 | ความ | khwam | ke- -an | 17 |
-| 296 | ความคลาด | khwamklat | abstract noun of คลาด (klâat): aberration | 25838 |
-| 297 | ความชื้นสัมพัทธ์ | khwamchuensamphat | relative humidity | 18322 |
-| 298 | ความดันโลหิต | khwamdanlohit | tekanan darah | 999999 |
-| 299 | ความถ่วง | khwamthuang | abstract noun of ถ่วง (tùuang): gravity | 24353 |
-| 300 | ความถี่วิทยุ | khwamthiwityu | radio frequency | 16981 |
-| 301 | ความมั่งคั่ง | khwammangkhang | abstract noun of มั่งคั่ง (mâng-kâng) | 5386 |
-| 302 | ความมั่นใจ | khwammanchai | abstract noun of มั่นใจ (mân-jai): confidence | 2611 |
-| 303 | ความยาก | khwam yak | kesukaran | 999999 |
-| 304 | ความเค้น | khwamkhen | tekanan | 3945 |
-| 305 | ความเฉื่อย | khwamchueai | abstract noun of เฉื่อย (chʉ̀ai): inertia | 17932 |
-| 306 | ความเร็ว | khwamreo | kecepatan | 2433 |
-| 307 | ความเศร้าโศก | khwam serasok | kesedihan | 999999 |
-| 308 | ความเสียหาย | khwamsiahai | abstract noun of เสียหาย (sǐia-hǎai) | 1371 |
-| 309 | คือ | khue | adalah | 56 |
-| 310 | คอนญัก | khon yak | cognac | 18494 |
-| 311 | คะ | kha | used to express doubt, interrogation, suggestion | 283 |
-| 312 | คะมำ | khamam | to fall forward | 12004 |
-| 313 | คะแนนเสียง | khanaensiang | suara | 3385 |
-| 314 | ค่ำ | kham | hari | 999999 |
-| 315 | ค้าขาย | khakhai | berdagang | 2601 |
-| 316 | ค่ำคืน | khamkhuen | malam | 4557 |
-| 317 | คางทูม | khangthum | mumps | 20150 |
-| 318 | คาถา | khatha | mantra | 4685 |
-| 319 | ค่าน้ำร้อนน้ำชา | khanamronnamcha | tea money | 21631 |
-| 320 | คำนำหน้า | khamnamna | title | 20701 |
-| 321 | คาบเจ้า | khap chao | kata ganti orang pertama | 999999 |
-| 322 | ค่าปรับ | khaprap | denda | 4974 |
-| 323 | คาย | khai | ludah, meludah | 5645 |
-| 324 | คารม | khanm | eloquent speech | 8546 |
-| 325 | ค่าหัว | khahua | price on someone's head | 16254 |
-| 326 | ค่าเฉลี่ย | khacheli | rata-rata | 3209 |
-| 327 | คำเชื่อม | khamchueam | kata penghubung | 999999 |
-| 328 | คำเตือน | khamtuean | warning | 7235 |
-| 329 | คำเมือง | khammueang | northern thai language | 17113 |
-| 330 | ฆราวาสวิสัย | khraot wisai | sekularisme | 999999 |
-| 331 | ฆ่า | kha | bunuh, membunuh | 828 |
-| 332 | งู | ngu | ular | 2520 |
-| 333 | งีบ | ngip | tidur sebentar | 9631 |
-| 334 | งบดุล | ngabadun | balance sheet | 9831 |
-| 335 | งีบหลับ | ngiplap | tidur sebentar | 999999 |
-| 336 | ง่วง | nguang | mengantuk | 3947 |
-| 337 | ง่วน | nguan | busy with, absorbed in | 6220 |
-| 338 | งาน | ngan | pekerjaan | 14931 |
-| 339 | งานแปล | nganpaen | terjemahan | 999999 |
-| 340 | ง่าม | ngam | garpu | 805 |
-| 341 | ง่าย | ngai | mudah | 355 |
-| 342 | จุก | chuk | sumbat | 2061 |
-| 343 | จิ๊กซอว์ | chikso | jigsaw puzzle | 13213 |
-| 344 | จักษุ | chaksu | mata | 8877 |
-| 345 | จิ๊กโก๋ | chikko | undisciplined teenager | 14434 |
-| 346 | จัง | chang | sekali, sangat | 20393 |
-| 347 | จัญไร | chanrai | buruk | 13223 |
-| 348 | จัด | chat | mengatur | 14425 |
-| 349 | จดหมาย | chadahamai | surat | 1624 |
-| 350 | จิตกาธาน | chitkathan | funeral pyre | 18419 |
-| 351 | จิตรจุล | chitnchun | penyu | 999999 |
-| 352 | จิตวิญญาณ | จิตวิญญาณ | roh | 999999 |
-| 353 | จัตวา | chatwa | fourth | 9836 |
-| 354 | จิตใจ | chitchai | hati | 687 |
-| 355 | จุน | chun | menopang | 102 |
-| 356 | จันทร์ | chan | bulan | 1509 |
-| 357 | จันทรุปราคา | chantruprakha | lunar eclipse | 10977 |
-| 358 | จันทรพิมพ์ | chantnphim | bulan | 26320 |
-| 359 | จุนสี | chunsi | copper sulfate | 23379 |
-| 360 | จบ | chop | selesai | 468 |
-| 361 | จับตา | chapta | mengawasi | 4743 |
-| 362 | จับเวลา | chapwela | to time | 8982 |
-| 363 | จับไข้ | chapkhai | to have a fever | 14395 |
-| 364 | จิมิ | chi mi | vagina | 2382 |
-| 365 | จมูก | chamuk | hidung | 1748 |
-| 366 | จุมพิต | chumphit | kiss | 8106 |
-| 367 | จริง | chring | nyata | 9623 |
-| 368 | จริง ๆ | จริง ๆ | sebenarnya | 999999 |
-| 369 | จรรยาบรรณ | chayapan | kode etik | 4191 |
-| 370 | จุลศักราช | chunsakrat | lesser era. abbreviation: จ.ศ. (jɔɔ-sɔ̌ɔ) | 10908 |
-| 371 | จอมปลวก | chompluak | termite hill | 14409 |
-| 372 | จอมพล | chompn | marsyal | 1760 |
-| 373 | จอมเขมือบ | chom khemuep | pelahap | 999999 |
-| 374 | จะ | cha | akan | 25548 |
-| 375 | จำ | cham | ingat | 999999 |
-| 376 | จาก | chak | dari | 23 |
-| 377 | จากนั้น | chaknan | setelah itu | 994 |
-| 378 | จากัวร์ | cha kua | jaguar | 999999 |
-| 379 | จ้ำจี้ | chamchi | a type of children's game | 15518 |
-| 380 | จำต้อง | chamtong | harus | 2813 |
-| 381 | จาน | chan | piring | 1491 |
-| 382 | จำนง | chamnng | to wish, desire | 9269 |
-| 383 | จำนวนจริง | chamnuantring | real number | 15393 |
-| 384 | จำนวนเต็ม | chamnuantem | integer | 12125 |
-| 385 | จำพวก | champhuak | kelompok | 3249 |
-| 386 | จาม | cham | bersin | 5170 |
-| 387 | จ่าหน้า | chana | to address | 10389 |
-| 388 | จู่โจม | chuchom | to attack | 6995 |
-| 389 | ฉุก | chuk | to happen suddenly, precipitately, unexpectedly | 3165 |
-| 390 | ฉิง | ching | transgender | 11505 |
-| 391 | ฉัด | chat | to touch | 2478 |
-| 392 | ฉัน | chan | saya, aku, kawula | 54 |
-| 393 | ฉันนั้น | channan | likewise | 6775 |
-| 394 | ฉนำ | chanam | tahun | 23230 |
-| 395 | ฉบับ | chabap | edisi | 486 |
-| 396 | ฉบับเต็ม | chabap tem | lengkap | 999999 |
-| 397 | ฉมวก | chamuak | harpoon: spear-like instrument | 13623 |
-| 398 | ฉลาด | chlat | pintar | 1741 |
-| 399 | ฉ้อ | cho | to cheat, defraud, swindle | 12015 |
-| 400 | ฉ้อโกง | chokong | fraud | 8572 |
-| 401 | ฉาน | chan | shan people or person | 7571 |
-| 402 | ชู | chu | mengangkat | 847 |
-| 403 | ชักกระตุก | chakkratuk | kejang | 999999 |
-| 404 | ชักโครก | chakkhonk | flush toilet | 11271 |
-| 405 | ชิงชัน | chingchan | dalbergia oliveri gamble & prain | 17766 |
-| 406 | ชิด | chit | dekat | 409 |
-| 407 | ชดเชย | chadachoei | mengganti kerugian | 3302 |
-| 408 | ชน | chon | pukul, memukul | 598 |
-| 409 | ชนมพรรษา | chanamaphasa | (พระ~) age: length of life | 10740 |
-| 410 | ชันษา | chansa | age | 12581 |
-| 411 | ชนะเลิศ | chanaloet | menjuarai | 3580 |
-| 412 | ชีพิตักษัย | chiphitaksai | death | 20986 |
-| 413 | ชุ่ม | chum | to be wet | 741 |
-| 414 | ชิมแปนซี | chimpaensi | chimpanzee | 14609 |
-| 415 | ชล | chon | air | 2608 |
-| 416 | ชลูกา | chluka | lintah | 999999 |
-| 417 | ชลธี | chlathi | sea | 22549 |
-| 418 | ชัลลุกะ | chan lu ka | lintah | 999999 |
-| 419 | ชัลลุกา | chanluka | lintah | 999999 |
-| 420 | ชั่ว | chua | buruk | 1136 |
-| 421 | ช่วง | chuang | periode | 184 |
-| 422 | ชีวิต | chiwit | kehidupan | 106 |
-| 423 | ช่วย | chuai | menolong | 140 |
-| 424 | ชั่วโมง | chuamong | jam | 827 |
-| 425 | ชื่อ | chue | nama | 238 |
-| 426 | ช็อกโกแลต | chkkolaet | coklat | 5829 |
-| 427 | ช็อคโกแลต | chkkolaet | cokelat | 999999 |
-| 428 | ช่องเขา | chongkhao | mountain pass | 11036 |
-| 429 | ช้อน | chon | sendok | 2077 |
-| 430 | ชอบ | chop | suka | 226 |
-| 431 | ช้อปปิ้ง | chopping | to shop | 18643 |
-| 432 | ชื่อว่า | ชื่อว่า | bernama | 1809 |
-| 433 | ช่ะ | cha | used to check agreement | 4282 |
-| 434 | ชะนี | chani | perempuan | 8400 |
-| 435 | ชะมวง | chamuang | cowa mangosteen (garcinia cowa) | 24393 |
-| 436 | ชะลอม | chalom | round bamboo basket | 18256 |
-| 437 | ชะล้าง | chalang | bersalin kulit | 10264 |
-| 438 | ชะอม | cham | climbing wattle (senegalia pennata) | 16154 |
-| 439 | ชะเง้อ | changoe | to raise a neck | 8212 |
-| 440 | ชะเอม | chaem | licorice | 17434 |
-| 441 | ช้า | cha | lambat | 788 |
-| 442 | ชาตรูป | chatrup | emas | 999999 |
-| 443 | ชาน | chan | external area | 3397 |
-| 444 | ชาม | cham | mangkuk | 2794 |
-| 445 | ชาย | chai | lelaki, laki-laki, pria | 336 |
-| 446 | ชายหาด | chaihat | pantai | 3969 |
-| 447 | ชาวนา | chaona | petani | 1411 |
-| 448 | ชาวบ้าน | chaoban | warga desa | 654 |
-| 449 | ชาเย็น | chayen | es teh | 999999 |
-| 450 | ชโย | chayo | victory | 19625 |
-| 451 | ซัก | sak | cuci, mencuci | 1608 |
-| 452 | ซักถาม | saktham | menanyai | 3751 |
-| 453 | ซิง | sing | baru | 5946 |
-| 454 | ซึ่งมีมากมายก่ายกอง | sueng mi makmaikaikong | berlimpah | 999999 |
-| 455 | ซึ่งอุ้มน้ำไว้ | sueng umnam wai | menyerap air | 999999 |
-| 456 | ซึ่งอยู่ห่างจากแกน | sueng yu ang chak kaen | dorsal | 999999 |
-| 457 | ซิงเกิล | singkoen | single | 17105 |
-| 458 | ซึ่งเขียวขจี | sueng khiaokchi | menghijau | 999999 |
-| 459 | ซึ่งให้กำเนิด | sueng aikamnoet | melahirkan | 999999 |
-| 460 | ซีด | ซีด | pucat | 4010 |
-| 461 | ซบ | sop | bersandar | 3488 |
-| 462 | ซีพียู | siphiyu | central processing unit | 22475 |
-| 463 | ซูม | sum | to zoom | 2428 |
-| 464 | ซีรีเบลลัม | si ri ben lam | serebelum | 999999 |
-| 465 | ซื้อ | sue | membeli | 266 |
-| 466 | ซ้าย | sai | kiri | 1243 |
-| 467 | ซาว | sao | to wash (rice, beans, etc.) | 9858 |
-| 468 | ญิบ | yip | dua | 24844 |
-| 469 | ญี่ปุ่น | yipun | Jepang | 435 |
-| 470 | ญ้อ | yo | suku Nyaw | 999999 |
-| 471 | ญาณี | yani | wise person | 3900 |
-| 472 | ฐิติ | thiti | livelihood | 10198 |
-| 473 | ฐานะ | thana | status | 487 |
-| 474 | ฑังสะ | thangsa | lalat besar | 999999 |
-| 475 | ฑาก | thak | sayur acar | 999999 |
-| 476 | ฑาหก | thak | api | 999999 |
-| 477 | ฑาหะ | thaha | api | 999999 |
-| 478 | ณรงค์ | nrong | to fight | 4804 |
-| 479 | ดู | du | lihat, memandang | 86 |
-| 480 | ดูก | du k | tulang | 999999 |
-| 481 | ดึง | dueng | tarik, menarik | 1052 |
-| 482 | ดังกล่าว | dangklao | tersebut | 181 |
-| 483 | ดีงาม | dingam | baik | 3025 |
-| 484 | ดิฉัน | dichan | saya | 550 |
-| 485 | ดูด | dut | hisap, menghisap | 2422 |
-| 486 | ดิถี | dithi | hari | 14706 |
-| 487 | ดัน | dan | dorong, mendorong | 1173 |
-| 488 | ดินสอ | dinso | pensil | 5115 |
-| 489 | ดินเผา | dinphao | hardened clay | 8256 |
-| 490 | ดับขันธ์ | dapkhan | to die | 15769 |
-| 491 | ดับเพลิง | dap pheling | memadamkan api | 4752 |
-| 492 | ดื่ม | duem | minum, meminum | 1221 |
-| 493 | ดรุ | dru | pohon | 11547 |
-| 494 | ดรัมเมเยอร์ | drammeyoe | drum major | 24030 |
-| 495 | ดุริยางค์ | duriyang | musical instrument | 8618 |
-| 496 | ดุลยภาพ | dunphap | keseimbangan | 3066 |
-| 497 | ดวงตา | duangta | mata | 1229 |
-| 498 | ดวงอาทิตย์ | duangothit | matahari | 2210 |
-| 499 | ดวงใจ | duangchai | hati | 5261 |
-| 500 | ด้วย | duai | dengan | 29 |
-| 501 | ด้วยความรอบคอบ | duai khwam ropkhop | cermat | 999999 |
-| 502 | ด้วยอารมณ์ขัน | duai ankhan | jenaka | 999999 |
-| 503 | ด้วยเหตุที่ | duaihetuthi | karena | 999999 |
-| 504 | ดือ | due | navel | 3718 |
-| 505 | ดอก | dok | bunga | 59 |
-| 506 | ดอกไม้ | dokmai | bunga | 1094 |
-| 507 | ดอน | don | gunung | 2720 |
-| 508 | ดอย | doi | gunung | 3804 |
-| 509 | ดำ | dam | hitam | 558 |
-| 510 | ดาก | dak | anus, the prolapsing of the rectum | 22534 |
-| 511 | ด่างทับทิม | dangthapthim | potassium permanganate | 24290 |
-| 512 | ด้าน | dan | sisi | 103 |
-| 513 | ด่านหน้า | dan na | garda terdepan | 2658 |
-| 514 | ดำรง | damnng | mempertahankan | 773 |
-| 515 | ดารา | dara | bintang | 1955 |
-| 516 | ดาราศาสตร์ | ดาราศาสตร์ | astronomi | 7757 |
-| 517 | ดาว | dao | bintang | 577 |
-| 518 | ดำเนินการ | damnoenkan | menjalankan | 337 |
-| 519 | ดีเด่น | diden | istimewa | 4872 |
-| 520 | ตี | ti | pukul, memukul | 906 |
-| 521 | ตก | tok | jatuh | 570 |
-| 522 | ตกข่าว | takakhao | to be out of the loop | 21214 |
-| 523 | ตกดิน | takadin | to set | 8615 |
-| 524 | ตกต่ำ | takatam | merosot | 2499 |
-| 525 | ตกใจ | takachai | terkejut | 1399 |
-| 526 | ตึ๊ง | tueng | only used in โรงตึ๊ง (roong-dtʉ́ng) | 224 |
-| 527 | ตังค์ | tang | uang | 4848 |
-| 528 | ตั้งเป้าหมาย | tangpaomai | to aim, intend to | 6579 |
-| 529 | ตั้งโอ๋ | tango | chrysanthemum coronarium | 25650 |
-| 530 | ตัด | tat | potong, memotong | 647 |
-| 531 | ตัดต่อ | tatto | mengedit | 682 |
-| 532 | ตื่น | tuen | bangun | 1043 |
-| 533 | ตื่นนอน | tuennon | bangun | 7676 |
-| 534 | ตื่นบรรทม | tuen batm | bangun | 999999 |
-| 535 | ตื่นพระบรรทม | tuen phra batm | bangun | 999999 |
-| 536 | ตุนาหงัน | tunangan | engaged person: fiancé, fiancée, etc | 19480 |
-| 537 | ต้นเหตุ | tanahetu | akar masalah | 3983 |
-| 538 | ต้นไม้ | tanamai | pohon | 1150 |
-| 539 | ตับ | tap | hati | 2991 |
-| 540 | ตีพิมพ์ | tiphim | menerbitkan | 2293 |
-| 541 | ติม | ti m | ice cream | 2088 |
-| 542 | ต้มตุ๋น | tamatun | menipu | 999999 |
-| 543 | ตรง | trong | lurus | 228 |
-| 544 | ตรงกลาง | trangaklang | tengah | 3250 |
-| 545 | ตรวจสอบ | ตรวจสอบ | memeriksa | 623 |
-| 546 | ตรุษ | trut | new year, new year's observance | 12442 |
-| 547 | ตรายาง | traing | rubber stamp | 15841 |
-| 548 | ตฤๅ | tri | ikan | 999999 |
-| 549 | ตุล | tun | weighing scales | 6785 |
-| 550 | ตลอด | ตลอด | sepanjang | 284 |
-| 551 | ตลอดเวลา | tlotwela | selalu | 999999 |
-| 552 | ตุลาการภิวัตน์ | tulakan phiot | aktivisme yudisial | 999999 |
-| 553 | ตลาด | tlat | pasar | 397 |
-| 554 | ตัว | tua | tubuh | 63 |
-| 555 | ตัวหนังสือ | ตัวหนังสือ | aksara | 10333 |
-| 556 | ตัวเอก | tuaek | main character, protagonist | 5607 |
-| 557 | ตัวเอง | tuaeng | sendiri | 176 |
-| 558 | ตีหน้า | tina | to pretend | 9095 |
-| 559 | ต่อ | to | dan | 67 |
-| 560 | ต้อง | tong | harus | 28 |
-| 561 | ต้องการ | tongkan | ingin | 252 |
-| 562 | ตอนนี้ | tonni | sekarang | 499 |
-| 563 | ตอนบ่าย | tonbai | sore | 999999 |
-| 564 | ตอนเย็น | tonyen | petang | 3981 |
-| 565 | ตอบ | top | menjawab | 320 |
-| 566 | ตอม | tom | to swarm (of flying insect) | 3715 |
-| 567 | ต่อไป | ต่อไป | selanjutnya | 218 |
-| 568 | ตะกุกตะกัก | takuktakak | to stutter | 9249 |
-| 569 | ตะกละ | takla | lahap | 11404 |
-| 570 | ตะกละตะกลาม | taklataklam | lahap | 999999 |
-| 571 | ตะกละเหมือนหมู | takla emuen mu | pelahap | 999999 |
-| 572 | ตะพาบ | taphap | soft-shell turtle | 16931 |
-| 573 | ตะวัน | tawan | matahari | 2848 |
-| 574 | ตะวันตก | tawantk | barat | 822 |
-| 575 | ตะวันออก | tawanok | timur | 1266 |
-| 576 | ตะเลง | taleng | mon language | 11511 |
-| 577 | ตา | ta | mata | 206 |
-| 578 | ตาขอ | takho | hook, long-handled hook, gaff | 20469 |
-| 579 | ต่าง | tang | lain | 75 |
-| 580 | ต่างเพศ | tangphet | lawan jenis | 999999 |
-| 581 | ต่ำต้อย | tamtoi | to be humble | 6790 |
-| 582 | ตาถั่ว | tathua | eye affected by cataract | 17348 |
-| 583 | ตาม | tam | mengikuti | 35 |
-| 584 | ตาย | tai | mati | 253 |
-| 585 | ตำรวจ | tamruat | polisi | 999999 |
-| 586 | ตาลาย | talai | pusing | 10105 |
-| 587 | ตาวัน | ta wan | matahari | 999999 |
-| 588 | ตีเหล็กเมื่อแดง กินแกงเมื่อร้อน | ti elk muea daeng kin kaeng muea ron | pukul selagi besi panas | 999999 |
-| 589 | ถู | thu | gosok, menggosok | 3768 |
-| 590 | ถูก | thuk | benar | 80 |
-| 591 | ถูกต้อง | thuktong | benar | 669 |
-| 592 | ถึง | thueng | sampai | 49 |
-| 593 | ถุงลม | thungnm | air sac, air bag, alveolus | 9958 |
-| 594 | ถึงแก่กรรม | thuengkaekam | wafat | 5113 |
-| 595 | ถึงแก่พิราลัย | thuengkaephiralai | to die (to cease to live) | 19874 |
-| 596 | ถึงแก่อนิจกรรม | thuengkaeonitkam | to die (to cease to live) | 13718 |
-| 597 | ถึงแก่อสัญกรรม | thuengkaeosankam | to die (to cease to live) | 13861 |
-| 598 | ถนน | thanon | jalan | 564 |
-| 599 | ถ่ม | thom | ludah, meludah | 11946 |
-| 600 | ถุย | thui | ludah, meludah | 12794 |
-| 601 | ถลุง | thlung | to smelt | 10242 |
-| 602 | ถั่วดำ | thuadam | black bean | 15895 |
-| 603 | ถ้วยตวง | thuaituang | measuring cup | 10588 |
-| 604 | ถวาย | thwai | mempersembahkan | 1352 |
-| 605 | ถวายบังคมลา | thwaibangkm la | pamit | 999999 |
-| 606 | ถั่วเพาะ | thuapho | tauge | 999999 |
-| 607 | ถอก | thok | to draw back | 22290 |
-| 608 | ถอนหายใจ | thonhaichai | mendesah | 999999 |
-| 609 | ถอนหายใจยาว | thonhaichai yao | mengeluh | 999999 |
-| 610 | ถอนใจ | thonchai | mengeluh | 999999 |
-| 611 | ถ่อย | thoi | buruk | 15635 |
-| 612 | ถ้า | tha | kalau | 71 |
-| 613 | ถาก | thak | to scrape | 14030 |
-| 614 | ถาม | tham | bertanya | 198 |
-| 615 | ที่ | thi | di, pada | 4692 |
-| 616 | ทุก | thuk | setiap | 81 |
-| 617 | ทุกที | thukthi | setiap saat | 2446 |
-| 618 | ทักทาย | thakthai | menyapa | 2375 |
-| 619 | ทักษะ | thaksa | kemahiran | 2188 |
-| 620 | ทุกสิ่งทุกอย่าง | thuksingthukoing | segalanya | 3426 |
-| 621 | ทุกอย่าง | ทุกอย่าง | semua | 999999 |
-| 622 | ทั้ง | thang | seluruh | 14848 |
-| 623 | ทั้งคู่ | thangkhu | berdua | 1694 |
-| 624 | ทั้งหมด | thangmt | semua | 343 |
-| 625 | ทั้งหลาย | thanglai | semua | 762 |
-| 626 | ทิชชู | thitchu | tissue paper | 9396 |
-| 627 | ทุติ | thu ti | ripe | 2429 |
-| 628 | ที่นี่ | thini | di sini | 9 |
-| 629 | ทินกร | thinkn | matahari | 11956 |
-| 630 | ทันตแพทยศาสตร์ | thantphaetsat | dentistry | 14608 |
-| 631 | ที่นั่น | thinan | di sana | 10 |
-| 632 | ทุนนิยม | thunnim | kapitalisme | 1763 |
-| 633 | ทันสมัย | thantmai | modern | 1981 |
-| 634 | ที่น่าพอใจ | thi naphochai | memuaskan | 999999 |
-| 635 | ทีป | thip | island | 10703 |
-| 636 | ทิพย์ | thip | hari | 2600 |
-| 637 | ทุ่ม | thum | melempar | 718 |
-| 638 | ทมิฬ | thamin | tamil (people or language) | 8485 |
-| 639 | ที่มีอยู่มากมาย | thi mi yu makmai | banyak | 999999 |
-| 640 | ที่มา | thima | asal | 622 |
-| 641 | ทรง | throng | memegang | 215 |
-| 642 | ทรัพยสิทธิ | thrapsitthi | real right | 9901 |
-| 643 | ทรวง | thruang | hati | 6086 |
-| 644 | ที่ราบสูงโคราช | thirapsung khorat | Dataran Tinggi Khorat | 999999 |
-| 645 | ทราย | thrai | pasir | 1448 |
-| 646 | ทีละ | thila | satu per satu | 1998 |
-| 647 | ทวิ | thwi | dua | 4531 |
-| 648 | ทิวงคต | thiongkt | to die | 17504 |
-| 649 | ท่วม | ท่วม | banjir | 3719 |
-| 650 | ทิวา | thio | siang | 2308 |
-| 651 | ทวารวดี | thwaruadi | Kerajaan Dvaravati | 999999 |
-| 652 | ทั่วโลก | thualok | worldwide, global | 18491 |
-| 653 | ทั่วไป | thuapai | umum | 542 |
-| 654 | ทศ | thot | sepuluh | 4747 |
-| 655 | ทัศน | thatn | visual | 2738 |
-| 656 | ทัศนะ | thatna | pandangan | 2272 |
-| 657 | ทัศนาจร | thatnatn | to tour, to go sightseeing | 9869 |
-| 658 | ทศมี | thasami | tenth | 24374 |
-| 659 | ที่สุด | thisut | paling | 151 |
-| 660 | ทหาร | thahan | tentara | 502 |
-| 661 | ทื่อ | thue | tumpul | 6547 |
-| 662 | ท้อง | thong | perut | 1141 |
-| 663 | ทองขาว | thongkhao | white gold | 20401 |
-| 664 | ทองคำเปลว | thongkhampen | gold leaf | 15010 |
-| 665 | ท่องจำ | thongcham | learn by rote, memorize | 8792 |
-| 666 | ท้องฟ้า | thongfa | langit | 2414 |
-| 667 | ทอดถอนใจ | thotthonchai | mengeluh | 999999 |
-| 668 | ท่อน้ำ | thonam | water pipe | 7246 |
-| 669 | ทอม | thom | tomboy | 5061 |
-| 670 | ทอย | thoi | melempar | 375 |
-| 671 | ท่อไอเสีย | thoaisia | exhaust pipe | 10886 |
-| 672 | ทะนง | thanng | proud, arrogant, haughty | 8663 |
-| 673 | ทะลาย | thalai | cluster or bunch | 13053 |
-| 674 | ทะวาย | thawai | bearing out of season | 19420 |
-| 675 | ทะเล | thale | laut | 602 |
-| 676 | ทะเลสาบ | thalesap | danau | 4546 |
-| 677 | ทะเลหลวง | thaleluang | large lake | 17020 |
-| 678 | ทำ | tham | membuat | 43 |
-| 679 | ทาง | thang | jalan | 39 |
-| 680 | ทางการ | thangkan | resmi | 436 |
-| 681 | ทางคอนเซ็ปต์ | thang khonsep | konseptual | 999999 |
-| 682 | ทำงาน | thamngan | bekerja | 144 |
-| 683 | ทางเพศ | thangphet | seksual | 999999 |
-| 684 | ทำจมูกฟุดฟิด | tham chamuk futfit | menghidu | 999999 |
-| 685 | ทำด้วยความมั่นใจ | tham duai khwammanchai | dengan yakin | 999999 |
-| 686 | ทำด้วยความรู้สึกท่วมท้น | tham duai khwamrusuek thuamtn | sentimentil | 999999 |
-| 687 | ทำตัว | thamtua | berlaku | 999999 |
-| 688 | ทำตัวกร่าง | thamtua krang | menggertak | 999999 |
-| 689 | ทำตัวเป็นหุ่นเชิด | thamtua pen unchoet | kaki tangan | 999999 |
-| 690 | ทำตาหยี | tham tayi | memicingkan mata | 999999 |
-| 691 | ทำตาเหล่ | tham tahen | memicingkan mata | 999999 |
-| 692 | ทาน | than | makan, santap | 19178 |
-| 693 | ทำนบ | thamnp | water barrier: dam, dyke, barrage, etc | 13082 |
-| 694 | ท้าวพระยา | thaopraya | monarch | 14563 |
-| 695 | ทำอาหาร | thamahan | memasak | 999999 |
-| 696 | ทำเนียบ | thamniap | to compare | 2907 |
-| 697 | ทำเล่นๆ | thamlen | main-main | 999999 |
-| 698 | ทำเสียงขึ้นจมูก | tham siang khuen chamuk | mendengus | 999999 |
-| 699 | ทำให้ | thamhai | menyebabkan | 59 |
-| 700 | ทำให้ตื่น | thamhai tuen | membangunkan | 999999 |
-| 701 | ทำให้พอใจ | thamhai phochai | memuaskan | 999999 |
-| 702 | ทำให้หลับ | thamhai lap | menidurkan | 999999 |
-| 703 | ทำไม | thammai | kenapa | 309 |
-| 704 | ที่เต็มไปด้วย | thi tempdaiuai | penuh | 999999 |
-| 705 | ที่เป็นนามธรรม | thi pen namtam | abstrak | 999999 |
-| 706 | ที่เหมือนฟองน้ำ | thi emuen fongnam | seperti spons | 999999 |
-| 707 | ที่แท้จริง | thi thaetring | sejati | 999999 |
-| 708 | ที่ใด | thidai | di mana | 999999 |
-| 709 | ที่ไหน | thinai | di mana | 957 |
-| 710 | ธงชาติ | thangachati | national flag | 8478 |
-| 711 | ธิดา | thida | putri | 3693 |
-| 712 | ธรณี | thrani | bumi | 7256 |
-| 713 | ธานี | thani | kota | 2295 |
-| 714 | ธาร | than | stream | 4963 |
-| 715 | ธารายนต์ | tharain | air mancur | 999999 |
-| 716 | นิ้ | ni | ini | 999999 |
-| 717 | นก | nok | burung | 781 |
-| 718 | นักจัดรายการ | nakchatraikan | penyiar | 999999 |
-| 719 | นักถ่ายรูป | nakthairup | fotografer | 999999 |
-| 720 | นักทัศนาจร | nakthatnatn | wisatawan | 999999 |
-| 721 | นักบินอวกาศ | nakbinouakat | astronot | 999999 |
-| 722 | นักปล้น | nak plon | perampok | 999999 |
-| 723 | นักมานุษยวิทยา | nakmanutwitya | anthropologist | 15014 |
-| 724 | นักลงทุน | naknngthun | investor | 3242 |
-| 725 | นักเคลื่อนไหว | nak kheluenwai | aktivis | 999999 |
-| 726 | นักเดินทาง | nakdoenthang | pelancong | 999999 |
-| 727 | นักเต้นรำ | nak tenram | penari | 999999 |
-| 728 | นักเตะ | nakte | pemain sepak bola | 3836 |
-| 729 | นักเทนนิส | nakthennit | pemain tenis | 999999 |
-| 730 | นักเรียน | nakrian | siswa | 665 |
-| 731 | นักแต่งกลอน | nak taeng klon | penyair | 999999 |
-| 732 | นักแสดง | naksaetng | aktor | 3043 |
-| 733 | นั่ง | nang | duduk ( action, state ) | 237 |
-| 734 | นัดหมาย | natmai | menjadwalkan | 4431 |
-| 735 | นิติกรรม | nitikam | tindakan hukum | 748 |
-| 736 | นิติวิทยาศาสตร์ | nitiotyasat | forensic science | 11812 |
-| 737 | นที | nathi | sungai | 4426 |
-| 738 | นิธิ | nithi | treasury | 7696 |
-| 739 | นั่น | nan | itu | 323 |
-| 740 | นันทนาการ | nantnakan | rekreasi | 3826 |
-| 741 | นับ | nap | hitung, menghitung | 534 |
-| 742 | นพคุณ | naphakhun | pure gold | 11688 |
-| 743 | นพเคราะห์ | naphakhera | (ดาว~) nine astrological bodies | 21502 |
-| 744 | นภา | napha | langit | 4897 |
-| 745 | นม | nom | payudara | 1828 |
-| 746 | นมผึ้ง | nom phueng | royal jelly | 11986 |
-| 747 | นัมเบอร์ | namboe | number | 13128 |
-| 748 | นัยน์ | nai | mata | 21374 |
-| 749 | นิยาย | นิยาย | novel | 3304 |
-| 750 | นร | non | laki-laki | 5411 |
-| 751 | นว | no | sembilan | 6702 |
-| 752 | นวด | nuat | gosok, menggosok | 2460 |
-| 753 | นวดแป้ง | nuatpaeng | to thresh flour | 16454 |
-| 754 | นิวยอร์ก | nioyok | New York | 3770 |
-| 755 | นิศาบดี | nisapdi | bulan | 999999 |
-| 756 | นิสิต | nisit | mahasiswa | 2877 |
-| 757 | นอก | nok | luar | 457 |
-| 758 | นอกจาก | nokchak | kecuali | 475 |
-| 759 | นอง | nong | banjir | 371 |
-| 760 | น้องชาย | nongchai | adik | 2306 |
-| 761 | นอน | non | baring, berbaring | 342 |
-| 762 | นอนกรน | non kron | berdengkur | 16659 |
-| 763 | นอนคอพับ | non khophap | mengantuk | 999999 |
-| 764 | นอนหลับ | nonlap | tidur | 999999 |
-| 765 | นอนไม่หลับ | nonmhailap | sulit tidur | 999999 |
-| 766 | น้อย | noi | kecil | 159 |
-| 767 | นำ | nam | membawa | 999999 |
-| 768 | น้ำขึ้น | namkhuen | high tide | 6429 |
-| 769 | น้ำคร่ำ | namkram | amniotic fluid | 11724 |
-| 770 | น้ำค้างแข็ง | namkhangkhaeng | frost: frozen dew | 19579 |
-| 771 | นาง | nang | perempuan | 392 |
-| 772 | นางรม | nangnm | oyster | 11034 |
-| 773 | นางอาย | nangoai | slow loris | 24299 |
-| 774 | น้ำจิ้ม | namchim | nam chim: dipping sauce | 7907 |
-| 775 | น้ำตา | namta | air mata | 1617 |
-| 776 | น้ำตาล | namtan | cokelat | 999999 |
-| 777 | นำทาง | namthang | menunjuk jalan | 5019 |
-| 778 | นาน | nan | panjang | 244 |
-| 779 | นานา | nana | banyak | 2399 |
-| 780 | น้ำประสานทอง | namprasanthong | borax | 15990 |
-| 781 | นามธรรม | namtam | abstrak | 3494 |
-| 782 | น้ำมันพริก | namman phrik | minyak cabai | 999999 |
-| 783 | น้ำมันแร่ | namman rae | minyak mineral | 999999 |
-| 784 | นาย | nai | laki-laki | 94 |
-| 785 | น้ำย่อย | namyoi | digestive juice | 8714 |
-| 786 | นายอำเภอ | naiamphoe | camat | 4234 |
-| 787 | นายแพทย์ | naiphaet | dokter | 4100 |
-| 788 | นารี | nari | perempuan | 4668 |
-| 789 | น้ำลง | namnng | low tide | 7174 |
-| 790 | น้ำส้มพริกดอง | namtm phrikdong | cuka cabai | 999999 |
-| 791 | น้ำหนัก | namnak | berat | 999999 |
-| 792 | นำหน้า | namna | to precede, lead | 12183 |
-| 793 | นาฬิกา | nalika | jam | 1549 |
-| 794 | นาฬิกาข้อมือ | นาฬิกาข้อมือ | jam tangan | 999999 |
-| 795 | น้ำอ่อน | namon | soft water | 20462 |
-| 796 | น้ำเคย | namkhoei | sauce from shrimp paste | 14017 |
-| 797 | น้ำเงิน | namngoen | biru | 2737 |
-| 798 | น้ำเชื้อ | namchuea | sperma | 2175 |
-| 799 | น้ำแข็ง | namkhaeng | es | 2926 |
-| 800 | นิเทศศาสตร์ | nithetsat | communication arts | 5787 |
-| 801 | นิเวศน์ | niwet | residence, home | 7097 |
-| 802 | บ่ | b | tidak | 2669 |
-| 803 | บุ๊ก | buk | pesan tiket | 2468 |
-| 804 | บุคคล | bukkn | individu | 197 |
-| 805 | บุคคลธรรมดา | bukkntamda | natural person | 5495 |
-| 806 | บุคคลนิติสมมติ | bukknnititmmti | badan hukum | 999999 |
-| 807 | บุคคลล้มละลาย | bukknnmlalai | bangkrut | 999999 |
-| 808 | บุคคลล้มละลายทุจริต | bukknnmlalaithutrit | bangkrut curang | 999999 |
-| 809 | บุคลิกลักษณะ | bukliklaktna | personality | 8301 |
-| 810 | บึง | bueng | kolam | 3812 |
-| 811 | บังตา | bangta | blind | 12995 |
-| 812 | บัญชาการ | banchakan | to command | 7326 |
-| 813 | บุญหนักศักดิ์ใหญ่ | bunnaksakhain | high in rank and authority | 16232 |
-| 814 | บุณฑริก | buntrik | white lotus | 21860 |
-| 815 | บัด | bat | classifier for times, occasions | 3654 |
-| 816 | บิดา | bida | ayah | 1258 |
-| 817 | บุตรี | butri | daughter | 1287 |
-| 818 | บทกวี | bathakwi | puisi | 999999 |
-| 819 | บทบัญญัติ | bathabanyati | ketentuan | 1076 |
-| 820 | บิน | bin | terbang | 1044 |
-| 821 | บนพื้นฐานความจริง | bon phuenthan khwamtring | objektif | 999999 |
-| 822 | บันได | bandai | tangga | 1576 |
-| 823 | บีบ | bip | peras, memeras | 2466 |
-| 824 | บีบน้ำตา | bipnamta | meneteskan air mata | 999999 |
-| 825 | บูรี | buri | kota | 1531 |
-| 826 | บริติช | britit | british | 11975 |
-| 827 | บรรณ | ban | literature, writing, books | 9531 |
-| 828 | บรรณารักษศาสตร์ | banaraktsat | library science | 26347 |
-| 829 | บรรดาศักดิ์ | badasak | noble rank | 6850 |
-| 830 | บรรทม | batm | tidur | 6919 |
-| 831 | บุรุษ | burut | laki-laki | 3152 |
-| 832 | บริษัท | brisat | perusahaan | 339 |
-| 833 | บริสุทธิ์ | บริสุทธิ์ | suci | 1917 |
-| 834 | บริหาร | brihan | mengelola | 424 |
-| 835 | บ้วน | buan | to spit out | 11272 |
-| 836 | บวม | buam | bengkak | 146 |
-| 837 | บุหรง | bunng | burung | 19483 |
-| 838 | บุหลัน | bulan | bulan | 17756 |
-| 839 | บอก | bok | kata, berkata | 97 |
-| 840 | บอดี้ | bodi | body (of a vehicle or human) | 8023 |
-| 841 | บ่อย ๆ | บ่อย ๆ | sering | 999999 |
-| 842 | บอส | bot | bos | 7545 |
-| 843 | บ้า | ba | gila | 738 |
-| 844 | บ้าง | bang | beberapa | 200 |
-| 845 | บาด | bat | potong, memotong | 6636 |
-| 846 | บาท | bat | kaki | 258 |
-| 847 | บ้าน | ban | rumah | 113 |
-| 848 | บาศก์ | bat | mati | 20391 |
-| 849 | ปี | pi | tahun | 64 |
-| 850 | ปีก | pik | sayap | 2614 |
-| 851 | ปกติ | pakati | biasanya | 421 |
-| 852 | ปกป้อง | ปกป้อง | melindungi | 1913 |
-| 853 | ปีกลาย | piklai | last year | 11957 |
-| 854 | ปักษี | paksi | burung | 15669 |
-| 855 | ปักษิน | paksin | burung | 24226 |
-| 856 | ปักษา | paksa | burung | 19883 |
-| 857 | ปัง | pang | roti | 3278 |
-| 858 | ปัจฉิม | patchim | west | 16419 |
-| 859 | ปัจเจกชน | patchektn | individu | 999999 |
-| 860 | ปัจเจกบุคคล | patchekbukkn | individualis | 3801 |
-| 861 | ปัญหา | panha | masalah | 118 |
-| 862 | ปฏิกรณ์ | patikn | reactor | 15036 |
-| 863 | ปฏิกูล | patikun | rotten thing | 16069 |
-| 864 | ปฏิบัติ | patibati | melaksanakan | 271 |
-| 865 | ปฏิปักษ์ | patipak | antagonist, adversary | 6016 |
-| 866 | ปฏิสังขรณ์ | patisangkn | to repair | 10133 |
-| 867 | ปฏิเสธ | ปฏิเสธ | menolak | 1032 |
-| 868 | ปฐพี | pathaphi | bumi | 12559 |
-| 869 | ปิด | pit | menutup | 549 |
-| 870 | ปิตุฆาต | pitukhat | patricide: killing of one's father | 21922 |
-| 871 | ปิตุจฉา | pitutcha | (พระ~) paternal aunt | 20176 |
-| 872 | ปิตร | pitn | ayah | 999999 |
-| 873 | ปิตุลา | pitula | (พระ~, พระราช~) paternal uncle | 18687 |
-| 874 | ปัทมราช | patmrat | ruby | 23852 |
-| 875 | ปูนปลาสเตอร์ | punplattoe | plaster of paris | 17694 |
-| 876 | ปืนลม | puennm | air gun | 21832 |
-| 877 | ปั้นหยา | panya | building with hipped roof | 21793 |
-| 878 | ปีบ | pip | tree jasmine: millingtonia hortensis | 4968 |
-| 879 | ปมด้อย | pamadoi | inferiority complex | 6956 |
-| 880 | ปริญญาบัตร | prinyabatn | degree certificate | 10577 |
-| 881 | ปรินิพพาน | prinipphan | death (of a buddha or arhat) | 10974 |
-| 882 | ประ | pra | emphasising prefix | 952 |
-| 883 | ประกันชีวิต | prakanchiwit | life insurance | 8895 |
-| 884 | ประกวด | prakuat | berlomba | 2387 |
-| 885 | ประคบ | prakp | to message with a compress | 9499 |
-| 886 | ประจำ | pracham | rutin | 310 |
-| 887 | ประชด | pratt | sindir | 4663 |
-| 888 | ประชุม | prachum | berkumpul | 290 |
-| 889 | ประตู | pratu | pintu | 524 |
-| 890 | ประตูน้ำ | pratunam | lock (as in a canal), watergate | 10483 |
-| 891 | ประนีประนอม | pranipranom | to compromise | 10044 |
-| 892 | ประพฤติตัว | praphrueti tua | berlaku | 999999 |
-| 893 | ประมูล | pramun | lelang | 2702 |
-| 894 | ประมวลกฎหมาย | pramuanktmai | kitab undang-undang | 2528 |
-| 895 | ประมาณ | praman | kira-kira | 353 |
-| 896 | ประสิทธิผล | prasitthipn | effectiveness | 8781 |
-| 897 | ประสิทธิภาพ | prasitthiphap | efisiensi | 864 |
-| 898 | ประสาท | ประสาท | saraf | 1614 |
-| 899 | ประเด็น | praden | isu | 678 |
-| 900 | ประเทศ | prathet | negara | 77 |
-| 901 | ปรากฏ | prakt | muncul | 334 |
-| 902 | ปราจีน | prachin | tua | 6977 |
-| 903 | ปราชญ์ | prat | learned man, scholar | 5449 |
-| 904 | ปราณ | pran | napas | 9179 |
-| 905 | ปลุก | pluk | membangunkan | 2563 |
-| 906 | ปลั๊กอเนกประสงค์ | plak nekpratng | colokan serbaguna | 999999 |
-| 907 | ปลิ้น | plin | membalikkan | 4248 |
-| 908 | ปล่อย | ploi | melepas | 512 |
-| 909 | ปลา | pla | ikan | 515 |
-| 910 | ปลาย | plai | ujung | 673 |
-| 911 | ปั่ว | pua | laki-laki | 18513 |
-| 912 | ปวด | puat | sakit | 1419 |
-| 913 | ป่วย | puai | sakit | 1607 |
-| 914 | ปา | pa | lempar, melempar | 1326 |
-| 915 | ปาก | pak | mulut | 444 |
-| 916 | ปากกา | pakka | pena | 4120 |
-| 917 | ปากสว่าง | paktwang | loose-lipped: given to indiscreet talk | 23339 |
-| 918 | ป่าย | pai | memanjat | 1817 |
-| 919 | ป้ายรถเมล์ | paintme | halte bus | 999999 |
-| 920 | ผู้ | phu | manusia | 33 |
-| 921 | ผูก | phuk | ikat, mengikat | 1759 |
-| 922 | ผู้กระทำเหตุการณ์ | phukratham etukan | penyebab | 999999 |
-| 923 | ผู้ก่อให้เกิดเหตุการณ์ | phu kohaikoet etukan | penyebab | 999999 |
-| 924 | ผู้คน | phukn | orang-orang | 873 |
-| 925 | ผิง | phing | menghangatkan diri | 3912 |
-| 926 | ผงฟู | phangafu | baking powder | 20797 |
-| 927 | ผู้ชาย | phuchai | laki-laki | 474 |
-| 928 | ผีซ้ำด้ำพลอย | phisamdamploi | misfortunes never come singly | 25056 |
-| 929 | ผิด | phit | salah | 241 |
-| 930 | ผัดไทย | phatthai | Pad Thai | 999999 |
-| 931 | ผม | phom | rambut | 45 |
-| 932 | ผยอง | phayong | to be arrogant, haughty | 11084 |
-| 933 | ผล | phon | hasil | 24496 |
-| 934 | ผลัก | phlak | dorong, mendorong | 3029 |
-| 935 | ผลัดขน | phlat khon | bersalin kulit | 999999 |
-| 936 | ผลิต | phlit | memproduksi | 264 |
-| 937 | ผลไม้ | phlamai | buah | 1676 |
-| 938 | ผัว | phua | suami | 2646 |
-| 939 | ผัวะ | phua | the sound of whipping or slapping | 10438 |
-| 940 | ผู้สื่อข่าว | phusuekhao | wartawan | 2021 |
-| 941 | ผู้หญิง | phuying | perempuan | 291 |
-| 942 | ผู้หญิงยิงเรือ | phuyingyingruea | perempuan | 20877 |
-| 943 | ผู้อื่น | phuuen | orang lain | 4394 |
-| 944 | ผ่อนลมหายใจ | phon lamahaichai | menghembuskan napas | 999999 |
-| 945 | ผ่อนลมหายใจหนัก | phon lamahaichai nak | mendesah | 999999 |
-| 946 | ผอม | phom | tipis | 3483 |
-| 947 | ผ่า | pha | belah, membelah | 3069 |
-| 948 | ผาก | phak | forehead | 17718 |
-| 949 | ผ้าห่ม | pham | selimut | 999999 |
-| 950 | ผ้าเช็ดตัว | phachettua | handuk | 8720 |
-| 951 | ผู้เฒ่า | phuthao | orang tua | 3308 |
-| 952 | ผู้เป็นสาเหตุ | phu pensahetu | penyebab | 999999 |
-| 953 | ผู้แต่ง | phutaeng | penulis | 2236 |
-| 954 | ผู้แทนราษฎร | phuthaenrattn | member of a house of representatives | 7754 |
-| 955 | ผู้ใด | phudai | siapa | 11 |
-| 956 | ผู้ใหญ่บ้าน | phuhainban | kepala desa | 4475 |
-| 957 | ผีไม่มีศาล | phimmaisan | homeless person | 25179 |
-| 958 | ฝน | fon | hujan | 821 |
-| 959 | ฝุ่นละออง | funlaong | particulate matter | 6350 |
-| 960 | ฝีปาก | fipak | verbal skill, oratory skill | 10520 |
-| 961 | ฝีมือ | fimue | keterampilan | 1180 |
-| 962 | ฝรั่งเศส | frangset | Prancis | 1137 |
-| 963 | ฝ่าย | fai | pihak | 2933 |
-| 964 | ฝ่ายซ้าย | faisai | sayap kiri | 5067 |
-| 965 | พี่ | phi | kakak | 9934 |
-| 966 | พัก | phak | beristirahat | 548 |
-| 967 | พักผ่อน | phakphon | beristirahat | 1923 |
-| 968 | พุง | phung | perut | 5461 |
-| 969 | พังพาน | phangphan | hood | 19944 |
-| 970 | พิจิก | phichik | scorpion | 10176 |
-| 971 | พืช | phuet | tumbuhan | 937 |
-| 972 | พีชคณิต | phitknit | aljabar | 18970 |
-| 973 | พีซี | phisi | personal computer | 9178 |
-| 974 | พัฒนา | phatna | mengembangkan | 165 |
-| 975 | พูด | phut | kata, berkata | 112 |
-| 976 | พูดคุย | phutkhui | berbicara | 1627 |
-| 977 | พุทธศักราช | phuttsakrat | Era Buddha | 3726 |
-| 978 | พ้น | phon | lepas | 744 |
-| 979 | พนักงานรักษาพระอัยการ | phanakngan raksa phra aikan | jaksa penuntut | 999999 |
-| 980 | พนักงานอัยการ | phanakngan aikan | jaksa | 4423 |
-| 981 | พันธุกรรม | phanthukam | genetika | 3689 |
-| 982 | พนา | phana | forest | 9503 |
-| 983 | พื้นเสีย | phuensia | to be angry | 21249 |
-| 984 | พบ | phop | bertemu | 153 |
-| 985 | พบปะ | phabapa | bertemu | 3590 |
-| 986 | พุ่มพวง | phumphuang | perempuan | 14988 |
-| 987 | พยัคฆ์ | phayak | tiger | 10944 |
-| 988 | พรุ่งนี้ | phrungni | besok | 1840 |
-| 989 | พร้อม | phrom | siap | 273 |
-| 990 | พระอาทิตย์ | phraathit | matahari, surya | 999999 |
-| 991 | พรำ | phram | to drizzle | 6180 |
-| 992 | พรากผู้เยาว์ | phrakphuyao | minor deprivation | 14905 |
-| 993 | พิราลัย | phiralai | death | 21294 |
-| 994 | พร้าว | phrao | kelapa | 5197 |
-| 995 | พรีเซ็นเตอร์ | phrisentoe | presenter | 16687 |
-| 996 | พฤกษชาติ | phruektchati | tumbuhan | 15165 |
-| 997 | พฤกษา | phrueksa | pohon | 10024 |
-| 998 | พลิก | phlik | belok, berbelok | 1970 |
-| 999 | พลบ | phlop | dusk, twilight | 10828 |
-| 1000 | พลับพลึง | phlapplueng | white spider lily (crinum asiaticum) | 17991 |
-| 1001 | พลาย | phlai | male | 7718 |
-| 1002 | พลาสเตอร์ | phlattoe | plaster | 15240 |
-| 1003 | พวก | phuak | kelompok | 191 |
-| 1004 | พวกคุณ | phuakkhun | kalian | 5 |
-| 1005 | พวกมัน | phuak man | mereka | 6 |
-| 1006 | พวกเขา | phuakkhao | mereka | 662 |
-| 1007 | พวกเรา | phuakrao | kami ( exclusive ), kita ( inclusive ) | 929 |
-| 1008 | พ่วงพี | phuangphi | fat | 19160 |
-| 1009 | พสก | phasok | subject (of a sovereign) | 20464 |
-| 1010 | พิหค | phik | burung | 999999 |
-| 1011 | พ่อ | pho | ayah | 217 |
-| 1012 | พอง | phong | bengkak, membengkak | 4087 |
-| 1013 | พ่องตาย | pho ng tai | seruan kemarahan | 999999 |
-| 1014 | พอประมาณ | phopraman | cukup | 9089 |
-| 1015 | พ่อแม่ | phomae | orang tua | 785 |
-| 1016 | พะยูง | phayung | thailand rosewood (dalbergia cochinchinensis) | 13210 |
-| 1017 | พา | pha | membawa | 367 |
-| 1018 | พาชี | phachi | horse | 19126 |
-| 1019 | พาทย์ | phat | musical instrument | 19031 |
-| 1020 | พาล | phan | body hair | 5187 |
-| 1021 | พาหุ | phahu | arm (upper limb of the body) | 16788 |
-| 1022 | พาฬมฤค | phanmruek | binatang buas | 999999 |
-| 1023 | พิโรธ | phirot | to be angry | 10894 |
-| 1024 | ฟักทอง | fakthong | pumpkin | 9271 |
-| 1025 | ฟักเหลือง | fakhelueng | labu | 999999 |
-| 1026 | ฟัง | fang | dengar, mendengar | 247 |
-| 1027 | ฟังดู | fang du | to sound, seem, appear | 3383 |
-| 1028 | ฟุต | fut | kaki | 4041 |
-| 1029 | ฟัน | fan | gigi | 1398 |
-| 1030 | ฟันน้ำนม | fannamnm | milk tooth | 15206 |
-| 1031 | ฟืม | fuem | reed (of a loom) | 16963 |
-| 1032 | ฟ้า | fa | langit | 729 |
-| 1033 | ฟาน | fan | barking deer (muntiacus muntjak) | 10092 |
-| 1034 | ฟ้าผ่า | fapha | lightning | 7372 |
-| 1035 | ฟาย | fai | to scoop with hand | 10638 |
-| 1036 | ภู่ | phu | lebah kayu | 2542 |
-| 1037 | ภิตติ | phitti | dinding | 999999 |
-| 1038 | ภูตผี | phutphi | hantu | 999999 |
-| 1039 | ภูมิคุ้มกัน | phumikhumkan | kekebalan | 5271 |
-| 1040 | ภูมิศาสตร์การเมือง | phumisatkanmueang | political geography | 23374 |
-| 1041 | ภรรยา | phaya | istri | 1009 |
-| 1042 | ภวังค์ | phwang | trance | 7267 |
-| 1043 | ภาคยานุวัติสาร | phakyanuwati san | instrumen akresi | 999999 |
-| 1044 | ภาพปลากรอบ | phap pla krop | ilustrasi | 999999 |
-| 1045 | ภาพพจน์ | phapp | majas | 4460 |
-| 1046 | ภายนอก | phainok | luar | 888 |
-| 1047 | ภายหลัง | phailang | kemudian | 1033 |
-| 1048 | ภารยทรัพย์ | phantrap | servient property | 21495 |
-| 1049 | ภารวี | pha rwi | matahari | 999999 |
-| 1050 | ภาษา | phasa | bahasa | 227 |
-| 1051 | ภาษาจีนกวางตุ้ง | phasachin kwangtung | bahasa Kanton | 999999 |
-| 1052 | ภาส | phat | light | 14116 |
-| 1053 | ภาสน์ | phat | pidato | 999999 |
-| 1054 | ภูเขา | phukhao | gunung | 2153 |
-| 1055 | มี | mi | ada | 6 |
-| 1056 | มูก | muk | bisu | 274 |
-| 1057 | มุขยประโยค | mukprayok | main clause | 25395 |
-| 1058 | มีความประพฤติ | mi khwampraphrueti | berlaku | 999999 |
-| 1059 | มึง | mueng | kamu, engkau, kau, Anda | 1879 |
-| 1060 | มุ่งมาด | mungmat | to desire | 16272 |
-| 1061 | มังส | mangt | meat | 20932 |
-| 1062 | มัจฉา | matcha | ikan | 10162 |
-| 1063 | มีชู้ | michu | to commit adultery | 10923 |
-| 1064 | มัชชาระ | matchara | kucing | 999999 |
-| 1065 | มัด | mat | ikat, mengikat | 2963 |
-| 1066 | มีดพับสวิส | mitphap swit | pisau lipat Swiss | 999999 |
-| 1067 | มืดฟ้ามัวดิน | muetfamuadin | in a very large number | 19145 |
-| 1068 | มัตถลุงค์ | mattlung | otak | 999999 |
-| 1069 | มติมหาชน | matimhatn | a public opinion | 9951 |
-| 1070 | มัธยฐาน | matthan | median | 14590 |
-| 1071 | มัธยมศึกษา | matmsueksa | pendidikan menengah | 3714 |
-| 1072 | มน | mon | bulat | 190 |
-| 1073 | มั่นคง | mankng | kokoh | 819 |
-| 1074 | มนุษย์ | มนุษย์ | manusia | 261 |
-| 1075 | มนุษยศาสตร์ | manutsat | humanities (academic discipline) | 9017 |
-| 1076 | มนุษยสัมพันธ์ | manutsamphan | human relations | 8375 |
-| 1077 | มั่นหมาย | manmai | to aim | 12872 |
-| 1078 | มันเลือดนก | man lueatnk | ubi ungu | 999999 |
-| 1079 | มีพฤติกรรม | mi phruetikam | berlaku | 999999 |
-| 1080 | มุม | mum | sudut | 728 |
-| 1081 | มุมแหลม | mumhaenm | acute angle | 18808 |
-| 1082 | มั้ย | มั้ย | apakah | 710 |
-| 1083 | มรณกรรม | mranakam | death | 13510 |
-| 1084 | มรณภาพ | mranaphap | death | 9658 |
-| 1085 | มรสุม | mrasum | monsoon | 7350 |
-| 1086 | มราฐี | m ra thi | bahasa Marathi | 999999 |
-| 1087 | มูล | mun | kotoran | 2508 |
-| 1088 | มลาบรี | m lap ri | suku Mlabri | 999999 |
-| 1089 | มัว | mua | kabur | 2190 |
-| 1090 | มวน | muan | true bug | 3783 |
-| 1091 | มุสา | musa | to lie, to tell a lie | 16022 |
-| 1092 | มหิงส์ | mahing | water buffalo | 23245 |
-| 1093 | มหัศจรรย์ | mahattan | keajaiban | 3453 |
-| 1094 | มหา | maha | agung | 860 |
-| 1095 | มหาสมุทร | mahatmutn | laut | 3548 |
-| 1096 | มือ | mue | tangan | 254 |
-| 1097 | มอง | mong | melihat | 16827 |
-| 1098 | มองหา | มองหา | mencari | 999999 |
-| 1099 | มองเห็น | monghen | melihat | 1088 |
-| 1100 | มอบ | มอบ | menyerahkan | 1188 |
-| 1101 | มือบอน | muebon | causing or given to vandalism | 16311 |
-| 1102 | มือปืน | muepuen | gunman: killer armed with a gun | 6766 |
-| 1103 | มือฝรั่ง | mue frang | kaki | 999999 |
-| 1104 | ม่อย | moi | to feel sleepy | 16193 |
-| 1105 | มอเตอร์ไซค์ | motoesai | motor | 4270 |
-| 1106 | มะ | ma | question particle | 1977 |
-| 1107 | มะดัน | madan | madan fruit (garcinia schomburgkiana) | 11920 |
-| 1108 | มะละกอ | malako | papaya | 8003 |
-| 1109 | มะไฟ | mafai | burmese grape, baccaurea ramiflora | 16293 |
-| 1110 | มา | ma | datang | 14 |
-| 1111 | มาก | mak | sangat | 36 |
-| 1112 | มากมาย | makmai | banyak | 554 |
-| 1113 | มาจาก | machak | berasal dari | 999999 |
-| 1114 | มาตุ | matu | ibu | 6998 |
-| 1115 | มาตุฆาต | matukhat | matricide: killing of one's mother | 20389 |
-| 1116 | มาตรการ | matnkan | langkah | 1039 |
-| 1117 | มาตรา | matra | pasal | 168 |
-| 1118 | มาตราส่วน | matrasuan | skala | 5240 |
-| 1119 | มาตุลา | matula | (พระ~, พระราช~) maternal uncle | 25900 |
-| 1120 | มาถึง | มาถึง | tiba | 999999 |
-| 1121 | มาย | mai | to measure out, count, calculate | 5840 |
-| 1122 | มารดา | manda | ibu | 1289 |
-| 1123 | มาส | mat | bulan | 4710 |
-| 1124 | ม้าเร็ว | mareo | horse-mounted dispatch rider | 14640 |
-| 1125 | มาเลศ | ma let | kucing Korat | 999999 |
-| 1126 | มีเงิน | mingoen | punya uang | 999999 |
-| 1127 | มีโชค | michok | beruntung | 999999 |
-| 1128 | มโน | mano | hati | 3831 |
-| 1129 | มโนกรรม | manokam | the action of mind | 12293 |
-| 1130 | มโนธรรม | มโนธรรม | hati nurani | 11529 |
-| 1131 | มโนภาพ | manophap | imagination, imagery | 7361 |
-| 1132 | มโหระทึก | mahorathuek | đông sơn drum | 17857 |
-| 1133 | ยักยอก | yakyok | embezzlement | 9660 |
-| 1134 | ยัง | yang | masih | 42 |
-| 1135 | ยังคง | yangkng | masih | 510 |
-| 1136 | ยิ่งใหญ่ | yinghain | agung | 1557 |
-| 1137 | ยังไง | yangngai | bagaimana | 479 |
-| 1138 | ยึดอำนาจ | yuedonat | to seize power | 6289 |
-| 1139 | ยุทธ์ | yut | peperangan | 3136 |
-| 1140 | ยืน | yuen | diri, berdiri ( action, state ) | 422 |
-| 1141 | ยืนกราน | yuenkran | to insist | 8644 |
-| 1142 | ยนตร์ | yon | motion | 13152 |
-| 1143 | ยิ้ม | yim | tersenyum | 448 |
-| 1144 | ยิมนาสติก | yimnattik | gymnastics | 14811 |
-| 1145 | ยิ้มย่อง | yimyong | to smile pleasantly | 14516 |
-| 1146 | ยัวะ | yua | to be angry | 15427 |
-| 1147 | ยิหวา | yiwa | hati | 26262 |
-| 1148 | ย่อ | yo | memendekkan | 2421 |
-| 1149 | ยอดเขา | yotkhao | puncak gunung | 999999 |
-| 1150 | ยอดเยี่ยม | yotyiam | luar biasa | 4066 |
-| 1151 | ยอมความ | yomkwam | to compound | 9605 |
-| 1152 | ยอมงอ ไม่ยอมหัก | yom ngo mai yom ak | lebih baik menunduk daripada patah | 999999 |
-| 1153 | ยอมแพ้ | yomphae | menyerah | 999999 |
-| 1154 | ยา | ya | obat | 260 |
-| 1155 | ยาก | ยาก | sulit | 460 |
-| 1156 | ยางใน | yangnai | ban dalam | 999999 |
-| 1157 | ยาน | yan | kendaraan | 2151 |
-| 1158 | ย่าม | yam | tas | 835 |
-| 1159 | ย่ำยี | yamyi | menindas | 727 |
-| 1160 | ยาว | yao | panjang | 378 |
-| 1161 | ยาวนาน | yaonan | panjang | 2010 |
-| 1162 | รู้ | ru | tahu, mengetahui | 88 |
-| 1163 | รัก | rak | mencintai | 203 |
-| 1164 | รุกฆาต | rukkhat | skak mati | 19330 |
-| 1165 | รกทึบ | rok thuep | lebat | 999999 |
-| 1166 | รักเพศเดียวกัน | rak phet diaokan | homoseksualitas | 999999 |
-| 1167 | รุ้งกินน้ำ | rungkinnam | pelangi | 999999 |
-| 1168 | รังสีอัลตราไวโอเลต | rangsi antraoaiolet | sinar ultraviolet | 999999 |
-| 1169 | รู้จัก | ruchak | kenal | 346 |
-| 1170 | รัฐกันชน | ratkantn | negara penyangga | 999999 |
-| 1171 | รณ | ron | berperang | 4644 |
-| 1172 | รด | รด | menyiram | 3299 |
-| 1173 | รู้ตัว | rutua | menyadari | 1686 |
-| 1174 | รถ | rot | mobil | 245 |
-| 1175 | รถจักรยาน | รถจักรยาน | sepeda | 8017 |
-| 1176 | รถเมล์ | rathame | bus | 3406 |
-| 1177 | รถโดยสารประจำทาง | รถโดยสารประจําทาง | bus umum | 16488 |
-| 1178 | รถไฟ | rathafai | kereta | 1649 |
-| 1179 | รื่น | ruen | gembira | 607 |
-| 1180 | รุ่นพี่ | runphi | senior | 999999 |
-| 1181 | รบ | rop | kelahi, berkelahi | 1951 |
-| 1182 | รับจ้าง | rapchang | bekerja upahan | 2591 |
-| 1183 | รับรอง | รับรอง | menjamin | 1036 |
-| 1184 | รูปทรง | ruptnng | bentuk | 2479 |
-| 1185 | รมย์ | rom | pleasure, delight | 5603 |
-| 1186 | รร | รร | sekolah | 15197 |
-| 1187 | รวง | ruang | telinga | 6128 |
-| 1188 | รวดเร็ว | ruatreo | cepat | 907 |
-| 1189 | ร่วม | ruam | bersama | 164 |
-| 1190 | รวย | ruai | kaya | 2343 |
-| 1191 | รวิวาร | rwion | sunday | 22517 |
-| 1192 | รู้สึก | rusuek | merasa | 234 |
-| 1193 | รู้สึกตัว | rusuektua | sadar | 999999 |
-| 1194 | รอ | ro | menunggu | 428 |
-| 1195 | ร้อง | rong | nyanyi, bernyanyi | 584 |
-| 1196 | รองเท้า | rongthao | sepatu | 1577 |
-| 1197 | ร้องไห้ | ronghai | menangis | 1483 |
-| 1198 | ร้อน | ron | hangat | 519 |
-| 1199 | รอบ | rop | putaran | 338 |
-| 1200 | รอมร่อ | romro | very nearly | 12637 |
-| 1201 | ระดับ | radap | tingkat | 175 |
-| 1202 | ระบุ | rabu | menentukan | 627 |
-| 1203 | ระบบ | rapp | sistem | 24793 |
-| 1204 | ระยะทาง | rayathang | jarak | 2360 |
-| 1205 | ระหว่าง | rawang | antara | 128 |
-| 1206 | ราก | rak | akar | 2539 |
-| 1207 | รากไม้ | rak mai | akar | 999999 |
-| 1208 | ราคา | rakha | harga | 289 |
-| 1209 | ร่าง | rang | bentuk | 433 |
-| 1210 | ร่างกาย | rangkai | tubuh | 538 |
-| 1211 | ราชการ | ratkan | pemerintahan | 379 |
-| 1212 | ราชธานี | ratthani | ibu kota | 4526 |
-| 1213 | ราชย์ | rat | royal office, dignity, or wealth | 7630 |
-| 1214 | ราชอาณาจักร | rachonachakn | kerajaan | 1734 |
-| 1215 | ราชอาณาจักรไทย | rachonachakn thai | Kerajaan Thailand | 999999 |
-| 1216 | ราชา | racha | raja | 2344 |
-| 1217 | ราชาศัพท์ | rachasap | royal vocabulary | 9564 |
-| 1218 | ร้าน | ran | toko | 350 |
-| 1219 | รามัญ | raman | mon: ethnic group from myanmar | 13943 |
-| 1220 | ราย | rai | kasus | 416 |
-| 1221 | ร้ายกาจ | raikat | buruk | 6072 |
-| 1222 | รำไทย | ramthai | tari Thailand | 999999 |
-| 1223 | ฤกษณะ | rueakasana | penglihatan | 999999 |
-| 1224 | ฤๅทัย | ruethai | hati | 999999 |
-| 1225 | ลูก | luk | anak | 147 |
-| 1226 | ลูกกบ | lukkp | berudu | 999999 |
-| 1227 | ลุกขึ้น | lukkhuen | bangkit | 999999 |
-| 1228 | ลูกชาย | lukchai | anak laki-laki | 1216 |
-| 1229 | ลึกซึ้ง | lueksueng | mendalam | 2111 |
-| 1230 | ลูกผู้ชาย | lukphuchai | able-bodied man | 6551 |
-| 1231 | ลึกลับ | lueklap | misterius | 4149 |
-| 1232 | ลูกลา | luk la | foal (young donkey) | 7288 |
-| 1233 | ลักษมี | laktmi | (พระ, พระแม่~) lakshmi | 13556 |
-| 1234 | ลูกเต๋า | luktao | mati | 12684 |
-| 1235 | ลูกแก้วหิมะ | lukkaeo ima | bola salju | 999999 |
-| 1236 | ลูกไก่ | lukkai | chick, baby chicken | 9043 |
-| 1237 | ลิควิด | likwit | correction fluid | 25653 |
-| 1238 | ลง | long | turun | 16388 |
-| 1239 | ลิงลม | lingnm | slow loris | 16714 |
-| 1240 | ลัด | lat | memotong | 263 |
-| 1241 | ลิ้น | lin | lidah | 2101 |
-| 1242 | ลิ้นทะเล | linthale | cuttlefish bone | 20159 |
-| 1243 | ลั่นไก | lankai | to pull the trigger | 13505 |
-| 1244 | ลบหลู่ | labahlu | to show disrespect | 9507 |
-| 1245 | ลม | lom | angin | 880 |
-| 1246 | ลมหายใจ | lamahaichai | napas | 2140 |
-| 1247 | ลีลาศ | lilat | ballroom dance | 9535 |
-| 1248 | ล้วน | luan | seluruhnya | 950 |
-| 1249 | ลอกคราบ | lokkrap | bersalin kulit | 13387 |
-| 1250 | ล่อง | long | mengalir | 704 |
-| 1251 | ลือชา | luecha | to make one famous | 13507 |
-| 1252 | ลอนดอน | london | London | 3140 |
-| 1253 | ลอย | loi | apung, mengapung | 1143 |
-| 1254 | ละมุน | lamun | halus | 193 |
-| 1255 | ละหุ่ง | lahung | castor oil plant, ricinus communis | 17741 |
-| 1256 | ล่า | la | buru, berburu | 1133 |
-| 1257 | ลาก | lak | tarik, menarik | 1820 |
-| 1258 | ลาก่อน | lakon | sampai jumpa | 999999 |
-| 1259 | ล้าง | lang | cuci, mencuci | 1112 |
-| 1260 | ล่าม | lam | ikat, mengikat | 5589 |
-| 1261 | ลายมือชื่อ | laimuechue | tanda tangan | 3852 |
-| 1262 | ลายสือ | laisue | letter (of the alphabet) | 11141 |
-| 1263 | ลาวลุ่ม | lao lum | suku Lao Loum | 999999 |
-| 1264 | ลาวสูง | lao sung | suku Lao Sung | 999999 |
-| 1265 | ลาวหล่ม | lao lom | suku Lao Lom | 999999 |
-| 1266 | ลาวเทิง | lao thoeng | suku Lao Theung | 999999 |
-| 1267 | ลาวเบิ้ง | lao boeng | suku Lao Bueng | 999999 |
-| 1268 | ล่ำสัน | lamsan | strong | 10730 |
-| 1269 | วก | wok | to turn back | 5210 |
-| 1270 | วิกรม | wiknm | courage | 13676 |
-| 1271 | วิกล | wikn | abnormal, strange | 12663 |
-| 1272 | วิ่ง | wing | berlari | 565 |
-| 1273 | วงจรปิด | wangachrapit | closed circuit | 7770 |
-| 1274 | วิงเวียน | wingwian | to feel dizzy | 9551 |
-| 1275 | วจี | wachi | speech, word | 10634 |
-| 1276 | วจีกรรม | wachikam | the action of speech | 14420 |
-| 1277 | วิชาชีพ | wichachip | profesi | 956 |
-| 1278 | วัฒนะ | watna | development, progress | 7315 |
-| 1279 | วดี | wadi | pagar | 390 |
-| 1280 | วีดิทัศน์ | widithat | video | 999999 |
-| 1281 | วิตก | witk | khawatir | 3914 |
-| 1282 | วิตกกังวล | witkkanguan | be anxious, have an anxiety disorder | 3430 |
-| 1283 | วัตถุ | watthu | benda | 958 |
-| 1284 | วิทยุ | wityu | radio | 1463 |
-| 1285 | วิธีการ | withikan | metode | 370 |
-| 1286 | วัน | wan | hari | 82 |
-| 1287 | วัน ๑ | wan | Minggu | 999999 |
-| 1288 | วัน ๒ | wan | Senin | 999999 |
-| 1289 | วัน ๓ | wan | Selasa | 999999 |
-| 1290 | วัน ๔ | wan | Rabu | 999999 |
-| 1291 | วัน ๕ | wan | Kamis | 999999 |
-| 1292 | วัน ๖ | wan | Jumat | 999999 |
-| 1293 | วัน ๗ | wan | Sabtu | 999999 |
-| 1294 | วันทยหัตถ์ | wanthat | hand salute | 21315 |
-| 1295 | วันนี้ | wanni | hari ini | 466 |
-| 1296 | วันวิสาขบูชา | wanwisakbucha | Hari Waisak | 999999 |
-| 1297 | วันสุกดิบ | wansukdip | eve (the day before an event) | 20772 |
-| 1298 | วันเกิด | wankoet | ulang tahun | 999999 |
-| 1299 | วุ้นแปลภาษา | wun paen phasa | aplikasi terjemahan mesin | 999999 |
-| 1300 | วิพากษ์ | wiphak | mengkritik | 3191 |
-| 1301 | วิภาค | wiphak | part, division, classification | 11560 |
-| 1302 | วิภาษ | wiphat | to argue, to debate | 12967 |
-| 1303 | วัย | wai | usia | 571 |
-| 1304 | วัวตัวผู้ | wuatuaphu | bull (adult male of cattle) | 21779 |
-| 1305 | วัวตัวเมีย | wuatuamia | cow (adult female of cattle) | 22134 |
-| 1306 | วิษณุกรรม | witnukam | vishnu | 22212 |
-| 1307 | วสันต์ | wasan | spring | 10604 |
-| 1308 | วิสา | wi sa | virus | 6194 |
-| 1309 | วิสาหกิจ | wisakit | enterprise | 5786 |
-| 1310 | วิหค | wik | burung | 14208 |
-| 1311 | วิฬาร์ | wila | kucing | 25286 |
-| 1312 | วะ | wa | used to express frustration | 1454 |
-| 1313 | ว่า | wa | bahwa | 6735 |
-| 1314 | วางท่า | wangtha | to put on airs | 10601 |
-| 1315 | วางวาย | wangwai | to die | 20331 |
-| 1316 | วาจา | wacha | perkataan | 2979 |
-| 1317 | วาดภาพ | watphap | menggambar | 999999 |
-| 1318 | วาที | wathi | speaker, debater | 2090 |
-| 1319 | วานร | wann | monkey | 7908 |
-| 1320 | วานรินทร์ | wanrin | kera | 999999 |
-| 1321 | ว่าย | wai | renang | 119 |
-| 1322 | วายชนม์ | waitn | to die | 16225 |
-| 1323 | ว่ายน้ำ | wainam | renang, berenang | 2815 |
-| 1324 | วายปราณ | waipran | to die | 22934 |
-| 1325 | วาระ | wara | hari | 1647 |
-| 1326 | ศักดิ์ศรี | ศักดิ์ศรี | martabat | 3186 |
-| 1327 | ศักย์ | sak | potential | 17762 |
-| 1328 | ศักราช | sakrat | tahun | 5682 |
-| 1329 | ศต | sot | one hundred | 13524 |
-| 1330 | ศูนย์กลาง | sunklang | tengah | 1632 |
-| 1331 | ศูนย์สูตร | sunsutn | equator | 16864 |
-| 1332 | ศิลป์ | sin | seni | 2571 |
-| 1333 | ศิลปะ | sinpa | seni | 837 |
-| 1334 | ศวา | swa | anjing | 22019 |
-| 1335 | ศวาน | swan | anjing | 999999 |
-| 1336 | ศิศุ | sisu | anak | 999999 |
-| 1337 | ศศะ | sasa | rabbit | 24171 |
-| 1338 | ศิษย์ | sit | murid | 3107 |
-| 1339 | ศอ | so | leher | 87 |
-| 1340 | ศาลฎีกา | sandika | Mahkamah Agung | 2059 |
-| 1341 | ศาลยุติธรรม | sanyutitam | court of justice | 7175 |
-| 1342 | ศาลสูง | sansung | supreme court, superior court, high court | 9280 |
-| 1343 | ศาสตราจารย์ | sattrachan | profesor | 1960 |
-| 1344 | สู้ | su | kelahi, berkelahi | 1389 |
-| 1345 | สึก | suek | terkikis | 324 |
-| 1346 | สกุณ | sakun | burung | 20611 |
-| 1347 | สกุณา | sakuna | male bird | 18538 |
-| 1348 | สกปรก | sakaprok | kotor | 2792 |
-| 1349 | สกรู | sakru | screw | 6652 |
-| 1350 | สกรรมกริยา | sakamkriya | transitive verb | 12801 |
-| 1351 | สักหน่อย | สักหน่อย | sebentar | 2436 |
-| 1352 | สก็อตแลนด์ | saktlaen | scotland | 12050 |
-| 1353 | สุขภาพจิต | sukphapchit | kesehatan mental | 5278 |
-| 1354 | สุขวิทยา | sukwitya | hygiene | 20793 |
-| 1355 | สูง | sung | tinggi | 169 |
-| 1356 | สิ่งของ | singkhong | barang | 2196 |
-| 1357 | สังคม | sangkm | masyarakat | 119 |
-| 1358 | สิ่งที่เป็นนามธรรม | sing thi pen namtam | abstraksi | 999999 |
-| 1359 | สงบ | sangop | tenang | 735 |
-| 1360 | สงบสุข | sangabasuk | damai | 999999 |
-| 1361 | สิ่งมีชีวิต | singmichiwit | makhluk hidup | 3386 |
-| 1362 | สิ่งมีชีวิตที่สร้างอาหารเองไม่ได้ | singmichiwit thi srang ahan eng mai dai | heterotrof | 999999 |
-| 1363 | สังวาส | sangwat | to have sex | 14459 |
-| 1364 | สงสัย | sangasai | ragu | 730 |
-| 1365 | สิงสาราสัตว์ | singsarasat | animals in general | 15996 |
-| 1366 | สังหาร | sanghan | membunuh | 3800 |
-| 1367 | สังหาริมทรัพย์ | sangharimtrap | movable property | 8933 |
-| 1368 | สังเกตว่า | sangketwa | mengamati bahwa | 26586 |
-| 1369 | ส่งเสริม | sangaserim | mendorong | 641 |
-| 1370 | สิงโตทะเล | singtothale | sea lion | 18056 |
-| 1371 | สัญญา | sanya | janji | 425 |
-| 1372 | สัญญามีชื่อ | sanya michue | kontrak bernama | 999999 |
-| 1373 | สด | sot | baru | 1162 |
-| 1374 | สดุดี | sadudi | praise | 7238 |
-| 1375 | สุดท้าย | sutthai | akhirnya | 551 |
-| 1376 | สดับตรับฟัง | sadaptrapfang | to listen attentively | 15731 |
-| 1377 | สุดสัปดาห์ | สุดสัปดาห์ | akhir pekan | 6874 |
-| 1378 | สูติ | suti | childbirth, obstetrics | 1223 |
-| 1379 | สัตยาบันสาร | satyaban san | instrumen ratifikasi | 999999 |
-| 1380 | สตรี | satri | perempuan | 1367 |
-| 1381 | สัตว์ | sat | binatang | 451 |
-| 1382 | สัตว์ป่า | satpa | binatang buas | 999999 |
-| 1383 | สัตว์หรือพืชแคระแกร็น | sat rue phuet khaerakaern | kerdil | 999999 |
-| 1384 | สัตว์เดียรัจฉาน | sat diaratchan | binatang | 999999 |
-| 1385 | สตอ | sato | liar | 20179 |
-| 1386 | สิทธิ์ | sit | hak | 298 |
-| 1387 | สทุม | sathum | house | 26222 |
-| 1388 | สั่น | san | bergetar | 1722 |
-| 1389 | สิ้นชีวิต | sinchiwit | to die | 10321 |
-| 1390 | สันตาลี | san ta li | bahasa Santali | 999999 |
-| 1391 | สุนทรพจน์ | suntnp | speech, address, harangue, oration | 6205 |
-| 1392 | สินธุ | sinthu | air | 10358 |
-| 1393 | สิ้นบุญ | sinbun | to die | 18352 |
-| 1394 | สนมเอก | sanamaek | royal chief concubine | 16781 |
-| 1395 | สีน้ำมัน | sinamman | oil paint | 8793 |
-| 1396 | สิ้นใจ | sinchai | meninggal | 540 |
-| 1397 | สินไหมทดแทน | sinmaittthaen | fine | 19312 |
-| 1398 | สบ | sop | bertemu | 439 |
-| 1399 | สบตา | sabata | tatap mata | 999999 |
-| 1400 | สับสน | saptn | bingung | 2071 |
-| 1401 | สบายดี | sabaidi | baik | 999999 |
-| 1402 | สัปปะ | sappa | snake | 18204 |
-| 1403 | สัปหงก | sapngk | mengantuk | 15609 |
-| 1404 | สุภา | supha | pengadilan | 386 |
-| 1405 | ส้ม | som | jeruk | 815 |
-| 1406 | สมคบ | samakhop | to conspire | 10403 |
-| 1407 | สมัชชา | samatcha | assembly, meeting | 5567 |
-| 1408 | สมณสารูป | samanasarup | befitting the priesthood | 25020 |
-| 1409 | สมัน | saman | schomburgk's deer (rucervus schomburgki) | 8050 |
-| 1410 | สมบูรณ์ | samabun | lengkap | 866 |
-| 1411 | สัมพันธ์ | samphan | berhubungan | 317 |
-| 1412 | สิมพลี | simpli | red cotton tree | 11193 |
-| 1413 | สมภพ | samaphop | (พระบรมราช~, พระราช~) birth | 8804 |
-| 1414 | สมมติฐาน | samamatithan | hipotesis | 3978 |
-| 1415 | สมมาตร | samamatn | symmetry | 9350 |
-| 1416 | สมรรถนะ | samatna | performance, capability, ability | 5911 |
-| 1417 | สมรรถภาพ | samatphap | kemampuan | 3241 |
-| 1418 | สมหวัง | samahwang | terwujud | 4849 |
-| 1419 | สมองตาย | samongtai | brain death | 10951 |
-| 1420 | สมอจีน | samochin | chinese olive (canarium album) | 25115 |
-| 1421 | สมเพช | samaphet | to take pity on | 8191 |
-| 1422 | สุรคต | sunkt | to die | 21166 |
-| 1423 | สุรทิน | sunthin | hari | 999999 |
-| 1424 | สรุป | srup | rangkuman | 703 |
-| 1425 | สุริยุปราคา | suriyuprakha | solar eclipse | 9797 |
-| 1426 | สุริยะ | suriya | the sun | 8780 |
-| 1427 | สรีระ | srira | body | 6897 |
-| 1428 | สร้อยคอ | sroikho | necklace | 6906 |
-| 1429 | สร้าง | srang | membangun | 136 |
-| 1430 | สลิป | slip | slip (as in pay slip, etc.) | 15568 |
-| 1431 | ส่วน | suan | bagian | 76 |
-| 1432 | ส่วนประกอบ | suanprakop | component | 9223 |
-| 1433 | ส่วนลด | ส่วนลด | diskon | 7951 |
-| 1434 | ส่วนใหญ่ | suanhain | kebanyakan | 420 |
-| 1435 | สวย | suai | cantik | 482 |
-| 1436 | สุวรรณ | suan | emas | 2717 |
-| 1437 | สวัสดี | swatdi | selamat | 2761 |
-| 1438 | สวิสเซอร์แลนด์ | swit soe laen | swiss | 999999 |
-| 1439 | สุวาน | suwan | anjing | 25612 |
-| 1440 | สูสี | susi | to be close | 12226 |
-| 1441 | สีสวาด | si swat | kucing Korat | 999999 |
-| 1442 | สห | so | being united, co- | 3455 |
-| 1443 | สหชาติ | sahachati | time twin | 18654 |
-| 1444 | สุหนัต | sunat | circumcision (excising foreskin from penis) | 23876 |
-| 1445 | สหัส | sahat | thousand | 15878 |
-| 1446 | สอ | so | putih | 4478 |
-| 1447 | สอง | song | dua | 90 |
-| 1448 | สองสาม | song sam | sedikit | 20 |
-| 1449 | สอน | son | mengajar | 434 |
-| 1450 | ส้อม | som | garpu | 3941 |
-| 1451 | สะดวก | saduak | nyaman | 978 |
-| 1452 | สะบักสะบอม | sabaksabom | black and blue | 14883 |
-| 1453 | สะพาน | saphan | jembatan | 1964 |
-| 1454 | สะพาย | saphai | to carry or wear over shoulder | 5519 |
-| 1455 | สะลึมสะลือ | saluemsalue | lesu | 13902 |
-| 1456 | สะอึก | sauek | tersedu | 9802 |
-| 1457 | สะใภ้ | saphai | wife of one's relative | 5155 |
-| 1458 | สา | sa | anjing | 717 |
-| 1459 | สากกะเบือ | sakkabuea | pestle | 18778 |
-| 1460 | สากลศักราช | sakn sakrat | Masehi | 999999 |
-| 1461 | สำคัญ | samkhan | penting | 219 |
-| 1462 | สาธารณสุข | sathannsuk | kesehatan masyarakat | 1877 |
-| 1463 | สามี | sami | suami | 829 |
-| 1464 | สามัคคี | samakkhi | persatuan | 3048 |
-| 1465 | สามัญศักราช | saman sakrat | Masehi | 999999 |
-| 1466 | สามานยนาม | samannam | common noun | 22105 |
-| 1467 | สามารถ | samant | mampu | 93 |
-| 1468 | สามเหลี่ยมด้านเท่า | samhelimdanthao | (geometry) equilateral triangle | 17878 |
-| 1469 | สามเหลี่ยมมุมฉาก | samhelimmumchak | (geometry) right triangle | 26257 |
-| 1470 | สามเหลี่ยมหน้าจั่ว | samhelimnachua | (geometry) isosceles triangle | 22116 |
-| 1471 | ส่าย | sai | menggoyang | 461 |
-| 1472 | สายชู | saichu | vinegar | 23995 |
-| 1473 | สายัณห์ | sain | evening | 12604 |
-| 1474 | สายพาน | saiphan | conveyor belt | 10327 |
-| 1475 | สายฟ้า | saifa | petir | 11600 |
-| 1476 | สายสะพาย | saisaphai | sash: strip worn over shoulder | 12704 |
-| 1477 | สารวัตร | sanwatn | inspector | 5341 |
-| 1478 | สาวแส้ | saosae | young woman | 21489 |
-| 1479 | สาวไส้ | saosai | to air someone's private problems | 19900 |
-| 1480 | สำหรับ | samrap | untuk | 129 |
-| 1481 | สาฬุระ | salura | anjing | 999999 |
-| 1482 | สำออย | samoi | to spoil, to pamper | 14707 |
-| 1483 | สำเร็จความใคร่ | samretkwamkhain | masturbasi | 999999 |
-| 1484 | สเวตเตอร์ | s wet toe | sweater | 19506 |
-| 1485 | สี่เหลี่ยมมุมฉาก | sihelim mumchak | persegi panjang | 999999 |
-| 1486 | สแลง | slaeng | slang | 12953 |
-| 1487 | หู | hu | telinga | 961 |
-| 1488 | หกล้ม | klom | to fall over | 6799 |
-| 1489 | หึงนาน | ueng nan | panjang | 999999 |
-| 1490 | หูฉลาม | utlam | shark fin | 10294 |
-| 1491 | หญิง | ying | perempuan, wanita | 255 |
-| 1492 | หญ้า | ya | rumput | 1677 |
-| 1493 | หัด | at | belajar | 2529 |
-| 1494 | หัดเยอรมัน | atyoenman | (โรค~) rubella | 17407 |
-| 1495 | หูตึง | utueng | hard of hearing | 11743 |
-| 1496 | หัตถี | atthi | elephant | 5030 |
-| 1497 | หัตถกรรม | attkam | kerajinan tangan | 4840 |
-| 1498 | หัตถินี | atthini | gajah betina | 999999 |
-| 1499 | หั่น | an | potong, memotong | 3156 |
-| 1500 | หนัก | nak | berat | 686 |
-| 1501 | หนัง | nang | kulit | 655 |
-| 1502 | หนังสือ | nangsue | buku | 210 |
-| 1503 | หินน้ำมัน | innamman | oil shale | 19961 |
-| 1504 | หนีบ | nip | to pinch | 6456 |
-| 1505 | หนม | on m | kue | 640 |
-| 1506 | หีนยาน | inyan | theravada | 16036 |
-| 1507 | หน่วย | nuai | satuan | 674 |
-| 1508 | หน่วยงาน | nuaingan | lembaga | 648 |
-| 1509 | หน่วยดาราศาสตร์ | nuaidarasat | astronomical unit | 15076 |
-| 1510 | หนอน | non | cacing | 4847 |
-| 1511 | หน่อย | หน่อย | sedikit | 656 |
-| 1512 | หนา | na | tebal | 1664 |
-| 1513 | หน้าซีด | nasit | to pale | 6363 |
-| 1514 | หน้าต่าง | natang | jendela | 1900 |
-| 1515 | หน้าผา | napha | cliff | 6623 |
-| 1516 | หนาว | nao | dingin | 1239 |
-| 1517 | หนาวสั่น | naosan | menggigil | 999999 |
-| 1518 | หนีเสือปะจระเข้ | nisueapatrakhe | lari dari satu masalah ke masalah lain | 999999 |
-| 1519 | หมกหมุ่น | makahamun | terobsesi | 999999 |
-| 1520 | หมด | mot | semua | 267 |
-| 1521 | หมดบุญ | madabun | to die | 19047 |
-| 1522 | หมุนเวียน | munwian | berputar | 3271 |
-| 1523 | หมวก | muak | topi | 3177 |
-| 1524 | หมูหริ่ง | muring | hog badger (arctonyx collaris) | 23590 |
-| 1525 | หมอ | mo | dokter | 372 |
-| 1526 | หมอก | mok | kabut | 4036 |
-| 1527 | หมองู | mongu | snake charmer | 6576 |
-| 1528 | หมอน | mon | bantal | 3564 |
-| 1529 | หมอนสามเหลี่ยม | mon samhelim | bantal segitiga | 999999 |
-| 1530 | หมอผี | mophi | shaman | 10420 |
-| 1531 | หิมะ | ima | salju | 4325 |
-| 1532 | หมา | ma | anjing | 1164 |
-| 1533 | หมาก | mak | buah | 3379 |
-| 1534 | หมาง | mang | to be in disagreement | 20327 |
-| 1535 | หมาบ้าน | ma ban | anjing | 999999 |
-| 1536 | หมายขัง | maikhang | detention warrant | 19711 |
-| 1537 | หมายความว่า | maikwamwa | artinya | 26587 |
-| 1538 | หมายจับ | maichap | arrest warrant | 6018 |
-| 1539 | หมายจำคุก | maichamkhuk | surat perintah penjara | 999999 |
-| 1540 | หมายปล่อย | maiploi | release warrant | 26381 |
-| 1541 | หมายศาล | maisan | perintah pengadilan | 999999 |
-| 1542 | หมายเกาะ | mai ko | surat perintah penangkapan | 999999 |
-| 1543 | หยั่งรู้ | yangru | to foresee through wisdom | 9080 |
-| 1544 | หยุด | yut | berhenti | 533 |
-| 1545 | หยุดยิง | yut ying | to stop firing or shooting | 6189 |
-| 1546 | หยีตา | yi ta | memicingkan mata | 999999 |
-| 1547 | หยุม | yu m | to clutch, grab roughly | 18727 |
-| 1548 | หยวก | yuak | banana stalk | 13016 |
-| 1549 | หย่อนก้น | yon kon | duduk | 999999 |
-| 1550 | หยาบช้า | yapcha | kejam | 12771 |
-| 1551 | หย่าร้าง | yarang | to divorce | 5649 |
-| 1552 | หรึ่ง | rueng | see หมาหรึ่ง (mǎa-rʉ̀ng) and หมูหรึ่ง (mǔu-rʉ̀ng) | 16551 |
-| 1553 | หรี่ตา | rita | memicingkan mata | 999999 |
-| 1554 | หรือ | rue | atau | 22 |
-| 1555 | หรือยัง | rueyang | sudah | 999999 |
-| 1556 | หรือเปล่า | หรือเปล่า | apakah | 999999 |
-| 1557 | หฤทัย | ruethai | hati | 9697 |
-| 1558 | หลีก | lik | menghindar | 243 |
-| 1559 | หลักฐาน | lakthan | bukti | 740 |
-| 1560 | หลีกเลี่ยง | likliang | menghindari | 1680 |
-| 1561 | หลัง | lang | punggung | 188 |
-| 1562 | หลังคา | langkha | atap | 2404 |
-| 1563 | หลังจาก | langchak | setelah | 429 |
-| 1564 | หลงทาง | langathang | tersesat | 999999 |
-| 1565 | หลงใหล | langahain | tergila-gila | 4180 |
-| 1566 | หลุดพ้น | lutpn | merdeka | 4231 |
-| 1567 | หล่น | lon | jatuh | 3247 |
-| 1568 | หลับ | lap | tidur | 975 |
-| 1569 | หลวง | luang | utama | 826 |
-| 1570 | หล่อ | หล่อ | tampan | 1674 |
-| 1571 | หลอดทดลอง | lot thadlong | test tube | 14155 |
-| 1572 | หลอดไฟ | lotfai | light bulb | 7485 |
-| 1573 | หลอดไฟฟ้า | lotpfai | light bulb | 16075 |
-| 1574 | หล่อน | lon | dia | 498 |
-| 1575 | หลาย | lai | banyak | 111 |
-| 1576 | หัว | hua | kepala | 393 |
-| 1577 | หัวค่ำ | uakham | the beginning part of the night | 5554 |
-| 1578 | หวงแหน | uanghaen | to be extremely possessive of something | 7254 |
-| 1579 | หัวปลี | uapli | banana blossom | 14183 |
-| 1580 | หัวร่อ | uaro | to laugh | 8265 |
-| 1581 | หัวหน้า | uana | bos | 966 |
-| 1582 | หวะ | wa | deeply wounded | 16695 |
-| 1583 | หวาน | wan | manis | 999 |
-| 1584 | หัวเราะ | uaro | tawa, tertawa | 601 |
-| 1585 | หัวเห็ด | uahet | mushroom cut | 22237 |
-| 1586 | หัวแข็ง | uakhaeng | stubborn, headstrong | 13382 |
-| 1587 | หัวแม่เท้า | uamaethao | thumb (of a foot) | 13879 |
-| 1588 | หัวแร้ง | uaraeng | soldering iron | 16366 |
-| 1589 | หัวใจ | uachai | jantung | 539 |
-| 1590 | หอกซัด | oksat | javelin | 26470 |
-| 1591 | ห้องครัว | ongkrua | dapur | 999999 |
-| 1592 | ห้องน้ำ | ongnam | kamar mandi | 999999 |
-| 1593 | หอบ | op | terengah-engah | 2881 |
-| 1594 | หอบหืด | ophuet | to have asthma | 11112 |
-| 1595 | หา | ha | mencari | 121 |
-| 1596 | หาก | ak | kalau | 167 |
-| 1597 | หาง | ang | ekor | 2200 |
-| 1598 | หาม | am | membawa | 709 |
-| 1599 | หายาก | ha yak | jarang | 999999 |
-| 1600 | หายใจ | aichai | napas, bernapas | 996 |
-| 1601 | หายใจฟืดฟาด | aichai fuetfat | mengi | 999999 |
-| 1602 | หายใจลำบาก | aichai lambak | mengi | 999999 |
-| 1603 | หายใจหืดหาด | aichai uet at | mengi | 999999 |
-| 1604 | หายใจหนักๆ | aichai nak | tersengal | 999999 |
-| 1605 | หายใจหอบ | aichai op | terengah-engah | 999999 |
-| 1606 | หายใจออก | aichaiok | menghembuskan napas | 999999 |
-| 1607 | หายใจเข้า | aichaikhao | menarik napas | 999999 |
-| 1608 | หายใจเข้าออก | aichai khaook | bernapas | 999999 |
-| 1609 | หาว | hao | menguap | 8041 |
-| 1610 | ห้ำหั่น | amhan | to attack | 13558 |
-| 1611 | อีก | ik | lagi | 17104 |
-| 1612 | อีกครั้ง | ikkrang | lagi | 999999 |
-| 1613 | อุกฉกรรจ์ | uktkan | serious | 12915 |
-| 1614 | อักษรกลาง | aktnklang | mid-class consonant (in thai) | 17928 |
-| 1615 | อักษรต่ำ | aktntam | low-class consonant (in thai) | 15290 |
-| 1616 | อักษรสูง | aktnsung | high-class consonant (in thai) | 16520 |
-| 1617 | อัคคี | akkhi | api | 17510 |
-| 1618 | อัคคีภัย | akkhiphai | api | 8243 |
-| 1619 | อิ๊ง | ing | english (language) | 2588 |
-| 1620 | อังกฤษ | angkrit | Inggris | 535 |
-| 1621 | อั้งยี่ | angyi | secret society | 10649 |
-| 1622 | อังศุมาลิน | angsu malin | matahari | 999999 |
-| 1623 | อัญ | an | other, different | 9052 |
-| 1624 | อัญมณี | anmni | gem | 5717 |
-| 1625 | อัฐิ | athi | tulang | 10706 |
-| 1626 | อัฒ | at | half- | 23124 |
-| 1627 | อุณห | un | heat | 12722 |
-| 1628 | อุดมคติ | utmkti | ideal | 3203 |
-| 1629 | อุดมสมบูรณ์ | utmtmbun | melimpah | 4136 |
-| 1630 | อุดร | utn | north | 5175 |
-| 1631 | อติ | ti | excellent, special, plentiful, extreme | 3754 |
-| 1632 | อัตรา | atra | tingkat | 462 |
-| 1633 | อธิการบดี | thikanpdi | rektor | 3644 |
-| 1634 | อุ่น | un | hangat | 2752 |
-| 1635 | อุนจิ | unchi | feces | 14112 |
-| 1636 | อนิจกรรม | nitkam | death | 24582 |
-| 1637 | อันตรธาน | antnthan | to disappear | 11477 |
-| 1638 | อันนี้ | anni | ini | 25342 |
-| 1639 | อินโดนีเซีย | indonisia | Indonesia | 2784 |
-| 1640 | อ๊บ | op | croak: frog cry | 3142 |
-| 1641 | อุป | up | vice- | 2058 |
-| 1642 | อุปนิสัย | upnisai | watak | 4823 |
-| 1643 | อัปรีย์ | apri | buruk | 13808 |
-| 1644 | อภิสิทธิ์ | phisit | hak istimewa | 2158 |
-| 1645 | อุ้ม | um | pegang, memegang | 2816 |
-| 1646 | อัมพร | ampn | langit | 9755 |
-| 1647 | อัมพวา | ampwa | mango | 12774 |
-| 1648 | อมร | mon | immortal | 6081 |
-| 1649 | อยู่ | yu | di | 21 |
-| 1650 | อัยกี | aiki | (พระ~) grandmother | 25835 |
-| 1651 | อยู่ท้อง | yuthong | to be full: physically satisfied | 19150 |
-| 1652 | อย่า | ya | jangan | 316 |
-| 1653 | อยาก | yak | ingin | 123 |
-| 1654 | อย่าง | yang | seperti | 27 |
-| 1655 | อย่างชัดเจน | yang chatchen | jelas | 999999 |
-| 1656 | อย่างทนโท่ | yang thanatho | terang-terangan | 999999 |
-| 1657 | อย่างนี้ | yangni | like this, in this way | 25262 |
-| 1658 | อย่างนั้น | yangnan | begitu | 999999 |
-| 1659 | อย่างมหาศาล | yang mahasan | amat sangat | 999999 |
-| 1660 | อย่างมาก | yang mak | sangat | 999999 |
-| 1661 | อย่างมีเหตุผล | yang mihetupn | sepatutnya | 999999 |
-| 1662 | อย่างรุนแรง | yang runraeng | dengan hebat | 999999 |
-| 1663 | อย่างร้ายแรง | yang rairaeng | parah | 999999 |
-| 1664 | อย่างสุขสบาย | yang suktbai | nyaman | 999999 |
-| 1665 | อย่างสูง | yang sung | setinggi-tingginya | 999999 |
-| 1666 | อย่างสมบูรณ์ | yang samabun | seluruhnya | 999999 |
-| 1667 | อย่างหนัก | yang nak | keras | 999999 |
-| 1668 | อย่างเต็มที่ | yang temthi | sepuasnya | 999999 |
-| 1669 | อย่างเลวร้าย | yang leorai | amat buruk | 999999 |
-| 1670 | อย่างเหมาะสม | yang ematm | sepatutnya | 999999 |
-| 1671 | อย่างแท้จริง | yang thaetring | benar-benar | 999999 |
-| 1672 | อย่างแน่นอน | yang naenon | memang | 999999 |
-| 1673 | อย่างใหญ่โต | yang ainto | amat besar | 999999 |
-| 1674 | อย่างไม่สมบูรณ์ | yang mai samabun | tidak sempurna | 999999 |
-| 1675 | อย่างไร | yangrai | bagaimana | 277 |
-| 1676 | อยู่เฉยไม่ได้ | yu choei mai dai | tak bisa diam | 999999 |
-| 1677 | อุรณี | un ni | female goat | 4632 |
-| 1678 | อุรณะ | unna | kambing | 999999 |
-| 1679 | อุรา | ura | chest, breast | 9197 |
-| 1680 | อลังการงานสร้าง | langkan ngan srang | sangat megah | 999999 |
-| 1681 | อัลไล | anlai | apa | 999999 |
-| 1682 | อ้วก | uak | muntah | 6758 |
-| 1683 | อ้วน | uan | gemuk | 2105 |
-| 1684 | อัศวะ | at wa | kuda | 999999 |
-| 1685 | อีสุกอีใส | isukosai | chicken pox | 15983 |
-| 1686 | อสัญกรรม | sankam | death | 18048 |
-| 1687 | อัสดง | attng | to set | 15257 |
-| 1688 | อัสดร | attn | good horse | 21366 |
-| 1689 | อีสัตว์ | i sat | orang hina | 999999 |
-| 1690 | อิสระ | อิสระ | bebas | 1015 |
-| 1691 | อหิ | i | snake | 11574 |
-| 1692 | อ้อ | o | alang-alang | 2396 |
-| 1693 | ออก | ok | keluar | 53 |
-| 1694 | ออกกำลังกาย | okkamlangkai | berolahraga | 2099 |
-| 1695 | ออกญา | okya | marquess, marquis (of ayutthaya kingdom) | 11694 |
-| 1696 | อ๋อง | ong | chinese lord | 6606 |
-| 1697 | อ่อน | on | muda | 812 |
-| 1698 | อ่อนแอ | onae | lemah | 2475 |
-| 1699 | ออนไลน์ | onlai | daring | 3505 |
-| 1700 | ออร์เดอร์ | odoe | order (request for product or service) | 10458 |
-| 1701 | ออเดอร์ | odoe | pesan | 999999 |
-| 1702 | อะไร | arai | apa | 72 |
-| 1703 | อำ | am | menyembunyikan | 480 |
-| 1704 | อากู๋ | a ku | maternal uncle | 6585 |
-| 1705 | อากาศ | akat | langit | 690 |
-| 1706 | อาจ | at | mungkin | 78 |
-| 1707 | อาชา | acha | horse | 6177 |
-| 1708 | อาทิตย์ | athit | matahari | 1003 |
-| 1709 | อ่าน | an | membaca | 278 |
-| 1710 | อ้าปากหาว | a pak hao | menguap | 999999 |
-| 1711 | อายุ | ai | umur | 365 |
-| 1712 | อายุรเวท | ainwet | ayurveda | 15180 |
-| 1713 | อายุวัฒนะ | aiwatna | elixir of life | 10457 |
-| 1714 | อารมณ์ขัน | ankhan | selera humor | 5132 |
-| 1715 | อารมณ์เปลี่ยว | an peli | hasrat seksual | 999999 |
-| 1716 | อาร์มาดิลโล | a ma di l lo | armadilo | 999999 |
-| 1717 | อาศัย | asai | hidup | 407 |
-| 1718 | อาหาร | ahan | makanan | 179 |
-| 1719 | อาหารเช้า | ahanchao | sarapan | 999999 |
-| 1720 | อาเจียน | achian | muntah | 5092 |
-| 1721 | อีเก้ง | ikeng | barking deer, muntjac, genus muntiacus | 20971 |
-| 1722 | อีเมล์ | อีเมล์ | email | 999999 |
-| 1723 | อีเห็น | ihen | palm civet | 16499 |
-| 1724 | ฮินดี | hindi | bahasa Hindi | 5259 |
-| 1725 | ฮิบรู | hipru | hebrew (language) | 23018 |
-| 1726 | ฮ่อ | ho | haw person | 3894 |
-| 1727 | เก่ง | keng | mahir | 969 |
-| 1728 | เกิด | koet | lahir, dilahirkan | 55 |
-| 1729 | เกิดขึ้น | koetkhuen | terjadi | 999999 |
-| 1730 | เกินไป | koenpai | berlebihan | 765 |
-| 1731 | เก็บ | เก็บ | menyimpan | 295 |
-| 1732 | เก็บสี | kepsi | to prevent colour from fading | 22138 |
-| 1733 | เกียด | kiat | to block | 15098 |
-| 1734 | เกียน | kian | bay, sea | 18688 |
-| 1735 | เกี้ยมอี๋ | kiamo | thick and short rice noodles | 18652 |
-| 1736 | เกียรติ | เกียรติ | kehormatan | 1615 |
-| 1737 | เกี่ยวกับ | kiaokap | tentang | 180 |
-| 1738 | เกรียง | kering | trowel | 9955 |
-| 1739 | เกลียด | kelit | benci | 1940 |
-| 1740 | เกลือ | kelue | garam | 2726 |
-| 1741 | เกลื่อน | keluen | by spreading out everywhere, anywhere | 6446 |
-| 1742 | เกล้า | kela | head | 2707 |
-| 1743 | เกษียรสมุทร | kesintmutn | the ocean of milk | 19009 |
-| 1744 | เกื้อกูล | kueakun | membantu | 4352 |
-| 1745 | เกือบ | kueap | hampir | 650 |
-| 1746 | เกา | kao | garuk, mengaruk | 4329 |
-| 1747 | เก้าอี้ | kaoi | kursi | 1602 |
-| 1748 | เกาะ | ko | pulau | 857 |
-| 1749 | เขก | khek | to hit with knuckle | 9810 |
-| 1750 | เข่ง | kheng | basket | 9817 |
-| 1751 | เขตบริหารพิเศษฮ่องกง | khet brihan phiset hongkng | Daerah Administratif Khusus Hong Kong | 999999 |
-| 1752 | เข็น | khen | mendorong | 2712 |
-| 1753 | เข็มกลัด | khemklat | pin, brooch | 8668 |
-| 1754 | เข้มแข็ง | khemkhaeng | kuat | 1839 |
-| 1755 | เขย | khoei | husband (of one's relative) | 5629 |
-| 1756 | เขย่ง | khoeing | to stand on tiptoe | 9711 |
-| 1757 | เขียด | khiat | katak | 5183 |
-| 1758 | เขียน | khian | menulis | 279 |
-| 1759 | เขียว | khiao | hijau | 1131 |
-| 1760 | เขื่อง | khueang | young half-grown hen | 10308 |
-| 1761 | เขา | khao | gunung | 31 |
-| 1762 | เข้านอน | khaonon | pergi tidur | 999999 |
-| 1763 | เข้ามา | khaoma | masuk | 999999 |
-| 1764 | เข้าใจ | khaochai | paham | 225 |
-| 1765 | เค้ง | kheng | to lie down | 21582 |
-| 1766 | เคมีอินทรีย์ | khemiintri | organic chemistry | 26082 |
-| 1767 | เคย | khoei | pernah | 115 |
-| 1768 | เครื่องคิดเลข | kheruengkhitlek | kalkulator | 16349 |
-| 1769 | เครื่องดื่ม | kheruengduem | minum | 3038 |
-| 1770 | เครื่องบิน | kheruengbin | pesawat | 1796 |
-| 1771 | เครื่องประดับ | kheruengpradap | aksesoris | 2890 |
-| 1772 | เครื่องยนต์ไอพ่น | kheruengnophain | jet engine | 24077 |
-| 1773 | เครื่องวัด | kheruengwat | measuring gauge, meter | 8628 |
-| 1774 | เครื่องเสวย | kherueng seo | makanan | 999999 |
-| 1775 | เครื่องแกง | kheruengkaeng | curry paste | 10028 |
-| 1776 | เครือรัฐ | kheruerat | federation, commonwealth | 25113 |
-| 1777 | เคลิ้ม | khelim | mengantuk | 7686 |
-| 1778 | เคลิ้มหลับ | khelim lap | mengantuk | 999999 |
-| 1779 | เคืองใจ | khueangchai | marah | 999999 |
-| 1780 | เงิน | ngoen | uang | 138 |
-| 1781 | เงินตรา | ngoentra | perak | 3314 |
-| 1782 | เงียบ | ngiap | diam, tenang, sunyi | 999999 |
-| 1783 | เงื่อนงำ | ngueanngam | clue | 13669 |
-| 1784 | เงื่อนไขบังคับก่อน | ngueankhai bangkhap kon | condition precedent | 11766 |
-| 1785 | เงื่อนไขบังคับหลัง | ngueankhai bangkhap lang | condition subsequent | 15570 |
-| 1786 | เงื้อม | ngueam | overhang, projection | 15004 |
-| 1787 | เงื้อมมือ | ngueammue | control, clutches, power, hands | 13268 |
-| 1788 | เงา | ngao | bayangan | 1907 |
-| 1789 | เจียระไน | chiaranai | to cut | 5385 |
-| 1790 | เจริญ | cherin | berkembang | 683 |
-| 1791 | เจือ | chuea | mencampur | 471 |
-| 1792 | เจอกัน | choekan | jumpa, bertemu | 999999 |
-| 1793 | เฉพาะ | chepha | khusus | 405 |
-| 1794 | เฉย | choei | mengabaikan | 1458 |
-| 1795 | เฉยชา | choeicha | acuh | 999999 |
-| 1796 | เฉลิมฉลอง | chelimtlong | to celebrate | 5960 |
-| 1797 | เช้ง | cheng | sweet orange | 464 |
-| 1798 | เช็ด | chet | hapus, menghapus | 3181 |
-| 1799 | เชิดชู | choetchu | to praise | 6440 |
-| 1800 | เชิ้ต | choet | shirt | 5976 |
-| 1801 | เช่น | chen | seperti | 84 |
-| 1802 | เชื่อ | chuea | percaya | 376 |
-| 1803 | เชือก | chueak | tali | 2838 |
-| 1804 | เชื่อมั่น | chueaman | percaya diri | 1771 |
-| 1805 | เชอร์รี | choe ri | ceri | 999999 |
-| 1806 | เชื่อใจ | chueachai | to trust, believe in | 8266 |
-| 1807 | เช้า | chao | pagi | 779 |
-| 1808 | เซน | sen | zen buddhism | 2754 |
-| 1809 | เซนติเมตร | sentimetn | sentimeter | 3288 |
-| 1810 | เซลล์ | sen | sel | 1639 |
-| 1811 | เซอร์ไพรส์ | soeprai | surprise | 7268 |
-| 1812 | เฒ่า | thao | lama | 184 |
-| 1813 | เฒ่าหัวงู | thaohuangu | dirty old man | 19896 |
-| 1814 | เด่ | de | upright | 2385 |
-| 1815 | เด็ก | dek | anak | 105 |
-| 1816 | เดิน | doen | jalan, berjalan | 160 |
-| 1817 | เดินทาง | doenthang | pergi | 382 |
-| 1818 | เดิม | doem | semula | 326 |
-| 1819 | เดียรัจฉาน | diaratchan | binatang | 22383 |
-| 1820 | เดียว | diao | saja | 798 |
-| 1821 | เดียวกัน | diaokan | sama | 297 |
-| 1822 | เดือน | duean | bulan | 239 |
-| 1823 | เดาะ | do | to bounce a ball | 11676 |
-| 1824 | เตง | te ng | second person pronoun | 5139 |
-| 1825 | เต้น | ten | menari | 1439 |
-| 1826 | เติบโต | toepto | tumbuh | 964 |
-| 1827 | เต็ม | tem | penuh | 530 |
-| 1828 | เตี้ย | tia | pendek | 4035 |
-| 1829 | เตียง | tiang | tempat tidur | 1446 |
-| 1830 | เตรียม | terim | menyiapkan | 677 |
-| 1831 | เตลูกู | te lu ku | bahasa Telugu | 999999 |
-| 1832 | เต้า | tao | payudara | 6843 |
-| 1833 | เต้าเจี้ยว | taochiao | fermented bean paste | 11232 |
-| 1834 | เถ้า | thao | abu | 7001 |
-| 1835 | เถาวัลย์ | theaon | climbing or creeping plant | 10994 |
-| 1836 | เท็จจริง | thettring | true as seen or known | 13024 |
-| 1837 | เทพารักษ์ | thepharak | guardian angel | 12549 |
-| 1838 | เทียบเคียง | thiapkhiang | perbandingan | 6860 |
-| 1839 | เทวโลก | theolok | heaven | 15695 |
-| 1840 | เทศน์แหล่ | thet aen | khotbah melodi | 999999 |
-| 1841 | เทห์ | the | body | 13972 |
-| 1842 | เท้า | thao | kaki | 949 |
-| 1843 | เท่านั้น | thaonan | hanya | 236 |
-| 1844 | เท่าไร | thaorai | berapa | 999999 |
-| 1845 | เธอ | thoe | kamu, engkau, kau, Anda | 65 |
-| 1846 | เนตร | netn | mata | 4304 |
-| 1847 | เน้น | nen | menekankan | 523 |
-| 1848 | เนิ่นนาน | noennan | for a long period of time | 6206 |
-| 1849 | เนินเขา | noenkhao | bukit | 7648 |
-| 1850 | เนิบ | noep | slowly | 10338 |
-| 1851 | เนี่ย | nia | used to command attention | 987 |
-| 1852 | เนื้อ | nuea | daging | 715 |
-| 1853 | เนื้อตัว | nueatua | body | 5792 |
-| 1854 | เนื้อสัตว์ | nueasat | daging | 3320 |
-| 1855 | เนื้อเพลง | nueaphenng | lyrics | 7794 |
-| 1856 | เนื้อไม้ | nueamai | xylem | 8820 |
-| 1857 | เน่า | nao | busuk | 2770 |
-| 1858 | เบิกความ | boekkwam | to give evidence as a witness | 10017 |
-| 1859 | เบียร์ | bia | bir | 3519 |
-| 1860 | เบิร์น | boen | bern (the capital of switzerland) | 7363 |
-| 1861 | เบือ | buea | tepung | 1650 |
-| 1862 | เบือน | buean | to turn | 6881 |
-| 1863 | เบอร์ | boe | nomor | 1783 |
-| 1864 | เบา | bao | ringan | 734 |
-| 1865 | เป้ | pe | buruk | 3093 |
-| 1866 | เปิด | poet | membuka | 220 |
-| 1867 | เปตพลี | petpli | offering dedicated to a dead person | 24765 |
-| 1868 | เป็น | pen | adalah | 3 |
-| 1869 | เป็นนิตย์ | pennit | always, constantly, regularly | 13480 |
-| 1870 | เป็นบางส่วน | pen bangsuan | sebagian | 999999 |
-| 1871 | เป็นประโยชน์ | penprayot | bermanfaat | 999999 |
-| 1872 | เป็นรูปธรรม | pen ruptam | konkret | 999999 |
-| 1873 | เป็นลม | pennm | pingsan | 4693 |
-| 1874 | เป็นไปไม่ได้ | penpaimaidai | mustahil | 999999 |
-| 1875 | เปย์ | pe | to spend money to pamper (someone) | 6106 |
-| 1876 | เปียก | piak | basah | 3103 |
-| 1877 | เปี่ยม | piam | to be full | 3382 |
-| 1878 | เปียโน | เปียโน | piano | 4538 |
-| 1879 | เปรียบ | perip | membandingkan | 2570 |
-| 1880 | เปลี่ยนแปลง | pelinpaenng | berubah | 328 |
-| 1881 | เปลี่ยนใจ | pelinchai | berubah pikiran | 4628 |
-| 1882 | เปลี่ยวใจ | peliyuachai | kesepian | 999999 |
-| 1883 | เปลว | pen | flame | 7145 |
-| 1884 | เปลือก | peluek | pepagan | 58 |
-| 1885 | เป่า | pao | meniup | 2866 |
-| 1886 | เปาะเปี๊ยะ | popia | spring roll | 15652 |
-| 1887 | เป่าแรงๆ | pao raeng | menghembus | 999999 |
-| 1888 | เผด็จ | phedt | to cut | 12298 |
-| 1889 | เผา | phao | bakar | 1540 |
-| 1890 | เฝือก | fueak | orthopedic cast | 12737 |
-| 1891 | เพกา | pheka | midnight horror (oroxylum indicum) | 14457 |
-| 1892 | เพิ่ง | phoeng | baru saja | 621 |
-| 1893 | เพ็ญ | phen | the full moon | 5389 |
-| 1894 | เพียง | phiang | hanya | 186 |
-| 1895 | เพียงแค่ | phiangkhae | hanya | 1924 |
-| 1896 | เพราะ | phera | karena | 51 |
-| 1897 | เพลง | phenng | lagu | 441 |
-| 1898 | เพลีย | pheli | lelah | 7313 |
-| 1899 | เพื่อ | phuea | untuk | 44 |
-| 1900 | เพื่อน | phuean | teman | 196 |
-| 1901 | เฟื่อน | fuea n | person in a romantic friendship | 20085 |
-| 1902 | เฟือย | fueai | overgrown bank | 13376 |
-| 1903 | เฟอร์นิเจอร์ | เฟอร์นิเจอร์ | furnitur | 4537 |
-| 1904 | เภสัช | phesat | medicine, drug | 9818 |
-| 1905 | เภสัชกรรม | phesatkam | pharmacy | 9059 |
-| 1906 | เมฆ | mek | awan | 2654 |
-| 1907 | เม็ด | met | biji | 1495 |
-| 1908 | เม็ดเลือด | metlueat | blood cell | 6545 |
-| 1909 | เมตร | metn | meter | 1286 |
-| 1910 | เม้น | men | comment | 3727 |
-| 1911 | เมีย | mia | istri | 1214 |
-| 1912 | เมล์ | me | mail | 4507 |
-| 1913 | เมล็ด | melt | biji | 2612 |
-| 1914 | เมื่อ | muea | ketika | 48 |
-| 1915 | เมื่อกี้ | mueaki | baru saja | 3286 |
-| 1916 | เมือง | mueang | kota | 158 |
-| 1917 | เมื่อวาน | mueawan | kemarin | 999999 |
-| 1918 | เมื่อไร | muearai | kapan | 3070 |
-| 1919 | เมื่อไหร่ | muearai | kapan | 1826 |
-| 1920 | เมะ | me | anime | 10230 |
-| 1921 | เย | ye | to fuck | 5289 |
-| 1922 | เย็น | yen | dingin | 591 |
-| 1923 | เย็นชา | yencha | acuh | 999999 |
-| 1924 | เย็บ | yep | jahit, menjahit | 3856 |
-| 1925 | เยือน | yuean | berkunjung | 2215 |
-| 1926 | เยาว์ | yao | young, youthful | 4435 |
-| 1927 | เร่ | re | berkelana | 1475 |
-| 1928 | เรขา | rekha | beautiful (like a picture) | 16387 |
-| 1929 | เร่งด่วน | rengduan | mendesak | 3393 |
-| 1930 | เริ่ม | roem | mulai | 194 |
-| 1931 | เรียก | riak | memanggil | 256 |
-| 1932 | เรียน | rian | belajar | 229 |
-| 1933 | เรียนหนังสือ | riannangsue | membaca | 999999 |
-| 1934 | เรียบ | riap | halus | 1427 |
-| 1935 | เร็ว | reo | cepat | 596 |
-| 1936 | เรอ | roe | bersendawa | 7533 |
-| 1937 | เรื่อง | rueang | cerita | 40 |
-| 1938 | เรือนหอ | rueanho | matrimonial home | 10827 |
-| 1939 | เรื่อย | rueai | terus-menerus | 693 |
-| 1940 | เรา | rao | kami ( exclusive ), kita ( inclusive ) | 41 |
-| 1941 | เล็ก | lek | kecil | 248 |
-| 1942 | เล็กพริกขี้หนู | lekprikkhinu | kecil | 999999 |
-| 1943 | เล่น | len | main, bermain | 265 |
-| 1944 | เล่นตัว | lentua | to play hard to get | 11206 |
-| 1945 | เล่นละคร | len lakn | berpura-pura | 999999 |
-| 1946 | เล่นละครตบตา | len lakn tabata | berpura-pura | 999999 |
-| 1947 | เลนส์สัมผัส | lensamphat | contact lens | 16043 |
-| 1948 | เล่นแร่แปรธาตุ | lenraepaenthatu | to perform alchemy | 18605 |
-| 1949 | เล็บ | lep | kuku | 3458 |
-| 1950 | เล็บมือนาง | lepmuenang | chinese honeysuckle | 17344 |
-| 1951 | เล่ม | lem | buku | 739 |
-| 1952 | เลย | loei | sekali, sangat | 70 |
-| 1953 | เลียบ | liap | to skirt | 5370 |
-| 1954 | เลว | leo | buruk | 2270 |
-| 1955 | เลวร้าย | leorai | buruk | 3120 |
-| 1956 | เลือด | lueat | darah | 694 |
-| 1957 | เลา | lao | kans grass | 330 |
-| 1958 | เวชศาสตร์ | wetsat | the study or practice of medicine | 10795 |
-| 1959 | เวลา | wela | waktu | 73 |
-| 1960 | เศรษฐินี | sentthini | wanita kaya | 999999 |
-| 1961 | เศร้า | sera | sedih | 1418 |
-| 1962 | เสน่ง | senng | horn: bony, permanent growth of animal | 25860 |
-| 1963 | เส้นหมี่ | senmi | rice vermicelli | 10298 |
-| 1964 | เสมอภาค | semophak | kesetaraan | 2923 |
-| 1965 | เสีย | sia | kehilangan | 155 |
-| 1966 | เสียง | siang | suara | 125 |
-| 1967 | เสียดสี | siatsi | sarcastic, satirical | 5971 |
-| 1968 | เสี้ยนหนาม | siannam | source of discomfort, irritation, or trouble | 15806 |
-| 1969 | เสียบ | siap | tusuk, menusuk | 4217 |
-| 1970 | เสียสนิท | sia sanit | habis | 999999 |
-| 1971 | เสรี | เสรี | bebas | 1477 |
-| 1972 | เสร็จ | เสร็จ | selesai | 618 |
-| 1973 | เสรีภาพ | seriphap | kebebasan | 1423 |
-| 1974 | เสลี่ยง | seling | sedan chair | 15485 |
-| 1975 | เสื้อ | suea | baju | 705 |
-| 1976 | เสื้อกันหนาว | sueakannao | jaket | 999999 |
-| 1977 | เสือปลา | sueapla | fishing cat, prionailurus viverrinus | 18376 |
-| 1978 | เสาร์ | sao | Sabtu | 2510 |
-| 1979 | เหตุผล | เหตุผล | alasan | 514 |
-| 1980 | เห็น | en | lihat, melihat | 57 |
-| 1981 | เห็นด้วย | enduai | setuju | 1328 |
-| 1982 | เหน็บชา | enpcha | beriberi | 16545 |
-| 1983 | เหน็บหนาว | enp nao | dingin | 999999 |
-| 1984 | เหินห่าง | oenhang | to become estranged | 10448 |
-| 1985 | เหนือ | enue | utara | 559 |
-| 1986 | เหนื่อย | enue | lelah | 1333 |
-| 1987 | เหมือน | emuen | mirip | 109 |
-| 1988 | เหมือนกัน | emuenkan | juga | 999999 |
-| 1989 | เหมือนว่า | เหมือนว่า | seolah-olah | 7637 |
-| 1990 | เหมือนหมู | emuen mu | pelahap | 999999 |
-| 1991 | เหมายัน | emain | winter solstice | 23254 |
-| 1992 | เหมาะสม | ematm | sesuai | 576 |
-| 1993 | เหย้า | hoei | house | 9294 |
-| 1994 | เหรัญญิก | eranyik | treasurer | 10312 |
-| 1995 | เหรอ | เหรอ | apakah | 586 |
-| 1996 | เหลียว | eli | menoleh | 4416 |
-| 1997 | เหลือขอ | eluekho | stubborn | 20120 |
-| 1998 | เหลือง | elueng | kuning | 1506 |
-| 1999 | เหลือเชื่อ | eluechuea | luar biasa | 5659 |
-| 2000 | เหือด | ueat | rubella | 15550 |
-| 2001 | เหา | hao | kutu | 10502 |
-| 2002 | เอกฉันท์ | ekchan | unanimity | 7760 |
-| 2003 | เอกชน | ektn | swasta | 772 |
-| 2004 | เอกลักษณ์ | eklakt | identitas | 2222 |
-| 2005 | เอกเทศสัญญา | ekthet sanya | kontrak khusus | 999999 |
-| 2006 | เอง | eng | sendiri | 14857 |
-| 2007 | เอ็ด | et | satu | 2361 |
-| 2008 | เอื้อง | ueang | orchid | 13482 |
-| 2009 | เออออ | oeo | to agree, concur, accord, accede | 12036 |
-| 2010 | เอะอะ | ea | to be noisy | 5298 |
-| 2011 | เอา | ao | mengambil | 89 |
-| 2012 | เอาใจเขามาใส่ใจเรา | aochaikhaomasaichairao | taruh diri di posisi orang lain | 999999 |
-| 2013 | เฮกตาร์ | hekta | hectare | 13420 |
-| 2014 | เฮงซวย | hengsuai | buruk | 999999 |
-| 2015 | แก่ | kae | lama, tua | 156 |
-| 2016 | แกงเผ็ด | kaengphet | red curry, hot curry | 12611 |
-| 2017 | แกนนำ | kaennam | tokoh utama | 3071 |
-| 2018 | แกร่ง | kaenng | kuat | 5145 |
-| 2019 | แกล้ง | kaenng | mengusili | 1999 |
-| 2020 | แกล้งทำ | kaenngtham | berpura-pura | 999999 |
-| 2021 | แกว | kaeo | bengkuang | 629 |
-| 2022 | แก๊สน้ำตา | kaetnamta | tear gas | 17593 |
-| 2023 | แกแล | kaelae | cockspur thorn (maclura cochinchinensis) | 24709 |
-| 2024 | แข | khae | bulan | 8778 |
-| 2025 | แขก | khaek | tamu | 1609 |
-| 2026 | แข็ง | khaeng | keras | 1698 |
-| 2027 | แข็งแรง | khaengraeng | kuat | 1380 |
-| 2028 | แขน | khaen | lengan | 963 |
-| 2029 | แขนง | แขนง | cabang | 4065 |
-| 2030 | แขม่ว | khaem | to pull one's stomach | 11293 |
-| 2031 | แค่ | khae | hanya | 301 |
-| 2032 | แค่นั้น | khaenan | hanya itu | 3648 |
-| 2033 | แค้นใจ | khaenchai | dendam | 999999 |
-| 2034 | แคบ | khaep | sempit | 2252 |
-| 2035 | แจ็กเก็ต | chaekket | jacket (transliteration) | 19112 |
-| 2036 | แชบ๊วย | chaebuai | banana prawn, penaeus merguiensis | 19429 |
-| 2037 | แช่เย็น | chaeyen | beku | 145 |
-| 2038 | แด | dae | hati | 6384 |
-| 2039 | แดง | daeng | merah | 506 |
-| 2040 | แดนเซอร์ | daensoe | dancer | 15199 |
-| 2041 | แต่ | tae | tetapi | 26 |
-| 2042 | แตกต่าง | taektang | berbeda | 369 |
-| 2043 | แต่งตั้ง | taengtang | menunjuk | 863 |
-| 2044 | แถม | thaem | tambahan | 947 |
-| 2045 | แถลงข่าว | thaenngkhao | konferensi pers | 4050 |
-| 2046 | แทง | thaeng | tusuk, menusuk | 3020 |
-| 2047 | แท้จริง | thaetring | sebenarnya | 861 |
-| 2048 | แทบ | thaep | hampir | 671 |
-| 2049 | แทบจะไม่ | thaepcha mai | hampir tidak | 999999 |
-| 2050 | แน่ | nae | pasti | 583 |
-| 2051 | แน่นอน | naenon | tentu | 643 |
-| 2052 | แน่ว | naeo | teguh | 401 |
-| 2053 | แนวนอน | naeonon | horizon | 6862 |
-| 2054 | แน่แก่ใจ | naekaechai | yakin | 999999 |
-| 2055 | แน่ใจ | naechai | yakin | 1312 |
-| 2056 | แบ่งปัน | baengpan | berbagi | 4216 |
-| 2057 | แบต | baet | battery | 11552 |
-| 2058 | แบบ | baep | jenis | 21481 |
-| 2059 | แปรอักษร | paeroktn | to do a card stunt | 25525 |
-| 2060 | แปล | paen | menerjemahkan | 891 |
-| 2061 | แปลก | แปลก | aneh | 742 |
-| 2062 | แปลก ๆ | แปลก ๆ | aneh | 999999 |
-| 2063 | แป๊ะ | pae | a traditional thai song | 4255 |
-| 2064 | แผ่น | phaen | lembar | 854 |
-| 2065 | แผ่นดิน | แผ่นดิน | gempa | 951 |
-| 2066 | แผนภูมิ | phaenphumi | chart | 7487 |
-| 2067 | แผลเก่า | phaenkao | unforgettable painful memory | 13187 |
-| 2068 | แผ้ว | phaeo | clear, clean, sweep clear | 3259 |
-| 2069 | แพ้ | phae | kalah | 1369 |
-| 2070 | แพร์ | phae | pear | 2766 |
-| 2071 | แฟน | faen | pacar | 844 |
-| 2072 | แฟ้บ | faep | deterjen | 11480 |
-| 2073 | แม่ | mae | ibu | 152 |
-| 2074 | แม่ซื้อ | maesue | fairy godmother | 13324 |
-| 2075 | แม่ทัพ | maethap | chief of an armed force | 5332 |
-| 2076 | แม่นม | maenm | wet nurse | 12469 |
-| 2077 | แม่น้ำ | maenam | sungai | 1151 |
-| 2078 | แมลงภู่ | maenngphu | carpenter bee, of genus xylocopa | 12352 |
-| 2079 | แมว | maeo | kucing | 2038 |
-| 2080 | แมวป่า | maeopa | jungle cat (felis chaus) | 16983 |
-| 2081 | แมวโคราช | maeo khorat | kucing Korat | 999999 |
-| 2082 | แมะ | mae | to perform pulse diagnosis (on) | 11669 |
-| 2083 | แม่เบี้ย | maebia | hood | 15012 |
-| 2084 | แม้แต่ | maetae | bahkan | 761 |
-| 2085 | แม่แรง | maeraeng | jack (mechanical device) | 19588 |
-| 2086 | แย่ | yae | jelek | 1569 |
-| 2087 | แยก | yaek | memisahkan | 537 |
-| 2088 | แย้มพราย | yaemprai | to disclose, to divulge | 18331 |
-| 2089 | แย่มาก | yaemak | sangat jelek | 999999 |
-| 2090 | แรก | raek | pertama | 173 |
-| 2091 | แรคคูน | raekkhun | raccoon (procyon lotor) | 26200 |
-| 2092 | แรงดัน | raengdan | pressure | 6122 |
-| 2093 | แรงบันดาลใจ | raengbandanchai | inspiration | 25359 |
-| 2094 | แรเงา | raengao | to shade | 12635 |
-| 2095 | แลน | laen | biawak benggala | 2652 |
-| 2096 | แลนด์ | laen | tanah | 3972 |
-| 2097 | แล็บ | laep | laboratory | 7170 |
-| 2098 | แล้ว | laeo | sudah | 20 |
-| 2099 | และ | lae | dan | 8 |
-| 2100 | แว้ง | waeng | to turn suddenly | 10656 |
-| 2101 | แสง | saeng | cahaya | 980 |
-| 2102 | แสงสว่าง | saengtwang | cahaya terang | 3179 |
-| 2103 | แสด | saet | orange | 10045 |
-| 2104 | แสดง | saetng | menampilkan | 134 |
-| 2105 | แสดงความหยาบคาย | saetng khwam yapkhai | berkata kasar | 999999 |
-| 2106 | แสดงความโรแมนติค | saetng khwam romaentik | romantis | 999999 |
-| 2107 | แสร้งทำ | saenngtham | berpura-pura | 999999 |
-| 2108 | แสะ | sae | horse: equus caballus | 16790 |
-| 2109 | แห้ง | aeng | kering | 1504 |
-| 2110 | แหนม | aenm | fermented pork | 12917 |
-| 2111 | แหล่ง | aenng | sumber | 616 |
-| 2112 | แอ่น | aen | swallow | 2633 |
-| 2113 | แอปเปิ้ล | aeppoen | apel | 7048 |
-| 2114 | แอมเปรอ | aem pero | kaisar | 999999 |
-| 2115 | โกฏิ | koti | ten million | 14168 |
-| 2116 | โกสินทร์ | kosin | an epithet of indra | 13936 |
-| 2117 | โกหก | kok | berbohong | 2741 |
-| 2118 | โขนง | khonng | eyebrow | 7874 |
-| 2119 | โขมง | khomng | to release gas | 13136 |
-| 2120 | โขลง | khonng | herd (of elephants) | 13412 |
-| 2121 | โคช | kho ch | bus antarkota | 5262 |
-| 2122 | โค้ท | khot | coat | 13913 |
-| 2123 | โคมลอย | khomloi | sky lantern | 17771 |
-| 2124 | โครง | khonng | kerangka | 1426 |
-| 2125 | โครยอ | kho rayo | Dinasti Goryeo | 999999 |
-| 2126 | โฆษะ | khosa | voice, sound, vocalization | 13766 |
-| 2127 | โง่เง่า | ngongao | very stupid, idiot, or unintelligent | 12835 |
-| 2128 | โจ๋ | cho | undisciplined teenager | 2793 |
-| 2129 | โฉนด | chont | certificate: evidential document | 6495 |
-| 2130 | โฉม | chom | body, figure | 3374 |
-| 2131 | โชคดี | chokdi | beruntung | 1621 |
-| 2132 | โชคร้าย | chokrai | nasib buruk | 5166 |
-| 2133 | โฑครี | thok ri | bahasa Dogri | 999999 |
-| 2134 | โด่ | do | to stand upright | 1370 |
-| 2135 | โด่ง | dong | to rise up | 6399 |
-| 2136 | โดย | doi | oleh | 37 |
-| 2137 | โดยมาก | doimak | kebanyakan | 15310 |
-| 2138 | โดยลำพัง | doilamphang | sendiri | 999999 |
-| 2139 | โดยสิ้นเชิง | doisinchoeng | sepenuhnya | 3943 |
-| 2140 | โดยเฉพาะ | doichepha | khususnya | 348 |
-| 2141 | โดยไม่ใช้เครื่องดนตรี | doi mai chai kheruengtntri | akapela | 999999 |
-| 2142 | โต | to | besar | 493 |
-| 2143 | โต๊ะ | to | meja | 783 |
-| 2144 | โตเกียว | tokiao | Tokyo | 4152 |
-| 2145 | โท | tho | second | 1537 |
-| 2146 | โทร | โทร | menelepon | 1563 |
-| 2147 | โทรศัพท์สาธารณะ | thonsapsathanna | telepon umum | 999999 |
-| 2148 | โทรหา | thon ha | telepon, menelepon | 999999 |
-| 2149 | โน่น | non | sana, di sana | 2380 |
-| 2150 | โบราณสถาน | borantthan | historic site | 5491 |
-| 2151 | โป๊ยเซียน | poisian | eight immortals | 15174 |
-| 2152 | โปรด | pont | tolong | 1420 |
-| 2153 | โปรโมชั่น | ponmochan | promotion | 7220 |
-| 2154 | โพ | pho | sacred fig | 3757 |
-| 2155 | โพแดง | phodaeng | hati | 999999 |
-| 2156 | โภค | phok | property | 15339 |
-| 2157 | โภชนะ | photna | nutrition | 20019 |
-| 2158 | โภชนากร | photnakn | nutritionist | 22628 |
-| 2159 | โม้ก | mo k | to have oral sex | 9549 |
-| 2160 | โมง | mong | jam | 1729 |
-| 2161 | โรงกลั่น | rongklan | refinery | 10531 |
-| 2162 | โรงพยาบาล | rongpyaban | rumah sakit | 932 |
-| 2163 | โรงเรียน | rongrian | sekolah | 384 |
-| 2164 | โรมันคาทอลิก | romankhatholik | roman catholic | 13960 |
-| 2165 | โรเนียว | roniao | roneo stencil machine | 15126 |
-| 2166 | โรแมนติค | romaentik | romantis | 15213 |
-| 2167 | โลก | lok | dunia | 139 |
-| 2168 | โลหิต | lohit | darah | 3092 |
-| 2169 | โละ | lo | to throw away (old belongings) | 10702 |
-| 2170 | โศภา | sopha | cantik | 999999 |
-| 2171 | โสณ | son | gold | 17248 |
-| 2172 | โสมม | somm | morally dirty, depraved, or disgusting | 15239 |
-| 2173 | โสโครก | sokhonk | buruk | 10055 |
-| 2174 | โหระพา | orapha | thai basil (ocimum basilicum) | 10991 |
-| 2175 | โหล | on | lusin | 4716 |
-| 2176 | โอฐ | ot | mulut | 24021 |
-| 2177 | โอริยา | oriya | bahasa Oriya | 999999 |
-| 2178 | โอรส | ont | (พระ~, พระราช~, ราช~) son | 5753 |
-| 2179 | โอสถ | ott | medicine | 10831 |
-| 2180 | โอเค | okhe | oke | 999999 |
-| 2181 | ใกล้ | kain | dekat | 438 |
-| 2182 | ใคร | khain | siapa | 120 |
-| 2183 | ใจ | chai | hati | 166 |
-| 2184 | ใช้ | chai | menggunakan | 38 |
-| 2185 | ใด | dai | apa pun | 124 |
-| 2186 | ใต้ | tai | selatan | 560 |
-| 2187 | ใน | nai | dalam | 4 |
-| 2188 | ในทางลบ | nai thang lop | negatif | 999999 |
-| 2189 | ในหลวง | nailuang | Raja | 999999 |
-| 2190 | ใบ | bai | daun | 341 |
-| 2191 | ใบตอง | baitong | banana leaf | 7461 |
-| 2192 | ใบ้หวย | baihuai | meramal lotre | 999999 |
-| 2193 | ใบเตย | bai toei | daun pandan | 999999 |
-| 2194 | ใบไม้ | baimai | daun | 2625 |
-| 2195 | ให้ | hai | beri, memberi | 11 |
-| 2196 | ใหญ่ | ain | besar | 146 |
-| 2197 | ใหญ่หลวง | ainluang | great (in size or effect) | 5952 |
-| 2198 | ใหม่ | aim | baru | 114 |
-| 2199 | ใหม่เอี่ยม | aimoiam | brand new | 8973 |
-| 2200 | ให้โดยเสน่หา | aidoisenha | to give gratuitously | 11082 |
-| 2201 | ไก่ | kai | ayam | 1337 |
-| 2202 | ไกด์ | kai | pemandu | 4928 |
-| 2203 | ไก่ป่า | kapai | wild chicken | 15460 |
-| 2204 | ไกล | klai | jauh | 667 |
-| 2205 | ไข่ | khai | telur | 1533 |
-| 2206 | ไข่ตุ๋น | khatain | steamed egg | 19646 |
-| 2207 | ไขมัน | khamain | lemak | 1983 |
-| 2208 | ไขว้ | khwai | to cross | 7101 |
-| 2209 | ไคล้ | khlai | trick | 8158 |
-| 2210 | ไง | ngai | bagaimana | 481 |
-| 2211 | ไซ | sai | panjang | 2143 |
-| 2212 | ไซแนปส์ | sai naep | sinaps | 999999 |
-| 2213 | ได้ | dai | dapat | 10 |
-| 2214 | ได้ยิน | dain | dengar, mendengar | 568 |
-| 2215 | ได้รับ | draip | menerima | 101 |
-| 2216 | ไดรฟ์ | drai | drive: data storage device | 16064 |
-| 2217 | ได้เปรียบ | daiperip | unggul | 3351 |
-| 2218 | ได้โปรด | dai pont | silakan | 999999 |
-| 2219 | ไดไฮโดรเจนมอนอกไซด์ | dai haidonchen monoksai | air | 999999 |
-| 2220 | ไต้ฝุ่น | tafain | topan | 9575 |
-| 2221 | ไตร | trai | tiga | 4384 |
-| 2222 | ไตรปิฎก | traipitk | (พระ~) the canon tripiṭaka | 20823 |
-| 2223 | ไตรลักษณ์ | trailakt | three marks of existence | 10529 |
-| 2224 | ไถง | thangai | matahari | 19583 |
-| 2225 | ไทญ้อ | thai yo | suku Nyaw | 999999 |
-| 2226 | ไทดำ | thadai | suku Tai Dam | 999999 |
-| 2227 | ไทย | thai | thailand | 61 |
-| 2228 | ไทลื้อ | thai lue | suku Tai Lue | 999999 |
-| 2229 | ไทใหญ่ | thaihain | suku Shan | 999999 |
-| 2230 | ไนต์คลับ | nakhailap | night club | 13452 |
-| 2231 | ไป | pai | pergi | 13 |
-| 2232 | ไปมา | pamai | pergi-datang | 999999 |
-| 2233 | ไปเลย | pai loei | habis | 999999 |
-| 2234 | ไฟ | fai | api | 675 |
-| 2235 | ไม่ | mai | bukan, tidak | 9 |
-| 2236 | ไม่ค่อย | makhaioi | jarang | 625 |
-| 2237 | ไม่ดี | mai di | buruk | 999999 |
-| 2238 | ไม่มูมมาม | mai mummam | rapi | 999999 |
-| 2239 | ไม่ว่า | mai wa | apapun | 404 |
-| 2240 | ไม่สมบูรณ์ | mai samabun | tidak sempurna | 999999 |
-| 2241 | ไม่สามารถ | mai samant | gagal | 999999 |
-| 2242 | ไม้หมอน | mahaimon | railroad tie, sleeper | 18741 |
-| 2243 | ไร้ข้อกังขา | rai khokangkha | mutlak | 999999 |
-| 2244 | ไรย์ | rai | rye | 19922 |
-| 2245 | ไรเดอร์ | raidoe | motorcycle courier | 15002 |
-| 2246 | ไล่ | lai | mengejar | 1329 |
-| 2247 | ไล่ออก | loaik | memecat | 4969 |
-| 2248 | ไลแล็ค | lailaek | lila | 999999 |
-| 2249 | ไว้ | wai | menyimpan | 62 |
-| 2250 | ไวน์ | wai | anggur | 3722 |
-| 2251 | ไว้หน้า | wahaina | to save face | 7468 |
-| 2252 | ไว้ใจ | waichai | mempercayai | 3198 |
-| 2253 | ไส้ | sai | usus | 2937 |
-| 2254 | ไหน | nai | di mana | 13 |
-| 2255 | ไหม้ | mai | bakar | 1898 |
-| 2256 | ไหล | lai | alir, mengalir | 778 |
-| 2257 | ไหว | wai | tahan | 1181 |
-| 2258 | ไอ | ai | batuk | 973 |
-| 2259 | ไอที | thai | itu | 999999 |
-| 2260 | ไอยรา | aira | elephant | 5932 |
-| 2261 | ไอเดีย | aidia | gagasan | 5055 |
-| 2262 | ไอเสีย | aisia | exhaust gas | 12892 |
-| 2263 | ไอแห้งๆ | ai aeng | batuk kering | 999999 |
+| 165 | กษัตริย์ | กษัตริย์ | raja | 1514 |
+| 166 | กีฬา | กีฬา | olahraga | 1288 |
+| 167 | ก้อง | kong | to echo | 816 |
+| 168 | กองกลาง | kongklang | central office, public state | 8248 |
+| 169 | กองกำลัง | kongkamlang | pasukan | 4279 |
+| 170 | ก่อน | kon | sebelum | 1723 |
+| 171 | กะรัง | karang | coral | 19983 |
+| 172 | กะละมัง | kalamang | bowl, basin, or similar container | 9141 |
+| 173 | กะละแม | kalamae | dodol (confection) | 18632 |
+| 174 | กะหรี่ปั๊บ | karipap | curry puff | 18578 |
+| 175 | กะหล่ำ | kalam | wild cabbage | 8924 |
+| 176 | ก้าง | kang | tulang | 10807 |
+| 177 | กางเกง | kangkeng | celana | 1644 |
+| 178 | กางเขน | kangkhen | cross | 11400 |
+| 179 | กาญจน | ka yachon | gold | 5807 |
+| 180 | กานน | kann | forest | 4105 |
+| 181 | กาพย์ | kap | a type of thai verse form | 5650 |
+| 182 | การ | kan | pe- | 2 |
+| 183 | การขัดกันด้วยอาวุธ | kankhatkan duai aot | konflik bersenjata | 999999 |
+| 184 | การดู | kan du | abstract noun of ดู (duu) | 3539 |
+| 185 | การบาน | kan ban | abstract noun of บาน (baan): blossoming | 6348 |
+| 186 | การผิดประเวณี | kan phitpraweni | perzinahan | 999999 |
+| 187 | การยกเลิก | kan yakloek | pembatalan | 999999 |
+| 188 | การเดิน | kan doen | abstract noun of เดิน (dəən): walking | 19514 |
+| 189 | การเต้นรำ | kantenram | tarian | 999999 |
+| 190 | การแสดง | kansaetng | pertunjukan | 999999 |
+| 191 | กาลกิณี | kankini | buruk | 15773 |
+| 192 | กำลัง | kamlang | sedang | 135 |
+| 193 | กาสาวพัสตร์ | kasaophat | robe, kasaya | 18000 |
+| 194 | กำหนด | kamnt | menetapkan | 9613 |
+| 195 | กำแพง | kamphaeng | dinding | 999999 |
+| 196 | กิโลกรัม | kilokram | kilogram | 3735 |
+| 197 | ขี่ | khi | menaiki | 1638 |
+| 198 | ขณะที่ | khanathi | sementara | 617 |
+| 199 | ขณะนี้ | khanani | saat ini | 1189 |
+| 200 | ขุด | khut | gali, menggali | 2312 |
+| 201 | ขูดเกล็ด | khut kelt | mengerik sisik | 999999 |
+| 202 | ขน | khon | rambut | 1099 |
+| 203 | ขึ้นฉ่าย | khuenchai | chinese celery | 7177 |
+| 204 | ขนุน | khanun | jackfruit | 6780 |
+| 205 | ขนมเข่ง | khanamakheng | chinese new year's cake | 17601 |
+| 206 | ขนส่ง | khanasong | pengiriman | 1135 |
+| 207 | ขับขี่ | khapkhi | mengemudikan | 4779 |
+| 208 | ขับขาน | khapkhan | to sing elegantly | 12816 |
+| 209 | ขบวน | ขบวน | barisan | 2221 |
+| 210 | ขม | ขม | pahit | 4723 |
+| 211 | ขมขื่น | khamakhuen | pahit | 3086 |
+| 212 | ข่มขืนกระทำชำเรา | khamakhuenkrathamchamrao | to rape (to violate sexually) | 8530 |
+| 213 | ขยับ | khayap | bergerak | 1628 |
+| 214 | ขยิบตา | khayipta | mengedipkan mata | 999999 |
+| 215 | ขยม | khayom | servant, slave | 12460 |
+| 216 | ขยาย | khayai | memperluas | 702 |
+| 217 | ขริบ | khrip | to cut with scissors | 13212 |
+| 218 | ขฺลา | kh la | tiger | 21163 |
+| 219 | ขวด | khuat | botol | 1912 |
+| 220 | ขวบ | khuap | tahun | 1864 |
+| 221 | ขวา | khwa | kanan | 1521 |
+| 222 | ขว้าง | khwang | lempar, melempar | 3828 |
+| 223 | ขว้าว | khwao | yellow teak, saffron teak, adina cordifolia | 21920 |
+| 224 | ขี้หน้า | khina | face of a person | 10440 |
+| 225 | ขอ | kho | meminta | 143 |
+| 226 | ของ | khong | milik | 5 |
+| 227 | ของชำ | khongcham | dry foodstuff | 8828 |
+| 228 | ของโจร | khongchon | stolen goods | 11481 |
+| 229 | ข้อจำกัด | khochamkat | batasan | 2535 |
+| 230 | ขอดเกล็ด | khotkelt | mengerik sisik | 999999 |
+| 231 | ขอบ | khop | tepi | 1452 |
+| 232 | ขอบคุณ | khopkhun | terima kasih | 1284 |
+| 233 | ขอบพระคุณ | khopprakhun | thank you | 7746 |
+| 234 | ขอบใจ | khopchai | terima kasih | 3745 |
+| 235 | ข้อมูล | ข้อมูล | data | 211 |
+| 236 | ข่อย | khoi | a kind of tree, streblus asper | 12746 |
+| 237 | ขอยืม | ขอยืม | meminjam | 5849 |
+| 238 | ขอร้อง | ขอร้อง | memohon | 2740 |
+| 239 | ขอโทษ | khothot | maaf | 1654 |
+| 240 | ขา | kha | tungkai | 720 |
+| 241 | ขาก | khak | berdeham | 11089 |
+| 242 | ข้าง | khang | sisi | 358 |
+| 243 | ข้างหน้า | khangna | depan | 1362 |
+| 244 | ข้างหลัง | khanglang | belakang | 2936 |
+| 245 | ขาดดุล | khatdun | defisit | 4363 |
+| 246 | ขาดแคลน | khatkhaenn | kekurangan | 2425 |
+| 247 | ขาดใจ | khatchai | to die | 7661 |
+| 248 | ข้าน้อย | khanoi | saya | 12642 |
+| 249 | ขาบ | khap | dark blue | 19866 |
+| 250 | ขาย | khai | menjual | 269 |
+| 251 | ขายหน้า | khaina | to feel ashamed | 7457 |
+| 252 | ข้าราชการตุลาการ | kharatkan tulakan | petugas yudisial | 999999 |
+| 253 | ข่าว | khao | berita | 485 |
+| 254 | ข้าวปั้น | khaopan | rice ball | 17252 |
+| 255 | ข้าวเม่า | khaomao | flattened rice | 12959 |
+| 256 | ข้าวเสวย | khao seo | nasi | 999999 |
+| 257 | ขี้เกียจ | khikiat | malas | 3663 |
+| 258 | ขี้เถ้า | khithao | abu | 10210 |
+| 259 | ขี้เหร่ | khihen | ugly, unattractive | 8971 |
+| 260 | ขโมย | ขโมย | mencuri | 2209 |
+| 261 | คู่ | khu | pasang | 396 |
+| 262 | คุกคาม | khukkham | mengancam | 3178 |
+| 263 | คั่ง | khang | macet | 126 |
+| 264 | คช | khot | elephant | 11632 |
+| 265 | คชา | kh cha | gajah | 999999 |
+| 266 | คชาชาติ | khachachati | gajah | 999999 |
+| 267 | คุณ | khun | kamu, engkau, kau, Anda | 66 |
+| 268 | คณิกา | khanika | (นาง, หญิง~) female prostitute | 17264 |
+| 269 | คณิตศาสตร์ | khanitsat | matematika | 3876 |
+| 270 | คณาจารย์ | khanachan | teaching faculty | 6031 |
+| 271 | คิด | khit | pikir, berpikir | 104 |
+| 272 | คิดถึง | khitthueng | rindu | 1191 |
+| 273 | คูถ | khut | feces | 18396 |
+| 274 | คน | khon | orang, manusia, pribadi | 5873 |
+| 275 | คืนนี้ | คืนนี้ | malam ini | 999999 |
+| 276 | คืนหมาหอน | khuen ma on | malam sebelum pemilihan | 999999 |
+| 277 | คบชู้ | khabachu | to commit adultery | 14309 |
+| 278 | คบเพลิง | khabapheling | torch (on fire) | 12573 |
+| 279 | คบไฟ | khabafai | torch (on fire) | 13605 |
+| 280 | คม | khom | tajam | 1746 |
+| 281 | คุ้ย | khui | menggali | 543 |
+| 282 | คีย์บอร์ด | khibot | keyboard | 9982 |
+| 283 | ครู | khru | guru | 347 |
+| 284 | ครั้ง | khrang | kali | 836 |
+| 285 | ครุ่น | khrun | often, always | 2246 |
+| 286 | ครบ | khrop | lengkap | 199 |
+| 287 | ครัว | khrua | dapur | 1775 |
+| 288 | ครัวไฟ | khruafai | kitchen | 17043 |
+| 289 | คริสตัง | khrittang | roman catholic | 20098 |
+| 290 | ครอบครัว | ครอบครัว | keluarga | 380 |
+| 291 | คราใด | khradai | when, whenever | 13074 |
+| 292 | คลุก | khluk | mengaduk | 5057 |
+| 293 | คลื่น | khluen | ombak | 1412 |
+| 294 | คลาด | khlat | to miss | 8620 |
+| 295 | คลาย | khlai | melonggarkan | 719 |
+| 296 | ควัน | khwan | asap | 2476 |
+| 297 | ควร | khuan | seharusnya | 157 |
+| 298 | ความ | khwam | ke- -an | 17 |
+| 299 | ความคลาด | khwamklat | abstract noun of คลาด (klâat): aberration | 25838 |
+| 300 | ความชื้นสัมพัทธ์ | khwamchuensamphat | relative humidity | 18322 |
+| 301 | ความดันโลหิต | khwamdanlohit | tekanan darah | 999999 |
+| 302 | ความถ่วง | khwamthuang | abstract noun of ถ่วง (tùuang): gravity | 24353 |
+| 303 | ความถี่วิทยุ | khwamthiwityu | radio frequency | 16981 |
+| 304 | ความมั่งคั่ง | khwammangkhang | abstract noun of มั่งคั่ง (mâng-kâng) | 5386 |
+| 305 | ความมั่นใจ | khwammanchai | abstract noun of มั่นใจ (mân-jai): confidence | 2611 |
+| 306 | ความยาก | khwam yak | kesukaran | 999999 |
+| 307 | ความเค้น | khwamkhen | tekanan | 3945 |
+| 308 | ความเฉื่อย | khwamchueai | abstract noun of เฉื่อย (chʉ̀ai): inertia | 17932 |
+| 309 | ความเร็ว | khwamreo | kecepatan | 2433 |
+| 310 | ความเศร้าโศก | khwam serasok | kesedihan | 999999 |
+| 311 | ความเสียหาย | khwamsiahai | abstract noun of เสียหาย (sǐia-hǎai) | 1371 |
+| 312 | ควาย | ควาย | kerbau | 2406 |
+| 313 | คือ | khue | adalah | 56 |
+| 314 | คอนญัก | khon yak | cognac | 18494 |
+| 315 | คอมพิวเตอร์ | คอมพิวเตอร์ | komputer | 1450 |
+| 316 | คะ | kha | used to express doubt, interrogation, suggestion | 283 |
+| 317 | คะมำ | khamam | to fall forward | 12004 |
+| 318 | คะแนนเสียง | khanaensiang | suara | 3385 |
+| 319 | ค่ำ | kham | hari | 999999 |
+| 320 | ค้าขาย | khakhai | berdagang | 2601 |
+| 321 | ค่ำคืน | khamkhuen | malam | 4557 |
+| 322 | คางทูม | khangthum | mumps | 20150 |
+| 323 | คาถา | khatha | mantra | 4685 |
+| 324 | ค่าน้ำร้อนน้ำชา | khanamronnamcha | tea money | 21631 |
+| 325 | คำนำหน้า | khamnamna | title | 20701 |
+| 326 | คาบเจ้า | khap chao | kata ganti orang pertama | 999999 |
+| 327 | ค่าปรับ | khaprap | denda | 4974 |
+| 328 | คาย | khai | ludah, meludah | 5645 |
+| 329 | คารม | khanm | eloquent speech | 8546 |
+| 330 | ค่าหัว | khahua | price on someone's head | 16254 |
+| 331 | ค่าเฉลี่ย | khacheli | rata-rata | 3209 |
+| 332 | คำเชื่อม | khamchueam | kata penghubung | 999999 |
+| 333 | คำเตือน | khamtuean | warning | 7235 |
+| 334 | คำเมือง | khammueang | northern thai language | 17113 |
+| 335 | ฆราวาสวิสัย | khraot wisai | sekularisme | 999999 |
+| 336 | ฆ่า | kha | bunuh, membunuh | 828 |
+| 337 | งู | ngu | ular | 2520 |
+| 338 | งีบ | ngip | tidur sebentar | 9631 |
+| 339 | งบดุล | ngabadun | balance sheet | 9831 |
+| 340 | งีบหลับ | ngiplap | tidur sebentar | 999999 |
+| 341 | ง่วง | nguang | mengantuk | 3947 |
+| 342 | ง่วน | nguan | busy with, absorbed in | 6220 |
+| 343 | งาน | ngan | pekerjaan | 14931 |
+| 344 | งานแปล | nganpaen | terjemahan | 999999 |
+| 345 | ง่าม | ngam | garpu | 805 |
+| 346 | ง่าย | ngai | mudah | 355 |
+| 347 | จุก | chuk | sumbat | 2061 |
+| 348 | จิ๊กซอว์ | chikso | jigsaw puzzle | 13213 |
+| 349 | จักษุ | chaksu | mata | 8877 |
+| 350 | จิ๊กโก๋ | chikko | undisciplined teenager | 14434 |
+| 351 | จัง | chang | sekali, sangat | 20393 |
+| 352 | จัญไร | chanrai | buruk | 13223 |
+| 353 | จัด | chat | mengatur | 14425 |
+| 354 | จดหมาย | chadahamai | surat | 1624 |
+| 355 | จิตกาธาน | chitkathan | funeral pyre | 18419 |
+| 356 | จิตรจุล | chitnchun | penyu | 999999 |
+| 357 | จิตวิญญาณ | จิตวิญญาณ | roh | 999999 |
+| 358 | จัตวา | chatwa | fourth | 9836 |
+| 359 | จิตใจ | chitchai | hati | 687 |
+| 360 | จุน | chun | menopang | 102 |
+| 361 | จันทร์ | chan | bulan | 1509 |
+| 362 | จันทรุปราคา | chantruprakha | lunar eclipse | 10977 |
+| 363 | จันทรพิมพ์ | chantnphim | bulan | 26320 |
+| 364 | จุนสี | chunsi | copper sulfate | 23379 |
+| 365 | จบ | chop | selesai | 468 |
+| 366 | จับตา | chapta | mengawasi | 4743 |
+| 367 | จับเวลา | chapwela | to time | 8982 |
+| 368 | จับไข้ | chapkhai | to have a fever | 14395 |
+| 369 | จิมิ | chi mi | vagina | 2382 |
+| 370 | จมูก | chamuk | hidung | 1748 |
+| 371 | จุมพิต | chumphit | kiss | 8106 |
+| 372 | จริง | chring | nyata | 9623 |
+| 373 | จริง ๆ | จริง ๆ | sebenarnya | 999999 |
+| 374 | จรรยาบรรณ | chayapan | kode etik | 4191 |
+| 375 | จุลศักราช | chunsakrat | lesser era. abbreviation: จ.ศ. (jɔɔ-sɔ̌ɔ) | 10908 |
+| 376 | จอมปลวก | chompluak | termite hill | 14409 |
+| 377 | จอมพล | chompn | marsyal | 1760 |
+| 378 | จอมเขมือบ | chom khemuep | pelahap | 999999 |
+| 379 | จะ | cha | akan | 25548 |
+| 380 | จำ | cham | ingat | 999999 |
+| 381 | จาก | chak | dari | 23 |
+| 382 | จากนั้น | chaknan | setelah itu | 994 |
+| 383 | จากัวร์ | cha kua | jaguar | 999999 |
+| 384 | จ้ำจี้ | chamchi | a type of children's game | 15518 |
+| 385 | จำต้อง | chamtong | harus | 2813 |
+| 386 | จาน | chan | piring | 1491 |
+| 387 | จำนง | chamnng | to wish, desire | 9269 |
+| 388 | จำนวนจริง | chamnuantring | real number | 15393 |
+| 389 | จำนวนเต็ม | chamnuantem | integer | 12125 |
+| 390 | จำพวก | champhuak | kelompok | 3249 |
+| 391 | จาม | cham | bersin | 5170 |
+| 392 | จ่าหน้า | chana | to address | 10389 |
+| 393 | จู่โจม | chuchom | to attack | 6995 |
+| 394 | ฉุก | chuk | to happen suddenly, precipitately, unexpectedly | 3165 |
+| 395 | ฉิง | ching | transgender | 11505 |
+| 396 | ฉัด | chat | to touch | 2478 |
+| 397 | ฉัน | chan | saya, aku, kawula | 54 |
+| 398 | ฉันนั้น | channan | likewise | 6775 |
+| 399 | ฉนำ | chanam | tahun | 23230 |
+| 400 | ฉบับ | chabap | edisi | 486 |
+| 401 | ฉบับเต็ม | chabap tem | lengkap | 999999 |
+| 402 | ฉมวก | chamuak | harpoon: spear-like instrument | 13623 |
+| 403 | ฉลาด | chlat | pintar | 1741 |
+| 404 | ฉ้อ | cho | to cheat, defraud, swindle | 12015 |
+| 405 | ฉ้อโกง | chokong | fraud | 8572 |
+| 406 | ฉาน | chan | shan people or person | 7571 |
+| 407 | ชู | chu | mengangkat | 847 |
+| 408 | ชักกระตุก | chakkratuk | kejang | 999999 |
+| 409 | ชักโครก | chakkhonk | flush toilet | 11271 |
+| 410 | ชิงชัน | chingchan | dalbergia oliveri gamble & prain | 17766 |
+| 411 | ชิด | chit | dekat | 409 |
+| 412 | ชดเชย | chadachoei | mengganti kerugian | 3302 |
+| 413 | ชน | chon | pukul, memukul | 598 |
+| 414 | ชนมพรรษา | chanamaphasa | (พระ~) age: length of life | 10740 |
+| 415 | ชันษา | chansa | age | 12581 |
+| 416 | ชนะ | ชนะ | menang | 1156 |
+| 417 | ชนะเลิศ | chanaloet | menjuarai | 3580 |
+| 418 | ชีพิตักษัย | chiphitaksai | death | 20986 |
+| 419 | ชุ่ม | chum | to be wet | 741 |
+| 420 | ชิมแปนซี | chimpaensi | chimpanzee | 14609 |
+| 421 | ชล | chon | air | 2608 |
+| 422 | ชลูกา | chluka | lintah | 999999 |
+| 423 | ชลธี | chlathi | sea | 22549 |
+| 424 | ชัลลุกะ | chan lu ka | lintah | 999999 |
+| 425 | ชัลลุกา | chanluka | lintah | 999999 |
+| 426 | ชั่ว | chua | buruk | 1136 |
+| 427 | ช่วง | chuang | periode | 184 |
+| 428 | ชีวิต | chiwit | kehidupan | 106 |
+| 429 | ช่วย | chuai | menolong | 140 |
+| 430 | ชั่วโมง | chuamong | jam | 827 |
+| 431 | ชื่อ | chue | nama | 238 |
+| 432 | ช็อกโกแลต | chkkolaet | coklat | 5829 |
+| 433 | ช็อคโกแลต | chkkolaet | cokelat | 999999 |
+| 434 | ช่องเขา | chongkhao | mountain pass | 11036 |
+| 435 | ช้อน | chon | sendok | 2077 |
+| 436 | ชอบ | chop | suka | 226 |
+| 437 | ช้อปปิ้ง | chopping | to shop | 18643 |
+| 438 | ชื่อว่า | ชื่อว่า | bernama | 1809 |
+| 439 | ช่ะ | cha | used to check agreement | 4282 |
+| 440 | ชะนี | chani | perempuan | 8400 |
+| 441 | ชะมวง | chamuang | cowa mangosteen (garcinia cowa) | 24393 |
+| 442 | ชะลอม | chalom | round bamboo basket | 18256 |
+| 443 | ชะล้าง | chalang | bersalin kulit | 10264 |
+| 444 | ชะอม | cham | climbing wattle (senegalia pennata) | 16154 |
+| 445 | ชะเง้อ | changoe | to raise a neck | 8212 |
+| 446 | ชะเอม | chaem | licorice | 17434 |
+| 447 | ช้า | cha | lambat | 788 |
+| 448 | ช้าง | ช้าง | gajah | 714 |
+| 449 | ชาตรูป | chatrup | emas | 999999 |
+| 450 | ชาน | chan | external area | 3397 |
+| 451 | ชาม | cham | mangkuk | 2794 |
+| 452 | ชาย | chai | lelaki, laki-laki, pria | 336 |
+| 453 | ชายหาด | chaihat | pantai | 3969 |
+| 454 | ชาวนา | chaona | petani | 1411 |
+| 455 | ชาวบ้าน | chaoban | warga desa | 654 |
+| 456 | ชาเย็น | chayen | es teh | 999999 |
+| 457 | ชโย | chayo | victory | 19625 |
+| 458 | ซัก | sak | cuci, mencuci | 1608 |
+| 459 | ซักถาม | saktham | menanyai | 3751 |
+| 460 | ซิง | sing | baru | 5946 |
+| 461 | ซึ่งมีมากมายก่ายกอง | sueng mi makmaikaikong | berlimpah | 999999 |
+| 462 | ซึ่งอุ้มน้ำไว้ | sueng umnam wai | menyerap air | 999999 |
+| 463 | ซึ่งอยู่ห่างจากแกน | sueng yu ang chak kaen | dorsal | 999999 |
+| 464 | ซิงเกิล | singkoen | single | 17105 |
+| 465 | ซึ่งเขียวขจี | sueng khiaokchi | menghijau | 999999 |
+| 466 | ซึ่งให้กำเนิด | sueng aikamnoet | melahirkan | 999999 |
+| 467 | ซีด | ซีด | pucat | 4010 |
+| 468 | ซบ | sop | bersandar | 3488 |
+| 469 | ซีพียู | siphiyu | central processing unit | 22475 |
+| 470 | ซูม | sum | to zoom | 2428 |
+| 471 | ซีรีเบลลัม | si ri ben lam | serebelum | 999999 |
+| 472 | ซื้อ | sue | membeli | 266 |
+| 473 | ซ้าย | sai | kiri | 1243 |
+| 474 | ซาว | sao | to wash (rice, beans, etc.) | 9858 |
+| 475 | ญิบ | yip | dua | 24844 |
+| 476 | ญี่ปุ่น | yipun | Jepang | 435 |
+| 477 | ญ้อ | yo | suku Nyaw | 999999 |
+| 478 | ญาณี | yani | wise person | 3900 |
+| 479 | ญาติ | ญาติ | kerabat | 903 |
+| 480 | ฐิติ | thiti | livelihood | 10198 |
+| 481 | ฐานะ | thana | status | 487 |
+| 482 | ฑังสะ | thangsa | lalat besar | 999999 |
+| 483 | ฑาก | thak | sayur acar | 999999 |
+| 484 | ฑาหก | thak | api | 999999 |
+| 485 | ฑาหะ | thaha | api | 999999 |
+| 486 | ณรงค์ | nrong | to fight | 4804 |
+| 487 | ดู | du | lihat, memandang | 86 |
+| 488 | ดูก | du k | tulang | 999999 |
+| 489 | ดึง | dueng | tarik, menarik | 1052 |
+| 490 | ดังกล่าว | dangklao | tersebut | 181 |
+| 491 | ดีงาม | dingam | baik | 3025 |
+| 492 | ดิฉัน | dichan | saya | 550 |
+| 493 | ดูด | dut | hisap, menghisap | 2422 |
+| 494 | ดิถี | dithi | hari | 14706 |
+| 495 | ดัน | dan | dorong, mendorong | 1173 |
+| 496 | ดินสอ | dinso | pensil | 5115 |
+| 497 | ดินเผา | dinphao | hardened clay | 8256 |
+| 498 | ดับขันธ์ | dapkhan | to die | 15769 |
+| 499 | ดับเพลิง | dap pheling | memadamkan api | 4752 |
+| 500 | ดื่ม | duem | minum, meminum | 1221 |
+| 501 | ดรุ | dru | pohon | 11547 |
+| 502 | ดรัมเมเยอร์ | drammeyoe | drum major | 24030 |
+| 503 | ดุริยางค์ | duriyang | musical instrument | 8618 |
+| 504 | ดุลยภาพ | dunphap | keseimbangan | 3066 |
+| 505 | ดวงจันทร์ | ดวงจันทร์ | bulan | 2710 |
+| 506 | ดวงตา | duangta | mata | 1229 |
+| 507 | ดวงอาทิตย์ | duangothit | matahari | 2210 |
+| 508 | ดวงใจ | duangchai | hati | 5261 |
+| 509 | ด้วย | duai | dengan | 29 |
+| 510 | ด้วยความรอบคอบ | duai khwam ropkhop | cermat | 999999 |
+| 511 | ด้วยอารมณ์ขัน | duai ankhan | jenaka | 999999 |
+| 512 | ด้วยเหตุที่ | duaihetuthi | karena | 999999 |
+| 513 | ดือ | due | navel | 3718 |
+| 514 | ดอก | dok | bunga | 59 |
+| 515 | ดอกไม้ | dokmai | bunga | 1094 |
+| 516 | ดอน | don | gunung | 2720 |
+| 517 | ดอย | doi | gunung | 3804 |
+| 518 | ดำ | dam | hitam | 558 |
+| 519 | ดาก | dak | anus, the prolapsing of the rectum | 22534 |
+| 520 | ด่างทับทิม | dangthapthim | potassium permanganate | 24290 |
+| 521 | ด้าน | dan | sisi | 103 |
+| 522 | ด่านหน้า | dan na | garda terdepan | 2658 |
+| 523 | ดำรง | damnng | mempertahankan | 773 |
+| 524 | ดารา | dara | bintang | 1955 |
+| 525 | ดาราศาสตร์ | ดาราศาสตร์ | astronomi | 7757 |
+| 526 | ดาว | dao | bintang | 577 |
+| 527 | ดำเนินการ | damnoenkan | menjalankan | 337 |
+| 528 | ดีเด่น | diden | istimewa | 4872 |
+| 529 | ตี | ti | pukul, memukul | 906 |
+| 530 | ตก | tok | jatuh | 570 |
+| 531 | ตกข่าว | takakhao | to be out of the loop | 21214 |
+| 532 | ตกดิน | takadin | to set | 8615 |
+| 533 | ตกต่ำ | takatam | merosot | 2499 |
+| 534 | ตกใจ | takachai | terkejut | 1399 |
+| 535 | ตึ๊ง | tueng | only used in โรงตึ๊ง (roong-dtʉ́ng) | 224 |
+| 536 | ตังค์ | tang | uang | 4848 |
+| 537 | ตั้งเป้าหมาย | tangpaomai | to aim, intend to | 6579 |
+| 538 | ตั้งโอ๋ | tango | chrysanthemum coronarium | 25650 |
+| 539 | ตัด | tat | potong, memotong | 647 |
+| 540 | ตัดต่อ | tatto | mengedit | 682 |
+| 541 | ตื่น | tuen | bangun | 1043 |
+| 542 | ตื่นนอน | tuennon | bangun | 7676 |
+| 543 | ตื่นบรรทม | tuen batm | bangun | 999999 |
+| 544 | ตื่นพระบรรทม | tuen phra batm | bangun | 999999 |
+| 545 | ตุนาหงัน | tunangan | engaged person: fiancé, fiancée, etc | 19480 |
+| 546 | ต้นเหตุ | tanahetu | akar masalah | 3983 |
+| 547 | ต้นไม้ | tanamai | pohon | 1150 |
+| 548 | ตับ | tap | hati | 2991 |
+| 549 | ตีพิมพ์ | tiphim | menerbitkan | 2293 |
+| 550 | ติม | ti m | ice cream | 2088 |
+| 551 | ต้มตุ๋น | tamatun | menipu | 999999 |
+| 552 | ตรง | trong | lurus | 228 |
+| 553 | ตรงกลาง | trangaklang | tengah | 3250 |
+| 554 | ตรวจสอบ | ตรวจสอบ | memeriksa | 623 |
+| 555 | ตรุษ | trut | new year, new year's observance | 12442 |
+| 556 | ตรายาง | traing | rubber stamp | 15841 |
+| 557 | ตฤๅ | tri | ikan | 999999 |
+| 558 | ตุล | tun | weighing scales | 6785 |
+| 559 | ตลอด | ตลอด | sepanjang | 284 |
+| 560 | ตลอดเวลา | tlotwela | selalu | 999999 |
+| 561 | ตุลาการภิวัตน์ | tulakan phiot | aktivisme yudisial | 999999 |
+| 562 | ตลาด | tlat | pasar | 397 |
+| 563 | ตัว | tua | tubuh | 63 |
+| 564 | ตัวหนังสือ | ตัวหนังสือ | aksara | 10333 |
+| 565 | ตัวเอก | tuaek | main character, protagonist | 5607 |
+| 566 | ตัวเอง | tuaeng | sendiri | 176 |
+| 567 | ตีหน้า | tina | to pretend | 9095 |
+| 568 | ต่อ | to | dan | 67 |
+| 569 | ต้อง | tong | harus | 28 |
+| 570 | ต้องการ | tongkan | ingin | 252 |
+| 571 | ตอนนี้ | tonni | sekarang | 499 |
+| 572 | ตอนบ่าย | tonbai | sore | 999999 |
+| 573 | ตอนเย็น | tonyen | petang | 3981 |
+| 574 | ตอบ | top | menjawab | 320 |
+| 575 | ตอม | tom | to swarm (of flying insect) | 3715 |
+| 576 | ต่อไป | ต่อไป | selanjutnya | 218 |
+| 577 | ตะกุกตะกัก | takuktakak | to stutter | 9249 |
+| 578 | ตะกละ | takla | lahap | 11404 |
+| 579 | ตะกละตะกลาม | taklataklam | lahap | 999999 |
+| 580 | ตะกละเหมือนหมู | takla emuen mu | pelahap | 999999 |
+| 581 | ตะพาบ | taphap | soft-shell turtle | 16931 |
+| 582 | ตะวัน | tawan | matahari | 2848 |
+| 583 | ตะวันตก | tawantk | barat | 822 |
+| 584 | ตะวันออก | tawanok | timur | 1266 |
+| 585 | ตะเลง | taleng | mon language | 11511 |
+| 586 | ตา | ta | mata | 206 |
+| 587 | ตาขอ | takho | hook, long-handled hook, gaff | 20469 |
+| 588 | ต่าง | tang | lain | 75 |
+| 589 | ต่างเพศ | tangphet | lawan jenis | 999999 |
+| 590 | ต่ำต้อย | tamtoi | to be humble | 6790 |
+| 591 | ตาถั่ว | tathua | eye affected by cataract | 17348 |
+| 592 | ตาม | tam | mengikuti | 35 |
+| 593 | ตาย | tai | mati | 253 |
+| 594 | ตำรวจ | tamruat | polisi | 999999 |
+| 595 | ตาลาย | talai | pusing | 10105 |
+| 596 | ตาวัน | ta wan | matahari | 999999 |
+| 597 | ตีเหล็กเมื่อแดง กินแกงเมื่อร้อน | ti elk muea daeng kin kaeng muea ron | pukul selagi besi panas | 999999 |
+| 598 | ถู | thu | gosok, menggosok | 3768 |
+| 599 | ถูก | thuk | benar | 80 |
+| 600 | ถูกต้อง | thuktong | benar | 669 |
+| 601 | ถึง | thueng | sampai | 49 |
+| 602 | ถุงลม | thungnm | air sac, air bag, alveolus | 9958 |
+| 603 | ถึงแก่กรรม | thuengkaekam | wafat | 5113 |
+| 604 | ถึงแก่พิราลัย | thuengkaephiralai | to die (to cease to live) | 19874 |
+| 605 | ถึงแก่อนิจกรรม | thuengkaeonitkam | to die (to cease to live) | 13718 |
+| 606 | ถึงแก่อสัญกรรม | thuengkaeosankam | to die (to cease to live) | 13861 |
+| 607 | ถนน | thanon | jalan | 564 |
+| 608 | ถ่ม | thom | ludah, meludah | 11946 |
+| 609 | ถุย | thui | ludah, meludah | 12794 |
+| 610 | ถลุง | thlung | to smelt | 10242 |
+| 611 | ถั่วดำ | thuadam | black bean | 15895 |
+| 612 | ถ้วยตวง | thuaituang | measuring cup | 10588 |
+| 613 | ถวาย | thwai | mempersembahkan | 1352 |
+| 614 | ถวายบังคมลา | thwaibangkm la | pamit | 999999 |
+| 615 | ถั่วเพาะ | thuapho | tauge | 999999 |
+| 616 | ถอก | thok | to draw back | 22290 |
+| 617 | ถอนหายใจ | thonhaichai | mendesah | 999999 |
+| 618 | ถอนหายใจยาว | thonhaichai yao | mengeluh | 999999 |
+| 619 | ถอนใจ | thonchai | mengeluh | 999999 |
+| 620 | ถ่อย | thoi | buruk | 15635 |
+| 621 | ถ้า | tha | kalau | 71 |
+| 622 | ถาก | thak | to scrape | 14030 |
+| 623 | ถาม | tham | bertanya | 198 |
+| 624 | ที่ | thi | di, pada | 4692 |
+| 625 | ทุก | thuk | setiap | 81 |
+| 626 | ทุกที | thukthi | setiap saat | 2446 |
+| 627 | ทักทาย | thakthai | menyapa | 2375 |
+| 628 | ทักษะ | thaksa | kemahiran | 2188 |
+| 629 | ทุกสิ่งทุกอย่าง | thuksingthukoing | segalanya | 3426 |
+| 630 | ทุกอย่าง | ทุกอย่าง | semua | 999999 |
+| 631 | ทั้ง | thang | seluruh | 14848 |
+| 632 | ทั้งคู่ | thangkhu | berdua | 1694 |
+| 633 | ทั้งหมด | thangmt | semua | 343 |
+| 634 | ทั้งหลาย | thanglai | semua | 762 |
+| 635 | ทิชชู | thitchu | tissue paper | 9396 |
+| 636 | ทุติ | thu ti | ripe | 2429 |
+| 637 | ที่นี่ | thini | di sini | 9 |
+| 638 | ทินกร | thinkn | matahari | 11956 |
+| 639 | ทันตแพทยศาสตร์ | thantphaetsat | dentistry | 14608 |
+| 640 | ที่นั่น | thinan | di sana | 10 |
+| 641 | ทุนนิยม | thunnim | kapitalisme | 1763 |
+| 642 | ทันสมัย | thantmai | modern | 1981 |
+| 643 | ที่น่าพอใจ | thi naphochai | memuaskan | 999999 |
+| 644 | ทีป | thip | island | 10703 |
+| 645 | ทิพย์ | thip | hari | 2600 |
+| 646 | ทุ่ม | thum | melempar | 718 |
+| 647 | ทมิฬ | thamin | tamil (people or language) | 8485 |
+| 648 | ที่มีอยู่มากมาย | thi mi yu makmai | banyak | 999999 |
+| 649 | ที่มา | thima | asal | 622 |
+| 650 | ทรง | throng | memegang | 215 |
+| 651 | ทรัพยสิทธิ | thrapsitthi | real right | 9901 |
+| 652 | ทรวง | thruang | hati | 6086 |
+| 653 | ที่ราบสูงโคราช | thirapsung khorat | Dataran Tinggi Khorat | 999999 |
+| 654 | ทราย | thrai | pasir | 1448 |
+| 655 | ทีละ | thila | satu per satu | 1998 |
+| 656 | ทวิ | thwi | dua | 4531 |
+| 657 | ทิวงคต | thiongkt | to die | 17504 |
+| 658 | ท่วม | ท่วม | banjir | 3719 |
+| 659 | ทิวา | thio | siang | 2308 |
+| 660 | ทวารวดี | thwaruadi | Kerajaan Dvaravati | 999999 |
+| 661 | ทั่วโลก | thualok | worldwide, global | 18491 |
+| 662 | ทั่วไป | thuapai | umum | 542 |
+| 663 | ทศ | thot | sepuluh | 4747 |
+| 664 | ทัศน | thatn | visual | 2738 |
+| 665 | ทัศนะ | thatna | pandangan | 2272 |
+| 666 | ทัศนาจร | thatnatn | to tour, to go sightseeing | 9869 |
+| 667 | ทศมี | thasami | tenth | 24374 |
+| 668 | ที่สุด | thisut | paling | 151 |
+| 669 | ทหาร | thahan | tentara | 502 |
+| 670 | ทื่อ | thue | tumpul | 6547 |
+| 671 | ท้อง | thong | perut | 1141 |
+| 672 | ทองขาว | thongkhao | white gold | 20401 |
+| 673 | ทองคำเปลว | thongkhampen | gold leaf | 15010 |
+| 674 | ท่องจำ | thongcham | learn by rote, memorize | 8792 |
+| 675 | ท้องฟ้า | thongfa | langit | 2414 |
+| 676 | ทอดถอนใจ | thotthonchai | mengeluh | 999999 |
+| 677 | ท่อน้ำ | thonam | water pipe | 7246 |
+| 678 | ทอม | thom | tomboy | 5061 |
+| 679 | ทอย | thoi | melempar | 375 |
+| 680 | ท่อไอเสีย | thoaisia | exhaust pipe | 10886 |
+| 681 | ทะนง | thanng | proud, arrogant, haughty | 8663 |
+| 682 | ทะลาย | thalai | cluster or bunch | 13053 |
+| 683 | ทะวาย | thawai | bearing out of season | 19420 |
+| 684 | ทะเล | thale | laut | 602 |
+| 685 | ทะเลสาบ | thalesap | danau | 4546 |
+| 686 | ทะเลหลวง | thaleluang | large lake | 17020 |
+| 687 | ทำ | tham | membuat | 43 |
+| 688 | ทาง | thang | jalan | 39 |
+| 689 | ทางการ | thangkan | resmi | 436 |
+| 690 | ทางคอนเซ็ปต์ | thang khonsep | konseptual | 999999 |
+| 691 | ทำงาน | thamngan | bekerja | 144 |
+| 692 | ทางเพศ | thangphet | seksual | 999999 |
+| 693 | ทำจมูกฟุดฟิด | tham chamuk futfit | menghidu | 999999 |
+| 694 | ทำด้วยความมั่นใจ | tham duai khwammanchai | dengan yakin | 999999 |
+| 695 | ทำด้วยความรู้สึกท่วมท้น | tham duai khwamrusuek thuamtn | sentimentil | 999999 |
+| 696 | ทำตัว | thamtua | berlaku | 999999 |
+| 697 | ทำตัวกร่าง | thamtua krang | menggertak | 999999 |
+| 698 | ทำตัวเป็นหุ่นเชิด | thamtua pen unchoet | kaki tangan | 999999 |
+| 699 | ทำตาหยี | tham tayi | memicingkan mata | 999999 |
+| 700 | ทำตาเหล่ | tham tahen | memicingkan mata | 999999 |
+| 701 | ทาน | than | makan, santap | 19178 |
+| 702 | ทำนบ | thamnp | water barrier: dam, dyke, barrage, etc | 13082 |
+| 703 | ทารก | ทารก | bayi | 2204 |
+| 704 | ท้าวพระยา | thaopraya | monarch | 14563 |
+| 705 | ทำอาหาร | thamahan | memasak | 999999 |
+| 706 | ทำเนียบ | thamniap | to compare | 2907 |
+| 707 | ทำเล่นๆ | thamlen | main-main | 999999 |
+| 708 | ทำเสียงขึ้นจมูก | tham siang khuen chamuk | mendengus | 999999 |
+| 709 | ทำให้ | thamhai | menyebabkan | 59 |
+| 710 | ทำให้ตื่น | thamhai tuen | membangunkan | 999999 |
+| 711 | ทำให้พอใจ | thamhai phochai | memuaskan | 999999 |
+| 712 | ทำให้หลับ | thamhai lap | menidurkan | 999999 |
+| 713 | ทำไม | thammai | kenapa | 309 |
+| 714 | ที่เต็มไปด้วย | thi tempdaiuai | penuh | 999999 |
+| 715 | ที่เป็นนามธรรม | thi pen namtam | abstrak | 999999 |
+| 716 | ที่เหมือนฟองน้ำ | thi emuen fongnam | seperti spons | 999999 |
+| 717 | ที่แท้จริง | thi thaetring | sejati | 999999 |
+| 718 | ที่ใด | thidai | di mana | 999999 |
+| 719 | ที่ไหน | thinai | di mana | 957 |
+| 720 | ธงชาติ | thangachati | national flag | 8478 |
+| 721 | ธิดา | thida | putri | 3693 |
+| 722 | ธรณี | thrani | bumi | 7256 |
+| 723 | ธานี | thani | kota | 2295 |
+| 724 | ธาร | than | stream | 4963 |
+| 725 | ธารายนต์ | tharain | air mancur | 999999 |
+| 726 | นิ้ | ni | ini | 999999 |
+| 727 | นก | nok | burung | 781 |
+| 728 | นักจัดรายการ | nakchatraikan | penyiar | 999999 |
+| 729 | นักถ่ายรูป | nakthairup | fotografer | 999999 |
+| 730 | นักทัศนาจร | nakthatnatn | wisatawan | 999999 |
+| 731 | นักบินอวกาศ | nakbinouakat | astronot | 999999 |
+| 732 | นักปล้น | nak plon | perampok | 999999 |
+| 733 | นักมานุษยวิทยา | nakmanutwitya | anthropologist | 15014 |
+| 734 | นักลงทุน | naknngthun | investor | 3242 |
+| 735 | นักเคลื่อนไหว | nak kheluenwai | aktivis | 999999 |
+| 736 | นักเดินทาง | nakdoenthang | pelancong | 999999 |
+| 737 | นักเต้นรำ | nak tenram | penari | 999999 |
+| 738 | นักเตะ | nakte | pemain sepak bola | 3836 |
+| 739 | นักเทนนิส | nakthennit | pemain tenis | 999999 |
+| 740 | นักเรียน | nakrian | siswa | 665 |
+| 741 | นักแต่งกลอน | nak taeng klon | penyair | 999999 |
+| 742 | นักแสดง | naksaetng | aktor | 3043 |
+| 743 | นั่ง | nang | duduk ( action, state ) | 237 |
+| 744 | นัดหมาย | natmai | menjadwalkan | 4431 |
+| 745 | นิติกรรม | nitikam | tindakan hukum | 748 |
+| 746 | นิติวิทยาศาสตร์ | nitiotyasat | forensic science | 11812 |
+| 747 | นที | nathi | sungai | 4426 |
+| 748 | นิธิ | nithi | treasury | 7696 |
+| 749 | นั่น | nan | itu | 323 |
+| 750 | นันทนาการ | nantnakan | rekreasi | 3826 |
+| 751 | นับ | nap | hitung, menghitung | 534 |
+| 752 | นพคุณ | naphakhun | pure gold | 11688 |
+| 753 | นพเคราะห์ | naphakhera | (ดาว~) nine astrological bodies | 21502 |
+| 754 | นภา | napha | langit | 4897 |
+| 755 | นม | nom | payudara | 1828 |
+| 756 | นมผึ้ง | nom phueng | royal jelly | 11986 |
+| 757 | นัมเบอร์ | namboe | number | 13128 |
+| 758 | นัยน์ | nai | mata | 21374 |
+| 759 | นิยาย | นิยาย | novel | 3304 |
+| 760 | นร | non | laki-laki | 5411 |
+| 761 | นว | no | sembilan | 6702 |
+| 762 | นวด | nuat | gosok, menggosok | 2460 |
+| 763 | นวดแป้ง | nuatpaeng | to thresh flour | 16454 |
+| 764 | นิวยอร์ก | nioyok | New York | 3770 |
+| 765 | นิศาบดี | nisapdi | bulan | 999999 |
+| 766 | นิสิต | nisit | mahasiswa | 2877 |
+| 767 | นอก | nok | luar | 457 |
+| 768 | นอกจาก | nokchak | kecuali | 475 |
+| 769 | นอง | nong | banjir | 371 |
+| 770 | น้องชาย | nongchai | adik | 2306 |
+| 771 | นอน | non | baring, berbaring | 342 |
+| 772 | นอนกรน | non kron | berdengkur | 16659 |
+| 773 | นอนคอพับ | non khophap | mengantuk | 999999 |
+| 774 | นอนหลับ | nonlap | tidur | 999999 |
+| 775 | นอนไม่หลับ | nonmhailap | sulit tidur | 999999 |
+| 776 | น้อย | noi | kecil | 159 |
+| 777 | นำ | nam | membawa | 999999 |
+| 778 | น้ำขึ้น | namkhuen | high tide | 6429 |
+| 779 | น้ำคร่ำ | namkram | amniotic fluid | 11724 |
+| 780 | น้ำค้างแข็ง | namkhangkhaeng | frost: frozen dew | 19579 |
+| 781 | นาง | nang | perempuan | 392 |
+| 782 | นางรม | nangnm | oyster | 11034 |
+| 783 | นางอาย | nangoai | slow loris | 24299 |
+| 784 | น้ำจิ้ม | namchim | nam chim: dipping sauce | 7907 |
+| 785 | น้ำตา | namta | air mata | 1617 |
+| 786 | น้ำตาล | namtan | cokelat | 999999 |
+| 787 | นำทาง | namthang | menunjuk jalan | 5019 |
+| 788 | นาน | nan | panjang | 244 |
+| 789 | นานา | nana | banyak | 2399 |
+| 790 | น้ำประสานทอง | namprasanthong | borax | 15990 |
+| 791 | นามธรรม | namtam | abstrak | 3494 |
+| 792 | น้ำมันพริก | namman phrik | minyak cabai | 999999 |
+| 793 | น้ำมันแร่ | namman rae | minyak mineral | 999999 |
+| 794 | นาย | nai | laki-laki | 94 |
+| 795 | น้ำย่อย | namyoi | digestive juice | 8714 |
+| 796 | นายอำเภอ | naiamphoe | camat | 4234 |
+| 797 | นายแพทย์ | naiphaet | dokter | 4100 |
+| 798 | นารี | nari | perempuan | 4668 |
+| 799 | น้ำลง | namnng | low tide | 7174 |
+| 800 | น้ำส้มพริกดอง | namtm phrikdong | cuka cabai | 999999 |
+| 801 | น้ำหนัก | namnak | berat | 999999 |
+| 802 | นำหน้า | namna | to precede, lead | 12183 |
+| 803 | นาฬิกา | nalika | jam | 1549 |
+| 804 | นาฬิกาข้อมือ | นาฬิกาข้อมือ | jam tangan | 999999 |
+| 805 | น้ำอ่อน | namon | soft water | 20462 |
+| 806 | น้ำเคย | namkhoei | sauce from shrimp paste | 14017 |
+| 807 | น้ำเงิน | namngoen | biru | 2737 |
+| 808 | น้ำเชื้อ | namchuea | sperma | 2175 |
+| 809 | น้ำแข็ง | namkhaeng | es | 2926 |
+| 810 | นิเทศศาสตร์ | nithetsat | communication arts | 5787 |
+| 811 | นิเวศน์ | niwet | residence, home | 7097 |
+| 812 | บ่ | b | tidak | 2669 |
+| 813 | บุ๊ก | buk | pesan tiket | 2468 |
+| 814 | บุคคล | bukkn | individu | 197 |
+| 815 | บุคคลธรรมดา | bukkntamda | natural person | 5495 |
+| 816 | บุคคลนิติสมมติ | bukknnititmmti | badan hukum | 999999 |
+| 817 | บุคคลล้มละลาย | bukknnmlalai | bangkrut | 999999 |
+| 818 | บุคคลล้มละลายทุจริต | bukknnmlalaithutrit | bangkrut curang | 999999 |
+| 819 | บุคลิกลักษณะ | bukliklaktna | personality | 8301 |
+| 820 | บึง | bueng | kolam | 3812 |
+| 821 | บังตา | bangta | blind | 12995 |
+| 822 | บัญชาการ | banchakan | to command | 7326 |
+| 823 | บุญหนักศักดิ์ใหญ่ | bunnaksakhain | high in rank and authority | 16232 |
+| 824 | บุณฑริก | buntrik | white lotus | 21860 |
+| 825 | บัด | bat | classifier for times, occasions | 3654 |
+| 826 | บิดา | bida | ayah | 1258 |
+| 827 | บุตรี | butri | daughter | 1287 |
+| 828 | บทกวี | bathakwi | puisi | 999999 |
+| 829 | บทบัญญัติ | bathabanyati | ketentuan | 1076 |
+| 830 | บิน | bin | terbang | 1044 |
+| 831 | บนพื้นฐานความจริง | bon phuenthan khwamtring | objektif | 999999 |
+| 832 | บันได | bandai | tangga | 1576 |
+| 833 | บีบ | bip | peras, memeras | 2466 |
+| 834 | บีบน้ำตา | bipnamta | meneteskan air mata | 999999 |
+| 835 | บูรี | buri | kota | 1531 |
+| 836 | บริติช | britit | british | 11975 |
+| 837 | บรรณ | ban | literature, writing, books | 9531 |
+| 838 | บรรณารักษศาสตร์ | banaraktsat | library science | 26347 |
+| 839 | บรรดาศักดิ์ | badasak | noble rank | 6850 |
+| 840 | บรรทม | batm | tidur | 6919 |
+| 841 | บุรุษ | burut | laki-laki | 3152 |
+| 842 | บริษัท | brisat | perusahaan | 339 |
+| 843 | บริสุทธิ์ | บริสุทธิ์ | suci | 1917 |
+| 844 | บริหาร | brihan | mengelola | 424 |
+| 845 | บ้วน | buan | to spit out | 11272 |
+| 846 | บวม | buam | bengkak | 146 |
+| 847 | บุหรง | bunng | burung | 19483 |
+| 848 | บุหลัน | bulan | bulan | 17756 |
+| 849 | บอก | bok | kata, berkata | 97 |
+| 850 | บอดี้ | bodi | body (of a vehicle or human) | 8023 |
+| 851 | บ่อย ๆ | บ่อย ๆ | sering | 999999 |
+| 852 | บอส | bot | bos | 7545 |
+| 853 | บ้า | ba | gila | 738 |
+| 854 | บ้าง | bang | beberapa | 200 |
+| 855 | บาด | bat | potong, memotong | 6636 |
+| 856 | บาท | bat | kaki | 258 |
+| 857 | บ้าน | ban | rumah | 113 |
+| 858 | บาศก์ | bat | mati | 20391 |
+| 859 | ปี | pi | tahun | 64 |
+| 860 | ปีก | pik | sayap | 2614 |
+| 861 | ปกติ | pakati | biasanya | 421 |
+| 862 | ปกป้อง | ปกป้อง | melindungi | 1913 |
+| 863 | ปีกลาย | piklai | last year | 11957 |
+| 864 | ปักษี | paksi | burung | 15669 |
+| 865 | ปักษิน | paksin | burung | 24226 |
+| 866 | ปักษา | paksa | burung | 19883 |
+| 867 | ปัง | pang | roti | 3278 |
+| 868 | ปัจฉิม | patchim | west | 16419 |
+| 869 | ปัจเจกชน | patchektn | individu | 999999 |
+| 870 | ปัจเจกบุคคล | patchekbukkn | individualis | 3801 |
+| 871 | ปัญหา | panha | masalah | 118 |
+| 872 | ปฏิกรณ์ | patikn | reactor | 15036 |
+| 873 | ปฏิกูล | patikun | rotten thing | 16069 |
+| 874 | ปฏิบัติ | patibati | melaksanakan | 271 |
+| 875 | ปฏิปักษ์ | patipak | antagonist, adversary | 6016 |
+| 876 | ปฏิสังขรณ์ | patisangkn | to repair | 10133 |
+| 877 | ปฏิเสธ | ปฏิเสธ | menolak | 1032 |
+| 878 | ปฐพี | pathaphi | bumi | 12559 |
+| 879 | ปิด | pit | menutup | 549 |
+| 880 | ปิตุฆาต | pitukhat | patricide: killing of one's father | 21922 |
+| 881 | ปิตุจฉา | pitutcha | (พระ~) paternal aunt | 20176 |
+| 882 | ปิตร | pitn | ayah | 999999 |
+| 883 | ปิตุลา | pitula | (พระ~, พระราช~) paternal uncle | 18687 |
+| 884 | ปัทมราช | patmrat | ruby | 23852 |
+| 885 | ปูนปลาสเตอร์ | punplattoe | plaster of paris | 17694 |
+| 886 | ปืนลม | puennm | air gun | 21832 |
+| 887 | ปั้นหยา | panya | building with hipped roof | 21793 |
+| 888 | ปีบ | pip | tree jasmine: millingtonia hortensis | 4968 |
+| 889 | ปมด้อย | pamadoi | inferiority complex | 6956 |
+| 890 | ปริญญาบัตร | prinyabatn | degree certificate | 10577 |
+| 891 | ปรินิพพาน | prinipphan | death (of a buddha or arhat) | 10974 |
+| 892 | ประ | pra | emphasising prefix | 952 |
+| 893 | ประกันชีวิต | prakanchiwit | life insurance | 8895 |
+| 894 | ประกวด | prakuat | berlomba | 2387 |
+| 895 | ประคบ | prakp | to message with a compress | 9499 |
+| 896 | ประจำ | pracham | rutin | 310 |
+| 897 | ประชด | pratt | sindir | 4663 |
+| 898 | ประชุม | prachum | berkumpul | 290 |
+| 899 | ประตู | pratu | pintu | 524 |
+| 900 | ประตูน้ำ | pratunam | lock (as in a canal), watergate | 10483 |
+| 901 | ประนีประนอม | pranipranom | to compromise | 10044 |
+| 902 | ประพฤติตัว | praphrueti tua | berlaku | 999999 |
+| 903 | ประมูล | pramun | lelang | 2702 |
+| 904 | ประมวลกฎหมาย | pramuanktmai | kitab undang-undang | 2528 |
+| 905 | ประมาณ | praman | kira-kira | 353 |
+| 906 | ประสิทธิผล | prasitthipn | effectiveness | 8781 |
+| 907 | ประสิทธิภาพ | prasitthiphap | efisiensi | 864 |
+| 908 | ประสาท | ประสาท | saraf | 1614 |
+| 909 | ประเด็น | praden | isu | 678 |
+| 910 | ประเทศ | prathet | negara | 77 |
+| 911 | ปรากฏ | prakt | muncul | 334 |
+| 912 | ปราจีน | prachin | tua | 6977 |
+| 913 | ปราชญ์ | prat | learned man, scholar | 5449 |
+| 914 | ปราณ | pran | napas | 9179 |
+| 915 | ปลุก | pluk | membangunkan | 2563 |
+| 916 | ปลั๊กอเนกประสงค์ | plak nekpratng | colokan serbaguna | 999999 |
+| 917 | ปลิ้น | plin | membalikkan | 4248 |
+| 918 | ปล่อย | ploi | melepas | 512 |
+| 919 | ปลา | pla | ikan | 515 |
+| 920 | ปลาย | plai | ujung | 673 |
+| 921 | ปั่ว | pua | laki-laki | 18513 |
+| 922 | ปวด | puat | sakit | 1419 |
+| 923 | ป่วย | puai | sakit | 1607 |
+| 924 | ปา | pa | lempar, melempar | 1326 |
+| 925 | ปาก | pak | mulut | 444 |
+| 926 | ปากกา | pakka | pena | 4120 |
+| 927 | ปากสว่าง | paktwang | loose-lipped: given to indiscreet talk | 23339 |
+| 928 | ป่าย | pai | memanjat | 1817 |
+| 929 | ป้ายรถเมล์ | paintme | halte bus | 999999 |
+| 930 | ผู้ | phu | manusia | 33 |
+| 931 | ผูก | phuk | ikat, mengikat | 1759 |
+| 932 | ผู้กระทำเหตุการณ์ | phukratham etukan | penyebab | 999999 |
+| 933 | ผู้ก่อให้เกิดเหตุการณ์ | phu kohaikoet etukan | penyebab | 999999 |
+| 934 | ผู้คน | phukn | orang-orang | 873 |
+| 935 | ผิง | phing | menghangatkan diri | 3912 |
+| 936 | ผงฟู | phangafu | baking powder | 20797 |
+| 937 | ผู้ชาย | phuchai | laki-laki | 474 |
+| 938 | ผีซ้ำด้ำพลอย | phisamdamploi | misfortunes never come singly | 25056 |
+| 939 | ผิด | phit | salah | 241 |
+| 940 | ผัดไทย | phatthai | Pad Thai | 999999 |
+| 941 | ผนัง | ผนัง | dinding | 2130 |
+| 942 | ผม | phom | rambut | 45 |
+| 943 | ผยอง | phayong | to be arrogant, haughty | 11084 |
+| 944 | ผล | phon | hasil | 24496 |
+| 945 | ผลัก | phlak | dorong, mendorong | 3029 |
+| 946 | ผลัดขน | phlat khon | bersalin kulit | 999999 |
+| 947 | ผลิต | phlit | memproduksi | 264 |
+| 948 | ผลไม้ | phlamai | buah | 1676 |
+| 949 | ผัว | phua | suami | 2646 |
+| 950 | ผัวะ | phua | the sound of whipping or slapping | 10438 |
+| 951 | ผู้สื่อข่าว | phusuekhao | wartawan | 2021 |
+| 952 | ผู้หญิง | phuying | perempuan | 291 |
+| 953 | ผู้หญิงยิงเรือ | phuyingyingruea | perempuan | 20877 |
+| 954 | ผู้อื่น | phuuen | orang lain | 4394 |
+| 955 | ผ่อนลมหายใจ | phon lamahaichai | menghembuskan napas | 999999 |
+| 956 | ผ่อนลมหายใจหนัก | phon lamahaichai nak | mendesah | 999999 |
+| 957 | ผอม | phom | tipis | 3483 |
+| 958 | ผ่า | pha | belah, membelah | 3069 |
+| 959 | ผาก | phak | forehead | 17718 |
+| 960 | ผ้าห่ม | pham | selimut | 999999 |
+| 961 | ผ้าเช็ดตัว | phachettua | handuk | 8720 |
+| 962 | ผู้เฒ่า | phuthao | orang tua | 3308 |
+| 963 | ผู้เป็นสาเหตุ | phu pensahetu | penyebab | 999999 |
+| 964 | ผีเสื้อ | ผีเสื้อ | kupu-kupu | 4604 |
+| 965 | ผู้แต่ง | phutaeng | penulis | 2236 |
+| 966 | ผู้แทนราษฎร | phuthaenrattn | member of a house of representatives | 7754 |
+| 967 | ผู้ใด | phudai | siapa | 11 |
+| 968 | ผู้ใหญ่บ้าน | phuhainban | kepala desa | 4475 |
+| 969 | ผีไม่มีศาล | phimmaisan | homeless person | 25179 |
+| 970 | ฝน | fon | hujan | 821 |
+| 971 | ฝุ่นละออง | funlaong | particulate matter | 6350 |
+| 972 | ฝีปาก | fipak | verbal skill, oratory skill | 10520 |
+| 973 | ฝีมือ | fimue | keterampilan | 1180 |
+| 974 | ฝรั่งเศส | frangset | Prancis | 1137 |
+| 975 | ฝ่าย | fai | pihak | 2933 |
+| 976 | ฝ่ายซ้าย | faisai | sayap kiri | 5067 |
+| 977 | พี่ | phi | kakak | 9934 |
+| 978 | พัก | phak | beristirahat | 548 |
+| 979 | พักผ่อน | phakphon | beristirahat | 1923 |
+| 980 | พุง | phung | perut | 5461 |
+| 981 | พังพาน | phangphan | hood | 19944 |
+| 982 | พิจิก | phichik | scorpion | 10176 |
+| 983 | พืช | phuet | tumbuhan | 937 |
+| 984 | พีชคณิต | phitknit | aljabar | 18970 |
+| 985 | พีซี | phisi | personal computer | 9178 |
+| 986 | พัฒนา | phatna | mengembangkan | 165 |
+| 987 | พูด | phut | kata, berkata | 112 |
+| 988 | พูดคุย | phutkhui | berbicara | 1627 |
+| 989 | พุทธศักราช | phuttsakrat | Era Buddha | 3726 |
+| 990 | พ้น | phon | lepas | 744 |
+| 991 | พนักงานรักษาพระอัยการ | phanakngan raksa phra aikan | jaksa penuntut | 999999 |
+| 992 | พนักงานอัยการ | phanakngan aikan | jaksa | 4423 |
+| 993 | พันธุกรรม | phanthukam | genetika | 3689 |
+| 994 | พนา | phana | forest | 9503 |
+| 995 | พื้นเสีย | phuensia | to be angry | 21249 |
+| 996 | พบ | phop | bertemu | 153 |
+| 997 | พบปะ | phabapa | bertemu | 3590 |
+| 998 | พุ่มพวง | phumphuang | perempuan | 14988 |
+| 999 | พยัคฆ์ | phayak | tiger | 10944 |
+| 1000 | พยาบาล | พยาบาล | perawat | 1051 |
+| 1001 | พรุ่งนี้ | phrungni | besok | 1840 |
+| 1002 | พร้อม | phrom | siap | 273 |
+| 1003 | พระอาทิตย์ | phraathit | matahari, surya | 999999 |
+| 1004 | พรำ | phram | to drizzle | 6180 |
+| 1005 | พรากผู้เยาว์ | phrakphuyao | minor deprivation | 14905 |
+| 1006 | พิราลัย | phiralai | death | 21294 |
+| 1007 | พร้าว | phrao | kelapa | 5197 |
+| 1008 | พรีเซ็นเตอร์ | phrisentoe | presenter | 16687 |
+| 1009 | พฤกษชาติ | phruektchati | tumbuhan | 15165 |
+| 1010 | พฤกษา | phrueksa | pohon | 10024 |
+| 1011 | พลิก | phlik | belok, berbelok | 1970 |
+| 1012 | พลบ | phlop | dusk, twilight | 10828 |
+| 1013 | พลับพลึง | phlapplueng | white spider lily (crinum asiaticum) | 17991 |
+| 1014 | พลาย | phlai | male | 7718 |
+| 1015 | พลาสเตอร์ | phlattoe | plaster | 15240 |
+| 1016 | พวก | phuak | kelompok | 191 |
+| 1017 | พวกคุณ | phuakkhun | kalian | 5 |
+| 1018 | พวกมัน | phuak man | mereka | 6 |
+| 1019 | พวกเขา | phuakkhao | mereka | 662 |
+| 1020 | พวกเรา | phuakrao | kami ( exclusive ), kita ( inclusive ) | 929 |
+| 1021 | พ่วงพี | phuangphi | fat | 19160 |
+| 1022 | พสก | phasok | subject (of a sovereign) | 20464 |
+| 1023 | พิหค | phik | burung | 999999 |
+| 1024 | พ่อ | pho | ayah | 217 |
+| 1025 | พอง | phong | bengkak, membengkak | 4087 |
+| 1026 | พ่องตาย | pho ng tai | seruan kemarahan | 999999 |
+| 1027 | พอประมาณ | phopraman | cukup | 9089 |
+| 1028 | พ่อแม่ | phomae | orang tua | 785 |
+| 1029 | พะยูง | phayung | thailand rosewood (dalbergia cochinchinensis) | 13210 |
+| 1030 | พา | pha | membawa | 367 |
+| 1031 | พาชี | phachi | horse | 19126 |
+| 1032 | พาทย์ | phat | musical instrument | 19031 |
+| 1033 | พาล | phan | body hair | 5187 |
+| 1034 | พาหุ | phahu | arm (upper limb of the body) | 16788 |
+| 1035 | พาฬมฤค | phanmruek | binatang buas | 999999 |
+| 1036 | พิโรธ | phirot | to be angry | 10894 |
+| 1037 | ฟักทอง | fakthong | pumpkin | 9271 |
+| 1038 | ฟักเหลือง | fakhelueng | labu | 999999 |
+| 1039 | ฟัง | fang | dengar, mendengar | 247 |
+| 1040 | ฟังดู | fang du | to sound, seem, appear | 3383 |
+| 1041 | ฟุต | fut | kaki | 4041 |
+| 1042 | ฟัน | fan | gigi | 1398 |
+| 1043 | ฟันน้ำนม | fannamnm | milk tooth | 15206 |
+| 1044 | ฟืม | fuem | reed (of a loom) | 16963 |
+| 1045 | ฟ้า | fa | langit | 729 |
+| 1046 | ฟาน | fan | barking deer (muntiacus muntjak) | 10092 |
+| 1047 | ฟ้าผ่า | fapha | lightning | 7372 |
+| 1048 | ฟาย | fai | to scoop with hand | 10638 |
+| 1049 | ภู่ | phu | lebah kayu | 2542 |
+| 1050 | ภิตติ | phitti | dinding | 999999 |
+| 1051 | ภูตผี | phutphi | hantu | 999999 |
+| 1052 | ภูมิคุ้มกัน | phumikhumkan | kekebalan | 5271 |
+| 1053 | ภูมิศาสตร์การเมือง | phumisatkanmueang | political geography | 23374 |
+| 1054 | ภรรยา | phaya | istri | 1009 |
+| 1055 | ภวังค์ | phwang | trance | 7267 |
+| 1056 | ภาคยานุวัติสาร | phakyanuwati san | instrumen akresi | 999999 |
+| 1057 | ภาพปลากรอบ | phap pla krop | ilustrasi | 999999 |
+| 1058 | ภาพพจน์ | phapp | majas | 4460 |
+| 1059 | ภายนอก | phainok | luar | 888 |
+| 1060 | ภายหลัง | phailang | kemudian | 1033 |
+| 1061 | ภารยทรัพย์ | phantrap | servient property | 21495 |
+| 1062 | ภารวี | pha rwi | matahari | 999999 |
+| 1063 | ภาษา | phasa | bahasa | 227 |
+| 1064 | ภาษาจีนกวางตุ้ง | phasachin kwangtung | bahasa Kanton | 999999 |
+| 1065 | ภาส | phat | light | 14116 |
+| 1066 | ภาสน์ | phat | pidato | 999999 |
+| 1067 | ภูเขา | phukhao | gunung | 2153 |
+| 1068 | มี | mi | ada | 6 |
+| 1069 | มูก | muk | bisu | 274 |
+| 1070 | มุขยประโยค | mukprayok | main clause | 25395 |
+| 1071 | มีความประพฤติ | mi khwampraphrueti | berlaku | 999999 |
+| 1072 | มึง | mueng | kamu, engkau, kau, Anda | 1879 |
+| 1073 | มุ่งมาด | mungmat | to desire | 16272 |
+| 1074 | มังส | mangt | meat | 20932 |
+| 1075 | มัจฉา | matcha | ikan | 10162 |
+| 1076 | มีชู้ | michu | to commit adultery | 10923 |
+| 1077 | มัชชาระ | matchara | kucing | 999999 |
+| 1078 | มัด | mat | ikat, mengikat | 2963 |
+| 1079 | มีดพับสวิส | mitphap swit | pisau lipat Swiss | 999999 |
+| 1080 | มืดฟ้ามัวดิน | muetfamuadin | in a very large number | 19145 |
+| 1081 | มัตถลุงค์ | mattlung | otak | 999999 |
+| 1082 | มติมหาชน | matimhatn | a public opinion | 9951 |
+| 1083 | มัธยฐาน | matthan | median | 14590 |
+| 1084 | มัธยมศึกษา | matmsueksa | pendidikan menengah | 3714 |
+| 1085 | มน | mon | bulat | 190 |
+| 1086 | มั่นคง | mankng | kokoh | 819 |
+| 1087 | มนุษย์ | มนุษย์ | manusia | 261 |
+| 1088 | มนุษยศาสตร์ | manutsat | humanities (academic discipline) | 9017 |
+| 1089 | มนุษยสัมพันธ์ | manutsamphan | human relations | 8375 |
+| 1090 | มั่นหมาย | manmai | to aim | 12872 |
+| 1091 | มันเลือดนก | man lueatnk | ubi ungu | 999999 |
+| 1092 | มีพฤติกรรม | mi phruetikam | berlaku | 999999 |
+| 1093 | มุม | mum | sudut | 728 |
+| 1094 | มุมแหลม | mumhaenm | acute angle | 18808 |
+| 1095 | มั้ย | มั้ย | apakah | 710 |
+| 1096 | มรณกรรม | mranakam | death | 13510 |
+| 1097 | มรณภาพ | mranaphap | death | 9658 |
+| 1098 | มรสุม | mrasum | monsoon | 7350 |
+| 1099 | มราฐี | m ra thi | bahasa Marathi | 999999 |
+| 1100 | มูล | mun | kotoran | 2508 |
+| 1101 | มลาบรี | m lap ri | suku Mlabri | 999999 |
+| 1102 | มัว | mua | kabur | 2190 |
+| 1103 | มวน | muan | true bug | 3783 |
+| 1104 | มุสา | musa | to lie, to tell a lie | 16022 |
+| 1105 | มหิงส์ | mahing | water buffalo | 23245 |
+| 1106 | มหัศจรรย์ | mahattan | keajaiban | 3453 |
+| 1107 | มหา | maha | agung | 860 |
+| 1108 | มหาสมุทร | mahatmutn | laut | 3548 |
+| 1109 | มือ | mue | tangan | 254 |
+| 1110 | มอง | mong | melihat | 16827 |
+| 1111 | มองหา | มองหา | mencari | 999999 |
+| 1112 | มองเห็น | monghen | melihat | 1088 |
+| 1113 | มอบ | มอบ | menyerahkan | 1188 |
+| 1114 | มือบอน | muebon | causing or given to vandalism | 16311 |
+| 1115 | มือปืน | muepuen | gunman: killer armed with a gun | 6766 |
+| 1116 | มือฝรั่ง | mue frang | kaki | 999999 |
+| 1117 | ม่อย | moi | to feel sleepy | 16193 |
+| 1118 | มอเตอร์ไซค์ | motoesai | motor | 4270 |
+| 1119 | มะ | ma | question particle | 1977 |
+| 1120 | มะดัน | madan | madan fruit (garcinia schomburgkiana) | 11920 |
+| 1121 | มะละกอ | malako | papaya | 8003 |
+| 1122 | มะไฟ | mafai | burmese grape, baccaurea ramiflora | 16293 |
+| 1123 | มา | ma | datang | 14 |
+| 1124 | มาก | mak | sangat | 36 |
+| 1125 | มากมาย | makmai | banyak | 554 |
+| 1126 | มาจาก | machak | berasal dari | 999999 |
+| 1127 | มาตุ | matu | ibu | 6998 |
+| 1128 | มาตุฆาต | matukhat | matricide: killing of one's mother | 20389 |
+| 1129 | มาตรการ | matnkan | langkah | 1039 |
+| 1130 | มาตรา | matra | pasal | 168 |
+| 1131 | มาตราส่วน | matrasuan | skala | 5240 |
+| 1132 | มาตุลา | matula | (พระ~, พระราช~) maternal uncle | 25900 |
+| 1133 | มาถึง | มาถึง | tiba | 999999 |
+| 1134 | มาย | mai | to measure out, count, calculate | 5840 |
+| 1135 | มารดา | manda | ibu | 1289 |
+| 1136 | มาส | mat | bulan | 4710 |
+| 1137 | ม้าเร็ว | mareo | horse-mounted dispatch rider | 14640 |
+| 1138 | มาเลศ | ma let | kucing Korat | 999999 |
+| 1139 | มีเงิน | mingoen | punya uang | 999999 |
+| 1140 | มีโชค | michok | beruntung | 999999 |
+| 1141 | มโน | mano | hati | 3831 |
+| 1142 | มโนกรรม | manokam | the action of mind | 12293 |
+| 1143 | มโนธรรม | มโนธรรม | hati nurani | 11529 |
+| 1144 | มโนภาพ | manophap | imagination, imagery | 7361 |
+| 1145 | มโหระทึก | mahorathuek | đông sơn drum | 17857 |
+| 1146 | ยักยอก | yakyok | embezzlement | 9660 |
+| 1147 | ยัง | yang | masih | 42 |
+| 1148 | ยังคง | yangkng | masih | 510 |
+| 1149 | ยิ่งใหญ่ | yinghain | agung | 1557 |
+| 1150 | ยังไง | yangngai | bagaimana | 479 |
+| 1151 | ยึดอำนาจ | yuedonat | to seize power | 6289 |
+| 1152 | ยุทธ์ | yut | peperangan | 3136 |
+| 1153 | ยืน | yuen | diri, berdiri ( action, state ) | 422 |
+| 1154 | ยืนกราน | yuenkran | to insist | 8644 |
+| 1155 | ยนตร์ | yon | motion | 13152 |
+| 1156 | ยิ้ม | yim | tersenyum | 448 |
+| 1157 | ยิมนาสติก | yimnattik | gymnastics | 14811 |
+| 1158 | ยิ้มย่อง | yimyong | to smile pleasantly | 14516 |
+| 1159 | ยัวะ | yua | to be angry | 15427 |
+| 1160 | ยิหวา | yiwa | hati | 26262 |
+| 1161 | ย่อ | yo | memendekkan | 2421 |
+| 1162 | ยอดเขา | yotkhao | puncak gunung | 999999 |
+| 1163 | ยอดเยี่ยม | yotyiam | luar biasa | 4066 |
+| 1164 | ยอมความ | yomkwam | to compound | 9605 |
+| 1165 | ยอมงอ ไม่ยอมหัก | yom ngo mai yom ak | lebih baik menunduk daripada patah | 999999 |
+| 1166 | ยอมแพ้ | yomphae | menyerah | 999999 |
+| 1167 | ยา | ya | obat | 260 |
+| 1168 | ยาก | ยาก | sulit | 460 |
+| 1169 | ยางใน | yangnai | ban dalam | 999999 |
+| 1170 | ยาน | yan | kendaraan | 2151 |
+| 1171 | ย่าม | yam | tas | 835 |
+| 1172 | ย่ำยี | yamyi | menindas | 727 |
+| 1173 | ยาว | yao | panjang | 378 |
+| 1174 | ยาวนาน | yaonan | panjang | 2010 |
+| 1175 | รู้ | ru | tahu, mengetahui | 88 |
+| 1176 | รัก | rak | mencintai | 203 |
+| 1177 | รุกฆาต | rukkhat | skak mati | 19330 |
+| 1178 | รกทึบ | rok thuep | lebat | 999999 |
+| 1179 | รักเพศเดียวกัน | rak phet diaokan | homoseksualitas | 999999 |
+| 1180 | รุ้งกินน้ำ | rungkinnam | pelangi | 999999 |
+| 1181 | รังสีอัลตราไวโอเลต | rangsi antraoaiolet | sinar ultraviolet | 999999 |
+| 1182 | รู้จัก | ruchak | kenal | 346 |
+| 1183 | รัฐกันชน | ratkantn | negara penyangga | 999999 |
+| 1184 | รณ | ron | berperang | 4644 |
+| 1185 | รด | รด | menyiram | 3299 |
+| 1186 | รู้ตัว | rutua | menyadari | 1686 |
+| 1187 | รถ | rot | mobil | 245 |
+| 1188 | รถจักรยาน | รถจักรยาน | sepeda | 8017 |
+| 1189 | รถเมล์ | rathame | bus | 3406 |
+| 1190 | รถโดยสารประจำทาง | รถโดยสารประจําทาง | bus umum | 16488 |
+| 1191 | รถไฟ | rathafai | kereta | 1649 |
+| 1192 | รื่น | ruen | gembira | 607 |
+| 1193 | รุ่นพี่ | runphi | senior | 999999 |
+| 1194 | รบ | rop | kelahi, berkelahi | 1951 |
+| 1195 | รับจ้าง | rapchang | bekerja upahan | 2591 |
+| 1196 | รับรอง | รับรอง | menjamin | 1036 |
+| 1197 | รูปทรง | ruptnng | bentuk | 2479 |
+| 1198 | รมย์ | rom | pleasure, delight | 5603 |
+| 1199 | รร | รร | sekolah | 15197 |
+| 1200 | รวง | ruang | telinga | 6128 |
+| 1201 | รวดเร็ว | ruatreo | cepat | 907 |
+| 1202 | ร่วม | ruam | bersama | 164 |
+| 1203 | รวย | ruai | kaya | 2343 |
+| 1204 | รวิวาร | rwion | sunday | 22517 |
+| 1205 | รู้สึก | rusuek | merasa | 234 |
+| 1206 | รู้สึกตัว | rusuektua | sadar | 999999 |
+| 1207 | รอ | ro | menunggu | 428 |
+| 1208 | ร้อง | rong | nyanyi, bernyanyi | 584 |
+| 1209 | รองเท้า | rongthao | sepatu | 1577 |
+| 1210 | ร้องไห้ | ronghai | menangis | 1483 |
+| 1211 | ร้อน | ron | hangat | 519 |
+| 1212 | รอบ | rop | putaran | 338 |
+| 1213 | รอมร่อ | romro | very nearly | 12637 |
+| 1214 | ร้อย | ร้อย | seratus | 624 |
+| 1215 | ระดับ | radap | tingkat | 175 |
+| 1216 | ระบุ | rabu | menentukan | 627 |
+| 1217 | ระบบ | rapp | sistem | 24793 |
+| 1218 | ระยะทาง | rayathang | jarak | 2360 |
+| 1219 | ระหว่าง | rawang | antara | 128 |
+| 1220 | ราก | rak | akar | 2539 |
+| 1221 | รากไม้ | rak mai | akar | 999999 |
+| 1222 | ราคา | rakha | harga | 289 |
+| 1223 | ร่าง | rang | bentuk | 433 |
+| 1224 | ร่างกาย | rangkai | tubuh | 538 |
+| 1225 | ราชการ | ratkan | pemerintahan | 379 |
+| 1226 | ราชธานี | ratthani | ibu kota | 4526 |
+| 1227 | ราชินี | ราชินี | ratu | 6077 |
+| 1228 | ราชย์ | rat | royal office, dignity, or wealth | 7630 |
+| 1229 | ราชอาณาจักร | rachonachakn | kerajaan | 1734 |
+| 1230 | ราชอาณาจักรไทย | rachonachakn thai | Kerajaan Thailand | 999999 |
+| 1231 | ราชา | racha | raja | 2344 |
+| 1232 | ราชาศัพท์ | rachasap | royal vocabulary | 9564 |
+| 1233 | ร้าน | ran | toko | 350 |
+| 1234 | รามัญ | raman | mon: ethnic group from myanmar | 13943 |
+| 1235 | ราย | rai | kasus | 416 |
+| 1236 | ร้ายกาจ | raikat | buruk | 6072 |
+| 1237 | รำไทย | ramthai | tari Thailand | 999999 |
+| 1238 | ฤกษณะ | rueakasana | penglihatan | 999999 |
+| 1239 | ฤๅทัย | ruethai | hati | 999999 |
+| 1240 | ลูก | luk | anak | 147 |
+| 1241 | ลูกกบ | lukkp | berudu | 999999 |
+| 1242 | ลุกขึ้น | lukkhuen | bangkit | 999999 |
+| 1243 | ลูกชาย | lukchai | anak laki-laki | 1216 |
+| 1244 | ลึกซึ้ง | lueksueng | mendalam | 2111 |
+| 1245 | ลูกผู้ชาย | lukphuchai | able-bodied man | 6551 |
+| 1246 | ลึกลับ | lueklap | misterius | 4149 |
+| 1247 | ลูกลา | luk la | foal (young donkey) | 7288 |
+| 1248 | ลักษมี | laktmi | (พระ, พระแม่~) lakshmi | 13556 |
+| 1249 | ลูกเต๋า | luktao | mati | 12684 |
+| 1250 | ลูกแก้วหิมะ | lukkaeo ima | bola salju | 999999 |
+| 1251 | ลูกไก่ | lukkai | chick, baby chicken | 9043 |
+| 1252 | ลิควิด | likwit | correction fluid | 25653 |
+| 1253 | ลง | long | turun | 16388 |
+| 1254 | ลิงลม | lingnm | slow loris | 16714 |
+| 1255 | ลัด | lat | memotong | 263 |
+| 1256 | ลิ้น | lin | lidah | 2101 |
+| 1257 | ลิ้นทะเล | linthale | cuttlefish bone | 20159 |
+| 1258 | ลั่นไก | lankai | to pull the trigger | 13505 |
+| 1259 | ลบหลู่ | labahlu | to show disrespect | 9507 |
+| 1260 | ลม | lom | angin | 880 |
+| 1261 | ลมหายใจ | lamahaichai | napas | 2140 |
+| 1262 | ลีลาศ | lilat | ballroom dance | 9535 |
+| 1263 | ล้วน | luan | seluruhnya | 950 |
+| 1264 | ลอกคราบ | lokkrap | bersalin kulit | 13387 |
+| 1265 | ล่อง | long | mengalir | 704 |
+| 1266 | ลือชา | luecha | to make one famous | 13507 |
+| 1267 | ลอนดอน | london | London | 3140 |
+| 1268 | ลอย | loi | apung, mengapung | 1143 |
+| 1269 | ละมุน | lamun | halus | 193 |
+| 1270 | ละหุ่ง | lahung | castor oil plant, ricinus communis | 17741 |
+| 1271 | ล่า | la | buru, berburu | 1133 |
+| 1272 | ลาก | lak | tarik, menarik | 1820 |
+| 1273 | ลาก่อน | lakon | sampai jumpa | 999999 |
+| 1274 | ล้าง | lang | cuci, mencuci | 1112 |
+| 1275 | ล้าน | ล้าน | juta | 377 |
+| 1276 | ล่าม | lam | ikat, mengikat | 5589 |
+| 1277 | ลายมือชื่อ | laimuechue | tanda tangan | 3852 |
+| 1278 | ลายสือ | laisue | letter (of the alphabet) | 11141 |
+| 1279 | ลาวลุ่ม | lao lum | suku Lao Loum | 999999 |
+| 1280 | ลาวสูง | lao sung | suku Lao Sung | 999999 |
+| 1281 | ลาวหล่ม | lao lom | suku Lao Lom | 999999 |
+| 1282 | ลาวเทิง | lao thoeng | suku Lao Theung | 999999 |
+| 1283 | ลาวเบิ้ง | lao boeng | suku Lao Bueng | 999999 |
+| 1284 | ล่ำสัน | lamsan | strong | 10730 |
+| 1285 | วก | wok | to turn back | 5210 |
+| 1286 | วิกรม | wiknm | courage | 13676 |
+| 1287 | วิกล | wikn | abnormal, strange | 12663 |
+| 1288 | วิ่ง | wing | berlari | 565 |
+| 1289 | วงจรปิด | wangachrapit | closed circuit | 7770 |
+| 1290 | วิงเวียน | wingwian | to feel dizzy | 9551 |
+| 1291 | วจี | wachi | speech, word | 10634 |
+| 1292 | วจีกรรม | wachikam | the action of speech | 14420 |
+| 1293 | วิชาชีพ | wichachip | profesi | 956 |
+| 1294 | วัฒนะ | watna | development, progress | 7315 |
+| 1295 | วดี | wadi | pagar | 390 |
+| 1296 | วีดิทัศน์ | widithat | video | 999999 |
+| 1297 | วิตก | witk | khawatir | 3914 |
+| 1298 | วิตกกังวล | witkkanguan | be anxious, have an anxiety disorder | 3430 |
+| 1299 | วัตถุ | watthu | benda | 958 |
+| 1300 | วิทยุ | wityu | radio | 1463 |
+| 1301 | วิธีการ | withikan | metode | 370 |
+| 1302 | วัน | wan | hari | 82 |
+| 1303 | วัน ๑ | wan | Minggu | 999999 |
+| 1304 | วัน ๒ | wan | Senin | 999999 |
+| 1305 | วัน ๓ | wan | Selasa | 999999 |
+| 1306 | วัน ๔ | wan | Rabu | 999999 |
+| 1307 | วัน ๕ | wan | Kamis | 999999 |
+| 1308 | วัน ๖ | wan | Jumat | 999999 |
+| 1309 | วัน ๗ | wan | Sabtu | 999999 |
+| 1310 | วันจันทร์ | วันจันทร์ | Senin | 999999 |
+| 1311 | วันทยหัตถ์ | wanthat | hand salute | 21315 |
+| 1312 | วันนี้ | wanni | hari ini | 466 |
+| 1313 | วันพุธ | วันพุธ | Rabu | 999999 |
+| 1314 | วันพฤหัสบดี | วันพฤหัสบดี | Kamis | 999999 |
+| 1315 | วันวิสาขบูชา | wanwisakbucha | Hari Waisak | 999999 |
+| 1316 | วันศุกร์ | วันศุกร์ | Jumat | 999999 |
+| 1317 | วันสุกดิบ | wansukdip | eve (the day before an event) | 20772 |
+| 1318 | วันอังคาร | วันอังคาร | Selasa | 999999 |
+| 1319 | วันอาทิตย์ | วันอาทิตย์ | Minggu | 999999 |
+| 1320 | วันเกิด | wankoet | ulang tahun | 999999 |
+| 1321 | วันเสาร์ | วันเสาร์ | Sabtu | 999999 |
+| 1322 | วุ้นแปลภาษา | wun paen phasa | aplikasi terjemahan mesin | 999999 |
+| 1323 | วิพากษ์ | wiphak | mengkritik | 3191 |
+| 1324 | วิภาค | wiphak | part, division, classification | 11560 |
+| 1325 | วิภาษ | wiphat | to argue, to debate | 12967 |
+| 1326 | วัย | wai | usia | 571 |
+| 1327 | วัว | วัว | sapi | 2163 |
+| 1328 | วัวตัวผู้ | wuatuaphu | bull (adult male of cattle) | 21779 |
+| 1329 | วัวตัวเมีย | wuatuamia | cow (adult female of cattle) | 22134 |
+| 1330 | วิษณุกรรม | witnukam | vishnu | 22212 |
+| 1331 | วสันต์ | wasan | spring | 10604 |
+| 1332 | วิสา | wi sa | virus | 6194 |
+| 1333 | วิสาหกิจ | wisakit | enterprise | 5786 |
+| 1334 | วิหค | wik | burung | 14208 |
+| 1335 | วิฬาร์ | wila | kucing | 25286 |
+| 1336 | วะ | wa | used to express frustration | 1454 |
+| 1337 | ว่า | wa | bahwa | 6735 |
+| 1338 | วางท่า | wangtha | to put on airs | 10601 |
+| 1339 | วางวาย | wangwai | to die | 20331 |
+| 1340 | วาจา | wacha | perkataan | 2979 |
+| 1341 | วาดภาพ | watphap | menggambar | 999999 |
+| 1342 | วาที | wathi | speaker, debater | 2090 |
+| 1343 | วานร | wann | monkey | 7908 |
+| 1344 | วานรินทร์ | wanrin | kera | 999999 |
+| 1345 | ว่าย | wai | renang | 119 |
+| 1346 | วายชนม์ | waitn | to die | 16225 |
+| 1347 | ว่ายน้ำ | wainam | renang, berenang | 2815 |
+| 1348 | วายปราณ | waipran | to die | 22934 |
+| 1349 | วาระ | wara | hari | 1647 |
+| 1350 | ศักดิ์ศรี | ศักดิ์ศรี | martabat | 3186 |
+| 1351 | ศักย์ | sak | potential | 17762 |
+| 1352 | ศักราช | sakrat | tahun | 5682 |
+| 1353 | ศต | sot | one hundred | 13524 |
+| 1354 | ศูนย์กลาง | sunklang | tengah | 1632 |
+| 1355 | ศูนย์สูตร | sunsutn | equator | 16864 |
+| 1356 | ศิลป์ | sin | seni | 2571 |
+| 1357 | ศิลปะ | sinpa | seni | 837 |
+| 1358 | ศวา | swa | anjing | 22019 |
+| 1359 | ศวาน | swan | anjing | 999999 |
+| 1360 | ศิศุ | sisu | anak | 999999 |
+| 1361 | ศศะ | sasa | rabbit | 24171 |
+| 1362 | ศิษย์ | sit | murid | 3107 |
+| 1363 | ศอ | so | leher | 87 |
+| 1364 | ศาลฎีกา | sandika | Mahkamah Agung | 2059 |
+| 1365 | ศาลยุติธรรม | sanyutitam | court of justice | 7175 |
+| 1366 | ศาลสูง | sansung | supreme court, superior court, high court | 9280 |
+| 1367 | ศาสตราจารย์ | sattrachan | profesor | 1960 |
+| 1368 | สู้ | su | kelahi, berkelahi | 1389 |
+| 1369 | สึก | suek | terkikis | 324 |
+| 1370 | สกุณ | sakun | burung | 20611 |
+| 1371 | สกุณา | sakuna | male bird | 18538 |
+| 1372 | สกปรก | sakaprok | kotor | 2792 |
+| 1373 | สกรู | sakru | screw | 6652 |
+| 1374 | สกรรมกริยา | sakamkriya | transitive verb | 12801 |
+| 1375 | สักหน่อย | สักหน่อย | sebentar | 2436 |
+| 1376 | สก็อตแลนด์ | saktlaen | scotland | 12050 |
+| 1377 | สุขภาพจิต | sukphapchit | kesehatan mental | 5278 |
+| 1378 | สุขวิทยา | sukwitya | hygiene | 20793 |
+| 1379 | สีขาว | สีขาว | putih | 999999 |
+| 1380 | สูง | sung | tinggi | 169 |
+| 1381 | สิ่งของ | singkhong | barang | 2196 |
+| 1382 | สังคม | sangkm | masyarakat | 119 |
+| 1383 | สิ่งที่เป็นนามธรรม | sing thi pen namtam | abstraksi | 999999 |
+| 1384 | สงบ | sangop | tenang | 735 |
+| 1385 | สงบสุข | sangabasuk | damai | 999999 |
+| 1386 | สิ่งมีชีวิต | singmichiwit | makhluk hidup | 3386 |
+| 1387 | สิ่งมีชีวิตที่สร้างอาหารเองไม่ได้ | singmichiwit thi srang ahan eng mai dai | heterotrof | 999999 |
+| 1388 | สังวาส | sangwat | to have sex | 14459 |
+| 1389 | สงสัย | sangasai | ragu | 730 |
+| 1390 | สิงสาราสัตว์ | singsarasat | animals in general | 15996 |
+| 1391 | สังหาร | sanghan | membunuh | 3800 |
+| 1392 | สังหาริมทรัพย์ | sangharimtrap | movable property | 8933 |
+| 1393 | สังเกตว่า | sangketwa | mengamati bahwa | 26586 |
+| 1394 | ส่งเสริม | sangaserim | mendorong | 641 |
+| 1395 | สิงโต | สิงโต | singa | 5451 |
+| 1396 | สิงโตทะเล | singtothale | sea lion | 18056 |
+| 1397 | สีชมพู | สีชมพู | merah muda | 999999 |
+| 1398 | สัญญา | sanya | janji | 425 |
+| 1399 | สัญญามีชื่อ | sanya michue | kontrak bernama | 999999 |
+| 1400 | สด | sot | baru | 1162 |
+| 1401 | สดุดี | sadudi | praise | 7238 |
+| 1402 | สุดท้าย | sutthai | akhirnya | 551 |
+| 1403 | สดับตรับฟัง | sadaptrapfang | to listen attentively | 15731 |
+| 1404 | สุดสัปดาห์ | สุดสัปดาห์ | akhir pekan | 6874 |
+| 1405 | สีดำ | สีดํา | hitam | 5096 |
+| 1406 | สูติ | suti | childbirth, obstetrics | 1223 |
+| 1407 | สัตยาบันสาร | satyaban san | instrumen ratifikasi | 999999 |
+| 1408 | สตรี | satri | perempuan | 1367 |
+| 1409 | สัตว์ | sat | binatang | 451 |
+| 1410 | สัตว์ป่า | satpa | binatang buas | 999999 |
+| 1411 | สัตว์หรือพืชแคระแกร็น | sat rue phuet khaerakaern | kerdil | 999999 |
+| 1412 | สัตว์เดียรัจฉาน | sat diaratchan | binatang | 999999 |
+| 1413 | สตอ | sato | liar | 20179 |
+| 1414 | สิทธิ์ | sit | hak | 298 |
+| 1415 | สทุม | sathum | house | 26222 |
+| 1416 | สั่น | san | bergetar | 1722 |
+| 1417 | สิ้นชีวิต | sinchiwit | to die | 10321 |
+| 1418 | สันตาลี | san ta li | bahasa Santali | 999999 |
+| 1419 | สุนทรพจน์ | suntnp | speech, address, harangue, oration | 6205 |
+| 1420 | สินธุ | sinthu | air | 10358 |
+| 1421 | สิ้นบุญ | sinbun | to die | 18352 |
+| 1422 | สนมเอก | sanamaek | royal chief concubine | 16781 |
+| 1423 | สีน้ำมัน | sinamman | oil paint | 8793 |
+| 1424 | สีน้ำเงิน | สีน้ําเงิน | biru | 999999 |
+| 1425 | สิ้นใจ | sinchai | meninggal | 540 |
+| 1426 | สินไหมทดแทน | sinmaittthaen | fine | 19312 |
+| 1427 | สบ | sop | bertemu | 439 |
+| 1428 | สบตา | sabata | tatap mata | 999999 |
+| 1429 | สับสน | saptn | bingung | 2071 |
+| 1430 | สบายดี | sabaidi | baik | 999999 |
+| 1431 | สัปดาห์ | สัปดาห์ | minggu | 1310 |
+| 1432 | สัปปะ | sappa | snake | 18204 |
+| 1433 | สัปหงก | sapngk | mengantuk | 15609 |
+| 1434 | สุภา | supha | pengadilan | 386 |
+| 1435 | ส้ม | som | jeruk | 815 |
+| 1436 | สมคบ | samakhop | to conspire | 10403 |
+| 1437 | สมัชชา | samatcha | assembly, meeting | 5567 |
+| 1438 | สมณสารูป | samanasarup | befitting the priesthood | 25020 |
+| 1439 | สมัน | saman | schomburgk's deer (rucervus schomburgki) | 8050 |
+| 1440 | สมบูรณ์ | samabun | lengkap | 866 |
+| 1441 | สัมพันธ์ | samphan | berhubungan | 317 |
+| 1442 | สิมพลี | simpli | red cotton tree | 11193 |
+| 1443 | สมภพ | samaphop | (พระบรมราช~, พระราช~) birth | 8804 |
+| 1444 | สมมติฐาน | samamatithan | hipotesis | 3978 |
+| 1445 | สมมาตร | samamatn | symmetry | 9350 |
+| 1446 | สมรรถนะ | samatna | performance, capability, ability | 5911 |
+| 1447 | สมรรถภาพ | samatphap | kemampuan | 3241 |
+| 1448 | สมหวัง | samahwang | terwujud | 4849 |
+| 1449 | สมองตาย | samongtai | brain death | 10951 |
+| 1450 | สมอจีน | samochin | chinese olive (canarium album) | 25115 |
+| 1451 | สมเพช | samaphet | to take pity on | 8191 |
+| 1452 | สุรคต | sunkt | to die | 21166 |
+| 1453 | สุรทิน | sunthin | hari | 999999 |
+| 1454 | สรุป | srup | rangkuman | 703 |
+| 1455 | สุริยุปราคา | suriyuprakha | solar eclipse | 9797 |
+| 1456 | สุริยะ | suriya | the sun | 8780 |
+| 1457 | สรีระ | srira | body | 6897 |
+| 1458 | สร้อยคอ | sroikho | necklace | 6906 |
+| 1459 | สร้าง | srang | membangun | 136 |
+| 1460 | สลิป | slip | slip (as in pay slip, etc.) | 15568 |
+| 1461 | ส่วน | suan | bagian | 76 |
+| 1462 | ส่วนประกอบ | suanprakop | component | 9223 |
+| 1463 | ส่วนลด | ส่วนลด | diskon | 7951 |
+| 1464 | ส่วนใหญ่ | suanhain | kebanyakan | 420 |
+| 1465 | สวย | suai | cantik | 482 |
+| 1466 | สุวรรณ | suan | emas | 2717 |
+| 1467 | สวัสดี | swatdi | selamat | 2761 |
+| 1468 | สวิสเซอร์แลนด์ | swit soe laen | swiss | 999999 |
+| 1469 | สุวาน | suwan | anjing | 25612 |
+| 1470 | สูสี | susi | to be close | 12226 |
+| 1471 | สีสวาด | si swat | kucing Korat | 999999 |
+| 1472 | สห | so | being united, co- | 3455 |
+| 1473 | สหชาติ | sahachati | time twin | 18654 |
+| 1474 | สุหนัต | sunat | circumcision (excising foreskin from penis) | 23876 |
+| 1475 | สหัส | sahat | thousand | 15878 |
+| 1476 | สอ | so | putih | 4478 |
+| 1477 | สอง | song | dua | 90 |
+| 1478 | สองสาม | song sam | sedikit | 20 |
+| 1479 | สอน | son | mengajar | 434 |
+| 1480 | ส้อม | som | garpu | 3941 |
+| 1481 | สะดวก | saduak | nyaman | 978 |
+| 1482 | สะบักสะบอม | sabaksabom | black and blue | 14883 |
+| 1483 | สะพาน | saphan | jembatan | 1964 |
+| 1484 | สะพาย | saphai | to carry or wear over shoulder | 5519 |
+| 1485 | สะลึมสะลือ | saluemsalue | lesu | 13902 |
+| 1486 | สะอึก | sauek | tersedu | 9802 |
+| 1487 | สะใภ้ | saphai | wife of one's relative | 5155 |
+| 1488 | สา | sa | anjing | 717 |
+| 1489 | สากกะเบือ | sakkabuea | pestle | 18778 |
+| 1490 | สากลศักราช | sakn sakrat | Masehi | 999999 |
+| 1491 | สำคัญ | samkhan | penting | 219 |
+| 1492 | สาธารณสุข | sathannsuk | kesehatan masyarakat | 1877 |
+| 1493 | สามี | sami | suami | 829 |
+| 1494 | สามัคคี | samakkhi | persatuan | 3048 |
+| 1495 | สามัญศักราช | saman sakrat | Masehi | 999999 |
+| 1496 | สามานยนาม | samannam | common noun | 22105 |
+| 1497 | สามารถ | samant | mampu | 93 |
+| 1498 | สามเหลี่ยมด้านเท่า | samhelimdanthao | (geometry) equilateral triangle | 17878 |
+| 1499 | สามเหลี่ยมมุมฉาก | samhelimmumchak | (geometry) right triangle | 26257 |
+| 1500 | สามเหลี่ยมหน้าจั่ว | samhelimnachua | (geometry) isosceles triangle | 22116 |
+| 1501 | ส่าย | sai | menggoyang | 461 |
+| 1502 | สายชู | saichu | vinegar | 23995 |
+| 1503 | สายัณห์ | sain | evening | 12604 |
+| 1504 | สายพาน | saiphan | conveyor belt | 10327 |
+| 1505 | สายฟ้า | saifa | petir | 11600 |
+| 1506 | สายสะพาย | saisaphai | sash: strip worn over shoulder | 12704 |
+| 1507 | สารวัตร | sanwatn | inspector | 5341 |
+| 1508 | สาวแส้ | saosae | young woman | 21489 |
+| 1509 | สาวไส้ | saosai | to air someone's private problems | 19900 |
+| 1510 | สำหรับ | samrap | untuk | 129 |
+| 1511 | สาฬุระ | salura | anjing | 999999 |
+| 1512 | สำออย | samoi | to spoil, to pamper | 14707 |
+| 1513 | สำเร็จความใคร่ | samretkwamkhain | masturbasi | 999999 |
+| 1514 | สีเขียว | สีเขียว | hijau | 999999 |
+| 1515 | สีเทา | สีเทา | abu-abu | 999999 |
+| 1516 | สเวตเตอร์ | s wet toe | sweater | 19506 |
+| 1517 | สี่เหลี่ยมมุมฉาก | sihelim mumchak | persegi panjang | 999999 |
+| 1518 | สีเหลือง | สีเหลือง | kuning | 999999 |
+| 1519 | สีแดง | สีแดง | merah | 999999 |
+| 1520 | สแลง | slaeng | slang | 12953 |
+| 1521 | หู | hu | telinga | 961 |
+| 1522 | หก | หก | enam | 1154 |
+| 1523 | หกล้ม | klom | to fall over | 6799 |
+| 1524 | หึงนาน | ueng nan | panjang | 999999 |
+| 1525 | หูฉลาม | utlam | shark fin | 10294 |
+| 1526 | หญิง | ying | perempuan, wanita | 255 |
+| 1527 | หญ้า | ya | rumput | 1677 |
+| 1528 | หัด | at | belajar | 2529 |
+| 1529 | หัดเยอรมัน | atyoenman | (โรค~) rubella | 17407 |
+| 1530 | หูตึง | utueng | hard of hearing | 11743 |
+| 1531 | หัตถี | atthi | elephant | 5030 |
+| 1532 | หัตถกรรม | attkam | kerajinan tangan | 4840 |
+| 1533 | หัตถินี | atthini | gajah betina | 999999 |
+| 1534 | หั่น | an | potong, memotong | 3156 |
+| 1535 | หนัก | nak | berat | 686 |
+| 1536 | หนัง | nang | kulit | 655 |
+| 1537 | หนังสือ | nangsue | buku | 210 |
+| 1538 | หินน้ำมัน | innamman | oil shale | 19961 |
+| 1539 | หนีบ | nip | to pinch | 6456 |
+| 1540 | หนม | on m | kue | 640 |
+| 1541 | หีนยาน | inyan | theravada | 16036 |
+| 1542 | หน่วย | nuai | satuan | 674 |
+| 1543 | หน่วยงาน | nuaingan | lembaga | 648 |
+| 1544 | หน่วยดาราศาสตร์ | nuaidarasat | astronomical unit | 15076 |
+| 1545 | หนอน | non | cacing | 4847 |
+| 1546 | หน่อย | หน่อย | sedikit | 656 |
+| 1547 | หนา | na | tebal | 1664 |
+| 1548 | หน้าซีด | nasit | to pale | 6363 |
+| 1549 | หน้าต่าง | natang | jendela | 1900 |
+| 1550 | หน้าผา | napha | cliff | 6623 |
+| 1551 | หนาว | nao | dingin | 1239 |
+| 1552 | หนาวสั่น | naosan | menggigil | 999999 |
+| 1553 | หนีเสือปะจระเข้ | nisueapatrakhe | lari dari satu masalah ke masalah lain | 999999 |
+| 1554 | หมู | หมู | babi | 977 |
+| 1555 | หมกหมุ่น | makahamun | terobsesi | 999999 |
+| 1556 | หมด | mot | semua | 267 |
+| 1557 | หมดบุญ | madabun | to die | 19047 |
+| 1558 | หมื่น | หมื่น | sepuluh ribu | 1200 |
+| 1559 | หมุนเวียน | munwian | berputar | 3271 |
+| 1560 | หมวก | muak | topi | 3177 |
+| 1561 | หมูหริ่ง | muring | hog badger (arctonyx collaris) | 23590 |
+| 1562 | หมอ | mo | dokter | 372 |
+| 1563 | หมอก | mok | kabut | 4036 |
+| 1564 | หมองู | mongu | snake charmer | 6576 |
+| 1565 | หมอน | mon | bantal | 3564 |
+| 1566 | หมอนสามเหลี่ยม | mon samhelim | bantal segitiga | 999999 |
+| 1567 | หมอผี | mophi | shaman | 10420 |
+| 1568 | หิมะ | ima | salju | 4325 |
+| 1569 | หมา | ma | anjing | 1164 |
+| 1570 | หมาก | mak | buah | 3379 |
+| 1571 | หมาง | mang | to be in disagreement | 20327 |
+| 1572 | หมาบ้าน | ma ban | anjing | 999999 |
+| 1573 | หมายขัง | maikhang | detention warrant | 19711 |
+| 1574 | หมายความว่า | maikwamwa | artinya | 26587 |
+| 1575 | หมายจับ | maichap | arrest warrant | 6018 |
+| 1576 | หมายจำคุก | maichamkhuk | surat perintah penjara | 999999 |
+| 1577 | หมายปล่อย | maiploi | release warrant | 26381 |
+| 1578 | หมายศาล | maisan | perintah pengadilan | 999999 |
+| 1579 | หมายเกาะ | mai ko | surat perintah penangkapan | 999999 |
+| 1580 | หยั่งรู้ | yangru | to foresee through wisdom | 9080 |
+| 1581 | หยุด | yut | berhenti | 533 |
+| 1582 | หยุดยิง | yut ying | to stop firing or shooting | 6189 |
+| 1583 | หยีตา | yi ta | memicingkan mata | 999999 |
+| 1584 | หยุม | yu m | to clutch, grab roughly | 18727 |
+| 1585 | หยวก | yuak | banana stalk | 13016 |
+| 1586 | หย่อนก้น | yon kon | duduk | 999999 |
+| 1587 | หยาบช้า | yapcha | kejam | 12771 |
+| 1588 | หย่าร้าง | yarang | to divorce | 5649 |
+| 1589 | หรึ่ง | rueng | see หมาหรึ่ง (mǎa-rʉ̀ng) and หมูหรึ่ง (mǔu-rʉ̀ng) | 16551 |
+| 1590 | หรี่ตา | rita | memicingkan mata | 999999 |
+| 1591 | หรือ | rue | atau | 22 |
+| 1592 | หรือยัง | rueyang | sudah | 999999 |
+| 1593 | หรือเปล่า | หรือเปล่า | apakah | 999999 |
+| 1594 | หฤทัย | ruethai | hati | 9697 |
+| 1595 | หลีก | lik | menghindar | 243 |
+| 1596 | หลักฐาน | lakthan | bukti | 740 |
+| 1597 | หลีกเลี่ยง | likliang | menghindari | 1680 |
+| 1598 | หลัง | lang | punggung | 188 |
+| 1599 | หลังคา | langkha | atap | 2404 |
+| 1600 | หลังจาก | langchak | setelah | 429 |
+| 1601 | หลงทาง | langathang | tersesat | 999999 |
+| 1602 | หลงใหล | langahain | tergila-gila | 4180 |
+| 1603 | หลุดพ้น | lutpn | merdeka | 4231 |
+| 1604 | หล่น | lon | jatuh | 3247 |
+| 1605 | หลับ | lap | tidur | 975 |
+| 1606 | หลวง | luang | utama | 826 |
+| 1607 | หล่อ | หล่อ | tampan | 1674 |
+| 1608 | หลอดทดลอง | lot thadlong | test tube | 14155 |
+| 1609 | หลอดไฟ | lotfai | light bulb | 7485 |
+| 1610 | หลอดไฟฟ้า | lotpfai | light bulb | 16075 |
+| 1611 | หล่อน | lon | dia | 498 |
+| 1612 | หลาย | lai | banyak | 111 |
+| 1613 | หัว | hua | kepala | 393 |
+| 1614 | หัวค่ำ | uakham | the beginning part of the night | 5554 |
+| 1615 | หวงแหน | uanghaen | to be extremely possessive of something | 7254 |
+| 1616 | หัวปลี | uapli | banana blossom | 14183 |
+| 1617 | หัวร่อ | uaro | to laugh | 8265 |
+| 1618 | หัวหน้า | uana | bos | 966 |
+| 1619 | หวะ | wa | deeply wounded | 16695 |
+| 1620 | หวาน | wan | manis | 999 |
+| 1621 | หัวเราะ | uaro | tawa, tertawa | 601 |
+| 1622 | หัวเห็ด | uahet | mushroom cut | 22237 |
+| 1623 | หัวแข็ง | uakhaeng | stubborn, headstrong | 13382 |
+| 1624 | หัวแม่เท้า | uamaethao | thumb (of a foot) | 13879 |
+| 1625 | หัวแร้ง | uaraeng | soldering iron | 16366 |
+| 1626 | หัวใจ | uachai | jantung | 539 |
+| 1627 | หอกซัด | oksat | javelin | 26470 |
+| 1628 | ห้อง | ห้อง | kamar | 209 |
+| 1629 | ห้องครัว | ongkrua | dapur | 999999 |
+| 1630 | ห้องน้ำ | ongnam | kamar mandi | 999999 |
+| 1631 | หอบ | op | terengah-engah | 2881 |
+| 1632 | หอบหืด | ophuet | to have asthma | 11112 |
+| 1633 | หา | ha | mencari | 121 |
+| 1634 | หาก | ak | kalau | 167 |
+| 1635 | หาง | ang | ekor | 2200 |
+| 1636 | หาด | หาด | pantai | 2602 |
+| 1637 | หาม | am | membawa | 709 |
+| 1638 | หายาก | ha yak | jarang | 999999 |
+| 1639 | หายใจ | aichai | napas, bernapas | 996 |
+| 1640 | หายใจฟืดฟาด | aichai fuetfat | mengi | 999999 |
+| 1641 | หายใจลำบาก | aichai lambak | mengi | 999999 |
+| 1642 | หายใจหืดหาด | aichai uet at | mengi | 999999 |
+| 1643 | หายใจหนักๆ | aichai nak | tersengal | 999999 |
+| 1644 | หายใจหอบ | aichai op | terengah-engah | 999999 |
+| 1645 | หายใจออก | aichaiok | menghembuskan napas | 999999 |
+| 1646 | หายใจเข้า | aichaikhao | menarik napas | 999999 |
+| 1647 | หายใจเข้าออก | aichai khaook | bernapas | 999999 |
+| 1648 | หาว | hao | menguap | 8041 |
+| 1649 | ห้ำหั่น | amhan | to attack | 13558 |
+| 1650 | อีก | ik | lagi | 17104 |
+| 1651 | อีกครั้ง | ikkrang | lagi | 999999 |
+| 1652 | อุกฉกรรจ์ | uktkan | serious | 12915 |
+| 1653 | อักษรกลาง | aktnklang | mid-class consonant (in thai) | 17928 |
+| 1654 | อักษรต่ำ | aktntam | low-class consonant (in thai) | 15290 |
+| 1655 | อักษรสูง | aktnsung | high-class consonant (in thai) | 16520 |
+| 1656 | อัคคี | akkhi | api | 17510 |
+| 1657 | อัคคีภัย | akkhiphai | api | 8243 |
+| 1658 | อิ๊ง | ing | english (language) | 2588 |
+| 1659 | อังกฤษ | angkrit | Inggris | 535 |
+| 1660 | อั้งยี่ | angyi | secret society | 10649 |
+| 1661 | อังศุมาลิน | angsu malin | matahari | 999999 |
+| 1662 | อัญ | an | other, different | 9052 |
+| 1663 | อัญมณี | anmni | gem | 5717 |
+| 1664 | อัฐิ | athi | tulang | 10706 |
+| 1665 | อัฒ | at | half- | 23124 |
+| 1666 | อุณห | un | heat | 12722 |
+| 1667 | อุดมคติ | utmkti | ideal | 3203 |
+| 1668 | อุดมสมบูรณ์ | utmtmbun | melimpah | 4136 |
+| 1669 | อุดร | utn | north | 5175 |
+| 1670 | อติ | ti | excellent, special, plentiful, extreme | 3754 |
+| 1671 | อัตรา | atra | tingkat | 462 |
+| 1672 | อธิการบดี | thikanpdi | rektor | 3644 |
+| 1673 | อุ่น | un | hangat | 2752 |
+| 1674 | อุนจิ | unchi | feces | 14112 |
+| 1675 | อนิจกรรม | nitkam | death | 24582 |
+| 1676 | อันตรธาน | antnthan | to disappear | 11477 |
+| 1677 | อันนี้ | anni | ini | 25342 |
+| 1678 | อินโดนีเซีย | indonisia | Indonesia | 2784 |
+| 1679 | อ๊บ | op | croak: frog cry | 3142 |
+| 1680 | อุป | up | vice- | 2058 |
+| 1681 | อุปนิสัย | upnisai | watak | 4823 |
+| 1682 | อัปรีย์ | apri | buruk | 13808 |
+| 1683 | อภิสิทธิ์ | phisit | hak istimewa | 2158 |
+| 1684 | อุ้ม | um | pegang, memegang | 2816 |
+| 1685 | อัมพร | ampn | langit | 9755 |
+| 1686 | อัมพวา | ampwa | mango | 12774 |
+| 1687 | อมร | mon | immortal | 6081 |
+| 1688 | อยู่ | yu | di | 21 |
+| 1689 | อัยกี | aiki | (พระ~) grandmother | 25835 |
+| 1690 | อยู่ท้อง | yuthong | to be full: physically satisfied | 19150 |
+| 1691 | อย่า | ya | jangan | 316 |
+| 1692 | อยาก | yak | ingin | 123 |
+| 1693 | อย่าง | yang | seperti | 27 |
+| 1694 | อย่างชัดเจน | yang chatchen | jelas | 999999 |
+| 1695 | อย่างทนโท่ | yang thanatho | terang-terangan | 999999 |
+| 1696 | อย่างนี้ | yangni | like this, in this way | 25262 |
+| 1697 | อย่างนั้น | yangnan | begitu | 999999 |
+| 1698 | อย่างมหาศาล | yang mahasan | amat sangat | 999999 |
+| 1699 | อย่างมาก | yang mak | sangat | 999999 |
+| 1700 | อย่างมีเหตุผล | yang mihetupn | sepatutnya | 999999 |
+| 1701 | อย่างรุนแรง | yang runraeng | dengan hebat | 999999 |
+| 1702 | อย่างร้ายแรง | yang rairaeng | parah | 999999 |
+| 1703 | อย่างสุขสบาย | yang suktbai | nyaman | 999999 |
+| 1704 | อย่างสูง | yang sung | setinggi-tingginya | 999999 |
+| 1705 | อย่างสมบูรณ์ | yang samabun | seluruhnya | 999999 |
+| 1706 | อย่างหนัก | yang nak | keras | 999999 |
+| 1707 | อย่างเต็มที่ | yang temthi | sepuasnya | 999999 |
+| 1708 | อย่างเลวร้าย | yang leorai | amat buruk | 999999 |
+| 1709 | อย่างเหมาะสม | yang ematm | sepatutnya | 999999 |
+| 1710 | อย่างแท้จริง | yang thaetring | benar-benar | 999999 |
+| 1711 | อย่างแน่นอน | yang naenon | memang | 999999 |
+| 1712 | อย่างใหญ่โต | yang ainto | amat besar | 999999 |
+| 1713 | อย่างไม่สมบูรณ์ | yang mai samabun | tidak sempurna | 999999 |
+| 1714 | อย่างไร | yangrai | bagaimana | 277 |
+| 1715 | อยู่เฉยไม่ได้ | yu choei mai dai | tak bisa diam | 999999 |
+| 1716 | อุรณี | un ni | female goat | 4632 |
+| 1717 | อุรณะ | unna | kambing | 999999 |
+| 1718 | อุรา | ura | chest, breast | 9197 |
+| 1719 | อลังการงานสร้าง | langkan ngan srang | sangat megah | 999999 |
+| 1720 | อัลไล | anlai | apa | 999999 |
+| 1721 | อ้วก | uak | muntah | 6758 |
+| 1722 | อ้วน | uan | gemuk | 2105 |
+| 1723 | อัศวะ | at wa | kuda | 999999 |
+| 1724 | อีสุกอีใส | isukosai | chicken pox | 15983 |
+| 1725 | อสัญกรรม | sankam | death | 18048 |
+| 1726 | อัสดง | attng | to set | 15257 |
+| 1727 | อัสดร | attn | good horse | 21366 |
+| 1728 | อีสัตว์ | i sat | orang hina | 999999 |
+| 1729 | อิสระ | อิสระ | bebas | 1015 |
+| 1730 | อหิ | i | snake | 11574 |
+| 1731 | อ้อ | o | alang-alang | 2396 |
+| 1732 | ออก | ok | keluar | 53 |
+| 1733 | ออกกำลังกาย | okkamlangkai | berolahraga | 2099 |
+| 1734 | ออกญา | okya | marquess, marquis (of ayutthaya kingdom) | 11694 |
+| 1735 | อ๋อง | ong | chinese lord | 6606 |
+| 1736 | อ่อน | on | muda | 812 |
+| 1737 | อ่อนแอ | onae | lemah | 2475 |
+| 1738 | ออนไลน์ | onlai | daring | 3505 |
+| 1739 | ออร์เดอร์ | odoe | order (request for product or service) | 10458 |
+| 1740 | ออเดอร์ | odoe | pesan | 999999 |
+| 1741 | อะไร | arai | apa | 72 |
+| 1742 | อำ | am | menyembunyikan | 480 |
+| 1743 | อากู๋ | a ku | maternal uncle | 6585 |
+| 1744 | อากาศ | akat | langit | 690 |
+| 1745 | อาจ | at | mungkin | 78 |
+| 1746 | อาชา | acha | horse | 6177 |
+| 1747 | อาทิตย์ | athit | matahari | 1003 |
+| 1748 | อ่าน | an | membaca | 278 |
+| 1749 | อ้าปากหาว | a pak hao | menguap | 999999 |
+| 1750 | อายุ | ai | umur | 365 |
+| 1751 | อายุรเวท | ainwet | ayurveda | 15180 |
+| 1752 | อายุวัฒนะ | aiwatna | elixir of life | 10457 |
+| 1753 | อารมณ์ขัน | ankhan | selera humor | 5132 |
+| 1754 | อารมณ์เปลี่ยว | an peli | hasrat seksual | 999999 |
+| 1755 | อาร์มาดิลโล | a ma di l lo | armadilo | 999999 |
+| 1756 | อาศัย | asai | hidup | 407 |
+| 1757 | อาหาร | ahan | makanan | 179 |
+| 1758 | อาหารเช้า | ahanchao | sarapan | 999999 |
+| 1759 | อาเจียน | achian | muntah | 5092 |
+| 1760 | อีเก้ง | ikeng | barking deer, muntjac, genus muntiacus | 20971 |
+| 1761 | อีเมล์ | อีเมล์ | email | 999999 |
+| 1762 | อีเห็น | ihen | palm civet | 16499 |
+| 1763 | ฮินดี | hindi | bahasa Hindi | 5259 |
+| 1764 | ฮิบรู | hipru | hebrew (language) | 23018 |
+| 1765 | ฮ่อ | ho | haw person | 3894 |
+| 1766 | เก่ง | keng | mahir | 969 |
+| 1767 | เกิด | koet | lahir, dilahirkan | 55 |
+| 1768 | เกิดขึ้น | koetkhuen | terjadi | 999999 |
+| 1769 | เกินไป | koenpai | berlebihan | 765 |
+| 1770 | เก็บ | เก็บ | menyimpan | 295 |
+| 1771 | เก็บสี | kepsi | to prevent colour from fading | 22138 |
+| 1772 | เกียด | kiat | to block | 15098 |
+| 1773 | เกียน | kian | bay, sea | 18688 |
+| 1774 | เกี้ยมอี๋ | kiamo | thick and short rice noodles | 18652 |
+| 1775 | เกียรติ | เกียรติ | kehormatan | 1615 |
+| 1776 | เกี่ยวกับ | kiaokap | tentang | 180 |
+| 1777 | เกรียง | kering | trowel | 9955 |
+| 1778 | เกลียด | kelit | benci | 1940 |
+| 1779 | เกลือ | kelue | garam | 2726 |
+| 1780 | เกลื่อน | keluen | by spreading out everywhere, anywhere | 6446 |
+| 1781 | เกล้า | kela | head | 2707 |
+| 1782 | เกษียรสมุทร | kesintmutn | the ocean of milk | 19009 |
+| 1783 | เกื้อกูล | kueakun | membantu | 4352 |
+| 1784 | เกือบ | kueap | hampir | 650 |
+| 1785 | เกา | kao | garuk, mengaruk | 4329 |
+| 1786 | เก้าอี้ | kaoi | kursi | 1602 |
+| 1787 | เกาะ | ko | pulau | 857 |
+| 1788 | เขก | khek | to hit with knuckle | 9810 |
+| 1789 | เข่ง | kheng | basket | 9817 |
+| 1790 | เขตบริหารพิเศษฮ่องกง | khet brihan phiset hongkng | Daerah Administratif Khusus Hong Kong | 999999 |
+| 1791 | เข็น | khen | mendorong | 2712 |
+| 1792 | เข็มกลัด | khemklat | pin, brooch | 8668 |
+| 1793 | เข้มแข็ง | khemkhaeng | kuat | 1839 |
+| 1794 | เขย | khoei | husband (of one's relative) | 5629 |
+| 1795 | เขย่ง | khoeing | to stand on tiptoe | 9711 |
+| 1796 | เขียด | khiat | katak | 5183 |
+| 1797 | เขียน | khian | menulis | 279 |
+| 1798 | เขียว | khiao | hijau | 1131 |
+| 1799 | เขื่อง | khueang | young half-grown hen | 10308 |
+| 1800 | เขา | khao | gunung | 31 |
+| 1801 | เข้านอน | khaonon | pergi tidur | 999999 |
+| 1802 | เข้ามา | khaoma | masuk | 999999 |
+| 1803 | เข้าใจ | khaochai | paham | 225 |
+| 1804 | เค้ง | kheng | to lie down | 21582 |
+| 1805 | เค็ม | เค็ม | asin | 3847 |
+| 1806 | เคมีอินทรีย์ | khemiintri | organic chemistry | 26082 |
+| 1807 | เคย | khoei | pernah | 115 |
+| 1808 | เครื่องคิดเลข | kheruengkhitlek | kalkulator | 16349 |
+| 1809 | เครื่องดื่ม | kheruengduem | minum | 3038 |
+| 1810 | เครื่องบิน | kheruengbin | pesawat | 1796 |
+| 1811 | เครื่องประดับ | kheruengpradap | aksesoris | 2890 |
+| 1812 | เครื่องยนต์ไอพ่น | kheruengnophain | jet engine | 24077 |
+| 1813 | เครื่องวัด | kheruengwat | measuring gauge, meter | 8628 |
+| 1814 | เครื่องเสวย | kherueng seo | makanan | 999999 |
+| 1815 | เครื่องแกง | kheruengkaeng | curry paste | 10028 |
+| 1816 | เครือรัฐ | kheruerat | federation, commonwealth | 25113 |
+| 1817 | เคลิ้ม | khelim | mengantuk | 7686 |
+| 1818 | เคลิ้มหลับ | khelim lap | mengantuk | 999999 |
+| 1819 | เคืองใจ | khueangchai | marah | 999999 |
+| 1820 | เงิน | ngoen | uang | 138 |
+| 1821 | เงินตรา | ngoentra | perak | 3314 |
+| 1822 | เงียบ | ngiap | diam, tenang, sunyi | 999999 |
+| 1823 | เงื่อนงำ | ngueanngam | clue | 13669 |
+| 1824 | เงื่อนไขบังคับก่อน | ngueankhai bangkhap kon | condition precedent | 11766 |
+| 1825 | เงื่อนไขบังคับหลัง | ngueankhai bangkhap lang | condition subsequent | 15570 |
+| 1826 | เงื้อม | ngueam | overhang, projection | 15004 |
+| 1827 | เงื้อมมือ | ngueammue | control, clutches, power, hands | 13268 |
+| 1828 | เงา | ngao | bayangan | 1907 |
+| 1829 | เจ็ด | เจ็ด | tujuh | 1629 |
+| 1830 | เจียระไน | chiaranai | to cut | 5385 |
+| 1831 | เจริญ | cherin | berkembang | 683 |
+| 1832 | เจือ | chuea | mencampur | 471 |
+| 1833 | เจอกัน | choekan | jumpa, bertemu | 999999 |
+| 1834 | เฉพาะ | chepha | khusus | 405 |
+| 1835 | เฉย | choei | mengabaikan | 1458 |
+| 1836 | เฉยชา | choeicha | acuh | 999999 |
+| 1837 | เฉลิมฉลอง | chelimtlong | to celebrate | 5960 |
+| 1838 | เช้ง | cheng | sweet orange | 464 |
+| 1839 | เช็ด | chet | hapus, menghapus | 3181 |
+| 1840 | เชิดชู | choetchu | to praise | 6440 |
+| 1841 | เชิ้ต | choet | shirt | 5976 |
+| 1842 | เช่น | chen | seperti | 84 |
+| 1843 | เชื่อ | chuea | percaya | 376 |
+| 1844 | เชือก | chueak | tali | 2838 |
+| 1845 | เชื่อมั่น | chueaman | percaya diri | 1771 |
+| 1846 | เชอร์รี | choe ri | ceri | 999999 |
+| 1847 | เชื่อใจ | chueachai | to trust, believe in | 8266 |
+| 1848 | เช้า | chao | pagi | 779 |
+| 1849 | เซน | sen | zen buddhism | 2754 |
+| 1850 | เซนติเมตร | sentimetn | sentimeter | 3288 |
+| 1851 | เซลล์ | sen | sel | 1639 |
+| 1852 | เซอร์ไพรส์ | soeprai | surprise | 7268 |
+| 1853 | เฒ่า | thao | lama | 184 |
+| 1854 | เฒ่าหัวงู | thaohuangu | dirty old man | 19896 |
+| 1855 | เด่ | de | upright | 2385 |
+| 1856 | เด็ก | dek | anak | 105 |
+| 1857 | เดิน | doen | jalan, berjalan | 160 |
+| 1858 | เดินทาง | doenthang | pergi | 382 |
+| 1859 | เดิม | doem | semula | 326 |
+| 1860 | เดียรัจฉาน | diaratchan | binatang | 22383 |
+| 1861 | เดียว | diao | saja | 798 |
+| 1862 | เดียวกัน | diaokan | sama | 297 |
+| 1863 | เดือน | duean | bulan | 239 |
+| 1864 | เดาะ | do | to bounce a ball | 11676 |
+| 1865 | เตง | te ng | second person pronoun | 5139 |
+| 1866 | เต้น | ten | menari | 1439 |
+| 1867 | เติบโต | toepto | tumbuh | 964 |
+| 1868 | เต็ม | tem | penuh | 530 |
+| 1869 | เตี้ย | tia | pendek | 4035 |
+| 1870 | เตียง | tiang | tempat tidur | 1446 |
+| 1871 | เตรียม | terim | menyiapkan | 677 |
+| 1872 | เตลูกู | te lu ku | bahasa Telugu | 999999 |
+| 1873 | เต้า | tao | payudara | 6843 |
+| 1874 | เต้าเจี้ยว | taochiao | fermented bean paste | 11232 |
+| 1875 | เถ้า | thao | abu | 7001 |
+| 1876 | เถาวัลย์ | theaon | climbing or creeping plant | 10994 |
+| 1877 | เท็จจริง | thettring | true as seen or known | 13024 |
+| 1878 | เทพารักษ์ | thepharak | guardian angel | 12549 |
+| 1879 | เที่ยง | เที่ยง | siang | 1947 |
+| 1880 | เทียบเคียง | thiapkhiang | perbandingan | 6860 |
+| 1881 | เทวโลก | theolok | heaven | 15695 |
+| 1882 | เทศน์แหล่ | thet aen | khotbah melodi | 999999 |
+| 1883 | เทห์ | the | body | 13972 |
+| 1884 | เท้า | thao | kaki | 949 |
+| 1885 | เท่านั้น | thaonan | hanya | 236 |
+| 1886 | เท่าไร | thaorai | berapa | 999999 |
+| 1887 | เท่าไหร่ | เท่าไหร่ | berapa | 1402 |
+| 1888 | เธอ | thoe | kamu, engkau, kau, Anda | 65 |
+| 1889 | เนตร | netn | mata | 4304 |
+| 1890 | เน้น | nen | menekankan | 523 |
+| 1891 | เนิ่นนาน | noennan | for a long period of time | 6206 |
+| 1892 | เนินเขา | noenkhao | bukit | 7648 |
+| 1893 | เนิบ | noep | slowly | 10338 |
+| 1894 | เนี่ย | nia | used to command attention | 987 |
+| 1895 | เนื้อ | nuea | daging | 715 |
+| 1896 | เนื้อตัว | nueatua | body | 5792 |
+| 1897 | เนื้อสัตว์ | nueasat | daging | 3320 |
+| 1898 | เนื้อเพลง | nueaphenng | lyrics | 7794 |
+| 1899 | เนื้อไม้ | nueamai | xylem | 8820 |
+| 1900 | เน่า | nao | busuk | 2770 |
+| 1901 | เบิกความ | boekkwam | to give evidence as a witness | 10017 |
+| 1902 | เบียร์ | bia | bir | 3519 |
+| 1903 | เบิร์น | boen | bern (the capital of switzerland) | 7363 |
+| 1904 | เบือ | buea | tepung | 1650 |
+| 1905 | เบือน | buean | to turn | 6881 |
+| 1906 | เบอร์ | boe | nomor | 1783 |
+| 1907 | เบา | bao | ringan | 734 |
+| 1908 | เป้ | pe | buruk | 3093 |
+| 1909 | เปิด | poet | membuka | 220 |
+| 1910 | เปตพลี | petpli | offering dedicated to a dead person | 24765 |
+| 1911 | เป็น | pen | adalah | 3 |
+| 1912 | เป็นนิตย์ | pennit | always, constantly, regularly | 13480 |
+| 1913 | เป็นบางส่วน | pen bangsuan | sebagian | 999999 |
+| 1914 | เป็นประโยชน์ | penprayot | bermanfaat | 999999 |
+| 1915 | เป็นรูปธรรม | pen ruptam | konkret | 999999 |
+| 1916 | เป็นลม | pennm | pingsan | 4693 |
+| 1917 | เป็นไปไม่ได้ | penpaimaidai | mustahil | 999999 |
+| 1918 | เปย์ | pe | to spend money to pamper (someone) | 6106 |
+| 1919 | เปียก | piak | basah | 3103 |
+| 1920 | เปี่ยม | piam | to be full | 3382 |
+| 1921 | เปียโน | เปียโน | piano | 4538 |
+| 1922 | เปรียบ | perip | membandingkan | 2570 |
+| 1923 | เปรี้ยว | เปรี้ยว | asam | 3703 |
+| 1924 | เปลี่ยนแปลง | pelinpaenng | berubah | 328 |
+| 1925 | เปลี่ยนใจ | pelinchai | berubah pikiran | 4628 |
+| 1926 | เปลี่ยวใจ | peliyuachai | kesepian | 999999 |
+| 1927 | เปลว | pen | flame | 7145 |
+| 1928 | เปลือก | peluek | pepagan | 58 |
+| 1929 | เป่า | pao | meniup | 2866 |
+| 1930 | เปาะเปี๊ยะ | popia | spring roll | 15652 |
+| 1931 | เป่าแรงๆ | pao raeng | menghembus | 999999 |
+| 1932 | เผ็ด | เผ็ด | pedas | 4672 |
+| 1933 | เผด็จ | phedt | to cut | 12298 |
+| 1934 | เผา | phao | bakar | 1540 |
+| 1935 | เฝือก | fueak | orthopedic cast | 12737 |
+| 1936 | เพกา | pheka | midnight horror (oroxylum indicum) | 14457 |
+| 1937 | เพิ่ง | phoeng | baru saja | 621 |
+| 1938 | เพ็ญ | phen | the full moon | 5389 |
+| 1939 | เพียง | phiang | hanya | 186 |
+| 1940 | เพียงแค่ | phiangkhae | hanya | 1924 |
+| 1941 | เพราะ | phera | karena | 51 |
+| 1942 | เพลง | phenng | lagu | 441 |
+| 1943 | เพลีย | pheli | lelah | 7313 |
+| 1944 | เพื่อ | phuea | untuk | 44 |
+| 1945 | เพื่อน | phuean | teman | 196 |
+| 1946 | เฟื่อน | fuea n | person in a romantic friendship | 20085 |
+| 1947 | เฟือย | fueai | overgrown bank | 13376 |
+| 1948 | เฟอร์นิเจอร์ | เฟอร์นิเจอร์ | furnitur | 4537 |
+| 1949 | เภสัช | phesat | medicine, drug | 9818 |
+| 1950 | เภสัชกรรม | phesatkam | pharmacy | 9059 |
+| 1951 | เมฆ | mek | awan | 2654 |
+| 1952 | เม็ด | met | biji | 1495 |
+| 1953 | เม็ดเลือด | metlueat | blood cell | 6545 |
+| 1954 | เมตร | metn | meter | 1286 |
+| 1955 | เม้น | men | comment | 3727 |
+| 1956 | เมีย | mia | istri | 1214 |
+| 1957 | เมล์ | me | mail | 4507 |
+| 1958 | เมล็ด | melt | biji | 2612 |
+| 1959 | เมื่อ | muea | ketika | 48 |
+| 1960 | เมื่อกี้ | mueaki | baru saja | 3286 |
+| 1961 | เมือง | mueang | kota | 158 |
+| 1962 | เมื่อวาน | mueawan | kemarin | 999999 |
+| 1963 | เมื่อไร | muearai | kapan | 3070 |
+| 1964 | เมื่อไหร่ | muearai | kapan | 1826 |
+| 1965 | เมะ | me | anime | 10230 |
+| 1966 | เย | ye | to fuck | 5289 |
+| 1967 | เย็น | yen | dingin | 591 |
+| 1968 | เย็นชา | yencha | acuh | 999999 |
+| 1969 | เย็บ | yep | jahit, menjahit | 3856 |
+| 1970 | เยือน | yuean | berkunjung | 2215 |
+| 1971 | เยาว์ | yao | young, youthful | 4435 |
+| 1972 | เร่ | re | berkelana | 1475 |
+| 1973 | เรขา | rekha | beautiful (like a picture) | 16387 |
+| 1974 | เร่งด่วน | rengduan | mendesak | 3393 |
+| 1975 | เริ่ม | roem | mulai | 194 |
+| 1976 | เรียก | riak | memanggil | 256 |
+| 1977 | เรียน | rian | belajar | 229 |
+| 1978 | เรียนหนังสือ | riannangsue | membaca | 999999 |
+| 1979 | เรียบ | riap | halus | 1427 |
+| 1980 | เร็ว | reo | cepat | 596 |
+| 1981 | เรอ | roe | bersendawa | 7533 |
+| 1982 | เรื่อง | rueang | cerita | 40 |
+| 1983 | เรือนหอ | rueanho | matrimonial home | 10827 |
+| 1984 | เรื่อย | rueai | terus-menerus | 693 |
+| 1985 | เรา | rao | kami ( exclusive ), kita ( inclusive ) | 41 |
+| 1986 | เล็ก | lek | kecil | 248 |
+| 1987 | เล็กพริกขี้หนู | lekprikkhinu | kecil | 999999 |
+| 1988 | เล่น | len | main, bermain | 265 |
+| 1989 | เล่นตัว | lentua | to play hard to get | 11206 |
+| 1990 | เล่นละคร | len lakn | berpura-pura | 999999 |
+| 1991 | เล่นละครตบตา | len lakn tabata | berpura-pura | 999999 |
+| 1992 | เลนส์สัมผัส | lensamphat | contact lens | 16043 |
+| 1993 | เล่นแร่แปรธาตุ | lenraepaenthatu | to perform alchemy | 18605 |
+| 1994 | เล็บ | lep | kuku | 3458 |
+| 1995 | เล็บมือนาง | lepmuenang | chinese honeysuckle | 17344 |
+| 1996 | เล่ม | lem | buku | 739 |
+| 1997 | เลย | loei | sekali, sangat | 70 |
+| 1998 | เลียบ | liap | to skirt | 5370 |
+| 1999 | เลว | leo | buruk | 2270 |
+| 2000 | เลวร้าย | leorai | buruk | 3120 |
+| 2001 | เลือด | lueat | darah | 694 |
+| 2002 | เลา | lao | kans grass | 330 |
+| 2003 | เวชศาสตร์ | wetsat | the study or practice of medicine | 10795 |
+| 2004 | เวลา | wela | waktu | 73 |
+| 2005 | เศรษฐินี | sentthini | wanita kaya | 999999 |
+| 2006 | เศร้า | sera | sedih | 1418 |
+| 2007 | เสน่ง | senng | horn: bony, permanent growth of animal | 25860 |
+| 2008 | เส้นหมี่ | senmi | rice vermicelli | 10298 |
+| 2009 | เสมอภาค | semophak | kesetaraan | 2923 |
+| 2010 | เสีย | sia | kehilangan | 155 |
+| 2011 | เสียง | siang | suara | 125 |
+| 2012 | เสียดสี | siatsi | sarcastic, satirical | 5971 |
+| 2013 | เสี้ยนหนาม | siannam | source of discomfort, irritation, or trouble | 15806 |
+| 2014 | เสียบ | siap | tusuk, menusuk | 4217 |
+| 2015 | เสียสนิท | sia sanit | habis | 999999 |
+| 2016 | เสรี | เสรี | bebas | 1477 |
+| 2017 | เสร็จ | เสร็จ | selesai | 618 |
+| 2018 | เสรีภาพ | seriphap | kebebasan | 1423 |
+| 2019 | เสลี่ยง | seling | sedan chair | 15485 |
+| 2020 | เสื้อ | suea | baju | 705 |
+| 2021 | เสื้อกันหนาว | sueakannao | jaket | 999999 |
+| 2022 | เสือปลา | sueapla | fishing cat, prionailurus viverrinus | 18376 |
+| 2023 | เสาร์ | sao | Sabtu | 2510 |
+| 2024 | เหตุผล | เหตุผล | alasan | 514 |
+| 2025 | เห็น | en | lihat, melihat | 57 |
+| 2026 | เห็นด้วย | enduai | setuju | 1328 |
+| 2027 | เหน็บชา | enpcha | beriberi | 16545 |
+| 2028 | เหน็บหนาว | enp nao | dingin | 999999 |
+| 2029 | เหินห่าง | oenhang | to become estranged | 10448 |
+| 2030 | เหนือ | enue | utara | 559 |
+| 2031 | เหนื่อย | enue | lelah | 1333 |
+| 2032 | เหมือน | emuen | mirip | 109 |
+| 2033 | เหมือนกัน | emuenkan | juga | 999999 |
+| 2034 | เหมือนว่า | เหมือนว่า | seolah-olah | 7637 |
+| 2035 | เหมือนหมู | emuen mu | pelahap | 999999 |
+| 2036 | เหมายัน | emain | winter solstice | 23254 |
+| 2037 | เหมาะสม | ematm | sesuai | 576 |
+| 2038 | เหย้า | hoei | house | 9294 |
+| 2039 | เหรัญญิก | eranyik | treasurer | 10312 |
+| 2040 | เหรอ | เหรอ | apakah | 586 |
+| 2041 | เหลียว | eli | menoleh | 4416 |
+| 2042 | เหลือขอ | eluekho | stubborn | 20120 |
+| 2043 | เหลือง | elueng | kuning | 1506 |
+| 2044 | เหลือเชื่อ | eluechuea | luar biasa | 5659 |
+| 2045 | เหือด | ueat | rubella | 15550 |
+| 2046 | เหา | hao | kutu | 10502 |
+| 2047 | เอกฉันท์ | ekchan | unanimity | 7760 |
+| 2048 | เอกชน | ektn | swasta | 772 |
+| 2049 | เอกลักษณ์ | eklakt | identitas | 2222 |
+| 2050 | เอกเทศสัญญา | ekthet sanya | kontrak khusus | 999999 |
+| 2051 | เอง | eng | sendiri | 14857 |
+| 2052 | เอ็ด | et | satu | 2361 |
+| 2053 | เอื้อง | ueang | orchid | 13482 |
+| 2054 | เออออ | oeo | to agree, concur, accord, accede | 12036 |
+| 2055 | เอะอะ | ea | to be noisy | 5298 |
+| 2056 | เอา | ao | mengambil | 89 |
+| 2057 | เอาใจเขามาใส่ใจเรา | aochaikhaomasaichairao | taruh diri di posisi orang lain | 999999 |
+| 2058 | เฮกตาร์ | hekta | hectare | 13420 |
+| 2059 | เฮงซวย | hengsuai | buruk | 999999 |
+| 2060 | แก่ | kae | lama, tua | 156 |
+| 2061 | แกงเผ็ด | kaengphet | red curry, hot curry | 12611 |
+| 2062 | แกนนำ | kaennam | tokoh utama | 3071 |
+| 2063 | แกร่ง | kaenng | kuat | 5145 |
+| 2064 | แกล้ง | kaenng | mengusili | 1999 |
+| 2065 | แกล้งทำ | kaenngtham | berpura-pura | 999999 |
+| 2066 | แกว | kaeo | bengkuang | 629 |
+| 2067 | แก๊สน้ำตา | kaetnamta | tear gas | 17593 |
+| 2068 | แกะ | แกะ | domba | 2391 |
+| 2069 | แกแล | kaelae | cockspur thorn (maclura cochinchinensis) | 24709 |
+| 2070 | แข | khae | bulan | 8778 |
+| 2071 | แขก | khaek | tamu | 1609 |
+| 2072 | แข็ง | khaeng | keras | 1698 |
+| 2073 | แข็งแรง | khaengraeng | kuat | 1380 |
+| 2074 | แขน | khaen | lengan | 963 |
+| 2075 | แขนง | แขนง | cabang | 4065 |
+| 2076 | แขม่ว | khaem | to pull one's stomach | 11293 |
+| 2077 | แค่ | khae | hanya | 301 |
+| 2078 | แค่นั้น | khaenan | hanya itu | 3648 |
+| 2079 | แค้นใจ | khaenchai | dendam | 999999 |
+| 2080 | แคบ | khaep | sempit | 2252 |
+| 2081 | แจ็กเก็ต | chaekket | jacket (transliteration) | 19112 |
+| 2082 | แชบ๊วย | chaebuai | banana prawn, penaeus merguiensis | 19429 |
+| 2083 | แช่เย็น | chaeyen | beku | 145 |
+| 2084 | แด | dae | hati | 6384 |
+| 2085 | แดง | daeng | merah | 506 |
+| 2086 | แดนเซอร์ | daensoe | dancer | 15199 |
+| 2087 | แต่ | tae | tetapi | 26 |
+| 2088 | แตกต่าง | taektang | berbeda | 369 |
+| 2089 | แต่งตั้ง | taengtang | menunjuk | 863 |
+| 2090 | แถม | thaem | tambahan | 947 |
+| 2091 | แถลงข่าว | thaenngkhao | konferensi pers | 4050 |
+| 2092 | แทง | thaeng | tusuk, menusuk | 3020 |
+| 2093 | แท้จริง | thaetring | sebenarnya | 861 |
+| 2094 | แทบ | thaep | hampir | 671 |
+| 2095 | แทบจะไม่ | thaepcha mai | hampir tidak | 999999 |
+| 2096 | แน่ | nae | pasti | 583 |
+| 2097 | แน่นอน | naenon | tentu | 643 |
+| 2098 | แน่ว | naeo | teguh | 401 |
+| 2099 | แนวนอน | naeonon | horizon | 6862 |
+| 2100 | แน่แก่ใจ | naekaechai | yakin | 999999 |
+| 2101 | แน่ใจ | naechai | yakin | 1312 |
+| 2102 | แบ่งปัน | baengpan | berbagi | 4216 |
+| 2103 | แบต | baet | battery | 11552 |
+| 2104 | แบบ | baep | jenis | 21481 |
+| 2105 | แปด | แปด | delapan | 1605 |
+| 2106 | แปรอักษร | paeroktn | to do a card stunt | 25525 |
+| 2107 | แปล | paen | menerjemahkan | 891 |
+| 2108 | แปลก | แปลก | aneh | 742 |
+| 2109 | แปลก ๆ | แปลก ๆ | aneh | 999999 |
+| 2110 | แป๊ะ | pae | a traditional thai song | 4255 |
+| 2111 | แผ่น | phaen | lembar | 854 |
+| 2112 | แผ่นดิน | แผ่นดิน | gempa | 951 |
+| 2113 | แผนภูมิ | phaenphumi | chart | 7487 |
+| 2114 | แผลเก่า | phaenkao | unforgettable painful memory | 13187 |
+| 2115 | แผ้ว | phaeo | clear, clean, sweep clear | 3259 |
+| 2116 | แพ้ | phae | kalah | 1369 |
+| 2117 | แพร์ | phae | pear | 2766 |
+| 2118 | แพะ | แพะ | kambing | 5712 |
+| 2119 | แฟน | faen | pacar | 844 |
+| 2120 | แฟ้บ | faep | deterjen | 11480 |
+| 2121 | แม่ | mae | ibu | 152 |
+| 2122 | แม่ซื้อ | maesue | fairy godmother | 13324 |
+| 2123 | แม่ทัพ | maethap | chief of an armed force | 5332 |
+| 2124 | แม่นม | maenm | wet nurse | 12469 |
+| 2125 | แม่น้ำ | maenam | sungai | 1151 |
+| 2126 | แมลงภู่ | maenngphu | carpenter bee, of genus xylocopa | 12352 |
+| 2127 | แมลงวัน | แมลงวัน | lalat | 9545 |
+| 2128 | แมว | maeo | kucing | 2038 |
+| 2129 | แมวป่า | maeopa | jungle cat (felis chaus) | 16983 |
+| 2130 | แมวโคราช | maeo khorat | kucing Korat | 999999 |
+| 2131 | แมะ | mae | to perform pulse diagnosis (on) | 11669 |
+| 2132 | แม่เบี้ย | maebia | hood | 15012 |
+| 2133 | แม้แต่ | maetae | bahkan | 761 |
+| 2134 | แม่แรง | maeraeng | jack (mechanical device) | 19588 |
+| 2135 | แย่ | yae | jelek | 1569 |
+| 2136 | แยก | yaek | memisahkan | 537 |
+| 2137 | แย้มพราย | yaemprai | to disclose, to divulge | 18331 |
+| 2138 | แย่มาก | yaemak | sangat jelek | 999999 |
+| 2139 | แรก | raek | pertama | 173 |
+| 2140 | แรคคูน | raekkhun | raccoon (procyon lotor) | 26200 |
+| 2141 | แรงดัน | raengdan | pressure | 6122 |
+| 2142 | แรงบันดาลใจ | raengbandanchai | inspiration | 25359 |
+| 2143 | แรเงา | raengao | to shade | 12635 |
+| 2144 | แลน | laen | biawak benggala | 2652 |
+| 2145 | แลนด์ | laen | tanah | 3972 |
+| 2146 | แล็บ | laep | laboratory | 7170 |
+| 2147 | แล้ว | laeo | sudah | 20 |
+| 2148 | และ | lae | dan | 8 |
+| 2149 | แว้ง | waeng | to turn suddenly | 10656 |
+| 2150 | แสง | saeng | cahaya | 980 |
+| 2151 | แสงสว่าง | saengtwang | cahaya terang | 3179 |
+| 2152 | แสด | saet | orange | 10045 |
+| 2153 | แสดง | saetng | menampilkan | 134 |
+| 2154 | แสดงความหยาบคาย | saetng khwam yapkhai | berkata kasar | 999999 |
+| 2155 | แสดงความโรแมนติค | saetng khwam romaentik | romantis | 999999 |
+| 2156 | แสน | แสน | seratus ribu | 698 |
+| 2157 | แสร้งทำ | saenngtham | berpura-pura | 999999 |
+| 2158 | แสะ | sae | horse: equus caballus | 16790 |
+| 2159 | แห้ง | aeng | kering | 1504 |
+| 2160 | แหนม | aenm | fermented pork | 12917 |
+| 2161 | แหล่ง | aenng | sumber | 616 |
+| 2162 | แอ่น | aen | swallow | 2633 |
+| 2163 | แอปเปิ้ล | aeppoen | apel | 7048 |
+| 2164 | แอมเปรอ | aem pero | kaisar | 999999 |
+| 2165 | โกฏิ | koti | ten million | 14168 |
+| 2166 | โกสินทร์ | kosin | an epithet of indra | 13936 |
+| 2167 | โกหก | kok | berbohong | 2741 |
+| 2168 | โขนง | khonng | eyebrow | 7874 |
+| 2169 | โขมง | khomng | to release gas | 13136 |
+| 2170 | โขลง | khonng | herd (of elephants) | 13412 |
+| 2171 | โคช | kho ch | bus antarkota | 5262 |
+| 2172 | โค้ท | khot | coat | 13913 |
+| 2173 | โคมลอย | khomloi | sky lantern | 17771 |
+| 2174 | โครง | khonng | kerangka | 1426 |
+| 2175 | โครยอ | kho rayo | Dinasti Goryeo | 999999 |
+| 2176 | โฆษะ | khosa | voice, sound, vocalization | 13766 |
+| 2177 | โง่เง่า | ngongao | very stupid, idiot, or unintelligent | 12835 |
+| 2178 | โจ๋ | cho | undisciplined teenager | 2793 |
+| 2179 | โจร | โจร | pencuri | 2695 |
+| 2180 | โฉนด | chont | certificate: evidential document | 6495 |
+| 2181 | โฉม | chom | body, figure | 3374 |
+| 2182 | โชคดี | chokdi | beruntung | 1621 |
+| 2183 | โชคร้าย | chokrai | nasib buruk | 5166 |
+| 2184 | โฑครี | thok ri | bahasa Dogri | 999999 |
+| 2185 | โด่ | do | to stand upright | 1370 |
+| 2186 | โด่ง | dong | to rise up | 6399 |
+| 2187 | โดย | doi | oleh | 37 |
+| 2188 | โดยมาก | doimak | kebanyakan | 15310 |
+| 2189 | โดยลำพัง | doilamphang | sendiri | 999999 |
+| 2190 | โดยสิ้นเชิง | doisinchoeng | sepenuhnya | 3943 |
+| 2191 | โดยเฉพาะ | doichepha | khususnya | 348 |
+| 2192 | โดยไม่ใช้เครื่องดนตรี | doi mai chai kheruengtntri | akapela | 999999 |
+| 2193 | โต | to | besar | 493 |
+| 2194 | โต๊ะ | to | meja | 783 |
+| 2195 | โตเกียว | tokiao | Tokyo | 4152 |
+| 2196 | โท | tho | second | 1537 |
+| 2197 | โทร | โทร | menelepon | 1563 |
+| 2198 | โทรศัพท์ | โทรศัพท์ | telepon | 884 |
+| 2199 | โทรศัพท์สาธารณะ | thonsapsathanna | telepon umum | 999999 |
+| 2200 | โทรหา | thon ha | telepon, menelepon | 999999 |
+| 2201 | โน่น | non | sana, di sana | 2380 |
+| 2202 | โบราณสถาน | borantthan | historic site | 5491 |
+| 2203 | โป๊ยเซียน | poisian | eight immortals | 15174 |
+| 2204 | โปรด | pont | tolong | 1420 |
+| 2205 | โปรโมชั่น | ponmochan | promotion | 7220 |
+| 2206 | โพ | pho | sacred fig | 3757 |
+| 2207 | โพแดง | phodaeng | hati | 999999 |
+| 2208 | โภค | phok | property | 15339 |
+| 2209 | โภชนะ | photna | nutrition | 20019 |
+| 2210 | โภชนากร | photnakn | nutritionist | 22628 |
+| 2211 | โม้ก | mo k | to have oral sex | 9549 |
+| 2212 | โมง | mong | jam | 1729 |
+| 2213 | โรงกลั่น | rongklan | refinery | 10531 |
+| 2214 | โรงพยาบาล | rongpyaban | rumah sakit | 932 |
+| 2215 | โรงเรียน | rongrian | sekolah | 384 |
+| 2216 | โรมันคาทอลิก | romankhatholik | roman catholic | 13960 |
+| 2217 | โรเนียว | roniao | roneo stencil machine | 15126 |
+| 2218 | โรแมนติค | romaentik | romantis | 15213 |
+| 2219 | โลก | lok | dunia | 139 |
+| 2220 | โลหิต | lohit | darah | 3092 |
+| 2221 | โละ | lo | to throw away (old belongings) | 10702 |
+| 2222 | โศภา | sopha | cantik | 999999 |
+| 2223 | โสณ | son | gold | 17248 |
+| 2224 | โสมม | somm | morally dirty, depraved, or disgusting | 15239 |
+| 2225 | โสโครก | sokhonk | buruk | 10055 |
+| 2226 | โหระพา | orapha | thai basil (ocimum basilicum) | 10991 |
+| 2227 | โหล | on | lusin | 4716 |
+| 2228 | โอฐ | ot | mulut | 24021 |
+| 2229 | โอริยา | oriya | bahasa Oriya | 999999 |
+| 2230 | โอรส | ont | (พระ~, พระราช~, ราช~) son | 5753 |
+| 2231 | โอสถ | ott | medicine | 10831 |
+| 2232 | โอเค | okhe | oke | 999999 |
+| 2233 | ใกล้ | kain | dekat | 438 |
+| 2234 | ใคร | khain | siapa | 120 |
+| 2235 | ใจ | chai | hati | 166 |
+| 2236 | ใช้ | chai | menggunakan | 38 |
+| 2237 | ใด | dai | apa pun | 124 |
+| 2238 | ใต้ | tai | selatan | 560 |
+| 2239 | ใน | nai | dalam | 4 |
+| 2240 | ในทางลบ | nai thang lop | negatif | 999999 |
+| 2241 | ในหลวง | nailuang | Raja | 999999 |
+| 2242 | ใบ | bai | daun | 341 |
+| 2243 | ใบตอง | baitong | banana leaf | 7461 |
+| 2244 | ใบ้หวย | baihuai | meramal lotre | 999999 |
+| 2245 | ใบเตย | bai toei | daun pandan | 999999 |
+| 2246 | ใบไม้ | baimai | daun | 2625 |
+| 2247 | ให้ | hai | beri, memberi | 11 |
+| 2248 | ใหญ่ | ain | besar | 146 |
+| 2249 | ใหญ่หลวง | ainluang | great (in size or effect) | 5952 |
+| 2250 | ใหม่ | aim | baru | 114 |
+| 2251 | ใหม่เอี่ยม | aimoiam | brand new | 8973 |
+| 2252 | ให้โดยเสน่หา | aidoisenha | to give gratuitously | 11082 |
+| 2253 | ไก่ | kai | ayam | 1337 |
+| 2254 | ไกด์ | kai | pemandu | 4928 |
+| 2255 | ไก่ป่า | kapai | wild chicken | 15460 |
+| 2256 | ไกล | klai | jauh | 667 |
+| 2257 | ไข่ | khai | telur | 1533 |
+| 2258 | ไข่ตุ๋น | khatain | steamed egg | 19646 |
+| 2259 | ไขมัน | khamain | lemak | 1983 |
+| 2260 | ไขว้ | khwai | to cross | 7101 |
+| 2261 | ไคล้ | khlai | trick | 8158 |
+| 2262 | ไง | ngai | bagaimana | 481 |
+| 2263 | ไซ | sai | panjang | 2143 |
+| 2264 | ไซแนปส์ | sai naep | sinaps | 999999 |
+| 2265 | ได้ | dai | dapat | 10 |
+| 2266 | ได้ยิน | dain | dengar, mendengar | 568 |
+| 2267 | ได้รับ | draip | menerima | 101 |
+| 2268 | ไดรฟ์ | drai | drive: data storage device | 16064 |
+| 2269 | ได้เปรียบ | daiperip | unggul | 3351 |
+| 2270 | ได้โปรด | dai pont | silakan | 999999 |
+| 2271 | ไดไฮโดรเจนมอนอกไซด์ | dai haidonchen monoksai | air | 999999 |
+| 2272 | ไต้ฝุ่น | tafain | topan | 9575 |
+| 2273 | ไตร | trai | tiga | 4384 |
+| 2274 | ไตรปิฎก | traipitk | (พระ~) the canon tripiṭaka | 20823 |
+| 2275 | ไตรลักษณ์ | trailakt | three marks of existence | 10529 |
+| 2276 | ไถง | thangai | matahari | 19583 |
+| 2277 | ไทญ้อ | thai yo | suku Nyaw | 999999 |
+| 2278 | ไทดำ | thadai | suku Tai Dam | 999999 |
+| 2279 | ไทย | thai | thailand | 61 |
+| 2280 | ไทลื้อ | thai lue | suku Tai Lue | 999999 |
+| 2281 | ไทใหญ่ | thaihain | suku Shan | 999999 |
+| 2282 | ไนต์คลับ | nakhailap | night club | 13452 |
+| 2283 | ไป | pai | pergi | 13 |
+| 2284 | ไปมา | pamai | pergi-datang | 999999 |
+| 2285 | ไปเลย | pai loei | habis | 999999 |
+| 2286 | ไฟ | fai | api | 675 |
+| 2287 | ไม่ | mai | bukan, tidak | 9 |
+| 2288 | ไม่ค่อย | makhaioi | jarang | 625 |
+| 2289 | ไม่ดี | mai di | buruk | 999999 |
+| 2290 | ไม่มูมมาม | mai mummam | rapi | 999999 |
+| 2291 | ไม่ว่า | mai wa | apapun | 404 |
+| 2292 | ไม่สมบูรณ์ | mai samabun | tidak sempurna | 999999 |
+| 2293 | ไม่สามารถ | mai samant | gagal | 999999 |
+| 2294 | ไม้หมอน | mahaimon | railroad tie, sleeper | 18741 |
+| 2295 | ไม่ใช่ | ไม่ใช่ | bukan | 999999 |
+| 2296 | ไร้ข้อกังขา | rai khokangkha | mutlak | 999999 |
+| 2297 | ไรย์ | rai | rye | 19922 |
+| 2298 | ไรเดอร์ | raidoe | motorcycle courier | 15002 |
+| 2299 | ไล่ | lai | mengejar | 1329 |
+| 2300 | ไล่ออก | loaik | memecat | 4969 |
+| 2301 | ไลแล็ค | lailaek | lila | 999999 |
+| 2302 | ไว้ | wai | menyimpan | 62 |
+| 2303 | ไวน์ | wai | anggur | 3722 |
+| 2304 | ไว้หน้า | wahaina | to save face | 7468 |
+| 2305 | ไว้ใจ | waichai | mempercayai | 3198 |
+| 2306 | ไส้ | sai | usus | 2937 |
+| 2307 | ไหน | nai | di mana | 13 |
+| 2308 | ไหม้ | mai | bakar | 1898 |
+| 2309 | ไหล | lai | alir, mengalir | 778 |
+| 2310 | ไหว | wai | tahan | 1181 |
+| 2311 | ไอ | ai | batuk | 973 |
+| 2312 | ไอที | thai | itu | 999999 |
+| 2313 | ไอยรา | aira | elephant | 5932 |
+| 2314 | ไอเดีย | aidia | gagasan | 5055 |
+| 2315 | ไอเสีย | aisia | exhaust gas | 12892 |
+| 2316 | ไอแห้งๆ | ai aeng | batuk kering | 999999 |

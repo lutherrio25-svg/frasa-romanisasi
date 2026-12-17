@@ -1,0 +1,70 @@
+total pasangan: 834
+--- th rec=0.00 prec=0.00
+  sumber : นี่คือเพื่อนของดิฉัน
+  mesin  : ni adalah teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่คือเพื่อนของผม
+  mesin  : ni adalah teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่เพื่อนผม
+  mesin  : ni teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่เพื่อนเรา
+  mesin  : ni teman kita
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่คือเพื่อนของดิฉัน
+  mesin  : ni adalah teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่คือเพื่อนของผม
+  mesin  : ni adalah teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่เพื่อนผม
+  mesin  : ni teman saya
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : นี่เพื่อนเรา
+  mesin  : ni teman kita
+  manusia: Ini temanku.
+--- th rec=0.00 prec=0.00
+  sumber : ด้วยเหตุนี้ฉันจึงโกหก
+  mesin  : oleh karena itu, saya berbohong
+  manusia: Makanya aku bohong.
+--- th rec=0.00 prec=0.00
+  sumber : ฉันเลี้ยงเอง
+  mesin  : saya e li ayu sendiri
+  manusia: Aku yang traktir.
+--- th rec=0.00 prec=0.00
+  sumber : เงียบหน่อย!
+  mesin  : diam !
+  manusia: Jangan ribut!
+--- th rec=0.00 prec=0.00
+  sumber : เจอกันนะ
+  mesin  : bertemu
+  manusia: Sampai jumpa lagi.
+--- th rec=0.00 prec=0.00
+  sumber : ปล่อยวางนะ
+  mesin  : melepaskan
+  manusia: Tenanglah.
+--- th rec=0.00 prec=0.00
+  sumber : ปล่อยให้ฉันจัดการได้เลย
+  mesin  : melepas beri aku mengontrol dapat sekali
+  manusia: Serahkan padaku.
+--- ja rec=0.00 prec=0.00
+  sumber : なにその顔？
+  mesin  : apa muka itu
+  manusia: Kenapa mukamu gitu?
+ja   n=101 · recall 0.437 · prec 0.495 · bigram 0.121 · cocok-persis 0
+ko   n=105 · recall 0.397 · prec 0.440 · bigram 0.148 · cocok-persis 0
+ms   n=109 · recall 0.541 · prec 0.522 · bigram 0.189 · cocok-persis 0
+ru   n=100 · recall 0.489 · prec 0.468 · bigram 0.171 · cocok-persis 0
+th   n=114 · recall 0.435 · prec 0.381 · bigram 0.085 · cocok-persis 0
+tl   n=102 · recall 0.574 · prec 0.563 · bigram 0.081 · cocok-persis 14
+vi   n=101 · recall 0.413 · prec 0.359 · bigram 0.129 · cocok-persis 0
+zh   n=102 · recall 0.432 · prec 0.392 · bigram 0.130 · cocok-persis 0
+TOTAL n=834 · recall 0.465 · prec 0.452 · bigram 0.132 · cocok-persis 14
