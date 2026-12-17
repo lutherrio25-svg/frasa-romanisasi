@@ -56,7 +56,7 @@ semakin pintar mesin.
 
 - Korpus wajib berlisensi (atribusi Tatoeba di `03`)
 - Model dibangun offline; runtime mesin tetap tanpa jaringan
-- `laboratorium/bangun_lm.py` idempoten — aman dijalankan ulang
+- `laboratorium/bangun/bangun_lm.py` idempoten — aman dijalankan ulang
 
 
 > **Rebuild korpus 2026-12-14** — 1.137.084 kalimat, bigram 162.357 → 167.905; URL Leipzig di `../../laboratorium/sumber/` diperbaiki [pola `corpora/ind_news_<tahun>_<ukuran>.tar.gz`].

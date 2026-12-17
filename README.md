@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| mesin romanisasi & terjemahan · 12 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 172.357 baris [142.373 berarti] 14 bahasa · label 382.951 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
+| mesin romanisasi & terjemahan · 11 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 172.357 baris [142.373 berarti] 14 bahasa · label 382.951 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
 
 **Sumber / bukti:** tabel **Sumber data** di bawah [lisensi per sumber] · provenans per lapisan di `kamus/`
 
@@ -17,7 +17,7 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 ```
 run_all.py            entry utama (12 bahasa)
 mesin/                inti mesin: romanisasi.py · terjemahan.py · common.py
-runner/               12 runner bahasa (ja ko zh ru th vi tl ms km lo my tet)
+runner/               11 runner bahasa (ja ko zh ru th vi tl km lo my tet)
 alat/                 alat ukur: uji_e2e.py · uji_terjemahan.py · bench_tool.py
 laboratorium/         skrip bangun data + korpus + model (ibm1/frasa/statistik) + sumber
 kamus/                data kamus 00-06 (sistem catatan; HANDOFF/MAPPING lokal)
@@ -59,7 +59,7 @@ hasil/                output bench & laporan
 
 Uji asap lematisasi: `python mesin/lemmatizer.py` (15 kasus + 5 regresi).
 
-## Bahasa (12 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara)
+## Bahasa (11 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara; ms = Latin pass-through tanpa runner)
 
 > Lingkup operator 2026-12-12: **semua bahasa Asia Tenggara masuk, kecuali
 > Jawa & Sunda** (km/lo/my/tet dikembalikan; fr/de/hi/tr dibuang permanen).
@@ -76,7 +76,7 @@ Uji asap lematisasi: `python mesin/lemmatizer.py` (15 kasus + 5 regresi).
 | `runner/th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
 | `runner/vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
 | `runner/tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |
-| `runner/ms.py` | Melayu (Latin) | mode `latin` — identik | — (Latin utuh) |
+| — (tanpa file runner — Latin pass-through) | Melayu (Latin) | mode `latin` — identik | — (Latin utuh) |
 | `runner/my.py` | Myanmar/Birma | kamus+tata suku tulis-sendiri (`_my_to_roman`) | **0,720 / 0,714** (6 lagu; 2 ref manusia) |
 | `runner/km.py` | Khmer/Kamboja | anyascii (ISC) | 1,000 / 1,000* (2 lagu) |
 | `runner/lo.py` | Laos | peta huruf → Thai + RTGS (`_lo_to_roman`) | 1,000 / 1,000* (1 lagu) |
@@ -136,7 +136,7 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 | `common.py` | harness ukur: cari entri Genius → ambil lirik → metrik recall/precision (lewat `_bersih_akhir` supaya paritas alur produksi) |
 | `bench_tool.py` | benchmark backend per-aksara baru vs pipeline sekarang (ko/ru/th/ar/hi) |
 | `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |
-| `ja.py … tr.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner = bahasa kamus) |
+| `runner/ja.py … runner/tet.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner) |
 | `uji_e2e.py` | **uji menyeluruh repo** (kompilasi · mesin · integritas bank · alat · kredensial) — satu perintah |
 | `kamus/` | bank kata + label + POS + dokumen lapisan 00–05 |
 | `laboratorium/` | alat kelola bank: `perawatan/perbarui_bank.py` (pipeline mutu ambang >80%), `bangun/regen_rom.py`, `bangun/isi_arti.py`, `uji/bench_kamus.py` |
@@ -155,7 +155,7 @@ mirror `songid-mobile/engine/romanisasi.py` (salinan vendor untuk APK).
 cd Documents\frasa
 python run_all.py              # semua bahasa -> hasil/
 python run_all.py ja zh        # sebagian
-python ja.py                   # satu bahasa saja
+python run_all.py ja           # satu bahasa saja
 ```
 
 **Perintah inti:**
@@ -219,12 +219,12 @@ pip install "git+https://github.com/lutherrio25-svg/frasa-romanisasi.git"
 ```
 
 ```python
-import romanisasi            # mesin utama (romanisasi lokal, tanpa jaringan)
-from common import jalankan  # helper benchmark per bahasa
-import ja, ko, zh, hi, ar, ru, th, tr, vi
+from frasa import romanize, translate   # mesin utama (romanisasi lokal, tanpa jaringan)
+from frasa.common import jalankan       # helper benchmark per bahasa
+# runner per bahasa (runner/ja.py …) hanya di repo — tidak ikut wheel
 ```
 
-Dependensi: **nol** (stdlib saja) — pustaka opsional (`fugashi`, `jieba`,
+Dependensi wajib: `iuliia` + `anyascii` (fallback semua aksara); pustaka lain (`fugashi`, `jieba`,
 `pykakasi`, …) di-import lazy oleh konsumen (song-id / APK).
 Build sendiri: `pip wheel . -w dist --no-deps`.
 
@@ -245,7 +245,7 @@ from frasa import romanize, translate
 
 romanize("프라이버시", "ko")        # → "peuraibeosi"   [sadar bahasa, bukan per-karakter]
 romanize("привет", "ru")           # → "privet"
-romanize("プロバシ")               # → deteksi skrip otomatis [moda mirip anyascii]
+romanize("プロバシ")               # → "pu ro bashi"  [deteksi skrip otomatis; moda mirip anyascii]
 translate("saya makan nasi", "ms") # → "aku makan nasi"  [butuh data kamus]
 ```
 
