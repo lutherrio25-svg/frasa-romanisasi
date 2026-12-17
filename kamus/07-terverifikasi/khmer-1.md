@@ -7,7 +7,7 @@
 | 1 | (រូបិយប័ណ្ណមិនស្គាល់) | (roubeybannmenskala) | mata uang tidak dikenal | 999999 |
 | 2 | ក | k | leher | 999999 |
 | 3 | កឺ (ល្បែងបៀ) | keu (lbaengbie) | hati | 999999 |
-| 4 | កក | កក | air | 150 |
+| 4 | កក់ | kka | cuci | 999999 |
 | 5 | កក្កដា | kkkda | Juli | 999999 |
 | 6 | កក្កដានិវត្តន៍ | kkkdanevttn | garis balik selatan | 999999 |
 | 7 | កក់ក្ដៅ | kkakdau | hangat | 999999 |
@@ -16,7 +16,7 @@
 | 10 | កកាយ | kkay | menggaruk | 999999 |
 | 11 | កខុប | kkhob | pohon | 999999 |
 | 12 | កខ្វក់ | កខ្វក់ | kotor | 193 |
-| 13 | កិង | keng | dua | 999999 |
+| 13 | កុង | kong | akun · rekening · rekening bank | 999999 |
 | 14 | កង្កែប | kngkaeb | katak | 999999 |
 | 15 | កង្ខា | kngkha | keraguan | 999999 |
 | 16 | កុងទីន័រ | kongteinar | lori gandeng | 2 |
@@ -74,7 +74,7 @@
 | 68 | កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន | koamdekchaamslaba koam'ngkoychaamman | tidak | 999999 |
 | 69 | កដៃ | kdai | pergelangan tangan | 999999 |
 | 70 | ក្ដោង | kdaong | layar | 1 |
-| 71 | ក្ដៅ | kdau | panas | 999999 |
+| 71 | កំដៅ | kamdau | suhu · temperatur | 999999 |
 | 72 | កណ្ដក | kndk | duri | 999999 |
 | 73 | កណ្ដកសញ្ញា | kndksnhnha | koma | 999999 |
 | 74 | កណ្ដឹង | kndoeng | bel | 999999 |
@@ -172,7 +172,7 @@
 | 166 | កន្សោមកិរិយា | knsaomkereya | frasa kata kerja | 999999 |
 | 167 | កូនអុក | koun'ok | buah catur | 999999 |
 | 168 | កប | kb | baik | 999999 |
-| 169 | កំប៉ង់ | kambnga | kaleng | 999999 |
+| 169 | កំប៉ុង | kambong | kaleng · timah | 999999 |
 | 170 | ក៏ប៉ុន្តែ | kbontae | kecuali | 37 |
 | 171 | កូប៉ិនហាក | koubenhak | kopenhagen | 999999 |
 | 172 | កប្បាស | kbbas | kapuk | 3 |
@@ -194,7 +194,7 @@
 | 188 | កប៉ៅ | kbau | dompet | 999999 |
 | 189 | កំផើម | kamphaeum | hamil | 999999 |
 | 190 | កំពុក | កំពុក | tumpul | 192 |
-| 191 | កំពុង | kampong | penuh | 999999 |
+| 191 | កំពង់ | kampnga | pelabuhan | 999999 |
 | 192 | កំពុងចំអិនម្ហូប | kampongcham'enmhoub | memasak | 999999 |
 | 193 | កំពុងនិយាយ | kampongneyay | kepala berbicara | 15 |
 | 194 | កំពង់ផែ | kampngaphae | pelabuhan | 43 |
@@ -240,7 +240,7 @@
 | 234 | ក្រូចឆ្មា | krouchchhma | lemon | 999999 |
 | 235 | ក្រូចឆ្មារ | krouchchhmar | jeruk lemon | 1 |
 | 236 | ក្រូចឆ្មារលៀង | krouchchhmarlieng | limau | 999999 |
-| 237 | ក្រូចពោធិសាត់ | krouchpaothesata | jeruk manis | 999999 |
+| 237 | ក្រូចពោធិ៍សាត់ | krouchpaothesata | limau · jeruk manis · oranye | 999999 |
 | 238 | ក្រចាប់ | krchaba | air | 999999 |
 | 239 | ក្រចាស | krchas | kecil | 999999 |
 | 240 | ក្រចេះ | krcheah | pohon | 999999 |
@@ -252,7 +252,7 @@
 | 246 | ក្របូប | krboub | dompet | 999999 |
 | 247 | ក្រពើ | krpaeu | buaya | 999999 |
 | 248 | ក្រពះ | krpah | perut | 2 |
-| 249 | ក្រឹម | kroem | ikan | 999999 |
+| 249 | ក្រុម | krom | grup · kelompok | 999999 |
 | 250 | ក្រុមកាកបាទក្រហម | kromkakbatkrhm | palang merah | 999999 |
 | 251 | ក្រុមជនជាតិ | kromchnchate | suku bangsa | 4 |
 | 252 | ក្រុមឈាម | kromchham | darah | 999999 |
@@ -283,7 +283,7 @@
 | 277 | ក្រាវាត់ | kravata | dasi | 999999 |
 | 278 | ក្រាស់ | ក្រាស់ | tipis | 35 |
 | 279 | ក្រៀម | kriem | kering | 13 |
-| 280 | កូរ៉េ | koure | korea | 999999 |
+| 280 | កូរេ | koure | korea selatan | 999999 |
 | 281 | កូរ៉េខាងជើង | kourekhangchaeung | korea utara | 44 |
 | 282 | កូរ៉េខាងត្បូង | kourekhangtboung | korea selatan | 34 |
 | 283 | ក្រែ | krae | tempat tidur | 8 |
@@ -324,12 +324,12 @@
 | 318 | កីឡាបាល់បោះ | keilabalabaoah | bola basket | 17 |
 | 319 | កូឡាឡាំពួរ | koulalaampuor | kuala lumpur | 999999 |
 | 320 | កីឡាអូឡាំពិក | keila'oulaampek | pertandingan olimpiade | 37 |
-| 321 | ក្អុក | k'ok | ikan | 999999 |
+| 321 | ក្អក | k'k | batuk | 999999 |
 | 322 | ក្អួត | ក្អួត | dengar | 102 |
 | 323 | កអាវ | k'av | kerah | 10 |
 | 324 | ក្អែក | k'aek | gagak | 999999 |
 | 325 | កា | ka | burung gagak | 20499 |
-| 326 | កាកី | kakei | burung gagak | 999999 |
+| 326 | កាក់ | kaka | koin · keping | 999999 |
 | 327 | កាកបាទ | kakbat | kaki | 999999 |
 | 328 | កាកបាទក្រហម | kakbatkrhm | palang merah | 21 |
 | 329 | កាច | kach | buruk | 999999 |
@@ -607,7 +607,7 @@
 | 601 | ខោល | khaol | pendek | 999999 |
 | 602 | ខោវប៊យ | khaovby | laki-laki | 999999 |
 | 603 | ខោអាវ | khao'av | pakaian | 5 |
-| 604 | គូ | kou | pasangan | 999999 |
+| 604 | គ | k | tak dikatakan · bisu | 999999 |
 | 605 | គ.ស. | k.s. | eu | 999999 |
 | 606 | គក | kk | ayam jago | 27 |
 | 607 | គូកំណាន់ | koukamnana | tunangan | 999999 |
@@ -663,7 +663,7 @@
 | 657 | គុយទាវ | koytav | mi | 999999 |
 | 658 | គុយបា | koyba | kuba | 25 |
 | 659 | គុយវែត | koyvaet | kuwait | 2 |
-| 660 | គរុ | គរុ | guru | 36 |
+| 660 | គ្រូ | krou | guru · pengajar · instruktur | 999999 |
 | 661 | គ្រុន | kron | demam | 34 |
 | 662 | គ្រុនចាញ់ | kronchanha | malaria | 999999 |
 | 663 | គ្រុនផ្ដាសាយ | kronphdasay | dingin | 999999 |
@@ -773,7 +773,7 @@
 | 767 | ចក្រភពអង់គ្លេស និងអៀរឡង់ខាងជើង | chkrphp'ngakles neng'ierlngakhangchaeung | kerajaan inggris | 999999 |
 | 768 | ចក្រវាល | chkrval | alam semesta | 999999 |
 | 769 | ចំការ | chamkar | peternakan | 57 |
-| 770 | ចង | ចង | main | 142 |
+| 770 | ចង់ | chnga | ingin · mau · hendak | 999999 |
 | 771 | ចុងក្រោយ | chongkraoy | terakhir | 386 |
 | 772 | ចង្កា | chngka | dagu | 999999 |
 | 773 | ចង្កៀង | chngkieng | lampu | 1 |
@@ -820,7 +820,7 @@
 | 814 | ចិន្ដា | chenda | nama | 999999 |
 | 815 | ចំនិតខែ | chamnetkhae | bulan sabit | 999999 |
 | 816 | ចន្ថា | chntha | nama | 999999 |
-| 817 | ចន្ទ | chnt | bulan | 999999 |
+| 817 | ច័ន្ទ | chant | senin · sen | 999999 |
 | 818 | ចន្ទគតិ | chntkte | bulan | 999999 |
 | 819 | ចន្ទគិរី | chntkerei | pohon | 999999 |
 | 820 | ចន្ទន៍ | chntn | pohon | 999999 |
@@ -856,7 +856,7 @@
 | 850 | ចរាណូ | chranou | ion | 999999 |
 | 851 | ច្រាសដុះធ្មេញ | chrasdoahthmenh | sikat gigi | 999999 |
 | 852 | ច្រើន | chraeun | banyak | 999999 |
-| 853 | ច្រៀង | ច្រៀង | bengkak | 146 |
+| 853 | ចំរៀង | chamrieng | tembang · lagu | 999999 |
 | 854 | ច្រេស | chres | pohon | 999999 |
 | 855 | ចូល | choul | masuk | 1741 |
 | 856 | ចូលចិត្ត | choulchett | suka | 999999 |
@@ -877,7 +877,7 @@
 | 871 | ចានបាយ | chanbay | piring | 999999 |
 | 872 | ចានផ្កាយរណប | chanphkayrnb | antena satelit | 999999 |
 | 873 | ចានស្រាក់ | chansraka | empat | 999999 |
-| 874 | ចាប | chab | kecil | 999999 |
+| 874 | ចាប់ | chaba | berpegang pada · menangkap | 999999 |
 | 875 | ចាប់តាំងពី | chabataamngpei | mulai dari | 272 |
 | 876 | ចាប់ផ្ដើម | chabaphdaeum | memulai | 999999 |
 | 877 | ចាប់ផ្តើម | chabaphtaeum | memulai tugas | 582 |
@@ -983,10 +983,10 @@
 | 977 | ជណ្ដើរ | chndaeur | tangga | 1 |
 | 978 | ជណ្ដើរយោង | chndaeuryaong | lift | 999999 |
 | 979 | ជណ្តើរ | chntaeur | tangga | 999999 |
-| 980 | ជូត | ជូត | jahit | 138 |
+| 980 | ជិត | chet | dekat · hampir · nyaris | 999999 |
 | 981 | ជីតា | cheita | kakek | 8 |
 | 982 | ជីតាទួត | cheitatuot | kakek buyut | 1 |
-| 983 | ជនី | chnei | ibu | 999999 |
+| 983 | ជន | chn | manusia | 999999 |
 | 984 | ជនក | chnk | ayah | 999999 |
 | 985 | ជួនកាល | chuonkal | kadang-kadang | 999999 |
 | 986 | ជនជាតិ | chnchate | bangsa | 999999 |
@@ -1029,12 +1029,12 @@
 | 1023 | ជ្វីស | chveis | yahudi | 3 |
 | 1024 | ជីវសាស្ដ្រ | cheivsasdr | biologi | 999999 |
 | 1025 | ជីវសាស្រ្ត | cheivsasrt | biologi | 10 |
-| 1026 | ជីវា | cheiva | kekasih | 999999 |
+| 1026 | ជ្វា | chva | jawa · orang jawa · bahasa jawa | 999999 |
 | 1027 | ជឺស៊ី | cheusei | jersey | 3 |
 | 1028 | ជំហឺ | chamheu | sakit | 999999 |
 | 1029 | ជីហរិត | cheihret | hijau | 999999 |
 | 1030 | ជូហានណេប៊ឺហ្គ | chouhannebeuhk | johannesburg | 999999 |
-| 1031 | ជា | cha | ada | 11393 |
+| 1031 | ជាំ | chaam | basah | 999999 |
 | 1032 | ជាខ្មែរ | chakhmaer | bahasa Khmer | 999999 |
 | 1033 | ជាង | chang | daripada | 1120 |
 | 1034 | ជាងកាត់សក់ | changkataska | penata rambut | 2 |
@@ -1112,7 +1112,7 @@
 | 1106 | ញូវជឺស៊ី | nhouvcheusei | baru | 999999 |
 | 1107 | ញូវដេលហ៊ី | nhouvdelhei | baru | 999999 |
 | 1108 | ញូវម៉ិកស៊ីកូ | nhouvmekseikou | baru | 999999 |
-| 1109 | ញូវយ៉ក | nhouvyk | baru | 999999 |
+| 1109 | ញីវយ៉ក | nheivyk | new york | 999999 |
 | 1110 | ញូវហាំសៀ | nhouvhaamsie | baru | 999999 |
 | 1111 | ញូហ្សេលែនដ៍ | nhouhselaend | baru | 999999 |
 | 1112 | ញ៉ាំ | nhaam | makan | 999999 |
@@ -1133,7 +1133,7 @@
 | 1127 | ដុំកាសែតវីដេអូ | doamkasaetveide'ou | kaset video | 999999 |
 | 1128 | ដីខ្សាច | deikhsach | pasir | 999999 |
 | 1129 | ដីគោក | deikaok | daratan | 999999 |
-| 1130 | ដឹង | doeng | tahu | 999999 |
+| 1130 | ដួង | duong | cakram · pohon kelapa · kelapa | 999999 |
 | 1131 | ដង្កូវ | ដង្កូវ | biji | 55 |
 | 1132 | ដឹងគុណ | doengkon | bersyukur | 999999 |
 | 1133 | ដួងចៃ | duongchai | hati | 999999 |
@@ -1192,7 +1192,7 @@
 | 1186 | ដំរីទឹក | damreitoek | kuda nil | 999999 |
 | 1187 | ដំរីស | damreis | putih | 999999 |
 | 1188 | ដរាបណា | drabna | panjang | 999999 |
-| 1189 | ដួល | ដួល | cuci | 132 |
+| 1189 | ដល់ | dla | ke · kepada · hingga | 999999 |
 | 1190 | ដុល្លារ | dollar | dolar | 999999 |
 | 1191 | ដុល្លារកាណាដា | dollarkanada | dolar kanada | 999999 |
 | 1192 | ដុល្លារការ៉ាប៊ីនខាងកើត | dollarkarabeinkhangkaeut | dolar karibia timur | 999999 |
@@ -1210,7 +1210,7 @@
 | 1204 | ដុល្លារហ្សាម៉ាអ៊ីក | dollarhsama'eik | dolar jamaika | 999999 |
 | 1205 | ដុល្លារអូស្ត្រាលី | dollar'oustralei | dolar australia | 999999 |
 | 1206 | ដុល្លារអាមេរិក | dollar'amerek | dolar amerika serikat | 19 |
-| 1207 | ដុស | ដុស | jahit | 138 |
+| 1207 | ដីស | deis | kapur tulis · kapur | 999999 |
 | 1208 | ដំឡូង | damloung | kentang | 999999 |
 | 1209 | ដំឡូងជ្វា | damloungchva | ubi bakar | 999999 |
 | 1210 | ដាំ | daam | merebus | 999999 |
@@ -1304,7 +1304,7 @@
 | 1298 | ណៃរ៉ានីហ្សេរីយ៉ា | nairaneihsereiya | naira nigeria | 999999 |
 | 1299 | ណោតភ្លេងដូចអក្សរ ក អត់សក់ | naotphlengdouch'ksr k 'taska | not musik | 999999 |
 | 1300 | ណោតភ្លេងពីក្រោយឆ្នូតផ្តេកប្រាំ | naotphlengpeikraoychhnoutphtekbraam | naskah musik | 999999 |
-| 1301 | តុ | to | kecil | 999999 |
+| 1301 | តួ | tuo | badan · tubuh | 999999 |
 | 1302 | តឹក | toek | lumbung | 1 |
 | 1303 | តុក្កតា | tokkta | mainan | 4 |
 | 1304 | តុក្កតាក្រៅភព | tokktakrauphp | monster alien | 999999 |
@@ -1446,7 +1446,7 @@
 | 1440 | ថ្ងៃ អង្គារ | thngai 'ngkar | selasa | 999999 |
 | 1441 | ថ្ងៃកើត | thngaikaeut | hari ultah | 1 |
 | 1442 | ថ្ងៃខួប | thngaikhuob | hari ulang tahun | 999999 |
-| 1443 | ថ្ងៃច័ន្ទ | thngaichant | Senin | 999999 |
+| 1443 | ថ្ងៃចន្ទ | thngaichnt | senin · hari senin · senin | 999999 |
 | 1444 | ថ្ងៃច័ន្ទក្រោយ | thngaichantkraoy | senin berikutnya | 999999 |
 | 1445 | ថ្ងៃច័ន្ទនេះ | thngaichantneah | senin ini | 5 |
 | 1446 | ថ្ងៃច័ន្ទមុន | thngaichantmon | senin lalu | 3 |
@@ -1466,13 +1466,13 @@
 | 1460 | ថ្ងៃលិច | thngailech | matahari terbenam | 999999 |
 | 1461 | ថ្ងៃលំហែ | thngailamhae | hari | 999999 |
 | 1462 | ថ្ងៃល្អ | thngail' | selamat siang | 3 |
-| 1463 | ថ្ងៃសុក្រ | thngaisokr | Jumat | 999999 |
+| 1463 | ថ្ងៃសុករ | thngaisokr | jumat · hari jumat | 999999 |
 | 1464 | ថ្ងៃសុក្រក្រោយ | thngaisokrkraoy | jumat berikutnya | 999999 |
 | 1465 | ថ្ងៃសុក្រនេះ | thngaisokrneah | jumat ini | 24 |
 | 1466 | ថ្ងៃសុក្រមុន | thngaisokrmon | jumat lalu | 1 |
 | 1467 | ថ្ងៃសីល | thngaiseil | hari | 999999 |
 | 1468 | ថ្ងៃស្អែក | thngais'aek | besok | 20 |
-| 1469 | ថ្ងៃសៅរ៍ | thngaisaur | Sabtu | 999999 |
+| 1469 | ថ្ងៃសៅរ៏ | thngaisaur | hari sabtu · sabtu | 999999 |
 | 1470 | ថ្ងៃសៅរ៍ក្រោយ | thngaisaurkraoy | sabtu berikutnya | 999999 |
 | 1471 | ថ្ងៃសៅរ៍នេះ | thngaisaurneah | sabtu ini | 9 |
 | 1472 | ថ្ងៃសៅរ៍មុន | thngaisaurmon | sabtu lalu | 3 |
@@ -1489,7 +1489,7 @@
 | 1483 | ថតទូឯកសារ | thttouaeksar | lemari kartu | 999999 |
 | 1484 | ថតរូប | thtroub | gambar | 22 |
 | 1485 | ថនិកសត្វ | thnekstv | mamalia | 4 |
-| 1486 | ថ្នាំ | thnaam | obat | 999999 |
+| 1486 | ថនា | thna | susu · payudara · buah dada | 999999 |
 | 1487 | ថ្នាំកក់ | thnaamkka | sampo | 999999 |
 | 1488 | ថ្នាំកែរោគ | thnaamkaeraok | kedokteran | 999999 |
 | 1489 | ថ្នាំជក | thnaamchk | tembakau | 999999 |
@@ -1504,7 +1504,7 @@
 | 1498 | ថ្មពិល | thmpel | baterai | 1 |
 | 1499 | ថ្មើរជើង | thmaeurchaeung | kaki | 999999 |
 | 1500 | ថ្លុក | thlok | genangan air | 2 |
-| 1501 | ថ្លឹង | thloeng | panjang | 999999 |
+| 1501 | ថ្លង់ | thlnga | tuli · tuna rungu | 999999 |
 | 1502 | ថ្លើម | ថ្លើម | ludah | 96 |
 | 1503 | ថ្លៃ | thlai | mahal | 999999 |
 | 1504 | ថ្លៃទេ | thlaite | bagaimana | 999999 |
@@ -1533,7 +1533,7 @@
 | 1527 | ទុកចិត្ត | tokchett | mempercayai | 999999 |
 | 1528 | ទូកចម្លង | toukchmlng | kapal | 999999 |
 | 1529 | ទឹកជ្រលក់ | toekchrlka | saus | 999999 |
-| 1530 | ទឹកដូង | toekdoung | air | 999999 |
+| 1530 | ទឹកដួង | toekduong | santan | 999999 |
 | 1531 | ទុកដាក់ | tokdaka | memberi | 999999 |
 | 1532 | ទឹកដោះ | toekdaoah | susu | 7 |
 | 1533 | ទឹកដោះគោ | toekdaoahkao | susu | 999999 |
@@ -1804,7 +1804,7 @@
 | 1798 | នឿយហត់ | noeayhta | lelah | 5 |
 | 1799 | នេត្ត | nett | mata | 999999 |
 | 1800 | នេត្រ | netr | mata | 999999 |
-| 1801 | នេប៉ាល | nebal | negeri nepal | 999999 |
+| 1801 | នេប៉ាល់ | nebala | nepal · negeri nepal | 999999 |
 | 1802 | នេសាទ | nesat | ikan | 999999 |
 | 1803 | នេអុង | ne'ong | neon | 999999 |
 | 1804 | នេះ | neah | ini | 999999 |
@@ -1827,7 +1827,7 @@
 | 1821 | បក្សា | bksa | burung | 999999 |
 | 1822 | បុគ្គលិក | bokklek | buruh | 261 |
 | 1823 | បួគីណាហ្វាសូ | buokeinahvasou | burkina faso | 999999 |
-| 1824 | បង | bng | saya | 999999 |
+| 1824 | បឹង | boeng | danau · telaga · tasik | 999999 |
 | 1825 | បង្កង | bngkng | udang | 999999 |
 | 1826 | បង្កងសមុទ្រ | bngkngsmotr | udang laut | 999999 |
 | 1827 | បង្កងសៅទាវ | bngkngsautav | udang laut | 999999 |
@@ -1987,13 +1987,13 @@
 | 1981 | បំពង់បឺត | bampngabeut | sedotan | 999999 |
 | 1982 | បំព្រាង | bamprang | fajar | 999999 |
 | 1983 | បំពេ | bampe | tidur | 999999 |
-| 1984 | ប៉ុម | bom | apel | 5 |
+| 1984 | ប៉ម | bm | menara | 999999 |
 | 1985 | ប៉មតូក្យូ | bmtoukyou | menara tokyo | 999999 |
 | 1986 | ប៊ុយដាប៉ែស | boydabaes | budapest | 999999 |
 | 1987 | ប៊ុយណូស៊ែ | boynousae | buenos aires | 999999 |
 | 1988 | ប៊ីយេរ | beiyer | bir | 999999 |
 | 1989 | ប៊ីយែរ | beiyaer | bir | 999999 |
-| 1990 | បួរ | buor | kecil | 999999 |
+| 1990 | បុរី | borei | kota · pura | 999999 |
 | 1991 | ប្រូកខិនហីល | broukkhenheil | broken hill | 999999 |
 | 1992 | ប្រក្រតិទិន | brkrteten | kalender | 999999 |
 | 1993 | ប៊ូរគីណាហ្វាសូ | bourkeinahvasou | burkina faso | 999999 |
@@ -2061,7 +2061,7 @@
 | 2055 | ប៊ូរុនឌី | bourondei | burundi | 2 |
 | 2056 | បរិបូរ | brebour | penuh | 999999 |
 | 2057 | បរបាញ់ | បរបាញ់ | garuk | 117 |
-| 2058 | ប្រពន្ធ | ប្រពន្ធ | ikan | 45 |
+| 2058 | ប្រព័ន្ធ | brpanth | sistem | 999999 |
 | 2059 | ប្រព័ន្ធព្រះអាទិត្យ | brpanthprah'atety | tata surya | 999999 |
 | 2060 | ប្រព័ន្ធវាស់វែង | brpanthvasavaeng | sistem pengukuran | 999999 |
 | 2061 | ប្រព័ន្ធវាស់វែងចក្រព័ទ្ធ | brpanthvasavaengchkrpatth | sistem pengukuran imperial | 999999 |
@@ -2074,7 +2074,7 @@
 | 2068 | ប្រមុខរដ្ឋាភិបាល | brmokhrdthaphebal | kepala pemerintahan | 1 |
 | 2069 | ប្រមូល | brmoul | mengumpulkan | 999999 |
 | 2070 | ប្រមា | brma | landak | 54 |
-| 2071 | បរិមាណូ | bremanou | atom | 999999 |
+| 2071 | ប្រមាណ | brman | dekat dengan | 999999 |
 | 2072 | ប្រមាត់ | brmata | kantung empedu | 1 |
 | 2073 | ប្រូម៉ាស | broumas | keju | 999999 |
 | 2074 | ប្រុយណេ | broyne | brunei | 999999 |
@@ -2089,7 +2089,7 @@
 | 2083 | បុរីវ៉ាទីកង់ | boreivateiknga | vatikan | 999999 |
 | 2084 | បរិវារសព្ទ | brevarspt | kata kerabat | 999999 |
 | 2085 | ប្រវែង | brvaeng | panjang | 46 |
-| 2086 | បុរស | bors | laki-laki | 999999 |
+| 2086 | ប្រុស | bros | pria · bocah · lelaki | 999999 |
 | 2087 | បុរសចើងឯក | borschaeungaek | juara | 999999 |
 | 2088 | ប្រសូត | brsout | memberi | 999999 |
 | 2089 | បរិស្ថានវិទ្យា | bresthanvetya | ekologi | 1 |
@@ -2162,7 +2162,7 @@
 | 2156 | ប៉ុស្តិ៍ | boste | kantor pos | 58 |
 | 2157 | ប៉ុុស្តិ៍ប្រៃសនីយ៍ | boostebraisneiy | kantor pos | 999999 |
 | 2158 | ប៉ុស្តិ៍ប្រៃសនីយ៍ជប៉ុន | bostebraisneiychbon | kantor pos jepang | 999999 |
-| 2159 | បូស៊្នី | bousnei | bosnia | 999999 |
+| 2159 | បូស្ន៉ី | bousnei | bosnia dan herzegovina · bosnia | 999999 |
 | 2160 | បូស្ន៊ី និង ហឺហ្ស៊េហ្គោវីណា | bousnei neng heuhsehkaoveina | bosnia dan herzegovina | 999999 |
 | 2161 | បូស្នី និងហឺហ្សីហ្គូវីណា | bousnei nengheuhseihkouveina | bosnia dan herzegovina | 999999 |
 | 2162 | ប៊ូស្នៀរ | bousnier | bosnia | 999999 |
@@ -2247,7 +2247,7 @@
 | 2241 | ប៉េងប៉ោង | bengbaong | tenis meja | 999999 |
 | 2242 | ប៉េងប៉ោះ | bengbaoah | tomat | 999999 |
 | 2243 | ប៉េនីស៊ីលីន | beneiseilein | penisilin | 999999 |
-| 2244 | ប៉េរូ | berou | peru | 5 |
+| 2244 | ប៉េរ៉ូ | berou | peru · negara peru | 999999 |
 | 2245 | បេរូត | berout | beirut | 2 |
 | 2246 | បេឡារុស | belaros | belarus | 8 |
 | 2247 | បេឡារុស្ស | belaross | belarus | 999999 |
@@ -2413,7 +2413,7 @@
 | 2407 | ពូជ | pouch | biji | 85 |
 | 2408 | ពូជផ្កា | pouchphka | tunas | 999999 |
 | 2409 | ពូជសាសន៍់ | pouchsasna | darah | 999999 |
-| 2410 | ពិណ | pen | nama | 999999 |
+| 2410 | ពណ៌ | pnr | warna | 999999 |
 | 2411 | ពណ៌ត្នោត | pnrtnaot | cokelat | 16 |
 | 2412 | ពណ៌បៃតង | pnrbaitng | hijau | 5 |
 | 2413 | ពណ៌លឿង | pnrloeang | oranye | 11 |
@@ -2422,7 +2422,7 @@
 | 2416 | ពណ៌ស្វាយ | pnrsvay | ungu | 2 |
 | 2417 | ពីណា | peina | di mana | 999999 |
 | 2418 | ពូត | pout | tangan | 999999 |
-| 2419 | ព័ត៌មាន | patrman | berita | 999999 |
+| 2419 | ពត៌មាន | ptrman | kabar · berita · info | 999999 |
 | 2420 | ពិតាន | petan | plafon | 999999 |
 | 2421 | ពូថៅ | pouthau | kapak | 3 |
 | 2422 | ពុទ្ធ | potth | Buddha | 999999 |
@@ -2506,7 +2506,7 @@
 | 2500 | ព្រោន | praon | udang | 999999 |
 | 2501 | ព្រោះ | praoah | menabur benih | 999999 |
 | 2502 | ព្រះ | prah | tuhan | 137 |
-| 2503 | ព្រះច័ន្ទ | prahchant | bulan | 999999 |
+| 2503 | ព្រះចន្ទ | prahchnt | bulan · rembulan · bulan | 999999 |
 | 2504 | ព្រះចន្ទបង្ហាញខ្លួនមួយចំនិត | prahchntbnghanhkhluonmuoychamnet | bulan sabit awal | 999999 |
 | 2505 | ព្រះចន្ទបាត់មួយចំនិត | prahchntbatamuoychamnet | bulan cembung akhir | 999999 |
 | 2506 | ព្រះចន្ទពេញវង់ | prahchntpenhvnga | bulan purnama | 999999 |
@@ -2623,7 +2623,7 @@
 | 2617 | ភពសៅរ៍ | phpsaur | saturnus | 1 |
 | 2618 | ភពអង្គារ | php'ngkar | mars | 2 |
 | 2619 | ភពអ៊ុយរ៉ានុស | php'oyranos | uranus | 999999 |
-| 2620 | ភូម | phoum | bumi | 999999 |
+| 2620 | ភូមិ | phoume | kampung · desa · rakyat | 999999 |
 | 2621 | ភូមិ សាស្ដ្រ | phoume sasdr | geografi | 999999 |
 | 2622 | ភូមធ្យរេខា | phoumthyrekha | khatulistiwa | 999999 |
 | 2623 | ភូមរាវិទ្យា | phoumravetya | apiologi | 999999 |
@@ -2720,7 +2720,7 @@
 | 2714 | ភាសាអាទឺម៉ង | phasa'ateumng | bahasa jerman | 999999 |
 | 2715 | ភាសាអាយឡែន | phasa'aylaen | bahasa islandia | 999999 |
 | 2716 | ភាសាអារមេនី | phasa'armenei | armenia | 999999 |
-| 2717 | ភាសាអារ៉ាប | phasa'arab | bahasa arab | 999999 |
+| 2717 | ភាសាអារ៉ាប់ | phasa'araba | arab · bahasa | 999999 |
 | 2718 | ភាសាអារ៉ាហ្គោន | phasa'arahkaon | aragon | 999999 |
 | 2719 | ភាសាអាល្លឺម៉ង់ | phasa'alleumnga | jerman | 1 |
 | 2720 | ភាសាអាហ៊្សែរបែហ្សង់ | phasa'ahsaerbaehsnga | azerbaijan | 999999 |
@@ -2752,7 +2752,7 @@
 | 2746 | មីក្រូហ្វូនស្ទូឌីយ៉ូ | meikrouhvounstoudeiyou | mikrofon studio | 999999 |
 | 2747 | មករា | mkra | januari | 131 |
 | 2748 | មក្លឿ | mkloea | pohon | 999999 |
-| 2749 | ម៉ិកស៊ិក | meksek | Meksiko | 999999 |
+| 2749 | មិកស៊ិក | meksek | meksiko · mexico | 999999 |
 | 2750 | ម៉ិកស៊ីកូស៊ីធី | mekseikouseithei | mexico city | 999999 |
 | 2751 | មួកសុវត្ថិភាពមានរូបសញ្ញាបូកពណ៌ស | muoksovtthephapmanroubsnhnhaboukpnrs | helm dengan palang putih | 999999 |
 | 2752 | មួកអ្នកលេងសៀក | muok'nklengsiek | topi tinggi | 999999 |
@@ -2842,7 +2842,7 @@
 | 2836 | មុខអស់កម្លាំង | mokh'sakmlaamng | wajah kelelahan | 999999 |
 | 2837 | មុខអស់កម្លាំងខ្លាំង | mokh'sakmlaamngkhlaamng | wajah terlalu lelah | 999999 |
 | 2838 | ម្ខាង | mkhang | satu | 999999 |
-| 2839 | មឹង | moeng | kamu | 999999 |
+| 2839 | មុង | mong | kelambu | 999999 |
 | 2840 | មង្គលការ | mngklkar | pernikahan | 1 |
 | 2841 | មង្ឃុត | mngkhot | manggis | 999999 |
 | 2842 | ម៉ុងតេណេក្រូ | mongtenekrou | montenegro | 999999 |
@@ -2868,7 +2868,7 @@
 | 2862 | មណី | mnei | batu permata | 2 |
 | 2863 | មណ្ឌល | mndl | lingkaran | 246 |
 | 2864 | ម៉ូណាកូ | mounakou | monako | 2 |
-| 2865 | មុត | មុត | benar | 196 |
+| 2865 | ម៉ូតូ | moutou | sepeda motor | 999999 |
 | 2866 | មិត្ដ | metd | kawan | 5 |
 | 2867 | ម៉ូតូឌុប | moutoudob | ojek | 999999 |
 | 2868 | មិត្ត | mett | teman | 999999 |
@@ -2879,7 +2879,7 @@
 | 2873 | ម្ទេស | mtes | merah | 999999 |
 | 2874 | ម្ទេសក្រហម | mteskrhm | cabe | 999999 |
 | 2875 | មធុ | mtho | madu | 1 |
-| 2876 | ម៉ឺន | meun | sepuluh | 999999 |
+| 2876 | មុន | mon | yang lalu · lebih cepat | 999999 |
 | 2877 | មិន … ទេ | men ... te | tidak | 999999 |
 | 2878 | មុន គ.ស. | mon k.s. | sm | 999999 |
 | 2879 | មិន...ទេ | men...te | tidak | 999999 |
@@ -2996,7 +2996,7 @@
 | 2990 | មាតុប្រទេស | matobrtes | tanah air | 999999 |
 | 2991 | មាត់សមុទ្រ | matasmotr | pantai | 7 |
 | 2992 | មាតា | mata | ibu | 999999 |
-| 2993 | មាន់ | mana | ayam | 999999 |
+| 2993 | មាន | man | ada · punya | 999999 |
 | 2994 | មាន់គក | manakk | ayam jago | 999999 |
 | 2995 | មានគភ៌ | mankphr | hamil | 1 |
 | 2996 | មានគ្រោះថ្នាក់ | mankraoahthnaka | berbahaya | 999999 |
@@ -3024,7 +3024,7 @@
 | 3018 | ម៉ាលី | malei | mali | 29 |
 | 3019 | ម៉ាល់ឌីវ | maladeiv | maladewa | 1 |
 | 3020 | ម៉ាល់តា | malata | malta | 2 |
-| 3021 | មាស | mas | emas | 999999 |
+| 3021 | ម៉ាស | mas | maret | 999999 |
 | 3022 | ម៉ាស៊ីន | masein | mesin | 999999 |
 | 3023 | ម៉ាស៊ីនថតរូប | maseinthtroub | kamera | 1 |
 | 3024 | ម៉ាស៊ីនបោកគក់ | maseinbaokkka | mesin cuci | 999999 |
@@ -3040,7 +3040,7 @@
 | 3034 | មើល | maeul | melihat | 999999 |
 | 3035 | មើលឃើញ | maeulkhaeunh | melihat | 999999 |
 | 3036 | មៀន | mien | kelengkeng | 999999 |
-| 3037 | មេ | me | ibu | 999999 |
+| 3037 | ម៉េ | me | mei · mei | 999999 |
 | 3038 | មេកាវ៉ាត់ | mekavata | megawatt | 999999 |
 | 3039 | មេគោ | mekao | sapi | 999999 |
 | 3040 | មេឃ | mekh | langit | 999999 |
@@ -3433,7 +3433,7 @@
 | 3427 | រូបិយវត្ថុ | roubeyvttho | mata uang | 999999 |
 | 3428 | រូបិយវត្ថុរុស្សី | roubeyvtthorossei | rubel | 999999 |
 | 3429 | រូបលោក | roublaok | alam | 15 |
-| 3430 | របស់ | rbsa | barang | 4 |
+| 3430 | របួស | rbuos | cedera · luka · lecet | 999999 |
 | 3431 | របស់ខ្ញុំ | rbsakhnhoam | saya | 162 |
 | 3432 | របស់ចិន | rbsachen | tiongkok | 17 |
 | 3433 | រូបសំណាកសេរីភាព (នៅសហរដ្ឋអាមេរិក) | roubsamnaksereiphap (naushrdth'amerek) | patung liberty | 999999 |
@@ -3450,10 +3450,10 @@
 | 3444 | រូពីឥណ្ឌូណេស៊ី | roupeiendounesei | rupiah indonesia | 999999 |
 | 3445 | រពាក់ | rpaka | kecil | 999999 |
 | 3446 | រំពាត់ | rampata | ranting | 5 |
-| 3447 | រួម | ruom | menyatukan | 7 |
+| 3447 | រ៉ូម | roum | roma · kota roma | 999999 |
 | 3448 | រួមរ័ក្ស | ruomraks | pacaran | 999999 |
 | 3449 | រមាំង | rmaamng | nama | 999999 |
-| 3450 | រូម៉ានី | roumanei | rumania | 24 |
+| 3450 | រ៉ូម៉ានី | roumanei | rumania · romania | 999999 |
 | 3451 | រមាស | rmas | badak | 20 |
 | 3452 | រមៀត | rmiet | kunyit | 999999 |
 | 3453 | រុយ | roy | lalat | 2 |
@@ -3462,7 +3462,7 @@
 | 3456 | រីយ៉ាដ | reiyad | riyad | 3 |
 | 3457 | រីយ៉ាលអារ៉ាប៊ីសាអូឌីត | reiyal'arabeisa'oudeit | riyal arab saudi | 999999 |
 | 3458 | រំយោលរូបត្រីសម្រាប់តុបតែង | ramyaolroubtreismrabatobtaeng | bendera ikan koi | 999999 |
-| 3459 | រឹល | រឹល | dekat | 197 |
+| 3459 | រលំ | rlam | jatuh · tumbang · gugur | 999999 |
 | 3460 | រលីង | rleing | itu | 999999 |
 | 3461 | រំលូត | ramlout | tulang | 999999 |
 | 3462 | រលួយ | រលួយ | tumpul | 192 |
@@ -3472,7 +3472,7 @@
 | 3466 | រវ៉ាន់ដា | rvanada | rwanda | 6 |
 | 3467 | រស់ | រស់ | pukul | 113 |
 | 3468 | រសជាតិហិរ | rschateher | pedas | 999999 |
-| 3469 | រុស្ស៊ី | rossei | rusia | 999999 |
+| 3469 | រូស្ស៊ី | roussei | federasi rusia · rusia | 999999 |
 | 3470 | រស្សសញ្ញា | rsssnhnha | pendek | 999999 |
 | 3471 | រសៀល | rsiel | siang | 57 |
 | 3472 | រំសេវ | ramsev | bubuk mesiu | 26 |
@@ -3490,7 +3490,7 @@
 | 3484 | រាត្រី | ratrei | malam | 999999 |
 | 3485 | រាត្រីមានផ្កាយរះ | ratreimanphkayrah | malam berbintang | 999999 |
 | 3486 | រាត្រីសួស្ដី | ratreisuosdei | baik | 999999 |
-| 3487 | រាប | រាប | jauh | 198 |
+| 3487 | រាប់ | raba | hitung · menghitung · berarti | 999999 |
 | 3488 | រាបទាប | rabtab | datar | 1 |
 | 3489 | រាបស្មើ | rabsmaeu | datar | 3 |
 | 3490 | រាំពីរ | raampeir | tujuh | 2 |
@@ -3535,7 +3535,7 @@
 | 3529 | ល្ងីល្ងើ | lngeilngaeu | si bodoh | 2 |
 | 3530 | លីងលាជ | leinglach | kecil | 999999 |
 | 3531 | ល្ងាច | lngach | sore | 102 |
-| 3532 | លិច | lech | barat | 999999 |
+| 3532 | លួច | luoch | mencuri · curi | 999999 |
 | 3533 | លំចង់ | lamchnga | air | 999999 |
 | 3534 | លិចតិនស្តាញ | lechtenstanh | liechtenstein | 999999 |
 | 3535 | លិចទេនស្តែន | lechtenstaen | liechtenstein | 999999 |
@@ -3547,7 +3547,7 @@
 | 3541 | លីត្រ | leitr | liter | 18 |
 | 3542 | លីត្រក្នុងមួយគីឡូម៉ែត្រ | leitrknongmuoykeiloumaetr | liter per kilometer | 999999 |
 | 3543 | លីទុយអានី | leitoy'anei | lithuania | 999999 |
-| 3544 | លប | lb | ikan | 999999 |
+| 3544 | លីប៊ី | leibei | libia · libya | 999999 |
 | 3545 | ល្បក់ | lbka | pendek | 999999 |
 | 3546 | លីបង់ | leibnga | lebanon | 78 |
 | 3547 | ល្បឿន | lboean | kecepatan | 999999 |
@@ -3578,7 +3578,7 @@
 | 3572 | លូសា | lousa | lucca | 3 |
 | 3573 | លីសេ | leise | lecce | 2 |
 | 3574 | ល្ហ | ល្ហ | sempit | 34 |
-| 3575 | ល្អី | l'ei | kecil | 999999 |
+| 3575 | ល្អ | l' | baik · ayu · indah | 999999 |
 | 3576 | ល្អឥតខ្ចោះ | l'etkhchaoah | unggul | 18 |
 | 3577 | លា | la | berkata | 999999 |
 | 3578 | លាក់ | laka | menyembunyikan | 223 |
@@ -3667,7 +3667,7 @@
 | 3661 | វត្ត | vtt | kuil | 707 |
 | 3662 | វត្ស | vts | tahun | 999999 |
 | 3663 | វត្សរ៍ | vtsr | tahun | 999999 |
-| 3664 | វិថី | vethei | jalan | 35 |
+| 3664 | វីថិ | veithe | jalan raya · jalan | 999999 |
 | 3665 | វិទូ | vetou | bijak | 1 |
 | 3666 | វិទ្យុ | vetyo | radio | 83 |
 | 3667 | វិទ្យា សាស្ដ្រ | vetya sasdr | ilmu | 999999 |
@@ -3745,17 +3745,17 @@
 | 3739 | វៃ | វៃ | memukul | 999999 |
 | 3740 | វៃយរាពណ៍ | vaiyrapn | nama | 999999 |
 | 3741 | វោហារុបជីវី | vaoharobcheivei | pengusaha | 999999 |
-| 3742 | ស៊ី | sei | meminta | 999999 |
+| 3742 | សុំ | soam | tanya · minta | 999999 |
 | 3743 | ស. រ. អា. | s. r. 'a. | amerika serikat | 999999 |
 | 3744 | ស.រ.អ | s.r.' | amerika serikat | 999999 |
 | 3745 | ស.វ | s.v | abad | 999999 |
 | 3746 | ស.ស.ស.ស | s.s.s.s | uni soviet | 999999 |
-| 3747 | សក់ | សក់ | mulut | 76 |
+| 3747 | សក | sk | rambut | 999999 |
 | 3748 | សក្កដភាសា | skkdphasa | bahasa sansekerta | 999999 |
 | 3749 | សក្កទេវរាជ | skktevrach | indera | 999999 |
 | 3750 | ស្កុតលែនដ៍ | skotlaend | skotlandia | 1 |
 | 3751 | ស្កុតឡែន | skotlaen | skotlandia | 8 |
-| 3752 | ស្ករ | skr | gula | 999999 |
+| 3752 | សុក្រ | sokr | jumat · venus | 999999 |
 | 3753 | សករាជ | skrach | era | 3 |
 | 3754 | ស៊ីក្លូ | seiklou | becak | 999999 |
 | 3755 | សកលលោក | skllaok | alam semesta | 7 |
@@ -3773,7 +3773,7 @@
 | 3767 | ស្គម | ស្គម | istri | 40 |
 | 3768 | ស្គរ | skr | drum | 7 |
 | 3769 | ស្គាល់ | skala | tahu | 999999 |
-| 3770 | សិង | seng | tidur | 999999 |
+| 3770 | សង់ | snga | diri · bangun | 999999 |
 | 3771 | សង្ករ | sngkr | kekacauan | 999999 |
 | 3772 | សង្ក្រាន្ត | sngkrant | bumi | 999999 |
 | 3773 | សង្ការី | sngkarei | perempuan | 999999 |
@@ -3883,8 +3883,8 @@
 | 3877 | ស្ដី | sdei | pohon | 999999 |
 | 3878 | ស៊ូដង់ | soudnga | sudan | 37 |
 | 3879 | ស៊ូដង់ខាងត្បូង | soudngakhangtboung | sudan selatan | 999999 |
-| 3880 | សុដន់ | សុដន់ | gigit | 94 |
-| 3881 | ស៊ីដា | seida | AIDS | 999999 |
+| 3880 | ស៊ីដនី | seidnei | sydney | 999999 |
+| 3881 | ស្ដាំ | sdaam | kanan | 999999 |
 | 3882 | ស្ដាប់ | sdaba | mendengar | 999999 |
 | 3883 | ស្ដាប់ឮ | sdabalueu | mendengar | 999999 |
 | 3884 | ស្ដើង | sdaeung | kecil | 999999 |
@@ -3906,11 +3906,11 @@
 | 3900 | សំណាង | samnang | baik | 999999 |
 | 3901 | សំណាងល្អ | samnangl' | baik | 999999 |
 | 3902 | សំណើច | samnaeuch | tawa | 20 |
-| 3903 | សត | st | banyak | 999999 |
+| 3903 | សតិ | ste | ingatan · ide | 999999 |
 | 3904 | ស្តុកខុល | stokkhol | stockholm | 999999 |
 | 3905 | ស្តង់លី | stngalei | stanley | 999999 |
 | 3906 | សត្តាហៈ | sttahak | tujuh | 999999 |
-| 3907 | សត្រី | strei | perempuan | 999999 |
+| 3907 | សូត្រ | soutr | sutra · sutera | 999999 |
 | 3908 | ស្ត្រប៊ែរី | strbaerei | stroberi | 999999 |
 | 3909 | ស្ត្រីភេទ | streiphet | perempuan | 999999 |
 | 3910 | ស្ត្រីមេម៉ាយ | streimemay | janda | 999999 |
@@ -3973,7 +3973,7 @@
 | 3967 | ស្នាយុ | snayo | darah | 999999 |
 | 3968 | ស្នេហា | sneha | mencintai | 999999 |
 | 3969 | ស្នែង | ស្នែង | telinga | 73 |
-| 3970 | ស៊ុប | sob | sup | 7 |
+| 3970 | ស៊ីប | seib | siprus | 999999 |
 | 3971 | សំបក | សំបក | daging | 63 |
 | 3972 | សំបកឈើ | sambkchhaeu | kulit pohon | 999999 |
 | 3973 | សប្ដាហ៍ | sbdah | minggu | 12 |
@@ -4024,7 +4024,7 @@
 | 4018 | សភាតំណាងរាស្ត្រ | sphatamnangrastr | parlemen | 999999 |
 | 4019 | ស្ភាន | sphan | jembatan | 999999 |
 | 4020 | សុភោជន | sophaochn | selamat makan | 999999 |
-| 4021 | សម៉ | sm | hitam | 999999 |
+| 4021 | សូម | soum | minta tolong · tolong | 999999 |
 | 4022 | សូមកុំជក់បារី | soumkoamchkabarei | dilarang merokok | 999999 |
 | 4023 | សុមកៀហ្ស៊ីស៊ីស្ថាន | somkiehseiseisthan | som kirgistan | 999999 |
 | 4024 | ស្ម័គ្រចិត្ត | smakrchett | sukarela | 999999 |
@@ -4077,14 +4077,14 @@
 | 4071 | សុយាត្រា | soyatra | baik | 999999 |
 | 4072 | ស្យាម | syam | langit | 999999 |
 | 4073 | ស៊ូយេត | souyet | juli | 999999 |
-| 4074 | ស្រី | ស្រី | perempuan | 41 |
+| 4074 | សួរ | suor | tanya · minta | 999999 |
 | 4075 | ស្រុក | srok | negara | 341 |
 | 4076 | ស្រុកខ្មែរ | srokkhmaer | kamboja | 999999 |
 | 4077 | ស្រុកបារាំង | srokbaraamng | perancis | 999999 |
 | 4078 | ស្រុកស្កុត | srokskot | skotlandia | 999999 |
 | 4079 | ស្រីខូច | sreikhouch | pekerja seks komersial | 1 |
 | 4080 | ស្រុង | srong | panjang | 999999 |
-| 4081 | ស្រួច | ស្រួច | benar | 196 |
+| 4081 | សូរីច | soureich | zurich | 999999 |
 | 4082 | ស្រីញី | sreinhei | gundik | 999999 |
 | 4083 | សូរីណាម | soureinam | suriname | 999999 |
 | 4084 | ស្រុត | srot | mati | 999999 |
@@ -4098,7 +4098,7 @@
 | 4092 | ស្រមោលមនុស្សពីរនាក់ត្រឹមស្មាឡើងលើ | srmaolmnosspeirnakatroemsmalaeunglaeu | beberapa siluet | 999999 |
 | 4093 | សុរិយ | sorey | matahari | 999999 |
 | 4094 | សូរ្យូម | souryoum | helium | 999999 |
-| 4095 | ស្រល់ | srla | pohon | 999999 |
+| 4095 | ស្រួល | sruol | mudah · gampang | 999999 |
 | 4096 | សិរីលង្កា | sereilngka | sri lanka | 999999 |
 | 4097 | ស្រលាញ់ | ស្រលាញ់ | cinta | 999999 |
 | 4098 | ស្រូវ | srouv | beras | 14 |
@@ -4153,7 +4153,7 @@
 | 4147 | ស្លូវ៉ានី | slouvanei | slovenia | 11 |
 | 4148 | ស្លូវេនី | slouvenei | slovenia | 2 |
 | 4149 | សិលាទេព | selatep | batu bertuah | 999999 |
-| 4150 | ស្លាប | ស្លាប | hidung | 75 |
+| 4150 | ស្លាប់ | slaba | tinggal · mati | 999999 |
 | 4151 | ស្លាបព្រា | slabpra | sendok | 999999 |
 | 4152 | ស្លាបព្រាកាហ្វេ | slabprakahve | sendok teh | 999999 |
 | 4153 | ស្លាបព្រាបាយ | slabprabay | sendok makan | 999999 |
@@ -4220,7 +4220,7 @@
 | 4214 | សាំងកាប៉ូ | saamngkabou | singapura | 999999 |
 | 4215 | សាំងម៉ារ៉ាំង | saamngmaraamng | san marino | 999999 |
 | 4216 | សាំងហ្សង់ | saamnghsnga | san juan | 999999 |
-| 4217 | សាច់ | sacha | pohon | 999999 |
+| 4217 | សាច | sach | daging | 999999 |
 | 4218 | សាច់ក្រក | sachakrk | sosis | 999999 |
 | 4219 | សាច់គោ | sachakao | daging sapi | 999999 |
 | 4220 | សាច់ជ្រូក | sachachrouk | daging babi | 999999 |
@@ -4300,7 +4300,7 @@
 | 4294 | សាធារណរដ្ឋអ៊ីស្លាមអ៊ីរ៉ង់ | satharnrdth'eislam'eirnga | iran | 1 |
 | 4295 | សាធារណរដ្ឋអ៊ូហ្គង់ដា | satharnrdth'ouhkngada | uganda | 999999 |
 | 4296 | សាធារណរដ្ឋអាមេនី | satharnrdth'amenei | armenia | 999999 |
-| 4297 | សាធារណរដ្ឋអារាប់អេហ្ស៊ីប | satharnrdth'araba'ehseib | mesir | 999999 |
+| 4297 | សាធារណរដ្ឋអារ៉ាប់អេហ្ស៊ីប | satharnrdth'araba'ehseib | republik arab mesir | 999999 |
 | 4298 | សាធារណរដ្ឋអាល់បានី | satharnrdth'alabanei | albania | 999999 |
 | 4299 | សាធារណរដ្ឋអាហ្វ្រិកកណ្ដាល | satharnrdth'ahvrekkndal | republik afrika tengah | 999999 |
 | 4300 | សាធារណរដ្ឋអាហ្វ្រិកខាងត្បូង | satharnrdth'ahvrekkhangtboung | afrika selatan | 999999 |
@@ -4528,7 +4528,7 @@
 | 4522 | ហោប៉ៅ | haobau | saku | 1 |
 | 4523 | ហោះ | ហោះ | diri | 125 |
 | 4524 | ហៅ | hau | memesan | 289 |
-| 4525 | ឡូ | lou | lusin | 10 |
+| 4525 | ឡ | l | oven · tanur | 999999 |
 | 4526 | ឡុង | long | panjang | 999999 |
 | 4527 | ឡុងដ៍ | longd | london | 8 |
 | 4528 | ឡុងដុង | longdong | london | 4 |
@@ -4578,7 +4578,7 @@
 | 4572 | អុកស៊ីសែន | 'okseisaen | oksigen | 15 |
 | 4573 | អុកស៊ីហ្សែន | 'okseihsaen | zat asam | 3 |
 | 4574 | អគ្គិ | 'kke | api | 999999 |
-| 4575 | អគ្គិភ័យ | 'kkephay | api | 999999 |
+| 4575 | អគ្គីភ័យ | 'kkeiphay | kebakaran | 999999 |
 | 4576 | អគ្គិសនី | 'kkesnei | listrik | 999999 |
 | 4577 | អគ្និ | 'kne | api | 999999 |
 | 4578 | អគ្និមណី | 'knemnei | senter | 999999 |
@@ -4634,7 +4634,7 @@
 | 4628 | អំណាច | 'amnach | kekuasaan | 165 |
 | 4629 | អ៊ីណារីសាម៉ី | 'einareisamei | inari sami | 999999 |
 | 4630 | អំណោយ | 'amnaoy | hadiah | 16 |
-| 4631 | អតិ | 'te | sangat | 22 |
+| 4631 | អ៊ូត | 'out | agustus | 999999 |
 | 4632 | អុតក្ដាម | 'otkdam | demam merah | 999999 |
 | 4633 | អតីត | 'teit | tua | 999999 |
 | 4634 | អត្តឃាត | 'ttkhat | bunuh diri | 83 |
@@ -4754,7 +4754,7 @@
 | 4748 | អ៊ុយរ៉ានីញូម | 'oyraneinhoum | uranium | 999999 |
 | 4749 | អ៊ុយរ៉ាហ្គាយ | 'oyrahkay | uruguay | 7 |
 | 4750 | អ៊ុយហ្គឺរ | 'oyhkeur | uighur | 999999 |
-| 4751 | អូរ | 'our | kecil | 999999 |
+| 4751 | អឺរ៉ូ | 'eurou | euro · euro | 999999 |
 | 4752 | អរគុណ | 'rkon | kamu | 999999 |
 | 4753 | អរគុណច្រើន | 'rkonchraeun | terima kasih banyak | 999999 |
 | 4754 | អរគុណច្រើនណាស់ | 'rkonchraeunnasa | terima kasih banyak | 999999 |
@@ -4848,7 +4848,7 @@
 | 4842 | អាមេរិកខាងត្បូង | 'amerekkhangtboung | amerika selatan | 6 |
 | 4843 | អាមេរិកភាគខាងជើង | 'amerekphakkhangchaeung | amerika bagian utara | 999999 |
 | 4844 | អាមេរិកឡាទីន | 'amereklatein | amerika latin | 11 |
-| 4845 | អាយុ | 'ayo | usia | 999999 |
+| 4845 | អាយ | 'ay | sini · di sini | 999999 |
 | 4846 | អាយុវែង | 'ayovaeng | panjang | 999999 |
 | 4847 | អាយ៉ៃ | 'ayai | laki-laki | 999999 |
 | 4848 | អារមីនៀ | 'armeinie | armenia | 999999 |
@@ -4856,7 +4856,7 @@
 | 4850 | អារមេនី | 'armenei | armenia | 999999 |
 | 4851 | អារីសូណា | 'areisouna | arizona | 3 |
 | 4852 | អារហ្សង់ទីន | 'arhsngatein | argentina | 999999 |
-| 4853 | អារ៉ាប | 'arab | arab | 8 |
+| 4853 | អារ៉ាប់ | 'araba | arab · arab persia · bahasa arab | 999999 |
 | 4854 | អារ៉ាប់ផ្លូវការ | 'arabaphlouvkar | arab standar modern | 999999 |
 | 4855 | អារ៉ាប់រួម | 'arabaruom | uni emirat arab | 2 |
 | 4856 | អារ៉ាប៊ីសាអូឌីត | 'arabeisa'oudeit | arab saudi | 5 |
@@ -4871,7 +4871,7 @@
 | 4865 | អាវ៉ូកាចេរ | 'avoukacher | pohon | 999999 |
 | 4866 | អាវ៉ូកាដូ | 'avoukadou | buah alpukat | 999999 |
 | 4867 | អាវ៉ូកាត | 'avoukat | pengacara | 999999 |
-| 4868 | អាវធំ | 'avtham | mantel | 5 |
+| 4868 | អាវុធ | 'avoth | senjata | 999999 |
 | 4869 | អាវភ្លៀង | 'avphlieng | kondom | 999999 |
 | 4870 | អាវមនុស្សស្រី | 'avmnosssrei | pakaian wanita | 999999 |
 | 4871 | អាវ្រិល់ | 'avrela | april | 999999 |
@@ -4912,7 +4912,7 @@
 | 4906 | អាហារូបករណ៍ | 'aharoubkrn | beasiswa | 999999 |
 | 4907 | អាហារពេលព្រឹក | 'aharpelproek | sarapan | 999999 |
 | 4908 | អាឡូ | 'alou | halo | 3 |
-| 4909 | អាឡីម៉ង់ | 'aleimnga | jerman | 999999 |
+| 4909 | អាឡឺម៉ង់ | 'aleumnga | jerman · negara jerman | 999999 |
 | 4910 | អាឡា | 'ala | allah | 47 |
 | 4911 | អាឡាស្កា | 'alaska | alaska | 20 |
 | 4912 | អើ | 'aeu | ya | 140 |

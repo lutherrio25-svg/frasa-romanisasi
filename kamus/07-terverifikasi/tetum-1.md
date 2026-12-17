@@ -1734,7 +1734,7 @@
 | 1728 | fotografa | fotografa | memotret | 999999 |
 | 1729 | fotografia | fotografia | fotografi | 999999 |
 | 1730 | fotógrafu | fotógrafu | foto | 999999 |
-| 1731 | fotokopia | fotokopia | fotokopi | 999999 |
+| 1731 | fotokópia | fotokópia | membuat fotokopi | 999999 |
 | 1732 | fotokopiadora | fotokopiadora | mesin fotokopi | 999999 |
 | 1733 | foufoun | foufoun | baru sekali | 999999 |
 | 1734 | foun | foun | baru | 183 |
@@ -1814,7 +1814,7 @@
 | 1808 | fuʼi | fuʼi | suling | 999999 |
 | 1809 | gaba | gaba | merayu | 999999 |
 | 1810 | gaiola | gaiola | kandang | 999999 |
-| 1811 | gales | gales | wales | 999999 |
+| 1811 | galés | galés | bahasa wales · wales | 999999 |
 | 1812 | galeza | galeza | wales | 999999 |
 | 1813 | galileia | galileia | galilea | 999999 |
 | 1814 | galolen | galolen | bahasa daerah timor | 999999 |
@@ -1948,7 +1948,7 @@
 | 1942 | hahiʼi | hahiʼi | memuji | 999999 |
 | 1943 | hahoa | hahoa | melahirkan | 999999 |
 | 1944 | hahoris | hahoris | melahirkan | 999999 |
-| 1945 | hahu | hahu | tahu | 999999 |
+| 1945 | hahú | hahú | memulai | 999999 |
 | 1946 | hai | hai | ikan pari | 999999 |
 | 1947 | hakadak | hakadak | merubah | 999999 |
 | 1948 | hakahik | hakahik | merintangi | 999999 |
@@ -3225,11 +3225,11 @@
 | 3219 | kooperasaun | kooperasaun | kerjasama | 999999 |
 | 3220 | kooperativa | kooperativa | toko koperasi | 999999 |
 | 3221 | kooperativu | kooperativu | kerjasama | 999999 |
-| 3222 | kopia | kopia | meniru | 999999 |
+| 3222 | kópia | kópia | buah · kopi · turunan | 999999 |
 | 3223 | kopirraite | kopirraite | hak cipta | 999999 |
 | 3224 | kopu | kopu | gelas | 999999 |
 | 3225 | kór | kór | warna | 999999 |
-| 3226 | kor-kafé | kor-kafé | coklat | 999999 |
+| 3226 | kór-kafé | kór-kafé | warna coklat | 999999 |
 | 3227 | kór-roza | kór-roza | warna bunga mawar | 999999 |
 | 3228 | kór-saburaka | kór-saburaka | warna keruk | 999999 |
 | 3229 | kore | kore | membuka | 999999 |
@@ -4207,7 +4207,7 @@
 | 4201 | nehek | nehek | semut | 999999 |
 | 4202 | nein | nein | tak ada | 999999 |
 | 4203 | neineik | neineik | lambat | 999999 |
-| 4204 | nen | nen | enam | 2 |
+| 4204 | nén | nén | tak ada · tiada | 999999 |
 | 4205 | neon | neon | pikiran | 999999 |
 | 4206 | neon-halai | neon-halai | cepat dipikirkan | 999999 |
 | 4207 | neon-kari | neon-kari | kacau pikiran | 999999 |
@@ -4256,7 +4256,7 @@
 | 4250 | nisik | nisik | mencekik | 999999 |
 | 4251 | nivel | nivel | tingkat | 999999 |
 | 4252 | niʼis | niʼis | tipis | 999999 |
-| 4253 | no | no | dan | 204 |
+| 4253 | nó | nó | muda | 999999 |
 | 4254 | noi | noi | wanita muda | 999999 |
 | 4255 | noiva | noiva | tunangan | 999999 |
 | 4256 | noivu | noivu | tunangan | 999999 |
@@ -4466,7 +4466,7 @@
 | 4460 | papua-giné foun | papua-giné foun | papua nugini | 999999 |
 | 4461 | pár | pár | pasangan | 999999 |
 | 4462 | para | para | berhenti | 999999 |
-| 4463 | parabens | parabens | selamat | 1 |
+| 4463 | parabéns | parabéns | selamat ucapan | 999999 |
 | 4464 | parabriza | parabriza | kaca depan mobil | 999999 |
 | 4465 | parada | parada | pawai | 999999 |
 | 4466 | paradeiru | paradeiru | tempat berada | 999999 |
@@ -4687,7 +4687,7 @@
 | 4681 | pozitivu | pozitivu | tegas | 999999 |
 | 4682 | praia | praia | pantai | 999999 |
 | 4683 | prateleira | prateleira | papan rak | 999999 |
-| 4684 | pratika | pratika | berlatih | 999999 |
+| 4684 | prátika | prátika | latihan · praktis · praktek | 999999 |
 | 4685 | pratikante | pratikante | murid | 999999 |
 | 4686 | prátiku | prátiku | praktis | 999999 |
 | 4687 | pratu | pratu | bagian | 999999 |
@@ -4773,7 +4773,7 @@
 | 4767 | proveitu | proveitu | untung | 999999 |
 | 4768 | provérbiu | provérbiu | pepatah | 999999 |
 | 4769 | provínsia | provínsia | propinsi | 999999 |
-| 4770 | publika | publika | menerbitkan | 999999 |
+| 4770 | públika | públika | negara · umum | 999999 |
 | 4771 | públiku | públiku | masyarakat | 999999 |
 | 4772 | publisidade | publisidade | publisitas | 999999 |
 | 4773 | pudín | pudín | puding | 999999 |
@@ -5874,7 +5874,7 @@
 | 5868 | we | we | air | 999999 |
 | 5869 | wee | wee | air | 999999 |
 | 5870 | ween | ween | yang cair | 999999 |
-| 5871 | xà | xà | teh | 999999 |
+| 5871 | xá | xá | teh · ca | 999999 |
 | 5872 | xadrés | xadrés | catur | 999999 |
 | 5873 | xampó | xampó | pencuci rambut | 999999 |
 | 5874 | xanfaradu | xanfaradu | busuk | 999999 |

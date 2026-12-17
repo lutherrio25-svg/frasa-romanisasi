@@ -25,7 +25,7 @@
 | 19 | ກົດໝາຍ | ກົດຫມາຍ | hukum | 999999 |
 | 20 | ກີຕ້າ | ກີຕ້າ | gitar | 999999 |
 | 21 | ກທ | kot | am | 1028 |
-| 22 | ກິນ | kin | makan | 999999 |
+| 22 | ກືນ | kuen | menelan · menenggak | 999999 |
 | 23 | ກົນຈັກ | konchak | mesin | 6 |
 | 24 | ກັນຍາ | kanya | september | 63 |
 | 25 | ກິນລ້ຽງ | ກິນລ້ຽງ | jamuan | 999999 |
@@ -77,7 +77,7 @@
 | 71 | ກຸຫຼາບ | ກຸຫຼາບ | mawar | 999999 |
 | 72 | ກອກ | kok | pipa | 1 |
 | 73 | ກອກຢາ | kokya | rokok | 999999 |
-| 74 | ກອງ | ກອງ | tumpukan | 999999 |
+| 74 | ກ້ອງ | kong | gelas · teropong | 999999 |
 | 75 | ກ່ອງຂອງຂວັນ | kongkhongkhwan | kado | 999999 |
 | 76 | ກ່ອງຂາອອກ | kongkhaok | baki kotak masuk | 999999 |
 | 77 | ກ່ອງຂາເຂົ້າ | kongkhakhao | baki kotak keluar | 999999 |
@@ -140,7 +140,7 @@
 | 134 | ກະທິງ | kathing | lembu jantan | 1 |
 | 135 | ກະນານ | kanan | kelapa | 999999 |
 | 136 | ກະບິນ | kabin | adat | 999999 |
-| 137 | ກະປິ | ກະປິ | terasi | 999999 |
+| 137 | ກະປູ | kapou | kepiting | 999999 |
 | 138 | ກະປ່ອງ | ກະປ່ອງ | kaleng | 999999 |
 | 139 | ກະປອມ | kapm | kadal | 999999 |
 | 140 | ກະຣິຍາວິເສດ | ກະຣິຍາວິເສດ | kata keterangan | 999999 |
@@ -174,7 +174,7 @@
 | 168 | ກະແຊັດວິດີໂອ | kasaetwidio | kaset video | 999999 |
 | 169 | ກະແຕ | ກະແຕ | tupai belang | 999999 |
 | 170 | ກະແຕັບເງິນ | kataepngoen | dompet | 999999 |
-| 171 | ກະແລັມ | ກະແລັມ | es krim | 999999 |
+| 171 | ກະແລ໋ມ | kalaem | es krim mangkuk | 999999 |
 | 172 | ກະແລ໋ມນຸ້ມ | kalaemnum | es krim kerucut | 999999 |
 | 173 | ກະໂຈມ | ກະໂຈມ | tenda | 999999 |
 | 174 | ກະໂມຽ | kaomy | pencuri | 999999 |
@@ -185,7 +185,7 @@
 | 179 | ກະໂຫລ່ງ | kaholong | toke | 999999 |
 | 180 | ກະໄນ່ | kanai | bajing | 999999 |
 | 181 | ກະໄຫນ່ | kaain | bajing | 999999 |
-| 182 | ກາ | ka | ga | 23740 |
+| 182 | ກ້າ | ka | berani | 999999 |
 | 183 | ກາງ | kang | tengah | 999999 |
 | 184 | ກາງຄືນ | kangkhuen | malam | 999999 |
 | 185 | ກາງຄືນ1 | kangkhuen1 | malam | 999999 |
@@ -302,11 +302,11 @@
 | 296 | ກິໂລແມັດ | ກິໂລແມັດ | kilometer | 999999 |
 | 297 | ກິໂລແມັດກ້ອນ | kilomaetkon | kilometer kubik | 999999 |
 | 298 | ກິໂລແມັດຕໍ່ຊົ່ວໂມງ | kilomaetttmong | kilometer per jam | 5 |
-| 299 | ຂໍ | kh | hook | 20 |
+| 299 | ຂີ້ | khi | tahi · tinja | 999999 |
 | 300 | ຂີ້ກະຕືກ | khikatuek | cacing | 999999 |
 | 301 | ຂີ້ກະເດືອນ | khikaduean | cacing | 999999 |
 | 302 | ຂໍກະແຈ | ຂໍກະແຈ | kunci | 999999 |
-| 303 | ຂີງ | ຂີງ | jahe | 999999 |
+| 303 | ຂົງ | khong | wilayah | 999999 |
 | 304 | ຂົງຈື້ | khongchue | kong hu cu | 999999 |
 | 305 | ຂົງເຂດທີ່ບໍ່ຮູ້ຈັກ | khongkhedthibhuchak | wilayah tidak dikenal | 999999 |
 | 306 | ຂີ້ຊາຍ | khisai | pasir | 4 |
@@ -365,7 +365,7 @@
 | 359 | ຂະຫນາດ | ຂະຫນາດ | ukuran | 999999 |
 | 360 | ຂະເໝນ | ຂະເຫມນ | bahasa Khmer | 999999 |
 | 361 | ຂະໂມຍ | ຂະໂມຍ | pencuri | 999999 |
-| 362 | ຂາ | ຂາ | tungkai | 81 |
+| 362 | ຂ້າ | kha | membunuh · bantu · hamba | 999999 |
 | 363 | ຂາກ | khak | meludah | 5 |
 | 364 | ຂ້າງ | khang | sisi | 999999 |
 | 365 | ຂ້າງນອກ | khangnok | luar | 999999 |
@@ -385,7 +385,7 @@
 | 379 | ຂີ້ເລື່ອຍ | ຂີ້ເລື່ອຍ | serbuk gergaji | 999999 |
 | 380 | ຂີ້ໂກະ | khiko | toke | 999999 |
 | 381 | ຂໍໂທດ | ຂໍໂທດ | maaf | 999999 |
-| 382 | ຄໍ | ຄໍ | leher | 87 |
+| 382 | ຄູ | khu | guru · pengajar · instruktur | 999999 |
 | 383 | ຄ.ສ. | kh.s. | eu | 999999 |
 | 384 | ຄຸກ | khuk | penjara | 235 |
 | 385 | ຄືກັນ | ຄືກັນ | mirip | 999999 |
@@ -396,7 +396,7 @@
 | 390 | ຄັດມັນດູ | khatmandu | kathmandu | 999999 |
 | 391 | ຄິດສະມາດ | khitsamat | natal | 2 |
 | 392 | ຄິດສາດສະໜາ | khitsatsana | kristen | 999999 |
-| 393 | ຄັນ | ຄັນ | kalau | 205 |
+| 393 | ຄົນ | khon | orang · masyarakat · rakyat | 999999 |
 | 394 | ຄົນກົ້ມຂໍໂທດ | khonkomkhthot | orang menunduk | 999999 |
 | 395 | ຄົນຂີ້ຕົວະ | khonkhitwa | pembohong | 999999 |
 | 396 | ຄົນຂໍທານ | ຄົນຂໍທານ | pengemis | 999999 |
@@ -450,7 +450,7 @@
 | 444 | ຄິຣິບາທິ | khiribathi | kiribati | 999999 |
 | 445 | ຄຣີເມນເຕີຄິຊ | khrimentekhit | tatar krimea | 999999 |
 | 446 | ຄີລິບາດ | khilibat | kiribati | 999999 |
-| 447 | ຄິ້ວ | ຄິ້ວ | alis | 999999 |
+| 447 | ຄົວ | kho | dapur | 999999 |
 | 448 | ຄົວກິນ | ຄົວກິນ | memasak | 999999 |
 | 449 | ຄົວຊ່ອງ | ຄົວຊ່ອງ | croissant | 999999 |
 | 450 | ຄວັນ | ຄວັນ | asap | 166 |
@@ -460,7 +460,7 @@
 | 454 | ຄວາມ | khwam | bahasa | 4392 |
 | 455 | ຄວາມກວ້າງ | ຄວາມກວ້າງ | lebar | 999999 |
 | 456 | ຄວາມກ້າຫານ | khwamkahan | keberanian | 5 |
-| 457 | ຄວາມຄຶດ | ຄວາມຄຶດ | ide | 999999 |
+| 457 | ຄວາມຄິດ | khwamkhit | pikir | 999999 |
 | 458 | ຄວາມຈິງ | ຄວາມຈິງ | kebenaran | 999999 |
 | 459 | ຄວາມຊົງຈຳ | ຄວາມຊົງຈໍາ | ingatan | 999999 |
 | 460 | ຄວາມຊຳນານ | ຄວາມຊໍານານ | pengalaman | 999999 |
@@ -487,7 +487,7 @@
 | 481 | ຄົວເຮືອນ | ຄົວເຮືອນ | rumah tangga | 999999 |
 | 482 | ຄຼິສຕຽນ | ຄຼິສຕຽນ | kristen | 999999 |
 | 483 | ຄອກໝູ | khokmu | kandang babi | 999999 |
-| 484 | ຄ້ອງ | ຄ້ອງ | gong | 999999 |
+| 484 | ຄອງ | khong | kanal · terusan | 999999 |
 | 485 | ຄອງໂກ | khongko | kongo | 10 |
 | 486 | ຄອງໂກລີສ ຟຣັງ | khongkolis frang | franc kongo | 999999 |
 | 487 | ຄ້ອນ | khon | batang | 6 |
@@ -507,7 +507,7 @@
 | 501 | ຄະຣຶຫະ | kharueha | apartemen | 999999 |
 | 502 | ຄະເຍີ | khaye | sangat | 999999 |
 | 503 | ຄະແນນຮ້ອຍ | khanaenhoy | nilai seratus | 1 |
-| 504 | ຄ່ຳ | kha | malam | 999999 |
+| 504 | ຄຳ | kha | emas · kata · emas | 999999 |
 | 505 | ຄຳກຳມະ | ຄໍາກໍາມະ | kata kerja | 999999 |
 | 506 | ຄຳຂາວ | ຄໍາຂາວ | platina | 999999 |
 | 507 | ຄຳຄຸນນາມ | khakhunnam | kata sifat | 999999 |
@@ -570,7 +570,7 @@
 | 564 | ຈັກດູດຝຸ່ນ | ຈັກດູດຝຸ່ນ | penyedot debu | 999999 |
 | 565 | ຈັກພິມ | chakphim | pencetak | 1 |
 | 566 | ຈັກໂມງ | chakmong | apa | 999999 |
-| 567 | ຈຶ່ງ | ຈຶ່ງ | lalu | 999999 |
+| 567 | ຈັງ | chang | minta | 999999 |
 | 568 | ຈັງຫວັດ | ຈັງຫວັດ | provinsi | 999999 |
 | 569 | ຈັງຫວະ | changwa | udara | 6 |
 | 570 | ຈິງໂຈ້ | ຈິງໂຈ້ | kanguru | 999999 |
@@ -579,23 +579,23 @@
 | 573 | ຈື່ຈຳ | ຈື່ຈໍາ | mengingat | 999999 |
 | 574 | ຈໍຈຽນ | chochyn | georgia | 999999 |
 | 575 | ຈໍຈຽນ ລາຣິ | chochyn lari | lari georgia | 999999 |
-| 576 | ຈຸດ | ຈຸດ | titik | 999999 |
+| 576 | ຈັດ | chat | sangat · sekali · nian | 999999 |
 | 577 | ຈິດຕະຣະ | ຈິດຕະຣະ | bulan kelima penanggalan Lao | 999999 |
 | 578 | ຈິດຕະວິທະຍາ | chidtawithaya | psikologi | 4 |
-| 579 | ຈົດໝາຍ | chadahamai | surat | 999999 |
+| 579 | ຈຸດໝາຍ | chutmai | tujuan | 999999 |
 | 580 | ຈຸດໝາຍປາຍທາງ | ຈຸດຫມາຍປາຍທາງ | tujuan | 999999 |
 | 581 | ຈົດຫມາຍລໍ້ເອົາຂໍ້ມູນ | chotmayonaokhmun | pemalsuan | 999999 |
 | 582 | ຈົດໝາຍອອກ | chadahamaiok | amplop dengan tanda panah | 999999 |
 | 583 | ຈົດໝາຍຮັກ | chadahamaihak | surat cinta | 999999 |
 | 584 | ຈົດໝາຍເຂົ້າ | chadahamaikhao | amplop datang | 999999 |
-| 585 | ຈັນ | chan | bulan | 999999 |
+| 585 | ຈີນ | chin | cina · tiongkok · china | 999999 |
 | 586 | ຈີນ (ດັ້ງເດີມ) | chin (dangdem) | han tradisional | 999999 |
 | 587 | ຈີນ (ແບບງ່າຍ) | chin (baepngai) | han sederhana | 999999 |
 | 588 | ຈີນ ຢວນ | chin yuan | yuan tiongkok | 999999 |
 | 589 | ຈຸ່ນພູ່ນ | chunphun | sangat | 999999 |
 | 590 | ຈຸນລະຊີບ | chunlasib | mikroba | 999999 |
 | 591 | ຈີນແດງ | chindaeng | merah | 999999 |
-| 592 | ຈົບ | chop | selesai | 999999 |
+| 592 | ຈູບ | chup | berciuman · cium | 999999 |
 | 593 | ຈັບຕ້ອງ | chaptong | singgung | 3 |
 | 594 | ຈິບບຣອນທາ | chipabonontha | gibraltar | 999999 |
 | 595 | ຈີມ | chim | pantai | 4 |
@@ -638,10 +638,10 @@
 | 632 | ຈໍແດນຽນ ດິນາ | choednyn dina | dinar yordania | 999999 |
 | 633 | ຈີ່ໂກະ | chiko | toke | 999999 |
 | 634 | ຈີ່ໂປ່ມ | chiopm | kadal | 999999 |
-| 635 | ຊື້ | sue | membeli | 999999 |
-| 636 | ຊຸກ | ຊຸກ | dorong | 135 |
+| 635 | ຊື່ | sue | nama · si | 999999 |
+| 636 | ຊັກ | sak | mencuci | 999999 |
 | 637 | ຊິຄາໂກ | sikhako | chicago | 31 |
-| 638 | ຊຶ່ງ | sueng | itu | 999999 |
+| 638 | ຊຶງ | sueng | biola | 999999 |
 | 639 | ຊົງຄັບ | songkhap | hamil | 999999 |
 | 640 | ຊົງຈຳ | ຊົງຈໍາ | mengingat | 999999 |
 | 641 | ຊິງຊ້າສະຫວັນ | singsasawan | kincir ria | 999999 |
@@ -658,7 +658,7 @@
 | 652 | ຊູດານ | sudan | sudan | 29 |
 | 653 | ຊູດານນີສ ພາວດ໌ | xoudannis phavd | pound sudan | 999999 |
 | 654 | ຊູດານໃຕ້ | sudantai | sudan selatan | 2 |
-| 655 | ຊີ້ນ | ຊີ້ນ | daging | 999999 |
+| 655 | ຊັ້ນ | san | tingkat · lantai | 999999 |
 | 656 | ຊີ້ນງົວ | sinongw | daging sapi | 4 |
 | 657 | ຊຸນດາ | sunda | sunda | 999999 |
 | 658 | ຊັນຕີອາໂກ | santiako | santiago | 999999 |
@@ -690,7 +690,7 @@
 | 684 | ຊວງ | ຊວງ | dada | 999999 |
 | 685 | ຊ່ວຍ | suai | menolong | 999999 |
 | 686 | ຊ່ວຍແດ່ | suaidae | sos dalam kotak | 999999 |
-| 687 | ຊີວິດ | ຊີວິດ | hidup | 999999 |
+| 687 | ຊວດ | suat | bangun | 999999 |
 | 688 | ຊ້ວນ | suan | sekop | 999999 |
 | 689 | ຊົ່ວຣະຍະ | soraya | jarak | 999999 |
 | 690 | ຊິວຫາ | ຊິວຫາ | lidah | 999999 |
@@ -713,8 +713,8 @@
 | 707 | ຊະນິດ | ຊະນິດ | jenis | 999999 |
 | 708 | ຊະນະ | ຊະນະ | menang | 999999 |
 | 709 | ຊະວາລະ | sawala | nyala | 999999 |
-| 710 | ຊະແລງ | ຊະແລງ | linggis | 999999 |
-| 711 | ຊ້າ | sa | lambat | 999999 |
+| 710 | ຊະແລັງ | salaeng | suntikan | 999999 |
+| 711 | ຊາ | sa | teh · ca · banyak akal | 999999 |
 | 712 | ຊ້າງ | ຊ້າງ | gajah | 999999 |
 | 713 | ຊ່າງຕັດຜົມ | ຊ່າງຕັດຜົມ | penata rambut | 999999 |
 | 714 | ຊ້າງນ້ຳ | ຊ້າງນ້ໍາ | kuda nil | 999999 |
@@ -770,7 +770,7 @@
 | 764 | ຍີ່ປຸ່ນ | gnipoun | jepang | 125 |
 | 765 | ຍີ່ປຸ່ນ ເຢນ | gnipoun eyn | yen jepang | 999999 |
 | 766 | ຍຸພະ | yupha | muda | 999999 |
-| 767 | ຍິ້ມ | ຍິ້ມ | tersenyum | 999999 |
+| 767 | ຍົມ | yom | menangis · tangis · air mata | 999999 |
 | 768 | ຍິ້ມກອດ | yimkot | wajah memeluk | 999999 |
 | 769 | ຍົມມະນາ | yommana | air mata | 999999 |
 | 770 | ຍິ້ມເທວະດາ | yimthewada | wajah malaikat | 999999 |
@@ -858,12 +858,12 @@
 | 852 | ດາໂກຕາ | dakota | dakota | 999999 |
 | 853 | ດຽວ | dyv | saat | 519 |
 | 854 | ດ່ຽວຈັບ | dyvchab | corong | 999999 |
-| 855 | ດຽວນີ | dyvni | sekarang | 999999 |
+| 855 | ດຽວນີ້ | dyvni | kini · sekarang | 999999 |
 | 856 | ດິເອໂກ ກາເຊຍ | dieko kasoei | diego garcia | 999999 |
 | 857 | ດີແອວແອວ | diaeoaeo | dll | 999999 |
 | 858 | ດູໄບ | dubai | dubai | 7 |
-| 859 | ຕູ້ | ຕູ້ | tumpul | 192 |
-| 860 | ຕັກ | tak | ember | 999999 |
+| 859 | ຕໍ່ | t | tawar · tawon | 999999 |
+| 860 | ຕົກ | tok | jatuh · tumbang · gugur | 999999 |
 | 861 | ຕຸກກະຕາ | tukkata | boneka | 999999 |
 | 862 | ຕຸກກະຕາຍີ່ປຸ່ນ | toukkatagnipoun | boneka jepang | 999999 |
 | 863 | ຕັກຊີ | taksi | taksi | 2 |
@@ -879,7 +879,7 @@
 | 873 | ຕຸ້ຍ | tui | gemuk | 999999 |
 | 874 | ຕັດ | ຕັດ | potong | 114 |
 | 875 | ຕັດຜົມ | tatpm | potong rambut | 4 |
-| 876 | ຕື້ນ | tuen | dangkal | 999999 |
+| 876 | ຕີນ | tin | kaki · cakar | 999999 |
 | 877 | ຕົ້ນຄຣິດມາສ | tonkhridmat | pohon natal | 999999 |
 | 878 | ຕູນິຊຽນ ດິນາ | tounixyn dina | dinar tunisia | 999999 |
 | 879 | ຕົ້ນປາມ | tonpam | pohon palem | 999999 |
@@ -888,7 +888,7 @@
 | 882 | ຕົ້ນໄມ້ | tonmai | pohon | 999999 |
 | 883 | ຕົ້ນໄມ້ຂຽວຕະຫຼອດປີ | tonaimkhyvtahldpi | pohon pinus | 999999 |
 | 884 | ຕົ້ນໄມ້ປ່ຽນໃບ | tonaimpynaib | pohon beringin | 999999 |
-| 885 | ຕັບ | ຕັບ | hati | 91 |
+| 885 | ຕຶບ | tuep | bodoh · goblok | 999999 |
 | 886 | ຕົບມື | topmue | tepuk tangan | 7 |
 | 887 | ຕັບອ່ອນ | tabon | pankreas | 4 |
 | 888 | ຕິມໍຕາເວັນອອກ | timtawenok | timor timur | 999999 |
@@ -981,7 +981,7 @@
 | 975 | ຕຽງ | ຕຽງ | tempat tidur | 999999 |
 | 976 | ຕຽງນອນ | tyngnn | tempat tidur | 2 |
 | 977 | ຕູ້ໃສ່ແຟ້ມເອກະສານ | tusaifaemekasan | lemari kartu | 999999 |
-| 978 | ຖູ | ຖູ | gosok | 131 |
+| 978 | ຖື | thue | memegang | 999999 |
 | 979 | ຖືກ | thuek | murah | 999999 |
 | 980 | ຖົງ | thong | kaus kaki | 32 |
 | 981 | ຖົງຖື | thangathue | kantung | 999999 |
@@ -999,7 +999,7 @@
 | 993 | ຖືພາ | thuepha | hamil | 33 |
 | 994 | ຖືພາຄາທ້ອງ | thuephakhathong | hamil | 999999 |
 | 995 | ຖືພາມານ | thuephaman | hamil | 999999 |
-| 996 | ຖົ່ມ | ຖົ່ມ | ludah | 96 |
+| 996 | ຖິ້ມ | thim | lempar | 999999 |
 | 997 | ຖິ້ມຂີ້ເຫຍື້ອໃສ່ຖັງ | thimkhiheyuesaithang | tanda membuang sampah | 999999 |
 | 998 | ຖົ່ວ | tho | kacang polong | 1 |
 | 999 | ຖ້ວຍທີ່ສົ່ງອາຍ | thuaithisongai | semangkuk mi | 999999 |
@@ -1014,16 +1014,16 @@
 | 1008 | ຖ່ານຫິນ | thanhin | batu bara | 13 |
 | 1009 | ຖາມ | tham | tanya | 184 |
 | 1010 | ຖຸຽ | thouy | meludah | 999999 |
-| 1011 | ທີ່ | ທີ່ | di | 201 |
+| 1011 | ທ | th | tengah hari | 999999 |
 | 1012 | ທ.ວ. | th.w. | des | 999999 |
 | 1013 | ທຸກ | thuk | setiap | 488 |
 | 1014 | ທຸກໆ | thouk- | setiap | 63 |
-| 1015 | ທຸງ | thung | bendera | 34 |
+| 1015 | ທົ່ງ | thong | bidang · padang | 999999 |
 | 1016 | ທຸງຂາວທີ່ປິວສະບັດ | thoungkhavthipivsabad | bendera putih berkibar | 999999 |
 | 1017 | ທຸງດຳທີ່ປິວສະບັດ | thoungdoathipivsabad | bendera hitam berkibar | 999999 |
 | 1018 | ທຸງປາຄາບ | thoungpakhab | bendera ikan koi | 999999 |
 | 1019 | ທຸງສາມຫຼ່ຽມ | thoungsamhlym | bendera segitiga | 999999 |
-| 1020 | ທັງຫມົດ | ທັງຫມົດ | semua | 17 |
+| 1020 | ທັງໝົດ | thangmot | dalam semua · setelah dipertimbangkan semuanya · jumlah keseluruhan | 999999 |
 | 1021 | ທຸງໃນຫຼຸມ | thoungainhloum | bendera di lubang golf | 999999 |
 | 1022 | ທຸງໄຂວ່ກັນ | thungakhaikan | bendera menyilang | 999999 |
 | 1023 | ທູດ | thud | duta besar | 85 |
@@ -1095,7 +1095,7 @@
 | 1089 | ທາທາ | thatha | tatar | 1 |
 | 1090 | ທ່າທາງ ຕົກລົງ | thathang taklong | isyarat oke | 999999 |
 | 1091 | ທ່າທາງ ບໍ່ | thathang b | isyarat tidak | 999999 |
-| 1092 | ທ່ານ | than | kamu | 999999 |
+| 1092 | ທານ | than | makan · memakan · menghabiskan | 999999 |
 | 1093 | ທານຊາເນຍ | thansanoei | tanzania | 999999 |
 | 1094 | ທ່ານໝໍ | thanom | dokter | 19 |
 | 1095 | ທານເຂົ້າ | thankhao | santap | 999999 |
@@ -1112,8 +1112,8 @@
 | 1106 | ທີແນງກາບູ | thinaengkabu | minangkabau | 999999 |
 | 1107 | ທີ່ແປດ | thiepd | kedelapan | 2 |
 | 1108 | ທີ່ໃດ | thidai | di mana | 3 |
-| 1109 | ນີ້ | ni | ini | 999999 |
-| 1110 | ນົກ | nok | burung | 999999 |
+| 1109 | ນໍ | n | tanduk | 999999 |
+| 1110 | ນັກ | nak | sangat · terlalu | 999999 |
 | 1111 | ນັກກົດໝາຍ | nakakotmai | pengacara | 9 |
 | 1112 | ນັກກັອບ | nakkap | pegolf | 999999 |
 | 1113 | ນົກກາງແກ | nokkangkae | merpati | 999999 |
@@ -1158,7 +1158,7 @@
 | 1152 | ນົມຂຸ້ນ | nomkhun | susu kental manis | 999999 |
 | 1153 | ນົມງົວ | nomngo | susu | 3 |
 | 1154 | ນົມສົ້ມ | nomsom | yoghurt | 999999 |
-| 1155 | ນິ້ວ | nio | inci | 29 |
+| 1155 | ນົວ | no | enak · lezat · sedap | 999999 |
 | 1156 | ນິວ ໄຕ້ຫວັນ ໂດລ່າ | nio taiwan dola | dolar baru taiwan | 999999 |
 | 1157 | ນີ້ວກາງ | niwkang | jari tengah | 999999 |
 | 1158 | ນິວຊີແລນ | niwasilaen | selandia baru | 204 |
@@ -1167,13 +1167,13 @@
 | 1161 | ນິ້ວຊີ້ໄປຊ້າຍ | nivxiaipxagn | menunjuk ke arah kiri | 999999 |
 | 1162 | ນວດໜ້າ | nuatna | pijat wajah | 999999 |
 | 1163 | ນິ້ວມື | niomue | jari | 5 |
-| 1164 | ນີວຢອກ | niyok | baru | 999999 |
+| 1164 | ນິວຢອກ | nioyok | new york | 999999 |
 | 1165 | ນີວຢອກຊິຕິ | niyokasiti | baru | 999999 |
 | 1166 | ນິວເຈີຊີ | niochesi | baru | 999999 |
 | 1167 | ນິວເດລີ | niodeli | new delhi | 2 |
 | 1168 | ນິວເມັກຊິໂກ | niomekasiko | baru | 999999 |
 | 1169 | ນອກແວ | nokwae | norwegia | 4 |
-| 1170 | ນອ້ງ | nong | saudara | 2 |
+| 1170 | ນ້ອງ | nong | saudara · saudara perempuan | 999999 |
 | 1171 | ນ້ອງຊາຍ | nongsai | abang | 10 |
 | 1172 | ນ້ອງສາວ | nongsao | adik perempuan | 10 |
 | 1173 | ນ້ອຍ | noi | kecil | 999999 |
@@ -1199,7 +1199,7 @@
 | 1193 | ນາງຟ້າເດັກ | nangfadek | malaikat bayi | 999999 |
 | 1194 | ນາງລະຄອນ | nanglakhon | aktor | 999999 |
 | 1195 | ນ້ຳຈິ້ມ | nachim | saus | 999999 |
-| 1196 | ນ້ຳຊາ | nasa | teh | 999999 |
+| 1196 | ນ້ໍາຊາ | nasa | teh · ca | 999999 |
 | 1197 | ນາຍຄູ | naikhu | guru | 1 |
 | 1198 | ນາຍຊ່າງ | naisang | insinyur | 1 |
 | 1199 | ນາຍພາສາ | naiphasa | juru bahasa | 2 |
@@ -1216,7 +1216,7 @@
 | 1210 | ນ້ຳນົມ | nanm | susu | 3 |
 | 1211 | ນ້ຳບໍ່ | nap | sumur | 999999 |
 | 1212 | ນ້ຳບວກ | nabuak | genangan air | 999999 |
-| 1213 | ນ້ຳປາ | noapa | ikan | 999999 |
+| 1213 | ນໍ້າປາ | noapa | kecap ikan | 999999 |
 | 1214 | ນ້ຳພຸ | naphu | air mancur | 4 |
 | 1215 | ນໍ້າພຸຮ້ອນ | naphuhon | sumber air panas | 4 |
 | 1216 | ນາມ | nam | nama | 999999 |
@@ -1267,7 +1267,7 @@
 | 1261 | ບັງຄລາເທດ ຕາກາ | bangkhlathed taka | taka bangladesh | 999999 |
 | 1262 | ບັ້ງຫີດ | bangit | pipa | 999999 |
 | 1263 | ບູຈີເນັດ | buchinet | bugis | 999999 |
-| 1264 | ບໍ່ດີ | bdi | jelek | 999999 |
+| 1264 | ບັດ | bat | saat · kartu pos · kartu | 999999 |
 | 1265 | ບຶດດຽວ | buddyv | saat | 999999 |
 | 1266 | ບັດປະ | badpa | kartu | 4 |
 | 1267 | ບົດສຳພາດ | botsaphat | wawancara | 4 |
@@ -1365,7 +1365,7 @@
 | 1359 | ບໍ່ເປັນຫຍັງ | boepanhgnang | tidak apa-apa | 999999 |
 | 1360 | ບໍ່ແຂງແຮງ | bkhaenghaeng | lemah | 4 |
 | 1361 | ບໍ່ແມ່ນໂຕເລກ | bmaentolek | nan | 999999 |
-| 1362 | ປີ | pi | tahun | 999999 |
+| 1362 | ປຶ | pu | bodoh · goblok | 999999 |
 | 1363 | ປີກ | ປີກ | sayap | 84 |
 | 1364 | ປີກາຍ | pikagn | tahun lalu | 44 |
 | 1365 | ປັງ | pang | roti | 4 |
@@ -1376,12 +1376,12 @@
 | 1370 | ປິດລຳໂພງ | pidloaophng | speaker mati | 999999 |
 | 1371 | ປັດສະປໍ | padsapo | paspor | 999999 |
 | 1372 | ປັດສາວະ | padsava | air seni | 999999 |
-| 1373 | ປືນ | pun | senapan | 999999 |
+| 1373 | ປີນີ້ | pini | tahun ini | 999999 |
 | 1374 | ປັນຈາບ | panchab | punjabi | 4 |
 | 1375 | ປືນພົກ | punphok | pistol | 999999 |
 | 1376 | ປືນສັ້ນ | punsan | pistol | 1 |
 | 1377 | ປືນໃຫຍ່ | punaihgn | meriam | 11 |
-| 1378 | ປຶ້ມ | pum | buku | 18 |
+| 1378 | ປຸ່ມ | poum | kancing | 999999 |
 | 1379 | ປຸ່ມຂຶ້ນ | poumkhun | tombol naik | 999999 |
 | 1380 | ປຸ່ມຂຶ້ນໄວ | poumkhunaiv | tombol naik cepat | 999999 |
 | 1381 | ປຶ້ມຂຽນ | pumkhyn | buku | 999999 |
@@ -1544,8 +1544,8 @@
 | 1538 | ປີເປີເຊຍ | piepiexgn | ap | 999999 |
 | 1539 | ປີແສງ | piesng | tahun cahaya | 6 |
 | 1540 | ປີໃໝ່ | piaihm | baru | 999999 |
-| 1541 | ຜູ້ | phu | dia | 999999 |
-| 1542 | ຜູກ | ຜູກ | ikat | 137 |
+| 1541 | ຜີ | phi | hantu · setan | 999999 |
+| 1542 | ຜັກ | phak | sayuran | 999999 |
 | 1543 | ຜູ້ກໍ່ການຮ້າຍ | phukkanhay | teroris | 64 |
 | 1544 | ຜັກທຽມ | phakthym | bawang putih | 999999 |
 | 1545 | ຜັກບົວ | phakabo | bawang | 999999 |
@@ -1590,7 +1590,7 @@
 | 1584 | ຜູ້ໃດ | ຜູ້ໃດ | siapa | 999999 |
 | 1585 | ຝັກ | fak | polong | 999999 |
 | 1586 | ຝັກບົ່ວອາບນໍ້າ | fakbwabonา | shower | 999999 |
-| 1587 | ຝົນ | ຝົນ | hujan | 999999 |
+| 1587 | ຝຸ່ນ | fun | bubuk · serbuk | 999999 |
 | 1588 | ຝຣັ່ງ | frang | prancis | 223 |
 | 1589 | ຝອຍທາສີ | foithasi | kuas | 999999 |
 | 1590 | ຝະລັ່ງ | falang | bahasa perancis | 999999 |
@@ -1600,7 +1600,7 @@
 | 1594 | ຝ່າມືນີ້ວຊີ້ຂຶ້ນ | famuensikhuen | menunjuk ke atas | 999999 |
 | 1595 | ຝາແຝດ | fafaet | kembar | 8 |
 | 1596 | ຝຽກລັງ | fyklang | finlandia | 999999 |
-| 1597 | ພູ | ພູ | gunung | 999999 |
+| 1597 | ພໍ່ | ph | ayah · bapak · ayahanda | 999999 |
 | 1598 | ພ. | ph. | rab | 34 |
 | 1599 | ພ.ພ. | ph.ph. | mei | 999999 |
 | 1600 | ພ.ສ. | ph.s. | be | 999999 |
@@ -1608,13 +1608,13 @@
 | 1602 | ພັກຜ່ອນ | phakphon | beristirahat | 16 |
 | 1603 | ພິກໄທ | ພິກໄທ | hitam | 999999 |
 | 1604 | ພໍ່ຄົວ | phakho | koki | 3 |
-| 1605 | ພຸດ | ພຸດ | tahu | 999999 |
+| 1605 | ພິດ | phit | bisa · racun · sekop | 999999 |
 | 1606 | ພິດຊາ | phitsa | pizza | 999999 |
 | 1607 | ພຸດທະ | phuttha | buddha | 5 |
 | 1608 | ພຶດສະພາ | phuetsapha | mei | 61 |
 | 1609 | ພູຖານ | phuthan | bhutan | 999999 |
 | 1610 | ພິທີໄຫວ້ພະຈັນ | phithiaiphachan | perayaan bulan | 999999 |
-| 1611 | ພຸ້ນ | ພຸ້ນ | itu | 999999 |
+| 1611 | ພົນ | phon | tentara | 999999 |
 | 1612 | ພົນລະກາຍ | phonlakai | tentara | 999999 |
 | 1613 | ພົນລະຂັນ | phonlakhan | tentara | 999999 |
 | 1614 | ພົນລະເມືອງ | phonlamueang | warga negara | 112 |
@@ -1638,7 +1638,7 @@
 | 1632 | ພອນເທຍນັກ | phontheynak | pontianak | 999999 |
 | 1633 | ພອລທູໂກ | phonthuko | portugal | 999999 |
 | 1634 | ພະຄິດ | phakhit | kristus | 999999 |
-| 1635 | ພະຄຳພີ | phakhaphi | alkitab | 1 |
+| 1635 | ພະຄໍາພີ | phakhaphi | injil · alkitab | 999999 |
 | 1636 | ພະຈິກ | phachik | november | 61 |
 | 1637 | ພະຈັນສ້ຽວ ແລະ ດາວ | phachansyv ela dav | bintang dan bulan | 999999 |
 | 1638 | ພະຍຸ | phayu | badai | 86 |
@@ -1797,7 +1797,7 @@
 | 1791 | ຟ້າຮ້ອງ | fahong | guntur | 1 |
 | 1792 | ຟ້າເຫລື້ອມ | faheluem | petir | 999999 |
 | 1793 | ຟ້າແມບ | famaep | petir | 2 |
-| 1794 | ມື | ມື | tangan | 999999 |
+| 1794 | ມີ | mi | ada · punya | 999999 |
 | 1795 | ມ.ກ. | m.k. | jan | 999999 |
 | 1796 | ມິ.ຖ. | mi.th. | jun | 999999 |
 | 1797 | ມ.ນ. | m.n. | mar | 999999 |
@@ -1815,7 +1815,7 @@
 | 1809 | ມົງໂກນ | mongkon | mongolia | 1 |
 | 1810 | ມົງໂກລີ | mongkoli | mongolia | 999999 |
 | 1811 | ມີຈີ | michi | meiji | 1 |
-| 1812 | ມີດ | ມີດ | pisau | 999999 |
+| 1812 | ມູດ | mut | air seni · air kencing · air kemih | 999999 |
 | 1813 | ມີດຕັດ | mittat | gunting | 999999 |
 | 1814 | ມຸດຕະ | mutta | air seni | 999999 |
 | 1815 | ມິດຕະພາບ | mittaphap | persahabatan | 7 |
@@ -1877,7 +1877,7 @@
 | 1871 | ມະຫາໄພ | mahaphai | takut | 999999 |
 | 1872 | ມະເຫສີ | mahesi | ratu | 999999 |
 | 1873 | ມະເຮັງ | maheng | kanker | 6 |
-| 1874 | ມາ | ມາ | datang | 999999 |
+| 1874 | ມ້າ | ma | kuda · wu · bangku | 999999 |
 | 1875 | ມາກ ເຢຍລະມັນ | mak yeylaman | mark jerman | 999999 |
 | 1876 | ມາກ ເຢຍລະມັນ ຕາເວັນອອກ | mak yeylaman tawenok | mark jerman timur | 999999 |
 | 1877 | ມາກາຊາຣ | makasan | makasar | 999999 |
@@ -1886,21 +1886,21 @@
 | 1880 | ມາດຣິດ | matrit | madrid | 1 |
 | 1881 | ມາດູລາ | madula | madura | 999999 |
 | 1882 | ມາດາກາສກາ | madakasaka | madagaskar | 999999 |
-| 1883 | ມານ | man | hamil | 1024 |
+| 1883 | ມ່ານ | man | tirai · tabir | 999999 |
 | 1884 | ມ້ານັ່ງ | manang | bangku | 999999 |
 | 1885 | ມານດາຣ | mandan | mandar | 999999 |
 | 1886 | ມານີລາ | manila | manila | 999999 |
 | 1887 | ມາບາ | maba | maba | 3 |
 | 1888 | ມ້າມ | mam | limpa | 2 |
 | 1889 | ມາຣິ | mari | mari | 28 |
-| 1890 | ມາລິ | mali | mali | 19 |
+| 1890 | ມ້າລໍ | mal | keledai | 999999 |
 | 1891 | ມາລົກ | malok | maroko | 999999 |
 | 1892 | ມາລາ | mala | mahkota | 29 |
 | 1893 | ມ້າລາຍ | malai | zebra | 999999 |
 | 1894 | ມາລາວີ | malao | malawi | 6 |
 | 1895 | ມາສລາ | masla | mesra | 999999 |
 | 1896 | ມາຮອດ | mahot | tiba | 54 |
-| 1897 | ມາເກົາ | makao | makau | 1 |
+| 1897 | ມາເກົ້າ | makao | makau · makau sar tiongkok | 999999 |
 | 1898 | ມາເກົ້າ ເຂດປົກຄອງພິເສດ ຈີນ | maekoa ekhdpokkhngphiesd chin | makau sar tiongkok | 999999 |
 | 1899 | ມາເລ | male | melayu | 19 |
 | 1900 | ມາເລເຊຍ | malesoei | malaysia | 18 |
@@ -1917,7 +1917,7 @@
 | 1911 | ຢອດນໍ້າ | yotna | tetesan air | 1 |
 | 1912 | ຢອດເຫື່ອ | yothuea | keringat | 999999 |
 | 1913 | ຢູອາແອວແບບສົມບູນ | yuaaeobaepasombun | url absolut | 999999 |
-| 1914 | ຢ່າ | ຢ່າ | tidak | 999999 |
+| 1914 | ຢາ | ya | obat · pengobatan | 999999 |
 | 1915 | ຢາກ | yak | ingin | 129 |
 | 1916 | ຢາກເຂົ້າ | yakkhao | kelaparan | 999999 |
 | 1917 | ຢາງລົດ | yangalot | ban | 6 |
@@ -1954,9 +1954,9 @@
 | 1948 | ຣາຊິນີ | rasini | ratu | 2 |
 | 1949 | ຣາຊາທິປະໄຕ | raxathipaait | monarki | 1 |
 | 1950 | ຣາສດອນ | rasoton | bangsa | 999999 |
-| 1951 | ລໍ | l | menunggu | 206 |
+| 1951 | ລໍ້ | l | gerobak tangan | 999999 |
 | 1952 | ລ/ກມ | l/akom | liter per kilometer | 999999 |
-| 1953 | ລູກ | ລູກ | anak | 999999 |
+| 1953 | ລັກ | lak | mencuri · curi | 999999 |
 | 1954 | ລູກກະແຈ | lukkachae | kunci | 999999 |
 | 1955 | ລູກກະແຈເກົ່າ | lukkachaekao | kunci antik | 999999 |
 | 1956 | ລູກຊີ້ນປາ | loukxinpa | naruto | 999999 |
@@ -1984,7 +1984,7 @@
 | 1978 | ລູກແຝດ | lukfaet | kembar | 999999 |
 | 1979 | ລູກໂປ່ງຄຳເວົ້າຊ້າຍ | loukopngkhoaevoaxagn | gelembung ucapan kiri | 999999 |
 | 1980 | ລູກໂປ່ງໃຈຮ້າຍຂວາ | loukopngaichhagnkhva | gelembung marah kanan | 999999 |
-| 1981 | ລິງ | ling | shen | 66 |
+| 1981 | ລີງ | ling | monyet · kera | 999999 |
 | 1982 | ລີງກໍລີລາ | lingoklila | gorila | 999999 |
 | 1983 | ລິງຄະ | lingkha | burung | 999999 |
 | 1984 | ລີງປິດຕາ | lingpidta | tidak melihat | 999999 |
@@ -1992,7 +1992,7 @@
 | 1986 | ລິງປິດຫູ | lingpidhou | tidak mendengar | 999999 |
 | 1987 | ລົງຮາກ | longhak | muntah | 999999 |
 | 1988 | ລໍ້ຊຸກ | lsuk | gerobak tangan | 999999 |
-| 1989 | ລົດ | ລົດ | mobil | 999999 |
+| 1989 | ລັດ | lat | negara | 999999 |
 | 1990 | ລົດກະບະ | lotkaba | pikap | 6 |
 | 1991 | ລົດຂົນສົ່ງ | lotkhanasong | truk pengiriman | 3 |
 | 1992 | ລົດຄົນເຈັບ | lotkhonchep | ambulan | 999999 |
@@ -2067,7 +2067,7 @@
 | 2061 | ລະຫັດທົດສອບສະກຸນເງິນ | laatthadasopsakunngoen | kode mata uang pengujian | 999999 |
 | 2062 | ລະຫັດຜ່ານ | laatphan | kata sandi | 999999 |
 | 2063 | ລະເບີດ | labet | bom | 640 |
-| 2064 | ລ່າ | ລ່າ | buru | 112 |
+| 2064 | ລາ | la | keledai | 999999 |
 | 2065 | ລາກ່ອນເດ | lakonde | selamat jalan | 999999 |
 | 2066 | ລຳຄອງ | lakhong | kanal | 999999 |
 | 2067 | ລາຄາ | ລາຄາ | harga | 999999 |
@@ -2187,19 +2187,19 @@
 | 2181 | ວຽດນາມ | vydnam | vietnam | 5 |
 | 2182 | ວຽນນາ | vynna | wina | 5 |
 | 2183 | ວຽນຫົວ | vynhov | pusing | 999999 |
-| 2184 | ສູ | ສູ | kalian | 5 |
+| 2184 | ສໍ | s | pensil · potlot | 999999 |
 | 2185 | ສ. | s. | sab | 116 |
-| 2186 | ສຸກ | suk | venus | 248 |
+| 2186 | ສົກ | sok | mencuri · curi | 999999 |
 | 2187 | ສັກດາ | ສັກດາ | nama | 999999 |
 | 2188 | ສັກຕະ | sakta | bahasa sansekerta | 1 |
 | 2189 | ສັກສີ | saksi | martabat | 4 |
 | 2190 | ສຸກສັນວັນເກີດ | suksanwanket | selamat ulang tahun | 999999 |
 | 2191 | ສກອດ | sokot | skotlandia | 999999 |
 | 2192 | ສຸຂະພາບ | sukhaphab | kesehatan | 119 |
-| 2193 | ສີຂາວ | sikhao | putih | 8 |
+| 2193 | ສໍຂາວ | skhao | kapur tulis · kapur | 999999 |
 | 2194 | ສີຂຽວ | sikhyv | hijau | 25 |
 | 2195 | ສີຄີມກ້ອນ | sikhimkon | es krim | 999999 |
-| 2196 | ສູງ | ສູງ | tinggi | 999999 |
+| 2196 | ສິ່ງ | sing | hal · barang · benda | 999999 |
 | 2197 | ສິງກະໂປ | singkaop | singapura | 24 |
 | 2198 | ສິງກະໂປ ໂດລ່າ | singkaop odla | dolar singapura | 999999 |
 | 2199 | ສັງການ | sangkan | sampah | 2 |
@@ -2223,7 +2223,7 @@
 | 2217 | ສັດລ້ຽງລູກດ້ວຍນົມ | sadlyngloukdvgnnom | hewan menyusui | 3 |
 | 2218 | ສໍດໍາ | sada | pensil | 999999 |
 | 2219 | ສີທາສົບ | sithasop | lipstik | 999999 |
-| 2220 | ສັ້ນ | ສັ້ນ | pendek | 999999 |
+| 2220 | ສົ້ນ | son | kaki · tumit | 999999 |
 | 2221 | ສິນຄ້າຂົນສົ່ງ | sinkhakhanasong | kargo | 999999 |
 | 2222 | ສັນຊາດ | sansat | kependudukan | 47 |
 | 2223 | ສັນຍາລັກ | sanyalak | simbol | 13 |
@@ -2241,7 +2241,7 @@
 | 2235 | ສິນບົນ | sinpn | suap | 16 |
 | 2236 | ສິນລະປິນ | sinlapin | seniman | 5 |
 | 2237 | ສິນລະປະ | sinlapa | seni | 14 |
-| 2238 | ສິບ | ສິບ | sepuluh | 999999 |
+| 2238 | ສູບ | sup | pompa · merokok | 999999 |
 | 2239 | ສັບປັນຍາ | sabpangna | bijak | 999999 |
 | 2240 | ສັບພະນາມ | sapphanam | kata ganti | 999999 |
 | 2241 | ສີບົວ | sibo | merah muda | 2 |
@@ -2262,7 +2262,7 @@
 | 2256 | ສຸພັນ | suphan | emas | 999999 |
 | 2257 | ສຸພາບ | suphab | sopan | 9 |
 | 2258 | ສີຟ້າ | ສີຟ້າ | biru | 999999 |
-| 2259 | ສົ້ມ | ສົ້ມ | asam | 999999 |
+| 2259 | ສົມ | som | biksu | 999999 |
 | 2260 | ສມຸດບັນທຶກ | samutbanthuek | buku harian | 999999 |
 | 2261 | ສມຕິພາປ | smtiphap | kedamaian | 999999 |
 | 2262 | ສມຸບັນຊີ | smubansi | akuntan | 999999 |
@@ -2274,7 +2274,7 @@
 | 2268 | ສລາຕັນ | slatan | topan | 999999 |
 | 2269 | ສວຍ | ສວຍ | cantik | 999999 |
 | 2270 | ສວດ | suat | berdoa | 24 |
-| 2271 | ສວນ | suan | taman | 469 |
+| 2271 | ສວັນ | swan | langit | 999999 |
 | 2272 | ສວນສັດ | suansat | kebun binatang | 14 |
 | 2273 | ສວນສາທາ | suansatha | taman | 14 |
 | 2274 | ສ້ວມຖ່າຍ | suamthai | kamar mandi | 999999 |
@@ -2410,7 +2410,7 @@
 | 2404 | ສີແດງ | ສີແດງ | merah | 999999 |
 | 2405 | ສີ່ໂມງ | simong | jam empat tepat | 999999 |
 | 2406 | ສີ່ໂມງເຄິ່ງ | simongkhoeng | jam setengah lima | 999999 |
-| 2407 | ຫູ | ຫູ | telinga | 999999 |
+| 2407 | ຫໍ | h | istana · menara | 999999 |
 | 2408 | ຫົກ | ຫົກ | enam | 999999 |
 | 2409 | ຫົກສິບ | kasip | enam puluh | 10 |
 | 2410 | ຫົກໂມງ | okmong | jam enam tepat | 999999 |
@@ -2424,10 +2424,10 @@
 | 2418 | ຫຍິບ | ຫຍິບ | jahit | 138 |
 | 2419 | ຫຍ້າ | ຫຍ້າ | rumput | 999999 |
 | 2420 | ຫຼທ | hlth | pm | 2 |
-| 2421 | ຫຼິ້ນ | ຫຼິ້ນ | bermain | 999999 |
+| 2421 | ໜູ | nu | tikus · tikus putih · zi | 999999 |
 | 2422 | ຫນັກ | ຫນັກ | berat | 999999 |
 | 2423 | ໜັງ | ໜັງ | kulit | 62 |
-| 2424 | ໜັງສື | ໜັງສື | buku | 999999 |
+| 2424 | ຫນັງສື | nangsue | buku · huruf · kitab | 999999 |
 | 2425 | ໜັງສັດ | nangsat | kulit | 1 |
 | 2426 | ໜັງສືຜ່ານແດນ | nangsuephandaen | paspor | 999999 |
 | 2427 | ໜັງສືພິມ | nangsuephim | koran | 100 |
@@ -2445,10 +2445,10 @@
 | 2439 | ໜ່ວຍກະແຈເປີດຢູ່ | hnvgnkaechepidyou | gembok terbuka | 999999 |
 | 2440 | ໜ່ວຍໂລກທີ່ສະແດງອາເມລິກາ | nuailokthisadaengamelika | bola dunia amerika | 999999 |
 | 2441 | ຫນວດຄາງ | nuatkhang | jenggot | 999999 |
-| 2442 | ໜອງ | ໜອງ | kolam | 999999 |
+| 2442 | ຫນອງ | nong | danau · telaga · tanah rawa | 999999 |
 | 2443 | ໜ່ອຍນຶ່ງ | noinueng | sedikit | 999999 |
 | 2444 | ໜອນ | ໜອນ | cacing | 50 |
-| 2445 | ໜາ | ໜາ | tebal | 999999 |
+| 2445 | ຫນ້າ | na | halaman · muka · laman | 999999 |
 | 2446 | ໜາກກ້ວຍ | nakakuai | pisang | 999999 |
 | 2447 | ໜ້າກັງວົນ | nakangawon | wajah khawatir | 2 |
 | 2448 | ໜ້າກັງວົນເຫື່ອຕົກ | nakangawonhueatok | wajah ketakutan berkeringat | 999999 |
@@ -2527,12 +2527,12 @@
 | 2521 | ຫຸບເຂົາ | upkhao | lembah | 3 |
 | 2522 | ຫີບເດິນທາງ | ipdoenthang | koper | 999999 |
 | 2523 | ຫໍພິພິດຕະພັນ | phiphittaphan | museum | 8 |
-| 2524 | ໝີ | ໝີ | matahari | 999999 |
+| 2524 | ໝີ່ | mi | mi · mie · semacam bihun | 999999 |
 | 2525 | ຫມຶກ | muek | tinta | 999999 |
 | 2526 | ຫມັດ | mat | tinju | 3 |
 | 2527 | ໝຸດປັກຫົວມົນ | hmoudpakhovmon | paku penanda bulat | 999999 |
 | 2528 | ໝື່ນ | ໝື່ນ | sepuluh | 999999 |
-| 2529 | ໝູ່ບ້ານ | ໝູ່ບ້ານ | desa | 999999 |
+| 2529 | ຫມູ່ບ້ານ | muban | kampung | 999999 |
 | 2530 | ໝໍປົວແຂ້ວ | hmopovekhv | dokter gigi | 999999 |
 | 2531 | ໝູປ່າ | hmoupa | babi hutan | 999999 |
 | 2532 | ໝຸ່ມ | ໝຸ່ມ | tumpul | 192 |
@@ -2547,14 +2547,14 @@
 | 2541 | ໝອກລົງ | moklong | berkabut | 999999 |
 | 2542 | ໝອນ | mon | bantal | 999999 |
 | 2543 | ຫິມະ | ຫິມະ | salju | 164 |
-| 2544 | ຫມາ | ຫມາ | anjing | 999999 |
+| 2544 | ໝາ | ma | anjing · xu | 999999 |
 | 2545 | ໝາກກ້ວຍ | makkuai | pisang | 999999 |
 | 2546 | ໝາກກ້ຽງນ້ອຍ | hmakkyngngn | jeruk | 999999 |
 | 2547 | ໝາກຂາມ | makkham | asam jawa | 999999 |
 | 2548 | ໝາກງາ | maknga | wijen | 999999 |
 | 2549 | ໝາກຖົ່ວ | maktho | kacang | 1 |
 | 2550 | ຫມາກນັດ | maknat | nanas | 999999 |
-| 2551 | ຫມາກນາວ | maknao | nipis | 999999 |
+| 2551 | ໝາກນາວ | maknao | lemon · jeruk lemon | 999999 |
 | 2552 | ຫມາກປົ່ມ | hmakpom | apel | 999999 |
 | 2553 | ໝາກປູມເປົ້າ | hmakpoumepoa | balon | 999999 |
 | 2554 | ໝາກຜົນ | makaphon | buah | 3 |
@@ -2592,7 +2592,7 @@
 | 2586 | ໝາກໄມ້ | ໝາກໄມ້ | buah | 54 |
 | 2587 | ຫມາຈອກ | machok | rubah | 999999 |
 | 2588 | ໝາຍເລກປະຈຳຕົວ | hmagnelkpachoatov | id dalam kotak | 999999 |
-| 2589 | ຫມາປ່າ | hmapa | serigala | 999999 |
+| 2589 | ໝາປ່າ | hmapa | serigala · wajah serigala | 999999 |
 | 2590 | ໝາໄນ | manai | serigala | 999999 |
 | 2591 | ໝູ່ເກາະ ບຣິທິຊ ເວີຈິນ | muko brithit wechin | kepulauan virgin inggris | 999999 |
 | 2592 | ໝູ່ເກາະຄຸກ | mukokhuk | kepulauan cook | 999999 |
@@ -2616,9 +2616,9 @@
 | 2610 | ຫລານ | lan | cucu | 13 |
 | 2611 | ຫລານຊາຍ | lansai | cucu | 4 |
 | 2612 | ຫລານສາວ | lansao | cucu | 4 |
-| 2613 | ຫວີ | ຫວີ | tangan | 999999 |
+| 2613 | ຫົວ | o | kepala · hulu · tertawa | 999999 |
 | 2614 | ຫົວກາລົດ | okalot | wortel | 999999 |
-| 2615 | ຫວັງ | wang | harap | 240 |
+| 2615 | ຫ່ວງ | uang | untaian bergelombang | 999999 |
 | 2616 | ຫ່ວງຄູ່ | uangkhu | untaian bergelombang ganda | 999999 |
 | 2617 | ຫວຍ | huai | lotre | 18 |
 | 2618 | ຫວັດ | ຫວັດ | dingin | 999999 |
@@ -2650,7 +2650,7 @@
 | 2644 | ຫົວໃຈສີແດງ | ochaisidaeng | hati merah | 999999 |
 | 2645 | ຫົວໃຈເປັ່ງປະກາຍ | hovaichepangpakagn | hati bersinar | 999999 |
 | 2646 | ຫົວໃຈແຕກ | ochaitaek | hati patah | 999999 |
-| 2647 | ຫັອງ | ang | ruang | 1 |
+| 2647 | ຫ້ອງ | ong | kamar · bilik | 999999 |
 | 2648 | ຫ້ອງການໄປສະນີ | hngkanaipsani | kantor pos | 3 |
 | 2649 | ຫ້ອງການໄປສະນີຍີ່ປຸ່ນ | hngkanaipsanignipoun | kantor pos jepang | 999999 |
 | 2650 | ຫ້ອງນອນ | ongnon | ruang tidur | 6 |
@@ -2693,7 +2693,7 @@
 | 2687 | ອັກເມເນັຽ | akemenay | armenia | 999999 |
 | 2688 | ອັກແລນ | aklaen | auckland | 999999 |
 | 2689 | ອີຄົວໂຕຣຽວ ກີນີ | ikhovotryv kini | guinea ekuatorial | 999999 |
-| 2690 | ອື່ງ | ueng | katak | 999999 |
+| 2690 | ອົງ | ong | batang tubuh · tubuh | 999999 |
 | 2691 | ອັງກິດ | angkit | inggris | 434 |
 | 2692 | ອັງກິດກາງ | angkitkang | inggris abad pertengahan | 999999 |
 | 2693 | ອັງກິດໂບຮານ | angkitbohan | inggris kuno | 999999 |
@@ -2783,7 +2783,7 @@
 | 2777 | ອະພິທານ | aphithan | kamus | 999999 |
 | 2778 | ອະເມລິກາ | amelika | amerika | 3 |
 | 2779 | ອະໄພ | aphai | maaf | 8 |
-| 2780 | ອາ | a | bibi | 3102 |
+| 2780 | ອ່າ | a | teluk | 999999 |
 | 2781 | ອາ. | a. | min | 5 |
 | 2782 | ອາກຊັງຕີນ | aksangtin | argentina | 999999 |
 | 2783 | ອາກາດ | akat | cuaca | 379 |
@@ -2810,7 +2810,7 @@
 | 2804 | ອາຊຽນ | axyn | asean | 9 |
 | 2805 | ອາຊີໃຕ້ | asitai | asia selatan | 2 |
 | 2806 | ອາຊີໄຕ້ | asitai | asia bagian selatan | 999999 |
-| 2807 | ອາຍຸ | ອາຍຸ | usia | 999999 |
+| 2807 | ອ້າຍ | ai | abang · saudara | 999999 |
 | 2808 | ອາຍນ້ຳ | aina | uap | 5 |
 | 2809 | ອາຍໄຕ້ | aitai | gas | 999999 |
 | 2810 | ອາດຈະ | atcha | barangkali | 278 |
@@ -2886,7 +2886,7 @@
 | 2880 | ຮັງເຜິ້ງ | hangphoeng | sarang lebah | 999999 |
 | 2881 | ຮີດ | hid | setrika | 21 |
 | 2882 | ຮູດັງ | hudang | lubang hidung | 999999 |
-| 2883 | ຮັບ | hap | menyambut | 2958 |
+| 2883 | ຮົບ | hop | tarung · serang | 999999 |
 | 2884 | ຮູບຈັດຕຸລັດ | hupchattulat | persegi | 999999 |
 | 2885 | ຮູບດາວຫຼົກຫຼ່ຽມ | houbdavhlokhlym | bintang david | 999999 |
 | 2886 | ຮູບບັດ | hupbat | kartu pos | 999999 |
@@ -2907,7 +2907,7 @@
 | 2901 | ຮວງເຂົ້າ | huangkhao | padi | 999999 |
 | 2902 | ຮູ້ສຶກ | husuek | merasa | 82 |
 | 2903 | ຮອກ | hok | bajing | 11 |
-| 2904 | ຮອກກີ້ | hokki | hoki | 12 |
+| 2904 | ຮັອກກີ | hakki | hoki lapangan | 999999 |
 | 2905 | ຮ້ອງ | ຮ້ອງ | nyanyi | 141 |
 | 2906 | ຮອງກົງ | hongkng | hong kong | 7 |
 | 2907 | ຮອງກົງ ເຂດປົກຄອງພິເສດ ຈີນ | hngkong ekhdpokkhngphiesd chin | hong kong sar tiongkok | 999999 |
@@ -2939,7 +2939,7 @@
 | 2933 | ຮາໄວອຽນ | haaivyn | hawaii | 999999 |
 | 2934 | ຮຽນ | hyn | belajar | 276 |
 | 2935 | ເກີ | ເກີ | hati | 999999 |
-| 2936 | ເກີ່ງ | keng | setengah | 999999 |
+| 2936 | ເກີ້ງ | keng | kap lampu · tirai · tabir | 999999 |
 | 2937 | ເກີດ | ket | lahir | 1583 |
 | 2938 | ເກັດຫິມະ | ketima | keping salju | 999999 |
 | 2939 | ເກີບ | ເກີບ | sepatu | 999999 |
@@ -2952,7 +2952,7 @@
 | 2946 | ເກຣັກ | kerak | yunani | 14 |
 | 2947 | ເກືອ | ເກືອ | garam | 155 |
 | 2948 | ເກືອບ | kueap | hampir | 212 |
-| 2949 | ເກົ້າ | ເກົ້າ | sembilan | 999999 |
+| 2949 | ເກົ່າ | kao | lama · sebelumnya | 999999 |
 | 2950 | ເກົ້າສິບ | kaosip | sembilan puluh | 2 |
 | 2951 | ເກົາຫຼີ | ekoahli | korea | 58 |
 | 2952 | ເກົາຫລີ | kaoli | korea | 44 |
@@ -2977,7 +2977,7 @@
 | 2971 | ເຂັມທິດ | khemthit | kompas | 2 |
 | 2972 | ເຂື່ອນ | khuean | bendungan | 30 |
 | 2973 | ເຂືອຫຳມ້າ | khueahama | terong | 999999 |
-| 2974 | ເຂົ່າ | ເຂົ່າ | lutut | 82 |
+| 2974 | ເຂົ້າ | khao | beras · masuk · padi | 999999 |
 | 2975 | ເຂົ້າຈີ່ | khaochi | roti | 2 |
 | 2976 | ເຂົ້າຈ້າວ | khaochao | padi | 999999 |
 | 2977 | ເຂົ້າບະເລ | khaobale | gandum | 999999 |
@@ -3033,7 +3033,7 @@
 | 3027 | ເຄື່ອງໝາຍລົບ | khueangmailop | tanda pengurangan tebal | 999999 |
 | 3028 | ເຄື່ອງໝາຍຫານ | khueangmaihan | tanda pembagian tebal | 999999 |
 | 3029 | ເຄື່ອນທີ່ໄວ | khueanthiwai | berlari | 999999 |
-| 3030 | ເຄົາ | khao | jenggot | 64 |
+| 3030 | ເຄົ້າ | khao | burung hantu | 999999 |
 | 3031 | ເຄົ້າແມວ | khaomaeo | hantu | 999999 |
 | 3032 | ເງິນ | ເງິນ | uang | 999999 |
 | 3033 | ເງິນກີບ | ເງິນກີບ | kip | 999999 |
@@ -3068,7 +3068,7 @@
 | 3062 | ເຊັກ | sek | ceko | 21 |
 | 3063 | ເຊັກກີ | sekki | ceko | 999999 |
 | 3064 | ເຊັດ | ເຊັດ | hapus | 133 |
-| 3065 | ເຊັນ | sen | chen | 265 |
+| 3065 | ເຊີນ | sen | mengundang | 999999 |
 | 3066 | ເຊນ ມາທິນ | sen mathin | saint martin | 999999 |
 | 3067 | ເຊນ ລູເຊຍ | sen lusoei | saint lucia | 2 |
 | 3068 | ເຊນ ເຮເລນາ | sen helena | saint helena | 999999 |
@@ -3144,7 +3144,7 @@
 | 3138 | ເຕຣີກເມນິສະຖານ | terikmenisathan | turkmenistan | 999999 |
 | 3139 | ເຕຣານ | teran | teheran | 5 |
 | 3140 | ເຕະບານ | teะban | sepak bola | 43 |
-| 3141 | ເຕົາ | tao | oven | 10 |
+| 3141 | ເຕົ່າ | tao | penyu | 999999 |
 | 3142 | ເຕົ້ານົມເດັກ | taonmdek | botol bayi | 999999 |
 | 3143 | ເຕົາອົບ | taop | oven | 1 |
 | 3144 | ເຕົາຮູ້ | taohu | tahu | 999999 |
@@ -3159,7 +3159,7 @@
 | 3153 | ເທພີເສລີພາບ | thephiseliphab | patung liberty | 999999 |
 | 3154 | ເທວະ | thewa | malaikat | 1 |
 | 3155 | ເທວະດາ | thewada | malaikat | 1 |
-| 3156 | ເທົ່າ | ເທົ່າ | abu | 168 |
+| 3156 | ເທົ້າ | thao | kaki | 999999 |
 | 3157 | ເນີຍ | nia | keju | 5 |
 | 3158 | ເນປານ | enpan | nepal | 9 |
 | 3159 | ເນຶ້ອ | ເນຶ້ອ | daging | 63 |
@@ -3189,7 +3189,7 @@
 | 3183 | ເບີແຂງ | bekhaeng | keju | 999999 |
 | 3184 | ເປີຊຽນ | epixyn | persia | 999999 |
 | 3185 | ເປຍໂນ | epgnon | keyboard musik | 2 |
-| 3186 | ເປີດ | ເປີດ | membuka | 999999 |
+| 3186 | ເປັດ | epad | bebek · itik | 999999 |
 | 3187 | ເປີດລຳໂພງ | epidloaophng | speaker nyala | 999999 |
 | 3188 | ເປີດເອກະສານ | epidekasan | folder file terbuka | 1 |
 | 3189 | ເປັນ | ເປັນ | basah | 999999 |
@@ -3213,7 +3213,7 @@
 | 3207 | ເຜົາ | ເຜົາ | bakar | 169 |
 | 3208 | ເຝີ | fe | mi | 999999 |
 | 3209 | ເຝື້ອ | fuea | awan | 1 |
-| 3210 | ເພງ | ເພງ | lagu | 999999 |
+| 3210 | ເພັງ | pheng | lagu · tembang | 999999 |
 | 3211 | ເພງຊາດ | phengsat | lagu kebangsaan | 999999 |
 | 3212 | ເພດ | phed | jenis kelamin | 308 |
 | 3213 | ເພັດຊະຫຶງ | phetsaueng | topan | 999999 |
@@ -3269,7 +3269,7 @@
 | 3263 | ເຢັຽລະມັນ | eyaylaman | jerman | 999999 |
 | 3264 | ເຢເມນ | yemen | yaman | 999999 |
 | 3265 | ເຣຈິນາ | rechina | regina | 999999 |
-| 3266 | ເລັກ | ເລັກ | kecil | 999999 |
+| 3266 | ເລກ | lek | nomor · angka · bilang | 999999 |
 | 3267 | ເລກລະຫັດປະຈໍາຕົວ | elklahadpachoatov | nomor identifikasi pribadi | 999999 |
 | 3268 | ເລກສູນ | leksun | nol | 999999 |
 | 3269 | ເລກສິບຫົກ | leksipaok | enam belas | 999999 |
@@ -3294,7 +3294,7 @@
 | 3288 | ເລີແກ | lekae | kairo | 999999 |
 | 3289 | ເວີຍ | wia | wei | 4 |
 | 3290 | ເວດມົນ | wetmn | sihir | 4 |
-| 3291 | ເວັນ | ເວັນ | hari | 999999 |
+| 3291 | ເວນ | wen | kebencian | 999999 |
 | 3292 | ເວັບເບຣົາວ໌ເຊີຣ໌ | evabebroavexir | penjelajah web | 999999 |
 | 3293 | ເວັບໄຊຕ໌ | evabaixt | situs web | 101 |
 | 3294 | ເວລສ໌ | evls | wales | 3 |
@@ -3500,7 +3500,7 @@
 | 3494 | ເສັ້ນສະແດງທີ່ຫຼຸດລົງ | esansaedngthihloudlong | bagan menurun | 999999 |
 | 3495 | ເສັ້ນສະແດງທີ່ເພີ່ມຂຶ້ນ | sensadaengthiphemkhuen | bagan meningkat | 999999 |
 | 3496 | ເສັ້ນເລືອດດຳ | senlueatda | pembuluh darah | 999999 |
-| 3497 | ເສື້ອ | ເສື້ອ | baju | 999999 |
+| 3497 | ເສືອ | suea | harimau · macan · yin | 999999 |
 | 3498 | ເສຶ້ອກັນຝົນ | sekanpn | jas hujan | 999999 |
 | 3499 | ເສື້ອກັນໜາວ | ເສື້ອກັນໜາວ | jaket | 999999 |
 | 3500 | ເສື້ອຄຸມ | sueakhum | jas hujan | 2 |
@@ -3588,7 +3588,7 @@
 | 3582 | ເຮືອໃບ | hueabai | perahu layar | 3 |
 | 3583 | ເຮືອໄວ | hueawai | perahu cepat | 2 |
 | 3584 | ເຮົາ | ເຮົາ | saya | 999999 |
-| 3585 | ແກ່ | ແກ່ | lama | 184 |
+| 3585 | ແກ້ | kae | tepat | 999999 |
 | 3586 | ແກງ | kaeng | sup | 2 |
 | 3587 | ແກນດາ | kaenda | ganda | 2 |
 | 3588 | ແກ້ມ | kaem | pipi | 999999 |
@@ -3934,7 +3934,7 @@
 | 3928 | ໄຟສັນຍານຈໍລະຈອນ | faisanyanchlachon | lampu lalu lintas | 999999 |
 | 3929 | ໄຟສັນຍານລົດຕໍາຫຼວດ | aifsangnanlodtoahlvd | lampu mobil polisi | 999999 |
 | 3930 | ໄຟສາຍ | faisai | lampu senter | 1 |
-| 3931 | ໄມ້ | ໄມ້ | ranting | 53 |
+| 3931 | ໄມ | mai | mil · mikrofon | 999999 |
 | 3932 | ໄມ້ກາງເຂນ | maikangkhen | salib latin | 1 |
 | 3933 | ໄມ້ກາງເຂນໂອທໍດັອກ | maikangkhenothadak | salib ortodoks | 999999 |
 | 3934 | ໄມ້ຄຣິກເກັດ | maikrikket | kriket | 999999 |

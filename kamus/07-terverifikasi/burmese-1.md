@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | 1 | -မ | -ma | nama | 999999 |
 | 2 | -မကြီး | -makri | besar | 999999 |
-| 3 | ကု | ku | memberi | 999999 |
+| 3 | က | ka | jika · kalau · apabila | 999999 |
 | 4 | ကိုက် | ကိုက် | datang | 122 |
 | 5 | ကုက္ကို | ku k ko | pohon | 999999 |
 | 6 | ကက္ကုကမျဉ်း | kak ku kamyaဉ်း | pohon | 999999 |
@@ -48,7 +48,7 @@
 | 42 | ကဒ | kada | kurdi | 14 |
 | 43 | ကဒ် အညွှန်း | kad anywhan | indeks kartu | 999999 |
 | 44 | ကဒ်ဖိုင် သေတ္တာ | kad pho ng se t ta | kotak file kartu | 999999 |
-| 45 | ကန့် | kan | belerang | 335 |
+| 45 | ကန် | kan | danau · telaga · virgo | 999999 |
 | 46 | ကုန် အမှတ်တံဆိပ် | ku n amhat t chi p | merek dagang | 999999 |
 | 47 | ကုန်ကုန် | ku n ku n | semua | 999999 |
 | 48 | ကနဂို | kanago | kongo | 999999 |
@@ -66,7 +66,7 @@
 | 60 | ကနေဒ အင္ဂလိပ | kane da ang gali pa | inggris kanada | 999999 |
 | 61 | ကနေဒါ | kane da | kanada | 251 |
 | 62 | ကနေဒါ ဒေါ်လာ | kane da dau la | dolar kanada | 2 |
-| 63 | ကန်း | kan | buta | 14 |
+| 63 | ကုန်း | ku n | tanah · bumi · darat | 999999 |
 | 64 | ကိန်းဘရီဂျ်ဘေး | ki n bari gy be | cambridge bay | 999999 |
 | 65 | ကပ်ကြီးသုံးပါး | kap kri su pa | tiga | 999999 |
 | 66 | ကပ်ပါး | kap pa | tidak | 999999 |
@@ -95,11 +95,11 @@
 | 89 | ကမ္ဘောဒီးယား | kam bau di ya | kamboja | 13 |
 | 90 | ကမ္ဘောဒီးယားနိုင်ငံ | kam bau di ya no ng ng | kamboja | 999999 |
 | 91 | ကမ္မဝါစာ | kam mawa ca | daun | 999999 |
-| 92 | ကွမ်း | kwam | daun | 999999 |
+| 92 | ကမ်း | kam | pantai · tepi | 999999 |
 | 93 | ကမ်းခြေ | kam khre | pantai | 84 |
 | 94 | ကမ်းခြေနှင့် ထီး | kam khre nhang thi | pantai dan payung | 999999 |
 | 95 | ကမ္းပရင္ | kam parang | pantai | 999999 |
-| 96 | ကယ် | kay | selamatkan | 6 |
+| 96 | ကိုယ် | ko y | badan · tubuh | 999999 |
 | 97 | ကိုယ်ကိုသတ်ခြင်း | ko y ko sat khrang | bunuh diri | 999999 |
 | 98 | ကိုယ်တစ်ပိုင်း အရိပ်ပုံ | ko y tac po ng ari p pu | siluet | 999999 |
 | 99 | ကိုယ်တစ်ပိုင်းများ၏ အရိပ်ပုံ | ko y tac po ng mya၏ ari p pu | beberapa siluet | 999999 |
@@ -164,7 +164,7 @@
 | 158 | ကာ | ka | tameng | 2190 |
 | 159 | ကာကွယ်ရေး | ka kway re | pertahanan | 172 |
 | 160 | ကာကျူပွတ် | ka kyu pwat | pohon | 999999 |
-| 161 | ကာဂျစ္စတန် | ka gyac catan | kirgistan | 999999 |
+| 161 | ကာဂျစ်စတန် | ka gyac catan | kirgizstan | 999999 |
 | 162 | ကာစာဘလန်ကာ | ka ca balan ka | casablanca | 999999 |
 | 163 | ကာဇက်စတန် | ka jak catan | kazakhstan | 3 |
 | 164 | ကာတာ | ka ta | qatar | 27 |
@@ -211,7 +211,7 @@
 | 205 | ကိုးရီးယား စံတော်ချိန် | ko ri ya c tau khyi n | waktu standar korea | 999999 |
 | 206 | ကိုးရီးယား နေ့ပိုင်း အချိန် | ko ri ya ne po ng akhyi n | waktu musim panas korea | 999999 |
 | 207 | ကိုးရီးယား အချိန် | ko ri ya akhyi n | waktu korea | 999999 |
-| 208 | ကျွဲ | kywe | air | 999999 |
+| 208 | ကျ | kya | jatuh · tumbang · gugur | 999999 |
 | 209 | ကျင်ချောင်း | kyang khyau ng | burung | 999999 |
 | 210 | ကျင်စွယ် | kyang cway | kumis | 999999 |
 | 211 | ကျင်လည် | kyang lany | baik | 999999 |
@@ -232,11 +232,11 @@
 | 226 | ကျွန်မ မြန်မာပါ | kywan ma mran ma pa | saya | 999999 |
 | 227 | ကျွန်မတို့ | kywan mato | kita | 999999 |
 | 228 | ကျနော် | kyanau | saya | 999999 |
-| 229 | ကျိန်း | kyi n | tidur | 999999 |
+| 229 | ကျွန်း | kywan | pulau · nusa | 999999 |
 | 230 | ကျွန်းဆွယ် | kywan chway | semenanjung | 21 |
 | 231 | ကျန်းမာရေး | kyan ma re | kesehatan | 261 |
 | 232 | ကျန်းမာရေး မျက်နှာဖုံးနှင့် မျက်နှာ | kyan ma re myak nha phu nhang myak nha | wajah bermasker | 999999 |
-| 233 | ကျိပ် | kyi p | sepuluh | 999999 |
+| 233 | ကျုပ် | kyu p | saya · aku · daku | 999999 |
 | 234 | ကျုပ်တို့ | kyu p to | kita | 999999 |
 | 235 | ကျွဲပြည့်စင် | kywe prany cang | pohon | 999999 |
 | 236 | ကျမ | kyama | saya | 999999 |
@@ -273,8 +273,8 @@
 | 267 | ကျူးဘား နေ့ပိုင်းအချိန် | kyu ba ne po ng akhyi n | waktu musim panas kuba | 999999 |
 | 268 | ကျူးဘား အချိန် | kyu ba akhyi n | waktu kuba | 999999 |
 | 269 | ကျူးလစ်ပန်း | kyu lac pan | bunga tulip | 999999 |
-| 270 | ကြံ | kr | tebu | 123 |
-| 271 | ကြက် | krak | ayam | 999999 |
+| 270 | ကြံ့ | kr | badak | 999999 |
+| 271 | ကြွက် | krwak | tikus · mouse komputer | 999999 |
 | 272 | ကြွက် မျက်နှာ | krwak myak nha | wajah tikus | 999999 |
 | 273 | ကြက်ခြေခတ် အမှတ် | krak khre khat amhat | tanda silang | 999999 |
 | 274 | ကြက်ခြေခတ် အမှတ် ခလုတ် | krak khre khat amhat khalu t | tombol tanda silang | 999999 |
@@ -315,7 +315,7 @@
 | 309 | ကြား | kra | mendengar | 999999 |
 | 310 | ကြောက် | krau k | takut | 100 |
 | 311 | ကြောက်လန့်စွာ အော်နေသော မျက်နှာ | krau k lan cwa au ne sau myak nha | wajah sangat ketakutan | 999999 |
-| 312 | ကြောင် | krau ng | kucing | 999999 |
+| 312 | ကြောင့် | krau ng | lantaran · dikarenakan · karena | 999999 |
 | 313 | ကြောင် မျက်နှာ | krau ng myak nha | wajah kucing | 999999 |
 | 314 | ကြွေး | krwe | berteriak | 35 |
 | 315 | ကြေးကြီး | kre kri | mahal | 1 |
@@ -324,11 +324,11 @@
 | 318 | ကြေးနီ | kre ni | tembaga | 2 |
 | 319 | ကြေးနန်း | kre nan | telegram | 30 |
 | 320 | ကြေးမုံ | kre mu | cermin | 6 |
-| 321 | ကြီး | kri | besar | 999999 |
+| 321 | ကြိုး | kro | rantai · tali | 999999 |
 | 322 | ကြီးထွားလာနေသည့် နှလုံး | kri thwa la ne sany nhalu | hati membesar | 999999 |
 | 323 | ကြီးမား | kri ma | besar | 999999 |
-| 324 | ခို | kho | pigeon | 40 |
-| 325 | ခက် | khak | tidak | 999999 |
+| 324 | ခွ | khwa | kunci inggris | 999999 |
+| 325 | ခွက် | khwak | cup · cangkir | 999999 |
 | 326 | ခက်ရင်းနှင့် ဓား | khak rang nhang da | garpu dan pisau | 999999 |
 | 327 | ခကွေး | khakwe | nama | 999999 |
 | 328 | ခွကျ | khwakya | tidak | 999999 |
@@ -427,7 +427,7 @@
 | 421 | ချီကာကို | khyi ka ko | chicago | 1 |
 | 422 | ချက်၊ | khyak၊ | pusar | 999999 |
 | 423 | ချိုချဉ် | khyo khyaဉ် | permen | 999999 |
-| 424 | ချိုင် | khyo ng | makan | 999999 |
+| 424 | ချင် | khyang | ingin · mau · hendak | 999999 |
 | 425 | ချစ်ခင် | khyac khang | cinta | 9 |
 | 426 | ချစ်ခြင်း | khyac khrang | mencintai | 999999 |
 | 427 | ချစ်ပါတယ် | khyac pa tay | saya cinta kamu | 999999 |
@@ -454,7 +454,7 @@
 | 448 | ချော | khyau | tampan | 171 |
 | 449 | ချောကလက | khyau kalaka | coklat | 999999 |
 | 450 | ချောကလက် အချောင်း | khyau kalak akhyau ng | coklat batang | 999999 |
-| 451 | ချွေး | khywe | keringat | 999999 |
+| 451 | ချေး | khye | tinja · tahi | 999999 |
 | 452 | ချွေးစက်များ | khywe cak mya | keringat | 999999 |
 | 453 | ချွေးထွက် | khywe thwak | berkeringat | 2 |
 | 454 | ချေးပုံ | khye pu | kotoran | 999999 |
@@ -583,7 +583,7 @@
 | 577 | ဂြိုဟ်သား | gro h sa | alien | 999999 |
 | 578 | ဂၐ | gaၐ | nama | 999999 |
 | 579 | ဃကြီး | gakri | nama | 999999 |
-| 580 | ငုံ | ngu | mulut | 999999 |
+| 580 | ငို | ngo | menangis · tangis | 999999 |
 | 581 | ငှက် | nghak | burung | 999999 |
 | 582 | ငှက်ပျောသီး | nghak pyau si | pisang | 1 |
 | 583 | ငှက်ဖျားရောဂါ | nghak phya rau ga | malaria | 999999 |
@@ -628,7 +628,7 @@
 | 622 | ငါးရှဉ့် | nga rhaဉ့် | belut | 999999 |
 | 623 | ငါးဥ | ngaဥ | ikan | 999999 |
 | 624 | ငာ | nga | saya | 999999 |
-| 625 | ငွေ့ | ngwe | kecil | 999999 |
+| 625 | ငွေ | ngwe | perak · silver · uang | 999999 |
 | 626 | ငွေကြေး | ngwe kre | mata uang | 176 |
 | 627 | ငွေမည်း | ngwe many | hitam | 999999 |
 | 628 | ငွေသား | ngwe sa | tunai | 8 |
@@ -681,7 +681,7 @@
 | 675 | စင်တီဂရိတ် | cang ti gari t | derajat celsius | 16 |
 | 676 | စင်တီမီတာ | cang ti mi ta | cm | 18 |
 | 677 | စင်တီလီတာ | cang ti li ta | cl | 999999 |
-| 678 | စိုင်း | co ng | satu | 999999 |
+| 678 | စင်း | cang | lurus | 999999 |
 | 679 | စစ် | cac | war | 1 |
 | 680 | စစ်တပ် | cac tap | tentara | 232 |
 | 681 | စစ်တပ် တံဆိပ် | cac tap t chi p | medali militer | 999999 |
@@ -694,7 +694,7 @@
 | 688 | စည်သူ | cany su | nama | 999999 |
 | 689 | စည်း | cany | pagar | 1805 |
 | 690 | စည်းချက် | cany khyak | ritme | 2 |
-| 691 | စတု | catu | empat | 999999 |
+| 691 | စုတ် | cu t | pernikahan · perkawinan · sikat | 999999 |
 | 692 | စီတင်း | ci tang | tujuh | 999999 |
 | 693 | စိတ်ဆိုး | ci t cho | marah | 7 |
 | 694 | စုတ်တံ | cu t t | kuas | 1 |
@@ -735,7 +735,7 @@
 | 729 | စနေ | cane | hari sabtu | 167 |
 | 730 | စနေဂြိုဟ် | cane gro h | saturnus | 999999 |
 | 731 | စန်း | can | bulan | 999999 |
-| 732 | စပ် | cap | panas | 999999 |
+| 732 | စုပ် | cu p | isap · hisap | 999999 |
 | 733 | စပီကာ | capi ka | speaker | 1 |
 | 734 | စပီကာ ပိတ် | capi ka pi t | speaker mati | 999999 |
 | 735 | စပီကာ ဖွင့် | capi ka phwang | speaker nyala | 999999 |
@@ -753,7 +753,7 @@
 | 747 | စပျစ်သီး | capyac si | anggur | 1 |
 | 748 | စမတ်ကျ | camat kya | baik | 999999 |
 | 749 | စမုန်နက် | camu n nak | hitam | 999999 |
-| 750 | စိမ်း | ci m | hijau | 999999 |
+| 750 | စွမ်း | cwam | sanggup | 999999 |
 | 751 | စိမ်းကား | ci m ka | dingin | 999999 |
 | 752 | စမ်းသပ် ငွေကြေး ကုဒ် | cam sap ngwe kre ku d | kode mata uang pengujian | 999999 |
 | 753 | စရိုက် | caro k | ilmu | 13 |
@@ -816,7 +816,7 @@
 | 810 | စိုးရိမ်နေသော မျက်နှာ | co ri m ne sau myak nha | wajah ketakutan | 999999 |
 | 811 | စျေး | cye | pasar | 999999 |
 | 812 | စျေးဝယ် | cye way | berbelanja | 999999 |
-| 813 | ဆို | cho | berkata | 999999 |
+| 813 | ဆု | chu | hadiah · imbalan | 999999 |
 | 814 | ဆီ စည်ပိုင်း | chi cany po ng | drum minyak | 999999 |
 | 815 | ဆိုက် | cho k | size | 1 |
 | 816 | ဆိုက်ပရက်စ် | cho k parak c | siprus | 999999 |
@@ -824,7 +824,7 @@
 | 818 | ဆိုက်ပရပ်စ် | cho k parap c | siprus | 2 |
 | 819 | ဆက်ရက် | chak rak | kerak ungu | 999999 |
 | 820 | ဆိုက်ရောက် | cho k rau k | kedatangan | 6 |
-| 821 | ဆင့် | chang | satu | 999999 |
+| 821 | ဆင် | chang | gajah | 999999 |
 | 822 | ဆင့်ကဲဖြစ်စဉ် | chang ke phrac caဉ် | evolusi | 10 |
 | 823 | ဆိုင်ကလုန်း | cho ng kalu n | topan | 19 |
 | 824 | ဆင်ဖိုနီ | chang pho ni | simfoni | 999999 |
@@ -932,7 +932,7 @@
 | 926 | ဆေးရုံ | che ru | rumah sakit | 999999 |
 | 927 | ဆေးလိပ် မသောက်ရ | che li p masau k ra | dilarang merokok | 999999 |
 | 928 | ဆေးလုံး | che lu | pil | 3 |
-| 929 | ဆိုး | cho | buruk | 999999 |
+| 929 | ဆီး | chi | air seni · air kencing · air kemih | 999999 |
 | 930 | ဆီးနှင်း | chi nhang | embun | 10 |
 | 931 | ဆီးနှင်းနှင့် တိမ် | chi nhang nhang ti m | awan salju | 999999 |
 | 932 | ဆီးနှင်းဖုံးနေသည့် တောင် | chi nhang phu ne sany tau ng | gunung dengan puncak bersalju | 999999 |
@@ -945,7 +945,7 @@
 | 939 | ဇကွဲ | jakwe | nama | 999999 |
 | 940 | ဇင္ဘာဘ္ဝေ | jang ba b we | zimbabwe | 999999 |
 | 941 | ဇင်ဘာဘွေ | jang ba bwe | zimbabwe | 37 |
-| 942 | ဇန် | jan | jan | 57 |
+| 942 | ဇွန် | jwan | juni · juni · jun | 999999 |
 | 943 | ဇန်နဝါရီ | jan nawa ri | januari | 127 |
 | 944 | ဇနပုဒ် | janapu d | kecil | 999999 |
 | 945 | ဇွန်း | jwan | sendok | 999999 |
@@ -983,7 +983,7 @@
 | 977 | ဉုံ | ဉုံ | om | 999999 |
 | 978 | ဉဇဘက်ကစ္စတန် | ဉjabak kac catan | uzbekistan | 999999 |
 | 979 | ဉာဏ | ဉာ na | kebijaksanaan | 999999 |
-| 980 | ညဲ | nye | perempuan | 999999 |
+| 980 | ည | nya | malam · malam hari | 999999 |
 | 981 | ညကလေး | nyakale | nama | 999999 |
 | 982 | ညကြီး | nyakri | nama | 999999 |
 | 983 | ညှင်းဖဲသုံးချပ် | nyhang phe su khyap | keriting | 999999 |
@@ -1020,7 +1020,7 @@
 | 1014 | ဍရင်ကောက် | darang kau k | nama | 999999 |
 | 1015 | ဎရေမှုတ် | dare mhu t | nama | 999999 |
 | 1016 | ဏကြီး | nakri | nama | 999999 |
-| 1017 | တီ | ti | di mana | 999999 |
+| 1017 | တူ | tu | palu · sumpit | 999999 |
 | 1018 | တူ ရာသီ | tu ra si | libra | 1 |
 | 1019 | တိုက် | to k | di mana | 999999 |
 | 1020 | တက္ကစီ | tak kaci | taksi | 15 |
@@ -1044,14 +1044,14 @@
 | 1038 | တိုင်လီ | to ng li | tai le | 999999 |
 | 1039 | တုိင္ဝမ္ | to ng wam | republik cina | 999999 |
 | 1040 | တံငါ | t nga | nelayan | 999999 |
-| 1041 | တိုင်း | to ng | setiap | 1026 |
+| 1041 | တွင်း | twang | sumur · dalam | 999999 |
 | 1042 | တင်းကျမ်းပြည့် | tang kyam prany | penuh | 999999 |
 | 1043 | တင်းကြပ်သောလိုင်းဖြတ်တောက်မှုပုံစံ | tang krap sau lo ng phrat tau k mhu pu c | gaya pemisah baris rapat | 999999 |
 | 1044 | တိုင်းတာရေးစနစ် | to ng ta re canac | sistem pengukuran | 999999 |
 | 1045 | တင်းထိမ် | tang thi m | tirai | 999999 |
 | 1046 | တင်းနစ် | tang nac | tenis | 3 |
 | 1047 | တင်းနစ်ကစားနည်း | tang nac kaca nany | tenis | 999999 |
-| 1048 | တစ် | တစ် | rambut | 71 |
+| 1048 | တစိ | taci | sedikit | 999999 |
 | 1049 | တစ်ခုလပ် | tac khu lap | perempuan | 999999 |
 | 1050 | တစ်ချက်ခုတ် နှစ်ချက်ပြတ် | tac khyak khu t nhac khyak prat | membunuh | 999999 |
 | 1051 | တစ်ချောင်းငင် | tac khyau ng ngang | nama | 999999 |
@@ -1067,7 +1067,7 @@
 | 1061 | တံဆိပ်ခေါင်း | t chi p khau ng | prangko | 4 |
 | 1062 | တဆယ် | tachay | sepuluh | 999999 |
 | 1063 | တည့်တည့် | tany tany | lurus | 999999 |
-| 1064 | တတ် | tat | tahu | 999999 |
+| 1064 | တုတ် | tu t | batang · tongkat · ranting | 999999 |
 | 1065 | တုတ်ကွေးရောဂါ | tu t kwe rau ga | influenza | 3 |
 | 1066 | တံတိုင်း | t to ng | tembok | 6 |
 | 1067 | တတိယ | tati ya | ketiga | 139 |
@@ -1109,7 +1109,7 @@
 | 1103 | တမီးလ်ဂဏန်းခြေ | tami l ganan khre | angka tamil | 999999 |
 | 1104 | တို့များ | to mya | kita | 999999 |
 | 1105 | တံမြက်စည်း | t mrak cany | sapu | 999999 |
-| 1106 | တွယ် | tway | makan | 999999 |
+| 1106 | တယ် | tay | sangat · sekali · nian | 999999 |
 | 1107 | တယ်လီဖုန်း | tay li phu n | telepon | 999999 |
 | 1108 | တယ်လီဖုန်း အသံဖမ်းခွက် | tay li phu n as pham khwak | gagang telepon | 999999 |
 | 1109 | တယ်လီဗစ်ရှင်း | tay li bac rhang | televisi | 999999 |
@@ -1120,7 +1120,7 @@
 | 1114 | တိရစ္ဆာန် | ti rac cha n | binatang | 65 |
 | 1115 | တိရိစ္ဆာန်ဖဝါး အရာများ | ti ri c cha n phawa ara mya | jejak hewan | 999999 |
 | 1116 | တိရစ္ဆာန်ရုံ | ti rac cha n ru | kebun binatang | 5 |
-| 1117 | တရုတ | taru ta | cina | 999999 |
+| 1117 | တရုတ် | taru t | tiongkok · tionghoa · china | 999999 |
 | 1118 | တရုတ် စံတော်ချိန် | taru t c tau khyi n | waktu standar tiongkok | 999999 |
 | 1119 | တရုတ် နေ့ပိုင်း အချိန် | taru t ne po ng akhyi n | waktu terang tiongkok | 999999 |
 | 1120 | တရုတ် ပြက္ခဒိန် | taru t prak khadi n | kalender tionghoa | 999999 |
@@ -1161,7 +1161,7 @@
 | 1155 | တွေ့ | twe | melihat | 999999 |
 | 1156 | တေဇော | te jau | api | 999999 |
 | 1157 | တွေ့ရတာ ဝမ်းသာပါတယ် | twe rata wam sa pa tay | kamu | 999999 |
-| 1158 | တော် | tau | baik | 999999 |
+| 1158 | တော | tau | hutan · pohon | 999999 |
 | 1159 | တောက်တဲ့ | tau k te | toke | 999999 |
 | 1160 | တောက်ပသည့် ကြယ် | tau k pasany kray | bintang bersinar | 999999 |
 | 1161 | တောခွေး | tau khwe | anjing | 999999 |
@@ -1212,7 +1212,7 @@
 | 1206 | တြိ | tri | tiga | 999999 |
 | 1207 | တြိဂံပုံ အလံ | tri g pu al | bendera segitiga | 999999 |
 | 1208 | တြိဒဏ္ဍ တံဆိပ် | tri dan da t chi p | lencana trisula | 999999 |
-| 1209 | ထို | tho | itu | 999999 |
+| 1209 | ထိ | thi | singgung · sentuh | 999999 |
 | 1210 | ထွက်ပေါက် | thwak pau k | jalan keluar | 17 |
 | 1211 | ထိုင် | tho ng | duduk | 999999 |
 | 1212 | ထိုင်ခုံ | tho ng khu | kursi | 30 |
@@ -1221,7 +1221,7 @@
 | 1215 | ထိုင်ပေမြို့ | tho ng pe mro | taipei | 999999 |
 | 1216 | ထိုင်ဝမ် | tho ng wam | taiwan | 51 |
 | 1217 | ထိုင်ဝမ် ဒေါ်လာအသစ် | tho ng wam dau la asac | dolar baru taiwan | 999999 |
-| 1218 | ထိုငး | tho nga | thai | 999999 |
+| 1218 | ထိုင်း | tho ng | thailand · thai | 999999 |
 | 1219 | ထိုင်း နိုင်ငံ | tho ng no ng ng | thailand | 8 |
 | 1220 | ထိုင်းဂဏန်းခြေ | tho ng ganan khre | angka thai | 999999 |
 | 1221 | ထိုင်းနိုင်ငံ | tho ng no ng ng | thailand | 10 |
@@ -1252,13 +1252,13 @@
 | 1246 | ထရော်လီဘတ်စ်ကား | tharau li bat c ka | bus listrik | 999999 |
 | 1247 | ထီလာသား | thi la sa | siapa | 999999 |
 | 1248 | ထောက်ကြံ့ | thau k kr | pohon | 999999 |
-| 1249 | ထောင့် | thau ng | sudut | 999999 |
+| 1249 | ထောင် | thau ng | penjara · ribu · rumah tahanan | 999999 |
 | 1250 | ထောင်ပြထားသည့် လက်မ | thau ng pratha sany lak ma | jempol ke atas | 999999 |
 | 1251 | ထောင်မှူး | thau ng mhu | empat | 999999 |
 | 1252 | ထောပတ် | thau pat | mentega | 1 |
 | 1253 | ထောပတ်သီး | thau pat si | alpukat | 999999 |
 | 1254 | ထွေး | thwe | mulut | 999999 |
-| 1255 | ထိုး | tho | tusuk | 447 |
+| 1255 | ထီး | thi | payung | 999999 |
 | 1256 | ထီးကြီးသုပ် | thi kri su p | daun | 999999 |
 | 1257 | ထုံးစံ | thu c | adat | 15 |
 | 1258 | ထီးဖြူ | thi phru | putih | 999999 |
@@ -1294,7 +1294,7 @@
 | 1288 | ဒိန်ချဉ် | di n khyaဉ် | yoghurt | 1 |
 | 1289 | ဒန်ပူ | dan pu | satu | 999999 |
 | 1290 | ဒန့်သလွန် | dan salwan | pohon | 999999 |
-| 1291 | ဒိနးမတ | di na mata | denmark | 999999 |
+| 1291 | ဒိန္းမတ္ | di n mat | kerajaan denmark · denmark | 999999 |
 | 1292 | ဒိန်းမတ်နိုင်ငံ | di n mat no ng ng | kerajaan denmark | 1 |
 | 1293 | ဒီဗုဒ္ဓဟူး | di bu d dahu | rabu ini | 999999 |
 | 1294 | ဒူဘိုင်း | du bo ng | dubai | 10 |
@@ -1365,8 +1365,8 @@
 | 1359 | ဓာတ်အိုး | da t o | baterai | 999999 |
 | 1360 | ဓား | da | pisau | 999999 |
 | 1361 | ဓားမြှောင် | da mrhau ng | belati | 999999 |
-| 1362 | နံ | n | memberi | 999999 |
-| 1363 | နှိုက် | nho k | tangan | 999999 |
+| 1362 | နို့ | no | susu · payudara | 999999 |
+| 1363 | နက် | nak | hitam · gelap | 999999 |
 | 1364 | နက်ကတိုင် | nak kato ng | dasi | 999999 |
 | 1365 | နိုက်ကလပ် | no k kalap | malam | 999999 |
 | 1366 | နက္ခတ္တဗေဒ | nak khat tabe da | astronomi | 6 |
@@ -1381,7 +1381,7 @@
 | 1375 | နဂါးငွေ့ | naga ngwe | bima sakti | 999999 |
 | 1376 | နဂါးငွေ့တန်း | naga ngwe tan | bima sakti | 10 |
 | 1377 | နဂါးငွေ့တန်း ဂယ်လက်ဆီ | naga ngwe tan gay lak chi | bima sakti | 999999 |
-| 1378 | နင် | nang | kamu | 999999 |
+| 1378 | နှင့် | nhang | dengan · dan | 999999 |
 | 1379 | နင်ကိုငါချစ်တယ် | nang ko nga khyac tay | saya cinta kamu | 999999 |
 | 1380 | နိုင်ဂျာ | no ng gya | niger | 8 |
 | 1381 | နိုင်ဂျီးရီးယား | no ng gyi ri ya | nigeria | 21 |
@@ -1469,7 +1469,7 @@
 | 1463 | နယ်မြေ | nay mre | wilayah | 264 |
 | 1464 | နယ်သာလန် | nay sa lan | belanda | 27 |
 | 1465 | နယ်သာလန်နိုင်ငံ | nay sa lan no ng ng | belanda | 2 |
-| 1466 | နယူးဇီလန် | nayu ji lan | baru | 999999 |
+| 1466 | နယူးဇီလန္ | nayu ji lan | selandia baru | 999999 |
 | 1467 | နယူးဇီလန် စံတော်ချိန် | nayu ji lan c tau khyi n | waktu standar selandia baru | 999999 |
 | 1468 | နယူးဇီလန် ဒေါ်လာ | nayu ji lan dau la | dolar selandia baru | 3 |
 | 1469 | နယူးဇီလန် အချိန် | nayu ji lan akhyi n | waktu selandia baru | 999999 |
@@ -1489,7 +1489,7 @@
 | 1483 | နိုဝင်ဘာ | no wang ba | november | 126 |
 | 1484 | နဝရတ် | nawarat | sembilan | 999999 |
 | 1485 | နူဟ် | nu h | nama | 999999 |
-| 1486 | နာ | na | sakit | 1269 |
+| 1486 | နှာ | nha | hidung | 999999 |
 | 1487 | နှာခေါင်း | nha khau ng | hidung | 3 |
 | 1488 | နှာခေါင်းပေါက် | nha khau ng pau k | lubang hidung | 999999 |
 | 1489 | နာဂ | na ga | gajah | 24 |
@@ -1498,12 +1498,12 @@
 | 1492 | နာနတ်ပွင့် | na nat pwang | bintang | 999999 |
 | 1493 | နာနတ်သီး | na nat si | nanas | 999999 |
 | 1494 | နာနိုမီတာ | na no mi ta | nm | 999999 |
-| 1495 | နာမ | na ma | nama | 999999 |
+| 1495 | နာမ် | na m | kata nama · kata benda · substantif | 999999 |
 | 1496 | နာမကျန်း | na makyan | penyakit | 10 |
 | 1497 | နာမည် | na many | nama | 999999 |
 | 1498 | နာမဝိသေသန | na mawi se sana | kata keadaan | 999999 |
 | 1499 | နာမာ | na ma | nama | 2 |
-| 1500 | နာရီ | na ri | jam | 999999 |
+| 1500 | နာရ | na ra | jam · lonceng | 999999 |
 | 1501 | နာလို | na lo | baik | 999999 |
 | 1502 | နား | na | telinga | 999999 |
 | 1503 | နားထွင်း | na thwang | air | 999999 |
@@ -1515,7 +1515,7 @@
 | 1509 | နားမလည္ပၝဘူး | na malany paၝbu | saya tidak mengerti | 999999 |
 | 1510 | နားရွက် | na rwak | telinga | 999999 |
 | 1511 | နားလည် | na lany | paham | 105 |
-| 1512 | နေ | ne | matahari | 999999 |
+| 1512 | နေ့ | ne | hari · hari dalam seminggu | 999999 |
 | 1513 | နေကာ မျက်မှန် | ne ka myak mhan | kacamata hitam | 999999 |
 | 1514 | နေကာမျက်မှန်ဖြင့် အပြုံးမျက်နှာ | ne ka myak mhan phrang apru myak nha | wajah berkacamata hitam | 999999 |
 | 1515 | နေကောင်းရဲ့လား | ne kau ng re la | bagaimana | 999999 |
@@ -1565,7 +1565,7 @@
 | 1559 | နေ၏ မျက်နှာ | ne၏ myak nha | wajah matahari | 999999 |
 | 1560 | နိုး | no | bangun | 64 |
 | 1561 | နှိုးစက်နာရီ | nho cak na ri | jam alarm | 999999 |
-| 1562 | ပု | pu | pendek | 999999 |
+| 1562 | ပူ | pu | hangat · panas | 999999 |
 | 1563 | ပိုက်ဆံ | po k ch | uang | 32 |
 | 1564 | ပိုက်ဆံအိတ် | po k ch i t | dompet | 1 |
 | 1565 | ပီကိုမီတာ | pi ko mi ta | pm | 999999 |
@@ -1623,7 +1623,7 @@
 | 1617 | ပဏ္ဍိတ | pan di ta | laki-laki | 999999 |
 | 1618 | ပုဏ္ဏမာ | pu n nama | penuh | 999999 |
 | 1619 | ပဏ္ဏာ | pan na | hadiah | 999999 |
-| 1620 | ပုတို | pu to | pendek | 999999 |
+| 1620 | ပတ် | pat | minggu · drum · gendang | 999999 |
 | 1621 | ပို့တ် အော့ဖ် စပိန် | po t au ph capi n | port of spain | 999999 |
 | 1622 | ပူတင်း | pu tang | puding | 999999 |
 | 1623 | ပိတ်ထားသည့် စာအုပ် | pi t tha sany ca u p | buku tertutup | 999999 |
@@ -1758,7 +1758,7 @@
 | 1752 | ပေါ်တူဂီနိုင်ငံ | pau tu gi no ng ng | portugal | 999999 |
 | 1753 | ပေါ်တိုရီကို | pau to ri ko | puerto riko | 999999 |
 | 1754 | ပေါ်ထင်စေသောအရာ | pau thang ce sau ara | tugu | 999999 |
-| 1755 | ပေး | pe | memberi | 999999 |
+| 1755 | ပွေး | pwe | tikus tanah | 999999 |
 | 1756 | ပိုး | po | serangga | 159 |
 | 1757 | ပိုးကောင်ကလေး | po kau ng kale | ulat | 999999 |
 | 1758 | ပိုးဟပ်ဖြူ | po hap phru | itu | 999999 |
@@ -1788,14 +1788,14 @@
 | 1782 | ပြင်သစ်ဟောင်း | prang sac hau ng | prancis kuno | 999999 |
 | 1783 | ပြင်း | prang | kuat | 556 |
 | 1784 | ပြစ်မှု | prac mhu | kejahatan | 125 |
-| 1785 | ပြည့် | prany | penuh | 999999 |
+| 1785 | ပြည် | prany | bangsa | 999999 |
 | 1786 | ပြည့်တန်ဆာ | prany tan cha | pekerja seks komersial | 13 |
 | 1787 | ပြည်ထောင်စုနေ့ | prany thau ng cu ne | hari | 999999 |
 | 1788 | ပြည်ထောင်စုမြန်မာနိုင်ငံတော် | prany thau ng cu mran ma no ng ng tau | myanmar | 999999 |
 | 1789 | ပြည်နိုင်ငံ | prany no ng ng | bangsa | 999999 |
 | 1790 | ပြည်နယ် | prany nay | negara bagian | 789 |
 | 1791 | ပြည်သူပြည်သား | prany su prany sa | masyarakat | 3 |
-| 1792 | ပြတ် | prat | pendek | 999999 |
+| 1792 | ပြွတ် | prwat | semprotan | 999999 |
 | 1793 | ပြတိုက် | prato k | museum | 46 |
 | 1794 | ပြတင်းပေါက် | pratang pau k | jendela | 999999 |
 | 1795 | ပြဒါး | prada | merkurius | 10 |
@@ -1831,7 +1831,7 @@
 | 1825 | ပြဿနာ | prasana | masalah | 187 |
 | 1826 | ပြိဿာ | pri sa | taurus | 999999 |
 | 1827 | ပၑ | paၑ | nama | 999999 |
-| 1828 | ဖို | pho | satu | 999999 |
+| 1828 | ဖဲ | phe | kartu | 999999 |
 | 1829 | ဖက်ဝန်း | phak wan | merah | 999999 |
 | 1830 | ဖဲကြိုး | phe kro | pita | 3 |
 | 1831 | ဖခင် | phakhang | ayah | 999999 |
@@ -1854,7 +1854,7 @@
 | 1848 | ဖင်လန် | phang lan | finlandia | 48 |
 | 1849 | ဖင်လန်နိုင်ငံ | phang lan no ng ng | finlandia | 6 |
 | 1850 | ဖွဲ့စည်းပုံ | phwe cany pu | pendek | 999999 |
-| 1851 | ဖတ် | phat | membaca | 999999 |
+| 1851 | ဖိတ် | phi t | mengundang | 999999 |
 | 1852 | ဖို့တ် မိုရက်စ်ဘီ | pho t mo rak c bi | port moresby | 999999 |
 | 1853 | ဖိတ်စဉ် | phi t caဉ် | mati | 999999 |
 | 1854 | ဖန် | phan | kaca | 533 |
@@ -1865,7 +1865,7 @@
 | 1859 | ဖုန်းနားကြပ် | phu n na krap | headphone | 999999 |
 | 1860 | ဖမ်းယူရန် ခလုတ် | pham yu ran khalu t | tombol rekam | 999999 |
 | 1861 | ဖယောင်းတိုင် | phayau ng to ng | lilin | 1 |
-| 1862 | ဖရုံ | pharu | putih | 999999 |
+| 1862 | ဖရဲ | phare | semangka | 999999 |
 | 1863 | ဖရဲသီး | phare si | semangka | 999999 |
 | 1864 | ဖလင်ကွက်များ | phalang kwak mya | frame film | 999999 |
 | 1865 | ဖိလစ်ပိုင် | phi lac po ng | filipina | 40 |
@@ -2109,11 +2109,11 @@
 | 2103 | ဘေး | be | bahaya | 420 |
 | 2104 | ဘေးတိုက် အချက်ပြမီး | be to k akhyak prami | lampu lalu lintas horizontal | 999999 |
 | 2105 | ဘေးမဲ့ပေး | be me pe | memberi | 999999 |
-| 2106 | ဘူး | bu | tidak | 999999 |
+| 2106 | ဘီး | bi | roda · sisir | 999999 |
 | 2107 | ဘီးတပ်ကုလားထိုင် | bi tap ku la tho ng | kursi roda | 3 |
 | 2108 | ဘိုးဘိုး | bo bo | tua | 999999 |
 | 2109 | ဘိုးလင်း | bo lang | bowling | 12 |
-| 2110 | မဲ | me | memberi | 999999 |
+| 2110 | မ | ma | tidak · bukan · tak | 999999 |
 | 2111 | မ … ဘူး | ma ... bu | tidak | 999999 |
 | 2112 | မ…ဘူး | ma...bu | tidak | 999999 |
 | 2113 | မိုက် | mo k | bodoh | 290 |
@@ -2177,14 +2177,14 @@
 | 2171 | မိုဇန်ဘစ် | mo jan bac | mozambik | 999999 |
 | 2172 | မိုဇမ်ဘစ် | mo jam bac | mozambik | 5 |
 | 2173 | မဉ္ဇူ | maဉ္ ju | nama | 999999 |
-| 2174 | မှည့် | mhany | ripe | 6 |
+| 2174 | မည် | many | hitam | 999999 |
 | 2175 | မည် နက် | many nak | hitam | 999999 |
 | 2176 | မည်စည် | many cany | pohon | 999999 |
 | 2177 | မည်ရွေ့မည်မျှ | many rwe many myha | bagaimana | 999999 |
 | 2178 | မည်သူ | many su | siapa | 999999 |
 | 2179 | မည်သည် | many sany | apa | 999999 |
 | 2180 | မည်း | many | hitam | 999999 |
-| 2181 | မှိတ် | mhi t | itu | 999999 |
+| 2181 | မတ် | mat | maret · maret · mar | 999999 |
 | 2182 | မှတ်စု | mhat cu | memo | 15 |
 | 2183 | မွတ်စလင် | mwat calang | orang muslim | 55 |
 | 2184 | မုတ်ဆိတ် | mu t chi t | pohon | 999999 |
@@ -2198,8 +2198,8 @@
 | 2192 | မိထွေး | mi thwe | ibu | 999999 |
 | 2193 | မုဒိမ်း | mu di m | pemerkosaan | 34 |
 | 2194 | မဒါဂတ်စကား | mada gat caka | madagaskar | 999999 |
-| 2195 | မုနိ | mu ni | laki-laki | 999999 |
-| 2196 | မနက္စာ | manak ca | makan siang | 999999 |
+| 2195 | မှန် | mhan | cermin · betul · tepat | 999999 |
+| 2196 | မနက်စာ | manak ca | sarapan · makan siang | 999999 |
 | 2197 | မနက်တွင် | manak twang | pagi | 999999 |
 | 2198 | မနက်ဖြန် | manak phran | besok | 999999 |
 | 2199 | မန်ကျွန်း | man kywan | pulau man | 999999 |
@@ -2209,7 +2209,7 @@
 | 2203 | မွန်ဂိုလီးယား | mwan go li ya | mongolia | 4 |
 | 2204 | မွန်ဂိုးလီးယား | mwan go li ya | mongolia | 999999 |
 | 2205 | မနိုင်ရင်ကန် | mano ng rang kan | siapa | 999999 |
-| 2206 | မနှစ် | manhac | tahun | 999999 |
+| 2206 | မိနစ် | mi nac | menit · menit busur · menit | 999999 |
 | 2207 | မွန်တီနိဂရိုး | mwan ti ni garo | montenegro | 999999 |
 | 2208 | မှန်တော့ | mhan tau | pohon | 999999 |
 | 2209 | မီနီဒစ် | mi ni dac | disk mini | 999999 |
@@ -2292,16 +2292,16 @@
 | 2286 | မာလီ | ma li | mali | 28 |
 | 2287 | မာလကာသီး | ma laka si | jambu batu | 999999 |
 | 2288 | မာလာဝီ | ma la wi | malawi | 4 |
-| 2289 | မွှား | mwha | kecil | 999999 |
+| 2289 | မှား | mha | salah · keliru | 999999 |
 | 2290 | မှားယွင်းခြင်း | mha ywang khrang | dosa | 1 |
-| 2291 | မေ့ | me | lupa | 999999 |
+| 2291 | မေ | me | mei · mei | 999999 |
 | 2292 | မေတ္တာ | me t ta | cinta | 40 |
 | 2293 | မေထုန် | me thu n | gemini | 999999 |
 | 2294 | မေပယ်ရွက် | me pay rwak | daun maple | 999999 |
 | 2295 | မောက်ချ | mau k khya | nama | 999999 |
 | 2296 | မောင် | mau ng | laki-laki | 999999 |
 | 2297 | မှောင်ခိုဈေး | mhau ng kho je | hitam | 999999 |
-| 2298 | မော့စ်ကို | mau c ko | moskwa | 999999 |
+| 2298 | မော်စကို | mau cako | moskwa · moskow | 999999 |
 | 2299 | မော့စ်ကို အချိန် | mau c ko akhyi n | waktu moskwa | 999999 |
 | 2300 | မော့စ်ကိုစံတော်ချိန် | mau c ko c tau khyi n | waktu standar moskwa | 999999 |
 | 2301 | မော့စ်ကိုနွေရာသီ အချိန် | mau c ko nwe ra si akhyi n | waktu musim panas moskwa | 999999 |
@@ -2330,10 +2330,10 @@
 | 2324 | မွေးနေ့ | mwe ne | ulang tahun | 17 |
 | 2325 | မွေးနေ့ ကိတ်မုန့် | mwe ne ki t mu n | kue ulang tahun | 999999 |
 | 2326 | မွေးနေ့မင်္ဂလာပါ | mwe ne mang gala pa | selamat ulang tahun | 999999 |
-| 2327 | မိုး | mo | langit | 999999 |
+| 2327 | မီး | mi | api · cahaya | 999999 |
 | 2328 | မိုးကုပ်စက်ဝိုင်း | mo ku p cak wo ng | kaki langit | 999999 |
 | 2329 | မိုးကာအင်္ကျီ | mo ka ang kyi | jas hujan | 999999 |
-| 2330 | မိုးကြီး | မိုးကြီး | tulang | 65 |
+| 2330 | မိုးကြိုး | mo kro | guntur · guruh | 999999 |
 | 2331 | မီးခွက် | mi khwak | lampu | 1 |
 | 2332 | မီးခိုး | mi kho | asap | 999999 |
 | 2333 | မီးခြစ် | mi khrac | korek api gas | 999999 |
@@ -2398,9 +2398,9 @@
 | 2392 | မျောက်လောင်း | myau k lau ng | anak | 999999 |
 | 2393 | မျှော်လင့် | myhau lang | harapan | 366 |
 | 2394 | မျှော်လင့်ချက် | myhau lang khyak | harapan | 999999 |
-| 2395 | မြူ | mru | kabut | 999999 |
+| 2395 | မြို့ | mro | kota · pura · tembok | 999999 |
 | 2396 | မြက် | mrak | rumput | 20 |
-| 2397 | မြင့် | mrang | panjang | 999999 |
+| 2397 | မြင် | mrang | lihat · saksi · pandang | 999999 |
 | 2398 | မြင့်တက်နေသည့် ဇယားပုံ | mrang tak ne sany jaya pu | bagan meningkat | 999999 |
 | 2399 | မြင်နိုင်သော စကား | mrang no ng sau caka | ucapan terlihat | 999999 |
 | 2400 | မြင်နေရသည့် စာမျက်နှာ | mrang ne rasany ca myak nha | halaman tampak depan | 999999 |
@@ -2437,7 +2437,7 @@
 | 2431 | မြေခွေး | mre khwe | rubah | 999999 |
 | 2432 | မြေဆီလွှာ | mre chi lwha | tanah | 1 |
 | 2433 | မြေထဲပင်လယ် | mre the pang lay | laut tengah | 2 |
-| 2434 | မြေပုံ | mre pu | peta | 10 |
+| 2434 | မြေပဲ | mre pe | kacang tanah | 999999 |
 | 2435 | မြေပုံသီး | mre pu si | tomat | 999999 |
 | 2436 | မြေပေါ်ရှိ ထီး | mre pau rhi thi | payung di tanah | 999999 |
 | 2437 | မြေပြင် | mre prang | bumi | 999999 |
@@ -2519,8 +2519,8 @@
 | 2513 | ယိုးဒယား နိုင်ငံ | yo daya no ng ng | thailand | 999999 |
 | 2514 | ယိုးဒယားနုိင်ငံ | yo daya no ng ng | thailand | 999999 |
 | 2515 | ယိုးဒယားသံရှစ်မျိုး | yo daya s rhac myo | delapan | 999999 |
-| 2516 | ရဲ | re | polisi | 999999 |
-| 2517 | ရက် | rak | hari | 999999 |
+| 2516 | ရှူ | rhu | bernafas · nafas | 999999 |
+| 2517 | ရိုက် | ro k | pukul | 999999 |
 | 2518 | ရိုက် ချပုတ် | ro k khyapu t | pukul | 999999 |
 | 2519 | ရွက်ကျပင်ပေါက် | rwak kyapang pau k | siapa | 999999 |
 | 2520 | ရွက်ကြမ်း | rwak kram | daun | 999999 |
@@ -2538,7 +2538,7 @@
 | 2532 | ရဲကား အချက်ပြမီး | re ka akhyak prami | lampu mobil polisi | 999999 |
 | 2533 | ရကောက် | rakau k | nama | 999999 |
 | 2534 | ရှိခိုး | rhi kho | berdoa | 29 |
-| 2535 | ရှင် | rhang | nama | 999999 |
+| 2535 | ရင် | rang | jika · kalau · apabila | 999999 |
 | 2536 | ရှင်ကိုချစ်တယ် | rhang ko khyac tay | saya cinta kamu | 999999 |
 | 2537 | ရင်ခွဲရုံ | rang khwe ru | rumah mayat | 999999 |
 | 2538 | ရှင်တို့ | rhang to | kamu | 999999 |
@@ -2564,7 +2564,7 @@
 | 2558 | ရှစ်နာရီခွဲ | rhac na ri khwe | jam setengah sembilan | 999999 |
 | 2559 | ရှစ်ပါးသီလ | rhac pa si la | delapan | 999999 |
 | 2560 | ရဲစွမ်းသတ္တိ | re cwam sat ti | keberanian | 2 |
-| 2561 | ရှည် | rhany | panjang | 999999 |
+| 2561 | ရည် | rany | sari buah · jus · harap | 999999 |
 | 2562 | ရှည်မျော | rhany myau | panjang | 999999 |
 | 2563 | ရည်းစား စာ | rany ca ca | surat cinta | 999999 |
 | 2564 | ရတီ | rati | nama | 999999 |
@@ -2618,7 +2618,7 @@
 | 2612 | ရိုဟင်ဂျာ | ro hang gya | rohingya | 999999 |
 | 2613 | ရဟတ်ယာဉ် | rahat yaဉ် | helikopter | 75 |
 | 2614 | ရဟန်း | rahan | imam | 25 |
-| 2615 | ရှာ | rha | mencari | 999999 |
+| 2615 | ရွာ | rwa | desa · kampung | 999999 |
 | 2616 | ရာစု | ra cu | abad | 49 |
 | 2617 | ရွာစား | rwa ca | siapa | 999999 |
 | 2618 | ရာဇဝင် | ra jawang | banyak | 999999 |
@@ -2626,9 +2626,9 @@
 | 2620 | ရာသီလာခြင်း | ra si la khrang | menstruasi | 999999 |
 | 2621 | ရာသီဥတု | ra siဥtu | iklim | 118 |
 | 2622 | ရာဟု | ra hu | bulan | 999999 |
-| 2623 | ရား | ra | itu | 999999 |
+| 2623 | ရှား | rha | mahal | 999999 |
 | 2624 | ရှားစောင်းပင် | rha cau ng pang | kaktus | 999999 |
-| 2625 | ရွှေ | rwhe | emas | 999999 |
+| 2625 | ရေ | re | air · hitung · menghitung | 999999 |
 | 2626 | ရှေ့ကပေါက် | rhe kapau k | nama | 999999 |
 | 2627 | ရေကာတာ | re ka ta | bendungan | 22 |
 | 2628 | ရေကူး | re ku | renang | 35 |
@@ -2656,9 +2656,9 @@
 | 2650 | ရေတံခွန် | re t khwan | air terjun | 3 |
 | 2651 | ရေတွင်း | re twang | sumur | 8 |
 | 2652 | ရှေ့ထိုး | rhe tho | nama | 999999 |
-| 2653 | ရေဒီယို | re di yo | radio | 83 |
+| 2653 | ရေဒီယုိ | re di yo | pesawat radio · radio penerima | 999999 |
 | 2654 | ရေဒီယို ခလုတ် | re di yo khalu t | tombol radio | 999999 |
-| 2655 | ရွှေနီ | rwhe ni | merah | 999999 |
+| 2655 | ရေနံ | re n | minyak bumi | 999999 |
 | 2656 | ရှေ့နေ | rhe ne | pengacara | 208 |
 | 2657 | ရေနွေး | re nwe | air | 999999 |
 | 2658 | ရေနွေးကြမ်း | re nwe kram | hijau | 999999 |
@@ -2692,7 +2692,7 @@
 | 2686 | ရောမ | rau ma | roma | 16 |
 | 2687 | ရောမဂဏန်းခြေ | rau maganan khre | angka romawi | 999999 |
 | 2688 | ရောမဂဏန်းခြေအသေး | rau maganan khre ase | angka huruf kecil romawi | 999999 |
-| 2689 | ရေး | re | menulis | 999999 |
+| 2689 | ရှေး | rhe | sudah tua · ngak baru · kuno | 999999 |
 | 2690 | ရွေးကောက်ပွဲ | rwe kau k pwe | pemilihan | 395 |
 | 2691 | ရေးချ | re khya | nama | 999999 |
 | 2692 | ရွေးချယ်တင်မြှောက်ပွဲ | rwe khyay tang mrhau k pwe | pemilihan | 999999 |
@@ -2716,7 +2716,7 @@
 | 2710 | ရိုးရာအမည် | ro ra amany | nama | 999999 |
 | 2711 | ရိုးရိုးလှေ | ro ro lhe | perahu dayung | 999999 |
 | 2712 | ရဿ | rasa | pendek | 999999 |
-| 2713 | လူ | lu | laki-laki | 999999 |
+| 2713 | လ | la | bulan · bulan · candra | 999999 |
 | 2714 | လ အခမ်းအနား | la akham ana | perayaan bulan | 999999 |
 | 2715 | လက် | lak | tangan | 999999 |
 | 2716 | လက်ကိုင်အိတ် | lak ko ng i t | kantung | 999999 |
@@ -2768,7 +2768,7 @@
 | 2762 | လက်အိတ် | lak i t | sarung tangan | 1 |
 | 2763 | လခြမ်း | lakhram | bulan | 999999 |
 | 2764 | လခြမ်းဆိုင်း | lakhram cho ng | sepuluh | 999999 |
-| 2765 | လင် | lang | suami | 1031 |
+| 2765 | လိင် | li ng | jenis kelamin · jenis | 999999 |
 | 2766 | လိုင်ဘေးရီးယား | lo ng be ri ya | liberia | 1 |
 | 2767 | လိုင်ဘေးရီးယား ဒေါ်လာ | lo ng be ri ya dau la | dolar liberia | 999999 |
 | 2768 | လငယ် | langay | nama | 999999 |
@@ -2805,7 +2805,7 @@
 | 2799 | လှည့်နိုင်သည့် မှတ်စုစာအုပ် | lhany no ng sany mhat cu ca u p | catatan spiral | 999999 |
 | 2800 | လည်နေသည့် နှလုံးများ | lany ne sany nhalu mya | hati berputar | 999999 |
 | 2801 | လည်ပင်း | lany pang | leher | 999999 |
-| 2802 | လည်း | lany | tidak | 999999 |
+| 2802 | လှည်း | lhany | kereta | 999999 |
 | 2803 | လိုဏ် | lo n | gua | 1 |
 | 2804 | လိုဏ်ခေါင်း | lo n khau ng | terowongan | 12 |
 | 2805 | လွှတ်တော် | lwhat tau | parlemen | 360 |
@@ -2827,7 +2827,7 @@
 | 2821 | လူနာတင်ကား | lu na tang ka | ambulan | 6 |
 | 2822 | လှန်း | lhan | matahari | 999999 |
 | 2823 | လုနီးပါး | lu ni pa | hampir | 23 |
-| 2824 | လပ် | lap | delapan | 999999 |
+| 2824 | လုပ် | lu p | melakukan · bekerja · buat | 999999 |
 | 2825 | လုပ်ခ | lu p kha | gaji | 633 |
 | 2826 | လိပ်စာ | li p ca | alamat | 32 |
 | 2827 | လိပ်ထားသည့် သတင်းစာ | li p tha sany satang ca | gulungan koran | 999999 |
@@ -2848,14 +2848,14 @@
 | 2842 | လှိမ့်ပါ | lhi m pa | gulungan | 999999 |
 | 2843 | လိမ္မော်ရောင် စာအုပ် | li m mau rau ng ca u p | buku oranye | 999999 |
 | 2844 | လီမာ | li ma | lima | 5 |
-| 2845 | လွမ်း | lwam | panjang | 999999 |
+| 2845 | လမ်း | lam | jalan · jalan raya | 999999 |
 | 2846 | လမ်းကြား | lam kra | jalan raya | 9 |
 | 2847 | လမ်းတိုင်းဟာ ရောမမြို့ဆီကို ဦးတည်နေကြတယ်။ | lam to ng ha rau mamro chi ko ဦး tany ne kratay။ | banyak jalan menuju roma | 999999 |
 | 2848 | လမ်းပြ | lam pra | memberi | 999999 |
 | 2849 | လမ်းဖယ် | lam phay | memberi | 999999 |
 | 2850 | လမ်းမကြီး | lam makri | jalan raya | 32 |
 | 2851 | လမ်းလျှောက် | lam lyhau k | jalan | 35 |
-| 2852 | လှယ် | lhay | satu | 999999 |
+| 2852 | လွယ် | lway | mudah · gampang | 999999 |
 | 2853 | လယ်ဂျာစာအုပ် | lay gya ca u p | buku besar | 999999 |
 | 2854 | လယ်ထွန်စက် | lay thwan cak | traktor | 999999 |
 | 2855 | လယ်ပြင် | lay prang | bidang | 999999 |
@@ -2885,7 +2885,7 @@
 | 2879 | လာအိုဂဏန်းခြေ | la o ganan khre | angka laos | 999999 |
 | 2880 | လာအိုစကား | la o caka | bahasa laos | 999999 |
 | 2881 | လာအိုစာ | la o ca | bahasa laos | 999999 |
-| 2882 | လေ | le | angin | 999999 |
+| 2882 | လှေ | lhe | perahu | 999999 |
 | 2883 | လှေကား | lhe ka | tangga | 999999 |
 | 2884 | လေစိမ်းတွေတိုက် | le ci m twe to k | memberi | 999999 |
 | 2885 | လေဆင်နှာမောင်း | le chang nha mau ng | tornado | 13 |
@@ -2953,8 +2953,8 @@
 | 2947 | လျောင်း | lyau ng | satu | 999999 |
 | 2948 | လျောင်းစက် | lyau ng cak | tidur | 999999 |
 | 2949 | လျော့ရဲသော လိုင်းဖြတ်တောင်မှုပုံစံ | lyau re sau lo ng phrat tau ng mhu pu c | gaya pemisah baris renggang | 999999 |
-| 2950 | ဝံ | w | bear | 2 |
-| 2951 | ဝက် | wak | babi | 455 |
+| 2950 | ဝ | wa | kenyang · gemuk | 999999 |
+| 2951 | ဝှက် | whak | menyembunyikan · sembunyi | 999999 |
 | 2952 | ဝက် မျက်နှာ | wak myak nha | wajah babi | 999999 |
 | 2953 | ဝက်ကလေး | wak kale | anak babi | 1 |
 | 2954 | ဝိုက်ချ | wo k khya | nama | 999999 |
@@ -2965,7 +2965,7 @@
 | 2959 | ဝက်သား | wak sa | daging babi | 999999 |
 | 2960 | ဝက်အူချောင်း | wak u khyau ng | sosis | 999999 |
 | 2961 | ဝီဂါ | wi ga | uighur | 1 |
-| 2962 | ဝင် | wang | masuk | 3130 |
+| 2962 | ဝိုင် | wo ng | anggur | 999999 |
 | 2963 | ဝိုင်ခွက် | wo ng khwak | gelas anggur | 999999 |
 | 2964 | ဝင်ခွင့် လက်မှတ်များ | wang khwang lak mhat mya | tiket masuk | 999999 |
 | 2965 | ဝင်ရိုး | wang ro | gandar | 24 |
@@ -3016,7 +3016,7 @@
 | 3010 | ဝေဟင် ဓာတ်ရထားလမ်း | we hang da t ratha lam | trem gantung | 999999 |
 | 3011 | ဝေး | we | jauh | 490 |
 | 3012 | ဝေးကွာ | we kwa | jauh | 25 |
-| 3013 | သဲ | သဲ | istri | 40 |
+| 3013 | သံ | s | kedutaan besar · besi · kedutaan | 999999 |
 | 3014 | သိ တတ် | si tat | tahu | 999999 |
 | 3015 | သိုက် | so k | sarang | 3 |
 | 3016 | သက္ကရာဇ် | sak kara j | tahun | 999999 |
@@ -3062,7 +3062,7 @@
 | 3056 | သူငယ်ချင်း | su ngay khyang | teman | 999999 |
 | 3057 | သင်လက်ထပ်ပြီးပြီလား | sang lak thap pri pri la | kamu | 999999 |
 | 3058 | သင်အိမ်ထောင်ရှိလား | sang i m thau ng rhi la | kamu | 999999 |
-| 3059 | သစ် | sac | baru | 999999 |
+| 3059 | သစ္ | sac | pohon | 999999 |
 | 3060 | သစ်ကုလားအုတ် | sac ku la u t | jerapah | 999999 |
 | 3061 | သစ်ခွ | sac khwa | anggrek | 2 |
 | 3062 | သစ္ခ္ဝ | sac kh wa | anggrek | 999999 |
@@ -3106,7 +3106,7 @@
 | 3100 | သဒ္ဒါဆယ်ပါး | sad da chay pa | sepuluh | 999999 |
 | 3101 | သံဒါဘေး | s da be | thunder bay | 999999 |
 | 3102 | သုဓမ္မပူရ | su dam mapu ra | nama | 999999 |
-| 3103 | သိန် | si n | baik | 999999 |
+| 3103 | သန့် | san | bersih | 999999 |
 | 3104 | သန်ကောင် | san kau ng | cacing | 999999 |
 | 3105 | သန္တာ | san ta | batu karang | 4 |
 | 3106 | သုန္ဒြေ | su n dre | bumi | 999999 |
@@ -3128,7 +3128,7 @@
 | 3122 | သပြေ | sapre | pohon | 999999 |
 | 3123 | သပြေတိုင် | sapre to ng | satu | 999999 |
 | 3124 | သဘက်ခါ | sabak kha | hari | 999999 |
-| 3125 | သိမ် | si m | kecil | 999999 |
+| 3125 | သူမ | su ma | dia · ia | 999999 |
 | 3126 | သမင် | samang | kijang | 5 |
 | 3127 | သမိုင်း | samo ng | sejarah | 128 |
 | 3128 | သံမဏိ | s mani | baja | 14 |
@@ -3143,7 +3143,7 @@
 | 3137 | သမ္မာကျမ်းစာ | sam ma kyam ca | alkitab | 1 |
 | 3138 | သို့မဟုတ် | so mahu t | atau | 703 |
 | 3139 | သမား | sama | nama | 999999 |
-| 3140 | သမီး | sami | anak perempuan | 412 |
+| 3140 | သ္မီး | s mi | anak perempuan · putri | 999999 |
 | 3141 | သူများ | su mya | mereka | 999999 |
 | 3142 | သူယောင်မယ် | su yau ng may | perempuan | 999999 |
 | 3143 | သိရှိ | si rhi | tahu | 999999 |
@@ -3155,7 +3155,7 @@
 | 3149 | သူရင်းငှား | su rang ngha | siapa | 999999 |
 | 3150 | သရဏဂုံသုံးပါး | saranagu su pa | tiga | 999999 |
 | 3151 | သူရိန် | su ri n | nama | 999999 |
-| 3152 | သရဖီ | saraphi | pohon | 999999 |
+| 3152 | သရဖူ | saraphu | mahkota | 999999 |
 | 3153 | သူရိယ | su ri ya | matahari | 999999 |
 | 3154 | သီရိလင်္ကာ | si ri lang ka | sri lanka | 10 |
 | 3155 | သီရိလင်္ကာ အချိန် | si ri lang ka akhyi n | waktu lanka | 999999 |
@@ -3179,7 +3179,7 @@
 | 3173 | သာရကာ | sa raka | anak | 999999 |
 | 3174 | သာလိကာ | sa li ka | anak | 999999 |
 | 3175 | သာသနာ့အာဇာနည် | sa sana a ja nany | siapa | 999999 |
-| 3176 | သွား | swa | pergi | 999999 |
+| 3176 | သား | sa | putra · putera | 999999 |
 | 3177 | သားရေ | sa re | kulit | 54 |
 | 3178 | သားအိမ် | sa i m | rahim | 20 |
 | 3179 | သေ | se | mati | 999999 |
@@ -3202,7 +3202,7 @@
 | 3196 | သွေးပေါင် | swe pau ng | darah | 999999 |
 | 3197 | သေးသေးတင် | se se tang | nama | 999999 |
 | 3198 | သွေးအုပ်စု | swe u p cu | darah | 999999 |
-| 3199 | သုံး | သုံး | telinga | 73 |
+| 3199 | သိုး | so | domba betina · domba | 999999 |
 | 3200 | သိုးကလေး | so kale | anak domba | 999999 |
 | 3201 | သုံးစွဲသူ | su cwe su | pengguna | 79 |
 | 3202 | သုံးဆယ် | su chay | tiga puluh | 20 |
@@ -3250,7 +3250,7 @@
 | 3244 | ဟေဗြဲဂဏန်းခြေ | he bre ganan khre | angka ibrani | 999999 |
 | 3245 | ဟေဗြဲဩဝါဒစာ | he breဩwa daca | surat kepada orang ibrani | 999999 |
 | 3246 | ဟောက် | hau k | mendengkur | 18 |
-| 3247 | ဟောင္ကောင္ | hau ng kau ng | hong kong | 999999 |
+| 3247 | ဟောင်ကောင် | hau ng kau ng | hong kong · hong kong sar tiongkok | 999999 |
 | 3248 | ဟောင်ကောင် (တရုတ်ပြည်) | hau ng kau ng (taru t prany) | hong kong sar tiongkok | 999999 |
 | 3249 | ဟောင်ကောင် စံတော်ချိန် | hau ng kau ng c tau khyi n | waktu standar hong kong | 999999 |
 | 3250 | ဟောင်ကောင် ဒေါ်လာ | hau ng kau ng dau la | dolar hong kong | 1 |
@@ -3260,8 +3260,8 @@
 | 3254 | ဟော့ဒေါ့ | hau dau | hot dog | 999999 |
 | 3255 | ဟီးဘရူး | hi baru | ibrani | 999999 |
 | 3256 | ဠကြီး | lakri | nama | 999999 |
-| 3257 | အို | o | tua | 999999 |
-| 3258 | အက | aka | tari | 5551 |
+| 3257 | အူ | u | usus | 999999 |
+| 3258 | အကို | ako | saudara · abang | 999999 |
 | 3259 | အက်ကွဲနေသည့် နှလုံး | ak kwe ne sany nhalu | hati patah | 999999 |
 | 3260 | အက္ခရာ | ak khara | huruf | 999999 |
 | 3261 | အကိုင်း | ako ng | dahan | 5 |
@@ -3301,7 +3301,7 @@
 | 3295 | အကြမ်းရည် | akram rany | hijau | 999999 |
 | 3296 | အကြွေ | akrwe | kecil | 999999 |
 | 3297 | အကြွေးဝယ်ကတ်ပြား | akrwe way kat pra | kartu kredit | 999999 |
-| 3298 | အခွံ | အခွံ | sekarang | 57 |
+| 3298 | အခု | akhu | kini · sekarang | 999999 |
 | 3299 | အခကပ ဘာသာစကား | akhakapa ba sa caka | bahasa isyarat | 999999 |
 | 3300 | အခွင့်လွှတ် | akhwang lwhat | maaf | 999999 |
 | 3301 | အခန်း | akhan | ruang | 128 |
@@ -3416,7 +3416,7 @@
 | 3410 | အဏုကြည့်မှန်ပြောင်း | anu krany mhan prau ng | mikroskop | 999999 |
 | 3411 | အဏ္ဏဝါ | an nawa | laut | 7 |
 | 3412 | အဏုမြူ သင်္ကေတ | anu mru sang ke ta | simbol atom | 999999 |
-| 3413 | အိတ် | i t | tas | 999999 |
+| 3413 | အုတ် | u t | batu bata | 999999 |
 | 3414 | အတက်နေ့ | atak ne | hari | 999999 |
 | 3415 | အတွင်းတာရာ | atwang ta ra | sembilan | 999999 |
 | 3416 | အတူတူ | atu tu | semua | 999999 |
@@ -3438,7 +3438,7 @@
 | 3432 | အဲဒါ | e da | itu | 999999 |
 | 3433 | အဲဒါဘာလဲ | e da ba le | apa | 999999 |
 | 3434 | အဓိက | adi ka | itu | 999999 |
-| 3435 | အနီ | ani | merah | 999999 |
+| 3435 | အန် | an | muntah · memuntahkan | 999999 |
 | 3436 | အနက် | anak | dalam | 155 |
 | 3437 | အနက်ရောင် ကလောင်သွား | anak rau ng kalau ng swa | ujung pena | 999999 |
 | 3438 | အနက်ရောင် စက်ဝိုင်း | anak rau ng cak wo ng | lingkaran hitam | 999999 |
@@ -3558,7 +3558,7 @@
 | 3552 | အဘိုး | abo | kakek | 4 |
 | 3553 | အဘိုးကြီး | abo kri | tua | 999999 |
 | 3554 | အဘိုးအို | abo o | tua | 999999 |
-| 3555 | အမ | ama | pohon | 999999 |
+| 3555 | အမိ | ami | ibu · bunda · ibunda | 999999 |
 | 3556 | အမှိုက် | amho k | sampah | 9 |
 | 3557 | အမှိုက် မပစ်ရ | amho k mapac ra | dilarang membuang sampah sembarangan | 999999 |
 | 3558 | အမှိုက်ထည့်ရန် ဆိုင်းဘုတ် | amho k thany ran cho ng bu t | tanda membuang sampah | 999999 |
@@ -3574,7 +3574,7 @@
 | 3568 | အမည်မသိသောမြို့ | amany masi sau mro | tidak dikenal | 999999 |
 | 3569 | အမည်း | amany | hitam | 999999 |
 | 3570 | အမှတ် တစ်ရာ | amhat tac ra | nilai seratus | 999999 |
-| 3571 | အမှန် | amhan | apa | 999999 |
+| 3571 | အမှုန့် | amhu n | bubuk · serbuk | 999999 |
 | 3572 | အမှန်တရား | amhan tara | kebenaran | 999999 |
 | 3573 | အမိန့်ရှိပါ | ami n rhi pa | halo | 999999 |
 | 3574 | အိမ်နီးချင်း | i m ni khyang | tetangga | 999999 |
@@ -3609,7 +3609,7 @@
 | 3603 | အမေရိကန်ပြည်ထောင်စုသမတနိုင်ငံ | ame ri kan prany thau ng cu samatano ng ng | amerika serikat | 999999 |
 | 3604 | အမေရိကများ | ame ri kamya | amerika | 999999 |
 | 3605 | အမေရိကာ | ame ri ka | amerika | 18 |
-| 3606 | အမေး | ame | soal | 1 |
+| 3606 | အမွေး | amwe | rambut · bulu | 999999 |
 | 3607 | အမိုး | amo | atap | 16 |
 | 3608 | အမျှင် | amyhang | benang | 5 |
 | 3609 | အမျှအတန်း | amyhaatan | apa | 999999 |
@@ -3705,7 +3705,7 @@
 | 3699 | အရိုးစု | aro cu | rangka | 1 |
 | 3700 | အရိုးနု | aro nu | tulang rawan | 999999 |
 | 3701 | အရိုးအိုး | aro o | guci abu | 999999 |
-| 3702 | အလို | alo | ingin | 161 |
+| 3702 | အလံ | al | bendera | 999999 |
 | 3703 | အဲလ် ဆာဗီဒို | e l cha bi do | el salvador | 999999 |
 | 3704 | အလှ ထင်းရှူးပင် | alha thang rhu pang | dekorasi bambu | 999999 |
 | 3705 | အလက် | alak | dahan | 45 |
@@ -3771,8 +3771,8 @@
 | 3765 | အဝါရောင် နှလုံး | awa rau ng nhalu | hati kuning | 999999 |
 | 3766 | အဝေး | awe | panjang | 999999 |
 | 3767 | အဝေးကြည့်မှန်ပြောင်း | awe krany mhan prau ng | teleskop | 9 |
-| 3768 | အသူ | asu | laki-laki | 999999 |
-| 3769 | အသက် | asak | nyawa | 1 |
+| 3768 | အသံ | as | bunyi · suara | 999999 |
+| 3769 | အသိုက် | aso k | sarang | 999999 |
 | 3770 | အသက်ရှင် | asak rhang | hidup | 89 |
 | 3771 | အသံချဲ့စက် | as khye cak | pengeras suara | 3 |
 | 3772 | အသင် | asang | kamu | 999999 |
@@ -3808,7 +3808,7 @@
 | 3802 | အာဒင် | a dang | aden | 999999 |
 | 3803 | အာဒမ် | a dam | nama | 999999 |
 | 3804 | အာပေါ | a pau | air | 999999 |
-| 3805 | အာဖဂန်နစ္စတန် | a phagan nac catan | afganistan | 57 |
+| 3805 | အာဖဂန်နစ်စတန် | a phagan nac catan | afghanistan | 999999 |
 | 3806 | အာဖဂန်နစ္စတန် အချိန် | a phagan nac catan akhyi n | waktu afganistan | 999999 |
 | 3807 | အာဖဂန်နစ္စတန်နိုင်ငံ | a phagan nac catan no ng ng | afghanistan | 3 |
 | 3808 | အာဖရိက | a phari ka | afrika | 115 |
@@ -3855,7 +3855,7 @@
 | 3849 | အားလုံး | a lu | semua | 999999 |
 | 3850 | အေဒီ | e di | eu | 13 |
 | 3851 | အေသင် | e sang | athena | 14 |
-| 3852 | အော့ | au | muntah | 110 |
+| 3852 | အော် | au | berteriak | 999999 |
 | 3853 | အောက် မြား | au k mra | tanda panah bawah | 999999 |
 | 3854 | အောက်တိုဘာ | au k to ba | oktober | 114 |
 | 3855 | အောက်မေ့ | au k me | panjang | 999999 |
@@ -3933,7 +3933,7 @@
 | 3927 | ဧပြီ | ဧpri | april | 90 |
 | 3928 | ဧရီယာတိုင် ဘားများ | ဧri ya to ng ba mya | batang antena | 999999 |
 | 3929 | ဧဝံဂေလိ | ဧw ge li | injil | 1 |
-| 3930 | ဩဂုတ္ | ဩgu t | agustus | 999999 |
+| 3930 | ဩဂုတ် | ဩgu t | agustus · agustus | 999999 |
 | 3931 | ဩစတေးလ အင္ဂလိပ | ဩcate la ang gali pa | inggris australia | 999999 |
 | 3932 | ဩစတီးယ ဂာမန | ဩcati ya ga mana | jerman austria | 999999 |
 | 3933 | ဩစတြေးလျ | ဩcatre lya | australia | 219 |

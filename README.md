@@ -84,6 +84,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 
 | Tanggal | Perubahan |
 |---|---|
+| 2026-12-17 | Panen kering sumber [`panen_kering.py`, idempoten]: JMdict staging -> 02 ja +26.665 · 03 kandidat WSD +26.673 · 04 label ja +618.354; ALT -> korpus-paralel+02 km/lo/my +60.282; kamus-luar -> 03 kandidat glosa +211.338; panlex sisa +0 bersih (varian nkey sudah masuk); rantai turunan + gerbang tahap7 & e2e hijau |
 | 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,516 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
 | 2026-12-15 | Impor DK ke `07-terverifikasi` |
