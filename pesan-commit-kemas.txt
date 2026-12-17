@@ -1,0 +1,24 @@
+rilis: kemas_rilis.py + workflow GitHub + aset dist siap
+
+perawatan/kemas_rilis.py [baru] — pengemas rilis otomatis 5 langkah:
+gerbang uji 8 baterai (run_all.py --uji / alat/uji_semua_tahap.py) ->
+build wheel+sdist (python -m build) -> arsip data lite/full dari
+manifest_data.json (verifikasi sha256 tiap berkas) -> SHA256SUMS.txt ->
+RELEASE_NOTES.md (statistik manifest + lisensi dual-tier). --skip-uji utk CI.
+
+.github/workflows/release.yml [baru] — on tag v*: kemas_rilis.py --skip-uji
++ softprops/action-gh-release dengan aset dist/.
+
+perawatan/aset_dist.md [baru] — daftar aset dist (dist/ di-gitignore).
+manifest_data.json — segarkan sha256/ukuran entri yang basi (label lisensi utuh).
+
+Aset dist siap (tidak di-unggah):
+  - RELEASE_NOTES.md (1.3 KB)
+  - SHA256SUMS.txt (388 B)
+  - frasa-data-full-v1.0.0.zip (254.3 MB)
+  - frasa-data-lite-v1.0.0.zip (10.0 MB)
+  - frasa_romanisasi-1.1.0-py3-none-any.whl (87.4 KB)
+  - frasa_romanisasi-1.1.0.tar.gz (85.3 KB)
+
+Uji: alat/uji_tahap7.py = SEMUA HIJAU (P4 README cocok disk).
+Tanpa push, tanpa tag/release nyata.
