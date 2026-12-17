@@ -6,9 +6,9 @@
 |---|---|---|
 | `00-karakter` | huruf · angka · simbol (UCD 18.0.0) | inventaris dunia |
 | `01-kata` | **INDUK LEKSIKON** 14 bahasa | **4.470.199 kata** (T1>T2>T3) |
-| `02-kalimat` | kalimat taat pola hukum | **3.612 kalimat** |
-| `03-arti-dan-bukti` | padanan & kandidat + bukti | **7.445.833 baris** (166 jsonl) |
-| `04-tata-bahasa` | label · POS · partikel | **382.951 label + 1.636.583 POS** |
+| `02-kalimat` | kalimat taat pola hukum | **90.559 kalimat** |
+| `03-arti-dan-bukti` | padanan & kandidat + bukti | **7.456.840 baris jsonl + 306.283 baris md** (166 jsonl) |
+| `04-tata-bahasa` | label · POS · partikel | **1.001.359 label + 1.636.583 POS** |
 | `05-perluasan-frekuensi` | inventaris frekuensi | **4.470.199** (sinkron 01) |
 | `06-kelancaran` | ngram + indeks | **1,1 juta kalimat** |
 | `07-terverifikasi` | kunci jawaban makna tunggal | **187.666 arti** (07⊆01) |
