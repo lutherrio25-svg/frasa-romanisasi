@@ -11,7 +11,7 @@
 | `04-tata-bahasa` | label · POS · partikel | **1.001.359 label + 1.636.583 POS** |
 | `05-perluasan-frekuensi` | inventaris frekuensi | **4.470.199** (sinkron 01) |
 | `06-kelancaran` | ngram + indeks | **1,1 juta kalimat** |
-| `07-terverifikasi` | kunci jawaban makna tunggal | **187.666 arti** (07⊆01) |
+| `07-terverifikasi` | kunci jawaban makna tunggal | **187.694 arti** (07⊆01) |
 
 ## Alur mesin (kaskade deterministik, TANPA LLM)
 

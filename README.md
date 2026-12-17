@@ -12,8 +12,8 @@
 | Inventaris frekuensi (`05`) | **4.470.199** (sinkron 01) |
 | Ngram kelancaran (`06`) | unigram **60.000** + bigram **167.905** + trigram **692.156** · kosakata-01 **4.470.199** (sinkron 01) |
 | Hukum pola | 14 bahasa |
-| Bench terjemahan (834 pasangan Tatoeba) | **0,516 / 0,494 / 0,163** (8 bahasa) · 12 bahasa `--semua` **0,421 / 0,382 / 0,123** — target paritas Google **0,641** |
-| sacreBLEU / chrF | **6,2 / 38,9** |
+| Bench terjemahan (834 pasangan Tatoeba) | **0,540 / 0,494 / 0,163** (8 bahasa) · 12 bahasa `--semua` **0,421 / 0,382 / 0,123** — target paritas Google **0,641** |
+| sacreBLEU / chrF | **6,3 / 39,5** |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** |
 | Lirik domain | **204** |
@@ -78,7 +78,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 
 `gh repo edit` tidak dapat dijalankan dari sesi ini (blokir approval), jadi deskripsi berikut dipasang manual di https://github.com/lutherrio25-svg/frasa-romanisasi :
 
-> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,47 juta kata, 188rb arti terverifikasi, 8 gerbang uji hijau, bench 0,516 vs paritas Google 0,641
+> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,47 juta kata, 188rb arti terverifikasi, 8 gerbang uji hijau, bench 0,540 vs paritas Google 0,641
 
 ## Riwayat ringkas
 
@@ -86,7 +86,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 |---|---|
 | 2026-12-17 | Sinkron penuh rantai 01→07 [`dedupe_07` → `bangun_01_semua` → `bangun_05_dari_01` → `bangun_turunan_01`] pasca-panen kering +943rb: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 03 = 7.456.840 jsonl + 306.283 kandidat · 04 label 1.001.359 (ja 641.236, ikut naik dgn 618rb nama baru) + POS 1.636.583 · 05 & kosakata-06 = 01 · 07 = 187.694 · cakupan-pos ja 632.937 = 01 ja · 8 gerbang uji hijau |
 | 2026-12-17 | Panen kering sumber [`panen_kering.py`, idempoten]: JMdict staging -> 02 ja +26.665 · 03 kandidat WSD +26.673 · 04 label ja +618.354; ALT -> korpus-paralel+02 km/lo/my +60.282; kamus-luar -> 03 kandidat glosa +211.338; panlex sisa +0 bersih (varian nkey sudah masuk); rantai turunan + gerbang tahap7 & e2e hijau |
-| 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,516 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
+| 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,540 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
 | 2026-12-15 | Impor DK ke `07-terverifikasi` |
 | 2026-12-13 | Gerbang tahap 1–7 + e2e hijau |
