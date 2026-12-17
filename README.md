@@ -9,16 +9,16 @@
 | Kalimat (`02`) | **3.612** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.445.833** (7,45 jt · 166 file jsonl) |
 | Label + POS (`04`) | **382.951** label + **1.636.583** POS |
-| Inventaris frekuensi (`05`) | **4.459.192** (sinkron 01) |
+| Inventaris frekuensi (`05`) | **4.470.199** (sinkron 01) |
 | Ngram kelancaran (`06`) | **1,1 juta kalimat** + indeks |
 | Hukum pola | 14 bahasa |
-| Bench terjemahan (834 pasangan Tatoeba) | **0,502 / 0,483 / 0,148** — target paritas Google **0,641** |
-| sacreBLEU / chrF | **3,13 / 35,88** |
+| Bench terjemahan (834 pasangan Tatoeba) | **0,516 / 0,494 / 0,163** (8 bahasa) · 12 bahasa `--semua` **0,421 / 0,382 / 0,123** — target paritas Google **0,641** |
+| sacreBLEU / chrF | **6,2 / 38,9** |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** |
 | Lirik domain | **204** |
 
-Mesin bekerja **TANPA LLM** — kaskade deterministik: label-shield → frasa-unit → lematisasi 15 bahasa → chunk reorder ja/ko/my → indeks O(1). WSD & uroman **gated OFF**.
+Mesin bekerja **TANPA LLM** — kaskade deterministik: label-shield → frasa-unit → lematisasi 15 bahasa → chunk reorder ja/ko/my → indeks O(1). Beam ja/ko aktif · bonus `_skor_seq` · bench `--semua` (12 bahasa). WSD & uroman **gated OFF**.
 
 ## Struktur
 
@@ -48,7 +48,8 @@ romanize('プロバシ'); translate('saya makan nasi', 'id', 'ms')
 
 ```bash
 # bench terjemahan offline (834 pasangan Tatoeba ber-ID)
-TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py            # 8 bahasa
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py --semua    # 12 bahasa
 
 # 8 gerbang uji (tahap 1-7 + e2e)
 python run_all.py --uji        # atau python alat/uji_tahapN.py per tahap
@@ -71,19 +72,19 @@ Panggilan pertama modul menarik data ke `%LOCALAPPDATA%/frasa/data` (atau `~/.ca
 
 ## Status
 
-Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.470.199, 07 = 187.666
+Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.470.199 · 07 = 187.666 · 02 = 3.612 · manifest lite 20,08 MB / full 1.724 MB
 
 ## Deskripsi repo GitHub (disarankan)
 
 `gh repo edit` tidak dapat dijalankan dari sesi ini (blokir approval), jadi deskripsi berikut dipasang manual di https://github.com/lutherrio25-svg/frasa-romanisasi :
 
-> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,47 juta kata, 188rb arti terverifikasi, 8 gerbang uji hijau, bench 0,502 vs paritas Google 0,641
+> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,47 juta kata, 188rb arti terverifikasi, 8 gerbang uji hijau, bench 0,516 vs paritas Google 0,641
 
 ## Riwayat ringkas
 
 | Tanggal | Perubahan |
 |---|---|
-| 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km/lo/my/tet +15.230]; bench 0,502 (gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
+| 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,516 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
 | 2026-12-15 | Impor DK ke `07-terverifikasi` |
 | 2026-12-13 | Gerbang tahap 1–7 + e2e hijau |
@@ -94,6 +95,6 @@ Lihat `LICENSE`. Kebijakan: **kode = Apache-2.0 murni**; **data = dual-tier** �
 tier **Lite 100% permissive** (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 ·
 Wordnet MIT) dan tier **Full** yang menyertakan **CC BY-SA** (JMdict ·
 Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data
-kamus termodifikasi. Label lisensi per berkas + profil paket lite/full ada di
+kamus termodifikasi. Label lisensi per berkas + profil paket lite (20,08 MB) / full (1.724 MB) ada di
 `manifest_data.json` (dibuat oleh `perawatan/bangun_manifest.py`); berkas
 bersumber belum terpetakan ditandai `perlu-verifikasi`.
