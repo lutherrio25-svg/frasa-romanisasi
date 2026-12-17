@@ -1,30 +1,23 @@
-# bench/ — kerja bench silang padanan (laboratorium)
+# Bench — terjemahan offline 834 pasangan Tatoeba
 
-## Ringkas
+## Ringkas (fakta 2026-12-17)
 
-| Isi | Jumlah | Status |
-|---|---|---|
-| workspace bench silang padanan per bahasa [referensi buta] | 3 berkas per bahasa [_bench_kata · _bench_referensi · _bench_hasil] | referensi buta menunggu penutur |
+| Metrik | Nilai |
+|---|---|
+| Bench terjemahan | **0,496 / 0,483 / 0,148** |
+| Pasangan uji | **834** (Tatoeba ber-ID) |
+| Target paritas Google | **0,641** |
+| sacreBLEU | **3,13** |
+| chrF | **35,88** |
 
-**Sumber / bukti:** bank `../../kamus/07-terverifikasi/` [sampel urut Frek]
+## Sumber & bukti
+- 834 pasangan ber-ID dari Tatoeba (`../sumber/tatoeba`) — bukti penutur 57.150.
+- Hasil tersimpan `hasil/bench.json`; alat: `alat/uji_terjemahan.py`, `alat/bench_tool.py`.
 
-**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+## Cara pakai
+```bash
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py
+```
 
-Workspace `laboratorium/uji/bench_kamus.py` per bahasa:
-
-- `_bench_kata.txt` — sampel kata uji dari bank `07-terverifikasi` (urut `Frek`),
-  **tanpa arti** — aman diberikan ke penulis referensi buta.
-- `_bench_referensi.txt` — referensi BUTA (`kata = arti` per baris), ditulis
-  penutur/manusia — **jangan dibaca mesin sebelum compare**.
-- `_bench_hasil.json` — hasil uji per kata (ditulis `compare`).
-
-Alur: `python laboratorium/uji/bench_kamus.py extract --bahasa ms` →
-isi referensi → `python laboratorium/uji/bench_kamus.py compare --bahasa ms`.
-
-
-**Builder** — `laboratorium/uji/bench_kamus.py`
-**Gerbang** — `python alat/uji_terjemahan.py`
-
----
-
-> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+## Status
+Skor terkini 0,496 (gelombang A2–E2, 2026-12-17) · masih di bawah target paritas Google 0,641.
