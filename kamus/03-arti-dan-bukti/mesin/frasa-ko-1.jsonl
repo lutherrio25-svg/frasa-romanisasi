@@ -1092,3 +1092,12 @@
 {"kata": "아프 어", "pilihan": ["sakitnya di", "sakit"], "frasa": "아프 어", "padanan": ["sakitnya di", "sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13192222", "rid": "12442769", "jarak": 2}}
 {"kata": "사전 을 가지고", "pilihan": ["punya kamus enggak", "memiliki kamus"], "frasa": "사전 을 가지고", "padanan": ["punya kamus enggak", "memiliki kamus"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13194811", "rid": "13669211", "jarak": 2}}
 {"kata": "괜찮 어요", "pilihan": ["tidak apa-apa", "oke"], "frasa": "괜찮 어요", "padanan": ["tidak apa-apa", "oke"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "사랑 하 세요", "pilihan": ["kamu mencintaiku"], "frasa": "사랑 하 세요", "padanan": ["kamu mencintaiku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}
+{"kata": "사랑 하시나요", "pilihan": ["apakah mencintaiku", "mencintaikah"], "frasa": "사랑 하시나요", "padanan": ["apakah mencintaiku", "mencintaikah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}
+{"kata": "그래서 나는", "pilihan": ["makanya aku", "jadi aku"], "frasa": "그래서 나는", "padanan": ["makanya aku", "jadi aku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}
+{"kata": "계속 지 는", "pilihan": ["terus kalah", "masih kalah"], "frasa": "계속 지 는", "padanan": ["terus kalah", "masih kalah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}
+{"kata": "나를 사랑", "pilihan": ["kamu cinta aku"], "frasa": "나를 사랑", "padanan": ["kamu cinta aku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}
+{"kata": "저 를 사랑", "pilihan": ["cintai aku"], "frasa": "저 를 사랑", "padanan": ["cintai aku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}
+{"kata": "노력 하 어", "pilihan": ["coba aja", "berusaha"], "frasa": "노력 하 어", "padanan": ["coba aja", "berusaha"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}
+{"kata": "보 세요", "pilihan": ["coba aja", "lihat"], "frasa": "보 세요", "padanan": ["coba aja", "lihat"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}
+{"kata": "지 는", "pilihan": ["kalah"], "frasa": "지 는", "padanan": ["kalah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}

@@ -5053,7 +5053,7 @@
 {"kata": "다녀오", "frek": 5041, "status": "kosong"}
 {"kata": "단식", "frek": 5042, "status": "TERVERIFIKASI"}
 {"kata": "더러", "frek": 5043, "status": "kosong"}
-{"kata": "도망가", "frek": 5044, "status": "kosong"}
+{"kata": "도망가", "frek": 5044, "status": "TERVERIFIKASI"}
 {"kata": "득", "frek": 5045, "status": "kosong"}
 {"kata": "들어와서", "frek": 5046, "status": "kosong"}
 {"kata": "등기", "frek": 5047, "status": "ada-kandidat"}
@@ -130596,7 +130596,7 @@
 {"kata": "도망-혼", "frek": 999999, "status": "kosong"}
 {"kata": "도망^범죄인", "frek": 999999, "status": "kosong"}
 {"kata": "도망^범죄인^인도", "frek": 999999, "status": "kosong"}
-{"kata": "도망가다", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "도망가다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "도망망자-집", "frek": 999999, "status": "kosong"}
 {"kata": "도망질-치다", "frek": 999999, "status": "kosong"}
 {"kata": "도망질-하다", "frek": 999999, "status": "kosong"}

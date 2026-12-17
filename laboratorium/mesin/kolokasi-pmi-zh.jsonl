@@ -661,3 +661,6 @@
 {"kata": "表情", "pilihan": ["muka", "ekspresi"], "skor": [7.8, 7.1]}
 {"kata": "对", "pilihan": ["benar", "menghadapi"], "skor": [7.5, 6.0]}
 {"kata": "裡", "pilihan": ["dalam", "desa"], "skor": [7.2, 6.1]}
+{"kata": "见鬼", "pilihan": ["aneh", "sial"], "skor": [7.2, 6.0]}
+{"kata": "你", "pilihan": ["kamu", "anda"], "skor": [7.9, 6.5]}
+{"kata": "不中", "pilihan": ["tidak bisa", "bukan"], "skor": [7.0, 6.2]}

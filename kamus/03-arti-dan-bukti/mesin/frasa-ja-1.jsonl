@@ -17249,3 +17249,5 @@
 {"kata": "は どこ です か", "pilihan": ["dimana", "mana"], "frasa": "は どこ です か", "padanan": ["dimana", "mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "163208", "rid": "2622412", "jarak": 2}}
 {"kata": "私の 人生", "pilihan": ["kehidupanku", "hidupku"], "frasa": "私の 人生", "padanan": ["kehidupanku", "hidupku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
 {"kata": "その 顔", "pilihan": ["mukamu gitu", "muka begitu"], "frasa": "その 顔", "padanan": ["mukamu gitu", "muka begitu"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "いい子 ね", "pilihan": ["anak pintar", "anak baik"], "frasa": "いい子 ね", "padanan": ["anak pintar", "anak baik"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}
+{"kata": "バゲット です", "pilihan": ["baget", "roti baget"], "frasa": "バゲット です", "padanan": ["baget", "roti baget"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}

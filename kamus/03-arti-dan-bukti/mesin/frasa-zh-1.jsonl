@@ -8005,3 +8005,4 @@
 {"kata": "借 我", "pilihan": ["boleh aku pinjam", "pinjamkan aku"], "frasa": "借 我", "padanan": ["boleh aku pinjam", "pinjamkan aku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
 {"kata": "什么 表情", "pilihan": ["kenapa mukamu", "muka apa"], "frasa": "什么 表情", "padanan": ["kenapa mukamu", "muka apa"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
 {"kata": "是 吗", "pilihan": ["benarkah", "begitukah"], "frasa": "是 吗", "padanan": ["benarkah", "begitukah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "了 吗", "pilihan": ["sudah betul", "benarkah"], "frasa": "了 吗", "padanan": ["sudah betul", "benarkah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2-probe"}}

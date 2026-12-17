@@ -1,0 +1,81 @@
+TOTAL parsed: 834
+--- th rec=0.00 prec=0.00
+  sumber : เงียบหน่อย!
+  mesin  : diam !
+  manusia: Jangan ribut!
+--- th rec=0.00 prec=0.00
+  sumber : เจอกันนะ
+  mesin  : bertemu
+  manusia: Sampai jumpa lagi.
+--- ja rec=0.00 prec=0.00
+  sumber : これが私の人生です。
+  mesin  : ini saya
+  manusia: Itu adalah kehidupanku.
+--- ja rec=0.00 prec=0.00
+  sumber : バゲットです。
+  mesin  : baguette saya
+  manusia: Aku sebuah baget.
+--- ja rec=0.00 prec=0.00
+  sumber : いい子ね！
+  mesin  : baik
+  manusia: Anak pintar!
+--- zh rec=0.00 prec=0.00
+  sumber : 见鬼了。
+  mesin  : . sial
+  manusia: Itu aneh.
+--- zh rec=0.00 prec=0.00
+  sumber : 你那是什么表情？
+  mesin  : apa kamu kursus expression ?
+  manusia: Kenapa mukamu gitu?
+--- zh rec=0.00 prec=0.00
+  sumber : 厉害。
+  mesin  : hebat .
+  manusia: Mengagumkan.
+--- zh rec=0.00 prec=0.00
+  sumber : 对了吗？
+  mesin  : ? benar
+  manusia: Sudah betul?
+--- zh rec=0.00 prec=0.00
+  sumber : 你在哪裡？
+  mesin  : anda ?
+  manusia: Kamu di mana?
+--- zh rec=0.00 prec=0.00
+  sumber : 俺不中嘞。
+  mesin  : saya bukan eh .
+  manusia: Aku tidak bisa melakukannya.
+--- ko rec=0.00 prec=0.00
+  sumber : 밧줄을 잡으려고 노력해 보세요.
+  mesin  : untuk menangkap upaya kertas saya . tali yang
+  manusia: Coba aja nyampein talinya.
+--- ko rec=0.00 prec=0.00
+  sumber : 어!
+  mesin  : ya !
+  manusia: Tidak!
+--- ko rec=0.00 prec=0.00
+  sumber : 도망가!
+  mesin  : saya desersi !
+  manusia: Lari!
+--- ko rec=0.00 prec=0.00
+  sumber : 그래서 나는 계속 지는 거야.
+  mesin  : jadi saya anggota di sana . masih
+  manusia: Itulah kenapa aku terus kalah.
+--- ko rec=0.00 prec=0.00
+  sumber : 아야!
+  mesin  : aduh !
+  manusia: Sakit!
+--- ko rec=0.00 prec=0.00
+  sumber : 에?
+  mesin  : ? ke
+  manusia: Hah?
+--- ko rec=0.00 prec=0.00
+  sumber : 저를 사랑하시나요?
+  mesin  : saya cinta melakukan ?
+  manusia: Apakah kamu mencintaiku?
+--- ko rec=0.00 prec=0.00
+  sumber : 저를 사랑하세요?
+  mesin  : saya cinta rendah ?
+  manusia: Apakah kamu mencintaiku?
+--- ko rec=0.00 prec=0.00
+  sumber : 나를 사랑해요?
+  mesin  : saya ? cinta
+  manusia: Apakah kamu mencintaiku?

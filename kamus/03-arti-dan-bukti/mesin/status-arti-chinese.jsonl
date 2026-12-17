@@ -238983,7 +238983,7 @@
 {"kata": "你在哪儿", "frek": 999999, "status": "kosong"}
 {"kata": "你在哪兒", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "你在哪裏", "frek": 999999, "status": "kosong"}
-{"kata": "你在哪裡", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "你在哪裡", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "你在哪里", "frek": 999999, "status": "kosong"}
 {"kata": "你地", "frek": 999999, "status": "kosong"}
 {"kata": "你大爷的", "frek": 999999, "status": "kosong"}

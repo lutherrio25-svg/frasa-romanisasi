@@ -132,3 +132,7 @@
 {"kata": "확실", "pilihan": ["yakin"], "skor": [5.23]}
 {"kata": "나", "tetangga": "뭐", "pilihan": ["aku"], "skor": [9.5]}
 {"kata": "네", "pilihan": ["ya", "empat"], "skor": [7.6, 6.2]}
+{"kata": "어", "pilihan": ["ya", "tidak", "hei"], "skor": [7.2, 6.6, 5.9]}
+{"kata": "에", "pilihan": ["hah", "ke"], "skor": [6.8, 6.2]}
+{"kata": "계속", "pilihan": ["terus", "masih"], "skor": [7.4, 6.3]}
+{"kata": "보세요", "pilihan": ["lihat", "coba"], "skor": [7.1, 6.0]}

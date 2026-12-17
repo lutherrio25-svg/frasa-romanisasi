@@ -1498,3 +1498,4 @@
 {"kata": "มัน เป็นไปไม่ได้", "pilihan": ["ini tidak mungkin", "itu mustahil"], "frasa": "มัน เป็นไปไม่ได้", "padanan": ["ini tidak mungkin", "itu mustahil"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8675866", "rid": "6034981", "jarak": 2}}
 {"kata": "เป็น อะไร", "pilihan": ["kenapa", "ada apa"], "frasa": "เป็น อะไร", "padanan": ["kenapa", "ada apa"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
 {"kata": "เ จอ  กัน", "pilihan": ["sampai jumpa", "bertemu"], "frasa": "เ จอ  กัน", "padanan": ["sampai jumpa", "bertemu"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "เงียบ หน่อย", "pilihan": ["diam dulu", "jangan ribut"], "frasa": "เงียบ หน่อย", "padanan": ["diam dulu", "jangan ribut"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-e2"}}

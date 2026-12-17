@@ -6,9 +6,9 @@ Ambang: >80% · isi hanya kandidat TUNGGAL · hanya Tier-1 (Frek <= 10.000).
 |---|---|---|---|---|
 | thai | TAHAN | F2 15.2% | 0 | 2316 |
 | japanese | TAHAN | F2 0.0% | 0 | 25709 |
-| chinese | TAHAN | F2 0.0% | 0 | 18277 |
+| chinese | TAHAN | F2 0.0% | 0 | 18278 |
 | russian | TAHAN | F2 73.3% | 0 | 37689 |
-| korean | TAHAN | F2 0.0% | 0 | 17107 |
+| korean | TAHAN | F2 0.0% | 0 | 17109 |
 | malay | TAHAN | F2 0.0% | 0 | 8810 |
 | tagalog | TAHAN | F2 5.9% | 0 | 1991 |
 | vietnamese | TAHAN | F2 62.4% | 0 | 12593 |
