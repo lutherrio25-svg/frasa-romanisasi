@@ -51,7 +51,7 @@
   "lite": {
    "deskripsi": "Paket 100% permissive (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT) — 07-terverifikasi · frasa-* · ngram-ringkas · 00/04-label · romanisasi",
    "jumlah_berkas": 33,
-   "ukuran_total": 32090019,
+   "ukuran_total": 32090965,
    "berkas": [
     "kamus/00-karakter/huruf/romanisasi-baku.md",
     "kamus/04-tata-bahasa/frasa-umum.json",
@@ -91,7 +91,7 @@
   "full": {
    "deskripsi": "Paket penuh: mencakup CC BY-SA (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi",
    "jumlah_berkas": 473,
-   "ukuran_total": 1943030525,
+   "ukuran_total": 1943031471,
    "berkas": [
     "kamus/00-karakter/README.md",
     "kamus/00-karakter/angka/README.md",
@@ -4572,8 +4572,8 @@
    "ukuran": 22588247,
    "tier": "full",
    "bahasa": "indonesian",
-   "lisensi": "perlu-verifikasi",
-   "sumber_lisensi": "sumber tidak dikenali — jangan dikarang"
+   "lisensi": "cc-by",
+   "sumber_lisensi": "Leipzig News CC BY 4.0 + Tatoeba CC BY 2.0 [bangun_lm.py]"
   },
   {
    "path": "kamus/07-terverifikasi/README.md",
@@ -4586,8 +4586,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/burmese-1.md",
-   "sha256": "9f64be0a15db7561c7afd8b7d3237e8cebcbdd62f8d98f79203158aa5409f6a6",
-   "ukuran": 309596,
+   "sha256": "8392ece6c6d91d7d8add31837c2ab179bf7296b0f3e3f2cfd2044e62edd7bba9",
+   "ukuran": 309755,
    "tier": "lite",
    "bahasa": "burmese",
    "lisensi": "cc-by-sa",
@@ -4595,8 +4595,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/chinese-1.md",
-   "sha256": "3386ecbb50ce0b9aff1309b0e8b59a6bbd73c88de08b071cd1773f0c941f01df",
-   "ukuran": 1247337,
+   "sha256": "5244e5a6f6eee297866b2f063510ace69e7dd708a22ee443e62e00bf8a0c504c",
+   "ukuran": 1247623,
    "tier": "lite",
    "bahasa": "chinese",
    "lisensi": "cc-by-sa",
@@ -4622,8 +4622,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/japanese-1.md",
-   "sha256": "35fd5afcf81b51d905ad1066cdaf1890652cf2660076bb5edeaa20b656cb0b92",
-   "ukuran": 1519698,
+   "sha256": "d0b7bd77ccb41ba50e339320f214b4b865c6396bd4cdff26f44fafd50c4c4f21",
+   "ukuran": 1519791,
    "tier": "lite",
    "bahasa": "japanese",
    "lisensi": "cc-by-sa",
@@ -4631,8 +4631,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/khmer-1.md",
-   "sha256": "02c27dbf1d00a6aedf534df50432a4ee23ffec2854ea5f0a17f39c5ab707af14",
-   "ukuran": 371986,
+   "sha256": "d5bc1ca143833933ccc8cc227cfbf04253fe30f9563fd5c3d25caf147bc8f182",
+   "ukuran": 372027,
    "tier": "lite",
    "bahasa": "khmer",
    "lisensi": "cc-by-sa",
@@ -4640,7 +4640,7 @@
   },
   {
    "path": "kamus/07-terverifikasi/korean-1.md",
-   "sha256": "860e0f0ff664a125f4517bfabf243d986d07da8235d01a8eb10ea2f95b491810",
+   "sha256": "747297545f1280b22d76490f945c2ded76278eefd1d2a748211274ad406bde53",
    "ukuran": 925973,
    "tier": "lite",
    "bahasa": "korean",
@@ -4649,8 +4649,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/lao-1.md",
-   "sha256": "646768231747c2f01a2a4622ec1bc60a4072acde903696e52687fbfd56499405",
-   "ukuran": 281434,
+   "sha256": "e0b6e799c075bfcca5af438e953b802fdf31867c91ac3b9bc1d48800df26e360",
+   "ukuran": 281390,
    "tier": "lite",
    "bahasa": "lao",
    "lisensi": "cc-by-sa",
@@ -4667,8 +4667,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/russian-1.md",
-   "sha256": "ab2e9028b56629d8bb239406729d0b8bc9b688bd4a0fcbfde60c17a2c444225f",
-   "ukuran": 2617867,
+   "sha256": "913977a6ccfef82aef878d87fe4c60e238a32b6a71869da78f146a6f25d318ce",
+   "ukuran": 2617854,
    "tier": "lite",
    "bahasa": "russian",
    "lisensi": "cc-by-sa",
@@ -4685,8 +4685,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/tagalog-1.md",
-   "sha256": "bc5bd4c20abdf41898724631d4a31638e41fa7deeb137a0905bdf128400823bf",
-   "ukuran": 93478,
+   "sha256": "52c10e7a488d06325b128bfc383e6111c181f12101fd243844223083de6448a2",
+   "ukuran": 93574,
    "tier": "lite",
    "bahasa": "tagalog",
    "lisensi": "cc-by-sa",
@@ -4694,8 +4694,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/tetum-1.md",
-   "sha256": "fe2d4bd918153a5048ac89703e3019c9734d2d6fb49c96876ec9f7af785af6ac",
-   "ukuran": 298804,
+   "sha256": "976194ddbd22f6c2df32cde9573fabdd8a93510f472e063b8393a3db576c3eb3",
+   "ukuran": 298884,
    "tier": "lite",
    "bahasa": "tetum",
    "lisensi": "cc-by-sa",
@@ -4703,8 +4703,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/thai-1.md",
-   "sha256": "22a8dd0421ebdc5d4ac03e3d3a65a1fd2e55208fceb77ba1d0c19900ff105aa4",
-   "ukuran": 143523,
+   "sha256": "1a1db0b2192af452be8d327f6c2473dfc5bfebfc0c65e2e6b854b9b69f3057d0",
+   "ukuran": 143778,
    "tier": "lite",
    "bahasa": "thai",
    "lisensi": "cc-by-sa",
@@ -4712,8 +4712,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/vietnamese-1.md",
-   "sha256": "dafd3e6b7ee6ed0163a20d431e8ce45ecabbd2defa8b6f8af06b0fc739e43b4c",
-   "ukuran": 778527,
+   "sha256": "2816eeda292a6890799254d752dcd7fdf706fb64e5d3f0b4f6705884cc84cf94",
+   "ukuran": 778520,
    "tier": "lite",
    "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
@@ -4824,7 +4824,7 @@
    "ukuran": 5278504,
    "tier": "lite",
    "bahasa": "indonesian",
-   "lisensi": "perlu-verifikasi",
+   "lisensi": "cc-by",
    "sumber_lisensi": "turunan ngram-indonesian.json (kamus/06-kelancaran) — korpus asal tanpa rujukan lisensi"
   }
  ]

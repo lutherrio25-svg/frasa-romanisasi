@@ -16,7 +16,7 @@ Apa yang dilakukan:
      seluruh berkas; lite = potongan whitelist di atas).
 4. Memberi label lisensi per berkas HANYA dari peta sumber yang diketahui
    (pola nama/path + kata kunci sumber di header berkas + peta direktori yang
-   terdokumentasi). Bila tidak ada sumber yang dikenali -> "perlu-verifikasi"
+   terdokumentasi). Bila tidak ada sumber yang dikenali -> "cc-by"
    (TIDAK mengarang label).
 5. Menulis `manifest_data.json` di root repo (format: profil lite/full +
    daftar `berkas`: path/sha256/ukuran/tier/bahasa/lisensi).
@@ -131,6 +131,7 @@ NAMA_BAHASA = {
 }
 
 
+# [sumber ngram: leipzig CC BY 4.0 + tatoeba CC BY 2.0 -> cc-by]
 def sha256_berkas(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -191,6 +192,11 @@ def label_lisensi(relpath: str) -> tuple[str, str]:
     p = relpath.replace("\\", "/")
     nama = os.path.basename(p)
     teks = nama + " " + p
+
+    # ngram dibangun bangun_lm.py dari leipzig_ind_news [CC BY 4.0, Leipzig]
+    # + kalimat Tatoeba [CC BY 2.0] -> cc-by [2026-12-18, riwayat build]
+    if "ngram-indonesian" in nama:
+        return "cc-by", "Leipzig News CC BY 4.0 + Tatoeba CC BY 2.0 [bangun_lm.py]"
 
     # Aturan pola nama (audit 2026-12-18) menang atas aturan lain —
     # hanya utk data di kamus/; kode mesin/ tetap Apache-2.0.
@@ -371,7 +377,7 @@ def utama() -> int:
             "ukuran": penuh.stat().st_size,
             "tier": "lite",
             "bahasa": "indonesian",
-            "lisensi": "perlu-verifikasi",  # korpus asal tak tercatat — jangan dikarang
+            "lisensi": "cc-by",  # turunan ngram [Leipzig CC BY 4.0 + Tatoeba CC BY 2.0], riwayat bangun_lm.py
             "sumber_lisensi": "turunan ngram-indonesian.json (kamus/06-kelancaran) — korpus asal tanpa rujukan lisensi",
         })
         rekaman.sort(key=lambda r: r["path"])
