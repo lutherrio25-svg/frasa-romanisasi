@@ -62,3 +62,20 @@ Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.579 baris** —
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar berkas (sinkron disk 2026-12-17)
+
+| Pola | Contoh | Ukuran total | Isi |
+|---|---|---|---|
+| `cedict-chinese-N.jsonl` | `cedict-chinese-1.jsonl` | 3,1 MB | padanan CEDICT zh |
+| `frasa-<kode>-N.jsonl` | `frasa-en-1.jsonl` | 15,5 MB | frasa sumber 2-4 kata -> padanan Indonesia |
+| `frasa-id.jsonl` | `frasa-id.jsonl` | 1,7 KB | frasa sumber id -> padanan Indonesia [tanpa nomor bagian] |
+| `ibm1-<bhs>.jsonl` | `ibm1-en.jsonl` | 2,1 MB | model IBM1 per bahasa |
+| `kamus-luar-<bhs>.jsonl` | `kamus-luar-burmese.jsonl` | 59,8 MB | impor kamus luar per bahasa |
+| `kandidat-online-<bhs>-N.jsonl` | `kandidat-online-chinese-1.jsonl` | 131,9 KB | hasil resolver daring |
+| `omw-<bhs>-N.jsonl` | `omw-chinese-1.jsonl` | 61,8 MB | kandidat reference WordNet/OMW |
+| `online-cache.json` | `online-cache.json` | 36,4 KB | cache resolver daring [inkremental] |
+| `padanan-en-<bhs>-N.jsonl` | `padanan-en-chinese-1.jsonl` | 37,2 MB | pasangan hub EN->bahasa |
+| `padanan-kandidat-<bhs>-N.jsonl` | `padanan-kandidat-burmese-1.jsonl` | 402,1 MB | kandidat PERLU VERIFIKASI |
+| `pilihan-statistik-<kode>.jsonl` | `pilihan-statistik-en.jsonl` | 941,2 KB | pilihan statistik per bahasa |
+| `status-arti-<bhs>.jsonl` | `status-arti-burmese.jsonl` | 277,0 MB | status arti per bahasa |

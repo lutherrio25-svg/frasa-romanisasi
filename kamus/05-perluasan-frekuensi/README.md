@@ -68,3 +68,24 @@ dinaikkan massal; kenaikan bank hanya lewat ambang terukur / konfirmasi penutur.
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `inventaris-burmese.txt` | 237,9 KB |
+| `inventaris-chinese.txt` | 7,8 MB |
+| `inventaris-english.txt` | 22,4 MB |
+| `inventaris-indonesian.txt` | 3,7 MB |
+| `inventaris-japanese.txt` | 13,3 MB |
+| `inventaris-khmer.txt` | 742,2 KB |
+| `inventaris-korean.txt` | 7,9 MB |
+| `inventaris-lao.txt` | 528,9 KB |
+| `inventaris-malay.txt` | 1,5 MB |
+| `inventaris-russian.txt` | 22,2 MB |
+| `inventaris-tagalog.txt` | 3,4 MB |
+| `inventaris-tetum.txt` | 19,8 KB |
+| `inventaris-thai.txt` | 5,2 MB |
+| `inventaris-vietnamese.txt` | 1,7 MB |

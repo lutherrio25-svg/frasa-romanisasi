@@ -39,3 +39,24 @@
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `burmese-1.md` | 60,0 KB |
+| `chinese-1.md` | 1,2 MB |
+| `english-1.md` | 839,8 KB |
+| `indonesian-1.md` | 1,2 MB |
+| `japanese-1.md` | 1,4 MB |
+| `khmer-1.md` | 93,6 KB |
+| `korean-1.md` | 904,1 KB |
+| `lao-1.md` | 39,5 KB |
+| `malay-1.md` | 430,0 KB |
+| `russian-1.md` | 2,5 MB |
+| `tagalog-1.md` | 91,3 KB |
+| `tetum-1.md` | 11,8 KB |
+| `thai-1.md` | 136,8 KB |
+| `vietnamese-1.md` | 760,3 KB |

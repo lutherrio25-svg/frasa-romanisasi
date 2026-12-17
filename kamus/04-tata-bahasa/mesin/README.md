@@ -27,3 +27,10 @@ Golongan kata (POS) hasil **Wiktionary + tagger offline** (unidic·jieba·pythai
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar berkas (sinkron disk 2026-12-17)
+
+| Pola | Contoh | Ukuran total | Isi |
+|---|---|---|---|
+| `cakupan-pos-<bhs>.jsonl` | `cakupan-pos-burmese.jsonl` | 305,8 MB | cakupan POS per bahasa |
+| `pos-<lang>-N.jsonl` | `pos-burmese-1.jsonl` | 174,5 MB | berkas POS mesin |

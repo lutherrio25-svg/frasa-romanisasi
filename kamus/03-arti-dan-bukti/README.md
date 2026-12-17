@@ -88,3 +88,31 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `indonesian.md` | 1,6 KB |
+| `kurasi-lirik-2026-12-11.md` | 12,0 KB |
+| `verifikasi-en-multi-sense.md` | 1,3 KB |
+| `verifikasi-id-multi-sense.md` | 308 B |
+| `verifikasi-ja-multi-sense.md` | 306 B |
+| `verifikasi-japanese.md` | 26,6 KB |
+| `verifikasi-km-multi-sense.md` | 303 B |
+| `verifikasi-ko-multi-sense.md` | 304 B |
+| `verifikasi-lo-multi-sense.md` | 301 B |
+| `verifikasi-malay.md` | 18,1 KB |
+| `verifikasi-ms-multi-sense.md` | 340 B |
+| `verifikasi-my-multi-sense.md` | 305 B |
+| `verifikasi-ru-multi-sense.md` | 305 B |
+| `verifikasi-tagalog.md` | 3,4 KB |
+| `verifikasi-tet-multi-sense.md` | 303 B |
+| `verifikasi-th-multi-sense.md` | 1,7 KB |
+| `verifikasi-thai.md` | 34,3 KB |
+| `verifikasi-tl-multi-sense.md` | 714 B |
+| `verifikasi-vi-multi-sense.md` | 373 B |
+| `verifikasi-vietnamese.md` | 3,6 KB |
+| `verifikasi-zh-multi-sense.md` | 305 B |

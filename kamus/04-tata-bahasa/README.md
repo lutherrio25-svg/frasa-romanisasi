@@ -141,3 +141,33 @@ partikel = pembuang penanda · ragam = register.
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `chinese.md` | 25,8 KB |
+| `english.md` | 24,1 KB |
+| `indonesian.md` | 22,6 KB |
+| `japanese.md` | 25,5 KB |
+| `korean.md` | 20,9 KB |
+| `label-burmese.json` | 41,0 KB |
+| `label-chinese.json` | 450,3 KB |
+| `label-english.json` | 3,5 MB |
+| `label-indonesian.json` | 118,8 KB |
+| `label-japanese.json` | 350,7 KB |
+| `label-khmer.json` | 40,7 KB |
+| `label-korean.json` | 90,9 KB |
+| `label-lao.json` | 13,4 KB |
+| `label-malay.json` | 106,7 KB |
+| `label-russian.json` | 309,4 KB |
+| `label-tagalog.json` | 154,1 KB |
+| `label-tetum.json` | 1,6 KB |
+| `label-thai.json` | 87,8 KB |
+| `label-vietnamese.json` | 130,6 KB |
+| `malay.md` | 24,2 KB |
+| `russian.md` | 28,5 KB |
+| `tagalog.md` | 24,8 KB |
+| `vietnamese.md` | 25,6 KB |

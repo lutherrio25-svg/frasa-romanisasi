@@ -73,3 +73,24 @@ semakin pintar mesin.
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `kosakata-01-burmese.txt` | 237,9 KB |
+| `kosakata-01-chinese.txt` | 7,8 MB |
+| `kosakata-01-english.txt` | 22,4 MB |
+| `kosakata-01-indonesian.txt` | 3,7 MB |
+| `kosakata-01-japanese.txt` | 13,3 MB |
+| `kosakata-01-khmer.txt` | 742,2 KB |
+| `kosakata-01-korean.txt` | 7,9 MB |
+| `kosakata-01-lao.txt` | 528,9 KB |
+| `kosakata-01-malay.txt` | 1,5 MB |
+| `kosakata-01-russian.txt` | 22,2 MB |
+| `kosakata-01-tagalog.txt` | 3,4 MB |
+| `kosakata-01-tetum.txt` | 19,8 KB |
+| `kosakata-01-thai.txt` | 5,2 MB |
+| `kosakata-01-vietnamese.txt` | 1,7 MB |

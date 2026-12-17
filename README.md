@@ -281,3 +281,14 @@ Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `.gitignore` | 1,0 KB |
+| `HANDOFF.md` | 1,6 KB |
+| `LICENSE` | 11,1 KB |
+| `pyproject.toml` | 1,6 KB |

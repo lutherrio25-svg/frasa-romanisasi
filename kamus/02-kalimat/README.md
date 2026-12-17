@@ -104,3 +104,24 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `burmese.md` | 28,4 KB |
+| `chinese.md` | 30,2 KB |
+| `english.md` | 28,5 KB |
+| `indonesian.md` | 22,9 KB |
+| `japanese.md` | 32,9 KB |
+| `khmer.md` | 30,6 KB |
+| `korean.md` | 29,0 KB |
+| `lao.md` | 7,3 KB |
+| `malay.md` | 34,4 KB |
+| `russian.md` | 34,6 KB |
+| `tagalog.md` | 29,2 KB |
+| `tetum.md` | 6,9 KB |
+| `thai.md` | 32,6 KB |
+| `vietnamese.md` | 26,7 KB |

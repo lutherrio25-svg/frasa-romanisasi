@@ -91,3 +91,12 @@ MASUKAN (teks sumber)
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+| File | Ukuran |
+|---|---|
+| `HANDOFF.md` | 10,0 KB |
+| `MAPPING.md` | 7,0 KB |
+| `celah-lapisan.md` | 2,5 KB |
+| `peta-kata-silang.md` | 3,2 KB |

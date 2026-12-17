@@ -156,3 +156,24 @@ arti [markup HTML dibuang] -> `kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.js
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `kata-burmese-kamus-luar.txt` | 198,9 KB |
+| `kata-burmese-sealang.txt` | 204,7 KB |
+| `kata-chinese-zdic.txt` | 1,1 MB |
+| `kata-khmer-kamus-luar.txt` | 320,6 KB |
+| `kata-khmer-sealang.txt` | 586,7 KB |
+| `kata-korean-nikl.txt` | 5,0 MB |
+| `kata-lao-kamus-luar.txt` | 60,9 KB |
+| `kata-lao-sealang.txt` | 433,9 KB |
+| `kata-tagalog-kamus-luar.txt` | 2,4 MB |
+| `kata-tetum-gnu-full.txt` | 8,0 KB |
+| `kata-thai-kamus-luar.txt` | 531,4 KB |
+| `kata-vietnamese-sealang.txt` | 1,0 MB |
+| `swadesh-asisten.json` | 52,3 KB |
+| `swadesh_wiktionary.json` | 57,4 KB |

@@ -158,3 +158,11 @@ romanisasinya tetap di backend `../../<kode>.py` (frasa), jangan didobel.
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Daftar file (sinkron disk 2026-12-17)
+
+Melengkapi daftar di atas — file yang belum tercantum:
+
+| File | Ukuran |
+|---|---|
+| `romanisasi-baku.md` | 4,3 KB |
