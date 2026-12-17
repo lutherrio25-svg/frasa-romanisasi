@@ -97,6 +97,22 @@ Lihat `LICENSE`. Kebijakan: **kode = Apache-2.0 murni**; **data = dual-tier** �
 tier **Lite 100% permissive** (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 ·
 Wordnet MIT) dan tier **Full** yang menyertakan **CC BY-SA** (JMdict ·
 Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data
-kamus termodifikasi. Label lisensi per berkas + profil paket lite (20,08 MB) / full (1.724 MB) ada di
+kamus termodifikasi. Label lisensi per berkas + profil paket lite (30,60 MB) / full (1.853 MB) ada di
 `manifest_data.json` (dibuat oleh `perawatan/bangun_manifest.py`); berkas
-bersumber belum terpetakan ditandai `perlu-verifikasi`.
+bersumber belum terpetakan ditandai `perlu-verifikasi` (lihat peta sumber di bawah).
+
+**Peta sumber → lisensi** (jejak nama berkas · header berkas · `kamus/MAPPING.md` · `kamus/03-arti-dan-bukti/sumber-arti.md` · `kamus/02-kalimat/sumber-kalimat.md`), dicatat di `manifest_data.json` sebagai `sumber_lisensi`:
+
+| Pola berkas | Sumber asal | Lisensi |
+|---|---|---|
+| `padanan-kandidat-*` | kaikki/Wiktionary | CC BY-SA 4.0 |
+| `kamus-luar-*` | Wiktionary StarDict / kamus Chuon Nath | CC BY-SA 4.0 |
+| `ibm1-*` · `pilihan-*` | turunan korpus Tatoeba | CC BY 2.0 |
+| `frasa-*` | turunan korpus | CC BY 2.0 |
+| `status-arti-*` · `cakupan-pos-*` | turunan buatan sendiri | Apache-2.0 |
+| tabel `00-karakter/` | CLDR + UCD 18.0.0 | Unicode License v3 |
+| `01-kata/` · `inventaris-*` · `kosakata-01-*` | turunan campuran: korpus + kamus luar + kandidat kaikki | CC BY-SA 4.0 (syarat terkuat) |
+| `04-tata-bahasa/*.md` · `07-terverifikasi/` | Wiktionary Swadesh + bukti Tatoeba/PanLex/ALT | CC BY-SA 4.0 |
+| `README*` · `normalisasi-*` · `kandidat-perluasan` | penyusunan orisinal repo | Apache-2.0 |
+
+Berkas yang sumbernya **benar-benar tak tercatat** tetap ditandai `perlu-verifikasi` (jujur, tidak dikarang) — saat ini hanya ngram korpus internal di lapis 06 beserta turunannya, karena asal korpusnya belum punya rujukan/lisensi.
