@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| mesin romanisasi & terjemahan · 12 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 151.531 baris [118.580 berarti] 14 bahasa · label 382.553 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
+| mesin romanisasi & terjemahan · 12 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 172.357 baris [142.373 berarti] 14 bahasa · label 382.951 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
 
 **Sumber / bukti:** tabel **Sumber data** di bawah [lisensi per sumber] · provenans per lapisan di `kamus/`
 
