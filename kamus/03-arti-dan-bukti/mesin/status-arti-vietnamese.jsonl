@@ -131,7 +131,7 @@
 {"kata": "em", "frek": 137, "status": "TERVERIFIKASI"}
 {"kata": "giới", "frek": 138, "status": "TERVERIFIKASI"}
 {"kata": "hợp", "frek": 139, "status": "TERVERIFIKASI"}
-{"kata": "liên", "frek": 140, "status": "ada-kandidat"}
+{"kata": "liên", "frek": 140, "status": "TERVERIFIKASI"}
 {"kata": "bằng", "frek": 141, "status": "TERVERIFIKASI"}
 {"kata": "hai", "frek": 142, "status": "TERVERIFIKASI"}
 {"kata": "ngoài", "frek": 143, "status": "TERVERIFIKASI"}
@@ -783,7 +783,7 @@
 {"kata": "na", "frek": 1666, "status": "TERVERIFIKASI"}
 {"kata": "nhượng", "frek": 1668, "status": "TERVERIFIKASI"}
 {"kata": "nút", "frek": 1669, "status": "TERVERIFIKASI"}
-{"kata": "nướng", "frek": 1670, "status": "ada-kandidat"}
+{"kata": "nướng", "frek": 1670, "status": "TERVERIFIKASI"}
 {"kata": "ven", "frek": 1674, "status": "TERVERIFIKASI"}
 {"kata": "xô", "frek": 1675, "status": "TERVERIFIKASI"}
 {"kata": "by", "frek": 1677, "status": "kosong"}
@@ -901,7 +901,7 @@
 {"kata": "real", "frek": 1969, "status": "kosong"}
 {"kata": "bắp", "frek": 1971, "status": "TERVERIFIKASI"}
 {"kata": "jack", "frek": 1975, "status": "kosong"}
-{"kata": "khoảnh", "frek": 1976, "status": "ada-kandidat"}
+{"kata": "khoảnh", "frek": 1976, "status": "TERVERIFIKASI"}
 {"kata": "microsoft", "frek": 1980, "status": "kosong"}
 {"kata": "ngào", "frek": 1983, "status": "TERVERIFIKASI"}
 {"kata": "thomas", "frek": 1985, "status": "kosong"}
@@ -3959,7 +3959,7 @@
 {"kata": "etc", "frek": 6742, "status": "kosong"}
 {"kata": "flowers", "frek": 6743, "status": "kosong"}
 {"kata": "garrett", "frek": 6744, "status": "kosong"}
-{"kata": "giếm", "frek": 6745, "status": "ada-kandidat"}
+{"kata": "giếm", "frek": 6745, "status": "TERVERIFIKASI"}
 {"kata": "goo", "frek": 6746, "status": "kosong"}
 {"kata": "hampton", "frek": 6748, "status": "kosong"}
 {"kata": "horace", "frek": 6750, "status": "kosong"}
@@ -4001,7 +4001,7 @@
 {"kata": "beautiful", "frek": 6800, "status": "kosong"}
 {"kata": "bel", "frek": 6801, "status": "kosong"}
 {"kata": "benson", "frek": 6802, "status": "kosong"}
-{"kata": "bim", "frek": 6803, "status": "ada-kandidat"}
+{"kata": "bim", "frek": 6803, "status": "TERVERIFIKASI"}
 {"kata": "blair", "frek": 6804, "status": "kosong"}
 {"kata": "brenda", "frek": 6805, "status": "kosong"}
 {"kata": "burnley", "frek": 6806, "status": "kosong"}
@@ -4818,7 +4818,7 @@
 {"kata": "rama", "frek": 7826, "status": "kosong"}
 {"kata": "rộp", "frek": 7829, "status": "kosong"}
 {"kata": "scorpion", "frek": 7830, "status": "kosong"}
-{"kata": "senegal", "frek": 7831, "status": "ada-kandidat"}
+{"kata": "senegal", "frek": 7831, "status": "TERVERIFIKASI"}
 {"kata": "serena", "frek": 7832, "status": "kosong"}
 {"kata": "sheridan", "frek": 7833, "status": "kosong"}
 {"kata": "shire", "frek": 7834, "status": "kosong"}
@@ -5600,7 +5600,7 @@
 {"kata": "lyle", "frek": 8769, "status": "kosong"}
 {"kata": "lyndon", "frek": 8770, "status": "kosong"}
 {"kata": "lyrics", "frek": 8771, "status": "kosong"}
-{"kata": "maroc", "frek": 8773, "status": "ada-kandidat"}
+{"kata": "maroc", "frek": 8773, "status": "TERVERIFIKASI"}
 {"kata": "method", "frek": 8774, "status": "kosong"}
 {"kata": "mikhail", "frek": 8775, "status": "kosong"}
 {"kata": "mimi", "frek": 8776, "status": "kosong"}

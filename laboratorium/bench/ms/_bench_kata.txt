@@ -388,6 +388,7 @@ daerah
 hal
 iaitu
 kadang
+kebangsaan
 lupa
 sepanjang
 penuh
@@ -397,4 +398,3 @@ sedang
 akhir
 berita
 bumi
-kalian

@@ -1201,6 +1201,7 @@ nesun	999999
 niki	999999
 nitrogen	999999
 nona	999999
+Nonók	999999
 nonook	999999
 novembru	999999
 nu	999999
@@ -1225,6 +1226,7 @@ oin aat	999999
 oin kraik	999999
 oin seluk	999999
 okos	999999
+Olá	999999
 ona	999999
 onde	999999
 ook	999999

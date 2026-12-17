@@ -2518,7 +2518,7 @@
 {"kata": "hay", "frek": 2503, "status": "ada-kandidat"}
 {"kata": "hero", "frek": 2504, "status": "ada-kandidat"}
 {"kata": "idinagdag", "frek": 2505, "status": "kosong"}
-{"kata": "israelita", "frek": 2506, "status": "ada-kandidat"}
+{"kata": "israelita", "frek": 2506, "status": "TERVERIFIKASI"}
 {"kata": "jerusalem", "frek": 2507, "status": "kosong"}
 {"kata": "job", "frek": 2508, "status": "ada-kandidat"}
 {"kata": "joseph", "frek": 2509, "status": "kosong"}
@@ -2793,7 +2793,7 @@
 {"kata": "puntahan", "frek": 2778, "status": "ada-kandidat"}
 {"kata": "read", "frek": 2779, "status": "kosong"}
 {"kata": "reaksiyon", "frek": 2780, "status": "ada-kandidat"}
-{"kata": "romano", "frek": 2781, "status": "ada-kandidat"}
+{"kata": "romano", "frek": 2781, "status": "TERVERIFIKASI"}
 {"kata": "sandaling", "frek": 2782, "status": "kosong"}
 {"kata": "saudi", "frek": 2783, "status": "ada-kandidat"}
 {"kata": "say", "frek": 2784, "status": "kosong"}
@@ -3164,7 +3164,7 @@
 {"kata": "lamig", "frek": 3149, "status": "TERVERIFIKASI"}
 {"kata": "larong", "frek": 3150, "status": "kosong"}
 {"kata": "limitado", "frek": 3151, "status": "ada-kandidat"}
-{"kata": "malaysia", "frek": 3152, "status": "ada-kandidat"}
+{"kata": "malaysia", "frek": 3152, "status": "TERVERIFIKASI"}
 {"kata": "manny", "frek": 3153, "status": "ada-kandidat"}
 {"kata": "manong", "frek": 3154, "status": "ada-kandidat"}
 {"kata": "mapigilan", "frek": 3155, "status": "kosong"}
@@ -6846,7 +6846,7 @@
 {"kata": "katatapos", "frek": 6832, "status": "kosong"}
 {"kata": "kate", "frek": 6833, "status": "ada-kandidat"}
 {"kata": "kategoryang", "frek": 6834, "status": "kosong"}
-{"kata": "katolika", "frek": 6835, "status": "ada-kandidat"}
+{"kata": "katolika", "frek": 6835, "status": "TERVERIFIKASI"}
 {"kata": "kaukulang", "frek": 6836, "status": "kosong"}
 {"kata": "killer", "frek": 6837, "status": "kosong"}
 {"kata": "kinagat", "frek": 6838, "status": "ada-kandidat"}
@@ -7560,7 +7560,7 @@
 {"kata": "paniwala", "frek": 7547, "status": "ada-kandidat"}
 {"kata": "peg", "frek": 7548, "status": "ada-kandidat"}
 {"kata": "pics", "frek": 7549, "status": "kosong"}
-{"kata": "pilato", "frek": 7550, "status": "ada-kandidat"}
+{"kata": "pilato", "frek": 7550, "status": "TERVERIFIKASI"}
 {"kata": "pinaghihinalaang", "frek": 7551, "status": "kosong"}
 {"kata": "pinggan", "frek": 7552, "status": "TERVERIFIKASI"}
 {"kata": "poor", "frek": 7553, "status": "kosong"}
@@ -8339,7 +8339,7 @@
 {"kata": "minana", "frek": 8327, "status": "kosong"}
 {"kata": "modelong", "frek": 8328, "status": "kosong"}
 {"kata": "museo", "frek": 8329, "status": "ada-kandidat"}
-{"kata": "myanmar", "frek": 8330, "status": "ada-kandidat"}
+{"kata": "myanmar", "frek": 8330, "status": "TERVERIFIKASI"}
 {"kata": "naaapektuhan", "frek": 8331, "status": "kosong"}
 {"kata": "nabibili", "frek": 8332, "status": "kosong"}
 {"kata": "nabubulok", "frek": 8333, "status": "ada-kandidat"}
@@ -12874,7 +12874,7 @@
 {"kata": "hahahah", "frek": 12869, "status": "kosong"}
 {"kata": "hahawak", "frek": 12870, "status": "kosong"}
 {"kata": "hahawakan", "frek": 12871, "status": "kosong"}
-{"kata": "herusalem", "frek": 12872, "status": "ada-kandidat"}
+{"kata": "herusalem", "frek": 12872, "status": "TERVERIFIKASI"}
 {"kata": "honestly", "frek": 12873, "status": "kosong"}
 {"kata": "hudyong", "frek": 12874, "status": "kosong"}
 {"kata": "iilaw", "frek": 12875, "status": "kosong"}
@@ -15255,7 +15255,7 @@
 {"kata": "ipinatapon", "frek": 15255, "status": "kosong"}
 {"kata": "isinasalin", "frek": 15256, "status": "kosong"}
 {"kata": "iskandalo", "frek": 15257, "status": "kosong"}
-{"kata": "islamiko", "frek": 15258, "status": "ada-kandidat"}
+{"kata": "islamiko", "frek": 15258, "status": "TERVERIFIKASI"}
 {"kata": "istatistika", "frek": 15259, "status": "kosong"}
 {"kata": "itinawag", "frek": 15260, "status": "kosong"}
 {"kata": "jingle", "frek": 15261, "status": "kosong"}
@@ -17972,7 +17972,7 @@
 {"kata": "bariles", "frek": 17973, "status": "ada-kandidat"}
 {"kata": "bayarang", "frek": 17974, "status": "kosong"}
 {"kata": "bday", "frek": 17975, "status": "kosong"}
-{"kata": "bikolano", "frek": 17976, "status": "ada-kandidat"}
+{"kata": "bikolano", "frek": 17976, "status": "TERVERIFIKASI"}
 {"kata": "bilugang", "frek": 17977, "status": "kosong"}
 {"kata": "binayad", "frek": 17978, "status": "kosong"}
 {"kata": "binibitawan", "frek": 17979, "status": "kosong"}
@@ -18136,7 +18136,7 @@
 {"kata": "happens", "frek": 18137, "status": "kosong"}
 {"kata": "harangan", "frek": 18138, "status": "kosong"}
 {"kata": "heograpikal", "frek": 18139, "status": "kosong"}
-{"kata": "hinduismo", "frek": 18140, "status": "ada-kandidat"}
+{"kata": "hinduismo", "frek": 18140, "status": "TERVERIFIKASI"}
 {"kata": "hukumang", "frek": 18141, "status": "kosong"}
 {"kata": "humiram", "frek": 18142, "status": "ada-kandidat"}
 {"kata": "ibabagsak", "frek": 18143, "status": "kosong"}
@@ -20996,7 +20996,7 @@
 {"kata": "artemis", "frek": 21000, "status": "kosong"}
 {"kata": "atenas", "frek": 21001, "status": "ada-kandidat"}
 {"kata": "awesome", "frek": 21002, "status": "kosong"}
-{"kata": "bahasa", "frek": 21003, "status": "ada-kandidat"}
+{"kata": "bahasa", "frek": 21003, "status": "TERVERIFIKASI"}
 {"kata": "balimbing", "frek": 21004, "status": "ada-kandidat"}
 {"kata": "bawing", "frek": 21005, "status": "kosong"}
 {"kata": "benedicto", "frek": 21006, "status": "ada-kandidat"}
@@ -21927,7 +21927,7 @@
 {"kata": "trilyon", "frek": 21931, "status": "ada-kandidat"}
 {"kata": "trim", "frek": 21932, "status": "kosong"}
 {"kata": "truly", "frek": 21933, "status": "kosong"}
-{"kata": "tsinoy", "frek": 21934, "status": "ada-kandidat"}
+{"kata": "tsinoy", "frek": 21934, "status": "TERVERIFIKASI"}
 {"kata": "tulungang", "frek": 21935, "status": "kosong"}
 {"kata": "tumahol", "frek": 21936, "status": "kosong"}
 {"kata": "tumanaw", "frek": 21937, "status": "kosong"}
@@ -24301,7 +24301,7 @@
 {"kata": "susubok", "frek": 24308, "status": "kosong"}
 {"kata": "taekwondo", "frek": 24309, "status": "kosong"}
 {"kata": "tamaraws", "frek": 24310, "status": "kosong"}
-{"kata": "tamil", "frek": 24311, "status": "ada-kandidat"}
+{"kata": "tamil", "frek": 24311, "status": "TERVERIFIKASI"}
 {"kata": "tanfelix", "frek": 24312, "status": "kosong"}
 {"kata": "tarsier", "frek": 24313, "status": "kosong"}
 {"kata": "threads", "frek": 24314, "status": "kosong"}
@@ -24533,7 +24533,7 @@
 {"kata": "texting", "frek": 24541, "status": "kosong"}
 {"kata": "translated", "frek": 24542, "status": "kosong"}
 {"kata": "trek", "frek": 24543, "status": "kosong"}
-{"kata": "turko", "frek": 24544, "status": "ada-kandidat"}
+{"kata": "turko", "frek": 24544, "status": "TERVERIFIKASI"}
 {"kata": "tyempo", "frek": 24545, "status": "kosong"}
 {"kata": "umaabuso", "frek": 24546, "status": "kosong"}
 {"kata": "umingay", "frek": 24547, "status": "ada-kandidat"}

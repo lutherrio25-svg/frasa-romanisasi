@@ -1,0 +1,342 @@
+# Gelombang O — entri kurasi manual [kode|kata|arti] · ragu SKIP
+ja|是非|baik buruk
+ja|カー|mobil
+ja|発信|penyiaran
+ja|保育園|taman kanak-kanak
+ja|二度と|sekali lagi
+ja|自作|buatan sendiri
+ja|解明|klarifikasi
+ja|体感|suhu tubuh
+ja|早期|tahap awal
+ja|貴様|kamu
+ja|飼育|peternakan
+ja|セッション|sesi
+ja|学歴|latar belakang akademik
+ja|店頭|toko
+ja|忠実|setia
+ja|推し|idola favorit
+ja|新曲|lagu baru
+ja|有無|adanya
+ja|来日|kedatangan ke jepang
+ja|治安|ketertiban umum
+ja|私立|swasta
+ja|話し合い|musyawarah
+ja|テクニック|teknik
+ja|分裂|perpecahan
+ja|大正|era taisho
+ja|容姿|penampilan
+ja|格安|harga murah
+ja|次世代|generasi berikutnya
+ja|死後|setelah kematian
+ja|簡易|sederhana
+ja|高価|mahal
+ja|上部|bagian atas
+ja|他社|perusahaan lain
+ja|発症|timbulnya penyakit
+ja|臨床|klinis
+ja|苦しみ|penderitaan
+ja|開示|pengungkapan
+ja|一斉|serentak
+ja|偽装|penyamaran
+ja|出店|cabang toko
+ja|室内|dalam ruangan
+ja|日刊|terbitan harian
+ja|統制|kendali
+ja|逃走|pelarian
+ja|選定|seleksi
+ja|エージェント|agen
+ja|ゴースト|hantu
+ja|ハロー|halo
+ja|プレミア|perdana
+ja|レート|kadar
+ja|両者|kedua belah pihak
+ja|半額|setengah harga
+ja|四季|empat musim
+ja|大声|suara keras
+ja|推理|deduksi
+ja|格差|kesenjangan
+ja|油断|kelalaian
+ja|発注|pesanan
+ja|自立|kemandirian
+ja|評議|musyawarah
+ja|運行|operasional
+ja|お詫び|permintaan maaf
+ja|合戦|pertempuran
+ja|国外|luar negeri
+ja|来月|bulan depan
+ja|決着|penyelesaian
+ja|画質|kualitas gambar
+ja|路上|di jalan
+ja|連勝|kemenangan beruntun
+ja|震度|intensitas gempa
+ja|人体|tubuh manusia
+ja|他者|orang lain
+ja|公衆|khalayak umum
+ja|各社|masing-masing perusahaan
+ja|従事|terlibat dalam
+ja|武将|jenderal
+ja|納税|pembayaran pajak
+ja|繁殖|perkembangbiakan
+ja|シチュエーション|situasi
+ja|別人|orang lain
+ja|機密|rahasia
+ja|給食|makanan sekolah
+ja|落選|kekalahan pemilu
+ja|補償|ganti rugi
+ja|作動|pengoperasian
+ja|出資|investasi
+ja|原料|bahan baku
+ja|市販|dijual bebas
+ja|役目|peran
+ja|申告|pelaporan
+ja|紛争|konflik
+ja|艦長|kapten kapal perang
+ja|諸島|kepulauan
+ja|豪雨|hujan lebat
+ja|起用|pengangkatan
+ja|難い|sukar
+ja|お洒落|bergaya
+ja|作詞|penulisan lirik
+ja|併用|penggunaan bersama
+ja|名物|makanan khas
+ja|恒例|kebiasaan tetap
+ja|温暖|hangat
+ja|いまだに|masih
+ja|ホイール|roda
+ja|メンタル|mental
+ja|ロイヤル|kerajaan
+ja|創設|pendirian
+ja|合唱|paduan suara
+ja|常連|pelanggan tetap
+ja|意欲|motivasi
+ja|監禁|penahanan
+ja|美肌|kulit indah
+ja|講習|kursus singkat
+ja|ウォール|dinding
+ja|グランプリ|grand prix
+ja|小学|sekolah dasar
+ja|振興|promosi
+ja|揃い|kecocokan
+ja|敏感|sensitif
+ja|敗戦|kekalahan perang
+ja|新刊|buku baru
+ja|月刊|terbitan bulanan
+ja|特設|pengaturan khusus
+ja|直撃|pukulan langsung
+ja|紅白|merah putih
+ja|累計|jumlah kumulatif
+ja|迅速|cepat
+ja|防犯|pencegahan kejahatan
+ja|わあ|wah
+ja|ミュージシャン|musisi
+ja|判事|hakim
+ja|動向|kecenderungan
+ja|団長|ketua kelompok
+ja|存続|kelangsungan
+ja|射殺|tembak mati
+ja|総会|rapat umum
+ja|通行|lalu lintas
+ja|集結|konsentrasi
+ja|飲酒|minum alkohol
+ja|駆使|penggunaan penuh
+ja|ナビ|navigasi
+ja|ノーマル|normal
+ja|ビジュアル|visual
+ja|下げる|menurunkan
+ja|入国|masuk negara
+ja|出世|keberhasilan hidup
+ja|新築|rumah baru
+ja|新興|baru muncul
+ja|施工|konstruksi
+ja|皆無|tidak sama sekali
+ja|県警|polisi prefektur
+ja|選考|seleksi kandidat
+ja|マネジメント|manajemen
+ja|入居|pindah ke rumah
+ja|制定|perumusan
+ja|問い|pertanyaan
+ja|国有|kepemilikan negara
+ja|奨学|dorongan belajar
+ja|宅配|pengiriman ke rumah
+ja|市役所|balai kota
+ja|手持ち|di tangan
+ja|擁護|perlindungan
+ja|放課後|setelah sekolah
+ja|点検|inspeksi
+ja|著書|karya tulis
+ja|随時|setiap saat
+ja|首脳|pemimpin
+ja|エンジェル|malaikat
+ja|タイガー|harimau
+ja|全額|jumlah penuh
+ja|参拝|ziarah kuil
+ja|吹奏楽|musik tiup
+ja|幼女|anak perempuan
+ja|徴収|pemungutan
+ja|志望|aspirasi
+ja|新設|baru dibentuk
+ja|海上|di laut
+ja|監修|pengawasan editorial
+ja|精一杯|usaha terbaik
+ja|雑貨|barang-barang campuran
+ja|高まる|meningkat
+ja|アイディア|ide
+ja|不気味|mengerikan
+ja|世論|opini publik
+ja|包丁|pisau dapur
+ja|同日|hari yang sama
+ja|小児|anak kecil
+ja|居心地|kenyamanan
+ja|役所|kantor pemerintah
+ja|快楽|kenikmatan
+ja|月額|jumlah bulanan
+ja|毎度|setiap kali
+ja|沿岸|pantai
+ja|無職|tak bekerja
+ja|示唆|implikasi
+ja|追及|penyelidikan
+ja|中部|bagian tengah
+ja|交付|penyerahan
+ja|仕業|perbuatan
+ja|入浴|mandi
+ja|医学部|fakultas kedokteran
+ja|口調|nada bicara
+ja|幼少|masa kecil
+ja|教材|bahan ajar
+ja|注入|injeksi
+ja|もみ|padi
+ja|キュート|imut
+ja|ノース|utara
+ja|万が一|jaga-jaga
+ja|与党|partai pemerintah
+ja|備考|catatan
+ja|当社|perusahaan kami
+ja|技法|teknik
+ja|改変|perubahan
+ja|有用|berguna
+ja|立憲|konstitusionalisme
+ja|カンパニー|perusahaan
+ja|テール|ekor
+ja|フェスティバル|festival
+ja|リップ|bibir
+ja|公立|publik
+ja|半数|setengah jumlah
+ja|国旗|bendera negara
+ja|寄生|parasitisme
+ja|愛国|patriotisme
+ja|感激|emosi mendalam
+ja|標高|elevasi
+ja|発狂|kegilaan
+ja|許容|toleransi
+ja|警視庁|polisi metropolitan
+ja|駆動|penggerak
+ja|魔力|kekuatan gaib
+ja|つて|koneksi
+ja|ビス|sekrup
+ja|国防|pertahanan negara
+ja|多発|banyak kejadian
+ja|定年|usia pensiun
+ja|実務|bisnis praktis
+ja|夜勤|shift malam
+ja|急増|kenaikan cepat
+ja|次男|anak laki kedua
+ja|海域|area laut
+ja|相違|perbedaan
+ja|短時間|waktu singkat
+ja|自国|negara sendiri
+ja|解約|pembatalan kontrak
+ja|高山|gunung tinggi
+ja|くい|penyesalan
+ja|レインボー|pelangi
+ja|家出|kabur dari rumah
+ja|戦記|kronik perang
+ja|持ち帰り|dibawa pulang
+ja|接客|layanan pelanggan
+ja|改定|revisi
+ja|殺意|niat membunuh
+ja|直接的|langsung
+ja|青色|warna biru
+ja|面会|pertemuan
+ja|なのに|meskipun
+ja|ウォーキング|jalan kaki
+ja|スロー|lambat
+ja|他国|negara asing
+ja|圧倒|mengalahkan
+ja|増税|kenaikan pajak
+ja|寄与|kontribusi
+ja|専属|eksklusif
+ja|明白|jelas
+ja|肉食|pemakan daging
+ja|製薬|pembuatan obat
+ja|解任|pemecatan
+ja|配送|pengiriman
+ja|集約|intensif
+ja|トータル|total
+ja|パーフェクト|sempurna
+ja|上半身|bagian atas tubuh
+ja|事案|masalah
+ja|保全|pelestarian
+ja|全域|seluruh area
+ja|学力|kemampuan akademik
+ja|搬送|pengangkutan
+ja|最大限|maksimum
+ja|武力|kekuatan militer
+ja|決議|resolusi
+ja|特攻|serangan bunuh diri
+ja|禁断|larangan
+ja|続出|muncul beruntun
+ja|英会話|percakapan bahasa inggris
+ja|要員|personel
+ja|枯れ|kering
+ja|アーム|lengan
+ja|プライス|harga
+ja|調味|pembumbuan
+ja|ユース|pemuda
+ja|民営|swasta
+ja|焼きそば|yakisoba
+ja|大作|epik
+ja|苦戦|pertarungan sengit
+ja|アフター|setelah
+ja|共闘|perjuangan bersama
+ja|呼称|penamaan
+ja|町内|dalam kota
+ja|大山|gunung besar
+ja|強行|pemaksaan
+en|débutant|pemula pria
+en|mallin|jenis lahan basah
+en|minie|peluru minié
+en|palinka|arak buah hungaria
+en|très|sangat
+en|coordinately|secara selaras
+th|บูรี|kota
+th|อ้อ|alang-alang
+th|บุ๊ก|pesan tiket
+th|แลน|biawak benggala
+th|ปราณ|napas
+th|แฟ้บ|deterjen
+tl|Israelita|bani israel
+tl|Romano|romawi
+tl|Malaysia|malaysia
+tl|Katolika|katolik
+tl|Pilato|pilatus
+tl|Myanmar|myanmar
+tl|Herusalem|yerusalem
+tl|Islamiko|islam
+tl|Bikolano|bahasa bikol
+tl|Hinduismo|agama hindu
+tl|Bahasa|bahasa melayu
+tl|Tsinoy|orang cina filipina
+tl|Tamil|bahasa tamil
+tl|Turko|bahasa turki
+vi|liên|menghubungkan
+vi|nương|ladang gunung
+vi|khoảnh|petak tanah
+vi|giếm|bersembunyi
+vi|bỉm|popok kertas
+vi|Sénégal|senegal
+vi|Maroc|maroko
+ms|kebangsaan|nasional
+ms|sejarah|sejarah
+ru|гай|belukar kecil
+ru|боксеры|celana boxer
+ru|крой|potongan pakaian

@@ -410,7 +410,7 @@
 {"kata": "hal", "frek": 381, "status": "TERVERIFIKASI"}
 {"kata": "iaitu", "frek": 382, "status": "TERVERIFIKASI"}
 {"kata": "kadang", "frek": 383, "status": "TERVERIFIKASI"}
-{"kata": "kebangsaan", "frek": 384, "status": "ada-kandidat"}
+{"kata": "kebangsaan", "frek": 384, "status": "TERVERIFIKASI"}
 {"kata": "lupa", "frek": 385, "status": "TERVERIFIKASI"}
 {"kata": "sepanjang", "frek": 386, "status": "TERVERIFIKASI"}
 {"kata": "tetap", "frek": 387, "status": "ada-kandidat"}
@@ -682,7 +682,7 @@
 {"kata": "nasib", "frek": 654, "status": "TERVERIFIKASI"}
 {"kata": "or", "frek": 655, "status": "ada-kandidat"}
 {"kata": "rambut", "frek": 656, "status": "TERVERIFIKASI"}
-{"kata": "sejarah", "frek": 657, "status": "ada-kandidat"}
+{"kata": "sejarah", "frek": 657, "status": "TERVERIFIKASI"}
 {"kata": "semalam", "frek": 658, "status": "TERVERIFIKASI"}
 {"kata": "tindakan", "frek": 659, "status": "TERVERIFIKASI"}
 {"kata": "utara", "frek": 660, "status": "TERVERIFIKASI"}
