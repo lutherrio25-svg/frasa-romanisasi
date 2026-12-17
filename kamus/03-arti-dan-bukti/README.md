@@ -28,17 +28,17 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 |---|---|
 | `thai.md` · `japanese.md` · `chinese.md` · `russian.md` · `korean.md` | Swadesh 207 + Ucapan (romanisasi mesin) |
 | `english.md` | Swadesh 207 + bagian **English (UK)** (20 padanan khas) |
-| `malay.md` · `tagalog.md` · `vietnamese.md` | padanan lemma+frasa (420 · 456 · 349) |
+| `malay.md` · `tagalog.md` · `vietnamese.md` | padanan lemma+frasa (614 · 831 · 591) |
 | `khmer.md` · `burmese.md` · `lao.md` · `tetum.md` | glosa-persis/Swadesh Wiktionary + turunan arti Indonesia (**1.056 · 1.033 · 478 · 252 baris**, dihitung dari disk 2026-12-15) |
-| `padanan-kalimat-tatoeba.md` | **1.157 baris** padanan kalimat ber-ID [rekap di file: 267 seksi awal + 890 seksi tambahan · dihitung dari disk 2026-12-15] (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
+| `padanan-kalimat-tatoeba.md` | **1.693 baris** padanan kalimat ber-ID [rekap di file: 267 seksi awal + 890 seksi tambahan + pasangan korpus-paralel · dihitung dari disk 2026-12-17] (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
 | `padanan-frasa.md` | frasa sumber **≥2 kata** → padanan Indonesia [dari korpus-paralel anti-bocor; mesin: `mesin/frasa-<kode>-N.jsonl` → `_FRASA_BELAJAR`] |
 | `jejak-kurasi.md` | arsip jejak pengisian bank (glosa, kandidat, WordNet, Kurasi Sumber Lain) |
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
 | `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 
-## `mesin/` (299 file jsonl · 7.070.821 baris) — kandidat PERLU VERIFIKASI
+## `mesin/` (166 file jsonl · 7.445.577 baris) — kandidat PERLU VERIFIKASI
 
-`padanan-kandidat-*` (kaikki v2, 1.809.034 baris dlm 239 file + omw 530.088 baris, recall 83,5%) + daftar
+`padanan-kandidat-*` (kaikki v2, 1.808.591 baris dlm 73 file + omw 530.088 baris, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
 `07-terverifikasi` lewat ambang >80% atau konfirmasi penutur.
 

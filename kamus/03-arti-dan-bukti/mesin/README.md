@@ -4,6 +4,9 @@ Dibangun oleh skrip `laboratorium/panen/` + `bangun/` — **jangan diedit tangan
 Konsolidasi otomatis: `perawatan/rapikan_mesin_03.py` [cap 49.999 baris/file,
 aturan operator; dedupe baris persis].
 
+Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.577 baris** —
+`padanan-kandidat-*` 73 file · 1.808.591 baris · `omw-*` 530.088 baris.
+
 ## Keluarga file [prefix = cara pembaca memindai — jangan ganti nama]
 
 | Prefix | Isi | Pembaca |
@@ -25,14 +28,14 @@ aturan operator; dedupe baris persis].
    prefix, bukan nomor — aman.
 
 
-## Matriks cakupan [audit 2026-12-14]
+## Matriks cakupan [audit 2026-12-17]
 
 | Keluarga | Punya data | Kosong | Kenapa |
 |---|---|---|---|
-| padanan-kandidat | 13 bahasa | id · en | id/en = sisi target & hub; kandidat mereka menunggu kaikki English/Indonesian |
+| padanan-kandidat | 14 bahasa | — | id/en kini terisi; semua kandidat tetap PERLU VERIFIKASI |
 | cedict | zh | selain zh | by design — kamus Mandarin |
 | omw | en · ja · zh · th · ms | ko · vi · tl · ru · km · lo · my · tet | **sumber OMW memang tidak memuat bahasa itu** [fakta sumber, bukan gagal panen] |
-| kandidat-online | 8 bahasa | km · lo · my · tet | cache tumbuh saat runtime; pemanasan butuh kuota MyMemory [lihat bawah] |
+| kandidat-online | 8 bahasa | en · id · km · lo · my · tet | cache tumbuh saat runtime; pemanasan butuh kuota MyMemory [lihat bawah] |
 
 ### Batas resolver daring [keyless]
 - Wiktionary API: cakupan per bahasa tipis [kadang kosong utk kata umum].
