@@ -20,3 +20,7 @@ Workspace `laboratorium/uji/bench_kamus.py` per bahasa:
 
 Alur: `python laboratorium/uji/bench_kamus.py extract --bahasa ms` →
 isi referensi → `python laboratorium/uji/bench_kamus.py compare --bahasa ms`.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

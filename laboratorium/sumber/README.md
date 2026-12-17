@@ -148,3 +148,7 @@ Impor kamus offline dari `kamus-luar/` [pyglossary; lihat `kamus-luar/README.md`
 Konversi `laboratorium/bangun/siap_kamus_luar.py` -> `kata-<bhs>-kamus-luar.txt` [kolom kata,
 varian `|` dipecah, satu kata per baris] utk DICT bangun_01_semua [thai/tagalog/khmer/lao/burmese],
 arti [markup HTML dibuang] -> `kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.jsonl` {"kata","pilihan"}.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

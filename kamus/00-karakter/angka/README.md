@@ -73,3 +73,7 @@ Trap khusus angka (sudah diverifikasi): `U+2183/2184` (romawi = huruf), `U+2071/
 - ⏳ Lapisan arti/terjemahan angka (03-arti-dan-bukti) — menyusul; file ini sengaja mentah.
 - ⏳ Yang ditandai **perlu verifikasi**: atribusi kawasan7 set digit jarang (§3f digit-dunia),
   naskah primer PUEBI & Royal Society, edisi ISO 8601, anomali token `hasil/lo.json`.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

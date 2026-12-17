@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| padanan arti per bahasa + jejak bukti + kandidat `mesin/` | padanan 14 bahasa + `mesin/` 166 file · 7.445.577 baris kandidat | hierarki bukti aktif · ambang promosi >80% |
+| padanan arti per bahasa + jejak bukti + kandidat `mesin/` | padanan 14 bahasa + `mesin/` 166 file · 7.445.579 baris kandidat | hierarki bukti aktif · ambang promosi >80% |
 
 **Sumber / bukti:** Swadesh/kaikki · Tatoeba ber-ID · KBBI · `sumber-arti.md` · `jejak-kurasi.md`
 
@@ -79,3 +79,7 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
   dikueri. Dibangun `bangun_turunan_01.py` dari 01 + 07 + aliran kandidat.
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

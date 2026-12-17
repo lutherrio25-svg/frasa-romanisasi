@@ -19,3 +19,7 @@ Golongan kata (POS) hasil **Wiktionary + tagger offline** (unidic·jieba·pythai
 - Dipakai `terjemahan.py` (seleksi sense ber-POS + buang partikel/klasifikasi).
 - Sumber & lisensi: Wiktionary CC BY-SA 4.0 · Unidic BSD-2/CC BY-SA 3.0 ·
   jieba/PyThaiNLP Apache-2.0 — lihat `../sumber-tata-bahasa.md`.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

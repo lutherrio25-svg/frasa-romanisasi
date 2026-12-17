@@ -64,3 +64,7 @@ semakin pintar mesin.
 ## Artefak turunan 01
 
 - `kosakata-01-<bahasa>.txt` — batas kosakata LM dari leksikon induk [4,3jt kata].
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

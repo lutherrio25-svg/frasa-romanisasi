@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| turunan kandidat & padanan [jsonl, dibangun skrip — jangan diedit tangan] | 166 file · 7.445.577 baris | kandidat PERLU VERIFIKASI · konsolidasi & dedupe otomatis |
+| turunan kandidat & padanan [jsonl, dibangun skrip — jangan diedit tangan] | 166 file · 7.445.579 baris | kandidat PERLU VERIFIKASI · konsolidasi & dedupe otomatis |
 
 **Sumber / bukti:** kaikki v2 · OMW/WordNet · CEDICT · resolver daring [tabel prefix di bawah]
 
@@ -54,3 +54,7 @@ Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.579 baris** —
   `panen/panen_cache_daring.py` [idempoten, santun 0,4s/call].
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

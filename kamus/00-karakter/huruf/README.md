@@ -150,3 +150,7 @@ romanisasinya tetap di backend `../../<kode>.py` (frasa), jangan didobel.
 - ⏳ Inventaris karakter detail per blok = sumber Unicode (tautan di atas)
 - ⏳ Gap gaya (`ar` dialek, `km/lo` menunggu data bench) = pekerjaan
   lapisan lanjut, dicatat di `pelajaran` masing-masing backend
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

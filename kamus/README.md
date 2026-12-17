@@ -83,3 +83,7 @@ MASUKAN (teks sumber)
 - Keputusan & riwayat → `07-terverifikasi/sumber-kata.md` · `03/jejak-kurasi.md` · `../hasil/bench-kamus/`
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

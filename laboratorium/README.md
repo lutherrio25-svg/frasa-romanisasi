@@ -70,3 +70,7 @@ kunci bahasa (`--bahasa ms`) dipetakan otomatis ke file bank (`malay-*.md`).
 | wordfreq 3.1.1 + TNC (PyThaiNLP) | frekuensi bank | Apache-2.0 / CC0-1.0 |
 
 Semua angka kualitas: `../hasil/bench-kamus/` [laporan terakhir dihapus dari git — arsip riwayat].
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

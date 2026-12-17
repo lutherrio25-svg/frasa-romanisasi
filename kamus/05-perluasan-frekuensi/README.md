@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| inventaris kata+Frek · antrian kandidat perluasan bank | 4.351.371 baris inventaris [turunan penuh dari 01] | tier T1–T3 aktif · antrian menunggu validasi/konfirmasi penutur |
+| inventaris kata+Frek · antrian kandidat perluasan bank | 4.459.192 baris inventaris [turunan penuh dari 01] | tier T1–T3 aktif · antrian menunggu validasi/konfirmasi penutur |
 
 **Sumber / bukti:** turunan `../01-kata/` · frekuensi wordfreq/TNC [lisensi di `../../laboratorium/sumber/`]
 
@@ -59,3 +59,7 @@ laporan cakupan → `../../hasil/bench-kamus/laporan-cakupan.md`.
 dinaikkan massal; kenaikan bank hanya lewat ambang terukur / konfirmasi penutur.
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

@@ -64,3 +64,7 @@ python laboratorium/korpus-lirik/uji_romanisasi_lirik.py
 Membaca tiap `lrc/*.lrc` → romanisasi tiap baris via `mesin.romanize` →
 menghitung % baris yang keluarannya murni Latin (terromanisasi utuh),
 dipecah per bahasa.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

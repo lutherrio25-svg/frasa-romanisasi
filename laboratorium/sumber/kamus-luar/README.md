@@ -76,3 +76,7 @@ saat data dipakai produk. Semua boleh didistribusikan offline — tidak ada yang
 ## Cara pakai nanti (oleh rantai utama)
 
 Muat `kamus-luar/*.txt` sebagai sumber tambahan bank; jangan langsung overwrite bank 07.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

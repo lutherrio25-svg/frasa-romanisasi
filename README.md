@@ -244,3 +244,7 @@ Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 `pip install` + import. Override: `FRASA_DATA_CACHE` menentukan lokasi cache.
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

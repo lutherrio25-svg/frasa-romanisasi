@@ -59,3 +59,7 @@ Ringkasannya menempel di tiap file (bagian "batas kelas").
 - ✅ `simbol-bersejarah.md` — temuan scan swastika + simbol kuno.
 - ⏳ belum: inventaris emoji **per karakter** (baru per blok, 1600+ titik);
   varian presentasi (NFKC) sebagai tabel khusus.
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

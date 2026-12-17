@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| label jenis · POS · catatan tata bahasa per bahasa | label 382.553 entri · POS 1.636.583 rekaman [dihitung dari disk] | gerbang tahap 2/3/5 hijau · label bahasa tipis diperkaya dari sumber lokal |
+| label jenis · POS · catatan tata bahasa per bahasa | label 382.951 entri · POS 1.636.583 rekaman [dihitung dari disk] | gerbang tahap 2/3/5 hijau · label bahasa tipis diperkaya dari sumber lokal |
 
 **Sumber / bukti:** Wiktionary kaikki · tagger offline · [`sumber-tata-bahasa.md`](sumber-tata-bahasa.md)
 
@@ -132,3 +132,7 @@ partikel = pembuang penanda · ragam = register.
 - `mesin/cakupan-pos-<bahasa>.jsonl` — cakupan POS & label per kata 01.
 
 > Dihitung dari disk 2026-12-17
+
+---
+
+> Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
