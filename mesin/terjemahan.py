@@ -53,6 +53,13 @@ POLA_TARGET = {
 }
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
 BUANG_STRUKTURAL = {"ja", "zh", "ko", "th", "my"}   # partikel/klasifikasi tata bahasa
+# [BUG4] morfem aspek/negasi ja [助動詞] & ko [EP] -> token kata bantu/negasi
+# SEBELUM kena BUANG_STRUKTURAL [kunci bigram Tatoeba: sudah/tidak + verba]
+_ASP_MORFEM = {
+    "ja": (("ない", "tidak"), ("ぬ", "tidak"), ("たい", "ingin"), ("た", "sudah")),
+    "ko": (("않", "tidak"), ("못", "tidak"), ("겠", "akan"),
+           ("았", "sudah"), ("었", "sudah")),
+}
 # partikel kasus yang BERMakna -> preposisi Indonesia (kelas tutup kurasi;
 # yang benar2 kosong makna tetap dibuang). kasus '東京で' = 'di Tokyo'.
 PARTIKEL_BUANG_MY = {"သည်", "မှာ", "ပါ", "တဲ့", "ကို", "၏"}
@@ -802,6 +809,20 @@ def _FRASA_BELAJAR(kode):
     return h
 
 
+_POS_ID_CACHE = None
+
+
+def _pos_id_indonesia():
+    """{kata_indonesia: {gol}} dari 04-tata-bahasa/mesin [cached]."""
+    global _POS_ID_CACHE
+    if _POS_ID_CACHE is None:
+        try:
+            _POS_ID_CACHE = muat("id")[5] or {}
+        except Exception:
+            _POS_ID_CACHE = {}
+    return _POS_ID_CACHE
+
+
 def _gol_frasa(padanan):
     """Gol slot frasa dari kata depan padanan Indonesia — awalan preposisi =
     K-akhir; himpunan tertutup verba/kata ganti [hukum 8 pola: P di tengah,
@@ -817,14 +838,10 @@ def _gol_frasa(padanan):
     if awal in ("aku", "saya", "kamu", "kau", "dia", "ia", "kita", "kami",
                 "mereka", "engkau", "beliau", "anda"):
         return "kata ganti"
-    if awal in ("adalah", "ada", "bisa", "ingin", "mau", "perlu", "suka",
-                "harus", "boleh", "makan", "minum", "pergi", "datang",
-                "bekerja", "tidur", "duduk", "berdiri", "melihat", "mendengar",
-                "berbicara", "membaca", "menulis", "membeli", "menjual",
-                "membuka", "menutup", "bermain", "belajar", "mengajar",
-                "membantu", "mencari", "menemukan", "memberi", "menerima",
-                "membawa", "membuat", "menjadi", "punya", "mendapat",
-                "menggunakan", "berjalan", "berlari", "tertidur", "tinggal"):
+    # [BUG3] gol VERBA dari leksikon POS Indonesia — bukan daftar 35 kata
+    # manual yg salah label [predikat tak dikenal dilempar ke belakang].
+    _g_awal = _pos_id_indonesia().get(norm(awal), set())
+    if "kata kerja" in _g_awal and "kata benda" not in _g_awal:
         return "kata kerja"
     return "kata keterangan"
 
@@ -1311,9 +1328,9 @@ def _pilih(kode, k, g):
     if g and kand:                               # kandidat POS-cocok -> paling lancar
         cocok = [c for c in kand if g in pos_id.get(norm(c), set())]
         if cocok:
-            return _wsd(kode, k, cocok) or _rank_kand(cocok, _KONTEKS[0] if _KONTEKS else "")
+            return _wsd(kode, k, cocok) or _rank_kand(cocok, _KONTEKS[-1] if _KONTEKS else "")
     if kand:
-        return pilihan.get(k) or _wsd(kode, k, kand) or _rank_kand(kand, _KONTEKS[0] if _KONTEKS else "")
+        return pilihan.get(k) or _wsd(kode, k, kand) or _rank_kand(kand, _KONTEKS[-1] if _KONTEKS else "")
     return arti or None
 
 
@@ -1602,6 +1619,10 @@ def _chunk_reorder(slots, target, toks=None, gols=None):
                 src = (toks[i0].strip() if 0 <= i0 < n_tok else "")
                 kb = KATA_BAKU.get(target, {}).get(src)   # kurasi menang
                 hasil.append((g, kb if kb and not kb.startswith("(") else w))
+        if any(h[0] == "kata bantu" for h in hasil):
+            # [BUG4] auxiliar [sudah/ingin/akan] DI DEPAN verba Indonesia
+            hasil = ([h for h in hasil if h[0] == "kata bantu"] +
+                     [h for h in hasil if h[0] != "kata bantu"])
         c["hasil"] = hasil
     # TAHAP B: gabung chunk kepunyaan ke chunk berikutnya lalu balik D-M
     # ['teman punya buku' -> 'buku teman']
@@ -1704,6 +1725,44 @@ def _chunk_reorder(slots, target, toks=None, gols=None):
         if _h[0] == "kata ganti" and (_h[1] or "").lower() in ("aku", "aku besar"):
             keluar[_n] = ["kata ganti", "saya"]
     return keluar
+
+
+def _urut_aux(hsl):
+    """[BUG4] rapikan token negasi/auxiliar jalur chunk ja/ko/my: label negasi
+    dinormalkan, ditempatkan TEPAT sebelum predikat, auxiliar sesudah negasi
+    dibuang ['tidak sudah makan' -> 'tidak makan'], duplikat dibuang."""
+    negasi = {"tidak", "bukan", "belum", "jangan"}
+    out = []
+    for h in hsl:
+        g, w = h[0], (h[1] or "").lower()
+        if w in negasi:
+            g = "negasi"
+        if out and out[-1][0] == g and (out[-1][1] or "").lower() == w:
+            continue
+        out.append([g, h[1]])
+    bersih = []
+    for h in out:
+        if h[0] == "kata bantu":
+            run = []
+            for x in reversed(bersih):
+                if x[0] in ("kata kerja", "kata bantu", "negasi"):
+                    run.append(x)
+                else:
+                    break
+            if any(x[0] == "negasi" for x in run):
+                continue              # negasi sudah menandai: aux dibuang
+        bersih.append(h)
+    out, i = bersih, 0
+    while i < len(out):
+        if out[i][0] in ("negasi", "kata bantu"):
+            k = i
+            while k > 0 and out[k - 1][0] in ("kata kerja", "kata bantu", "negasi"):
+                k -= 1
+            if k < i and any(x[0] == "kata kerja" for x in out[k:i]):
+                out.insert(k, out.pop(i))   # geser ke depan rentetan verba
+                i = k
+        i += 1
+    return out
 
 
 def _reorder(kode, kata, target="id", apakah_tanya=False):
@@ -2487,6 +2546,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             lemmas = [None] * len(toks)
         kata = []
         titik = []
+        _KONTEKS.clear()     # [BUG1] konteks di-reset PER BARIS [trigram butuh >=2 kata]
         jejak = []            # (posisi token awal, jumlah slot) per iterasi loop
         frasa = FRASA.get(kode, {})
         maks = max((len(kk) for kk in frasa), default=1)
@@ -2525,6 +2585,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     _seb = kata[-1][1].split() if kata else []
                     _val = _rank_kand(_op, _seb[-1] if _seb else None)                         or _paling_lazim(_op) or _op[0]
                 kata.append((_gol_frasa(_val), _val))
+                _KONTEKS.append(_val)   # [BUG1] jejak konteks lintas frasa
                 i += cocok[0]
                 continue
             t = toks[i]
@@ -2570,6 +2631,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += 1
                 continue
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
+                _asp = None
+                for _m, _a in _ASP_MORFEM.get(kode, ()):
+                    if _m in (t or "") + (k or ""):
+                        _asp = ("negasi", _a) if _a == "tidak" else ("kata bantu", _a)
+                        break
+                if _asp and not (_asp[0] == "kata bantu" and kata
+                                 and kata[-1][0] == "negasi"):
+                    kata.append(_asp)      # [BUG4] simpan makna waktu/negasi
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
                                     # atas label nama (이=Lee, 은=Eun — homograf marga)
@@ -2713,7 +2782,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     alt = ["tidak", "bukan"]
                     opsi_n = [_neg] + [x for x in alt if x != _neg]
                     titik.append((len(kata), opsi_n[:2]))
-                kata.append(("kata keterangan", _neg))
+                kata.append(("negasi", _neg))   # [BUG4] label negasi -> N didepan predikat
                 i += 1
                 continue
             opsi = []
@@ -2845,7 +2914,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 titik.append((len(kata) - 1, alt))
             if dup:                           # reduplikasi: keluar dua kali (gadis gadis)
                 kata.append((g or "lain", _pilih_an))
-            _KONTEKS[:] = [_pilih_an]
+            _KONTEKS.append(_pilih_an)   # [BUG1] akumulasi konteks utk trigram
             i += 1
         _chunk = kode in ("ja", "ko", "my") and target == "id"
         if _chunk:                     # chunk reorder ja/ko/my [blueprint]
@@ -2862,7 +2931,24 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
                    for j, (g, w) in enumerate(sek)]
             _hasil = _chunk_reorder(_al, kode, toks, gols)
-            return _reorder(kode, [list(x) for x in _hasil], target)
+            _hasil = _urut_aux(_hasil)   # [BUG4] negasi/auxiliar didepan predikat
+            # [BUG2] chunk SUDAH merakit S-P-O-K — susun ulang dgn kaidah id,
+            # jangan aturan SOV kode asli dua kali; klausa ber-konjungsi
+            # dipisah dulu supaya penanda sambung tetap di tempat.
+            if any(x[0] == "kata sambung" for x in _hasil):
+                _kel, _cur = [], []
+                for _x in _hasil:
+                    if _x[0] == "kata sambung":
+                        if _cur:
+                            _kel += _reorder("id", [list(y) for y in _cur], target)
+                            _cur = []
+                        _kel.append(list(_x))
+                    else:
+                        _cur.append(list(_x))
+                if _cur:
+                    _kel += _reorder("id", [list(y) for y in _cur], target)
+                return _kel
+            return _reorder("id", [list(x) for x in _hasil], target)
 
         if target == "id":
             kandidat_kal = []
