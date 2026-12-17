@@ -101,8 +101,8 @@ def angka(path, pola):
     return int(m.group(1).replace(".", "")) if m else None
 n01 = sum(1 for f in glob.glob(os.path.join(R, "kamus", "01-kata", "*-*.md")) for l in io.open(f, encoding="utf-8", errors="ignore") if re.match(r"^\| \d+ \|", l))
 n07 = sum(1 for f in glob.glob(os.path.join(R, "kamus", "07-terverifikasi", "*-*.md")) for l in io.open(f, encoding="utf-8", errors="ignore") if re.match(r"^\| \d+ \|", l))
-k01 = angka("kamus/01-kata/README.md", r"JUMLAH: ([\d.]+) kata")
-k07 = angka("kamus/07-terverifikasi/README.md", r"JUMLAH: ([\d.]+) baris")
+k01 = angka("kamus/01-kata/README.md", r"Total \| \*\*([\d.]+) kata\*\*")
+k07 = angka("kamus/07-terverifikasi/README.md", r"Arti terverifikasi \| \*\*([\d.]+)\*\*")
 cek("P4 README 01", k01 == n01, "klaim %s vs disk %d" % (k01, n01))
 cek("P4 README 07", k07 == n07, "klaim %s vs disk %d" % (k07, n07))
 
