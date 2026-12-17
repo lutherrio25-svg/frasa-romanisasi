@@ -56,7 +56,10 @@ for nama, kode in NAMA.items():
         m = re.match(r"^\| \d+ \| ([^|]+) \| [^|]* \| ([^|]+) \|", ln)
         if m:
             arti = re.sub(r"\s*\([^)]*\)", "", m.group(2)).split(",")[0].strip().lower()
-            if arti in VERBA_ID:
+            if arti in VERBA_ID and re.fullmatch(r"[\w-￿]+", m.group(1).strip()) and not m.group(1).startswith(("-", ".", "…")):
+                # [koreksi 2026-12-17] sampel P1 = KATA TUNGGAL sah; frasa ['ăn cơm']
+                # & fragmen afiks ['...なきゃ'] dikecualikan — mesin benar melabeli
+                # keduanya bukan 'kata kerja' tunggal; masalah sampel, bukan mesin
                 row.append((m.group(1), "kata kerja"))
             if len(row) >= 6:
                 break
@@ -83,7 +86,7 @@ for nama, kode in NAMA.items():
         # bangun kalimat uji sederhana S + kata -> gol harus 'kata kerja'
         spy = []
         asli = T._reorder
-        def sw(kode_, kata, target="id"):
+        def sw(kode_, kata, target="id", **kw):   # **kw: signature _reorder kini bawa apakah_tanya [f35e7c2]
             spy.extend(kata)
             return asli(kode_, kata, target)
         T._reorder = sw
