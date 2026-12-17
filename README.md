@@ -4,8 +4,8 @@
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.459.192** (terurut T1>T2>T3) |
-| Arti terverifikasi (`07`) | **172.436** makna tunggal (07⊆01) |
+| Kata (`01-kata`) | **4.470.199** (terurut T1>T2>T3) |
+| Arti terverifikasi (`07`) | **187.666** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **3.612** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.445.833** (7,45 jt · 166 file jsonl) |
 | Label + POS (`04`) | **382.951** label + **1.636.583** POS |
@@ -71,23 +71,29 @@ Panggilan pertama modul menarik data ke `%LOCALAPPDATA%/frasa/data` (atau `~/.ca
 
 ## Status
 
-Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.459.192, 07 = 172.436.
+Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.470.199, 07 = 187.666
 
 ## Deskripsi repo GitHub (disarankan)
 
 `gh repo edit` tidak dapat dijalankan dari sesi ini (blokir approval), jadi deskripsi berikut dipasang manual di https://github.com/lutherrio25-svg/frasa-romanisasi :
 
-> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,46 juta kata, 172rb arti terverifikasi, 8 gerbang uji hijau, bench 0,502 vs paritas Google 0,641
+> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,47 juta kata, 188rb arti terverifikasi, 8 gerbang uji hijau, bench 0,502 vs paritas Google 0,641
 
 ## Riwayat ringkas
 
 | Tanggal | Perubahan |
 |---|---|
-| 2026-12-17 | Bench 0,502 (gelombang A2–E2); README ditulis ulang sinkron disk; 8 gerbang hijau |
+| 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km/lo/my/tet +15.230]; bench 0,502 (gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
 | 2026-12-15 | Impor DK ke `07-terverifikasi` |
 | 2026-12-13 | Gerbang tahap 1–7 + e2e hijau |
 | 2026-12-10 | Inventaris karakter dunia selesai |
 
 ## Lisensi
-Lihat `LICENSE`.
+Lihat `LICENSE`. Kebijakan: **kode = Apache-2.0 murni**; **data = dual-tier** —
+tier **Lite 100% permissive** (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 ·
+Wordnet MIT) dan tier **Full** yang menyertakan **CC BY-SA** (JMdict ·
+Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data
+kamus termodifikasi. Label lisensi per berkas + profil paket lite/full ada di
+`manifest_data.json` (dibuat oleh `perawatan/bangun_manifest.py`); berkas
+bersumber belum terpetakan ditandai `perlu-verifikasi`.

@@ -30,6 +30,7 @@ hasil/ulasan-*.txt
 laboratorium/korpus/
 laboratorium/sumber/omw/
 *.zip
+laboratorium/sumber/panlex/db.sqlite
 laboratorium/sumber/tatoeba/
 laboratorium/korpus-paralel/
 laboratorium/sumber/tatoeba-export/

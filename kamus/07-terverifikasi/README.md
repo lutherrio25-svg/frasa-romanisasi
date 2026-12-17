@@ -4,12 +4,12 @@
 
 | Aspek | Nilai |
 |---|---|
-| Arti terverifikasi | **172.436** |
+| Arti terverifikasi | **187.666** |
 | Sifat | **makna tunggal** (kata ganda 0 — gerbang P3) |
 | Invarian | **07 ⊆ 01** (07-di-luar-01 = 0 — gerbang P1) |
 
 ## Sumber & bukti
-- Bukti penutur Tatoeba (57.150) + impor DK + kurasi gelombang (J-2, O) hingga 2026-12-17.
+- Bukti penutur Tatoeba (57.150) + impor DK + kurasi gelombang (J-2, O) + panen PanLex CC0/ALT CC-BY hingga 2026-12-17.
 - Dijaga `alat/uji_tahap7.py`: P1 (07⊆01), P3 (makna tunggal), P4 (angka README = disk) — SEMUA HIJAU.
 
 ## Aturan
@@ -17,4 +17,4 @@
 - Hanya makna tunggal; ambigu ditahan di 03 sampai terverifikasi.
 
 ## Status
-172.436 arti · makna tunggal · 07⊆01 · P1/P3/P4 hijau 2026-12-17.
+187.666 arti · makna tunggal · 07⊆01 · P1/P3/P4 hijau 2026-12-17.

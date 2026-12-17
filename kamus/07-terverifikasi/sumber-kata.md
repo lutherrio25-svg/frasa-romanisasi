@@ -560,3 +560,16 @@ bahasa itu keluar lingkup. Laporan cakupan:
 2. Setiap keputusan punya **sumber** (penutur asli / operator / referensi).
 3. Angka dampak: isi daftar Tier-1 menutup 47–96% token lirik
    (lihat [`../../hasil/bench-kamus/laporan-cakupan.md`](../../hasil/bench-kamus/laporan-cakupan.md)).
+
+## 5. Panen SEA 2026-12-17 [PanLex CC0 + ALT CC-BY 4.0]
+
+Kata km/lo/my/tet baru masuk lewat `07-terverifikasi/<bahasa>-02.md` [kunci
+jawaban → induk 01 via `bangun_01_semua` sumber 2a], bukan lewat daftar mentah:
+
+| Sumber | Isi | Lisensi |
+|---|---|---|
+| PanLex Lite (`laboratorium/sumber/panlex/`) | padanan **ind-000** tervalidasi glosa [frek-ind.json · maks 4 kata · tanpa angka/tanda] utk `khm-000`/`lao-000`/`mya-000`/`tet-000` | **CC0 1.0** |
+| ALT Parallel Corpus (`laboratorium/sumber/alt/`) | frek kemunculan kata [longest-match] dari 20.106 kalimat `data_khm/lo/my.txt` | **CC BY 4.0** [NICT] |
+
+Builder: `../../laboratorium/bangun/panen_sea_cc0.py` · rincian lisensi &
+URL unduhan di [`../../laboratorium/sumber/README.md`](../../laboratorium/sumber/README.md).
