@@ -15,7 +15,7 @@
 ## Sumber & bukti
 - Tatoeba: 57.150 bukti penutur · 834 pasangan ber-ID untuk bench.
 - Kamus luar: JMDict, Zdic, NIKL, SEALang, GNU, Wiktionary, PyThaiNLP.
-- Hasil bench terkini: 0,496 / 0,483 / 0,148 · sacreBLEU 3,13 · chrF 35,88.
+- Hasil bench terkini: 0,502 / 0,483 / 0,148 · sacreBLEU 3,13 · chrF 35,88.
 
 ## Cara pakai
 ```bash
@@ -24,4 +24,4 @@ python alat/uji_tahap7.py                          # gerbang angka README=disk
 ```
 
 ## Status
-Bench 0,496 (2026-12-17) · 8 gerbang SEMUA HIJAU.
+Bench 0,502 (2026-12-17) · 8 gerbang SEMUA HIJAU.

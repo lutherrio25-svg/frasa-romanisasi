@@ -4,7 +4,7 @@
 
 | Metrik | Nilai |
 |---|---|
-| Bench terjemahan | **0,496 / 0,483 / 0,148** |
+| Bench terjemahan | **0,502 / 0,483 / 0,148** |
 | Pasangan uji | **834** (Tatoeba ber-ID) |
 | Target paritas Google | **0,641** |
 | sacreBLEU | **3,13** |
@@ -20,4 +20,4 @@ TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py
 ```
 
 ## Status
-Skor terkini 0,496 (gelombang A2–E2, 2026-12-17) · masih di bawah target paritas Google 0,641.
+Skor terkini 0,502 (gelombang A2–E2, 2026-12-17) · masih di bawah target paritas Google 0,641.

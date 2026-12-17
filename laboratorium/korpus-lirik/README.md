@@ -8,7 +8,7 @@
 | Peran | korpus genre (kelancaran & frasa multi-kata) |
 
 ## Sumber & bukti
-204 lirik terkumpul di folder ini (dihitung dari disk 2026-12-17); dipakai gelombang frasa multi-kata (bench 0,493 → 0,496).
+204 lirik terkumpul di folder ini (dihitung dari disk 2026-12-17); dipakai gelombang frasa multi-kata (bench 0,493 → 0,502).
 
 ## Aturan
 - Hanya lirik domain publik/berizin; sumber dicatat per file.

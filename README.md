@@ -12,7 +12,7 @@
 | Inventaris frekuensi (`05`) | **4.459.192** (sinkron 01) |
 | Ngram kelancaran (`06`) | **1,1 juta kalimat** + indeks |
 | Hukum pola | 14 bahasa |
-| Bench terjemahan (834 pasangan Tatoeba) | **0,496 / 0,483 / 0,148** — target paritas Google **0,641** |
+| Bench terjemahan (834 pasangan Tatoeba) | **0,502 / 0,483 / 0,148** — target paritas Google **0,641** |
 | sacreBLEU / chrF | **3,13 / 35,88** |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** |
@@ -77,13 +77,13 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 
 `gh repo edit` tidak dapat dijalankan dari sesi ini (blokir approval), jadi deskripsi berikut dipasang manual di https://github.com/lutherrio25-svg/frasa-romanisasi :
 
-> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,46 juta kata, 172rb arti terverifikasi, 8 gerbang uji hijau, bench 0,496 vs paritas Google 0,641
+> Kamus dan mesin terjemahan+romanisasi offline TANPA LLM untuk 14 bahasa — 4,46 juta kata, 172rb arti terverifikasi, 8 gerbang uji hijau, bench 0,502 vs paritas Google 0,641
 
 ## Riwayat ringkas
 
 | Tanggal | Perubahan |
 |---|---|
-| 2026-12-17 | Bench 0,496 (gelombang A2–E2); README ditulis ulang sinkron disk; 8 gerbang hijau |
+| 2026-12-17 | Bench 0,502 (gelombang A2–E2); README ditulis ulang sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
 | 2026-12-15 | Impor DK ke `07-terverifikasi` |
 | 2026-12-13 | Gerbang tahap 1–7 + e2e hijau |

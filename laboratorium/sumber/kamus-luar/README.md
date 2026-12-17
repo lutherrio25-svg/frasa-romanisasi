@@ -20,4 +20,4 @@ Panen tersimpan sebagai file kata per bahasa di `../kata-*.txt`; masuk lapisan `
 - Kandidat panen = kandidat, bukan fakta (lihat hierarki bukti `kamus/03-arti-dan-bukti`).
 
 ## Status
-Panen selesai · dikurasi · mendukung bench 0,496 (2026-12-17).
+Panen selesai · dikurasi · mendukung bench 0,502 (2026-12-17).
