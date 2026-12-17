@@ -557,6 +557,34 @@ def _lm():
     return _LM_ID or None
 
 
+_KOSAKATA_IDX = {}
+
+
+def _kosakata_indeks(kode):
+    """Indeks kosakata cepat [kamus/06-kelancaran/kosakata-01-<bhs>.txt ->
+    set kata, lookup O(1)] — jawaban cek OOV di jalur lookup tanpa melintasi
+    97 file 01 yang lambat. Lazy + cache per bahasa [satu file flat per
+    bahasa, baris 'kata<TAB>urut']. File hilang / gagal dibaca -> None =
+    perilaku lookup lama utuh [fallback aman]."""
+    if kode in _KOSAKATA_IDX:
+        return _KOSAKATA_IDX[kode]
+    hasil = None
+    try:
+        nama = KODE_FILE.get(kode, kode)
+        p = os.path.join(KAMUS, "06-kelancaran", "kosakata-01-%s.txt" % nama)
+        if os.path.isfile(p):
+            s = set()
+            for ln in io.open(p, encoding="utf-8", errors="ignore"):
+                w = ln.split("\t", 1)[0].strip()
+                if w:
+                    s.add(_kunci(kode, w))
+            hasil = s
+    except Exception:
+        hasil = None
+    _KOSAKATA_IDX[kode] = hasil
+    return hasil
+
+
 def skor_kelancaran(kata):
     """skor log-prob trigram->bigram->unigram backoff — makin natural makin tinggi."""
     m = _lm()
@@ -2724,7 +2752,18 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                         from lemmatizer import lemmatize_token, gabung_arti
                     _ada_bank = (lambda c: bank_k.get(_kunci(kode, c),
                                  ("", ""))[1] not in ("", "\u2014"))
-                    _dl = lemmatize_token(t, kode, _ada_bank)
+                    # Cek OOV cepat [indeks kosakata 06, set O(1)] sbg
+                    # PENDAHULU lemmatiser — pengganti lintas 97 file 01 yg
+                    # lambat. Semua varian di luar indeks = OOV sejati
+                    # [nama/typo] -> lewati lemmatiser [bank ⊆ 01: lemma
+                    # ber-arti mustahil]; jalur online/romanisasi di bawah
+                    # tetap tersentuh seperti biasa [hasil identik, hanya
+                    # kecepatan yang berubah]. Indeks hilang = perilaku lama
+                    # utuh [fallback aman].
+                    _idx = _kosakata_indeks(kode)
+                    _oov = (_idx is not None and
+                            all(_kunci(kode, v) not in _idx for v in varian))
+                    _dl = {} if _oov else lemmatize_token(t, kode, _ada_bank)
                     if _dl.get("lemma") and (_dl["lemma"] != k or
                                              _dl.get("prefix_id") or
                                              _dl.get("suffix_id")):
