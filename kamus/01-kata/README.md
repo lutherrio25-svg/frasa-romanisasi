@@ -1,5 +1,15 @@
 # 01-kata — KATA LENGKAP 14 bahasa [INDUK LEKSIKON]
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| `| № | Kata | Frek |` — leksikon induk 14 bahasa, terurut per tier | 4.459.192 kata [dihitung dari disk] | induk leksikon · turunan 02–06 dan kunci 07 berakar di sini |
+
+**Sumber / bukti:** kamus resmi terbuka [kaikki · JMdict · NIKL · CEDICT · SEAlang · Viet74K · GNU Tetum · PyThaiNLP] — lihat `../laboratorium/sumber/README.md`
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 > **JUMLAH: 4459192 kata** [dihitung dari disk 2026-12-15].
 
 | Sifat | Keterangan |

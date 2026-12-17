@@ -1,5 +1,15 @@
 # 06 — KELANCARAN (model bahasa Indonesia, adaptif)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| model bahasa Indonesia [ngram backoff trigram→bigram→unigram] | unigram 60.000 · bigram 167.905 · trigram 692.156 | validasi kocok 73,6% · korpus rebuild 2026-12-14 |
+
+**Sumber / bukti:** Tatoeba CC BY 2.0 FR · sisi IND korpus-paralel · Leipzig news [URL di `../../laboratorium/sumber/`]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 ## Peran TAHAP 6 — MODEL BAHASA · gerbang `alat/uji_tahap6.py` ✅ 3/3 (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 6 [peringkat & pilih]**:
@@ -49,11 +59,7 @@ semakin pintar mesin.
 - `laboratorium/bangun_lm.py` idempoten — aman dijalankan ulang
 
 
-> Rebuild 2026-12-14: korpus 1.137.084 kalimat [Leipzig news 1M diunduh
-> ulang + sisi id korpus-paralel 107rb] — bigram tersimpan 162.357 -> 167.905.
-> Catatan insiden: model sebelumnya secara tak sengaja 'fossil' dari Leipzig
-> yang sudah dihapus; rebuild jujur mengeksposnya, URL Leipzig yang salah di
-> sumber/README diperbaiki [pola: corpora/ind_news_<tahun>_<ukuran>.tar.gz].
+> **Rebuild korpus 2026-12-14** — 1.137.084 kalimat, bigram 162.357 → 167.905; URL Leipzig di `../../laboratorium/sumber/` diperbaiki [pola `corpora/ind_news_<tahun>_<ukuran>.tar.gz`].
 
 ## Artefak turunan 01
 

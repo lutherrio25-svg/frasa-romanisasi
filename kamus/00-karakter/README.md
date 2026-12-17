@@ -1,5 +1,15 @@
 # 00 — KARAKTER (huruf · angka · simbol)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| kelas karakter Unicode: huruf · angka · simbol [mentah, tanpa terjemahan] | L\* 158.172 + M\* 2.580 · N\* 2.247 · P\* 860 + S\* 8.760 titik [UCD 18.0.0] | selesai · gerbang `alat/uji_tahap1.py` 37/37 |
+
+**Sumber / bukti:** UCD 18.0.0 · CLDR · arbiter [`batas-kelas-karakter.md`](batas-kelas-karakter.md)
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 **Peran fungsional = TAHAP 1 mesin: normalisasi & identifikasi skrip masukan**
 (sebelum tokenisasi). Induk kelas karakter — murni menulis, membaca,
 mengelompokkan karakter untuk semua aksara dunia (**tanpa terjemahan**;

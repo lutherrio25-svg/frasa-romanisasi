@@ -1,5 +1,15 @@
 # Korpus Lirik (data uji internal)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| lirik LRC ber-waktu multibahasa untuk uji domain lirik [internal] | 204 berkas · ±8.765 baris ber-waktu | uji 2026-12-16: 99,99% baris terromanisasi utuh |
+
+**Sumber / bukti:** lrclib.net API [id rekaman di `sumber.tsv`] — hak cipta milik pencipta masing-masing
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Kumpulan ±200 lirik LRC (ber-waktu) multibahasa untuk **uji domain lirik**
 pada mesin romanisasi Frasa. **Bukan produk, bukan rilis publik.**
 

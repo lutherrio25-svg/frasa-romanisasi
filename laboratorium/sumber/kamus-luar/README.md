@@ -1,5 +1,15 @@
 # kamus-luar — impor kamus offline berlisensi terbuka
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| impor kamus offline berlisensi terbuka → 01 + `03/mesin/` | 82.915 entri · 65.218 kata baru vs bank 07 | sudah diserap ke lapisan 01 [2026-12-16] · gerbang hijau |
+
+**Sumber / bukti:** URL + lisensi per kamus di tabel **URL sumber & lisensi** di bawah
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Zona kerja `laboratorium/sumber/kamus-luar/` (impor data saja).
 **Status: SUDAH diserap ke lapisan 01 [2026-12-16].** `laboratorium/bangun/siap_kamus_luar.py` ->
 `kata-<bhs>-kamus-luar.txt` [kolom kata, varian `|` dipecah] + `kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.jsonl`

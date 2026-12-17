@@ -1,5 +1,15 @@
 # sumber/ — arsip unduhan (raw DIHAPUS 2026-12-13)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| arsip unduhan [raw dihapus 2026-12-13] + resep rebuild per sumber | 578 MB dibebaskan · runner idempoten per sumber | tutupan ekstraksi lengkap · ⚠️ `kata-english-standard.txt` perlu verifikasi |
+
+**Sumber / bukti:** tabel URL unduh ulang + lisensi per sumber di bawah
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Raw corpora TIDAK disimpan di repo (batas host ±100MB/file + aturan
 rebuildability). Semua raw sudah **tutupan ekstraksi lengkap** saat dihapus
 [audit 2026-12-13] — hasil turunannya hidup di `korpus-paralel/`, `kamus/`,

@@ -1,5 +1,15 @@
 # mesin/ — berkas POS (format mesin)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| berkas POS mesin `pos-<lang>-N.jsonl` | 1.208.636 rekaman | format mesin · dikonsumsi `terjemahan.py` |
+
+**Sumber / bukti:** Wiktionary · Unidic · jieba/PyThaiNLP — lihat `../sumber-tata-bahasa.md`
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Golongan kata (POS) hasil **Wiktionary + tagger offline** (unidic·jieba·pythainlp):
 **1.208.636 rekaman** — ja/zh/th 100% · en 62% · sisanya 10–51%.
 

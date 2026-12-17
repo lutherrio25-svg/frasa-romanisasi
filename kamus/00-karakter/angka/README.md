@@ -1,5 +1,15 @@
 # Karakter · Angka (mentah, tanpa terjemahan)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| inventaris angka dunia: digit · bilangan lokal · penulisan dalam teks | N\* 2.247 titik [Nd 770 · Nl 562 · No 915] · 119 blok · 77 set digit | inventaris selesai · lapisan arti/terjemahan angka menyusul |
+
+**Sumber / bukti:** UCD 18.0.0 · CLDR · ISO 8601 — sitasi lengkap di **Sitasi utama**
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 **Pertanyaan: bagaimana bahasa ini menulis bilangan?**
 
 Setelah huruf (karakter·huruf) → **angka**. Semuanya dicatat MENTAH dulu — belum

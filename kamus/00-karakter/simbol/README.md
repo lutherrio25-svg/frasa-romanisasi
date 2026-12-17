@@ -1,5 +1,15 @@
 # Karakter · Simbol (mentah, tanpa terjemahan)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| kelas P\* tanda baca + S\* simbol [mentah, tanpa terjemahan] | P\* 860 · S\* 8.760 titik kode [UCD 18.0.0] | selesai · inventaris emoji per karakter belum |
+
+**Sumber / bukti:** UCD 18.0.0 · CLDR · Wikipedia *Quotation mark* [sekunder]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 **Pertanyaan: karakter apa lagi yang dipakai selain huruf & angka?**
 
 Kelas karakter ketiga: **simbol** — karakter yang BUKAN huruf dan BUKAN

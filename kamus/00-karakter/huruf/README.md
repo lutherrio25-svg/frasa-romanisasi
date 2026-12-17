@@ -1,5 +1,15 @@
 # Karakter · Huruf (fondasi paling dasar)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| inventaris huruf/aksara + keputusan standar romanisasi per bahasa | L\* 158.172 + M\* 2.580 titik · 60 aksara unik · 53 kelompok Latin | inventaris & keputusan standar selesai · kode tetap di backend `mesin/` |
+
+**Sumber / bukti:** Unicode UCD · ISO/IEC 10646 · standar romanisasi per bahasa [tabel di bawah]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 **Pertanyaan: huruf/aksara apa yang dipakai, dan bagaimana bentuk tulis yang benar?**
 
 Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
@@ -22,12 +32,10 @@ Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
 - Romanisasi aksara = urusan backend di `../xx.py` (frasa); lapisan ini
   mencatat KEPUTUSAN standarnya (yang dipakai + mengapa), bukan mengulang kode.
 
-## Isi folder (inventaris dunia — selesai2026-12-10)
+## Isi folder (inventaris dunia — selesai 2026-12-10)
 
 > **Daftar lengkap per blok** (scan UCD 18.0.0): [`daftar-lengkap-huruf.md`](daftar-lengkap-huruf.md)
 > — L\* 158.172 + M\* 2.580 titik, keluaran parser.
-| Kelompok | File |
-|---|---|
 
 **Rekap dunia (angka = isi file, anti-dobel)**: Latin = **53 kelompok** bahasa/negara per5 kawasan · non-Latin = **59 aksara unik** per7 tipologi → **total60 aksara unik terdokumentasi** (dari ±160+ aksara Unicode — inventaris mencakup yang utama; aturan hitung: Jepang/Tibet/Arab dihitung1×, reklasifikasi tipologis dicatat).
 
@@ -56,13 +64,6 @@ aturan arbiter + daftar jebakan: [`batas-kelas-karakter.md`](../batas-kelas-kara
 > (2026-12-10) — semua file kini datar di folder ini.
 
 ---
-
-## Kelompok LATIN — sumber & lisensi (ringkas)
-
-| File | Isi |
-|---|---|
-| `huruf-universal.md` | Inventaris huruf (Basic Latin → Latin Extended Additional), peta per bahasa (ms/tl/tet/vi/tr), aturan normalisasi, **sitasi sumber** |
-| `dunia-latinal.md` | Inventaris huruf Latin **seluruh dunia per kawasan** (Eropa/Amerika/Afrika/Oseania/Asia): negara + huruf khusus + blok Unicode + ortografi resmi per negara + catatan proyek bank Latin |
 
 ## Sumber (ringkas)
 - **The Unicode Standard** (unicode.org/Public/UCD/latest) — daftar huruf & kode

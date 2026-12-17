@@ -1,13 +1,20 @@
 # Kamus-terjemahan — alat kelola bank & bench kamus
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| alat kelola bank offline: pipeline mutu · regenerasi · bench silang padanan | pipeline ambang >80% · bench extract/compare per bahasa | aktif · seluruh skrip idempoten |
+
+**Sumber / bukti:** Wiktionary kaikki · Swadesh · Tatoeba · wordfreq/TNC [tabel di bawah]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Toolkit **offline, tanpa LLM** untuk mengelola data kamus `../kamus/` dan
 mengukur kualitasnya. Mesin produknya sendiri ada di `../mesin/`: `romanisasi.py`
 (romanisasi) dan `terjemahan.py` (terjemahan rute bank kata + dekoder frasa).
 
-> Sejarah: folder ini pernah berisi engine kamus Latin SEA era `bank-kata/`
-> (`kamus_latin_id.py` dkk). **bank-kata dibuang operator 2026-12-10** dan
-> alatnya ikut dihapus — datanya kini hidup di bank `../kamus/07-terverifikasi/`
-> (137.590 baris, 14 bahasa). Lihat `../kamus/07-terverifikasi/sumber-kata.md`.
+> **Riwayat ringkas** — engine kamus Latin SEA era `bank-kata/` dibuang operator 2026-12-10; datanya kini di bank `../kamus/07-terverifikasi/` [jejak: `../kamus/07-terverifikasi/sumber-kata.md`].
 
 ## Struktur
 
@@ -62,4 +69,4 @@ kunci bahasa (`--bahasa ms`) dipetakan otomatis ke file bank (`malay-*.md`).
 | Tatoeba bulk export | kunci jawaban kalimat | CC BY 2.0 FR |
 | wordfreq 3.1.1 + TNC (PyThaiNLP) | frekuensi bank | Apache-2.0 / CC0-1.0 |
 
-Semua angka kualitas terkini: `../hasil/bench-kamus/(dihapus — arsip git)`.
+Semua angka kualitas: `../hasil/bench-kamus/` [laporan terakhir dihapus dari git — arsip riwayat].
