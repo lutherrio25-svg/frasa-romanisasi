@@ -11764,7 +11764,7 @@
 | 11758 | каи́р | kaír | kairo | 999999 |
 | 11759 | кайф | kayf | tinggi | 21992 |
 | 11760 | кайфово | kayfovo | very well | 218619 |
-| 11761 | как | kak | bagaimana | 9 |
+| 11761 | как | kak | seperti, bagaikan | 9 |
 | 11762 | как ау́кнется, так и откли́кнется | kak aúknet·sya, tak i otklíknet·sya | ada ubi ada talas, ada budi ada balas | 999999 |
 | 11763 | как бу́дто | kak búdto | seakan-akan | 999999 |
 | 11764 | ка́к бы | kák by | seakan-akan | 999999 |
@@ -25461,7 +25461,7 @@
 | 25455 | про́бка | próbka | gabus | 999999 |
 | 25456 | пробке | probke | kemacetan | 34134 |
 | 25457 | проблем | problem | masalah | 716 |
-| 25458 | пробле́ма | probléma | masalah | 999999 |
+| 25458 | проблема | problema | masalah, problema | 999999 |
 | 25459 | проблемами | проблемами | masalah | 6999 |
 | 25460 | проблематика | problematika | range of problems, agenda, subject matter | 62774 |
 | 25461 | проблеме | probleme | masalah | 7155 |
@@ -31984,7 +31984,7 @@
 | 31978 | та́к что | ták chto | jadi | 999999 |
 | 31979 | так-так | tak-tak | sumur | 999999 |
 | 31980 | та́к-то и та́к-то | ták-to i ták-to | si anu | 999999 |
-| 31981 | такая | takaya | begitu | 285 |
+| 31981 | такая | takaya | begitu, demikian | 285 |
 | 31982 | такби́р | takbír | takbir | 999999 |
 | 31983 | такела́жник | takelázhnik | juru ikat | 999999 |
 | 31984 | та́кже | tákzhe | juga | 999999 |

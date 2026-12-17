@@ -1,0 +1,52 @@
+gelombang C siklus-2: +28 entri 07 arti-salah/kosakata + pmi +7 [bench 0,480 -> 0,483]
+
+Kelas ARTI-SALAH + KOSAKATA [lever diganti: A2 +0,014 / B2 +0,001 menunjukkan
+efek frasa mengecil] dari 20 kalimat bench recall terendah, diklasifikasi cepat:
+12 kasus arti-salah [padanan ada, salah makna] + 8 kasus kosakata [padanan tak
+ada / tak terpecah] + 0 kasus frasa yang belum tertangani.
+
+- [a] entri 07 makna tunggal dari pengetahuan [ragu -> SKIP]:
+  builder baru laboratorium/bangun/bangun_kurasi_gelombang_c2.py ->
+  +28 baris ditulis [5 lewat sudah ada, idempoten]; dedupe_07 makna-tunggal
+  172.450 -> 172.427 = 07 172.422 -> 172.427 netto +5 baris [23 baris digabung
+  dgn entri kembar: kunci sudah ada, artinya yang diperbaiki].
+  Sebaran tulis: zh 17 [面 鬼 厉害 天 刀 表情 里 哪 記住 俺 不中 能 变 借 是 你 放肆] /
+  ja 8 [です これ 人生 なに その 子 顔 バゲット] / th 3 [เงียบ เจอ หน่อย] /
+  vi 2 [gặp in] / ru 3 [как такая проблема].
+- [b] SETARA imbuhan ms/tl + partikel vi/th/zh: JUJUR 0 kasus nyata di 20
+  kalimat [15/20 kalimat zh, tak berimbuhan ms/tl; partikel yang muncul sudah
+  berentri] -> tidak ada baris SETARA ditambah, tidak dikarang.
+- [c] kolokasi-pmi polisemi nyata: 表面 面 刀 天 鬼 古 [zh] + 古 [ja] ->
+  laboratorium/mesin/kolokasi-pmi-{zh,ja}.jsonl +7 baris idempoten.
+
+Contoh sebelum/sesudah [arti pertama = padanan keluaran mesin]:
+- [zh] 刀 sebelum "pisau" [能借我三十刀吗？ -> "tiga puluh pisau tidak?" —
+  kasus asli "30 dolar"] sesudah "dolar, mata uang".
+- [zh] 鬼 sebelum "hantu" [见鬼了 utk kasus "itu aneh"] sesudah "aneh, ganjil".
+- [zh] 里/哪 sebelum tak berentri [你在哪裡？ -> "anda ?"] sesudah "dalam, di
+  dalam" / "mana".
+- [zh] 天 sebelum "perubahan cuaca" [天變黑了] sesudah "langit".
+- [ja] 顔 "muka, wajah" + kasus ekspresi [なにその顔？]; 古い kasus "tua"
+  [古い。 -> "lama" vs ref "Tua."].
+
+Bench TERJEMAH_ONLINE=0 [834 pasangan] recall/prec/bigram:
+0,480/0,466/0,140 -> 0,483/0,469/0,141 [zh 0,432->0,457 rec · 0,391->0,411
+prec · 0,130->0,146 bigram; 7 bahasa lain per-bahasa tetap]. Target >0,480
+tercapai [+0,003].
+
+Angka sinkron SEBELUM gerbang: 07 klaim 172.422 -> 172.427 [README.md +
+kamus/README.md + kamus/07-terverifikasi/README.md, dihitung dari disk] ·
+01 TOTAL 4.459.192 tetap · inventaris 4.459.192 tetap.
+Rantai [tail]: dedupe_07 [172450->172427] -> bangun_01_semua [TOTAL
+4.459.192] -> bangun_05_dari_01 [T1 96.580] -> bangun_turunan_01 [SELESAI]
+[log: hasil/bench-kamus/rantai-gelombang-c2.log].
+Gerbang: uji_tahap7 SEMUA HIJAU [GAGAL 0 · P4 klaim 01/07 cocok disk;
+dijalankan ulang sampai hijau — run pertama menemukan 1 klaim 07 basi, run
+kedua mengungkap penggantian angka yang tak sengaja menyentuh nilai data di
+11 berkas 01-kata -> direvert, sinkron klaim hanya di README] ·
+uji_e2e SEMUA HIJAU [7/7].
+
+Jujur: target +80-150 entri TIDAK tercapai [+28 ditulis, netto +5 baris 07 —
+sebagian besar kunci 20 kalimat terburuk sudah berentri; yang salah adalah
+artinya, jadi bobot perbaikan ada di padanan + pmi, bukan jumlah baris].
+TANPA push.

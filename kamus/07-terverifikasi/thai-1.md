@@ -1549,7 +1549,7 @@
 | 1543 | หน่วยงาน | nuaingan | lembaga | 648 |
 | 1544 | หน่วยดาราศาสตร์ | nuaidarasat | astronomical unit | 15076 |
 | 1545 | หนอน | non | cacing | 4847 |
-| 1546 | หน่อย | หน่อย | sedikit | 656 |
+| 1546 | หน่อย | noi | sedikit, sebentar | 656 |
 | 1547 | หนา | na | tebal | 1664 |
 | 1548 | หน้าซีด | nasit | to pale | 6363 |
 | 1549 | หน้าต่าง | natang | jendela | 1900 |
@@ -1835,7 +1835,7 @@
 | 1829 | เจ็ด | เจ็ด | tujuh | 1629 |
 | 1830 | เจียระไน | chiaranai | to cut | 5385 |
 | 1831 | เจริญ | cherin | berkembang | 683 |
-| 1832 | เจือ | chuea | mencampur | 471 |
+| 1832 | เจอ | choe | jumpa, bertemu | 471 |
 | 1833 | เจอกัน | choekan | jumpa, bertemu | 999999 |
 | 1834 | เฉพาะ | chepha | khusus | 405 |
 | 1835 | เฉย | choei | mengabaikan | 1458 |

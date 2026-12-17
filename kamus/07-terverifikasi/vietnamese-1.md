@@ -3298,7 +3298,7 @@
 | 3292 | gạo lứt | gạo lứt | beras merah | 999999 |
 | 3293 | gạo nếp | gạo nếp | beras ketan | 999999 |
 | 3294 | gạo thơm hoa nhài | gạo thơm hoa nhài | beras melati | 999999 |
-| 3295 | gặp | gặp | bertemu | 394 |
+| 3295 | gặp | gặp | bertemu, jumpa | 394 |
 | 3296 | gặp gỡ | gặp gỡ | pertemuan | 999999 |
 | 3297 | gặp lại sau nhé | gặp lại sau nhé | sampaijumpa (ber) | 999999 |
 | 3298 | gấp đôi | gấp đôi | ganda | 999999 |

@@ -502,7 +502,7 @@
 {"kata": "仍", "frek": 480, "status": "ada-kandidat"}
 {"kata": "军", "frek": 481, "status": "ada-kandidat"}
 {"kata": "同", "frek": 482, "status": "ada-kandidat"}
-{"kata": "哪", "frek": 483, "status": "ada-kandidat"}
+{"kata": "哪", "frek": 483, "status": "TERVERIFIKASI"}
 {"kata": "增加", "frek": 484, "status": "ada-kandidat"}
 {"kata": "帮助", "frek": 485, "status": "ada-kandidat"}
 {"kata": "并且", "frek": 486, "status": "kosong"}
@@ -617,7 +617,7 @@
 {"kata": "这次", "frek": 596, "status": "kosong"}
 {"kata": "部门", "frek": 597, "status": "TERVERIFIKASI"}
 {"kata": "全", "frek": 598, "status": "ada-kandidat"}
-{"kata": "变", "frek": 599, "status": "ada-kandidat"}
+{"kata": "变", "frek": 599, "status": "TERVERIFIKASI"}
 {"kata": "可是", "frek": 600, "status": "ada-kandidat"}
 {"kata": "改革", "frek": 601, "status": "ada-kandidat"}
 {"kata": "母亲", "frek": 602, "status": "TERVERIFIKASI"}
@@ -2066,7 +2066,7 @@
 {"kata": "违反", "frek": 2046, "status": "ada-kandidat"}
 {"kata": "释放", "frek": 2047, "status": "TERVERIFIKASI"}
 {"kata": "预计", "frek": 2048, "status": "kosong"}
-{"kata": "鬼", "frek": 2049, "status": "ada-kandidat"}
+{"kata": "鬼", "frek": 2049, "status": "TERVERIFIKASI"}
 {"kata": "一半", "frek": 2050, "status": "TERVERIFIKASI"}
 {"kata": "一致", "frek": 2051, "status": "ada-kandidat"}
 {"kata": "丢", "frek": 2052, "status": "TERVERIFIKASI"}
@@ -225266,7 +225266,7 @@
 {"kata": "不严密+地", "frek": 999999, "status": "kosong"}
 {"kata": "不严格+的", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "不严肃+的", "frek": 999999, "status": "kosong"}
-{"kata": "不中", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "不中", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "不中断地继续", "frek": 999999, "status": "kosong"}
 {"kata": "不中用+的", "frek": 999999, "status": "kosong"}
 {"kata": "不中肯+的", "frek": 999999, "status": "kosong"}
