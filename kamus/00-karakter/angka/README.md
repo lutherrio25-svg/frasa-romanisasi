@@ -74,6 +74,10 @@ Trap khusus angka (sudah diverifikasi): `U+2183/2184` (romawi = huruf), `U+2071/
 - ⏳ Yang ditandai **perlu verifikasi**: atribusi kawasan7 set digit jarang (§3f digit-dunia),
   naskah primer PUEBI & Royal Society, edisi ISO 8601, anomali token `hasil/lo.json`.
 
+
+**Builder** — `(scan UCD 18.0.0 + CLDR — panen manual, tanpa skrip bangun di repo)`
+**Gerbang** — `python alat/uji_tahap1.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

@@ -84,6 +84,10 @@ MASUKAN (teks sumber)
 
 > Dihitung dari disk 2026-12-17
 
+
+**Builder** — `laboratorium/bangun/bangun_01_semua.py -> turunan bangun_05_dari_01.py & bangun_turunan_01.py`
+**Gerbang** — `python alat/uji_tahap7.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

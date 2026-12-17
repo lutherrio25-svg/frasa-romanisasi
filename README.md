@@ -44,6 +44,21 @@ hasil/                output bench & laporan
    label jenis 382.951 + POS 1.636.583 rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
+## Fitur mesin & sakelar env
+
+| Fitur mesin | Lokasi | Sakelar env | Default |
+|---|---|---|---|
+| Lematisasi 15 bahasa (lemma + `prefix_id`/`suffix_id` Indonesia; library opsional + aturan murni) | `mesin/lemmatizer.py` | — (aktif di titik OOV) | ON |
+| Chunk reordering ja/ko/my → id (partikel → preposisi · D-M balik · K-Waktu + S-P-O-K) | `mesin/terjemahan.py` | — | ON |
+| Lookup frasa-unit 2–3 token (sumber cadangan run-lookup multi-kata) | `mesin/terjemahan.py` | — | ON |
+| WSD kolokasi (jendela ±2 token, PMI) | `mesin/terjemahan.py` | `FRASA_WSD=1` | **OFF** |
+| Indeks kosakata O(1) (`_kosakata_indeks` — cek OOV tanpa pindai linear) | `mesin/terjemahan.py` | — | ON |
+| uroman (romanisasi seragam) | `mesin/romanisasi.py` | `FRASA_UROMAN=1` | **OFF** |
+| Tokeniser fugashi/kiwipiepy (segmentasi ja/ko) | `mesin/romanisasi.py` | `FRASA_TOKENISER=0` mematikan | ON |
+| Mode bench offline (tanpa resolver daring) | `mesin/terjemahan.py` | `TERJEMAH_ONLINE=0` | ON (daring) |
+
+Uji asap lematisasi: `python mesin/lemmatizer.py` (15 kasus + 5 regresi).
+
 ## Bahasa (12 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara)
 
 > Lingkup operator 2026-12-12: **semua bahasa Asia Tenggara masuk, kecuali
@@ -141,6 +156,19 @@ cd Documents\frasa
 python run_all.py              # semua bahasa -> hasil/
 python run_all.py ja zh        # sebagian
 python ja.py                   # satu bahasa saja
+```
+
+**Perintah inti:**
+
+```bash
+# 1) impor mesin sebagai modul
+python -c "from mesin import romanize, translate; print(romanize('プロバシ')); print(translate('saya makan nasi', 'id', 'ms'))"
+
+# 2) bench terjemahan offline (834 pasangan Tatoeba ber-ID)
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py
+
+# 3) semua gerbang uji (tahap 1-7 + konsistensi turunan)
+python alat/uji_semua_tahap.py
 ```
 
 Dari song-id (hub): `run.bat bench` (ukur ulang) dan `run.bat pelajari`
@@ -244,6 +272,11 @@ Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 `pip install` + import. Override: `FRASA_DATA_CACHE` menentukan lokasi cache.
 
 > Dihitung dari disk 2026-12-17
+
+
+**Builder** — `laboratorium/bangun/bangun_01_semua.py [bank] · perawatan/perbarui_bank.py [mutu]`
+
+**Gerbang** — `python alat/uji_tahap7.py` + `python alat/uji_e2e.py`
 
 ---
 

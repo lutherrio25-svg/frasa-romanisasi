@@ -77,6 +77,11 @@ saat data dipakai produk. Semua boleh didistribusikan offline — tidak ada yang
 
 Muat `kamus-luar/*.txt` sebagai sumber tambahan bank; jangan langsung overwrite bank 07.
 
+
+**Builder** — `laboratorium/bangun/siap_kamus_luar.py`
+
+**Gerbang** — `python alat/uji_tahap7.py` + `python alat/uji_e2e.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

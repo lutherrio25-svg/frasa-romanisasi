@@ -22,6 +22,9 @@
 
 Per bahasa [dihitung dari disk 2026-12-17]: english 1.267.357 · russian 873.166 · japanese 632.937 · chinese 503.938 · korean 419.890 · indonesian 210.906 · thai 134.204 · malay 97.454 · vietnamese 91.617 · tagalog 173.106 · khmer 26.481 · lao 18.748 · burmese 7.862 · tetum 1.526
 
+
+**Gerbang** — `python alat/uji_tahap7.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

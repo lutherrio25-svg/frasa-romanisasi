@@ -71,6 +71,10 @@ kunci bahasa (`--bahasa ms`) dipetakan otomatis ke file bank (`malay-*.md`).
 
 Semua angka kualitas: `../hasil/bench-kamus/` [laporan terakhir dihapus dari git — arsip riwayat].
 
+
+**Builder** — `laboratorium/bangun/regen_rom.py · laboratorium/bangun/isi_arti.py`
+**Gerbang** — `python alat/uji_terjemahan.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

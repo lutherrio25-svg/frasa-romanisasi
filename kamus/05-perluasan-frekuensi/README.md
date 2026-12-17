@@ -60,6 +60,11 @@ dinaikkan massal; kenaikan bank hanya lewat ambang terukur / konfirmasi penutur.
 
 > Dihitung dari disk 2026-12-17
 
+
+**Builder** — `laboratorium/bangun/bangun_05_dari_01.py`
+
+**Gerbang** — `python alat/uji_tahap6.py` · `python alat/uji_tahap2.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

@@ -149,6 +149,10 @@ Konversi `laboratorium/bangun/siap_kamus_luar.py` -> `kata-<bhs>-kamus-luar.txt`
 varian `|` dipecah, satu kata per baris] utk DICT bangun_01_semua [thai/tagalog/khmer/lao/burmese],
 arti [markup HTML dibuang] -> `kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.jsonl` {"kata","pilihan"}.
 
+
+**Builder** — `laboratorium/panen/panen_semua.py`
+**Gerbang** — `python alat/uji_e2e.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

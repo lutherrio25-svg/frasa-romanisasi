@@ -1,0 +1,20 @@
+tahap-4: dokumentasi kemampuan mesin & cara pakai — 20 README
+
+Fitur didokumentasikan [tabel 'Fitur mesin & sakelar env' di README root]:
+- lematisasi 15 bahasa [mesin/lemmatizer.py]
+- chunk reordering ja/ko/my -> id [mesin/terjemahan.py]
+- lookup frasa-unit 2-3 token
+- WSD kolokasi [FRASA_WSD=1, default OFF]
+- indeks kosakata O(1) [_kosakata_indeks]
+- uroman [FRASA_UROMAN=1, default OFF]
+- tokeniser fugashi/kiwipiepy [FRASA_TOKENISER=0 mematikan]
+- TERJEMAH_ONLINE=0 [bench offline]
+
+Cara pakai 3 perintah inti [README root]:
+- from mesin import romanize, translate
+- TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py
+- python alat/uji_semua_tahap.py
+
+Tiap README lapisan [kamus/**, laboratorium/**, root] kini punya
+baris Builder [skrip pembangun] + baris Gerbang [uji terkait].
+Gerbang uji_tahap7 dijalankan sekali: SEMUA HIJAU [P4 angka README 01/07 cocok disk].

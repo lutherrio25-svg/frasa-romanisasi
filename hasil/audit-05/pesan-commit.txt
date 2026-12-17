@@ -1,0 +1,21 @@
+audit 05: turunan 01->05 bersih [a-e = 0] + audit_05.py + gerbang hijau
+
+Tabel audit per bahasa [14 bahasa] — kelas a1-kurang · a2-lebih · b-frek-beda · c-tier-salah · d-duplikat · e-frek-aneh:
+
+| bahasa | a1 | a2 | b | c | d | e | Sigma |
+| semua 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| TOTAL | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Contoh per kelas: bersih [tidak ada — semua kelas 0]. Identitas kata = nkey [NFKD - diakritik Mn + NFC] = aturan uji_tahap7; frek harapan 05 = frek minimum 01 untuk nkey sama; tier T1 <=10.000 · T2 <=50.000 · T3 sisanya · 999999 = tak-diketahui wajib paling akhir.
+
+Ditambahkan:
+- laboratorium/audit/audit_05.py — audit read-only kelas a-e, laporan ke hasil/audit-05/laporan-audit-05.md
+- hasil/audit-05/laporan-audit-05.md — tabel + contoh + anomali sumber 01
+
+Perbaikan: bangun_05_dari_01.py dijalankan ulang [idempoten — inventaris byte-identik, git diff kosong]; audit ulang tetap 0. Sumber 01 bersih [dup-nkey 0 · frek<=0 0 di 14 bahasa] — zona 01 tidak disentuh.
+
+Gerbang:
+- alat/uji_tahap7.py SEMUA HIJAU [07-di-luar-01 0 di 14 bahasa — tanpa phantom, cek ulang 60 dtk tidak diperlukan; 01 = 4.459.190 kata klaim = disk]
+- alat/uji_e2e.py SEMUA HIJAU [8/8]
+
+Tidak disentuh: mesin/terjemahan.py, kamus/02-kalimat [diff worktree = milik agent audit pola 02, tidak di-stage].

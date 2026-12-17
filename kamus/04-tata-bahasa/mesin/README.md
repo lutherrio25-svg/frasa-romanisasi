@@ -20,6 +20,10 @@ Golongan kata (POS) hasil **Wiktionary + tagger offline** (unidic·jieba·pythai
 - Sumber & lisensi: Wiktionary CC BY-SA 4.0 · Unidic BSD-2/CC BY-SA 3.0 ·
   jieba/PyThaiNLP Apache-2.0 — lihat `../sumber-tata-bahasa.md`.
 
+
+**Builder** — `laboratorium/bangun/bangun_turunan_01.py`
+**Gerbang** — `python alat/uji_tahap3.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

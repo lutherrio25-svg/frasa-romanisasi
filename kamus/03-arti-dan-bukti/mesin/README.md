@@ -55,6 +55,10 @@ Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.579 baris** —
 
 > Dihitung dari disk 2026-12-17
 
+
+**Builder** — `laboratorium/panen/panen_kandidat_3.py`
+**Gerbang** — `python alat/uji_tahap4.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

@@ -96,6 +96,11 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 
 40 baris contoh pola turunan mesin diperbaiki mengikuti hukum bahasa target [ja/ko `S-P-O → S-O-P` · my `S-O-P` + akhiran တယ် · tl `P-S-O` + penanda `ng`]; hasil mutakhir = **Status audit pola** di atas [`laboratorium/audit/audit_pola_02.py`].
 
+
+**Builder** — `laboratorium/bangun/isi_02_korpus.py`
+
+**Gerbang** — `python alat/uji_tahap3.py` · `python alat/uji_tahap5.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

@@ -80,6 +80,11 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
 
 > Dihitung dari disk 2026-12-17
 
+
+**Builder** — `laboratorium/bangun/isi_arti.py`
+
+**Gerbang** — `python alat/uji_tahap4.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

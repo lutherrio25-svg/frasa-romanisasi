@@ -133,6 +133,11 @@ partikel = pembuang penanda · ragam = register.
 
 > Dihitung dari disk 2026-12-17
 
+
+**Builder** — `laboratorium/bangun/bangun_label_tambahan.py`
+
+**Gerbang** — `python alat/uji_tahap2.py` · `python alat/uji_tahap3.py` · `python alat/uji_tahap5.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

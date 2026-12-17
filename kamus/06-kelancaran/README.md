@@ -65,6 +65,11 @@ semakin pintar mesin.
 
 - `kosakata-01-<bahasa>.txt` — batas kosakata LM dari leksikon induk [4,3jt kata].
 
+
+**Builder** — `laboratorium/bangun/bangun_lm.py`
+
+**Gerbang** — `python alat/uji_tahap6.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

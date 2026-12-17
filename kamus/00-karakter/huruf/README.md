@@ -151,6 +151,10 @@ romanisasinya tetap di backend `../../<kode>.py` (frasa), jangan didobel.
 - ⏳ Gap gaya (`ar` dialek, `km/lo` menunggu data bench) = pekerjaan
   lapisan lanjut, dicatat di `pelajaran` masing-masing backend
 
+
+**Builder** — `(scan UCD 18.0.0 + CLDR — panen manual, tanpa skrip bangun di repo)`
+**Gerbang** — `python alat/uji_tahap1.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau

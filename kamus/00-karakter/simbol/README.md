@@ -60,6 +60,10 @@ Ringkasannya menempel di tiap file (bagian "batas kelas").
 - ⏳ belum: inventaris emoji **per karakter** (baru per blok, 1600+ titik);
   varian presentasi (NFKC) sebagai tabel khusus.
 
+
+**Builder** — `(scan UCD 18.0.0 + CLDR — panen manual, tanpa skrip bangun di repo)`
+**Gerbang** — `python alat/uji_tahap1.py`
+
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
