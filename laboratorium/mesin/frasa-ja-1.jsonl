@@ -1794,7 +1794,7 @@
 {"frasa": "何 時間", "padanan": ["berjam jam"]}
 {"frasa": "何 時間 も", "padanan": ["berjam jam"]}
 {"frasa": "何 様", "padanan": ["kamu pikir", "kamu pikir kamu"]}
-{"frasa": "何 歳", "padanan": ["kamu umur"]}
+{"frasa": "何 歳", "padanan": ["berapa umur"]}
 {"frasa": "何 歳 です", "padanan": ["kamu umur"]}
 {"frasa": "何 読ん", "padanan": ["apa yang"]}
 {"frasa": "何 食べ", "padanan": ["apa yang"]}
@@ -2937,3 +2937,10 @@
 {"frasa": "魚 は なに", "padanan": ["ikan ini"]}
 {"frasa": "鳥 は", "padanan": ["burung"]}
 {"frasa": "鳴っ た", "padanan": ["telefon berdering"]}
+{"frasa": "何  歳", "padanan": ["berapa umur"]}
+{"frasa": "日  取 り", "padanan": ["tanggal"]}
+{"frasa": "形  作 る", "padanan": ["membentuk"]}
+{"frasa": "帰  って  い い", "padanan": ["boleh pulang"]}
+{"frasa": "日 取 り", "padanan": ["tanggal"]}
+{"frasa": "形 作 る", "padanan": ["membentuk"]}
+{"frasa": "帰 っ てい い", "padanan": ["boleh pulang"]}

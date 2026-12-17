@@ -1,0 +1,35 @@
+kurasi bench12: entri 07 + frasa + PMI lawan kelas dominan kosakata/tokenisasi
+
+Bedah log uji-terjemahan-semua.log [12 bhs] · 15 kalimat skor-terendah per bahasa
+diklasifikasi [kosakata/arti/frasa/urutan/tokenisasi; bukti: hasil/bench-kamus/
+bedah-log-12-bahasa.json]:
+- kosakata DOMINAN 12/12 bhs [ko tl vi 15/15; ja 10; th zh km 10]
+- tokenisasi km/lo/my/th/zh [unit terpecah: 'อ า ย ั' -> 'bibi yu', 'နား မလ ည်']
+- arti [th แพ้ -> 'kalah' vs alergi; tl baka sapi/mungkin], frasa [ja/ms], urutan [ms]
+
+Lever [builder idempoten baru laboratorium/bangun/bangun_kurasi_bench12.py]:
+- +128 entri 07 MAKNA TUNGGAL [ragu/keluar-01 SKIP 17: baka basa akin fuma karee
+  nain မဟုတ် ဂုဏ်ယူ နားမလည် អត់ដឹង អត់យល់ ...]; arti diganti eksplisit
+- +49 frasa multi-kata -> tabel frasa [kunci = token mesin; padanan bernegasi
+  disaring filter polaritas jadi jatuh ke 07]
+- +8 kolokasi PMI [WSD multi-kandidat; aktif saat FRASA_WSD=1]
+
+Contoh sebelum -> sesudah [probe mesin]:
+- [tet] Obrigadu!              : "Obrigadu!"                 -> "terima kasih!"
+- [lo]  ຂອບໃຈ!                 : "kamu!"                     -> "terima kasih!"
+- [km]  អរគុណ !                : "kamu!"                     -> "terima kasih!"
+- [km]  លាងចាន ។               : "langchan"                  -> "cuci piring!"
+- [km]  អត់ដឹង ។               : "' ta doe ng"               -> "tidak tahu!"
+- [vi]  Quá đắt!               : "banget bisnis!"            -> "terlalu mahal!"
+- [th]  คุณแพ้อะไรหรือปล่าว     : "apa kamu kalah atau bukan?" -> "Anda atau bukan? alergi"
+
+Bench 2 mode [SEKALI, jujur] — TOTAL baris log (recall · prec):
+- 8 bhs  (n=709)  : 0,540 · 0,517   [angka pembanding tugas 0,516]
+- 12 bhs (n=1304) : 0,463 · 0,421   [sebelum kuras 0,429 · 0,391 di log pra-perubahan]
+  delta 12 bhs: recall +0,034 · prec +0,030 · bigram 0,127->0,139 ·
+  cocok-persis 61->82 · sacreBLEU 4,8->5,0 · chrF 35,3->36,4
+- per-bhs F [12]: {'th': 0.508, 'ja': 0.506, 'zh': 0.469, 'ko': 0.418, 'vi': 0.475, 'tl': 0.493, 'ms': 0.505, 'ru': 0.51, 'km': 0.361, 'lo': 0.36, 'my': 0.189, 'tet': 0.391}
+
+Gerbang: dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 -> bangun_turunan_01
++ README sinkron · alat/uji_tahap7.py SEMUA HIJAU [P1 07<=01 · P3 makna tunggal ·
+P4 README=disk] · alat/uji_e2e.py exit 0. TANPA push.

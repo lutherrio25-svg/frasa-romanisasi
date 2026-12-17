@@ -5,7 +5,7 @@
 | Metrik | Nilai |
 |---|---|
 | Kata (`01-kata`) | **4.470.199** (terurut T1 **100.210** > T2 **247.018** > T3 **4.122.971**) |
-| Arti terverifikasi (`07`) | **187.666** makna tunggal (07⊆01) |
+| Arti terverifikasi (`07`) | **187.694** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **90.559** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.456.840** jsonl + **306.283** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.001.359** label + **1.636.583** POS (ja label **641.236**) |
@@ -72,7 +72,7 @@ Panggilan pertama modul menarik data ke `%LOCALAPPDATA%/frasa/data` (atau `~/.ca
 
 ## Status
 
-Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 07 = 187.666 · 03 = 7.456.840+306.283 · 04 label = 1.001.359 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
+Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 07 = 187.694 · 03 = 7.456.840+306.283 · 04 label = 1.001.359 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
 
 ## Deskripsi repo GitHub (disarankan)
 
@@ -84,7 +84,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 
 | Tanggal | Perubahan |
 |---|---|
-| 2026-12-17 | Sinkron penuh rantai 01→07 [`dedupe_07` → `bangun_01_semua` → `bangun_05_dari_01` → `bangun_turunan_01`] pasca-panen kering +943rb: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 03 = 7.456.840 jsonl + 306.283 kandidat · 04 label 1.001.359 (ja 641.236, ikut naik dgn 618rb nama baru) + POS 1.636.583 · 05 & kosakata-06 = 01 · 07 = 187.666 · cakupan-pos ja 632.937 = 01 ja · 8 gerbang uji hijau |
+| 2026-12-17 | Sinkron penuh rantai 01→07 [`dedupe_07` → `bangun_01_semua` → `bangun_05_dari_01` → `bangun_turunan_01`] pasca-panen kering +943rb: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 03 = 7.456.840 jsonl + 306.283 kandidat · 04 label 1.001.359 (ja 641.236, ikut naik dgn 618rb nama baru) + POS 1.636.583 · 05 & kosakata-06 = 01 · 07 = 187.694 · cakupan-pos ja 632.937 = 01 ja · 8 gerbang uji hijau |
 | 2026-12-17 | Panen kering sumber [`panen_kering.py`, idempoten]: JMdict staging -> 02 ja +26.665 · 03 kandidat WSD +26.673 · 04 label ja +618.354; ALT -> korpus-paralel+02 km/lo/my +60.282; kamus-luar -> 03 kandidat glosa +211.338; panlex sisa +0 bersih (varian nkey sudah masuk); rantai turunan + gerbang tahap7 & e2e hijau |
 | 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,516 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |

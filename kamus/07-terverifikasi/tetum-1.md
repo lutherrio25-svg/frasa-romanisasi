@@ -1208,7 +1208,7 @@
 | 1202 | elikópteru | elikópteru | helikopter | 999999 |
 | 1203 | elite | elite | elite | 999999 |
 | 1204 | elsalvadór | elsalvadór | el salvador | 999999 |
-| 1205 | ema | ema | manusia | 38 |
+| 1205 | ema | ema | orang | 5 |
 | 1206 | ema hotu | ema hotu | semua | 999999 |
 | 1207 | ema raiseluk | ema raiseluk | orang asing | 999999 |
 | 1208 | ema-lubun | ema-lubun | kelompok | 999999 |
@@ -1560,7 +1560,7 @@
 | 1554 | fatál | fatál | yang membunuh | 999999 |
 | 1555 | fatalidade | fatalidade | kematian | 999999 |
 | 1556 | fatia | fatia | iris | 999999 |
-| 1557 | fatin | fatin | tempu | 2 |
+| 1557 | fatin | fatin | tempat | 2 |
 | 1558 | fatór | fatór | faktor | 999999 |
 | 1559 | fatu-makaku | fatu-makaku | pakaian kerja | 999999 |
 | 1560 | fatu-pár | fatu-pár | pakaian | 999999 |
@@ -1668,7 +1668,7 @@
 | 1662 | flores | flores | pulau flores | 999999 |
 | 1663 | florestál | florestál | hutan | 999999 |
 | 1664 | florista | florista | tukang bunga | 999999 |
-| 1665 | fo | fo | memberi | 999999 |
+| 1665 | fo | fo | beri | 2 |
 | 1666 | fó boleia ba | fó boleia ba | membonceng | 999999 |
 | 1667 | fó lisensa | fó lisensa | mengizinkan | 999999 |
 | 1668 | fó livre | fó livre | membebaskan | 999999 |
@@ -2185,7 +2185,7 @@
 | 2179 | hoban | hoban | merendam | 999999 |
 | 2180 | hobok | hobok | mempercepat | 999999 |
 | 2181 | hobur | hobur | menyatukan kembali | 999999 |
-| 2182 | hodi | hodi | mari | 3 |
+| 2182 | hodi | hodi | untuk | 3 |
 | 2183 | hois | hois | memeras | 999999 |
 | 2184 | hókei | hókei | hockey | 999999 |
 | 2185 | hola | hola | mendapat | 999999 |
@@ -2225,7 +2225,7 @@
 | 2219 | ibun-kulit | ibun-kulit | bibir | 999999 |
 | 2220 | ibun-midar | ibun-midar | baik | 999999 |
 | 2221 | ibun-rahun | ibun-rahun | kumis | 999999 |
-| 2222 | ida | ida | satu | 22 |
+| 2222 | ida | ida | satu | 8 |
 | 2223 | ida ne'e | ida ne'e | ini | 7 |
 | 2224 | ida ne'ebá | ida ne'ebá | itu | 8 |
 | 2225 | ida-idak | ida-idak | setiap | 999999 |
@@ -3397,7 +3397,7 @@
 | 3391 | labarak | labarak | tak banyak | 999999 |
 | 3392 | labarik | labarik | anak | 39 |
 | 3393 | labarik-feto | labarik-feto | bayi | 999999 |
-| 3394 | labele | labele | yang hal mustahil | 999999 |
+| 3394 | labele | labele | jangan | 2 |
 | 3395 | labu | labu | menyimpang | 999999 |
 | 3396 | ladaíña | ladaíña | litani | 999999 |
 | 3397 | ladak | ladak | kutu anjing | 999999 |
@@ -3739,7 +3739,7 @@
 | 3733 | mahein | mahein | penjaga | 999999 |
 | 3734 | mahilik | mahilik | pemberi suara | 999999 |
 | 3735 | mahon-been | mahon-been | embun | 999999 |
-| 3736 | mai | mai | datang | 122 |
+| 3736 | mai | mai | mari | 2 |
 | 3737 | maibé | maibé | tetapi | 999999 |
 | 3738 | main | main | ibu | 999999 |
 | 3739 | main-kolu | main-kolu | dayah | 999999 |
@@ -3751,2172 +3751,2175 @@
 | 3745 | májika | májika | gaib | 999999 |
 | 3746 | májiku | májiku | gaib | 999999 |
 | 3747 | mak | mak | yang | 999999 |
-| 3748 | makaense | makaense | orang macau | 999999 |
-| 3749 | makaer | makaer | mandor | 999999 |
-| 3750 | makaku | makaku | monyet | 999999 |
-| 3751 | makalero | makalero | bahasa daerah | 999999 |
-| 3752 | makasár | makasár | makasar | 999999 |
-| 3753 | makau | makau | macau | 999999 |
-| 3754 | makaʼas | makaʼas | kuat | 999999 |
-| 3755 | makdadi | makdadi | timbal | 999999 |
-| 3756 | makdunik | makdunik | pemburu | 999999 |
-| 3757 | makfahek | makfahek | distributor | 999999 |
-| 3758 | makfasek | makfasek | tukang cuci | 999999 |
-| 3759 | makfasek-parabriza | makfasek-parabriza | kipas kaca mobil | 999999 |
-| 3760 | makikit | makikit | elang | 999999 |
-| 3761 | mákina | mákina | mesin | 999999 |
-| 3762 | mákina-fotografia | mákina-fotografia | kamera foto | 999999 |
-| 3763 | mákina-suku | mákina-suku | mesin jahit | 999999 |
-| 3764 | maklokek | maklokek | pembuka | 999999 |
-| 3765 | makribit | makribit | merasa benci | 999999 |
-| 3766 | makroekonómika | makroekonómika | makroekonomi | 999999 |
-| 3767 | maksalak | maksalak | orang yang berdosa | 999999 |
-| 3768 | maksaran | maksaran | pengkhianat | 999999 |
-| 3769 | maksatan | maksatan | pelindung | 999999 |
-| 3770 | maksemok | maksemok | penerbang | 999999 |
-| 3771 | maksoik | maksoik | kaya | 999999 |
-| 3772 | maksorik | maksorik | pelindung | 999999 |
-| 3773 | maksorin | maksorin | ginjal | 999999 |
-| 3774 | makteris | makteris | burung elang | 999999 |
-| 3775 | malae | malae | asing | 999999 |
-| 3776 | malae oan | malae oan | orang asing | 999999 |
-| 3777 | malae-metan | malae-metan | orang hitam | 999999 |
-| 3778 | malahuk | malahuk | kelabu | 999999 |
-| 3779 | malaikat | malaikat | hantu | 999999 |
-| 3780 | malaiu | malaiu | orang melayu | 999999 |
-| 3781 | malandra | malandra | malas | 999999 |
-| 3782 | malandru | malandru | malas | 999999 |
-| 3783 | malária | malária | malaria | 999999 |
-| 3784 | malázia | malázia | malaysia | 999999 |
-| 3785 | maláziu | maláziu | bahasa melayu | 999999 |
-| 3786 | maldoza | maldoza | kasar | 999999 |
-| 3787 | maldozu | maldozu | kasar | 999999 |
-| 3788 | maledukada | maledukada | kasar | 999999 |
-| 3789 | maledukadu | maledukadu | kasar | 999999 |
-| 3790 | malgaxe | malgaxe | orang madagaskar | 999999 |
-| 3791 | maliboo | maliboo | burung bangau | 999999 |
-| 3792 | malirin | malirin | dingin | 181 |
-| 3793 | malisan | malisan | menghindari | 999999 |
-| 3794 | malkriada | malkriada | tidak sopan | 999999 |
-| 3795 | malkriadu | malkriadu | tidak sopan | 999999 |
-| 3796 | malta | malta | malta | 999999 |
-| 3797 | malte | malte | gandum terendam air | 999999 |
-| 3798 | maltés | maltés | malta | 999999 |
-| 3799 | malteza | malteza | malta | 999999 |
-| 3800 | malu | malu | saling | 999999 |
-| 3801 | maluk | maluk | teman | 999999 |
-| 3802 | maluku | maluku | maluku | 999999 |
-| 3803 | malus | malus | sirih | 999999 |
-| 3804 | mamá | mamá | bu | 999999 |
-| 3805 | mamar | mamar | lunak | 999999 |
-| 3806 | mambae | mambae | bahasa daerah | 999999 |
-| 3807 | mameran | mameran | kilat | 999999 |
-| 3808 | mamíferu | mamíferu | binatang menyusui | 999999 |
-| 3809 | mamiik | mamiik | kandung kencing | 999999 |
-| 3810 | mamuk | mamuk | tumpul | 192 |
-| 3811 | maña | maña | kecerdikan | 999999 |
-| 3812 | manamanas | manamanas | dengan emosi | 999999 |
-| 3813 | manán | manán | memenangkan | 999999 |
-| 3814 | manas | manas | hangat | 180 |
-| 3815 | mandamentu | mandamentu | firman | 999999 |
-| 3816 | mandiik | mandiik | pengunjung | 999999 |
-| 3817 | manduku | manduku | katak | 999999 |
-| 3818 | mane | mane | lelaki | 37 |
-| 3819 | mane uma-laran | mane uma-laran | pelayan | 999999 |
-| 3820 | mane-aman | mane-aman | berani | 999999 |
-| 3821 | mane-faluk | mane-faluk | duda | 999999 |
-| 3822 | mane-foun | mane-foun | menantu lelaki | 999999 |
-| 3823 | mane-klosan | mane-klosan | gadis | 999999 |
-| 3824 | maneira | maneira | cara | 999999 |
-| 3825 | manek | manek | jantan | 999999 |
-| 3826 | manekín | manekín | boneka pajangan | 999999 |
-| 3827 | mangoña | mangoña | pertengkaran | 999999 |
-| 3828 | manifestante | manifestante | demonstran | 999999 |
-| 3829 | manifestasaun | manifestasaun | demonstrasi | 999999 |
-| 3830 | manikómiu | manikómiu | rumah sakit jiwa | 999999 |
-| 3831 | maninga | maninga | persona | 999999 |
-| 3832 | manko | manko | mangkuk | 999999 |
-| 3833 | manobra | manobra | muslihat | 999999 |
-| 3834 | mañoza | mañoza | licik | 999999 |
-| 3835 | mañozu | mañozu | licik | 999999 |
-| 3836 | manteiga | manteiga | mentega | 999999 |
-| 3837 | mantén | mantén | memelihara | 999999 |
-| 3838 | manu | manu | burung | 999999 |
-| 3839 | manu-ain | manu-ain | kurir | 999999 |
-| 3840 | manu-aman | manu-aman | ayam jantan | 999999 |
-| 3841 | manu-fuik | manu-fuik | burung | 999999 |
-| 3842 | manu-fulun | manu-fulun | bulu | 999999 |
-| 3843 | manu-inan | manu-inan | ayam betina | 999999 |
-| 3844 | manu-kakaluk | manu-kakaluk | sekawan | 999999 |
-| 3845 | manu-knuuk | manu-knuuk | sarang | 999999 |
-| 3846 | manu-liin | manu-liin | burung pipit | 999999 |
-| 3847 | manu-oan | manu-oan | burung | 999999 |
-| 3848 | manu-rade | manu-rade | burung | 46 |
-| 3849 | manu-tolun | manu-tolun | telur | 67 |
-| 3850 | manuskritu | manuskritu | naskah | 999999 |
-| 3851 | mapa | mapa | peta | 999999 |
-| 3852 | maran | maran | kering | 195 |
-| 3853 | maravilla | maravilla | keajaiban | 999999 |
-| 3854 | maravilloza | maravilloza | ajaib | 999999 |
-| 3855 | maravillozu | maravillozu | ajaib | 999999 |
-| 3856 | marfín | marfín | gading | 999999 |
-| 3857 | mariña | mariña | angkatan laut | 999999 |
-| 3858 | mariñeiru | mariñeiru | pelaut | 999999 |
-| 3859 | marka | marka | jenis | 999999 |
-| 3860 | markadór | markadór | papan angka | 999999 |
-| 3861 | maromak | maromak | tuhan | 999999 |
-| 3862 | marrokina | marrokina | maroko | 999999 |
-| 3863 | marrokinu | marrokinu | maroko | 999999 |
-| 3864 | marrokus | marrokus | maroko | 999999 |
-| 3865 | marsu | marsu | maret | 999999 |
-| 3866 | martelu | martelu | palu | 999999 |
-| 3867 | martir | martir | syahid | 999999 |
-| 3868 | mas | mas | tapi | 999999 |
-| 3869 | masajen | masajen | pijat | 999999 |
-| 3870 | masakre | masakre | pembunuhan | 999999 |
-| 3871 | masán | masán | apel | 999999 |
-| 3872 | masin | masin | garam | 155 |
-| 3873 | masin-midar | masin-midar | gula | 999999 |
-| 3874 | maski | maski | meskipun | 999999 |
-| 3875 | masonik | masonik | sihir | 999999 |
-| 3876 | massín | massín | lebih dulu | 999999 |
-| 3877 | matabixu | matabixu | makan pagi | 999999 |
-| 3878 | matadalan | matadalan | buku pedoman | 999999 |
-| 3879 | matadouru | matadouru | pembantaian | 999999 |
-| 3880 | matak | matak | hijau | 999999 |
-| 3881 | matan | matan | mata | 74 |
-| 3882 | matan been | matan been | air mata | 999999 |
-| 3883 | matan-been | matan-been | isak | 999999 |
-| 3884 | matan-delek | matan-delek | buta | 999999 |
-| 3885 | matan-dook | matan-dook | ahli peramal | 999999 |
-| 3886 | matan-dukur | matan-dukur | mengantuk | 999999 |
-| 3887 | matan-fukun | matan-fukun | alis | 999999 |
-| 3888 | matan-fulun | matan-fulun | bulu mata | 999999 |
-| 3889 | matan-kiduk | matan-kiduk | infeksi mata | 999999 |
-| 3890 | matan-kliir | matan-kliir | juling | 999999 |
-| 3891 | matan-loron | matan-loron | matahari | 999999 |
-| 3892 | matan-moos | matan-moos | tajam perhatian | 999999 |
-| 3893 | matan-teen | matan-teen | tidur | 999999 |
-| 3894 | mate | mate | mati | 109 |
-| 3895 | mate isin | mate isin | jenazah | 999999 |
-| 3896 | mate-hamlaha | mate-hamlaha | meninggal kelaparan | 999999 |
-| 3897 | mate-ruin | mate-ruin | kerangka | 999999 |
-| 3898 | matebian | matebian | ruh orang mati | 999999 |
-| 3899 | matek | matek | lumpuh | 999999 |
-| 3900 | matemátika | matemátika | matematika | 999999 |
-| 3901 | maten | maten | mati | 999999 |
-| 3902 | matenek | matenek | arif | 999999 |
-| 3903 | matéria | matéria | bahan | 999999 |
-| 3904 | materiál | materiál | bahan | 999999 |
-| 3905 | matís | matís | corak warna | 999999 |
-| 3906 | matríkula | matríkula | diterima sebagai mahasiswa | 999999 |
-| 3907 | matrís | matrís | acuan | 999999 |
-| 3908 | matroos | matroos | kurir | 999999 |
-| 3909 | maubeik | maubeik | yang tidak mengetahui | 999999 |
-| 3910 | maubere | maubere | awam timor | 999999 |
-| 3911 | mauhuu | mauhuu | pelapor | 999999 |
-| 3912 | maus | maus | jinak | 999999 |
-| 3913 | maʼar | maʼar | tebal | 999999 |
-| 3914 | me'an | me'an | merah | 172 |
-| 3915 | meak | meak | karat | 999999 |
-| 3916 | mean | mean | merah | 999999 |
-| 3917 | meda | meda | musang | 999999 |
-| 3918 | medalla | medalla | medali | 999999 |
-| 3919 | medievál | medievál | pertengahan | 999999 |
-| 3920 | médika | médika | medis | 999999 |
-| 3921 | médiku | médiku | medis | 999999 |
-| 3922 | medisina | medisina | obat | 999999 |
-| 3923 | medita | medita | merencanakan | 999999 |
-| 3924 | meditasaun | meditasaun | meditasi | 999999 |
-| 3925 | meer | meer | asin | 999999 |
-| 3926 | mehi | mehi | bermimpi | 999999 |
-| 3927 | meianoite | meianoite | tengah malam | 999999 |
-| 3928 | meias | meias | kaos kaki | 999999 |
-| 3929 | meik | meik | tajam | 999999 |
-| 3930 | meiudia | meiudia | tengah hari | 999999 |
-| 3931 | meiutermu | meiutermu | tengah masa | 999999 |
-| 3932 | mekánika | mekánika | mesin | 999999 |
-| 3933 | mekániku | mekániku | mesin | 999999 |
-| 3934 | mekanizmu | mekanizmu | mesin | 999999 |
-| 3935 | mela | mela | kutu anjing | 999999 |
-| 3936 | melodia | melodia | lagu | 999999 |
-| 3937 | melok | melok | sayang sekali | 999999 |
-| 3938 | membru | membru | anggota | 999999 |
-| 3939 | memorandu | memorandu | surat peringatan | 999999 |
-| 3940 | memória | memória | ingatan | 999999 |
-| 3941 | menina | menina | gadis | 999999 |
-| 3942 | menon | menon | perintah | 999999 |
-| 3943 | menopauza | menopauza | mati haid | 999999 |
-| 3944 | mensajeiru | mensajeiru | kurir | 999999 |
-| 3945 | mensaun | mensaun | sebutan | 999999 |
-| 3946 | menstruasaun | menstruasaun | menstruasi | 999999 |
-| 3947 | menus | menus | tak sebanyak | 999999 |
-| 3948 | merak | merak | kelam kabut | 999999 |
-| 3949 | merenda | merenda | makanan kecil | 999999 |
-| 3950 | merese | merese | berhak mendapat | 999999 |
-| 3951 | merin | merin | tebal | 999999 |
-| 3952 | méritu | méritu | jasa | 999999 |
-| 3953 | merkadorias | merkadorias | barang dagangan | 999999 |
-| 3954 | merkadu | merkadu | pasar | 999999 |
-| 3955 | mesak | mesak | saja | 999999 |
-| 3956 | mesamesak | mesamesak | sendirian | 999999 |
-| 3957 | mesjid | mesjid | masjid | 999999 |
-| 3958 | meskita | meskita | masjid | 999999 |
-| 3959 | mestisu | mestisu | orang peranakan | 999999 |
-| 3960 | mestra | mestra | guru perempuan | 999999 |
-| 3961 | mestre | mestre | tuan rumah | 999999 |
-| 3962 | mestre-serimónias | mestre-serimónias | pemimpin upacara | 999999 |
-| 3963 | meta | meta | gawang | 999999 |
-| 3964 | metak | metak | gelap | 999999 |
-| 3965 | metál | metál | logam | 999999 |
-| 3966 | metan | metan | hitam | 176 |
-| 3967 | mete | mete | mencampuri | 999999 |
-| 3968 | meti | meti | pasang | 999999 |
-| 3969 | meti-ulun | meti-ulun | gosong karang | 999999 |
-| 3970 | metin | metin | tetap | 999999 |
-| 3971 | métodu | métodu | cara | 999999 |
-| 3972 | metralladora | metralladora | senapan mesin | 999999 |
-| 3973 | metro | metro | kereta bawa tanah | 999999 |
-| 3974 | metropolitana | metropolitana | kota besar | 999999 |
-| 3975 | metropolitanu | metropolitanu | kota besar | 999999 |
-| 3976 | metru | metru | meter | 999999 |
-| 3977 | mexikana | mexikana | meksiko | 999999 |
-| 3978 | mexikanu | mexikanu | meksiko | 999999 |
-| 3979 | méxiku | méxiku | meksiko | 999999 |
-| 3980 | meza | meza | meja | 999999 |
-| 3981 | meziña | meziña | meja yang kecil | 999999 |
-| 3982 | meʼar | meʼar | batuk | 999999 |
-| 3983 | meʼi | meʼi | mimpi | 999999 |
-| 3984 | midar | midar | manis | 999999 |
-| 3985 | mídia | mídia | media | 999999 |
-| 3986 | midiki | midiki | bahasa daerah timor | 999999 |
-| 3987 | migrante | migrante | orang yang pindah | 999999 |
-| 3988 | migrasaun | migrasaun | migrasi | 999999 |
-| 3989 | mihis | mihis | tipis | 35 |
-| 3990 | mii | mii | kencing | 999999 |
-| 3991 | mii-moras | mii-moras | penyakit gula | 999999 |
-| 3992 | miin | miin | urin | 999999 |
-| 3993 | miis | miis | tak bermutu | 999999 |
-| 3994 | mikróbiu | mikróbiu | kuman | 999999 |
-| 3995 | mikroskópiu | mikroskópiu | mikroskop | 999999 |
-| 3996 | milagre | milagre | keajaiban | 999999 |
-| 3997 | milagroza | milagroza | ajaib | 999999 |
-| 3998 | milagrozu | milagrozu | ajaib | 999999 |
-| 3999 | milionáriu | milionáriu | jutawan | 999999 |
-| 4000 | milísia | milísia | milisi | 999999 |
-| 4001 | milisianu | milisianu | orang milisi | 999999 |
-| 4002 | militante | militante | orang militan | 999999 |
-| 4003 | militár | militár | militer | 999999 |
-| 4004 | millaun | millaun | juta | 999999 |
-| 4005 | mimada | mimada | manja | 999999 |
-| 4006 | mimadu | mimadu | manja | 999999 |
-| 4007 | mina | mina | minyak | 999999 |
-| 4008 | mina-morin | mina-morin | parfum | 999999 |
-| 4009 | mina-rai | mina-rai | minyak bumi | 999999 |
-| 4010 | mina-sarani | mina-sarani | minyak pendeta katolik | 999999 |
-| 4011 | minas | minas | ranjau | 999999 |
-| 4012 | minerál | minerál | barang tambang | 999999 |
-| 4013 | mínima | mínima | paling sedikit | 999999 |
-| 4014 | mínimu | mínimu | paling sedikit | 999999 |
-| 4015 | ministériu | ministériu | kementerian | 999999 |
-| 4016 | ministru | ministru | menteri | 999999 |
-| 4017 | minúskula | minúskula | amat kecil | 999999 |
-| 4018 | minúskulu | minúskulu | amat kecil | 999999 |
-| 4019 | minutu | minutu | menit | 999999 |
-| 4020 | modo | modo | hijau | 999999 |
-| 4021 | modo ben | modo ben | sup | 999999 |
-| 4022 | modok | modok | hijau | 999999 |
-| 4023 | moe | moe | rasa malu | 999999 |
-| 4024 | molok | molok | sebelum | 999999 |
-| 4025 | momentu | momentu | saat | 999999 |
-| 4026 | momoos | momoos | bersih | 999999 |
-| 4027 | monetária | monetária | moneter | 999999 |
-| 4028 | monetáriu | monetáriu | moneter | 999999 |
-| 4029 | mongól | mongól | orang mongolia | 999999 |
-| 4030 | mongólia | mongólia | mongolia | 999999 |
-| 4031 | monok | monok | bisu | 999999 |
-| 4032 | monopóliu | monopóliu | monopoli | 999999 |
-| 4033 | monótona | monótona | membosankan | 999999 |
-| 4034 | monótonu | monótonu | membosankan | 999999 |
-| 4035 | monu | monu | jatuh | 127 |
-| 4036 | monumentu | monumentu | monumen | 999999 |
-| 4037 | moon | moon | jelas | 999999 |
-| 4038 | moos | moos | bersih | 999999 |
-| 4039 | morál | morál | moral | 999999 |
-| 4040 | moras | moras | sakit | 999999 |
-| 4041 | moras-busa | moras-busa | asma | 999999 |
-| 4042 | moras-fulan | moras-fulan | sakit masa haid | 999999 |
-| 4043 | morin | morin | harum | 999999 |
-| 4044 | moris | moris | hidup | 108 |
-| 4045 | moris-hikas | moris-hikas | kehidupan | 999999 |
-| 4046 | moris-mai | moris-mai | lahir | 999999 |
-| 4047 | moruk | moruk | pahit | 999999 |
-| 4048 | morun | morun | racun | 999999 |
-| 4049 | mos | mos | halus | 193 |
-| 4050 | mosambikana | mosambikana | mozambik | 999999 |
-| 4051 | mosambikanu | mosambikanu | mozambik | 999999 |
-| 4052 | mosambike | mosambike | mozambik | 999999 |
-| 4053 | moskiteiru | moskiteiru | kelambu | 999999 |
-| 4054 | mosteiru | mosteiru | biara | 999999 |
-| 4055 | mostra | mostra | pameran | 999999 |
-| 4056 | mosu | mosu | muncul | 999999 |
-| 4057 | mota | mota | sungai | 152 |
-| 4058 | mota-ain | mota-ain | muara sungai | 999999 |
-| 4059 | mota-ninin | mota-ninin | pinggir sungai | 999999 |
-| 4060 | motél | motél | motel | 999999 |
-| 4061 | moti | moti | mengusap | 999999 |
-| 4062 | motik | motik | kering | 999999 |
-| 4063 | motín | motín | pemberontakan | 999999 |
-| 4064 | motivu | motivu | sebab | 999999 |
-| 4065 | motorista | motorista | pengemudi mobil | 999999 |
-| 4066 | motorizada | motorizada | bermotor | 999999 |
-| 4067 | motorizadu | motorizadu | bermotor | 999999 |
-| 4068 | motosikleta | motosikleta | sepeda motor | 999999 |
-| 4069 | mouru | mouru | orang arab | 999999 |
-| 4070 | mout | mout | tenggelam | 999999 |
-| 4071 | muda | muda | merubah | 999999 |
-| 4072 | mukit | mukit | kekurangan | 999999 |
-| 4073 | multa | multa | denda | 999999 |
-| 4074 | mundiál | mundiál | dunia | 999999 |
-| 4075 | mundu | mundu | dunia | 999999 |
-| 4076 | mundu-raiklaran | mundu-raiklaran | bumi | 999999 |
-| 4077 | mungu | mungu | kacang | 999999 |
-| 4078 | munike | munike | munich | 999999 |
-| 4079 | munisaun | munisaun | munisi | 999999 |
-| 4080 | munisipál | munisipál | kota praja | 999999 |
-| 4081 | munisípiu | munisípiu | pemerintah kota praja | 999999 |
-| 4082 | munuk | munuk | tumpul | 999999 |
-| 4083 | murak | murak | muda sekali | 999999 |
-| 4084 | murak-mean | murak-mean | emas | 999999 |
-| 4085 | murmura | murmura | membisikkan | 999999 |
-| 4086 | murón | murón | apatis | 999999 |
-| 4087 | musan | musan | biji | 999999 |
-| 4088 | múskulu | múskulu | otot | 999999 |
-| 4089 | musulmana | musulmana | orang islam | 999999 |
-| 4090 | musulmanu | musulmanu | orang islam | 999999 |
-| 4091 | muta | muta | muntah | 97 |
-| 4092 | mutan | mutan | muntah | 999999 |
-| 4093 | mutin | mutin | putih | 175 |
-| 4094 | mutisala | mutisala | mutiara | 999999 |
-| 4095 | muzeu | muzeu | museum | 999999 |
-| 4096 | múzika | múzika | musik | 999999 |
-| 4097 | múziku | múziku | musik | 999999 |
-| 4098 | na'an | na'an | daging | 999999 |
-| 4099 | na7an tasi | na7an tasi | ikan | 999999 |
-| 4100 | naan | naan | saudara | 999999 |
-| 4101 | nabee | nabee | melarutkan | 999999 |
-| 4102 | nabeen | nabeen | dicairkan | 999999 |
-| 4103 | nabilan | nabilan | sembilan | 999999 |
-| 4104 | nabir | nabir | lapisan | 999999 |
-| 4105 | nada | nada | tidak | 999999 |
-| 4106 | nafatin | nafatin | selalu | 999999 |
-| 4107 | nafunan | nafunan | tumbuh dengan subur | 999999 |
-| 4108 | nahas | nahas | menghabiskan | 999999 |
-| 4109 | nahe | nahe | membentang | 999999 |
-| 4110 | nahi | nahi | binatang berkulit keras | 999999 |
-| 4111 | nahisi | nahisi | membekukan | 999999 |
-| 4112 | nakali | nakali | rebus | 999999 |
-| 4113 | nakar | nakar | suka bermain | 999999 |
-| 4114 | nakaras | nakaras | matahari terbenam | 999999 |
-| 4115 | nakbetok | nakbetok | tumpul | 999999 |
-| 4116 | nakbisik | nakbisik | menyemprotkan | 999999 |
-| 4117 | nakdoras | nakdoras | meluncur | 999999 |
-| 4118 | nakfakar | nakfakar | menumpahkan | 999999 |
-| 4119 | nakfera | nakfera | membelah | 999999 |
-| 4120 | nakferak | nakferak | dibelah | 999999 |
-| 4121 | nakfila | nakfila | terbalik | 999999 |
-| 4122 | nakfuʼa | nakfuʼa | berkerumun | 999999 |
-| 4123 | naklekar | naklekar | yang bubar | 999999 |
-| 4124 | nakleʼuk | nakleʼuk | ikal | 999999 |
-| 4125 | naklibur | naklibur | bersatu | 999999 |
-| 4126 | nakloke | nakloke | terbuka | 999999 |
-| 4127 | naklosu | naklosu | mencabut | 999999 |
-| 4128 | naknahe | naknahe | membentangkan | 999999 |
-| 4129 | nakonu | nakonu | penuh | 182 |
-| 4130 | nakrahu | nakrahu | membelah | 999999 |
-| 4131 | nakrahuk | nakrahuk | rapuh | 999999 |
-| 4132 | nakraik | nakraik | turun | 999999 |
-| 4133 | naksala | naksala | pertentangan | 999999 |
-| 4134 | naksobu | naksobu | jatuh | 999999 |
-| 4135 | nakukun | nakukun | kegelapan | 999999 |
-| 4136 | nalihu | nalihu | menggenang | 999999 |
-| 4137 | namanas | namanas | menimbulkan | 999999 |
-| 4138 | namdoras | namdoras | tergelincir | 999999 |
-| 4139 | namkari | namkari | bubar | 999999 |
-| 4140 | namkore | namkore | longgar | 999999 |
-| 4141 | namlele | namlele | apung | 143 |
-| 4142 | nanaan | nanaan | lidah | 999999 |
-| 4143 | nanal | nanal | lidah | 78 |
-| 4144 | nanan | nanan | lidah | 999999 |
-| 4145 | nanarak | nanarak | langit mulut | 999999 |
-| 4146 | nanarak-oan | nanarak-oan | anak lidah | 999999 |
-| 4147 | naneʼe | naneʼe | seperti ini | 999999 |
-| 4148 | nani | nani | renang | 119 |
-| 4149 | nanis | nanis | sebelumnya | 999999 |
-| 4150 | nanuʼu | nanuʼu | seperti ini | 999999 |
-| 4151 | naran | naran | nama | 207 |
-| 4152 | naran-foʼer | naran-foʼer | keburukan | 999999 |
-| 4153 | naran-kiʼik | naran-kiʼik | panggilan | 999999 |
-| 4154 | naran-ruak | naran-ruak | panggilan | 999999 |
-| 4155 | naresin | naresin | melebihi | 999999 |
-| 4156 | naroma | naroma | menjadi cahaya | 999999 |
-| 4157 | naroman | naroman | cahaya | 999999 |
-| 4158 | naruk | naruk | panjang | 28 |
-| 4159 | nasaun | nasaun | negara | 999999 |
-| 4160 | nasionál | nasionál | nasional | 999999 |
-| 4161 | nasionalizmu | nasionalizmu | nasionalisme | 999999 |
-| 4162 | nata | nata | kepala susu | 999999 |
-| 4163 | natak | natak | kalau begitu | 999999 |
-| 4164 | natál | natál | natal | 999999 |
-| 4165 | natalidade | natalidade | angka kelahiran | 999999 |
-| 4166 | natar | natar | padang padi | 999999 |
-| 4167 | natar-naʼin | natar-naʼin | petani padi | 999999 |
-| 4168 | natoon | natoon | cukup | 999999 |
-| 4169 | natura | natura | alam | 999999 |
-| 4170 | naturál | naturál | alam | 999999 |
-| 4171 | naturalmente | naturalmente | dengan alam | 999999 |
-| 4172 | naueti | naueti | bahasa daerah timor | 999999 |
-| 4173 | naunau | naunau | raksasa | 999999 |
-| 4174 | navál | navál | angkatan laut | 999999 |
-| 4175 | naʼan | naʼan | daging | 999999 |
-| 4176 | naʼan tasi | naʼan tasi | ikan | 999999 |
-| 4177 | naʼan-been | naʼan-been | ikan | 999999 |
-| 4178 | naʼan-fahi | naʼan-fahi | babi | 999999 |
-| 4179 | naʼan-karau | naʼan-karau | rendang | 999999 |
-| 4180 | naʼan-manu | naʼan-manu | daging burung | 999999 |
-| 4181 | naʼi | naʼi | tuan | 999999 |
-| 4182 | naʼi-feto | naʼi-feto | perempuan | 999999 |
-| 4183 | naʼilulik | naʼilulik | imam | 999999 |
-| 4184 | naʼin | naʼin | kepala | 999999 |
-| 4185 | naʼin-rua | naʼin-rua | pemilik | 999999 |
-| 4186 | naʼok | naʼok | mencuri | 999999 |
-| 4187 | naʼok-teen | naʼok-teen | pencuri | 999999 |
-| 4188 | na’an | na’an | daging | 999999 |
-| 4189 | ne'e | ne'e | ini | 999999 |
-| 4190 | ne7an | ne7an | gigi | 999999 |
-| 4191 | nee | nee | enam | 2 |
-| 4192 | neen | neen | enam | 999999 |
-| 4193 | neennulu | neennulu | enam puluh | 999999 |
-| 4194 | neenulu | neenulu | enam puluh | 999999 |
-| 4195 | nega | nega | menyangkal | 999999 |
-| 4196 | neglijensia | neglijensia | lalai | 999999 |
-| 4197 | negosiante | negosiante | pedagang | 999999 |
-| 4198 | negósiu | negósiu | bisnis | 999999 |
-| 4199 | nehan | nehan | gigi | 77 |
-| 4200 | nehan-isin | nehan-isin | gusi | 999999 |
-| 4201 | nehek | nehek | semut | 999999 |
-| 4202 | nein | nein | tak ada | 999999 |
-| 4203 | neineik | neineik | lambat | 999999 |
-| 4204 | nén | nén | tak ada · tiada | 999999 |
-| 4205 | neon | neon | pikiran | 999999 |
-| 4206 | neon-halai | neon-halai | cepat dipikirkan | 999999 |
-| 4207 | neon-kari | neon-kari | kacau pikiran | 999999 |
-| 4208 | neon-lais | neon-lais | cepat dipikirkan | 999999 |
-| 4209 | neon-moris | neon-moris | cepat dipikirkan | 999999 |
-| 4210 | neon-sala | neon-sala | muram | 999999 |
-| 4211 | neozelandés | neozelandés | selandia baru | 999999 |
-| 4212 | neozelandeza | neozelandeza | selandia baru | 999999 |
-| 4213 | nepál | nepál | nepal | 999999 |
-| 4214 | nepalés | nepalés | nepal | 999999 |
-| 4215 | nepaleza | nepaleza | nepal | 999999 |
-| 4216 | nepotizmu | nepotizmu | nepotisme | 999999 |
-| 4217 | nervoza | nervoza | takut | 999999 |
-| 4218 | nervozu | nervozu | takut | 999999 |
-| 4219 | nervozudór | nervozudór | orang yang takut | 999999 |
-| 4220 | nervu | nervu | syaraf | 999999 |
-| 4221 | nesesária | nesesária | kebutuhan | 999999 |
-| 4222 | nesesáriu | nesesáriu | kebutuhan | 999999 |
-| 4223 | nesesidade | nesesidade | kebutuhan | 999999 |
-| 4224 | nesun | nesun | lesung | 999999 |
-| 4225 | netik | netik | menghalangi | 999999 |
-| 4226 | neurótika | neurótika | dengan sakit syaraf | 999999 |
-| 4227 | neurótiku | neurótiku | dengan sakit syaraf | 999999 |
-| 4228 | neuroze | neuroze | syaraf | 999999 |
-| 4229 | neutra | neutra | jenis netral | 999999 |
-| 4230 | neutrál | neutrál | netral | 999999 |
-| 4231 | neutru | neutru | jenis netral | 999999 |
-| 4232 | neve | neve | salju | 164 |
-| 4233 | neʼan | neʼan | gigi | 999999 |
-| 4234 | neʼe | neʼe | ini | 999999 |
-| 4235 | neʼebá | neʼebá | itu | 999999 |
-| 4236 | neʼebé | neʼebé | yang | 999999 |
-| 4237 | ne’en | ne’en | enam | 999999 |
-| 4238 | nia | nia | dia | 3 |
-| 4239 | nia arti | nia arti | berarti | 999999 |
-| 4240 | nian | nian | miliknya | 999999 |
-| 4241 | nihi | nihi | mungkin | 999999 |
-| 4242 | nijéria | nijéria | nigeria | 999999 |
-| 4243 | nijeriana | nijeriana | nigeria | 999999 |
-| 4244 | nijerianu | nijerianu | nigeria | 999999 |
-| 4245 | nikel | nikel | nikel | 999999 |
-| 4246 | niki | niki | kelelawar | 999999 |
-| 4247 | ninian | ninian | miliknya | 999999 |
-| 4248 | ninin | ninin | tepi | 999999 |
-| 4249 | niran | niran | gusi | 999999 |
-| 4250 | nisik | nisik | mencekik | 999999 |
-| 4251 | nivel | nivel | tingkat | 999999 |
-| 4252 | niʼis | niʼis | tipis | 999999 |
-| 4253 | nó | nó | muda | 999999 |
-| 4254 | noi | noi | wanita muda | 999999 |
-| 4255 | noiva | noiva | tunangan | 999999 |
-| 4256 | noivu | noivu | tunangan | 999999 |
-| 4257 | nomeada | nomeada | calon | 999999 |
-| 4258 | nomeadamente | nomeadamente | yaitu | 999999 |
-| 4259 | nomeado | nomeado | calon | 999999 |
-| 4260 | nona | nona | gundik | 999999 |
-| 4261 | nono | nono | merebus | 999999 |
-| 4262 | nonook | nonook | diam | 999999 |
-| 4263 | nori | nori | menjadi sembuh | 999999 |
-| 4264 | norma | norma | norma | 999999 |
-| 4265 | normál | normál | biasa | 999999 |
-| 4266 | normalidade | normalidade | yang normal | 999999 |
-| 4267 | norte | norte | utara | 999999 |
-| 4268 | noruega | noruega | norwegia | 999999 |
-| 4269 | noruegés | noruegés | norwegia | 999999 |
-| 4270 | noruegeza | noruegeza | norwegia | 999999 |
-| 4271 | nota | nota | catatan | 999999 |
-| 4272 | nova zelándia | nova zelándia | selandia baru | 999999 |
-| 4273 | novaiorke | novaiorke | new york | 999999 |
-| 4274 | novela | novela | cerita roman | 999999 |
-| 4275 | novembru | novembru | november | 999999 |
-| 4276 | novidade | novidade | sesuatu yang baru | 999999 |
-| 4277 | novisu | novisu | orang baru | 999999 |
-| 4278 | númeru | númeru | nomor | 999999 |
-| 4279 | nuneʼe | nuneʼe | demikian | 999999 |
-| 4280 | nunka | nunka | tak pernah | 999999 |
-| 4281 | nunun | nunun | mulut | 999999 |
-| 4282 | nurak | nurak | muda | 999999 |
-| 4283 | nusa | nusa | pulau | 999999 |
-| 4284 | nusu | nusu | tinju | 999999 |
-| 4285 | nutrisaun | nutrisaun | ilmu gizi | 999999 |
-| 4286 | nutritiva | nutritiva | bergizi | 999999 |
-| 4287 | nutritivu | nutritivu | bergizi | 999999 |
-| 4288 | nuu | nuu | kelapa | 999999 |
-| 4289 | nuu-been | nuu-been | air kelapa | 999999 |
-| 4290 | nuu-funit | nuu-funit | kopra | 999999 |
-| 4291 | nuʼudar | nuʼudar | sebagai | 999999 |
-| 4292 | nɛ:n | nɛ:n | enam | 999999 |
-| 4293 | o | o | kamu | 11 |
-| 4294 | ó-nian | ó-nian | milikmu | 999999 |
-| 4295 | oa | oa | anak | 999999 |
-| 4296 | oan | oan | anak | 999999 |
-| 4297 | oan-fatin | oan-fatin | rahim | 999999 |
-| 4298 | oan-feto | oan-feto | anak perempuan | 999999 |
-| 4299 | oan-kaduak | oan-kaduak | kembar | 999999 |
-| 4300 | oan-kiak | oan-kiak | yatim piatu | 999999 |
-| 4301 | oan-kosok | oan-kosok | anak | 999999 |
-| 4302 | oan-mane | oan-mane | putera | 999999 |
-| 4303 | obediénsia | obediénsia | ketaatan | 999999 |
-| 4304 | obediente | obediente | taat | 999999 |
-| 4305 | objetu | objetu | benda | 999999 |
-| 4306 | obra | obra | karya | 999999 |
-| 4307 | obrigadiñu | obrigadiñu | terima kasih | 999999 |
-| 4308 | obseka | obseka | menggoda pikiran | 999999 |
-| 4309 | obsekada | obsekada | pikiran tergoda | 999999 |
-| 4310 | obsekadu | obsekadu | pikiran tergoda | 999999 |
-| 4311 | observa | observa | melihat | 999999 |
-| 4312 | observasaun | observasaun | pengamatan | 999999 |
-| 4313 | obsesaun | obsesaun | godaan | 999999 |
-| 4314 | odamatan | odamatan | pintu | 999999 |
-| 4315 | odan | odan | tangga | 999999 |
-| 4316 | ódiu | ódiu | kebencian | 999999 |
-| 4317 | oe | oe | rotan anyaman | 999999 |
-| 4318 | ofende | ofende | menyakitkan hati | 999999 |
-| 4319 | ofensa | ofensa | keadaan sakit hati | 999999 |
-| 4320 | ofensiva | ofensiva | menyakitkan hati | 999999 |
-| 4321 | ofensivu | ofensivu | menyakitkan hati | 999999 |
-| 4322 | oferta | oferta | tawaran | 999999 |
-| 4323 | ofisiál | ofisiál | resmi | 999999 |
-| 4324 | ofisiar | ofisiar | pegawai negeri | 999999 |
-| 4325 | ofisina | ofisina | kantor | 999999 |
-| 4326 | ohin | ohin | hari ini | 999999 |
-| 4327 | oho | oho | membunuh | 999999 |
-| 4328 | oho-naʼin | oho-naʼin | pembunuh | 999999 |
-| 4329 | oin | oin | muka | 999999 |
-| 4330 | oin-aat | oin-aat | jelek | 999999 |
-| 4331 | oin-diʼak | oin-diʼak | cantik | 999999 |
-| 4332 | oin-halai | oin-halai | pusing | 999999 |
-| 4333 | oin-hanesan | oin-hanesan | serupa | 999999 |
-| 4334 | oin-ida deʼit | oin-ida deʼit | sama | 999999 |
-| 4335 | oin-kamutis | oin-kamutis | pucat | 999999 |
-| 4336 | oin-ketak | oin-ketak | terpisah | 999999 |
-| 4337 | oin-kraik | oin-kraik | muram | 999999 |
-| 4338 | oin-merik | oin-merik | jerawat | 999999 |
-| 4339 | oin-midar | oin-midar | senyum | 999999 |
-| 4340 | oin-naburut | oin-naburut | pingsan | 999999 |
-| 4341 | oin-nakukun | oin-nakukun | pusing | 999999 |
-| 4342 | oin-naʼin | oin-naʼin | baik hati | 999999 |
-| 4343 | oin-seluk | oin-seluk | tak sama | 999999 |
-| 4344 | oinsá | oinsá | bagaimana | 15 |
-| 4345 | okaziaun | okaziaun | saat | 999999 |
-| 4346 | okos | okos | kolong | 999999 |
-| 4347 | oksijéniu | oksijéniu | zat asam | 999999 |
-| 4348 | ókulu | ókulu | teleskop | 999999 |
-| 4349 | okupa | okupa | menempati | 999999 |
-| 4350 | okupasaun | okupasaun | pendudukan | 999999 |
-| 4351 | olanda | olanda | belanda | 999999 |
-| 4352 | olandés | olandés | bahasa belanda | 999999 |
-| 4353 | olandeza | olandeza | belanda | 999999 |
-| 4354 | olimpíadas | olimpíadas | pertandingan olimpiade | 999999 |
-| 4355 | olímpika | olímpika | olimpiade | 999999 |
-| 4356 | olímpiku | olímpiku | olimpiade | 999999 |
-| 4357 | olofote | olofote | lampu sorot | 999999 |
-| 4358 | ombai | ombai | pulau indonesia | 999999 |
-| 4359 | omeleta | omeleta | telur dadar | 999999 |
-| 4360 | omisaun | omisaun | penghilangan | 999999 |
-| 4361 | omite | omite | menghilangkan | 999999 |
-| 4362 | ona | ona | sudah | 999999 |
-| 4363 | onde | onde | di mana | 999999 |
-| 4364 | onduras | onduras | honduras | 999999 |
-| 4365 | ondureña | ondureña | honduras | 999999 |
-| 4366 | ondureñu | ondureñu | honduras | 999999 |
-| 4367 | onra | onra | kehormatan | 999999 |
-| 4368 | opera | opera | menjalankan | 999999 |
-| 4369 | operadór | operadór | penyelenggara | 999999 |
-| 4370 | operadóra | operadóra | penyelenggara | 999999 |
-| 4371 | operasaun | operasaun | operasi | 999999 |
-| 4372 | opiniaun | opiniaun | umum | 999999 |
-| 4373 | oportuna | oportuna | tepat | 999999 |
-| 4374 | oportunidade | oportunidade | kesempatan | 999999 |
-| 4375 | oportunu | oportunu | tepat | 999999 |
-| 4376 | oposta | oposta | tak setuju | 999999 |
-| 4377 | opostu | opostu | tak setuju | 999999 |
-| 4378 | opozisaun | opozisaun | perlawanan | 999999 |
-| 4379 | opresiva | opresiva | menindas | 999999 |
-| 4380 | opresivu | opresivu | menindas | 999999 |
-| 4381 | oprime | oprime | menindas | 999999 |
-| 4382 | opsaun | opsaun | pilihan | 999999 |
-| 4383 | oradór | oradór | ahli pidato | 999999 |
-| 4384 | orál | orál | mulut | 999999 |
-| 4385 | oráriu | oráriu | daftar jam | 999999 |
-| 4386 | oras | oras | jam | 999999 |
-| 4387 | oras neʼe | oras neʼe | sekarang | 999999 |
-| 4388 | orasaun | orasaun | pidato | 999999 |
-| 4389 | orasida | orasida | kelak | 999999 |
-| 4390 | orden | orden | orde | 999999 |
-| 4391 | ordenada | ordenada | rapi | 999999 |
-| 4392 | ordenadu | ordenadu | gaji | 999999 |
-| 4393 | ordinária | ordinária | luar biasa | 999999 |
-| 4394 | ordináriu | ordináriu | luar biasa | 999999 |
-| 4395 | orfanatu | orfanatu | rumah yatim | 999999 |
-| 4396 | organiza | organiza | mengatur | 999999 |
-| 4397 | organizasaun | organizasaun | organisasi | 999999 |
-| 4398 | organizmu | organizmu | organisme | 999999 |
-| 4399 | órgaun | órgaun | bagian badan | 999999 |
-| 4400 | orgullu | orgullu | kebanggaan | 999999 |
-| 4401 | orientál | orientál | timur | 999999 |
-| 4402 | orientasaun | orientasaun | orientasi | 999999 |
-| 4403 | orijen | orijen | asal | 999999 |
-| 4404 | orijinál | orijinál | yang asli | 999999 |
-| 4405 | orizonte | orizonte | kaki langit | 999999 |
-| 4406 | orkestra | orkestra | orkes | 999999 |
-| 4407 | ormona | ormona | hormon | 999999 |
-| 4408 | orrivel | orrivel | mengerikan | 999999 |
-| 4409 | orrór | orrór | ketakutan | 999999 |
-| 4410 | orsamentu | orsamentu | anggaran belanja | 999999 |
-| 4411 | ortelaun | ortelaun | tukang kebun pasar | 999999 |
-| 4412 | ortodoksa | ortodoksa | ortodoks | 999999 |
-| 4413 | ortodoksia | ortodoksia | sifat ortodoks | 999999 |
-| 4414 | ortodoksu | ortodoksu | ortodoks | 999999 |
-| 4415 | osan | osan | uang | 999999 |
-| 4416 | osan-finta | osan-finta | pajak | 999999 |
-| 4417 | osan-funan | osan-funan | bunga | 999999 |
-| 4418 | osan-kole | osan-kole | hadiah | 999999 |
-| 4419 | osan-mean | osan-mean | emas | 999999 |
-| 4420 | osan-mutin | osan-mutin | perak | 999999 |
-| 4421 | osan-rahun | osan-rahun | uang receh | 999999 |
-| 4422 | osan-troka | osan-troka | uang receh | 999999 |
-| 4423 | oseania | oseania | oseania | 999999 |
-| 4424 | oseanu | oseanu | lautan | 999999 |
-| 4425 | ospedeira | ospedeira | ramah | 999999 |
-| 4426 | ospitál | ospitál | rumah sakit | 999999 |
-| 4427 | otas | otas | umur | 999999 |
-| 4428 | otimista | otimista | optimis | 999999 |
-| 4429 | outonu | outonu | musim gugur | 999999 |
-| 4430 | outubru | outubru | oktober | 999999 |
-| 4431 | ováriu | ováriu | indung telur | 999999 |
-| 4432 | padrastu | padrastu | ayah tiri | 999999 |
-| 4433 | padraun | padraun | standar | 999999 |
-| 4434 | padre | padre | pendeta katolik | 999999 |
-| 4435 | padronizada | padronizada | standar | 999999 |
-| 4436 | padronizadu | padronizadu | standar | 999999 |
-| 4437 | padronizasaun | padronizasaun | standarisasi | 999999 |
-| 4438 | pai | pai | bapak | 999999 |
-| 4439 | painél | painél | papan | 999999 |
-| 4440 | painxón | painxón | nafsu | 999999 |
-| 4441 | país | país | negeri | 999999 |
-| 4442 | paizajen | paizajen | bentang darat | 999999 |
-| 4443 | pájina | pájina | halaman | 999999 |
-| 4444 | pakistanés | pakistanés | pakistan | 999999 |
-| 4445 | pakistaneza | pakistaneza | pakistan | 999999 |
-| 4446 | pakistaun | pakistaun | pakistan | 999999 |
-| 4447 | pakote | pakote | paket | 999999 |
-| 4448 | palavraun | palavraun | kata kutukan | 999999 |
-| 4449 | palestina | palestina | palestina | 999999 |
-| 4450 | palestinu | palestinu | palestina | 999999 |
-| 4451 | palestra | palestra | kuliah | 999999 |
-| 4452 | palitu | palitu | tusuk gigi | 999999 |
-| 4453 | pallasu | pallasu | pelawak | 999999 |
-| 4454 | palmeira | palmeira | pohon palem | 999999 |
-| 4455 | panamá | panamá | panama | 999999 |
-| 4456 | panamense | panamense | orang panama | 999999 |
-| 4457 | papa | papa | paus | 999999 |
-| 4458 | papél | papél | kertas | 999999 |
-| 4459 | papél-ijiéniku | papél-ijiéniku | kertas kloset | 999999 |
-| 4460 | papua-giné foun | papua-giné foun | papua nugini | 999999 |
-| 4461 | pár | pár | pasangan | 999999 |
-| 4462 | para | para | berhenti | 999999 |
-| 4463 | parabéns | parabéns | selamat ucapan | 999999 |
-| 4464 | parabriza | parabriza | kaca depan mobil | 999999 |
-| 4465 | parada | parada | pawai | 999999 |
-| 4466 | paradeiru | paradeiru | tempat berada | 999999 |
-| 4467 | parágrafu | parágrafu | ayat | 999999 |
-| 4468 | paraguai | paraguai | paraguay | 999999 |
-| 4469 | paraguaia | paraguaia | paraguay | 999999 |
-| 4470 | paraguaiu | paraguaiu | paraguay | 999999 |
-| 4471 | paraízu | paraízu | firdaus | 999999 |
-| 4472 | parakeda | parakeda | payung | 999999 |
-| 4473 | parakedista | parakedista | prajurit tentara payung | 999999 |
-| 4474 | paralítika | paralítika | lumpuh | 999999 |
-| 4475 | paralítiku | paralítiku | lumpuh | 999999 |
-| 4476 | paralizia | paralizia | kelumpuhan | 999999 |
-| 4477 | parede | parede | dinding | 999999 |
-| 4478 | parente | parente | sanak | 999999 |
-| 4479 | parénteze | parénteze | tanda kurung | 999999 |
-| 4480 | parese | parese | kelihatan | 999999 |
-| 4481 | parís | parís | paris | 999999 |
-| 4482 | parke | parke | taman | 999999 |
-| 4483 | parlamentar | parlamentar | parlementer | 999999 |
-| 4484 | parlamentária | parlamentária | parlemen | 999999 |
-| 4485 | parlamentáriu | parlamentáriu | parlemen | 999999 |
-| 4486 | parlamentu | parlamentu | anggota parlemen | 999999 |
-| 4487 | parókia | parókia | jemaah gereja | 999999 |
-| 4488 | pároku | pároku | pendeta wilayah | 999999 |
-| 4489 | parseiru | parseiru | pasangan | 999999 |
-| 4490 | parseria | parseria | persekutuan | 999999 |
-| 4491 | parte | parte | bagian | 999999 |
-| 4492 | parteira | parteira | bidan | 999999 |
-| 4493 | partida | partida | pertandingan | 999999 |
-| 4494 | partidu | partidu | partai | 999999 |
-| 4495 | partikulár | partikulár | khusus | 999999 |
-| 4496 | partisipa | partisipa | mengikutsertakan | 999999 |
-| 4497 | partisipante | partisipante | peserta | 999999 |
-| 4498 | partu | partu | bersalin | 999999 |
-| 4499 | pás | pás | perdamaian | 999999 |
-| 4500 | pasada | pasada | waktu lama | 999999 |
-| 4501 | pasadu | pasadu | waktu lama | 999999 |
-| 4502 | pasajeira | pasajeira | penumpang | 999999 |
-| 4503 | pasajeiru | pasajeiru | penumpang | 999999 |
-| 4504 | pasajen | pasajen | jalan lintasan | 999999 |
-| 4505 | pasaporte | pasaporte | paspor | 999999 |
-| 4506 | pasatempu | pasatempu | hiburan | 999999 |
-| 4507 | paseiu | paseiu | jalan kecil | 999999 |
-| 4508 | pasiénsia | pasiénsia | kesabaran | 999999 |
-| 4509 | pasiente | pasiente | sabar | 999999 |
-| 4510 | pasífiku | pasífiku | lautan teduh | 999999 |
-| 4511 | pasiva | pasiva | pasif | 999999 |
-| 4512 | pasivu | pasivu | jaminan | 999999 |
-| 4513 | páskua | páskua | paskah | 999999 |
-| 4514 | pasta | pasta | pasta | 999999 |
-| 4515 | pasta-nehan | pasta-nehan | pasta gigi | 999999 |
-| 4516 | pasu | pasu | bak cuci | 999999 |
-| 4517 | pateka | pateka | semangka | 999999 |
-| 4518 | patente | patente | pangkat perwira | 999999 |
-| 4519 | patpat | patpat | ranting | 53 |
-| 4520 | patraun | patraun | kepala | 999999 |
-| 4521 | patrimóniu | patrimóniu | warisan dari ayah | 999999 |
-| 4522 | patriota | patriota | patriot | 999999 |
-| 4523 | patriótika | patriótika | patriotik | 999999 |
-| 4524 | patriótiku | patriótiku | patriotik | 999999 |
-| 4525 | patriotizmu | patriotizmu | patriotisme | 999999 |
-| 4526 | patronu | patronu | pelindung | 999999 |
-| 4527 | patrosina | patrosina | menyokong | 999999 |
-| 4528 | patrosinadór | patrosinadór | penyokong | 999999 |
-| 4529 | patrosíniu | patrosíniu | sokongan | 999999 |
-| 4530 | patrulla | patrulla | patroli | 999999 |
-| 4531 | patu | patu | bebek | 999999 |
-| 4532 | paun | paun | roti | 999999 |
-| 4533 | paun-fuan | paun-fuan | papan roti | 999999 |
-| 4534 | paun-kulit | paun-kulit | kulit roti | 999999 |
-| 4535 | paunziñu | paunziñu | roti kadet | 999999 |
-| 4536 | pauza | pauza | istirahat | 999999 |
-| 4537 | peaun | peaun | pejalan kaki | 999999 |
-| 4538 | pedál | pedál | pedal | 999999 |
-| 4539 | pedasuk | pedasuk | potong | 999999 |
-| 4540 | pedidu | pedidu | permintaan | 999999 |
-| 4541 | peixeiru | peixeiru | tukang ikan | 999999 |
-| 4542 | pekadu | pekadu | dosa | 999999 |
-| 4543 | pelotaun | pelotaun | pasukan | 999999 |
-| 4544 | pelumenus | pelumenus | paling sedikit | 999999 |
-| 4545 | pena | pena | hukuman | 999999 |
-| 4546 | penalidade | penalidade | hukuman | 999999 |
-| 4547 | penetra | penetra | menembus | 999999 |
-| 4548 | península | península | semenanjung | 999999 |
-| 4549 | penitente | penitente | menyesal | 999999 |
-| 4550 | peñór | peñór | pion | 999999 |
-| 4551 | pensaun | pensaun | rumah penginapan | 999999 |
-| 4552 | pensionista | pensionista | orang pensiunan | 999999 |
-| 4553 | pensu | pensu | balutan | 999999 |
-| 4554 | penteadu | penteadu | rias rambut | 999999 |
-| 4555 | pepinu | pepinu | timun | 999999 |
-| 4556 | pera | pera | buah per | 999999 |
-| 4557 | perdaun | perdaun | maaf | 999999 |
-| 4558 | perdua | perdua | memaafkan | 999999 |
-| 4559 | peregrinasaun | peregrinasaun | ziarah | 999999 |
-| 4560 | peregrinu | peregrinu | peziarah | 999999 |
-| 4561 | perfeisaun | perfeisaun | kesempurnaan | 999999 |
-| 4562 | perfeita | perfeita | sempurna | 999999 |
-| 4563 | perfeitu | perfeitu | sempurna | 999999 |
-| 4564 | pergunta | pergunta | pertanyaan | 999999 |
-| 4565 | perigoza | perigoza | membahayakan | 999999 |
-| 4566 | perigozu | perigozu | membahayakan | 999999 |
-| 4567 | períodu | períodu | titik | 999999 |
-| 4568 | perísia | perísia | ahli | 999999 |
-| 4569 | perita | perita | keahlian | 999999 |
-| 4570 | peritu | peritu | keahlian | 999999 |
-| 4571 | perjúriu | perjúriu | sumpah palsu | 999999 |
-| 4572 | permanente | permanente | tetap | 999999 |
-| 4573 | permisaun | permisaun | permisi | 999999 |
-| 4574 | permisivel | permisivel | diperbolehkan | 999999 |
-| 4575 | pérola | pérola | mutiara | 999999 |
-| 4576 | persege | persege | menyiksa | 999999 |
-| 4577 | persegisaun | persegisaun | penyiksaan | 999999 |
-| 4578 | persentajen | persentajen | per seratus | 999999 |
-| 4579 | persistente | persistente | keras hati | 999999 |
-| 4580 | personalidade | personalidade | kepribadian | 999999 |
-| 4581 | perspetiva | perspetiva | perspektif | 999999 |
-| 4582 | persuade | persuade | membujuk | 999999 |
-| 4583 | pertense | pertense | menyinggung | 999999 |
-| 4584 | pertinente | pertinente | berhubungan | 999999 |
-| 4585 | peru | peru | peru | 999999 |
-| 4586 | peruana | peruana | peru | 999999 |
-| 4587 | peruanu | peruanu | peru | 999999 |
-| 4588 | peruka | peruka | rambut palsu | 999999 |
-| 4589 | pervertida | pervertida | yang tak wajar | 999999 |
-| 4590 | pervertidu | pervertidu | yang tak wajar | 999999 |
-| 4591 | pesa | pesa | sandiwara | 999999 |
-| 4592 | pésegu | pésegu | buah persik | 999999 |
-| 4593 | pesimista | pesimista | pesimis | 999999 |
-| 4594 | peska | peska | mengambil | 999999 |
-| 4595 | peskadór | peskadór | nelayan | 999999 |
-| 4596 | peskiza | peskiza | riset | 999999 |
-| 4597 | peskizadór | peskizadór | petugas riset | 999999 |
-| 4598 | peskizadóra | peskizadóra | petugas riset | 999999 |
-| 4599 | pesoál | pesoál | pribadi | 999999 |
-| 4600 | peste | peste | wabah | 999999 |
-| 4601 | pestisida | pestisida | pestisida | 999999 |
-| 4602 | petisaun | petisaun | surat permohonan | 999999 |
-| 4603 | petrexus | petrexus | perlengkapan | 999999 |
-| 4604 | petróleu | petróleu | minyak tanah | 999999 |
-| 4605 | pezadelu | pezadelu | mimpi buruk | 999999 |
-| 4606 | pézames | pézames | belasungkawa | 999999 |
-| 4607 | pia | pia | bak | 999999 |
-| 4608 | pianista | pianista | pemain piano | 999999 |
-| 4609 | pijama | pijama | piyama | 999999 |
-| 4610 | pikenike | pikenike | piknik | 999999 |
-| 4611 | pilla | pilla | tumpukan | 999999 |
-| 4612 | pilotu | pilotu | pilot | 999999 |
-| 4613 | pimenta | pimenta | bumbu cengkeh | 999999 |
-| 4614 | pintór | pintór | pelukis | 999999 |
-| 4615 | pintura | pintura | lukisan | 999999 |
-| 4616 | pistola | pistola | pistol | 999999 |
-| 4617 | pivete | pivete | penolak serangga | 999999 |
-| 4618 | pixina | pixina | kolam renang | 999999 |
-| 4619 | plaka | plaka | tanda penunjuk jalan | 999999 |
-| 4620 | planaltu | planaltu | dataran tinggi | 999999 |
-| 4621 | planeia | planeia | merencanakan | 999999 |
-| 4622 | plástika | plástika | plastik | 999999 |
-| 4623 | plástiku | plástiku | plastik | 999999 |
-| 4624 | plurál | plurál | jamak | 999999 |
-| 4625 | pneu | pneu | ban | 999999 |
-| 4626 | pobreza | pobreza | kemiskinan | 999999 |
-| 4627 | podér | podér | kekuasaan | 999999 |
-| 4628 | poeta | poeta | penyair | 999999 |
-| 4629 | poezia | poezia | puisi | 999999 |
-| 4630 | pois | pois | tentu saja | 999999 |
-| 4631 | polaka | polaka | polandia | 999999 |
-| 4632 | polaku | polaku | bahasa polandia | 999999 |
-| 4633 | polémika | polémika | yang bersifat polemik | 999999 |
-| 4634 | polémiku | polémiku | yang bersifat polemik | 999999 |
-| 4635 | poliomielite | poliomielite | penyakit lumpuh | 999999 |
-| 4636 | polísia | polísia | polisi | 999999 |
-| 4637 | polísia-feto | polísia-feto | polisi wanita | 999999 |
-| 4638 | polisiamentu | polisiamentu | polisi | 999999 |
-| 4639 | polítika | polítika | politik | 999999 |
-| 4640 | polítiku | polítiku | politik | 999999 |
-| 4641 | polónia | polónia | polandia | 999999 |
-| 4642 | poluisaun | poluisaun | polusi | 999999 |
-| 4643 | pombu | pombu | merpati | 999999 |
-| 4644 | ponta | ponta | ujung | 999999 |
-| 4645 | pontaria | pontaria | bidikan | 999999 |
-| 4646 | ponte | ponte | jembatan | 999999 |
-| 4647 | ponte-kais | ponte-kais | dok | 999999 |
-| 4648 | pontu | pontu | angka | 999999 |
-| 4649 | pontudepartida | pontudepartida | acara permulaan | 999999 |
-| 4650 | populár | populár | rakyat | 999999 |
-| 4651 | populasaun | populasaun | penduduk | 999999 |
-| 4652 | porakazu | porakazu | secara kebetulan | 999999 |
-| 4653 | porezemplu | porezemplu | misalnya | 999999 |
-| 4654 | porkaria | porkaria | toko daging babi | 999999 |
-| 4655 | porta | porta | pintu rak | 999999 |
-| 4656 | portabagajen | portabagajen | tempat barang | 999999 |
-| 4657 | portada | portada | daun penutup jendela | 999999 |
-| 4658 | portaria | portaria | resepsi | 999999 |
-| 4659 | portatil | portatil | mudah dibawa | 999999 |
-| 4660 | portatoalla | portatoalla | handuk | 999999 |
-| 4661 | portavós | portavós | jubir | 999999 |
-| 4662 | porteiru | porteiru | penjaga pintu | 999999 |
-| 4663 | portu | portu | pelabuhan | 999999 |
-| 4664 | portugál | portugál | portugal | 999999 |
-| 4665 | portugés | portugés | portugis | 999999 |
-| 4666 | portugeza | portugeza | portugis | 999999 |
-| 4667 | posesiva | posesiva | kasus kepunyaan | 999999 |
-| 4668 | posesivu | posesivu | kasus kepunyaan | 999999 |
-| 4669 | posibilidade | posibilidade | kemungkinan | 999999 |
-| 4670 | posivel | posivel | mungkin | 999999 |
-| 4671 | postál | postál | pos | 999999 |
-| 4672 | posteriór | posteriór | yang kemudian | 999999 |
-| 4673 | postu | postu | tempat | 999999 |
-| 4674 | postu-polísia | postu-polísia | kantor polisi | 999999 |
-| 4675 | postulante | postulante | dalil | 999999 |
-| 4676 | posui | posui | mempunyai | 999999 |
-| 4677 | potensiál | potensiál | tenaga | 999999 |
-| 4678 | pouzada | pouzada | rumah penginapan | 999999 |
-| 4679 | povu | povu | rakyat | 999999 |
-| 4680 | pozitiva | pozitiva | tegas | 999999 |
-| 4681 | pozitivu | pozitivu | tegas | 999999 |
-| 4682 | praia | praia | pantai | 999999 |
-| 4683 | prateleira | prateleira | papan rak | 999999 |
-| 4684 | prátika | prátika | latihan · praktis · praktek | 999999 |
-| 4685 | pratikante | pratikante | murid | 999999 |
-| 4686 | prátiku | prátiku | praktis | 999999 |
-| 4687 | pratu | pratu | bagian | 999999 |
-| 4688 | prazér | prazér | kesenangan | 999999 |
-| 4689 | predisaun | predisaun | ramalan | 999999 |
-| 4690 | predominante | predominante | utama | 999999 |
-| 4691 | prefiksu | prefiksu | awalan | 999999 |
-| 4692 | pregasaun | pregasaun | khotbah | 999999 |
-| 4693 | pregu | pregu | paku | 999999 |
-| 4694 | prekoniza | prekoniza | menganjurkan | 999999 |
-| 4695 | prekonseisaun | prekonseisaun | prasangka | 999999 |
-| 4696 | prekonseitu | prekonseitu | prasangka | 999999 |
-| 4697 | preliminár | preliminár | permulaan | 999999 |
-| 4698 | prémiu | prémiu | hadiah | 999999 |
-| 4699 | prenda | prenda | pemberian | 999999 |
-| 4700 | prende | prende | menahan | 999999 |
-| 4701 | prensa | prensa | pers | 999999 |
-| 4702 | preokupa | preokupa | menyusahkan | 999999 |
-| 4703 | preokupante | preokupante | mencemaskan | 999999 |
-| 4704 | preokupasaun | preokupasaun | kesusahan | 999999 |
-| 4705 | prepara | prepara | menyiapkan | 999999 |
-| 4706 | preparasaun | preparasaun | persiapan | 999999 |
-| 4707 | prepozisaun | prepozisaun | kata depan | 999999 |
-| 4708 | presaun | presaun | tekanan | 999999 |
-| 4709 | presente | presente | meramalkan | 999999 |
-| 4710 | presija | presija | perlu | 3 |
-| 4711 | presiza | presiza | kebutuhan | 999999 |
-| 4712 | presizu | presizu | kebutuhan | 999999 |
-| 4713 | prestíjiu | prestíjiu | gengsi | 999999 |
-| 4714 | presu | presu | harga | 999999 |
-| 4715 | pretende | pretende | menganggap diri | 999999 |
-| 4716 | pretestu | pretestu | dalih | 999999 |
-| 4717 | prevee | prevee | meramalkan | 999999 |
-| 4718 | prevene | prevene | mencegah | 999999 |
-| 4719 | prezensa | prezensa | kehadiran | 999999 |
-| 4720 | prezente | prezente | hadir | 999999 |
-| 4721 | prezidente | prezidente | presiden | 999999 |
-| 4722 | prima | prima | sepupu perempuan | 999999 |
-| 4723 | primáriu | primáriu | pertama | 999999 |
-| 4724 | primeira | primeira | pertama | 999999 |
-| 4725 | primeiru | primeiru | pertama | 999999 |
-| 4726 | primeiru ministru | primeiru ministru | perdana menteri | 999999 |
-| 4727 | prinsipál | prinsipál | utama | 999999 |
-| 4728 | prinsípiu | prinsípiu | dasar | 999999 |
-| 4729 | prioridade | prioridade | prioritas | 999999 |
-| 4730 | privada | privada | pribadi | 999999 |
-| 4731 | privadu | privadu | pribadi | 999999 |
-| 4732 | priviléjiu | priviléjiu | hak istimewa | 999999 |
-| 4733 | prizaun | prizaun | penjara | 999999 |
-| 4734 | problema | problema | soal | 999999 |
-| 4735 | produsaun | produsaun | produksi | 999999 |
-| 4736 | produtu | produtu | hasil | 999999 |
-| 4737 | profesór | profesór | guru | 999999 |
-| 4738 | profesora | profesora | guru | 999999 |
-| 4739 | profisaun | profisaun | pekerjaan | 999999 |
-| 4740 | profisionál | profisionál | ahli | 999999 |
-| 4741 | programa | programa | program | 999999 |
-| 4742 | progresu | progresu | kemajuan | 999999 |
-| 4743 | proibisaun | proibisaun | larangan | 999999 |
-| 4744 | projetu | projetu | proyek | 999999 |
-| 4745 | promesa | promesa | janji | 999999 |
-| 4746 | promete | promete | berjanji | 999999 |
-| 4747 | promove | promove | memajukan | 999999 |
-| 4748 | prontu | prontu | siap | 999999 |
-| 4749 | prontu-sokorru | prontu-sokorru | kamar darurat | 999999 |
-| 4750 | propoin | propoin | mengusulkan | 999999 |
-| 4751 | proposta | proposta | usul | 999999 |
-| 4752 | própria | própria | sendiri | 999999 |
-| 4753 | propriedade | propriedade | tanah milik | 999999 |
-| 4754 | proprietáriu | proprietáriu | pemilik | 999999 |
-| 4755 | própriu | própriu | sendiri | 999999 |
-| 4756 | prosesu | prosesu | proses | 999999 |
-| 4757 | prostituta | prostituta | wanita pelacur | 999999 |
-| 4758 | proteína | proteína | protein | 999999 |
-| 4759 | proteje | proteje | melindungi | 999999 |
-| 4760 | protesaun | protesaun | perlindungan | 999999 |
-| 4761 | protesta | protesta | melancarkan protes | 999999 |
-| 4762 | protestante | protestante | protestan | 999999 |
-| 4763 | protestantizmu | protestantizmu | doktrin protestan | 999999 |
-| 4764 | protestu | protestu | protes | 999999 |
-| 4765 | prova | prova | ujian | 999999 |
-| 4766 | provavel | provavel | mungkin | 999999 |
-| 4767 | proveitu | proveitu | untung | 999999 |
-| 4768 | provérbiu | provérbiu | pepatah | 999999 |
-| 4769 | provínsia | provínsia | propinsi | 999999 |
-| 4770 | públika | públika | negara · umum | 999999 |
-| 4771 | públiku | públiku | masyarakat | 999999 |
-| 4772 | publisidade | publisidade | publisitas | 999999 |
-| 4773 | pudín | pudín | puding | 999999 |
-| 4774 | puñu | puñu | tinju | 999999 |
-| 4775 | puxadór | puxadór | tombol pintu | 999999 |
-| 4776 | ra'an | ra'an | darah | 64 |
-| 4777 | raan | raan | darah | 999999 |
-| 4778 | raan-kahur | raan-kahur | orang peranakan | 999999 |
-| 4779 | raan-kroek | raan-kroek | nanah | 999999 |
-| 4780 | raan-mutin | raan-mutin | nanah | 999999 |
-| 4781 | rabat | rabat | mendekatkan | 999999 |
-| 4782 | rabeka | rabeka | biola | 999999 |
-| 4783 | rade | rade | bebek | 999999 |
-| 4784 | radiadór | radiadór | radiator | 999999 |
-| 4785 | radikál | radikál | radikal | 999999 |
-| 4786 | radikaliza | radikaliza | menjadikan radikal | 999999 |
-| 4787 | radikalizmu | radikalizmu | radikalisme | 999999 |
-| 4788 | rádiu | rádiu | radio | 999999 |
-| 4789 | raga | raga | bakul | 999999 |
-| 4790 | rahuk | rahuk | gampang pecah | 999999 |
-| 4791 | rahun | rahun | nasib | 999999 |
-| 4792 | rahun-aat | rahun-aat | nasib buruk | 999999 |
-| 4793 | rahun-diʼak | rahun-diʼak | nasib baik | 999999 |
-| 4794 | rai | rai | tanah | 999999 |
-| 4795 | rai hamutuk | rai hamutuk | mengumpulkan | 999999 |
-| 4796 | rai hela | rai hela | menyimpan | 999999 |
-| 4797 | rai kuna | rai kuna | menaruh dendam | 999999 |
-| 4798 | rai naʼin | rai naʼin | pribumi | 999999 |
-| 4799 | rai rahun | rai rahun | debu | 999999 |
-| 4800 | rai-abu | rai-abu | kabut | 999999 |
-| 4801 | rai-belak | rai-belak | luas daerah | 999999 |
-| 4802 | rai-fatin | rai-fatin | simpanan uang | 999999 |
-| 4803 | rai-fuik | rai-fuik | hutan belantara | 999999 |
-| 4804 | rai-haliʼis | rai-haliʼis | lereng | 999999 |
-| 4805 | rai-henek | rai-henek | pasir | 157 |
-| 4806 | rai-hirus | rai-hirus | marah | 999999 |
-| 4807 | rai-kabelak | rai-kabelak | luas daerah | 999999 |
-| 4808 | rai-kalan | rai-kalan | malam | 999999 |
-| 4809 | rai-kalohan | rai-kalohan | kabut | 999999 |
-| 4810 | rai-ketak | rai-ketak | bidang tanah | 999999 |
-| 4811 | rai-ketan | rai-ketan | tapal batas | 999999 |
-| 4812 | rai-kleʼan | rai-kleʼan | parit | 999999 |
-| 4813 | rai-kotun | rai-kotun | pulau | 999999 |
-| 4814 | rai-kuak | rai-kuak | liang | 999999 |
-| 4815 | rai-kuna | rai-kuna | kemarahan | 999999 |
-| 4816 | rai-lakan | rai-lakan | kilat | 999999 |
-| 4817 | rai-laran | rai-laran | tanah | 999999 |
-| 4818 | rai-liʼur | rai-liʼur | luar negeri | 999999 |
-| 4819 | rai-lolon | rai-lolon | lereng | 999999 |
-| 4820 | rai-malirin | rai-malirin | sejuk | 999999 |
-| 4821 | rai-manas | rai-manas | panas | 999999 |
-| 4822 | rai-maran | rai-maran | padang pasir | 999999 |
-| 4823 | rai-monu | rai-monu | jurang | 999999 |
-| 4824 | rai-mutin | rai-mutin | fajar | 999999 |
-| 4825 | rai-nabeen | rai-nabeen | air bah | 999999 |
-| 4826 | rai-nakaras | rai-nakaras | petang | 999999 |
-| 4827 | rai-nakukun | rai-nakukun | kegelapan | 999999 |
-| 4828 | rai-naroma | rai-naroma | fajar | 999999 |
-| 4829 | rai-naroman | rai-naroman | cahaya | 999999 |
-| 4830 | rai-naʼin | rai-naʼin | hantu | 999999 |
-| 4831 | rai-oan | rai-oan | orang asli | 999999 |
-| 4832 | rai-olat | rai-olat | selokan | 999999 |
-| 4833 | rai-rahun | rai-rahun | debu | 158 |
-| 4834 | rai-suut | rai-suut | gunung berapi | 999999 |
-| 4835 | rai-tarutu | rai-tarutu | guntur | 999999 |
-| 4836 | rai-tatinis | rai-tatinis | jurang | 999999 |
-| 4837 | rai-tetuk | rai-tetuk | padang | 999999 |
-| 4838 | rai-udan | rai-udan | musim hujan | 999999 |
-| 4839 | raihenek | raihenek | pasir | 999999 |
-| 4840 | raiklaran | raiklaran | dunia | 999999 |
-| 4841 | rain | rain | negeri | 999999 |
-| 4842 | raiseluk | raiseluk | orang asing | 999999 |
-| 4843 | rama | rama | panah | 999999 |
-| 4844 | rama-inan | rama-inan | busur | 999999 |
-| 4845 | rama-isin | rama-isin | anak panah | 999999 |
-| 4846 | ramata | ramata | menyelesaikan | 999999 |
-| 4847 | rame | rame | gembira | 999999 |
-| 4848 | rame-rame | rame-rame | antusias | 999999 |
-| 4849 | ran | ran | darah | 999999 |
-| 4850 | rápidu | rápidu | cepat | 999999 |
-| 4851 | rapoza | rapoza | rubah | 999999 |
-| 4852 | raru | raru | jarang | 999999 |
-| 4853 | rasa | rasa | bangsa | 999999 |
-| 4854 | rasik | rasik | sendiri | 999999 |
-| 4855 | rasista | rasista | rasis | 999999 |
-| 4856 | rasizmu | rasizmu | rasisme | 999999 |
-| 4857 | raskuñu | raskuñu | konsep buku | 999999 |
-| 4858 | rate | rate | kubur | 999999 |
-| 4859 | raun | raun | mengikis | 999999 |
-| 4860 | razaun | razaun | pertimbangan yang sehat | 999999 |
-| 4861 | reaje | reaje | memberi reaksi | 999999 |
-| 4862 | reál | reál | nyata | 999999 |
-| 4863 | realidade | realidade | kenyataan | 999999 |
-| 4864 | reasaun | reasaun | reaksi | 999999 |
-| 4865 | rebela | rebela | melawan | 999999 |
-| 4866 | rebelde | rebelde | pemberontak | 999999 |
-| 4867 | rebeliaun | rebeliaun | pemberontakan | 999999 |
-| 4868 | reben | reben | sepuluh ribu | 999999 |
-| 4869 | rebenta | rebenta | meledakkan | 999999 |
-| 4870 | reboka | reboka | menyeret | 999999 |
-| 4871 | reboku | reboku | plester | 999999 |
-| 4872 | redasaun | redasaun | redaksi | 999999 |
-| 4873 | redatór | redatór | redaktur | 999999 |
-| 4874 | redatora | redatora | redaktur | 999999 |
-| 4875 | rede | rede | jaringan | 999999 |
-| 4876 | redús | redús | mengurangi | 999999 |
-| 4877 | reen-toos | reen-toos | dahi | 999999 |
-| 4878 | refein | refein | sandera | 999999 |
-| 4879 | refeisaun | refeisaun | makanan | 999999 |
-| 4880 | referendu | referendu | pemungutan suara umum | 999999 |
-| 4881 | referénsia | referénsia | rekomendasi | 999999 |
-| 4882 | reflesaun | reflesaun | refleksi | 999999 |
-| 4883 | reforma | reforma | perbaikan | 999999 |
-| 4884 | reformada | reformada | yang memperbaiki diri | 999999 |
-| 4885 | reformadu | reformadu | yang memperbaiki diri | 999999 |
-| 4886 | reformasaun | reformasaun | reformasi | 999999 |
-| 4887 | refreska | refreska | menyegarkan | 999999 |
-| 4888 | refujiada | refujiada | pengungsi | 999999 |
-| 4889 | refujiadu | refujiadu | pengungsi | 999999 |
-| 4890 | regadór | regadór | tempat air | 999999 |
-| 4891 | regra | regra | peraturan | 999999 |
-| 4892 | régua | régua | raja | 999999 |
-| 4893 | regulár | regulár | biasa | 999999 |
-| 4894 | reinu | reinu | rakyat | 999999 |
-| 4895 | reinu naklibur | reinu naklibur | persatuan kerajaan | 999999 |
-| 4896 | reinu unidu | reinu unidu | persatuan kerajaan | 999999 |
-| 4897 | rejeita | rejeita | menolak | 999999 |
-| 4898 | rejiaun | rejiaun | daerah | 999999 |
-| 4899 | rejionál | rejionál | daerah | 999999 |
-| 4900 | rejista | rejista | mendaftarkan | 999999 |
-| 4901 | rejistu | rejistu | daftar | 999999 |
-| 4902 | rekarga | rekarga | mengisi kembali | 999999 |
-| 4903 | rekerente | rekerente | penuntut | 999999 |
-| 4904 | rekerimentu | rekerimentu | tuntutan | 999999 |
-| 4905 | reklama | reklama | mengeluh | 999999 |
-| 4906 | reklamasaun | reklamasaun | keluhan | 999999 |
-| 4907 | rekomenda | rekomenda | memuji | 999999 |
-| 4908 | rekomendasaun | rekomendasaun | rekomendasi | 999999 |
-| 4909 | rekomendavel | rekomendavel | dipuji | 999999 |
-| 4910 | rekoñese | rekoñese | menerima | 999999 |
-| 4911 | rekonsiliasaun | rekonsiliasaun | perdamaian | 999999 |
-| 4912 | rekreia | rekreia | menjamu | 999999 |
-| 4913 | rekreiu | rekreiu | hiburan | 999999 |
-| 4914 | rekruta | rekruta | mendapatkan | 999999 |
-| 4915 | rekrutamentu | rekrutamentu | pengerahan | 999999 |
-| 4916 | rekursu | rekursu | penolong | 999999 |
-| 4917 | relasaun | relasaun | persetubuhan | 999999 |
-| 4918 | relatóriu | relatóriu | laporan | 999999 |
-| 4919 | relaxa | relaxa | mengendurkan | 999999 |
-| 4920 | relaxada | relaxada | bersantai | 999999 |
-| 4921 | relaxadu | relaxadu | bersantai | 999999 |
-| 4922 | relijioza | relijioza | beragama | 999999 |
-| 4923 | relijiozu | relijiozu | beragama | 999999 |
-| 4924 | relójiu | relójiu | jam | 999999 |
-| 4925 | remédiu | remédiu | obat | 999999 |
-| 4926 | remetente | remetente | pengirim | 999999 |
-| 4927 | renda | renda | renda | 999999 |
-| 4928 | rende an | rende an | menyerah | 999999 |
-| 4929 | rendisaun | rendisaun | cara membawakan | 999999 |
-| 4930 | rentabilidade | rentabilidade | keuntungan | 999999 |
-| 4931 | rentavel | rentavel | menguntungkan | 999999 |
-| 4932 | renunsia | renunsia | meninggalkan | 999999 |
-| 4933 | repartisaun | repartisaun | kantor pemerintah | 999999 |
-| 4934 | repasa | repasa | meninjau kembali | 999999 |
-| 4935 | repete | repete | mengucapkan | 999999 |
-| 4936 | repollu | repollu | kubis | 999999 |
-| 4937 | reportajen | reportajen | laporan | 999999 |
-| 4938 | reporter | reporter | wartawan | 999999 |
-| 4939 | reprezenta | reprezenta | mewakili | 999999 |
-| 4940 | reprezentante | reprezentante | wakil | 999999 |
-| 4941 | reprezentasaun | reprezentasaun | perwakilan | 999999 |
-| 4942 | repúblika | repúblika | republik | 999999 |
-| 4943 | repúblika franseza | repúblika franseza | republik perancis | 999999 |
-| 4944 | repúblika xeka | repúblika xeka | republik ceko | 999999 |
-| 4945 | reputasaun | reputasaun | nama | 999999 |
-| 4946 | reseita | reseita | resep | 999999 |
-| 4947 | resenseamentu | resenseamentu | sensus | 999999 |
-| 4948 | resente | resente | baru saja | 999999 |
-| 4949 | resibu | resibu | kwitansi | 999999 |
-| 4950 | resik | resik | terlalu | 999999 |
-| 4951 | resikliu | resikliu | terlalu | 999999 |
-| 4952 | resin | resin | lagi | 999999 |
-| 4953 | resipiente | resipiente | penerima | 999999 |
-| 4954 | resita | resita | membawakan | 999999 |
-| 4955 | respeita | respeita | menghormati | 999999 |
-| 4956 | respeitavel | respeitavel | terhormat | 999999 |
-| 4957 | respeitoza | respeitoza | hormat | 999999 |
-| 4958 | respeitozu | respeitozu | hormat | 999999 |
-| 4959 | respeitu | respeitu | rasa hormat | 999999 |
-| 4960 | responsabilidade | responsabilidade | tanggung jawab | 999999 |
-| 4961 | responsabiliza | responsabiliza | menjadikan bertanggung jawab | 999999 |
-| 4962 | responsavel | responsavel | bertanggung jawab | 999999 |
-| 4963 | resposta | resposta | jawaban | 999999 |
-| 4964 | restaurante | restaurante | rumah makan | 999999 |
-| 4965 | restu | restu | sisa | 999999 |
-| 4966 | retiru | retiru | mundurnya | 999999 |
-| 4967 | retratu | retratu | potret | 999999 |
-| 4968 | retrovizór | retrovizór | kaca spion | 999999 |
-| 4969 | reuniaun | reuniaun | reuni meninjau | 999999 |
-| 4970 | revee | revee | kembali | 999999 |
-| 4971 | revelasaun | revelasaun | pembukaan rahasia | 999999 |
-| 4972 | reverendísimu | reverendísimu | yang terhormat | 999999 |
-| 4973 | revista | revista | majalah | 999999 |
-| 4974 | revolta | revolta | pemberontakan | 999999 |
-| 4975 | revolusaun | revolusaun | revolusi | 999999 |
-| 4976 | revolusaun industriál | revolusaun industriál | revolusi industri | 999999 |
-| 4977 | reza | reza | berdoa | 999999 |
-| 4978 | rezduxaun | rezduxaun | tingkat bawah | 999999 |
-| 4979 | rezerva | rezerva | memesan | 999999 |
-| 4980 | rezervada | rezervada | dipesan | 999999 |
-| 4981 | rezervadu | rezervadu | dipesan | 999999 |
-| 4982 | rezervasaun | rezervasaun | pesanan tempat | 999999 |
-| 4983 | rezidénsia | rezidénsia | tempat tinggal | 999999 |
-| 4984 | rezidente | rezidente | penduduk | 999999 |
-| 4985 | reziste | reziste | melawan | 999999 |
-| 4986 | rezisténsia | rezisténsia | perlawanan | 999999 |
-| 4987 | rezolve | rezolve | memecahkan | 999999 |
-| 4988 | rezultadu | rezultadu | hasil | 999999 |
-| 4989 | rezumu | rezumu | ringkasan | 999999 |
-| 4990 | reʼi | reʼi | berciuman | 999999 |
-| 4991 | rian | rian | ipar | 999999 |
-| 4992 | ridíkula | ridíkula | gila | 999999 |
-| 4993 | ridíkulu | ridíkulu | gila | 999999 |
-| 4994 | rihik | rihik | hujan | 999999 |
-| 4995 | rihun | rihun | ribu | 999999 |
-| 4996 | riin | riin | tonggak | 999999 |
-| 4997 | rikeza | rikeza | kekayaan | 999999 |
-| 4998 | riku | riku | kaya | 999999 |
-| 4999 | rikusoin | rikusoin | kekayaan | 999999 |
-| 5000 | risku | risku | risiko | 999999 |
-| 5001 | ritan | ritan | lem | 999999 |
-| 5002 | riti | riti | tembaga | 999999 |
-| 5003 | ró | ró | perahu | 999999 |
-| 5004 | ró-ahi | ró-ahi | kapal | 999999 |
-| 5005 | ró-kidun | ró-kidun | lunas | 999999 |
-| 5006 | ró-riin | ró-riin | tiang kapal | 999999 |
-| 5007 | ró-tasi | ró-tasi | kapal | 999999 |
-| 5008 | roda | roda | roda | 999999 |
-| 5009 | rohan | rohan | kasihan | 999999 |
-| 5010 | rolu | rolu | gulung | 999999 |
-| 5011 | roma | roma | roma | 999999 |
-| 5012 | roman | roman | roma | 999999 |
-| 5013 | romana | romana | roma | 999999 |
-| 5014 | romanse | romanse | percintaan | 999999 |
-| 5015 | romántika | romántika | romantis | 999999 |
-| 5016 | romántiku | romántiku | romantis | 999999 |
-| 5017 | romanu | romanu | roma | 999999 |
-| 5018 | romena | romena | romania | 999999 |
-| 5019 | roménia | roménia | rumania | 999999 |
-| 5020 | romenu | romenu | bahasa romania | 999999 |
-| 5021 | rona | rona | dengar | 102 |
-| 5022 | ronda | ronda | patroli | 999999 |
-| 5023 | roo | roo | daun | 999999 |
-| 5024 | ropa | ropa | orang eropa | 999999 |
-| 5025 | rota | rota | rotan | 999999 |
-| 5026 | rote | rote | rote | 999999 |
-| 5027 | roupa | roupa | pakaian | 999999 |
-| 5028 | roza | roza | bunga mawar | 999999 |
-| 5029 | ru'in | ru'in | tulang | 65 |
-| 5030 | rua | rua | dua | 23 |
-| 5031 | ruanulu | ruanulu | dua puluh | 999999 |
-| 5032 | ruanulu-resin-ida | ruanulu-resin-ida | dua puluh satu | 999999 |
-| 5033 | ruanulu-resin-lima | ruanulu-resin-lima | dua puluh lima | 999999 |
-| 5034 | rugbi | rugbi | rugby | 999999 |
-| 5035 | ruin | ruin | tulang | 999999 |
-| 5036 | ruina | ruina | reruntuhan | 999999 |
-| 5037 | ruma | ruma | suatu | 999999 |
-| 5038 | rupia | rupia | rupiah | 999999 |
-| 5039 | rusa | rusa | rusia | 999999 |
-| 5040 | rúsia | rúsia | rusia | 999999 |
-| 5041 | rusu | rusu | rusia | 999999 |
-| 5042 | ruu | ruu | menggerogoti | 999999 |
-| 5043 | sá | sá | apa | 999999 |
-| 5044 | saan | saan | pagi | 999999 |
-| 5045 | sábadu | sábadu | hari sabtu | 999999 |
-| 5046 | sabaun | sabaun | sabun | 999999 |
-| 5047 | sabotajen | sabotajen | sabotase | 999999 |
-| 5048 | sabraka | sabraka | limau | 999999 |
-| 5049 | sabraut | sabraut | tidak cakap | 999999 |
-| 5050 | saburaka | saburaka | jeruk manis | 999999 |
-| 5051 | sadik | sadik | menggoda | 999999 |
-| 5052 | sadiʼa | sadiʼa | kasihan | 999999 |
-| 5053 | sagrada | sagrada | keramat | 999999 |
-| 5054 | sagradu | sagradu | keramat | 999999 |
-| 5055 | sai | sai | keluar | 999999 |
-| 5056 | saida | saida | apa | 12 |
-| 5057 | saki | saki | membelah | 999999 |
-| 5058 | sakrifísiu | sakrifísiu | kala korban | 999999 |
-| 5059 | saku | saku | tas | 999999 |
-| 5060 | sakunar | sakunar | kalajengking | 999999 |
-| 5061 | sala-jantár | sala-jantár | kamar makan | 999999 |
-| 5062 | sala-laek | sala-laek | tidak bersalah | 999999 |
-| 5063 | sala-naʼin | sala-naʼin | orang yang bersalah | 999999 |
-| 5064 | salada | salada | selada | 999999 |
-| 5065 | saláriu | saláriu | gaji | 999999 |
-| 5066 | salasala | salasala | hampir | 999999 |
-| 5067 | salaun | salaun | ruangan | 999999 |
-| 5068 | salenda | salenda | selendang | 999999 |
-| 5069 | salmu | salmu | mazmur | 999999 |
-| 5070 | salsa | salsa | saus | 999999 |
-| 5071 | salurik | salurik | payung | 999999 |
-| 5072 | salvadoreña | salvadoreña | el salvador | 999999 |
-| 5073 | salvadoreñu | salvadoreñu | el salvador | 999999 |
-| 5074 | samea | samea | ular | 49 |
-| 5075 | samodo | samodo | ular kobra | 999999 |
-| 5076 | sanak | sanak | dahan ranting | 999999 |
-| 5077 | sanan | sanan | panci | 999999 |
-| 5078 | sani | sani | membaca | 999999 |
-| 5079 | sanolu | sanolu | sepuluh | 999999 |
-| 5080 | santa | santa | suci | 999999 |
-| 5081 | santan | santan | santan | 999999 |
-| 5082 | santidade | santidade | kesucian | 999999 |
-| 5083 | santu | santu | suci | 999999 |
-| 5084 | sanulu | sanulu | sepuluh | 999999 |
-| 5085 | sanulu resin sia | sanulu resin sia | sembilan belas | 999999 |
-| 5086 | sanulu-resin-haat | sanulu-resin-haat | empat belas | 999999 |
-| 5087 | sanulu-resin-hitu | sanulu-resin-hitu | tujuh belas | 999999 |
-| 5088 | sanulu-resin-ida | sanulu-resin-ida | sebelas | 999999 |
-| 5089 | sanulu-resin-lima | sanulu-resin-lima | lima belas | 999999 |
-| 5090 | sanulu-resin-neen | sanulu-resin-neen | enam belas | 999999 |
-| 5091 | sanulu-resin-rua | sanulu-resin-rua | dua belas | 999999 |
-| 5092 | sanulu-resin-sia | sanulu-resin-sia | sembilan belas | 999999 |
-| 5093 | sanulu-resin-tolu | sanulu-resin-tolu | tiga belas | 999999 |
-| 5094 | sanulu-resin-ualu | sanulu-resin-ualu | delapan belas | 999999 |
-| 5095 | sapateiru | sapateiru | tukang sepatu | 999999 |
-| 5096 | sapatu | sapatu | sepatu | 999999 |
-| 5097 | sapatu-fatin | sapatu-fatin | toko sepatu | 999999 |
-| 5098 | saran | saran | menyerahkan | 999999 |
-| 5099 | sarani | sarani | orang kristen | 999999 |
-| 5100 | sardiña | sardiña | ikan sarden | 999999 |
-| 5101 | sarjentu | sarjentu | sersan | 999999 |
-| 5102 | saruntu | saruntu | mengamuk | 999999 |
-| 5103 | sasan | sasan | buku | 999999 |
-| 5104 | sasemok | sasemok | penerbangan | 999999 |
-| 5105 | sasin | sasin | saksi | 999999 |
-| 5106 | sasirin | sasirin | melindungi | 999999 |
-| 5107 | sasoro | sasoro | air nasi | 999999 |
-| 5108 | sasuit | sasuit | sisir | 999999 |
-| 5109 | satan | satan | menahan | 999999 |
-| 5110 | satanas | satanas | setan | 999999 |
-| 5111 | satisfás | satisfás | memuaskan bagi | 999999 |
-| 5112 | satisfeita | satisfeita | merasa puas | 999999 |
-| 5113 | satisfeitu | satisfeitu | merasa puas | 999999 |
-| 5114 | saun | saun | santo | 999999 |
-| 5115 | saun mariñu | saun mariñu | san marino | 999999 |
-| 5116 | saʼe | saʼe | naik | 999999 |
-| 5117 | se | se | kalau | 205 |
-| 5118 | sedé | sedé | piringan kecil | 999999 |
-| 5119 | sedok | sedok | mencampurkan | 999999 |
-| 5120 | sedu | sedu | pagi | 999999 |
-| 5121 | sees | sees | menghindari | 999999 |
-| 5122 | segredu | segredu | rahasia | 999999 |
-| 5123 | segunda | segunda | senin | 999999 |
-| 5124 | segunda-feira | segunda-feira | hari senin | 999999 |
-| 5125 | segundu | segundu | kedua | 999999 |
-| 5126 | segura | segura | aman | 999999 |
-| 5127 | seguransa | seguransa | keamanan | 999999 |
-| 5128 | seguru | seguru | aman | 999999 |
-| 5129 | sei | sei | akan | 999999 |
-| 5130 | seidauk | seidauk | sebelum | 999999 |
-| 5131 | sekretária | sekretária | sekretaris | 999999 |
-| 5132 | sekretáriu | sekretáriu | sekretaris | 999999 |
-| 5133 | sekretu | sekretu | rahasia | 999999 |
-| 5134 | seksaun | seksaun | bagian | 999999 |
-| 5135 | seksu | seksu | seks | 999999 |
-| 5136 | seksuál | seksuál | kelamin | 999999 |
-| 5137 | sékulu | sékulu | abad | 999999 |
-| 5138 | selae | selae | kalau tidak | 999999 |
-| 5139 | selan | selan | tunggangan | 999999 |
-| 5140 | selebes | selebes | sulawesi | 999999 |
-| 5141 | selebra | selebra | merayakan | 999999 |
-| 5142 | selebrasaun | selebrasaun | perayaan | 999999 |
-| 5143 | selu | selu | membayar | 999999 |
-| 5144 | seluk | seluk | lain | 21 |
-| 5145 | selus | selus | perangko | 999999 |
-| 5146 | semana | semana | pekan | 999999 |
-| 5147 | seminarista | seminarista | anggota seminari | 999999 |
-| 5148 | semináriu | semináriu | seminari teologi | 999999 |
-| 5149 | semitériu | semitériu | kuburan | 999999 |
-| 5150 | semo | semo | terbang | 120 |
-| 5151 | sempre | sempre | selalu | 999999 |
-| 5152 | senadór | senadór | anggota senat | 999999 |
-| 5153 | senadora | senadora | anggota senat | 999999 |
-| 5154 | senadu | senadu | senat | 999999 |
-| 5155 | senegál | senegál | senegal | 999999 |
-| 5156 | senegalés | senegalés | senegal | 999999 |
-| 5157 | senegaleza | senegaleza | senegal | 999999 |
-| 5158 | señór | señór | tuan | 999999 |
-| 5159 | señora | señora | perempuan | 999999 |
-| 5160 | sensibilidade | sensibilidade | perasaan | 999999 |
-| 5161 | sensivel | sensivel | berpikiran sehat | 999999 |
-| 5162 | sensu | sensu | rasa | 999999 |
-| 5163 | sente | sente | bau | 105 |
-| 5164 | sentimentu | sentimentu | perasaan | 999999 |
-| 5165 | sentímetru | sentímetru | sentimeter | 999999 |
-| 5166 | sentina | sentina | kamar kecil | 999999 |
-| 5167 | sentrál | sentrál | tengah | 999999 |
-| 5168 | sentru | sentru | tengah | 999999 |
-| 5169 | serbí | serbí | menghidangkan | 999999 |
-| 5170 | serbisu | serbisu | kerja | 999999 |
-| 5171 | serbisudór | serbisudór | yang bekerja keras | 999999 |
-| 5172 | serbisudora | serbisudora | yang bekerja keras | 999999 |
-| 5173 | sereja | sereja | buah ceri | 999999 |
-| 5174 | séria | séria | berat | 999999 |
-| 5175 | série | série | seri | 999999 |
-| 5176 | serimónia | serimónia | upacara | 999999 |
-| 5177 | sériu | sériu | berat | 999999 |
-| 5178 | sertidaun | sertidaun | surat keterangan | 999999 |
-| 5179 | serve | serve | menghidangkan | 999999 |
-| 5180 | serveja | serveja | bir | 999999 |
-| 5181 | serventa | serventa | pelayan | 999999 |
-| 5182 | servente | servente | pelayan | 999999 |
-| 5183 | sérvia | sérvia | wanita serbia | 999999 |
-| 5184 | servisu | servisu | jasa | 999999 |
-| 5185 | sérviu | sérviu | wanita serbia | 999999 |
-| 5186 | sesarfogu | sesarfogu | gencatan senjata | 999999 |
-| 5187 | sesaun | sesaun | sidang | 999999 |
-| 5188 | sesta | sesta | hari jumat | 999999 |
-| 5189 | sesta-feira | sesta-feira | hari jumat | 999999 |
-| 5190 | sestu | sestu | keenam | 999999 |
-| 5191 | setembru | setembru | september | 999999 |
-| 5192 | sia | sia | sembilan | 2 |
-| 5193 | sianulu | sianulu | sembilan puluh | 999999 |
-| 5194 | sidadania | sidadania | kewarganegaraan | 999999 |
-| 5195 | sidadaun | sidadaun | warganegara | 999999 |
-| 5196 | sidade | sidade | kota | 999999 |
-| 5197 | sidi | sidi | tersandung | 999999 |
-| 5198 | siénsia | siénsia | ilmu | 999999 |
-| 5199 | sientífika | sientífika | ilmiah | 999999 |
-| 5200 | sientífiku | sientífiku | ilmiah | 999999 |
-| 5201 | sientista | sientista | ahli ilmu | 999999 |
-| 5202 | sigarru | sigarru | rokok | 999999 |
-| 5203 | signifika | signifika | berarti | 999999 |
-| 5204 | signifikada | signifikada | arti | 999999 |
-| 5205 | signifikadu | signifikadu | arti | 999999 |
-| 5206 | sihi | sihi | menambal | 999999 |
-| 5207 | siin | siin | asam | 999999 |
-| 5208 | siklone | siklone | tofan | 999999 |
-| 5209 | sikun | sikun | siku | 999999 |
-| 5210 | silu | silu | memecahkan | 999999 |
-| 5211 | sim | sim | ya | 999999 |
-| 5212 | símbolu | símbolu | tanda | 999999 |
-| 5213 | simentu | simentu | semen | 999999 |
-| 5214 | simpatia | simpatia | simpati | 999999 |
-| 5215 | simpátika | simpátika | baik | 999999 |
-| 5216 | simpátiku | simpátiku | baik | 999999 |
-| 5217 | simpatiza | simpatiza | menyatakan simpati | 999999 |
-| 5218 | simpatizante | simpatizante | simpatik | 999999 |
-| 5219 | simples | simples | sederhana | 999999 |
-| 5220 | simu | simu | menerima | 999999 |
-| 5221 | sin | sin | ya | 999999 |
-| 5222 | sinál | sinál | tanda | 999999 |
-| 5223 | sinaleiru | sinaleiru | polantas | 999999 |
-| 5224 | sindikalista | sindikalista | orang serikat buruh | 999999 |
-| 5225 | sindikalizmu | sindikalizmu | doktrin serikat buruh | 999999 |
-| 5226 | sindikatu | sindikatu | serikat buruh | 999999 |
-| 5227 | sinema | sinema | gedung bioskop | 999999 |
-| 5228 | singapura | singapura | singapura | 999999 |
-| 5229 | singapurense | singapurense | orang singapura | 999999 |
-| 5230 | sínika | sínika | sinis | 999999 |
-| 5231 | síniku | síniku | seorang yang sinis | 999999 |
-| 5232 | sinseridade | sinseridade | ketulusan hati | 999999 |
-| 5233 | sintoma | sintoma | gejala | 999999 |
-| 5234 | sintu | sintu | ikat pinggang | 999999 |
-| 5235 | sintura | sintura | pinggang | 999999 |
-| 5236 | sinu | sinu | lonceng | 999999 |
-| 5237 | sinzentu | sinzentu | kelabu | 999999 |
-| 5238 | sira | sira | mereka | 6 |
-| 5239 | sira-nia | sira-nia | mereka | 999999 |
-| 5240 | sira-nian | sira-nian | milik mereka | 999999 |
-| 5241 | sirasiʼak | sirasiʼak | bersifat pemarah | 999999 |
-| 5242 | síria | síria | suriah | 999999 |
-| 5243 | síriu | síriu | suriah | 999999 |
-| 5244 | sirku | sirku | sirkus | 999999 |
-| 5245 | sírkula | sírkula | lingkaran | 999999 |
-| 5246 | sírkulu | sírkulu | lingkaran | 999999 |
-| 5247 | sirkunstánsia | sirkunstánsia | keadaan | 999999 |
-| 5248 | sirurjia | sirurjia | pembedahan ahli | 999999 |
-| 5249 | sirurjiaun | sirurjiaun | bedah | 999999 |
-| 5250 | sirze | sirze | menambal | 999999 |
-| 5251 | sisi | sisi | tumbuhan timor | 999999 |
-| 5252 | sistema | sistema | sistim | 999999 |
-| 5253 | sita | sita | menyebutkan | 999999 |
-| 5254 | sitasaun | sitasaun | surat pujian | 999999 |
-| 5255 | sítiu | sítiu | situs | 999999 |
-| 5256 | situasaun | situasaun | situasi | 999999 |
-| 5257 | sivíl | sivíl | sipil | 999999 |
-| 5258 | siʼa | siʼa | menyokong | 999999 |
-| 5259 | siʼak | siʼak | bersifat pemarah | 999999 |
-| 5260 | so'e | so'e | lempar | 136 |
-| 5261 | soallu | soallu | dari kayu | 999999 |
-| 5262 | sobre | sobre | diatas | 999999 |
-| 5263 | sobrepelís | sobrepelís | baju jubah | 999999 |
-| 5264 | sobrevive | sobrevive | menyelematkan nyawa | 999999 |
-| 5265 | sobrevivente | sobrevivente | yang selamat | 999999 |
-| 5266 | sobu | sobu | membongkar | 999999 |
-| 5267 | soe | soe | melempar | 999999 |
-| 5268 | soe-hela | soe-hela | meninggalkan | 999999 |
-| 5269 | sofre | sofre | mendapat | 999999 |
-| 5270 | soi | soi | memiliki | 999999 |
-| 5271 | soja | soja | kedelai | 999999 |
-| 5272 | soku | soku | pukulan | 999999 |
-| 5273 | soldadu | soldadu | prajurit | 999999 |
-| 5274 | soletra | soletra | menguraikan | 999999 |
-| 5275 | solidária | solidária | simpatik | 999999 |
-| 5276 | solidariedade | solidariedade | solidaritas | 999999 |
-| 5277 | solidáriu | solidáriu | simpatik | 999999 |
-| 5278 | solok | solok | kebahagiaan | 999999 |
-| 5279 | solor | solor | pulau di indonesia | 999999 |
-| 5280 | sombrelu | sombrelu | payung | 999999 |
-| 5281 | sombreru | sombreru | payung | 999999 |
-| 5282 | sombriña | sombriña | payung matahari | 999999 |
-| 5283 | son | son | mendengar | 999999 |
-| 5284 | sona | sona | menusuk | 999999 |
-| 5285 | sondajen | sondajen | penelitian | 999999 |
-| 5286 | soo | soo | menggonggong | 999999 |
-| 5287 | soor | soor | atap | 999999 |
-| 5288 | sopa | sopa | sup | 999999 |
-| 5289 | sori | sori | membela | 999999 |
-| 5290 | sorin | sorin | pihak | 999999 |
-| 5291 | soro | soro | memburu | 999999 |
-| 5292 | sorte | sorte | nasib | 999999 |
-| 5293 | soru | soru | menenun | 999999 |
-| 5294 | sorun | sorun | pinggang lawan | 999999 |
-| 5295 | sosa | sosa | membeli | 999999 |
-| 5296 | sosiál | sosiál | sosial | 999999 |
-| 5297 | sosialista | sosialista | sosialis | 999999 |
-| 5298 | sosializmu | sosializmu | sosial | 999999 |
-| 5299 | sosiedade | sosiedade | masyarakat | 999999 |
-| 5300 | sotake | sotake | logat | 999999 |
-| 5301 | soʼi | soʼi | berhak mendapat | 999999 |
-| 5302 | suar | suar | asap | 166 |
-| 5303 | subar | subar | menyembunyikan | 999999 |
-| 5304 | subjetiva | subjetiva | berdasar pokok | 999999 |
-| 5305 | subjetivu | subjetivu | berdasar pokok | 999999 |
-| 5306 | subkontrata | subkontrata | kontrak tambahan | 999999 |
-| 5307 | subkonxiénsia | subkonxiénsia | lubuk hati | 999999 |
-| 5308 | subkonxiente | subkonxiente | lubuk hati | 999999 |
-| 5309 | subliña | subliña | menekankan | 999999 |
-| 5310 | sublokatária | sublokatária | penyewa lagi | 999999 |
-| 5311 | sublokatáriu | sublokatáriu | penyewa lagi | 999999 |
-| 5312 | submarinu | submarinu | kapal selam | 999999 |
-| 5313 | suborna | suborna | menyogok | 999999 |
-| 5314 | subsídiu | subsídiu | subsidi | 999999 |
-| 5315 | substánsia | substánsia | zat | 999999 |
-| 5316 | substitui | substitui | pengganti | 999999 |
-| 5317 | substitutu | substitutu | mengganti | 999999 |
-| 5318 | subúrbiu | subúrbiu | bagian pinggir kota | 999999 |
-| 5319 | sudeste | sudeste | tenggara | 999999 |
-| 5320 | sudi | sudi | mengumpulkan | 999999 |
-| 5321 | sueka | sueka | swedia | 999999 |
-| 5322 | sueku | sueku | bahasa swedia | 999999 |
-| 5323 | suésia | suésia | swedia | 999999 |
-| 5324 | sufiksu | sufiksu | akhiran | 999999 |
-| 5325 | suhuk | suhuk | lekas marah | 999999 |
-| 5326 | sui | sui | menyisir | 999999 |
-| 5327 | suisa | suisa | swiss | 999999 |
-| 5328 | suisídiu | suisídiu | bunuh diri | 999999 |
-| 5329 | suisu | suisu | swiss | 999999 |
-| 5330 | sujeitu | sujeitu | pokok | 999999 |
-| 5331 | sujere | sujere | memberi kesan | 999999 |
-| 5332 | sujestaun | sujestaun | saran | 999999 |
-| 5333 | sukaer | sukaer | asam jawa | 999999 |
-| 5334 | sukat | sukat | mengukur | 999999 |
-| 5335 | suku | suku | menjahit | 999999 |
-| 5336 | súl | súl | selatan | 999999 |
-| 5337 | sula | sula | jerat | 999999 |
-| 5338 | sulafrikana | sulafrikana | afrika selatan | 999999 |
-| 5339 | sulafrikanu | sulafrikanu | afrika selatan | 999999 |
-| 5340 | suli | suli | alir | 144 |
-| 5341 | sunu | sunu | bakar | 169 |
-| 5342 | supera | supera | melebihi | 999999 |
-| 5343 | superfísie | superfísie | luas daerah | 999999 |
-| 5344 | superiór | superiór | tinggi | 999999 |
-| 5345 | superiora | superiora | biarawati unggul | 999999 |
-| 5346 | supervisór | supervisór | pengawas | 999999 |
-| 5347 | supervisora | supervisora | pengawas | 999999 |
-| 5348 | superviziona | superviziona | mengawasi | 999999 |
-| 5349 | supoin | supoin | mengira | 999999 |
-| 5350 | sura | sura | hitung | 139 |
-| 5351 | sura hamutuk | sura hamutuk | penjumlahan | 999999 |
-| 5352 | surat | surat | surat | 999999 |
-| 5353 | surat-tahan | surat-tahan | kertas | 999999 |
-| 5354 | surik | surik | emas | 999999 |
-| 5355 | suriname | suriname | suriname | 999999 |
-| 5356 | surpreza | surpreza | keheranan | 999999 |
-| 5357 | susar | susar | kesusahan | 999999 |
-| 5358 | susede | susede | berhasil | 999999 |
-| 5359 | susesu | susesu | sukses | 999999 |
-| 5360 | suspeita | suspeita | mencurigai | 999999 |
-| 5361 | susu | susu | payudara | 89 |
-| 5362 | susubeen | susubeen | susu | 999999 |
-| 5363 | susuk | susuk | nyamuk | 999999 |
-| 5364 | susun | susun | buah dada | 999999 |
-| 5365 | suta | suta | sutera | 999999 |
-| 5366 | suut | suut | meniup | 999999 |
-| 5367 | ta'uk | ta'uk | takut | 106 |
-| 5368 | taa | taa | memotong | 999999 |
-| 5369 | tabela | tabela | daftar angka | 999999 |
-| 5370 | tabelen | tabelen | bergantung | 999999 |
-| 5371 | tada | tada | menerima | 999999 |
-| 5372 | tadan | tadan | tanda | 999999 |
-| 5373 | tafii | tafii | meludahi | 999999 |
-| 5374 | tafou | tafou | meludahi | 999999 |
-| 5375 | tafui | tafui | ludah | 96 |
-| 5376 | tahan | tahan | daun | 999999 |
-| 5377 | tahu | tahu | lama lumpur | 999999 |
-| 5378 | tailandés | tailandés | thailand | 999999 |
-| 5379 | tailandésa | tailandésa | thailand | 999999 |
-| 5380 | tailándia | tailándia | thailand | 999999 |
-| 5381 | tais | tais | ikat | 999999 |
-| 5382 | taiwán | taiwán | taiwan | 999999 |
-| 5383 | taiwanés | taiwanés | taiwan | 999999 |
-| 5384 | taiwanésa | taiwanésa | taiwan | 999999 |
-| 5385 | taka | taka | menutup | 999999 |
-| 5386 | taka laran | taka laran | menutup | 999999 |
-| 5387 | takruik | takruik | tulang belakang | 999999 |
-| 5388 | taksi | taksi | taksi | 999999 |
-| 5389 | tala | tala | gong | 999999 |
-| 5390 | talas | talas | ubi | 999999 |
-| 5391 | talentu | talentu | bakat | 999999 |
-| 5392 | tali | tali | tali | 61 |
-| 5393 | tali-hun | tali-hun | pohon palem | 999999 |
-| 5394 | tali-kiik | tali-kiik | tali | 999999 |
-| 5395 | tali-oan | tali-oan | tali | 999999 |
-| 5396 | talin | talin | tali | 999999 |
-| 5397 | talun | talun | rumput | 999999 |
-| 5398 | tama | tama | masuk | 999999 |
-| 5399 | tama rai | tama rai | berburu | 999999 |
-| 5400 | tamañu | tamañu | ukuran | 999999 |
-| 5401 | tambór | tambór | gendang | 999999 |
-| 5402 | tamis | tamis | mencicipi | 999999 |
-| 5403 | tan | tan | lebih | 999999 |
-| 5404 | tanan | tanan | telanjang | 999999 |
-| 5405 | tanara | tanara | landasan | 999999 |
-| 5406 | tanba | tanba | karena | 206 |
-| 5407 | tanbasá | tanbasá | mengapa | 999999 |
-| 5408 | tane | tane | menyangga | 999999 |
-| 5409 | tanen | tanen | telapak tangan | 999999 |
-| 5410 | tanis | tanis | menangis | 999999 |
-| 5411 | tanke | tanke | tank | 999999 |
-| 5412 | tansá | tansá | mengapa | 999999 |
-| 5413 | tansaida | tansaida | mengapa | 999999 |
-| 5414 | tantu | tantu | sesungguhnya | 999999 |
-| 5415 | tanutuk | tanutuk | palu | 999999 |
-| 5416 | tara | tara | menggantungkan | 999999 |
-| 5417 | tarak | tarak | duri | 999999 |
-| 5418 | tarata | tarata | menghina | 999999 |
-| 5419 | tarde | tarde | terlambat | 999999 |
-| 5420 | tarefa | tarefa | tugas | 999999 |
-| 5421 | taru | taru | bertaruh | 999999 |
-| 5422 | tarutu | tarutu | riuh | 999999 |
-| 5423 | tasak | tasak | tajam | 191 |
-| 5424 | tasi | tasi | laut | 154 |
-| 5425 | tasi-balun | tasi-balun | luar negeri | 999999 |
-| 5426 | tasi-boot | tasi-boot | lautan | 999999 |
-| 5427 | tasi-feto | tasi-feto | utara | 999999 |
-| 5428 | tasi-ibun | tasi-ibun | pantai | 999999 |
-| 5429 | tasi-mane | tasi-mane | selatan | 999999 |
-| 5430 | tasi-maran | tasi-maran | air surut | 999999 |
-| 5431 | tasi-nakonu | tasi-nakonu | pasang tinggi | 999999 |
-| 5432 | tasi-tun | tasi-tun | air surut | 999999 |
-| 5433 | tata | tata | gigit | 94 |
-| 5434 | tatera | tatera | mengancam | 999999 |
-| 5435 | tátika | tátika | taktik | 999999 |
-| 5436 | tatoli | tatoli | mengutus | 999999 |
-| 5437 | tau | tau | menaruh | 999999 |
-| 5438 | tau tan | tau tan | menambahkan | 999999 |
-| 5439 | taxa | taxa | pajak | 999999 |
-| 5440 | taxu | taxu | wajan | 999999 |
-| 5441 | taʼan | taʼan | raga | 999999 |
-| 5442 | taʼe | taʼe | memukul | 999999 |
-| 5443 | taʼes | taʼes | filter | 999999 |
-| 5444 | taʼuk | taʼuk | takut | 999999 |
-| 5445 | teatru | teatru | gedung sandiwara | 999999 |
-| 5446 | tebe-bola | tebe-bola | sepak bola | 999999 |
-| 5447 | tebedai | tebedai | tarian perempuan | 999999 |
-| 5448 | tebes | tebes | benar | 999999 |
-| 5449 | tee-oan | tee-oan | usus | 999999 |
-| 5450 | tee-toos | tee-toos | sembelit | 999999 |
-| 5451 | teek | teek | usus besar | 999999 |
-| 5452 | teen | teen | tahi | 999999 |
-| 5453 | tehin | tehin | menjual | 999999 |
-| 5454 | tekladu | tekladu | papan tombol jari | 999999 |
-| 5455 | téknika | téknika | teknis | 999999 |
-| 5456 | tékniku | tékniku | teknis | 999999 |
-| 5457 | teknolojia | teknolojia | teknologi | 999999 |
-| 5458 | tela | tela | layar | 999999 |
-| 5459 | telefona | telefona | menelepon | 999999 |
-| 5460 | telefone | telefone | telepon | 999999 |
-| 5461 | telefonema | telefonema | panggilan telepon | 999999 |
-| 5462 | telejornál | telejornál | acara berita televisi | 999999 |
-| 5463 | telekomandu | telekomandu | kontrol terpencil | 999999 |
-| 5464 | telemovel | telemovel | ponsel | 999999 |
-| 5465 | teleskópiu | teleskópiu | teleskop | 999999 |
-| 5466 | televizaun | televizaun | televisi | 999999 |
-| 5467 | televizór | televizór | pesawat televisi | 999999 |
-| 5468 | tella | tella | genteng atap | 999999 |
-| 5469 | tema | tema | tema | 999999 |
-| 5470 | temi | temi | mengingat | 999999 |
-| 5471 | temperamentu | temperamentu | perangai | 999999 |
-| 5472 | temperatura | temperatura | panas | 999999 |
-| 5473 | temperus | temperus | bumbu makanan | 999999 |
-| 5474 | templu | templu | candi | 999999 |
-| 5475 | tempu | tempu | waktu | 999999 |
-| 5476 | tenda | tenda | tenda | 999999 |
-| 5477 | tendénsia | tendénsia | kecenderungan | 999999 |
-| 5478 | tene | tene | mengundang | 999999 |
-| 5479 | tenente | tenente | letnan | 999999 |
-| 5480 | tenis | tenis | tenis | 999999 |
-| 5481 | tenke | tenke | harus | 999999 |
-| 5482 | tensaun | tensaun | ketegangan | 999999 |
-| 5483 | tenta | tenta | menggoda | 999999 |
-| 5484 | teolojia | teolojia | ilmu agama | 999999 |
-| 5485 | teolójika | teolójika | yang mengenai agama | 999999 |
-| 5486 | teolójiku | teolójiku | yang mengenai agama | 999999 |
-| 5487 | teon | teon | bulu babi | 999999 |
-| 5488 | teoria | teoria | teori | 999999 |
-| 5489 | terapia | terapia | pengobatan | 999999 |
-| 5490 | teri | teri | memangkas | 999999 |
-| 5491 | termómetru | termómetru | ukuran panas | 999999 |
-| 5492 | termu | termu | masa | 999999 |
-| 5493 | territóriu | territóriu | daerah | 999999 |
-| 5494 | tersa | tersa | hari selasa | 999999 |
-| 5495 | tersa-feira | tersa-feira | hari selasa | 999999 |
-| 5496 | terseira | terseira | ketiga | 999999 |
-| 5497 | terseiru | terseiru | ketiga | 999999 |
-| 5498 | tersu | tersu | tasbih | 999999 |
-| 5499 | terus | terus | menderita | 999999 |
-| 5500 | tesi | tesi | memutus | 999999 |
-| 5501 | tesi lia | tesi lia | memutuskan | 999999 |
-| 5502 | testamentu | testamentu | surat wasiat | 999999 |
-| 5503 | testemuña | testemuña | saksi | 999999 |
-| 5504 | testemuñu | testemuñu | kesaksian | 999999 |
-| 5505 | testu | testu | tes | 999999 |
-| 5506 | tetak | tetak | memotong | 999999 |
-| 5507 | tetu | tetu | menimbang | 999999 |
-| 5508 | teze | teze | tesis | 999999 |
-| 5509 | tezouraria | tezouraria | keuangan | 999999 |
-| 5510 | tezouru | tezouru | harta benda | 999999 |
-| 5511 | teʼin | teʼin | memasak | 999999 |
-| 5512 | tian | tian | bibi | 999999 |
-| 5513 | tiba | tiba | menyumbat | 999999 |
-| 5514 | tigre | tigre | harimau | 999999 |
-| 5515 | tiha | tiha | mengambil | 999999 |
-| 5516 | tiha-naʼin | tiha-naʼin | nelayan | 999999 |
-| 5517 | tilun | tilun | telinga | 73 |
-| 5518 | tilun-diuk | tilun-diuk | tuli | 999999 |
-| 5519 | tilun-hun | tilun-hun | pelipis | 999999 |
-| 5520 | tilun-teen | tilun-teen | tahi telinga | 999999 |
-| 5521 | timir | timir | dagu | 999999 |
-| 5522 | timis | timis | mencicipi | 999999 |
-| 5523 | timór | timór | negara timor | 999999 |
-| 5524 | timór loromonu | timór loromonu | timor barat | 999999 |
-| 5525 | timór lorosa'e | timór lorosa'e | timor timur | 999999 |
-| 5526 | timór lorosaʼe | timór lorosaʼe | timor leste | 999999 |
-| 5527 | timór lorosa’e | timór lorosa’e | timor timur | 999999 |
-| 5528 | timoroan | timoroan | orang timor | 999999 |
-| 5529 | timur | timur | dari timor | 999999 |
-| 5530 | tinan | tinan | tahun | 179 |
-| 5531 | tinta | tinta | tinta | 999999 |
-| 5532 | tintu | tintu | anggur merah | 999999 |
-| 5533 | típika | típika | khas | 999999 |
-| 5534 | típiku | típiku | khas | 999999 |
-| 5535 | tipu | tipu | jenis | 999999 |
-| 5536 | tiran | tiran | tiram | 999999 |
-| 5537 | tiras | tiras | pita | 999999 |
-| 5538 | tiru | tiru | tembakan | 999999 |
-| 5539 | titia | titia | bibi | 999999 |
-| 5540 | títulu | títulu | gelar | 999999 |
-| 5541 | tiun | tiun | paman | 999999 |
-| 5542 | to'o | to'o | sampai | 999999 |
-| 5543 | toalla | toalla | lap | 999999 |
-| 5544 | toba | toba | baring | 123 |
-| 5545 | toba-dukur | toba-dukur | tidur | 999999 |
-| 5546 | toba-fatin | toba-fatin | ranjang | 999999 |
-| 5547 | tobah | tobah | darah | 999999 |
-| 5548 | tobi | tobi | kamar | 999999 |
-| 5549 | tobin | tobin | pasir | 999999 |
-| 5550 | tobos | tobos | lurus | 999999 |
-| 5551 | todan | todan | berat | 31 |
-| 5552 | tohu | tohu | tebu | 999999 |
-| 5553 | toka | toka | bermain | 999999 |
-| 5554 | tókiu | tókiu | tokyo | 999999 |
-| 5555 | toko | toko | toko | 999999 |
-| 5556 | tokodede | tokodede | bahasa daerah timor | 999999 |
-| 5557 | tokon | tokon | ratus ribu | 999999 |
-| 5558 | tolan | tolan | menelan | 999999 |
-| 5559 | toldu | toldu | rumah | 999999 |
-| 5560 | toleránsia | toleránsia | toleransi | 999999 |
-| 5561 | tolok | tolok | menolong | 999999 |
-| 5562 | tolu | tolu | tiga | 24 |
-| 5563 | tolun | tolun | telur | 999999 |
-| 5564 | tolunulu | tolunulu | tiga puluh | 999999 |
-| 5565 | tomak | tomak | besok | 999999 |
-| 5566 | toman | toman | membiasakan | 999999 |
-| 5567 | tomate | tomate | buah tomat | 999999 |
-| 5568 | tonél | tonél | tong | 999999 |
-| 5569 | tonka | tonka | menyangga | 999999 |
-| 5570 | toos | toos | beku | 145 |
-| 5571 | torneira | torneira | keran | 999999 |
-| 5572 | torrada | torrada | roti panggang | 999999 |
-| 5573 | torre | torre | menara | 999999 |
-| 5574 | torsida | torsida | sumbu | 999999 |
-| 5575 | tortura | tortura | penyiksaan | 999999 |
-| 5576 | totál | totál | seluruh | 999999 |
-| 5577 | toukadebañu | toukadebañu | topi mandi dus | 999999 |
-| 5578 | toukadór | toukadór | meja rias | 999999 |
-| 5579 | toʼo | toʼo | sampai | 999999 |
-| 5580 | toʼok | toʼok | mungkin | 999999 |
-| 5581 | toʼos | toʼos | ladang | 999999 |
-| 5582 | toʼos-naʼin | toʼos-naʼin | petani | 999999 |
-| 5583 | traballadór | traballadór | yang bekerja keras | 999999 |
-| 5584 | traballadora | traballadora | yang bekerja keras | 999999 |
-| 5585 | traballista | traballista | buruh | 999999 |
-| 5586 | tradisaun | tradisaun | tradisi | 999999 |
-| 5587 | tradusaun | tradusaun | terjemahan | 999999 |
-| 5588 | tradutór | tradutór | alih bahasa | 999999 |
-| 5589 | tradutora | tradutora | alih bahasa | 999999 |
-| 5590 | traidór | traidór | pengkhianat | 999999 |
-| 5591 | traisaun | traisaun | pengkhianatan | 999999 |
-| 5592 | trajédia | trajédia | lakon sedih | 999999 |
-| 5593 | trajika | trajika | tragis | 999999 |
-| 5594 | trajiku | trajiku | tragis | 999999 |
-| 5595 | trankuila | trankuila | tenang | 999999 |
-| 5596 | trankuilu | trankuilu | tenang | 999999 |
-| 5597 | transforma | transforma | mengubah | 999999 |
-| 5598 | transformasaun | transformasaun | perubahan | 999999 |
-| 5599 | transfuzaun | transfuzaun | pemindahan | 999999 |
-| 5600 | transfuzaun-raan | transfuzaun-raan | transfusi darah | 999999 |
-| 5601 | transparente | transparente | tembus cahaya | 999999 |
-| 5602 | transporte | transporte | pengangkutan | 999999 |
-| 5603 | tranzmigra | tranzmigra | berpindah | 999999 |
-| 5604 | tranzmigrante | tranzmigrante | transmigran | 999999 |
-| 5605 | tranzmigrasaun | tranzmigrasaun | transmigrasi | 999999 |
-| 5606 | tranzmisaun | tranzmisaun | transmisi | 999999 |
-| 5607 | trasa | trasa | menemukan | 999999 |
-| 5608 | trata | trata | memperlakukan | 999999 |
-| 5609 | tratadu | tratadu | perjanjian | 999999 |
-| 5610 | trauma | trauma | luka berat | 999999 |
-| 5611 | travaun | travaun | rem | 999999 |
-| 5612 | trégua | trégua | gencatan senjata | 999999 |
-| 5613 | treina | treina | melatih | 999999 |
-| 5614 | treinadór | treinadór | pelatih | 999999 |
-| 5615 | treinadora | treinadora | pelatih | 999999 |
-| 5616 | treinu | treinu | latihan | 999999 |
-| 5617 | trexu | trexu | bagian | 999999 |
-| 5618 | triángulu | triángulu | segitiga | 999999 |
-| 5619 | tribuna | tribuna | mimbar | 999999 |
-| 5620 | tribunál | tribunál | pengadilan | 999999 |
-| 5621 | tributa | tributa | penghormatan | 999999 |
-| 5622 | tributavel | tributavel | diakibatkan oleh | 999999 |
-| 5623 | trikota | trikota | merajut | 999999 |
-| 5624 | tripulasaun | tripulasaun | awak | 999999 |
-| 5625 | triste | triste | sedih | 999999 |
-| 5626 | tristeza | tristeza | kesedihan | 999999 |
-| 5627 | troka | troka | receh | 999999 |
-| 5628 | troku | troku | uang kecil | 999999 |
-| 5629 | trombeta | trombeta | terompet | 999999 |
-| 5630 | tropa | tropa | pasukan | 999999 |
-| 5631 | tropikál | tropikál | garis balik | 999999 |
-| 5632 | truke | truke | alat | 999999 |
-| 5633 | tu'ur | tu'ur | duduk ( action | 124 |
-| 5634 | tua | tua | anggur | 999999 |
-| 5635 | tua-mutin | tua-mutin | anggur | 999999 |
-| 5636 | tua-siin | tua-siin | cuka | 999999 |
-| 5637 | tua-uvas | tua-uvas | anggur | 999999 |
-| 5638 | tuaca | tuaca | anggur | 999999 |
-| 5639 | tuak | tuak | anggur | 999999 |
-| 5640 | tuan | tuan | lama | 184 |
-| 5641 | tuba | tuba | mendaki pohon palem | 999999 |
-| 5642 | tuba rai | tuba rai | melawan | 999999 |
-| 5643 | tubaraun | tubaraun | ikan hiu | 999999 |
-| 5644 | tubérkulu | tubérkulu | akar umbi | 999999 |
-| 5645 | tubu | tubu | pipa | 999999 |
-| 5646 | tubuk | tubuk | pucuk | 999999 |
-| 5647 | tuda | tuda | melempar | 999999 |
-| 5648 | tudik | tudik | pisau | 999999 |
-| 5649 | tudik-tahan | tudik-tahan | mata pisau | 999999 |
-| 5650 | tudón | tudón | topi | 999999 |
-| 5651 | tufaun | tufaun | topan | 999999 |
-| 5652 | tuhin | tuhin | alarm | 999999 |
-| 5653 | tuir | tuir | mengikuti | 999999 |
-| 5654 | tuir aviaun | tuir aviaun | pos udara | 999999 |
-| 5655 | tuirbá | tuirbá | kemudian | 999999 |
-| 5656 | tuirmai | tuirmai | kemudian | 999999 |
-| 5657 | tuituir | tuituir | selalu | 999999 |
-| 5658 | tukir | tukir | memanggang di bambu | 999999 |
-| 5659 | tuku tuur | tuku tuur | berlutut | 999999 |
-| 5660 | tulun | tulun | menolong | 999999 |
-| 5661 | tun | tun | turun | 999999 |
-| 5662 | tun-saʼe | tun-saʼe | turun | 999999 |
-| 5663 | tuna | tuna | ikan belut | 999999 |
-| 5664 | tuni | tuni | mengeruk | 999999 |
-| 5665 | tunis | tunis | kacang timur | 999999 |
-| 5666 | tunízia | tunízia | tunisia | 999999 |
-| 5667 | tunizina | tunizina | tunisia | 999999 |
-| 5668 | tunizinu | tunizinu | tunisia | 999999 |
-| 5669 | tunu | tunu | memanggang | 999999 |
-| 5670 | turista | turista | turis | 999999 |
-| 5671 | turka | turka | turki | 999999 |
-| 5672 | turkia | turkia | turki | 999999 |
-| 5673 | turku | turku | bahasa turki | 999999 |
-| 5674 | turu | turu | menetes | 999999 |
-| 5675 | tusan | tusan | utang | 999999 |
-| 5676 | tutan | tutan | menghubungkan | 999999 |
-| 5677 | tutun | tutun | puncak | 999999 |
-| 5678 | tutur | tutur | menjunjung | 999999 |
-| 5679 | tuu | tuu | menusuk | 999999 |
-| 5680 | tuur | tuur | duduk | 999999 |
-| 5681 | tuur-fatin | tuur-fatin | tempat tinggal | 999999 |
-| 5682 | tɔ́lu | tɔ́lu | tiga | 999999 |
-| 5683 | ualo | ualo | delapan | 999999 |
-| 5684 | ualu | ualu | delapan | 999999 |
-| 5685 | ualunulu | ualunulu | delapan puluh | 999999 |
-| 5686 | uat | uat | pembuluh balik | 999999 |
-| 5687 | udan | udan | hujan | 151 |
-| 5688 | udan-boot | udan-boot | musim dingin | 999999 |
-| 5689 | udan-rihik | udan-rihik | gerimis | 999999 |
-| 5690 | udan-turun | udan-turun | rintik hujan | 999999 |
-| 5691 | ufak | ufak | tumpul | 999999 |
-| 5692 | uganda | uganda | uganda | 999999 |
-| 5693 | ugandés | ugandés | uganda | 999999 |
-| 5694 | ugandésa | ugandésa | uganda | 999999 |
-| 5695 | uhar | uhar | kulit padi | 999999 |
-| 5696 | uit | uit | sedikit | 999999 |
-| 5697 | uitoan | uitoan | sedikit | 999999 |
-| 5698 | uitoan de'it | uitoan de'it | sedikit | 20 |
-| 5699 | ukránia | ukránia | ukraina | 999999 |
-| 5700 | ukraniana | ukraniana | ukraina | 999999 |
-| 5701 | ukranianu | ukranianu | ukraina | 999999 |
-| 5702 | ukun | ukun | pemerintah | 999999 |
-| 5703 | ukun rai | ukun rai | pemerintah | 999999 |
-| 5704 | ukun rasik an | ukun rasik an | kemerdekaan | 999999 |
-| 5705 | ukun-bandu | ukun-bandu | larangan | 999999 |
-| 5706 | ukun-fuan | ukun-fuan | peraturan | 999999 |
-| 5707 | ukun-laek | ukun-laek | sembrono | 999999 |
-| 5708 | ukun-naʼin | ukun-naʼin | raja | 999999 |
-| 5709 | ular | ular | cacing | 999999 |
-| 5710 | úlsera | úlsera | ulat bulu | 999999 |
-| 5711 | ultrapasa | ultrapasa | menyusul | 999999 |
-| 5712 | uluk | uluk | dulu | 999999 |
-| 5713 | ulun | ulun | kepala | 72 |
-| 5714 | ulun-aat | ulun-aat | penjahat | 999999 |
-| 5715 | ulun-boot | ulun-boot | pemimpin | 999999 |
-| 5716 | ulun-fatuk | ulun-fatuk | kepala | 999999 |
-| 5717 | ulun-molik | ulun-molik | botak | 999999 |
-| 5718 | ulun-moras | ulun-moras | sakit kepala | 999999 |
-| 5719 | ulun-ruin | ulun-ruin | tempurung kepala | 999999 |
-| 5720 | ulun-toos | ulun-toos | tegar | 999999 |
-| 5721 | uma | uma | rumah | 999999 |
-| 5722 | uma korreiu | uma korreiu | kantor pos | 999999 |
-| 5723 | uma kreda | uma kreda | gereja | 999999 |
-| 5724 | uma-han | uma-han | rumah makan | 999999 |
-| 5725 | uma-kain | uma-kain | keluarga | 999999 |
-| 5726 | uma-kakuluk | uma-kakuluk | atap | 999999 |
-| 5727 | uma-kreda | uma-kreda | gereja | 999999 |
-| 5728 | uma-laran | uma-laran | rumah tangga | 999999 |
-| 5729 | uma-lulik | uma-lulik | rumah adat | 999999 |
-| 5730 | uma-moras | uma-moras | rumah sakit | 999999 |
-| 5731 | uma-naʼin | uma-naʼin | tuan rumah | 999999 |
-| 5732 | umakain | umakain | keluarga | 999999 |
-| 5733 | uman | uman | rumah | 999999 |
-| 5734 | umana | umana | manusia | 999999 |
-| 5735 | umanidade | umanidade | umat manusia | 999999 |
-| 5736 | umanu | umanu | manusia | 999999 |
-| 5737 | umpa | umpa | umpan | 999999 |
-| 5738 | unar | unar | sumsum | 999999 |
-| 5739 | úngara | úngara | hungaria | 999999 |
-| 5740 | úngaru | úngaru | bahasa hungaria | 999999 |
-| 5741 | ungria | ungria | hungaria | 999999 |
-| 5742 | uniaun | uniaun | uni | 999999 |
-| 5743 | uniaun europeia | uniaun europeia | uni eropa | 999999 |
-| 5744 | unidade | unidade | persatuan | 999999 |
-| 5745 | unidu | unidu | bersatu | 999999 |
-| 5746 | unifika | unifika | mempersatukan | 999999 |
-| 5747 | unifikasaun | unifikasaun | penggabungan | 999999 |
-| 5748 | uniforme | uniforme | yang sama | 999999 |
-| 5749 | unilaterál | unilaterál | secara sepihak | 999999 |
-| 5750 | universál | universál | sedunia | 999999 |
-| 5751 | universidade | universidade | universitas | 999999 |
-| 5752 | universitária | universitária | universitas | 999999 |
-| 5753 | universitáriu | universitáriu | universitas | 999999 |
-| 5754 | universu | universu | alam semesta | 999999 |
-| 5755 | urániu | urániu | uranium | 999999 |
-| 5756 | urbana | urbana | kota | 999999 |
-| 5757 | urbanu | urbanu | kota | 999999 |
-| 5758 | urjénsia | urjénsia | keadaan mendesak | 999999 |
-| 5759 | urjente | urjente | mendesak | 999999 |
-| 5760 | ursiñu | ursiñu | boneka beruang | 999999 |
-| 5761 | ursu | ursu | beruang | 999999 |
-| 5762 | uruguai | uruguai | uruguay | 999999 |
-| 5763 | util | util | berguna | 999999 |
-| 5764 | utilidade | utilidade | keperluan | 999999 |
-| 5765 | utiliza | utiliza | menggunakan | 999999 |
-| 5766 | utilizasaun | utilizasaun | penggunaan | 999999 |
-| 5767 | utu | utu | kutu | 999999 |
-| 5768 | utu-tolun | utu-tolun | telur kutu | 999999 |
-| 5769 | utur | utur | lapuk | 999999 |
-| 5770 | uu | uu | ikan hiu | 999999 |
-| 5771 | uut | uut | tepung | 999999 |
-| 5772 | uvas | uvas | buah anggur | 999999 |
-| 5773 | uza | uza | menggunakan | 999999 |
-| 5774 | vadiu | vadiu | orang gelandangan | 999999 |
-| 5775 | vagaun | vagaun | kereta | 999999 |
-| 5776 | vale | vale | berharga | 999999 |
-| 5777 | validade | validade | kebenaran | 999999 |
-| 5778 | válidu | válidu | benar | 999999 |
-| 5779 | valoriza | valoriza | berharga | 999999 |
-| 5780 | válvula | válvula | katup | 999999 |
-| 5781 | vandalizmu | vandalizmu | perusakan | 999999 |
-| 5782 | vándalu | vándalu | perusak | 999999 |
-| 5783 | vantajen | vantajen | keuntungan | 999999 |
-| 5784 | vanuatu | vanuatu | vanuatu | 999999 |
-| 5785 | vapór | vapór | asap | 999999 |
-| 5786 | varanda | varanda | serambi | 999999 |
-| 5787 | variedade | variedade | macam | 999999 |
-| 5788 | varíola | varíola | cacar | 999999 |
-| 5789 | varisela | varisela | cacar air | 999999 |
-| 5790 | vasina | vasina | vaksin | 999999 |
-| 5791 | vatikanu | vatikanu | vatikan | 999999 |
-| 5792 | veíkulu | veíkulu | kendaraan | 999999 |
-| 5793 | vejetariana | vejetariana | vegetarian | 999999 |
-| 5794 | vejetarianu | vejetarianu | vegetarian | 999999 |
-| 5795 | vela-ignisaun | vela-ignisaun | busi | 999999 |
-| 5796 | velosidade | velosidade | kecepatan | 999999 |
-| 5797 | venenu | venenu | racun | 999999 |
-| 5798 | venezuela | venezuela | venezuela | 999999 |
-| 5799 | venezuelana | venezuelana | venezuela | 999999 |
-| 5800 | venezuelanu | venezuelanu | venezuela | 999999 |
-| 5801 | ventuiña | ventuiña | kipas | 999999 |
-| 5802 | verde | verde | hijau | 173 |
-| 5803 | vernís | vernís | lapisan | 999999 |
-| 5804 | versaun | versaun | versi | 999999 |
-| 5805 | versu | versu | ayat | 999999 |
-| 5806 | vés | vés | waktu | 999999 |
-| 5807 | vestidu | vestidu | pakaian | 999999 |
-| 5808 | veterinária | veterinária | dokter hewan | 999999 |
-| 5809 | veterináriu | veterináriu | dokter hewan | 999999 |
-| 5810 | viajen | viajen | perjalanan | 999999 |
-| 5811 | viasakra | viasakra | jalan salib | 999999 |
-| 5812 | vibrasaun | vibrasaun | getaran | 999999 |
-| 5813 | vida | vida | kehidupan | 999999 |
-| 5814 | vídeo | vídeo | video | 999999 |
-| 5815 | vidru | vidru | serat gelas | 999999 |
-| 5816 | vidru-tahan | vidru-tahan | kaca gelas | 999999 |
-| 5817 | viela | viela | gang | 999999 |
-| 5818 | vietname | vietname | vietnam | 999999 |
-| 5819 | vietnamita | vietnamita | bahasa vietnam | 999999 |
-| 5820 | vila | vila | kota | 999999 |
-| 5821 | vinga | vinga | menuntut bela | 999999 |
-| 5822 | vingansa | vingansa | pembalasan dendam | 999999 |
-| 5823 | viníl | viníl | vinyl | 999999 |
-| 5824 | viola | viola | biola alto | 999999 |
-| 5825 | violasaun | violasaun | pelanggaran | 999999 |
-| 5826 | violénsia | violénsia | kekerasan | 999999 |
-| 5827 | violenta | violenta | keras | 999999 |
-| 5828 | violentu | violentu | keras | 999999 |
-| 5829 | vírgula | vírgula | koma | 999999 |
-| 5830 | virjen | virjen | perawan | 999999 |
-| 5831 | virtuál | virtuál | sebetulnya | 999999 |
-| 5832 | virtude | virtude | kebaikan | 999999 |
-| 5833 | virus | virus | virus | 999999 |
-| 5834 | viseprezidente | viseprezidente | wakil presiden | 999999 |
-| 5835 | vísiu | vísiu | sifat buruk | 999999 |
-| 5836 | vista | vista | pemandangan | 999999 |
-| 5837 | vistu | vistu | visa | 999999 |
-| 5838 | vitál | vitál | hidup | 999999 |
-| 5839 | vitamina | vitamina | vitamin | 999999 |
-| 5840 | vítima | vítima | korban | 999999 |
-| 5841 | vitória | vitória | kemenangan | 999999 |
-| 5842 | viva | viva | hidup | 999999 |
-| 5843 | vizaun | vizaun | penglihatan | 999999 |
-| 5844 | viziña | viziña | tetangga | 999999 |
-| 5845 | viziñu | viziñu | tetangga | 999999 |
-| 5846 | vizita | vizita | mengunjungi | 999999 |
-| 5847 | vizitante | vizitante | pengunjung | 999999 |
-| 5848 | vogál | vogál | huruf hidup | 999999 |
-| 5849 | vokál | vokál | suara | 999999 |
-| 5850 | vokasaun | vokasaun | pekerjaan | 999999 |
-| 5851 | vokasionál | vokasionál | kejuruan | 999999 |
-| 5852 | volante | volante | roda setir | 999999 |
-| 5853 | voleiból | voleiból | bola voli | 999999 |
-| 5854 | volt | volt | pol | 999999 |
-| 5855 | volta | volta | kembalinya | 999999 |
-| 5856 | volume | volume | volume | 999999 |
-| 5857 | voluntária | voluntária | sukarela | 999999 |
-| 5858 | voluntáriu | voluntáriu | sukarela | 999999 |
-| 5859 | vontade | vontade | kemauan | 999999 |
-| 5860 | vota | vota | memberikan suara | 999999 |
-| 5861 | votante | votante | pemberi suara | 999999 |
-| 5862 | votasaun | votasaun | pemungutan suara | 999999 |
-| 5863 | votu | votu | suara | 999999 |
-| 5864 | vou | vou | penerbangan | 999999 |
-| 5865 | vulgár | vulgár | kasar | 999999 |
-| 5866 | wainhira | wainhira | kapan | 999999 |
-| 5867 | walu | walu | delapan | 999999 |
-| 5868 | we | we | air | 999999 |
-| 5869 | wee | wee | air | 999999 |
-| 5870 | ween | ween | yang cair | 999999 |
-| 5871 | xá | xá | teh · ca | 999999 |
-| 5872 | xadrés | xadrés | catur | 999999 |
-| 5873 | xampó | xampó | pencuci rambut | 999999 |
-| 5874 | xanfaradu | xanfaradu | busuk | 999999 |
-| 5875 | xanse | xanse | kesempatan | 999999 |
-| 5876 | xanselér | xanselér | ketua | 999999 |
-| 5877 | xantajen | xantajen | nyanyian | 999999 |
-| 5878 | xapa | xapa | pelat nama | 999999 |
-| 5879 | xapeu | xapeu | topi | 999999 |
-| 5880 | xarope | xarope | sirop | 999999 |
-| 5881 | xateia | xateia | menggangu | 999999 |
-| 5882 | xave | xave | kunci | 999999 |
-| 5883 | xave-ignisaun | xave-ignisaun | kunci kontak | 999999 |
-| 5884 | xave-metin | xave-metin | mengunci | 999999 |
-| 5885 | xaveiru | xaveiru | jaringan kunci | 999999 |
-| 5886 | xefe | xefe | kepala | 999999 |
-| 5887 | xeka | xeka | ceko | 999999 |
-| 5888 | xeke | xeke | cek | 999999 |
-| 5889 | xeku | xeku | bahasa ceko | 999999 |
-| 5890 | xikra | xikra | cangkir | 999999 |
-| 5891 | xile | xile | chili | 999999 |
-| 5892 | xilena | xilena | chili | 999999 |
-| 5893 | xilenu | xilenu | chili | 999999 |
-| 5894 | xina | xina | cina | 999999 |
-| 5895 | xina-uma | xina-uma | toko | 999999 |
-| 5896 | xinelus | xinelus | sandal | 999999 |
-| 5897 | xinés | xinés | cina | 999999 |
-| 5898 | xinésa | xinésa | cina | 999999 |
-| 5899 | xipre | xipre | siprus | 999999 |
-| 5900 | xipriota | xipriota | orang siprus | 999999 |
-| 5901 | xofér | xofér | sopir | 999999 |
-| 5902 | xoka | xoka | mengejutkan | 999999 |
-| 5903 | xokante | xokante | yang mengejutkan | 999999 |
-| 5904 | xoklate | xoklate | cokelat | 999999 |
-| 5905 | xokolate | xokolate | cokelat | 999999 |
-| 5906 | xourisu | xourisu | sosis | 999999 |
-| 5907 | xumasu | xumasu | bantal | 999999 |
-| 5908 | xumingál | xumingál | permen karet | 999999 |
-| 5909 | xupeta | xupeta | dot bayi | 999999 |
-| 5910 | xuveiru | xuveiru | mandi air dus | 999999 |
-| 5911 | zeladór | zeladór | jaga | 999999 |
-| 5912 | zelándia foun | zelándia foun | selandia baru | 999999 |
-| 5913 | zero | zero | kosong | 999999 |
-| 5914 | zimbabué | zimbabué | zimbabwe | 999999 |
-| 5915 | zinku | zinku | timah sari | 999999 |
-| 5916 | zona | zona | daerah | 999999 |
+| 3748 | maka | maka | laki-laki | 3 |
+| 3749 | makaense | makaense | orang macau | 999999 |
+| 3750 | makaer | makaer | mandor | 999999 |
+| 3751 | makaku | makaku | monyet | 999999 |
+| 3752 | makalero | makalero | bahasa daerah | 999999 |
+| 3753 | makasár | makasár | makasar | 999999 |
+| 3754 | makau | makau | macau | 999999 |
+| 3755 | makaʼas | makaʼas | kuat | 999999 |
+| 3756 | makdadi | makdadi | timbal | 999999 |
+| 3757 | makdunik | makdunik | pemburu | 999999 |
+| 3758 | makfahek | makfahek | distributor | 999999 |
+| 3759 | makfasek | makfasek | tukang cuci | 999999 |
+| 3760 | makfasek-parabriza | makfasek-parabriza | kipas kaca mobil | 999999 |
+| 3761 | makikit | makikit | elang | 999999 |
+| 3762 | mákina | mákina | mesin | 999999 |
+| 3763 | mákina-fotografia | mákina-fotografia | kamera foto | 999999 |
+| 3764 | mákina-suku | mákina-suku | mesin jahit | 999999 |
+| 3765 | maklokek | maklokek | pembuka | 999999 |
+| 3766 | makribit | makribit | merasa benci | 999999 |
+| 3767 | makroekonómika | makroekonómika | makroekonomi | 999999 |
+| 3768 | maksalak | maksalak | orang yang berdosa | 999999 |
+| 3769 | maksaran | maksaran | pengkhianat | 999999 |
+| 3770 | maksatan | maksatan | pelindung | 999999 |
+| 3771 | maksemok | maksemok | penerbang | 999999 |
+| 3772 | maksoik | maksoik | kaya | 999999 |
+| 3773 | maksorik | maksorik | pelindung | 999999 |
+| 3774 | maksorin | maksorin | ginjal | 999999 |
+| 3775 | makteris | makteris | burung elang | 999999 |
+| 3776 | malae | malae | asing | 999999 |
+| 3777 | malae oan | malae oan | orang asing | 999999 |
+| 3778 | malae-metan | malae-metan | orang hitam | 999999 |
+| 3779 | malahuk | malahuk | kelabu | 999999 |
+| 3780 | malaikat | malaikat | hantu | 999999 |
+| 3781 | malaiu | malaiu | orang melayu | 999999 |
+| 3782 | malandra | malandra | malas | 999999 |
+| 3783 | malandru | malandru | malas | 999999 |
+| 3784 | malária | malária | malaria | 999999 |
+| 3785 | malázia | malázia | malaysia | 999999 |
+| 3786 | maláziu | maláziu | bahasa melayu | 999999 |
+| 3787 | maldoza | maldoza | kasar | 999999 |
+| 3788 | maldozu | maldozu | kasar | 999999 |
+| 3789 | maledukada | maledukada | kasar | 999999 |
+| 3790 | maledukadu | maledukadu | kasar | 999999 |
+| 3791 | malgaxe | malgaxe | orang madagaskar | 999999 |
+| 3792 | maliboo | maliboo | burung bangau | 999999 |
+| 3793 | malirin | malirin | dingin | 181 |
+| 3794 | malisan | malisan | menghindari | 999999 |
+| 3795 | malkriada | malkriada | tidak sopan | 999999 |
+| 3796 | malkriadu | malkriadu | tidak sopan | 999999 |
+| 3797 | malta | malta | malta | 999999 |
+| 3798 | malte | malte | gandum terendam air | 999999 |
+| 3799 | maltés | maltés | malta | 999999 |
+| 3800 | malteza | malteza | malta | 999999 |
+| 3801 | malu | malu | saling | 999999 |
+| 3802 | maluk | maluk | teman | 999999 |
+| 3803 | maluku | maluku | maluku | 999999 |
+| 3804 | malus | malus | sirih | 999999 |
+| 3805 | mamá | mamá | bu | 999999 |
+| 3806 | mamar | mamar | lunak | 999999 |
+| 3807 | mambae | mambae | bahasa daerah | 999999 |
+| 3808 | mameran | mameran | kilat | 999999 |
+| 3809 | mamíferu | mamíferu | binatang menyusui | 999999 |
+| 3810 | mamiik | mamiik | kandung kencing | 999999 |
+| 3811 | mamuk | mamuk | tumpul | 192 |
+| 3812 | maña | maña | kecerdikan | 999999 |
+| 3813 | manamanas | manamanas | dengan emosi | 999999 |
+| 3814 | manán | manán | memenangkan | 999999 |
+| 3815 | manas | manas | hangat | 180 |
+| 3816 | mandamentu | mandamentu | firman | 999999 |
+| 3817 | mandiik | mandiik | pengunjung | 999999 |
+| 3818 | manduku | manduku | katak | 999999 |
+| 3819 | mane | mane | lelaki | 37 |
+| 3820 | mane uma-laran | mane uma-laran | pelayan | 999999 |
+| 3821 | mane-aman | mane-aman | berani | 999999 |
+| 3822 | mane-faluk | mane-faluk | duda | 999999 |
+| 3823 | mane-foun | mane-foun | menantu lelaki | 999999 |
+| 3824 | mane-klosan | mane-klosan | gadis | 999999 |
+| 3825 | maneira | maneira | cara | 999999 |
+| 3826 | manek | manek | jantan | 999999 |
+| 3827 | manekín | manekín | boneka pajangan | 999999 |
+| 3828 | mangoña | mangoña | pertengkaran | 999999 |
+| 3829 | manifestante | manifestante | demonstran | 999999 |
+| 3830 | manifestasaun | manifestasaun | demonstrasi | 999999 |
+| 3831 | manikómiu | manikómiu | rumah sakit jiwa | 999999 |
+| 3832 | maninga | maninga | persona | 999999 |
+| 3833 | manko | manko | mangkuk | 999999 |
+| 3834 | manobra | manobra | muslihat | 999999 |
+| 3835 | mañoza | mañoza | licik | 999999 |
+| 3836 | mañozu | mañozu | licik | 999999 |
+| 3837 | manteiga | manteiga | mentega | 999999 |
+| 3838 | mantén | mantén | memelihara | 999999 |
+| 3839 | manu | manu | burung | 999999 |
+| 3840 | manu-ain | manu-ain | kurir | 999999 |
+| 3841 | manu-aman | manu-aman | ayam jantan | 999999 |
+| 3842 | manu-fuik | manu-fuik | burung | 999999 |
+| 3843 | manu-fulun | manu-fulun | bulu | 999999 |
+| 3844 | manu-inan | manu-inan | ayam betina | 999999 |
+| 3845 | manu-kakaluk | manu-kakaluk | sekawan | 999999 |
+| 3846 | manu-knuuk | manu-knuuk | sarang | 999999 |
+| 3847 | manu-liin | manu-liin | burung pipit | 999999 |
+| 3848 | manu-oan | manu-oan | burung | 999999 |
+| 3849 | manu-rade | manu-rade | burung | 46 |
+| 3850 | manu-tolun | manu-tolun | telur | 67 |
+| 3851 | manuskritu | manuskritu | naskah | 999999 |
+| 3852 | mapa | mapa | peta | 999999 |
+| 3853 | maran | maran | kering | 195 |
+| 3854 | maravilla | maravilla | keajaiban | 999999 |
+| 3855 | maravilloza | maravilloza | ajaib | 999999 |
+| 3856 | maravillozu | maravillozu | ajaib | 999999 |
+| 3857 | marfín | marfín | gading | 999999 |
+| 3858 | mariña | mariña | angkatan laut | 999999 |
+| 3859 | mariñeiru | mariñeiru | pelaut | 999999 |
+| 3860 | marka | marka | jenis | 999999 |
+| 3861 | markadór | markadór | papan angka | 999999 |
+| 3862 | maromak | maromak | tuhan | 999999 |
+| 3863 | marrokina | marrokina | maroko | 999999 |
+| 3864 | marrokinu | marrokinu | maroko | 999999 |
+| 3865 | marrokus | marrokus | maroko | 999999 |
+| 3866 | marsu | marsu | maret | 999999 |
+| 3867 | martelu | martelu | palu | 999999 |
+| 3868 | martir | martir | syahid | 999999 |
+| 3869 | mas | mas | tapi | 999999 |
+| 3870 | masajen | masajen | pijat | 999999 |
+| 3871 | masakre | masakre | pembunuhan | 999999 |
+| 3872 | masán | masán | apel | 999999 |
+| 3873 | masin | masin | garam | 155 |
+| 3874 | masin-midar | masin-midar | gula | 999999 |
+| 3875 | maski | maski | meskipun | 999999 |
+| 3876 | masonik | masonik | sihir | 999999 |
+| 3877 | massín | massín | lebih dulu | 999999 |
+| 3878 | matabixu | matabixu | makan pagi | 999999 |
+| 3879 | matadalan | matadalan | buku pedoman | 999999 |
+| 3880 | matadouru | matadouru | pembantaian | 999999 |
+| 3881 | matak | matak | hijau | 999999 |
+| 3882 | matan | matan | mata | 74 |
+| 3883 | matan been | matan been | air mata | 999999 |
+| 3884 | matan-been | matan-been | isak | 999999 |
+| 3885 | matan-delek | matan-delek | buta | 999999 |
+| 3886 | matan-dook | matan-dook | ahli peramal | 999999 |
+| 3887 | matan-dukur | matan-dukur | mengantuk | 999999 |
+| 3888 | matan-fukun | matan-fukun | alis | 999999 |
+| 3889 | matan-fulun | matan-fulun | bulu mata | 999999 |
+| 3890 | matan-kiduk | matan-kiduk | infeksi mata | 999999 |
+| 3891 | matan-kliir | matan-kliir | juling | 999999 |
+| 3892 | matan-loron | matan-loron | matahari | 999999 |
+| 3893 | matan-moos | matan-moos | tajam perhatian | 999999 |
+| 3894 | matan-teen | matan-teen | tidur | 999999 |
+| 3895 | mate | mate | mati | 109 |
+| 3896 | mate isin | mate isin | jenazah | 999999 |
+| 3897 | mate-hamlaha | mate-hamlaha | meninggal kelaparan | 999999 |
+| 3898 | mate-ruin | mate-ruin | kerangka | 999999 |
+| 3899 | matebian | matebian | ruh orang mati | 999999 |
+| 3900 | matek | matek | lumpuh | 999999 |
+| 3901 | matemátika | matemátika | matematika | 999999 |
+| 3902 | maten | maten | mati | 999999 |
+| 3903 | matenek | matenek | arif | 999999 |
+| 3904 | matéria | matéria | bahan | 999999 |
+| 3905 | materiál | materiál | bahan | 999999 |
+| 3906 | matís | matís | corak warna | 999999 |
+| 3907 | matríkula | matríkula | diterima sebagai mahasiswa | 999999 |
+| 3908 | matrís | matrís | acuan | 999999 |
+| 3909 | matroos | matroos | kurir | 999999 |
+| 3910 | maubeik | maubeik | yang tidak mengetahui | 999999 |
+| 3911 | maubere | maubere | awam timor | 999999 |
+| 3912 | mauhuu | mauhuu | pelapor | 999999 |
+| 3913 | maus | maus | jinak | 999999 |
+| 3914 | maʼar | maʼar | tebal | 999999 |
+| 3915 | me'an | me'an | merah | 172 |
+| 3916 | meak | meak | karat | 999999 |
+| 3917 | mean | mean | merah | 999999 |
+| 3918 | meda | meda | musang | 999999 |
+| 3919 | medalla | medalla | medali | 999999 |
+| 3920 | medievál | medievál | pertengahan | 999999 |
+| 3921 | médika | médika | medis | 999999 |
+| 3922 | médiku | médiku | medis | 999999 |
+| 3923 | medisina | medisina | obat | 999999 |
+| 3924 | medita | medita | merencanakan | 999999 |
+| 3925 | meditasaun | meditasaun | meditasi | 999999 |
+| 3926 | meer | meer | asin | 999999 |
+| 3927 | mehi | mehi | bermimpi | 999999 |
+| 3928 | meianoite | meianoite | tengah malam | 999999 |
+| 3929 | meias | meias | kaos kaki | 999999 |
+| 3930 | meik | meik | tajam | 999999 |
+| 3931 | meiudia | meiudia | tengah hari | 999999 |
+| 3932 | meiutermu | meiutermu | tengah masa | 999999 |
+| 3933 | mekánika | mekánika | mesin | 999999 |
+| 3934 | mekániku | mekániku | mesin | 999999 |
+| 3935 | mekanizmu | mekanizmu | mesin | 999999 |
+| 3936 | mela | mela | kutu anjing | 999999 |
+| 3937 | melodia | melodia | lagu | 999999 |
+| 3938 | melok | melok | sayang sekali | 999999 |
+| 3939 | membru | membru | anggota | 999999 |
+| 3940 | memorandu | memorandu | surat peringatan | 999999 |
+| 3941 | memória | memória | ingatan | 999999 |
+| 3942 | menina | menina | gadis | 999999 |
+| 3943 | menon | menon | perintah | 999999 |
+| 3944 | menopauza | menopauza | mati haid | 999999 |
+| 3945 | mensajeiru | mensajeiru | kurir | 999999 |
+| 3946 | mensaun | mensaun | sebutan | 999999 |
+| 3947 | menstruasaun | menstruasaun | menstruasi | 999999 |
+| 3948 | menus | menus | tak sebanyak | 999999 |
+| 3949 | merak | merak | kelam kabut | 999999 |
+| 3950 | merenda | merenda | makanan kecil | 999999 |
+| 3951 | merese | merese | berhak mendapat | 999999 |
+| 3952 | merin | merin | tebal | 999999 |
+| 3953 | méritu | méritu | jasa | 999999 |
+| 3954 | merkadorias | merkadorias | barang dagangan | 999999 |
+| 3955 | merkadu | merkadu | pasar | 999999 |
+| 3956 | mesak | mesak | saja | 999999 |
+| 3957 | mesamesak | mesamesak | sendirian | 999999 |
+| 3958 | mesjid | mesjid | masjid | 999999 |
+| 3959 | meskita | meskita | masjid | 999999 |
+| 3960 | mestisu | mestisu | orang peranakan | 999999 |
+| 3961 | mestra | mestra | guru perempuan | 999999 |
+| 3962 | mestre | mestre | tuan rumah | 999999 |
+| 3963 | mestre-serimónias | mestre-serimónias | pemimpin upacara | 999999 |
+| 3964 | meta | meta | gawang | 999999 |
+| 3965 | metak | metak | gelap | 999999 |
+| 3966 | metál | metál | logam | 999999 |
+| 3967 | metan | metan | hitam | 176 |
+| 3968 | mete | mete | mencampuri | 999999 |
+| 3969 | meti | meti | pasang | 999999 |
+| 3970 | meti-ulun | meti-ulun | gosong karang | 999999 |
+| 3971 | metin | metin | tetap | 999999 |
+| 3972 | métodu | métodu | cara | 999999 |
+| 3973 | metralladora | metralladora | senapan mesin | 999999 |
+| 3974 | metro | metro | kereta bawa tanah | 999999 |
+| 3975 | metropolitana | metropolitana | kota besar | 999999 |
+| 3976 | metropolitanu | metropolitanu | kota besar | 999999 |
+| 3977 | metru | metru | meter | 999999 |
+| 3978 | mexikana | mexikana | meksiko | 999999 |
+| 3979 | mexikanu | mexikanu | meksiko | 999999 |
+| 3980 | méxiku | méxiku | meksiko | 999999 |
+| 3981 | meza | meza | meja | 999999 |
+| 3982 | meziña | meziña | meja yang kecil | 999999 |
+| 3983 | meʼar | meʼar | batuk | 999999 |
+| 3984 | meʼi | meʼi | mimpi | 999999 |
+| 3985 | midar | midar | manis | 999999 |
+| 3986 | mídia | mídia | media | 999999 |
+| 3987 | midiki | midiki | bahasa daerah timor | 999999 |
+| 3988 | migrante | migrante | orang yang pindah | 999999 |
+| 3989 | migrasaun | migrasaun | migrasi | 999999 |
+| 3990 | mihis | mihis | tipis | 35 |
+| 3991 | mii | mii | kencing | 999999 |
+| 3992 | mii-moras | mii-moras | penyakit gula | 999999 |
+| 3993 | miin | miin | urin | 999999 |
+| 3994 | miis | miis | tak bermutu | 999999 |
+| 3995 | mikróbiu | mikróbiu | kuman | 999999 |
+| 3996 | mikroskópiu | mikroskópiu | mikroskop | 999999 |
+| 3997 | milagre | milagre | keajaiban | 999999 |
+| 3998 | milagroza | milagroza | ajaib | 999999 |
+| 3999 | milagrozu | milagrozu | ajaib | 999999 |
+| 4000 | milionáriu | milionáriu | jutawan | 999999 |
+| 4001 | milísia | milísia | milisi | 999999 |
+| 4002 | milisianu | milisianu | orang milisi | 999999 |
+| 4003 | militante | militante | orang militan | 999999 |
+| 4004 | militár | militár | militer | 999999 |
+| 4005 | millaun | millaun | juta | 999999 |
+| 4006 | mimada | mimada | manja | 999999 |
+| 4007 | mimadu | mimadu | manja | 999999 |
+| 4008 | mina | mina | minyak | 999999 |
+| 4009 | mina-morin | mina-morin | parfum | 999999 |
+| 4010 | mina-rai | mina-rai | minyak bumi | 999999 |
+| 4011 | mina-sarani | mina-sarani | minyak pendeta katolik | 999999 |
+| 4012 | minas | minas | ranjau | 999999 |
+| 4013 | minerál | minerál | barang tambang | 999999 |
+| 4014 | mínima | mínima | paling sedikit | 999999 |
+| 4015 | mínimu | mínimu | paling sedikit | 999999 |
+| 4016 | ministériu | ministériu | kementerian | 999999 |
+| 4017 | ministru | ministru | menteri | 999999 |
+| 4018 | minúskula | minúskula | amat kecil | 999999 |
+| 4019 | minúskulu | minúskulu | amat kecil | 999999 |
+| 4020 | minutu | minutu | menit | 999999 |
+| 4021 | modo | modo | hijau | 999999 |
+| 4022 | modo ben | modo ben | sup | 999999 |
+| 4023 | modok | modok | hijau | 999999 |
+| 4024 | moe | moe | rasa malu | 999999 |
+| 4025 | molok | molok | sebelum | 999999 |
+| 4026 | momentu | momentu | saat | 999999 |
+| 4027 | momoos | momoos | bersih | 999999 |
+| 4028 | monetária | monetária | moneter | 999999 |
+| 4029 | monetáriu | monetáriu | moneter | 999999 |
+| 4030 | mongól | mongól | orang mongolia | 999999 |
+| 4031 | mongólia | mongólia | mongolia | 999999 |
+| 4032 | monok | monok | bisu | 999999 |
+| 4033 | monopóliu | monopóliu | monopoli | 999999 |
+| 4034 | monótona | monótona | membosankan | 999999 |
+| 4035 | monótonu | monótonu | membosankan | 999999 |
+| 4036 | monu | monu | jatuh | 127 |
+| 4037 | monumentu | monumentu | monumen | 999999 |
+| 4038 | moon | moon | jelas | 999999 |
+| 4039 | moos | moos | bersih | 999999 |
+| 4040 | morál | morál | moral | 999999 |
+| 4041 | moras | moras | sakit | 999999 |
+| 4042 | moras-busa | moras-busa | asma | 999999 |
+| 4043 | moras-fulan | moras-fulan | sakit masa haid | 999999 |
+| 4044 | morin | morin | harum | 999999 |
+| 4045 | moris | moris | hidup | 108 |
+| 4046 | moris-hikas | moris-hikas | kehidupan | 999999 |
+| 4047 | moris-mai | moris-mai | lahir | 999999 |
+| 4048 | moruk | moruk | pahit | 999999 |
+| 4049 | morun | morun | racun | 999999 |
+| 4050 | mos | mos | halus | 193 |
+| 4051 | mosambikana | mosambikana | mozambik | 999999 |
+| 4052 | mosambikanu | mosambikanu | mozambik | 999999 |
+| 4053 | mosambike | mosambike | mozambik | 999999 |
+| 4054 | moskiteiru | moskiteiru | kelambu | 999999 |
+| 4055 | mosteiru | mosteiru | biara | 999999 |
+| 4056 | mostra | mostra | pameran | 999999 |
+| 4057 | mosu | mosu | muncul | 999999 |
+| 4058 | mota | mota | sungai | 152 |
+| 4059 | mota-ain | mota-ain | muara sungai | 999999 |
+| 4060 | mota-ninin | mota-ninin | pinggir sungai | 999999 |
+| 4061 | motél | motél | motel | 999999 |
+| 4062 | moti | moti | mengusap | 999999 |
+| 4063 | motik | motik | kering | 999999 |
+| 4064 | motín | motín | pemberontakan | 999999 |
+| 4065 | motivu | motivu | sebab | 999999 |
+| 4066 | motorista | motorista | pengemudi mobil | 999999 |
+| 4067 | motorizada | motorizada | bermotor | 999999 |
+| 4068 | motorizadu | motorizadu | bermotor | 999999 |
+| 4069 | motosikleta | motosikleta | sepeda motor | 999999 |
+| 4070 | mouru | mouru | orang arab | 999999 |
+| 4071 | mout | mout | tenggelam | 999999 |
+| 4072 | muda | muda | merubah | 999999 |
+| 4073 | mukit | mukit | kekurangan | 999999 |
+| 4074 | multa | multa | denda | 999999 |
+| 4075 | mundiál | mundiál | dunia | 999999 |
+| 4076 | mundu | mundu | dunia | 999999 |
+| 4077 | mundu-raiklaran | mundu-raiklaran | bumi | 999999 |
+| 4078 | mungu | mungu | kacang | 999999 |
+| 4079 | munike | munike | munich | 999999 |
+| 4080 | munisaun | munisaun | munisi | 999999 |
+| 4081 | munisipál | munisipál | kota praja | 999999 |
+| 4082 | munisípiu | munisípiu | pemerintah kota praja | 999999 |
+| 4083 | munuk | munuk | tumpul | 999999 |
+| 4084 | murak | murak | muda sekali | 999999 |
+| 4085 | murak-mean | murak-mean | emas | 999999 |
+| 4086 | murmura | murmura | membisikkan | 999999 |
+| 4087 | murón | murón | apatis | 999999 |
+| 4088 | musan | musan | biji | 999999 |
+| 4089 | múskulu | múskulu | otot | 999999 |
+| 4090 | musulmana | musulmana | orang islam | 999999 |
+| 4091 | musulmanu | musulmanu | orang islam | 999999 |
+| 4092 | muta | muta | muntah | 97 |
+| 4093 | mutan | mutan | muntah | 999999 |
+| 4094 | mutin | mutin | putih | 175 |
+| 4095 | mutisala | mutisala | mutiara | 999999 |
+| 4096 | muzeu | muzeu | museum | 999999 |
+| 4097 | múzika | múzika | musik | 999999 |
+| 4098 | múziku | múziku | musik | 999999 |
+| 4099 | na'an | na'an | daging | 999999 |
+| 4100 | na7an tasi | na7an tasi | ikan | 999999 |
+| 4101 | naan | naan | saudara | 999999 |
+| 4102 | nabee | nabee | melarutkan | 999999 |
+| 4103 | nabeen | nabeen | dicairkan | 999999 |
+| 4104 | nabilan | nabilan | sembilan | 999999 |
+| 4105 | nabir | nabir | lapisan | 999999 |
+| 4106 | nada | nada | tidak | 999999 |
+| 4107 | nafatin | nafatin | selalu | 999999 |
+| 4108 | nafunan | nafunan | tumbuh dengan subur | 999999 |
+| 4109 | nahas | nahas | menghabiskan | 999999 |
+| 4110 | nahe | nahe | membentang | 999999 |
+| 4111 | nahi | nahi | binatang berkulit keras | 999999 |
+| 4112 | nahisi | nahisi | membekukan | 999999 |
+| 4113 | nakali | nakali | rebus | 999999 |
+| 4114 | nakar | nakar | suka bermain | 999999 |
+| 4115 | nakaras | nakaras | matahari terbenam | 999999 |
+| 4116 | nakbetok | nakbetok | tumpul | 999999 |
+| 4117 | nakbisik | nakbisik | menyemprotkan | 999999 |
+| 4118 | nakdoras | nakdoras | meluncur | 999999 |
+| 4119 | nakfakar | nakfakar | menumpahkan | 999999 |
+| 4120 | nakfera | nakfera | membelah | 999999 |
+| 4121 | nakferak | nakferak | dibelah | 999999 |
+| 4122 | nakfila | nakfila | terbalik | 999999 |
+| 4123 | nakfuʼa | nakfuʼa | berkerumun | 999999 |
+| 4124 | naklekar | naklekar | yang bubar | 999999 |
+| 4125 | nakleʼuk | nakleʼuk | ikal | 999999 |
+| 4126 | naklibur | naklibur | bersatu | 999999 |
+| 4127 | nakloke | nakloke | terbuka | 999999 |
+| 4128 | naklosu | naklosu | mencabut | 999999 |
+| 4129 | naknahe | naknahe | membentangkan | 999999 |
+| 4130 | nakonu | nakonu | penuh | 182 |
+| 4131 | nakrahu | nakrahu | membelah | 999999 |
+| 4132 | nakrahuk | nakrahuk | rapuh | 999999 |
+| 4133 | nakraik | nakraik | turun | 999999 |
+| 4134 | naksala | naksala | pertentangan | 999999 |
+| 4135 | naksobu | naksobu | jatuh | 999999 |
+| 4136 | nakukun | nakukun | kegelapan | 999999 |
+| 4137 | nalihu | nalihu | menggenang | 999999 |
+| 4138 | namanas | namanas | menimbulkan | 999999 |
+| 4139 | namdoras | namdoras | tergelincir | 999999 |
+| 4140 | namkari | namkari | bubar | 999999 |
+| 4141 | namkore | namkore | longgar | 999999 |
+| 4142 | namlele | namlele | apung | 143 |
+| 4143 | nanaan | nanaan | lidah | 999999 |
+| 4144 | nanal | nanal | lidah | 78 |
+| 4145 | nanan | nanan | lidah | 999999 |
+| 4146 | nanarak | nanarak | langit mulut | 999999 |
+| 4147 | nanarak-oan | nanarak-oan | anak lidah | 999999 |
+| 4148 | naneʼe | naneʼe | seperti ini | 999999 |
+| 4149 | nani | nani | renang | 119 |
+| 4150 | nanis | nanis | sebelumnya | 999999 |
+| 4151 | nanuʼu | nanuʼu | seperti ini | 999999 |
+| 4152 | naran | naran | nama | 207 |
+| 4153 | naran-foʼer | naran-foʼer | keburukan | 999999 |
+| 4154 | naran-kiʼik | naran-kiʼik | panggilan | 999999 |
+| 4155 | naran-ruak | naran-ruak | panggilan | 999999 |
+| 4156 | naresin | naresin | melebihi | 999999 |
+| 4157 | naroma | naroma | menjadi cahaya | 999999 |
+| 4158 | naroman | naroman | cahaya | 999999 |
+| 4159 | naruk | naruk | panjang | 28 |
+| 4160 | nasaun | nasaun | negara | 999999 |
+| 4161 | nasionál | nasionál | nasional | 999999 |
+| 4162 | nasionalizmu | nasionalizmu | nasionalisme | 999999 |
+| 4163 | nata | nata | kepala susu | 999999 |
+| 4164 | natak | natak | kalau begitu | 999999 |
+| 4165 | natál | natál | natal | 999999 |
+| 4166 | natalidade | natalidade | angka kelahiran | 999999 |
+| 4167 | natar | natar | padang padi | 999999 |
+| 4168 | natar-naʼin | natar-naʼin | petani padi | 999999 |
+| 4169 | natoon | natoon | cukup | 999999 |
+| 4170 | natura | natura | alam | 999999 |
+| 4171 | naturál | naturál | alam | 999999 |
+| 4172 | naturalmente | naturalmente | dengan alam | 999999 |
+| 4173 | naueti | naueti | bahasa daerah timor | 999999 |
+| 4174 | naunau | naunau | raksasa | 999999 |
+| 4175 | navál | navál | angkatan laut | 999999 |
+| 4176 | naʼan | naʼan | daging | 999999 |
+| 4177 | naʼan tasi | naʼan tasi | ikan | 999999 |
+| 4178 | naʼan-been | naʼan-been | ikan | 999999 |
+| 4179 | naʼan-fahi | naʼan-fahi | babi | 999999 |
+| 4180 | naʼan-karau | naʼan-karau | rendang | 999999 |
+| 4181 | naʼan-manu | naʼan-manu | daging burung | 999999 |
+| 4182 | naʼi | naʼi | tuan | 999999 |
+| 4183 | naʼi-feto | naʼi-feto | perempuan | 999999 |
+| 4184 | naʼilulik | naʼilulik | imam | 999999 |
+| 4185 | naʼin | naʼin | kepala | 999999 |
+| 4186 | naʼin-rua | naʼin-rua | pemilik | 999999 |
+| 4187 | naʼok | naʼok | mencuri | 999999 |
+| 4188 | naʼok-teen | naʼok-teen | pencuri | 999999 |
+| 4189 | na’an | na’an | daging | 999999 |
+| 4190 | ne'e | ne'e | ini | 999999 |
+| 4191 | ne7an | ne7an | gigi | 999999 |
+| 4192 | nee | nee | enam | 2 |
+| 4193 | neen | neen | enam | 999999 |
+| 4194 | neennulu | neennulu | enam puluh | 999999 |
+| 4195 | neenulu | neenulu | enam puluh | 999999 |
+| 4196 | nega | nega | menyangkal | 999999 |
+| 4197 | neglijensia | neglijensia | lalai | 999999 |
+| 4198 | negosiante | negosiante | pedagang | 999999 |
+| 4199 | negósiu | negósiu | bisnis | 999999 |
+| 4200 | nehan | nehan | gigi | 77 |
+| 4201 | nehan-isin | nehan-isin | gusi | 999999 |
+| 4202 | nehek | nehek | semut | 999999 |
+| 4203 | nein | nein | tak ada | 999999 |
+| 4204 | neineik | neineik | lambat | 999999 |
+| 4205 | nén | nén | tak ada · tiada | 999999 |
+| 4206 | neon | neon | pikiran | 999999 |
+| 4207 | neon-halai | neon-halai | cepat dipikirkan | 999999 |
+| 4208 | neon-kari | neon-kari | kacau pikiran | 999999 |
+| 4209 | neon-lais | neon-lais | cepat dipikirkan | 999999 |
+| 4210 | neon-moris | neon-moris | cepat dipikirkan | 999999 |
+| 4211 | neon-sala | neon-sala | muram | 999999 |
+| 4212 | neozelandés | neozelandés | selandia baru | 999999 |
+| 4213 | neozelandeza | neozelandeza | selandia baru | 999999 |
+| 4214 | nepál | nepál | nepal | 999999 |
+| 4215 | nepalés | nepalés | nepal | 999999 |
+| 4216 | nepaleza | nepaleza | nepal | 999999 |
+| 4217 | nepotizmu | nepotizmu | nepotisme | 999999 |
+| 4218 | nervoza | nervoza | takut | 999999 |
+| 4219 | nervozu | nervozu | takut | 999999 |
+| 4220 | nervozudór | nervozudór | orang yang takut | 999999 |
+| 4221 | nervu | nervu | syaraf | 999999 |
+| 4222 | nesesária | nesesária | kebutuhan | 999999 |
+| 4223 | nesesáriu | nesesáriu | kebutuhan | 999999 |
+| 4224 | nesesidade | nesesidade | kebutuhan | 999999 |
+| 4225 | nesun | nesun | lesung | 999999 |
+| 4226 | netik | netik | menghalangi | 999999 |
+| 4227 | neurótika | neurótika | dengan sakit syaraf | 999999 |
+| 4228 | neurótiku | neurótiku | dengan sakit syaraf | 999999 |
+| 4229 | neuroze | neuroze | syaraf | 999999 |
+| 4230 | neutra | neutra | jenis netral | 999999 |
+| 4231 | neutrál | neutrál | netral | 999999 |
+| 4232 | neutru | neutru | jenis netral | 999999 |
+| 4233 | neve | neve | salju | 164 |
+| 4234 | neʼan | neʼan | gigi | 999999 |
+| 4235 | neʼe | neʼe | ini | 999999 |
+| 4236 | neʼebá | neʼebá | itu | 999999 |
+| 4237 | neʼebé | neʼebé | yang | 999999 |
+| 4238 | ne’en | ne’en | enam | 999999 |
+| 4239 | nia | nia | dia | 3 |
+| 4240 | nia arti | nia arti | berarti | 999999 |
+| 4241 | nian | nian | miliknya | 999999 |
+| 4242 | nihi | nihi | mungkin | 999999 |
+| 4243 | nijéria | nijéria | nigeria | 999999 |
+| 4244 | nijeriana | nijeriana | nigeria | 999999 |
+| 4245 | nijerianu | nijerianu | nigeria | 999999 |
+| 4246 | nikel | nikel | nikel | 999999 |
+| 4247 | niki | niki | kelelawar | 999999 |
+| 4248 | ninian | ninian | miliknya | 999999 |
+| 4249 | ninin | ninin | tepi | 999999 |
+| 4250 | niran | niran | gusi | 999999 |
+| 4251 | nisik | nisik | mencekik | 999999 |
+| 4252 | nivel | nivel | tingkat | 999999 |
+| 4253 | niʼis | niʼis | tipis | 999999 |
+| 4254 | nó | nó | muda | 999999 |
+| 4255 | noi | noi | wanita muda | 999999 |
+| 4256 | noiva | noiva | tunangan | 999999 |
+| 4257 | noivu | noivu | tunangan | 999999 |
+| 4258 | nomeada | nomeada | calon | 999999 |
+| 4259 | nomeadamente | nomeadamente | yaitu | 999999 |
+| 4260 | nomeado | nomeado | calon | 999999 |
+| 4261 | nona | nona | gundik | 999999 |
+| 4262 | nono | nono | merebus | 999999 |
+| 4263 | nonook | nonook | diam | 999999 |
+| 4264 | nori | nori | menjadi sembuh | 999999 |
+| 4265 | norma | norma | norma | 999999 |
+| 4266 | normál | normál | biasa | 999999 |
+| 4267 | normalidade | normalidade | yang normal | 999999 |
+| 4268 | norte | norte | utara | 999999 |
+| 4269 | noruega | noruega | norwegia | 999999 |
+| 4270 | noruegés | noruegés | norwegia | 999999 |
+| 4271 | noruegeza | noruegeza | norwegia | 999999 |
+| 4272 | nota | nota | catatan | 999999 |
+| 4273 | nova zelándia | nova zelándia | selandia baru | 999999 |
+| 4274 | novaiorke | novaiorke | new york | 999999 |
+| 4275 | novela | novela | cerita roman | 999999 |
+| 4276 | novembru | novembru | november | 999999 |
+| 4277 | novidade | novidade | sesuatu yang baru | 999999 |
+| 4278 | novisu | novisu | orang baru | 999999 |
+| 4279 | númeru | númeru | nomor | 999999 |
+| 4280 | nuneʼe | nuneʼe | demikian | 999999 |
+| 4281 | nunka | nunka | tak pernah | 999999 |
+| 4282 | nunun | nunun | mulut | 999999 |
+| 4283 | nurak | nurak | muda | 999999 |
+| 4284 | nusa | nusa | pulau | 999999 |
+| 4285 | nusu | nusu | tinju | 999999 |
+| 4286 | nutrisaun | nutrisaun | ilmu gizi | 999999 |
+| 4287 | nutritiva | nutritiva | bergizi | 999999 |
+| 4288 | nutritivu | nutritivu | bergizi | 999999 |
+| 4289 | nuu | nuu | kelapa | 999999 |
+| 4290 | nuu-been | nuu-been | air kelapa | 999999 |
+| 4291 | nuu-funit | nuu-funit | kopra | 999999 |
+| 4292 | nuʼudar | nuʼudar | sebagai | 999999 |
+| 4293 | nɛ:n | nɛ:n | enam | 999999 |
+| 4294 | o | o | kamu | 11 |
+| 4295 | ó-nian | ó-nian | milikmu | 999999 |
+| 4296 | oa | oa | anak | 999999 |
+| 4297 | oan | oan | anak | 3 |
+| 4298 | oan-fatin | oan-fatin | rahim | 999999 |
+| 4299 | oan-feto | oan-feto | anak perempuan | 999999 |
+| 4300 | oan-kaduak | oan-kaduak | kembar | 999999 |
+| 4301 | oan-kiak | oan-kiak | yatim piatu | 999999 |
+| 4302 | oan-kosok | oan-kosok | anak | 999999 |
+| 4303 | oan-mane | oan-mane | putera | 999999 |
+| 4304 | obediénsia | obediénsia | ketaatan | 999999 |
+| 4305 | obediente | obediente | taat | 999999 |
+| 4306 | objetu | objetu | benda | 999999 |
+| 4307 | obra | obra | karya | 999999 |
+| 4308 | obrigada | obrigada | terima kasih | 4 |
+| 4309 | obrigadiñu | obrigadiñu | terima kasih | 999999 |
+| 4310 | obrigadu | obrigadu | terima kasih | 4 |
+| 4311 | obseka | obseka | menggoda pikiran | 999999 |
+| 4312 | obsekada | obsekada | pikiran tergoda | 999999 |
+| 4313 | obsekadu | obsekadu | pikiran tergoda | 999999 |
+| 4314 | observa | observa | melihat | 999999 |
+| 4315 | observasaun | observasaun | pengamatan | 999999 |
+| 4316 | obsesaun | obsesaun | godaan | 999999 |
+| 4317 | odamatan | odamatan | pintu | 999999 |
+| 4318 | odan | odan | tangga | 999999 |
+| 4319 | ódiu | ódiu | kebencian | 999999 |
+| 4320 | oe | oe | rotan anyaman | 999999 |
+| 4321 | ofende | ofende | menyakitkan hati | 999999 |
+| 4322 | ofensa | ofensa | keadaan sakit hati | 999999 |
+| 4323 | ofensiva | ofensiva | menyakitkan hati | 999999 |
+| 4324 | ofensivu | ofensivu | menyakitkan hati | 999999 |
+| 4325 | oferta | oferta | tawaran | 999999 |
+| 4326 | ofisiál | ofisiál | resmi | 999999 |
+| 4327 | ofisiar | ofisiar | pegawai negeri | 999999 |
+| 4328 | ofisina | ofisina | kantor | 999999 |
+| 4329 | ohin | ohin | hari ini | 999999 |
+| 4330 | oho | oho | membunuh | 999999 |
+| 4331 | oho-naʼin | oho-naʼin | pembunuh | 999999 |
+| 4332 | oin | oin | muka | 999999 |
+| 4333 | oin-aat | oin-aat | jelek | 999999 |
+| 4334 | oin-diʼak | oin-diʼak | cantik | 999999 |
+| 4335 | oin-halai | oin-halai | pusing | 999999 |
+| 4336 | oin-hanesan | oin-hanesan | serupa | 999999 |
+| 4337 | oin-ida deʼit | oin-ida deʼit | sama | 999999 |
+| 4338 | oin-kamutis | oin-kamutis | pucat | 999999 |
+| 4339 | oin-ketak | oin-ketak | terpisah | 999999 |
+| 4340 | oin-kraik | oin-kraik | muram | 999999 |
+| 4341 | oin-merik | oin-merik | jerawat | 999999 |
+| 4342 | oin-midar | oin-midar | senyum | 999999 |
+| 4343 | oin-naburut | oin-naburut | pingsan | 999999 |
+| 4344 | oin-nakukun | oin-nakukun | pusing | 999999 |
+| 4345 | oin-naʼin | oin-naʼin | baik hati | 999999 |
+| 4346 | oin-seluk | oin-seluk | tak sama | 999999 |
+| 4347 | oinsá | oinsá | bagaimana | 15 |
+| 4348 | okaziaun | okaziaun | saat | 999999 |
+| 4349 | okos | okos | kolong | 999999 |
+| 4350 | oksijéniu | oksijéniu | zat asam | 999999 |
+| 4351 | ókulu | ókulu | teleskop | 999999 |
+| 4352 | okupa | okupa | menempati | 999999 |
+| 4353 | okupasaun | okupasaun | pendudukan | 999999 |
+| 4354 | olanda | olanda | belanda | 999999 |
+| 4355 | olandés | olandés | bahasa belanda | 999999 |
+| 4356 | olandeza | olandeza | belanda | 999999 |
+| 4357 | olimpíadas | olimpíadas | pertandingan olimpiade | 999999 |
+| 4358 | olímpika | olímpika | olimpiade | 999999 |
+| 4359 | olímpiku | olímpiku | olimpiade | 999999 |
+| 4360 | olofote | olofote | lampu sorot | 999999 |
+| 4361 | ombai | ombai | pulau indonesia | 999999 |
+| 4362 | omeleta | omeleta | telur dadar | 999999 |
+| 4363 | omisaun | omisaun | penghilangan | 999999 |
+| 4364 | omite | omite | menghilangkan | 999999 |
+| 4365 | ona | ona | sudah | 999999 |
+| 4366 | onde | onde | di mana | 999999 |
+| 4367 | onduras | onduras | honduras | 999999 |
+| 4368 | ondureña | ondureña | honduras | 999999 |
+| 4369 | ondureñu | ondureñu | honduras | 999999 |
+| 4370 | onra | onra | kehormatan | 999999 |
+| 4371 | opera | opera | menjalankan | 999999 |
+| 4372 | operadór | operadór | penyelenggara | 999999 |
+| 4373 | operadóra | operadóra | penyelenggara | 999999 |
+| 4374 | operasaun | operasaun | operasi | 999999 |
+| 4375 | opiniaun | opiniaun | umum | 999999 |
+| 4376 | oportuna | oportuna | tepat | 999999 |
+| 4377 | oportunidade | oportunidade | kesempatan | 999999 |
+| 4378 | oportunu | oportunu | tepat | 999999 |
+| 4379 | oposta | oposta | tak setuju | 999999 |
+| 4380 | opostu | opostu | tak setuju | 999999 |
+| 4381 | opozisaun | opozisaun | perlawanan | 999999 |
+| 4382 | opresiva | opresiva | menindas | 999999 |
+| 4383 | opresivu | opresivu | menindas | 999999 |
+| 4384 | oprime | oprime | menindas | 999999 |
+| 4385 | opsaun | opsaun | pilihan | 999999 |
+| 4386 | oradór | oradór | ahli pidato | 999999 |
+| 4387 | orál | orál | mulut | 999999 |
+| 4388 | oráriu | oráriu | daftar jam | 999999 |
+| 4389 | oras | oras | jam | 999999 |
+| 4390 | oras neʼe | oras neʼe | sekarang | 999999 |
+| 4391 | orasaun | orasaun | pidato | 999999 |
+| 4392 | orasida | orasida | kelak | 999999 |
+| 4393 | orden | orden | orde | 999999 |
+| 4394 | ordenada | ordenada | rapi | 999999 |
+| 4395 | ordenadu | ordenadu | gaji | 999999 |
+| 4396 | ordinária | ordinária | luar biasa | 999999 |
+| 4397 | ordináriu | ordináriu | luar biasa | 999999 |
+| 4398 | orfanatu | orfanatu | rumah yatim | 999999 |
+| 4399 | organiza | organiza | mengatur | 999999 |
+| 4400 | organizasaun | organizasaun | organisasi | 999999 |
+| 4401 | organizmu | organizmu | organisme | 999999 |
+| 4402 | órgaun | órgaun | bagian badan | 999999 |
+| 4403 | orgullu | orgullu | kebanggaan | 999999 |
+| 4404 | orientál | orientál | timur | 999999 |
+| 4405 | orientasaun | orientasaun | orientasi | 999999 |
+| 4406 | orijen | orijen | asal | 999999 |
+| 4407 | orijinál | orijinál | yang asli | 999999 |
+| 4408 | orizonte | orizonte | kaki langit | 999999 |
+| 4409 | orkestra | orkestra | orkes | 999999 |
+| 4410 | ormona | ormona | hormon | 999999 |
+| 4411 | orrivel | orrivel | mengerikan | 999999 |
+| 4412 | orrór | orrór | ketakutan | 999999 |
+| 4413 | orsamentu | orsamentu | anggaran belanja | 999999 |
+| 4414 | ortelaun | ortelaun | tukang kebun pasar | 999999 |
+| 4415 | ortodoksa | ortodoksa | ortodoks | 999999 |
+| 4416 | ortodoksia | ortodoksia | sifat ortodoks | 999999 |
+| 4417 | ortodoksu | ortodoksu | ortodoks | 999999 |
+| 4418 | osan | osan | uang | 2 |
+| 4419 | osan-finta | osan-finta | pajak | 999999 |
+| 4420 | osan-funan | osan-funan | bunga | 999999 |
+| 4421 | osan-kole | osan-kole | hadiah | 999999 |
+| 4422 | osan-mean | osan-mean | emas | 999999 |
+| 4423 | osan-mutin | osan-mutin | perak | 999999 |
+| 4424 | osan-rahun | osan-rahun | uang receh | 999999 |
+| 4425 | osan-troka | osan-troka | uang receh | 999999 |
+| 4426 | oseania | oseania | oseania | 999999 |
+| 4427 | oseanu | oseanu | lautan | 999999 |
+| 4428 | ospedeira | ospedeira | ramah | 999999 |
+| 4429 | ospitál | ospitál | rumah sakit | 999999 |
+| 4430 | otas | otas | umur | 999999 |
+| 4431 | otimista | otimista | optimis | 999999 |
+| 4432 | outonu | outonu | musim gugur | 999999 |
+| 4433 | outubru | outubru | oktober | 999999 |
+| 4434 | ováriu | ováriu | indung telur | 999999 |
+| 4435 | padrastu | padrastu | ayah tiri | 999999 |
+| 4436 | padraun | padraun | standar | 999999 |
+| 4437 | padre | padre | pendeta katolik | 999999 |
+| 4438 | padronizada | padronizada | standar | 999999 |
+| 4439 | padronizadu | padronizadu | standar | 999999 |
+| 4440 | padronizasaun | padronizasaun | standarisasi | 999999 |
+| 4441 | pai | pai | bapak | 999999 |
+| 4442 | painél | painél | papan | 999999 |
+| 4443 | painxón | painxón | nafsu | 999999 |
+| 4444 | país | país | negeri | 999999 |
+| 4445 | paizajen | paizajen | bentang darat | 999999 |
+| 4446 | pájina | pájina | halaman | 999999 |
+| 4447 | pakistanés | pakistanés | pakistan | 999999 |
+| 4448 | pakistaneza | pakistaneza | pakistan | 999999 |
+| 4449 | pakistaun | pakistaun | pakistan | 999999 |
+| 4450 | pakote | pakote | paket | 999999 |
+| 4451 | palavraun | palavraun | kata kutukan | 999999 |
+| 4452 | palestina | palestina | palestina | 999999 |
+| 4453 | palestinu | palestinu | palestina | 999999 |
+| 4454 | palestra | palestra | kuliah | 999999 |
+| 4455 | palitu | palitu | tusuk gigi | 999999 |
+| 4456 | pallasu | pallasu | pelawak | 999999 |
+| 4457 | palmeira | palmeira | pohon palem | 999999 |
+| 4458 | panamá | panamá | panama | 999999 |
+| 4459 | panamense | panamense | orang panama | 999999 |
+| 4460 | papa | papa | paus | 999999 |
+| 4461 | papél | papél | kertas | 999999 |
+| 4462 | papél-ijiéniku | papél-ijiéniku | kertas kloset | 999999 |
+| 4463 | papua-giné foun | papua-giné foun | papua nugini | 999999 |
+| 4464 | pár | pár | pasangan | 999999 |
+| 4465 | para | para | berhenti | 999999 |
+| 4466 | parabens | parabens | selamat | 1 |
+| 4467 | parabriza | parabriza | kaca depan mobil | 999999 |
+| 4468 | parada | parada | pawai | 999999 |
+| 4469 | paradeiru | paradeiru | tempat berada | 999999 |
+| 4470 | parágrafu | parágrafu | ayat | 999999 |
+| 4471 | paraguai | paraguai | paraguay | 999999 |
+| 4472 | paraguaia | paraguaia | paraguay | 999999 |
+| 4473 | paraguaiu | paraguaiu | paraguay | 999999 |
+| 4474 | paraízu | paraízu | firdaus | 999999 |
+| 4475 | parakeda | parakeda | payung | 999999 |
+| 4476 | parakedista | parakedista | prajurit tentara payung | 999999 |
+| 4477 | paralítika | paralítika | lumpuh | 999999 |
+| 4478 | paralítiku | paralítiku | lumpuh | 999999 |
+| 4479 | paralizia | paralizia | kelumpuhan | 999999 |
+| 4480 | parede | parede | dinding | 999999 |
+| 4481 | parente | parente | sanak | 999999 |
+| 4482 | parénteze | parénteze | tanda kurung | 999999 |
+| 4483 | parese | parese | kelihatan | 999999 |
+| 4484 | parís | parís | paris | 999999 |
+| 4485 | parke | parke | taman | 999999 |
+| 4486 | parlamentar | parlamentar | parlementer | 999999 |
+| 4487 | parlamentária | parlamentária | parlemen | 999999 |
+| 4488 | parlamentáriu | parlamentáriu | parlemen | 999999 |
+| 4489 | parlamentu | parlamentu | anggota parlemen | 999999 |
+| 4490 | parókia | parókia | jemaah gereja | 999999 |
+| 4491 | pároku | pároku | pendeta wilayah | 999999 |
+| 4492 | parseiru | parseiru | pasangan | 999999 |
+| 4493 | parseria | parseria | persekutuan | 999999 |
+| 4494 | parte | parte | bagian | 999999 |
+| 4495 | parteira | parteira | bidan | 999999 |
+| 4496 | partida | partida | pertandingan | 999999 |
+| 4497 | partidu | partidu | partai | 999999 |
+| 4498 | partikulár | partikulár | khusus | 999999 |
+| 4499 | partisipa | partisipa | mengikutsertakan | 999999 |
+| 4500 | partisipante | partisipante | peserta | 999999 |
+| 4501 | partu | partu | bersalin | 999999 |
+| 4502 | pás | pás | perdamaian | 999999 |
+| 4503 | pasada | pasada | waktu lama | 999999 |
+| 4504 | pasadu | pasadu | waktu lama | 999999 |
+| 4505 | pasajeira | pasajeira | penumpang | 999999 |
+| 4506 | pasajeiru | pasajeiru | penumpang | 999999 |
+| 4507 | pasajen | pasajen | jalan lintasan | 999999 |
+| 4508 | pasaporte | pasaporte | paspor | 999999 |
+| 4509 | pasatempu | pasatempu | hiburan | 999999 |
+| 4510 | paseiu | paseiu | jalan kecil | 999999 |
+| 4511 | pasiénsia | pasiénsia | kesabaran | 999999 |
+| 4512 | pasiente | pasiente | sabar | 999999 |
+| 4513 | pasífiku | pasífiku | lautan teduh | 999999 |
+| 4514 | pasiva | pasiva | pasif | 999999 |
+| 4515 | pasivu | pasivu | jaminan | 999999 |
+| 4516 | páskua | páskua | paskah | 999999 |
+| 4517 | pasta | pasta | pasta | 999999 |
+| 4518 | pasta-nehan | pasta-nehan | pasta gigi | 999999 |
+| 4519 | pasu | pasu | bak cuci | 999999 |
+| 4520 | pateka | pateka | semangka | 999999 |
+| 4521 | patente | patente | pangkat perwira | 999999 |
+| 4522 | patpat | patpat | ranting | 53 |
+| 4523 | patraun | patraun | kepala | 999999 |
+| 4524 | patrimóniu | patrimóniu | warisan dari ayah | 999999 |
+| 4525 | patriota | patriota | patriot | 999999 |
+| 4526 | patriótika | patriótika | patriotik | 999999 |
+| 4527 | patriótiku | patriótiku | patriotik | 999999 |
+| 4528 | patriotizmu | patriotizmu | patriotisme | 999999 |
+| 4529 | patronu | patronu | pelindung | 999999 |
+| 4530 | patrosina | patrosina | menyokong | 999999 |
+| 4531 | patrosinadór | patrosinadór | penyokong | 999999 |
+| 4532 | patrosíniu | patrosíniu | sokongan | 999999 |
+| 4533 | patrulla | patrulla | patroli | 999999 |
+| 4534 | patu | patu | bebek | 999999 |
+| 4535 | paun | paun | roti | 999999 |
+| 4536 | paun-fuan | paun-fuan | papan roti | 999999 |
+| 4537 | paun-kulit | paun-kulit | kulit roti | 999999 |
+| 4538 | paunziñu | paunziñu | roti kadet | 999999 |
+| 4539 | pauza | pauza | istirahat | 999999 |
+| 4540 | peaun | peaun | pejalan kaki | 999999 |
+| 4541 | pedál | pedál | pedal | 999999 |
+| 4542 | pedasuk | pedasuk | potong | 999999 |
+| 4543 | pedidu | pedidu | permintaan | 999999 |
+| 4544 | peixeiru | peixeiru | tukang ikan | 999999 |
+| 4545 | pekadu | pekadu | dosa | 999999 |
+| 4546 | pelotaun | pelotaun | pasukan | 999999 |
+| 4547 | pelumenus | pelumenus | paling sedikit | 999999 |
+| 4548 | pena | pena | hukuman | 999999 |
+| 4549 | penalidade | penalidade | hukuman | 999999 |
+| 4550 | penetra | penetra | menembus | 999999 |
+| 4551 | península | península | semenanjung | 999999 |
+| 4552 | penitente | penitente | menyesal | 999999 |
+| 4553 | peñór | peñór | pion | 999999 |
+| 4554 | pensaun | pensaun | rumah penginapan | 999999 |
+| 4555 | pensionista | pensionista | orang pensiunan | 999999 |
+| 4556 | pensu | pensu | balutan | 999999 |
+| 4557 | penteadu | penteadu | rias rambut | 999999 |
+| 4558 | pepinu | pepinu | timun | 999999 |
+| 4559 | pera | pera | buah per | 999999 |
+| 4560 | perdaun | perdaun | maaf | 999999 |
+| 4561 | perdua | perdua | memaafkan | 999999 |
+| 4562 | peregrinasaun | peregrinasaun | ziarah | 999999 |
+| 4563 | peregrinu | peregrinu | peziarah | 999999 |
+| 4564 | perfeisaun | perfeisaun | kesempurnaan | 999999 |
+| 4565 | perfeita | perfeita | sempurna | 999999 |
+| 4566 | perfeitu | perfeitu | sempurna | 999999 |
+| 4567 | pergunta | pergunta | pertanyaan | 999999 |
+| 4568 | perigoza | perigoza | membahayakan | 999999 |
+| 4569 | perigozu | perigozu | membahayakan | 999999 |
+| 4570 | períodu | períodu | titik | 999999 |
+| 4571 | perísia | perísia | ahli | 999999 |
+| 4572 | perita | perita | keahlian | 999999 |
+| 4573 | peritu | peritu | keahlian | 999999 |
+| 4574 | perjúriu | perjúriu | sumpah palsu | 999999 |
+| 4575 | permanente | permanente | tetap | 999999 |
+| 4576 | permisaun | permisaun | permisi | 999999 |
+| 4577 | permisivel | permisivel | diperbolehkan | 999999 |
+| 4578 | pérola | pérola | mutiara | 999999 |
+| 4579 | persege | persege | menyiksa | 999999 |
+| 4580 | persegisaun | persegisaun | penyiksaan | 999999 |
+| 4581 | persentajen | persentajen | per seratus | 999999 |
+| 4582 | persistente | persistente | keras hati | 999999 |
+| 4583 | personalidade | personalidade | kepribadian | 999999 |
+| 4584 | perspetiva | perspetiva | perspektif | 999999 |
+| 4585 | persuade | persuade | membujuk | 999999 |
+| 4586 | pertense | pertense | menyinggung | 999999 |
+| 4587 | pertinente | pertinente | berhubungan | 999999 |
+| 4588 | peru | peru | peru | 999999 |
+| 4589 | peruana | peruana | peru | 999999 |
+| 4590 | peruanu | peruanu | peru | 999999 |
+| 4591 | peruka | peruka | rambut palsu | 999999 |
+| 4592 | pervertida | pervertida | yang tak wajar | 999999 |
+| 4593 | pervertidu | pervertidu | yang tak wajar | 999999 |
+| 4594 | pesa | pesa | sandiwara | 999999 |
+| 4595 | pésegu | pésegu | buah persik | 999999 |
+| 4596 | pesimista | pesimista | pesimis | 999999 |
+| 4597 | peska | peska | mengambil | 999999 |
+| 4598 | peskadór | peskadór | nelayan | 999999 |
+| 4599 | peskiza | peskiza | riset | 999999 |
+| 4600 | peskizadór | peskizadór | petugas riset | 999999 |
+| 4601 | peskizadóra | peskizadóra | petugas riset | 999999 |
+| 4602 | pesoál | pesoál | pribadi | 999999 |
+| 4603 | peste | peste | wabah | 999999 |
+| 4604 | pestisida | pestisida | pestisida | 999999 |
+| 4605 | petisaun | petisaun | surat permohonan | 999999 |
+| 4606 | petrexus | petrexus | perlengkapan | 999999 |
+| 4607 | petróleu | petróleu | minyak tanah | 999999 |
+| 4608 | pezadelu | pezadelu | mimpi buruk | 999999 |
+| 4609 | pézames | pézames | belasungkawa | 999999 |
+| 4610 | pia | pia | bak | 999999 |
+| 4611 | pianista | pianista | pemain piano | 999999 |
+| 4612 | pijama | pijama | piyama | 999999 |
+| 4613 | pikenike | pikenike | piknik | 999999 |
+| 4614 | pilla | pilla | tumpukan | 999999 |
+| 4615 | pilotu | pilotu | pilot | 999999 |
+| 4616 | pimenta | pimenta | bumbu cengkeh | 999999 |
+| 4617 | pintór | pintór | pelukis | 999999 |
+| 4618 | pintura | pintura | lukisan | 999999 |
+| 4619 | pistola | pistola | pistol | 999999 |
+| 4620 | pivete | pivete | penolak serangga | 999999 |
+| 4621 | pixina | pixina | kolam renang | 999999 |
+| 4622 | plaka | plaka | tanda penunjuk jalan | 999999 |
+| 4623 | planaltu | planaltu | dataran tinggi | 999999 |
+| 4624 | planeia | planeia | merencanakan | 999999 |
+| 4625 | plástika | plástika | plastik | 999999 |
+| 4626 | plástiku | plástiku | plastik | 999999 |
+| 4627 | plurál | plurál | jamak | 999999 |
+| 4628 | pneu | pneu | ban | 999999 |
+| 4629 | pobreza | pobreza | kemiskinan | 999999 |
+| 4630 | podér | podér | kekuasaan | 999999 |
+| 4631 | poeta | poeta | penyair | 999999 |
+| 4632 | poezia | poezia | puisi | 999999 |
+| 4633 | pois | pois | tentu saja | 999999 |
+| 4634 | polaka | polaka | polandia | 999999 |
+| 4635 | polaku | polaku | bahasa polandia | 999999 |
+| 4636 | polémika | polémika | yang bersifat polemik | 999999 |
+| 4637 | polémiku | polémiku | yang bersifat polemik | 999999 |
+| 4638 | poliomielite | poliomielite | penyakit lumpuh | 999999 |
+| 4639 | polísia | polísia | polisi | 999999 |
+| 4640 | polísia-feto | polísia-feto | polisi wanita | 999999 |
+| 4641 | polisiamentu | polisiamentu | polisi | 999999 |
+| 4642 | polítika | polítika | politik | 999999 |
+| 4643 | polítiku | polítiku | politik | 999999 |
+| 4644 | polónia | polónia | polandia | 999999 |
+| 4645 | poluisaun | poluisaun | polusi | 999999 |
+| 4646 | pombu | pombu | merpati | 999999 |
+| 4647 | ponta | ponta | ujung | 999999 |
+| 4648 | pontaria | pontaria | bidikan | 999999 |
+| 4649 | ponte | ponte | jembatan | 999999 |
+| 4650 | ponte-kais | ponte-kais | dok | 999999 |
+| 4651 | pontu | pontu | angka | 999999 |
+| 4652 | pontudepartida | pontudepartida | acara permulaan | 999999 |
+| 4653 | populár | populár | rakyat | 999999 |
+| 4654 | populasaun | populasaun | penduduk | 999999 |
+| 4655 | porakazu | porakazu | secara kebetulan | 999999 |
+| 4656 | porezemplu | porezemplu | misalnya | 999999 |
+| 4657 | porkaria | porkaria | toko daging babi | 999999 |
+| 4658 | porta | porta | pintu rak | 999999 |
+| 4659 | portabagajen | portabagajen | tempat barang | 999999 |
+| 4660 | portada | portada | daun penutup jendela | 999999 |
+| 4661 | portaria | portaria | resepsi | 999999 |
+| 4662 | portatil | portatil | mudah dibawa | 999999 |
+| 4663 | portatoalla | portatoalla | handuk | 999999 |
+| 4664 | portavós | portavós | jubir | 999999 |
+| 4665 | porteiru | porteiru | penjaga pintu | 999999 |
+| 4666 | portu | portu | pelabuhan | 999999 |
+| 4667 | portugál | portugál | portugal | 999999 |
+| 4668 | portugés | portugés | portugis | 999999 |
+| 4669 | portugeza | portugeza | portugis | 999999 |
+| 4670 | posesiva | posesiva | kasus kepunyaan | 999999 |
+| 4671 | posesivu | posesivu | kasus kepunyaan | 999999 |
+| 4672 | posibilidade | posibilidade | kemungkinan | 999999 |
+| 4673 | posivel | posivel | mungkin | 999999 |
+| 4674 | postál | postál | pos | 999999 |
+| 4675 | posteriór | posteriór | yang kemudian | 999999 |
+| 4676 | postu | postu | tempat | 999999 |
+| 4677 | postu-polísia | postu-polísia | kantor polisi | 999999 |
+| 4678 | postulante | postulante | dalil | 999999 |
+| 4679 | posui | posui | mempunyai | 999999 |
+| 4680 | potensiál | potensiál | tenaga | 999999 |
+| 4681 | pouzada | pouzada | rumah penginapan | 999999 |
+| 4682 | povu | povu | rakyat | 999999 |
+| 4683 | pozitiva | pozitiva | tegas | 999999 |
+| 4684 | pozitivu | pozitivu | tegas | 999999 |
+| 4685 | praia | praia | pantai | 999999 |
+| 4686 | prateleira | prateleira | papan rak | 999999 |
+| 4687 | prátika | prátika | latihan · praktis · praktek | 999999 |
+| 4688 | pratikante | pratikante | murid | 999999 |
+| 4689 | prátiku | prátiku | praktis | 999999 |
+| 4690 | pratu | pratu | bagian | 999999 |
+| 4691 | prazér | prazér | kesenangan | 999999 |
+| 4692 | predisaun | predisaun | ramalan | 999999 |
+| 4693 | predominante | predominante | utama | 999999 |
+| 4694 | prefiksu | prefiksu | awalan | 999999 |
+| 4695 | pregasaun | pregasaun | khotbah | 999999 |
+| 4696 | pregu | pregu | paku | 999999 |
+| 4697 | prekoniza | prekoniza | menganjurkan | 999999 |
+| 4698 | prekonseisaun | prekonseisaun | prasangka | 999999 |
+| 4699 | prekonseitu | prekonseitu | prasangka | 999999 |
+| 4700 | preliminár | preliminár | permulaan | 999999 |
+| 4701 | prémiu | prémiu | hadiah | 999999 |
+| 4702 | prenda | prenda | pemberian | 999999 |
+| 4703 | prende | prende | menahan | 999999 |
+| 4704 | prensa | prensa | pers | 999999 |
+| 4705 | preokupa | preokupa | menyusahkan | 999999 |
+| 4706 | preokupante | preokupante | mencemaskan | 999999 |
+| 4707 | preokupasaun | preokupasaun | kesusahan | 999999 |
+| 4708 | prepara | prepara | menyiapkan | 999999 |
+| 4709 | preparasaun | preparasaun | persiapan | 999999 |
+| 4710 | prepozisaun | prepozisaun | kata depan | 999999 |
+| 4711 | presaun | presaun | tekanan | 999999 |
+| 4712 | presente | presente | meramalkan | 999999 |
+| 4713 | presija | presija | perlu | 3 |
+| 4714 | presiza | presiza | kebutuhan | 999999 |
+| 4715 | presizu | presizu | kebutuhan | 999999 |
+| 4716 | prestíjiu | prestíjiu | gengsi | 999999 |
+| 4717 | presu | presu | harga | 999999 |
+| 4718 | pretende | pretende | menganggap diri | 999999 |
+| 4719 | pretestu | pretestu | dalih | 999999 |
+| 4720 | prevee | prevee | meramalkan | 999999 |
+| 4721 | prevene | prevene | mencegah | 999999 |
+| 4722 | prezensa | prezensa | kehadiran | 999999 |
+| 4723 | prezente | prezente | hadir | 999999 |
+| 4724 | prezidente | prezidente | presiden | 999999 |
+| 4725 | prima | prima | sepupu perempuan | 999999 |
+| 4726 | primáriu | primáriu | pertama | 999999 |
+| 4727 | primeira | primeira | pertama | 999999 |
+| 4728 | primeiru | primeiru | pertama | 999999 |
+| 4729 | primeiru ministru | primeiru ministru | perdana menteri | 999999 |
+| 4730 | prinsipál | prinsipál | utama | 999999 |
+| 4731 | prinsípiu | prinsípiu | dasar | 999999 |
+| 4732 | prioridade | prioridade | prioritas | 999999 |
+| 4733 | privada | privada | pribadi | 999999 |
+| 4734 | privadu | privadu | pribadi | 999999 |
+| 4735 | priviléjiu | priviléjiu | hak istimewa | 999999 |
+| 4736 | prizaun | prizaun | penjara | 999999 |
+| 4737 | problema | problema | soal | 999999 |
+| 4738 | produsaun | produsaun | produksi | 999999 |
+| 4739 | produtu | produtu | hasil | 999999 |
+| 4740 | profesór | profesór | guru | 999999 |
+| 4741 | profesora | profesora | guru | 999999 |
+| 4742 | profisaun | profisaun | pekerjaan | 999999 |
+| 4743 | profisionál | profisionál | ahli | 999999 |
+| 4744 | programa | programa | program | 999999 |
+| 4745 | progresu | progresu | kemajuan | 999999 |
+| 4746 | proibisaun | proibisaun | larangan | 999999 |
+| 4747 | projetu | projetu | proyek | 999999 |
+| 4748 | promesa | promesa | janji | 999999 |
+| 4749 | promete | promete | berjanji | 999999 |
+| 4750 | promove | promove | memajukan | 999999 |
+| 4751 | prontu | prontu | siap | 999999 |
+| 4752 | prontu-sokorru | prontu-sokorru | kamar darurat | 999999 |
+| 4753 | propoin | propoin | mengusulkan | 999999 |
+| 4754 | proposta | proposta | usul | 999999 |
+| 4755 | própria | própria | sendiri | 999999 |
+| 4756 | propriedade | propriedade | tanah milik | 999999 |
+| 4757 | proprietáriu | proprietáriu | pemilik | 999999 |
+| 4758 | própriu | própriu | sendiri | 999999 |
+| 4759 | prosesu | prosesu | proses | 999999 |
+| 4760 | prostituta | prostituta | wanita pelacur | 999999 |
+| 4761 | proteína | proteína | protein | 999999 |
+| 4762 | proteje | proteje | melindungi | 999999 |
+| 4763 | protesaun | protesaun | perlindungan | 999999 |
+| 4764 | protesta | protesta | melancarkan protes | 999999 |
+| 4765 | protestante | protestante | protestan | 999999 |
+| 4766 | protestantizmu | protestantizmu | doktrin protestan | 999999 |
+| 4767 | protestu | protestu | protes | 999999 |
+| 4768 | prova | prova | ujian | 999999 |
+| 4769 | provavel | provavel | mungkin | 999999 |
+| 4770 | proveitu | proveitu | untung | 999999 |
+| 4771 | provérbiu | provérbiu | pepatah | 999999 |
+| 4772 | provínsia | provínsia | propinsi | 999999 |
+| 4773 | públika | públika | negara · umum | 999999 |
+| 4774 | públiku | públiku | masyarakat | 999999 |
+| 4775 | publisidade | publisidade | publisitas | 999999 |
+| 4776 | pudín | pudín | puding | 999999 |
+| 4777 | puñu | puñu | tinju | 999999 |
+| 4778 | puxadór | puxadór | tombol pintu | 999999 |
+| 4779 | ra'an | ra'an | darah | 64 |
+| 4780 | raan | raan | darah | 999999 |
+| 4781 | raan-kahur | raan-kahur | orang peranakan | 999999 |
+| 4782 | raan-kroek | raan-kroek | nanah | 999999 |
+| 4783 | raan-mutin | raan-mutin | nanah | 999999 |
+| 4784 | rabat | rabat | mendekatkan | 999999 |
+| 4785 | rabeka | rabeka | biola | 999999 |
+| 4786 | rade | rade | bebek | 999999 |
+| 4787 | radiadór | radiadór | radiator | 999999 |
+| 4788 | radikál | radikál | radikal | 999999 |
+| 4789 | radikaliza | radikaliza | menjadikan radikal | 999999 |
+| 4790 | radikalizmu | radikalizmu | radikalisme | 999999 |
+| 4791 | rádiu | rádiu | radio | 999999 |
+| 4792 | raga | raga | bakul | 999999 |
+| 4793 | rahuk | rahuk | gampang pecah | 999999 |
+| 4794 | rahun | rahun | nasib | 999999 |
+| 4795 | rahun-aat | rahun-aat | nasib buruk | 999999 |
+| 4796 | rahun-diʼak | rahun-diʼak | nasib baik | 999999 |
+| 4797 | rai | rai | tanah | 999999 |
+| 4798 | rai hamutuk | rai hamutuk | mengumpulkan | 999999 |
+| 4799 | rai hela | rai hela | menyimpan | 999999 |
+| 4800 | rai kuna | rai kuna | menaruh dendam | 999999 |
+| 4801 | rai naʼin | rai naʼin | pribumi | 999999 |
+| 4802 | rai rahun | rai rahun | debu | 999999 |
+| 4803 | rai-abu | rai-abu | kabut | 999999 |
+| 4804 | rai-belak | rai-belak | luas daerah | 999999 |
+| 4805 | rai-fatin | rai-fatin | simpanan uang | 999999 |
+| 4806 | rai-fuik | rai-fuik | hutan belantara | 999999 |
+| 4807 | rai-haliʼis | rai-haliʼis | lereng | 999999 |
+| 4808 | rai-henek | rai-henek | pasir | 157 |
+| 4809 | rai-hirus | rai-hirus | marah | 999999 |
+| 4810 | rai-kabelak | rai-kabelak | luas daerah | 999999 |
+| 4811 | rai-kalan | rai-kalan | malam | 999999 |
+| 4812 | rai-kalohan | rai-kalohan | kabut | 999999 |
+| 4813 | rai-ketak | rai-ketak | bidang tanah | 999999 |
+| 4814 | rai-ketan | rai-ketan | tapal batas | 999999 |
+| 4815 | rai-kleʼan | rai-kleʼan | parit | 999999 |
+| 4816 | rai-kotun | rai-kotun | pulau | 999999 |
+| 4817 | rai-kuak | rai-kuak | liang | 999999 |
+| 4818 | rai-kuna | rai-kuna | kemarahan | 999999 |
+| 4819 | rai-lakan | rai-lakan | kilat | 999999 |
+| 4820 | rai-laran | rai-laran | tanah | 999999 |
+| 4821 | rai-liʼur | rai-liʼur | luar negeri | 999999 |
+| 4822 | rai-lolon | rai-lolon | lereng | 999999 |
+| 4823 | rai-malirin | rai-malirin | sejuk | 999999 |
+| 4824 | rai-manas | rai-manas | panas | 999999 |
+| 4825 | rai-maran | rai-maran | padang pasir | 999999 |
+| 4826 | rai-monu | rai-monu | jurang | 999999 |
+| 4827 | rai-mutin | rai-mutin | fajar | 999999 |
+| 4828 | rai-nabeen | rai-nabeen | air bah | 999999 |
+| 4829 | rai-nakaras | rai-nakaras | petang | 999999 |
+| 4830 | rai-nakukun | rai-nakukun | kegelapan | 999999 |
+| 4831 | rai-naroma | rai-naroma | fajar | 999999 |
+| 4832 | rai-naroman | rai-naroman | cahaya | 999999 |
+| 4833 | rai-naʼin | rai-naʼin | hantu | 999999 |
+| 4834 | rai-oan | rai-oan | orang asli | 999999 |
+| 4835 | rai-olat | rai-olat | selokan | 999999 |
+| 4836 | rai-rahun | rai-rahun | debu | 158 |
+| 4837 | rai-suut | rai-suut | gunung berapi | 999999 |
+| 4838 | rai-tarutu | rai-tarutu | guntur | 999999 |
+| 4839 | rai-tatinis | rai-tatinis | jurang | 999999 |
+| 4840 | rai-tetuk | rai-tetuk | padang | 999999 |
+| 4841 | rai-udan | rai-udan | musim hujan | 999999 |
+| 4842 | raihenek | raihenek | pasir | 999999 |
+| 4843 | raiklaran | raiklaran | dunia | 999999 |
+| 4844 | rain | rain | negeri | 999999 |
+| 4845 | raiseluk | raiseluk | orang asing | 999999 |
+| 4846 | rama | rama | panah | 999999 |
+| 4847 | rama-inan | rama-inan | busur | 999999 |
+| 4848 | rama-isin | rama-isin | anak panah | 999999 |
+| 4849 | ramata | ramata | menyelesaikan | 999999 |
+| 4850 | rame | rame | gembira | 999999 |
+| 4851 | rame-rame | rame-rame | antusias | 999999 |
+| 4852 | ran | ran | darah | 999999 |
+| 4853 | rápidu | rápidu | cepat | 999999 |
+| 4854 | rapoza | rapoza | rubah | 999999 |
+| 4855 | raru | raru | jarang | 999999 |
+| 4856 | rasa | rasa | bangsa | 999999 |
+| 4857 | rasik | rasik | sendiri | 999999 |
+| 4858 | rasista | rasista | rasis | 999999 |
+| 4859 | rasizmu | rasizmu | rasisme | 999999 |
+| 4860 | raskuñu | raskuñu | konsep buku | 999999 |
+| 4861 | rate | rate | kubur | 999999 |
+| 4862 | raun | raun | mengikis | 999999 |
+| 4863 | razaun | razaun | pertimbangan yang sehat | 999999 |
+| 4864 | reaje | reaje | memberi reaksi | 999999 |
+| 4865 | reál | reál | nyata | 999999 |
+| 4866 | realidade | realidade | kenyataan | 999999 |
+| 4867 | reasaun | reasaun | reaksi | 999999 |
+| 4868 | rebela | rebela | melawan | 999999 |
+| 4869 | rebelde | rebelde | pemberontak | 999999 |
+| 4870 | rebeliaun | rebeliaun | pemberontakan | 999999 |
+| 4871 | reben | reben | sepuluh ribu | 999999 |
+| 4872 | rebenta | rebenta | meledakkan | 999999 |
+| 4873 | reboka | reboka | menyeret | 999999 |
+| 4874 | reboku | reboku | plester | 999999 |
+| 4875 | redasaun | redasaun | redaksi | 999999 |
+| 4876 | redatór | redatór | redaktur | 999999 |
+| 4877 | redatora | redatora | redaktur | 999999 |
+| 4878 | rede | rede | jaringan | 999999 |
+| 4879 | redús | redús | mengurangi | 999999 |
+| 4880 | reen-toos | reen-toos | dahi | 999999 |
+| 4881 | refein | refein | sandera | 999999 |
+| 4882 | refeisaun | refeisaun | makanan | 999999 |
+| 4883 | referendu | referendu | pemungutan suara umum | 999999 |
+| 4884 | referénsia | referénsia | rekomendasi | 999999 |
+| 4885 | reflesaun | reflesaun | refleksi | 999999 |
+| 4886 | reforma | reforma | perbaikan | 999999 |
+| 4887 | reformada | reformada | yang memperbaiki diri | 999999 |
+| 4888 | reformadu | reformadu | yang memperbaiki diri | 999999 |
+| 4889 | reformasaun | reformasaun | reformasi | 999999 |
+| 4890 | refreska | refreska | menyegarkan | 999999 |
+| 4891 | refujiada | refujiada | pengungsi | 999999 |
+| 4892 | refujiadu | refujiadu | pengungsi | 999999 |
+| 4893 | regadór | regadór | tempat air | 999999 |
+| 4894 | regra | regra | peraturan | 999999 |
+| 4895 | régua | régua | raja | 999999 |
+| 4896 | regulár | regulár | biasa | 999999 |
+| 4897 | reinu | reinu | rakyat | 999999 |
+| 4898 | reinu naklibur | reinu naklibur | persatuan kerajaan | 999999 |
+| 4899 | reinu unidu | reinu unidu | persatuan kerajaan | 999999 |
+| 4900 | rejeita | rejeita | menolak | 999999 |
+| 4901 | rejiaun | rejiaun | daerah | 999999 |
+| 4902 | rejionál | rejionál | daerah | 999999 |
+| 4903 | rejista | rejista | mendaftarkan | 999999 |
+| 4904 | rejistu | rejistu | daftar | 999999 |
+| 4905 | rekarga | rekarga | mengisi kembali | 999999 |
+| 4906 | rekerente | rekerente | penuntut | 999999 |
+| 4907 | rekerimentu | rekerimentu | tuntutan | 999999 |
+| 4908 | reklama | reklama | mengeluh | 999999 |
+| 4909 | reklamasaun | reklamasaun | keluhan | 999999 |
+| 4910 | rekomenda | rekomenda | memuji | 999999 |
+| 4911 | rekomendasaun | rekomendasaun | rekomendasi | 999999 |
+| 4912 | rekomendavel | rekomendavel | dipuji | 999999 |
+| 4913 | rekoñese | rekoñese | menerima | 999999 |
+| 4914 | rekonsiliasaun | rekonsiliasaun | perdamaian | 999999 |
+| 4915 | rekreia | rekreia | menjamu | 999999 |
+| 4916 | rekreiu | rekreiu | hiburan | 999999 |
+| 4917 | rekruta | rekruta | mendapatkan | 999999 |
+| 4918 | rekrutamentu | rekrutamentu | pengerahan | 999999 |
+| 4919 | rekursu | rekursu | penolong | 999999 |
+| 4920 | relasaun | relasaun | persetubuhan | 999999 |
+| 4921 | relatóriu | relatóriu | laporan | 999999 |
+| 4922 | relaxa | relaxa | mengendurkan | 999999 |
+| 4923 | relaxada | relaxada | bersantai | 999999 |
+| 4924 | relaxadu | relaxadu | bersantai | 999999 |
+| 4925 | relijioza | relijioza | beragama | 999999 |
+| 4926 | relijiozu | relijiozu | beragama | 999999 |
+| 4927 | relójiu | relójiu | jam | 999999 |
+| 4928 | remédiu | remédiu | obat | 999999 |
+| 4929 | remetente | remetente | pengirim | 999999 |
+| 4930 | renda | renda | renda | 999999 |
+| 4931 | rende an | rende an | menyerah | 999999 |
+| 4932 | rendisaun | rendisaun | cara membawakan | 999999 |
+| 4933 | rentabilidade | rentabilidade | keuntungan | 999999 |
+| 4934 | rentavel | rentavel | menguntungkan | 999999 |
+| 4935 | renunsia | renunsia | meninggalkan | 999999 |
+| 4936 | repartisaun | repartisaun | kantor pemerintah | 999999 |
+| 4937 | repasa | repasa | meninjau kembali | 999999 |
+| 4938 | repete | repete | mengucapkan | 999999 |
+| 4939 | repollu | repollu | kubis | 999999 |
+| 4940 | reportajen | reportajen | laporan | 999999 |
+| 4941 | reporter | reporter | wartawan | 999999 |
+| 4942 | reprezenta | reprezenta | mewakili | 999999 |
+| 4943 | reprezentante | reprezentante | wakil | 999999 |
+| 4944 | reprezentasaun | reprezentasaun | perwakilan | 999999 |
+| 4945 | repúblika | repúblika | republik | 999999 |
+| 4946 | repúblika franseza | repúblika franseza | republik perancis | 999999 |
+| 4947 | repúblika xeka | repúblika xeka | republik ceko | 999999 |
+| 4948 | reputasaun | reputasaun | nama | 999999 |
+| 4949 | reseita | reseita | resep | 999999 |
+| 4950 | resenseamentu | resenseamentu | sensus | 999999 |
+| 4951 | resente | resente | baru saja | 999999 |
+| 4952 | resibu | resibu | kwitansi | 999999 |
+| 4953 | resik | resik | terlalu | 999999 |
+| 4954 | resikliu | resikliu | terlalu | 999999 |
+| 4955 | resin | resin | lagi | 999999 |
+| 4956 | resipiente | resipiente | penerima | 999999 |
+| 4957 | resita | resita | membawakan | 999999 |
+| 4958 | respeita | respeita | menghormati | 999999 |
+| 4959 | respeitavel | respeitavel | terhormat | 999999 |
+| 4960 | respeitoza | respeitoza | hormat | 999999 |
+| 4961 | respeitozu | respeitozu | hormat | 999999 |
+| 4962 | respeitu | respeitu | rasa hormat | 999999 |
+| 4963 | responsabilidade | responsabilidade | tanggung jawab | 999999 |
+| 4964 | responsabiliza | responsabiliza | menjadikan bertanggung jawab | 999999 |
+| 4965 | responsavel | responsavel | bertanggung jawab | 999999 |
+| 4966 | resposta | resposta | jawaban | 999999 |
+| 4967 | restaurante | restaurante | rumah makan | 999999 |
+| 4968 | restu | restu | sisa | 999999 |
+| 4969 | retiru | retiru | mundurnya | 999999 |
+| 4970 | retratu | retratu | potret | 999999 |
+| 4971 | retrovizór | retrovizór | kaca spion | 999999 |
+| 4972 | reuniaun | reuniaun | reuni meninjau | 999999 |
+| 4973 | revee | revee | kembali | 999999 |
+| 4974 | revelasaun | revelasaun | pembukaan rahasia | 999999 |
+| 4975 | reverendísimu | reverendísimu | yang terhormat | 999999 |
+| 4976 | revista | revista | majalah | 999999 |
+| 4977 | revolta | revolta | pemberontakan | 999999 |
+| 4978 | revolusaun | revolusaun | revolusi | 999999 |
+| 4979 | revolusaun industriál | revolusaun industriál | revolusi industri | 999999 |
+| 4980 | reza | reza | berdoa | 999999 |
+| 4981 | rezduxaun | rezduxaun | tingkat bawah | 999999 |
+| 4982 | rezerva | rezerva | memesan | 999999 |
+| 4983 | rezervada | rezervada | dipesan | 999999 |
+| 4984 | rezervadu | rezervadu | dipesan | 999999 |
+| 4985 | rezervasaun | rezervasaun | pesanan tempat | 999999 |
+| 4986 | rezidénsia | rezidénsia | tempat tinggal | 999999 |
+| 4987 | rezidente | rezidente | penduduk | 999999 |
+| 4988 | reziste | reziste | melawan | 999999 |
+| 4989 | rezisténsia | rezisténsia | perlawanan | 999999 |
+| 4990 | rezolve | rezolve | memecahkan | 999999 |
+| 4991 | rezultadu | rezultadu | hasil | 999999 |
+| 4992 | rezumu | rezumu | ringkasan | 999999 |
+| 4993 | reʼi | reʼi | berciuman | 999999 |
+| 4994 | rian | rian | ipar | 999999 |
+| 4995 | ridíkula | ridíkula | gila | 999999 |
+| 4996 | ridíkulu | ridíkulu | gila | 999999 |
+| 4997 | rihik | rihik | hujan | 999999 |
+| 4998 | rihun | rihun | ribu | 999999 |
+| 4999 | riin | riin | tonggak | 999999 |
+| 5000 | rikeza | rikeza | kekayaan | 999999 |
+| 5001 | riku | riku | kaya | 999999 |
+| 5002 | rikusoin | rikusoin | kekayaan | 999999 |
+| 5003 | risku | risku | risiko | 999999 |
+| 5004 | ritan | ritan | lem | 999999 |
+| 5005 | riti | riti | tembaga | 999999 |
+| 5006 | ró | ró | perahu | 999999 |
+| 5007 | ró-ahi | ró-ahi | kapal | 999999 |
+| 5008 | ró-kidun | ró-kidun | lunas | 999999 |
+| 5009 | ró-riin | ró-riin | tiang kapal | 999999 |
+| 5010 | ró-tasi | ró-tasi | kapal | 999999 |
+| 5011 | roda | roda | roda | 999999 |
+| 5012 | rohan | rohan | kasihan | 999999 |
+| 5013 | rolu | rolu | gulung | 999999 |
+| 5014 | roma | roma | roma | 999999 |
+| 5015 | roman | roman | roma | 999999 |
+| 5016 | romana | romana | roma | 999999 |
+| 5017 | romanse | romanse | percintaan | 999999 |
+| 5018 | romántika | romántika | romantis | 999999 |
+| 5019 | romántiku | romántiku | romantis | 999999 |
+| 5020 | romanu | romanu | roma | 999999 |
+| 5021 | romena | romena | romania | 999999 |
+| 5022 | roménia | roménia | rumania | 999999 |
+| 5023 | romenu | romenu | bahasa romania | 999999 |
+| 5024 | rona | rona | dengar | 102 |
+| 5025 | ronda | ronda | patroli | 999999 |
+| 5026 | roo | roo | daun | 999999 |
+| 5027 | ropa | ropa | orang eropa | 999999 |
+| 5028 | rota | rota | rotan | 999999 |
+| 5029 | rote | rote | rote | 999999 |
+| 5030 | roupa | roupa | pakaian | 999999 |
+| 5031 | roza | roza | bunga mawar | 999999 |
+| 5032 | ru'in | ru'in | tulang | 65 |
+| 5033 | rua | rua | dua | 23 |
+| 5034 | ruanulu | ruanulu | dua puluh | 999999 |
+| 5035 | ruanulu-resin-ida | ruanulu-resin-ida | dua puluh satu | 999999 |
+| 5036 | ruanulu-resin-lima | ruanulu-resin-lima | dua puluh lima | 999999 |
+| 5037 | rugbi | rugbi | rugby | 999999 |
+| 5038 | ruin | ruin | tulang | 999999 |
+| 5039 | ruina | ruina | reruntuhan | 999999 |
+| 5040 | ruma | ruma | suatu | 999999 |
+| 5041 | rupia | rupia | rupiah | 999999 |
+| 5042 | rusa | rusa | rusia | 999999 |
+| 5043 | rúsia | rúsia | rusia | 999999 |
+| 5044 | rusu | rusu | rusia | 999999 |
+| 5045 | ruu | ruu | menggerogoti | 999999 |
+| 5046 | sá | sá | apa | 999999 |
+| 5047 | saan | saan | pagi | 999999 |
+| 5048 | sábadu | sábadu | hari sabtu | 999999 |
+| 5049 | sabaun | sabaun | sabun | 999999 |
+| 5050 | sabotajen | sabotajen | sabotase | 999999 |
+| 5051 | sabraka | sabraka | limau | 999999 |
+| 5052 | sabraut | sabraut | tidak cakap | 999999 |
+| 5053 | saburaka | saburaka | jeruk manis | 999999 |
+| 5054 | sadik | sadik | menggoda | 999999 |
+| 5055 | sadiʼa | sadiʼa | kasihan | 999999 |
+| 5056 | sagrada | sagrada | keramat | 999999 |
+| 5057 | sagradu | sagradu | keramat | 999999 |
+| 5058 | sai | sai | keluar | 999999 |
+| 5059 | saida | saida | apa | 12 |
+| 5060 | saki | saki | membelah | 999999 |
+| 5061 | sakrifísiu | sakrifísiu | kala korban | 999999 |
+| 5062 | saku | saku | tas | 999999 |
+| 5063 | sakunar | sakunar | kalajengking | 999999 |
+| 5064 | sala-jantár | sala-jantár | kamar makan | 999999 |
+| 5065 | sala-laek | sala-laek | tidak bersalah | 999999 |
+| 5066 | sala-naʼin | sala-naʼin | orang yang bersalah | 999999 |
+| 5067 | salada | salada | selada | 999999 |
+| 5068 | saláriu | saláriu | gaji | 999999 |
+| 5069 | salasala | salasala | hampir | 999999 |
+| 5070 | salaun | salaun | ruangan | 999999 |
+| 5071 | salenda | salenda | selendang | 999999 |
+| 5072 | salmu | salmu | mazmur | 999999 |
+| 5073 | salsa | salsa | saus | 999999 |
+| 5074 | salurik | salurik | payung | 999999 |
+| 5075 | salvadoreña | salvadoreña | el salvador | 999999 |
+| 5076 | salvadoreñu | salvadoreñu | el salvador | 999999 |
+| 5077 | samea | samea | ular | 49 |
+| 5078 | samodo | samodo | ular kobra | 999999 |
+| 5079 | sanak | sanak | dahan ranting | 999999 |
+| 5080 | sanan | sanan | panci | 999999 |
+| 5081 | sani | sani | membaca | 999999 |
+| 5082 | sanolu | sanolu | sepuluh | 999999 |
+| 5083 | santa | santa | suci | 999999 |
+| 5084 | santan | santan | santan | 999999 |
+| 5085 | santidade | santidade | kesucian | 999999 |
+| 5086 | santu | santu | suci | 999999 |
+| 5087 | sanulu | sanulu | sepuluh | 4 |
+| 5088 | sanulu resin sia | sanulu resin sia | sembilan belas | 999999 |
+| 5089 | sanulu-resin-haat | sanulu-resin-haat | empat belas | 999999 |
+| 5090 | sanulu-resin-hitu | sanulu-resin-hitu | tujuh belas | 999999 |
+| 5091 | sanulu-resin-ida | sanulu-resin-ida | sebelas | 999999 |
+| 5092 | sanulu-resin-lima | sanulu-resin-lima | lima belas | 999999 |
+| 5093 | sanulu-resin-neen | sanulu-resin-neen | enam belas | 999999 |
+| 5094 | sanulu-resin-rua | sanulu-resin-rua | dua belas | 999999 |
+| 5095 | sanulu-resin-sia | sanulu-resin-sia | sembilan belas | 999999 |
+| 5096 | sanulu-resin-tolu | sanulu-resin-tolu | tiga belas | 999999 |
+| 5097 | sanulu-resin-ualu | sanulu-resin-ualu | delapan belas | 999999 |
+| 5098 | sapateiru | sapateiru | tukang sepatu | 999999 |
+| 5099 | sapatu | sapatu | sepatu | 999999 |
+| 5100 | sapatu-fatin | sapatu-fatin | toko sepatu | 999999 |
+| 5101 | saran | saran | menyerahkan | 999999 |
+| 5102 | sarani | sarani | orang kristen | 999999 |
+| 5103 | sardiña | sardiña | ikan sarden | 999999 |
+| 5104 | sarjentu | sarjentu | sersan | 999999 |
+| 5105 | saruntu | saruntu | mengamuk | 999999 |
+| 5106 | sasan | sasan | buku | 999999 |
+| 5107 | sasemok | sasemok | penerbangan | 999999 |
+| 5108 | sasin | sasin | saksi | 999999 |
+| 5109 | sasirin | sasirin | melindungi | 999999 |
+| 5110 | sasoro | sasoro | air nasi | 999999 |
+| 5111 | sasuit | sasuit | sisir | 999999 |
+| 5112 | satan | satan | menahan | 999999 |
+| 5113 | satanas | satanas | setan | 999999 |
+| 5114 | satisfás | satisfás | memuaskan bagi | 999999 |
+| 5115 | satisfeita | satisfeita | merasa puas | 999999 |
+| 5116 | satisfeitu | satisfeitu | merasa puas | 999999 |
+| 5117 | saun | saun | santo | 999999 |
+| 5118 | saun mariñu | saun mariñu | san marino | 999999 |
+| 5119 | saʼe | saʼe | naik | 999999 |
+| 5120 | se | se | kalau | 205 |
+| 5121 | sedé | sedé | piringan kecil | 999999 |
+| 5122 | sedok | sedok | mencampurkan | 999999 |
+| 5123 | sedu | sedu | pagi | 999999 |
+| 5124 | sees | sees | menghindari | 999999 |
+| 5125 | segredu | segredu | rahasia | 999999 |
+| 5126 | segunda | segunda | senin | 999999 |
+| 5127 | segunda-feira | segunda-feira | hari senin | 999999 |
+| 5128 | segundu | segundu | kedua | 999999 |
+| 5129 | segura | segura | aman | 999999 |
+| 5130 | seguransa | seguransa | keamanan | 999999 |
+| 5131 | seguru | seguru | aman | 999999 |
+| 5132 | sei | sei | akan | 999999 |
+| 5133 | seidauk | seidauk | sebelum | 999999 |
+| 5134 | sekretária | sekretária | sekretaris | 999999 |
+| 5135 | sekretáriu | sekretáriu | sekretaris | 999999 |
+| 5136 | sekretu | sekretu | rahasia | 999999 |
+| 5137 | seksaun | seksaun | bagian | 999999 |
+| 5138 | seksu | seksu | seks | 999999 |
+| 5139 | seksuál | seksuál | kelamin | 999999 |
+| 5140 | sékulu | sékulu | abad | 999999 |
+| 5141 | selae | selae | kalau tidak | 999999 |
+| 5142 | selan | selan | tunggangan | 999999 |
+| 5143 | selebes | selebes | sulawesi | 999999 |
+| 5144 | selebra | selebra | merayakan | 999999 |
+| 5145 | selebrasaun | selebrasaun | perayaan | 999999 |
+| 5146 | selu | selu | membayar | 999999 |
+| 5147 | seluk | seluk | lain | 21 |
+| 5148 | selus | selus | perangko | 999999 |
+| 5149 | semana | semana | pekan | 999999 |
+| 5150 | seminarista | seminarista | anggota seminari | 999999 |
+| 5151 | semináriu | semináriu | seminari teologi | 999999 |
+| 5152 | semitériu | semitériu | kuburan | 999999 |
+| 5153 | semo | semo | terbang | 120 |
+| 5154 | sempre | sempre | selalu | 999999 |
+| 5155 | senadór | senadór | anggota senat | 999999 |
+| 5156 | senadora | senadora | anggota senat | 999999 |
+| 5157 | senadu | senadu | senat | 999999 |
+| 5158 | senegál | senegál | senegal | 999999 |
+| 5159 | senegalés | senegalés | senegal | 999999 |
+| 5160 | senegaleza | senegaleza | senegal | 999999 |
+| 5161 | señór | señór | tuan | 999999 |
+| 5162 | señora | señora | perempuan | 999999 |
+| 5163 | sensibilidade | sensibilidade | perasaan | 999999 |
+| 5164 | sensivel | sensivel | berpikiran sehat | 999999 |
+| 5165 | sensu | sensu | rasa | 999999 |
+| 5166 | sente | sente | bau | 105 |
+| 5167 | sentimentu | sentimentu | perasaan | 999999 |
+| 5168 | sentímetru | sentímetru | sentimeter | 999999 |
+| 5169 | sentina | sentina | kamar kecil | 999999 |
+| 5170 | sentrál | sentrál | tengah | 999999 |
+| 5171 | sentru | sentru | tengah | 999999 |
+| 5172 | serbí | serbí | menghidangkan | 999999 |
+| 5173 | serbisu | serbisu | kerja | 999999 |
+| 5174 | serbisudór | serbisudór | yang bekerja keras | 999999 |
+| 5175 | serbisudora | serbisudora | yang bekerja keras | 999999 |
+| 5176 | sereja | sereja | buah ceri | 999999 |
+| 5177 | séria | séria | berat | 999999 |
+| 5178 | série | série | seri | 999999 |
+| 5179 | serimónia | serimónia | upacara | 999999 |
+| 5180 | sériu | sériu | berat | 999999 |
+| 5181 | sertidaun | sertidaun | surat keterangan | 999999 |
+| 5182 | serve | serve | menghidangkan | 999999 |
+| 5183 | serveja | serveja | bir | 999999 |
+| 5184 | serventa | serventa | pelayan | 999999 |
+| 5185 | servente | servente | pelayan | 999999 |
+| 5186 | sérvia | sérvia | wanita serbia | 999999 |
+| 5187 | servisu | servisu | jasa | 999999 |
+| 5188 | sérviu | sérviu | wanita serbia | 999999 |
+| 5189 | sesarfogu | sesarfogu | gencatan senjata | 999999 |
+| 5190 | sesaun | sesaun | sidang | 999999 |
+| 5191 | sesta | sesta | hari jumat | 999999 |
+| 5192 | sesta-feira | sesta-feira | hari jumat | 999999 |
+| 5193 | sestu | sestu | keenam | 999999 |
+| 5194 | setembru | setembru | september | 999999 |
+| 5195 | sia | sia | sembilan | 2 |
+| 5196 | sianulu | sianulu | sembilan puluh | 999999 |
+| 5197 | sidadania | sidadania | kewarganegaraan | 999999 |
+| 5198 | sidadaun | sidadaun | warganegara | 999999 |
+| 5199 | sidade | sidade | kota | 999999 |
+| 5200 | sidi | sidi | tersandung | 999999 |
+| 5201 | siénsia | siénsia | ilmu | 999999 |
+| 5202 | sientífika | sientífika | ilmiah | 999999 |
+| 5203 | sientífiku | sientífiku | ilmiah | 999999 |
+| 5204 | sientista | sientista | ahli ilmu | 999999 |
+| 5205 | sigarru | sigarru | rokok | 999999 |
+| 5206 | signifika | signifika | berarti | 999999 |
+| 5207 | signifikada | signifikada | arti | 999999 |
+| 5208 | signifikadu | signifikadu | arti | 999999 |
+| 5209 | sihi | sihi | menambal | 999999 |
+| 5210 | siin | siin | asam | 999999 |
+| 5211 | siklone | siklone | tofan | 999999 |
+| 5212 | sikun | sikun | siku | 999999 |
+| 5213 | silu | silu | memecahkan | 999999 |
+| 5214 | sim | sim | ya | 999999 |
+| 5215 | símbolu | símbolu | tanda | 999999 |
+| 5216 | simentu | simentu | semen | 999999 |
+| 5217 | simpatia | simpatia | simpati | 999999 |
+| 5218 | simpátika | simpátika | baik | 999999 |
+| 5219 | simpátiku | simpátiku | baik | 999999 |
+| 5220 | simpatiza | simpatiza | menyatakan simpati | 999999 |
+| 5221 | simpatizante | simpatizante | simpatik | 999999 |
+| 5222 | simples | simples | sederhana | 999999 |
+| 5223 | simu | simu | menerima | 999999 |
+| 5224 | sin | sin | ya | 999999 |
+| 5225 | sinál | sinál | tanda | 999999 |
+| 5226 | sinaleiru | sinaleiru | polantas | 999999 |
+| 5227 | sindikalista | sindikalista | orang serikat buruh | 999999 |
+| 5228 | sindikalizmu | sindikalizmu | doktrin serikat buruh | 999999 |
+| 5229 | sindikatu | sindikatu | serikat buruh | 999999 |
+| 5230 | sinema | sinema | gedung bioskop | 999999 |
+| 5231 | singapura | singapura | singapura | 999999 |
+| 5232 | singapurense | singapurense | orang singapura | 999999 |
+| 5233 | sínika | sínika | sinis | 999999 |
+| 5234 | síniku | síniku | seorang yang sinis | 999999 |
+| 5235 | sinseridade | sinseridade | ketulusan hati | 999999 |
+| 5236 | sintoma | sintoma | gejala | 999999 |
+| 5237 | sintu | sintu | ikat pinggang | 999999 |
+| 5238 | sintura | sintura | pinggang | 999999 |
+| 5239 | sinu | sinu | lonceng | 999999 |
+| 5240 | sinzentu | sinzentu | kelabu | 999999 |
+| 5241 | sira | sira | mereka | 6 |
+| 5242 | sira-nia | sira-nia | mereka | 999999 |
+| 5243 | sira-nian | sira-nian | milik mereka | 999999 |
+| 5244 | sirasiʼak | sirasiʼak | bersifat pemarah | 999999 |
+| 5245 | síria | síria | suriah | 999999 |
+| 5246 | síriu | síriu | suriah | 999999 |
+| 5247 | sirku | sirku | sirkus | 999999 |
+| 5248 | sírkula | sírkula | lingkaran | 999999 |
+| 5249 | sírkulu | sírkulu | lingkaran | 999999 |
+| 5250 | sirkunstánsia | sirkunstánsia | keadaan | 999999 |
+| 5251 | sirurjia | sirurjia | pembedahan ahli | 999999 |
+| 5252 | sirurjiaun | sirurjiaun | bedah | 999999 |
+| 5253 | sirze | sirze | menambal | 999999 |
+| 5254 | sisi | sisi | tumbuhan timor | 999999 |
+| 5255 | sistema | sistema | sistim | 999999 |
+| 5256 | sita | sita | menyebutkan | 999999 |
+| 5257 | sitasaun | sitasaun | surat pujian | 999999 |
+| 5258 | sítiu | sítiu | situs | 999999 |
+| 5259 | situasaun | situasaun | situasi | 999999 |
+| 5260 | sivíl | sivíl | sipil | 999999 |
+| 5261 | siʼa | siʼa | menyokong | 999999 |
+| 5262 | siʼak | siʼak | bersifat pemarah | 999999 |
+| 5263 | so'e | so'e | lempar | 136 |
+| 5264 | soallu | soallu | dari kayu | 999999 |
+| 5265 | sobre | sobre | diatas | 999999 |
+| 5266 | sobrepelís | sobrepelís | baju jubah | 999999 |
+| 5267 | sobrevive | sobrevive | menyelematkan nyawa | 999999 |
+| 5268 | sobrevivente | sobrevivente | yang selamat | 999999 |
+| 5269 | sobu | sobu | membongkar | 999999 |
+| 5270 | soe | soe | melempar | 999999 |
+| 5271 | soe-hela | soe-hela | meninggalkan | 999999 |
+| 5272 | sofre | sofre | mendapat | 999999 |
+| 5273 | soi | soi | memiliki | 999999 |
+| 5274 | soja | soja | kedelai | 999999 |
+| 5275 | soku | soku | pukulan | 999999 |
+| 5276 | soldadu | soldadu | prajurit | 999999 |
+| 5277 | soletra | soletra | menguraikan | 999999 |
+| 5278 | solidária | solidária | simpatik | 999999 |
+| 5279 | solidariedade | solidariedade | solidaritas | 999999 |
+| 5280 | solidáriu | solidáriu | simpatik | 999999 |
+| 5281 | solok | solok | kebahagiaan | 999999 |
+| 5282 | solor | solor | pulau di indonesia | 999999 |
+| 5283 | sombrelu | sombrelu | payung | 999999 |
+| 5284 | sombreru | sombreru | payung | 999999 |
+| 5285 | sombriña | sombriña | payung matahari | 999999 |
+| 5286 | son | son | mendengar | 999999 |
+| 5287 | sona | sona | menusuk | 999999 |
+| 5288 | sondajen | sondajen | penelitian | 999999 |
+| 5289 | soo | soo | menggonggong | 999999 |
+| 5290 | soor | soor | atap | 999999 |
+| 5291 | sopa | sopa | sup | 999999 |
+| 5292 | sori | sori | membela | 999999 |
+| 5293 | sorin | sorin | pihak | 999999 |
+| 5294 | soro | soro | memburu | 999999 |
+| 5295 | sorte | sorte | nasib | 999999 |
+| 5296 | soru | soru | menenun | 999999 |
+| 5297 | sorun | sorun | pinggang lawan | 999999 |
+| 5298 | sosa | sosa | membeli | 999999 |
+| 5299 | sosiál | sosiál | sosial | 999999 |
+| 5300 | sosialista | sosialista | sosialis | 999999 |
+| 5301 | sosializmu | sosializmu | sosial | 999999 |
+| 5302 | sosiedade | sosiedade | masyarakat | 999999 |
+| 5303 | sotake | sotake | logat | 999999 |
+| 5304 | soʼi | soʼi | berhak mendapat | 999999 |
+| 5305 | suar | suar | asap | 166 |
+| 5306 | subar | subar | menyembunyikan | 999999 |
+| 5307 | subjetiva | subjetiva | berdasar pokok | 999999 |
+| 5308 | subjetivu | subjetivu | berdasar pokok | 999999 |
+| 5309 | subkontrata | subkontrata | kontrak tambahan | 999999 |
+| 5310 | subkonxiénsia | subkonxiénsia | lubuk hati | 999999 |
+| 5311 | subkonxiente | subkonxiente | lubuk hati | 999999 |
+| 5312 | subliña | subliña | menekankan | 999999 |
+| 5313 | sublokatária | sublokatária | penyewa lagi | 999999 |
+| 5314 | sublokatáriu | sublokatáriu | penyewa lagi | 999999 |
+| 5315 | submarinu | submarinu | kapal selam | 999999 |
+| 5316 | suborna | suborna | menyogok | 999999 |
+| 5317 | subsídiu | subsídiu | subsidi | 999999 |
+| 5318 | substánsia | substánsia | zat | 999999 |
+| 5319 | substitui | substitui | pengganti | 999999 |
+| 5320 | substitutu | substitutu | mengganti | 999999 |
+| 5321 | subúrbiu | subúrbiu | bagian pinggir kota | 999999 |
+| 5322 | sudeste | sudeste | tenggara | 999999 |
+| 5323 | sudi | sudi | mengumpulkan | 999999 |
+| 5324 | sueka | sueka | swedia | 999999 |
+| 5325 | sueku | sueku | bahasa swedia | 999999 |
+| 5326 | suésia | suésia | swedia | 999999 |
+| 5327 | sufiksu | sufiksu | akhiran | 999999 |
+| 5328 | suhuk | suhuk | lekas marah | 999999 |
+| 5329 | sui | sui | menyisir | 999999 |
+| 5330 | suisa | suisa | swiss | 999999 |
+| 5331 | suisídiu | suisídiu | bunuh diri | 999999 |
+| 5332 | suisu | suisu | swiss | 999999 |
+| 5333 | sujeitu | sujeitu | pokok | 999999 |
+| 5334 | sujere | sujere | memberi kesan | 999999 |
+| 5335 | sujestaun | sujestaun | saran | 999999 |
+| 5336 | sukaer | sukaer | asam jawa | 999999 |
+| 5337 | sukat | sukat | mengukur | 999999 |
+| 5338 | suku | suku | menjahit | 999999 |
+| 5339 | súl | súl | selatan | 999999 |
+| 5340 | sula | sula | jerat | 999999 |
+| 5341 | sulafrikana | sulafrikana | afrika selatan | 999999 |
+| 5342 | sulafrikanu | sulafrikanu | afrika selatan | 999999 |
+| 5343 | suli | suli | alir | 144 |
+| 5344 | sunu | sunu | bakar | 169 |
+| 5345 | supera | supera | melebihi | 999999 |
+| 5346 | superfísie | superfísie | luas daerah | 999999 |
+| 5347 | superiór | superiór | tinggi | 999999 |
+| 5348 | superiora | superiora | biarawati unggul | 999999 |
+| 5349 | supervisór | supervisór | pengawas | 999999 |
+| 5350 | supervisora | supervisora | pengawas | 999999 |
+| 5351 | superviziona | superviziona | mengawasi | 999999 |
+| 5352 | supoin | supoin | mengira | 999999 |
+| 5353 | sura | sura | hitung | 139 |
+| 5354 | sura hamutuk | sura hamutuk | penjumlahan | 999999 |
+| 5355 | surat | surat | surat | 999999 |
+| 5356 | surat-tahan | surat-tahan | kertas | 999999 |
+| 5357 | surik | surik | emas | 999999 |
+| 5358 | suriname | suriname | suriname | 999999 |
+| 5359 | surpreza | surpreza | keheranan | 999999 |
+| 5360 | susar | susar | kesusahan | 999999 |
+| 5361 | susede | susede | berhasil | 999999 |
+| 5362 | susesu | susesu | sukses | 999999 |
+| 5363 | suspeita | suspeita | mencurigai | 999999 |
+| 5364 | susu | susu | payudara | 89 |
+| 5365 | susubeen | susubeen | susu | 999999 |
+| 5366 | susuk | susuk | nyamuk | 999999 |
+| 5367 | susun | susun | buah dada | 999999 |
+| 5368 | suta | suta | sutera | 999999 |
+| 5369 | suut | suut | meniup | 999999 |
+| 5370 | ta'uk | ta'uk | takut | 106 |
+| 5371 | taa | taa | memotong | 999999 |
+| 5372 | tabela | tabela | daftar angka | 999999 |
+| 5373 | tabelen | tabelen | bergantung | 999999 |
+| 5374 | tada | tada | menerima | 999999 |
+| 5375 | tadan | tadan | tanda | 999999 |
+| 5376 | tafii | tafii | meludahi | 999999 |
+| 5377 | tafou | tafou | meludahi | 999999 |
+| 5378 | tafui | tafui | ludah | 96 |
+| 5379 | tahan | tahan | daun | 999999 |
+| 5380 | tahu | tahu | lama lumpur | 999999 |
+| 5381 | tailandés | tailandés | thailand | 999999 |
+| 5382 | tailandésa | tailandésa | thailand | 999999 |
+| 5383 | tailándia | tailándia | thailand | 999999 |
+| 5384 | tais | tais | ikat | 999999 |
+| 5385 | taiwán | taiwán | taiwan | 999999 |
+| 5386 | taiwanés | taiwanés | taiwan | 999999 |
+| 5387 | taiwanésa | taiwanésa | taiwan | 999999 |
+| 5388 | taka | taka | menutup | 999999 |
+| 5389 | taka laran | taka laran | menutup | 999999 |
+| 5390 | takruik | takruik | tulang belakang | 999999 |
+| 5391 | taksi | taksi | taksi | 999999 |
+| 5392 | tala | tala | gong | 999999 |
+| 5393 | talas | talas | ubi | 999999 |
+| 5394 | talentu | talentu | bakat | 999999 |
+| 5395 | tali | tali | tali | 61 |
+| 5396 | tali-hun | tali-hun | pohon palem | 999999 |
+| 5397 | tali-kiik | tali-kiik | tali | 999999 |
+| 5398 | tali-oan | tali-oan | tali | 999999 |
+| 5399 | talin | talin | tali | 999999 |
+| 5400 | talun | talun | rumput | 999999 |
+| 5401 | tama | tama | masuk | 999999 |
+| 5402 | tama rai | tama rai | berburu | 999999 |
+| 5403 | tamañu | tamañu | ukuran | 999999 |
+| 5404 | tambór | tambór | gendang | 999999 |
+| 5405 | tamis | tamis | mencicipi | 999999 |
+| 5406 | tan | tan | lebih | 999999 |
+| 5407 | tanan | tanan | telanjang | 999999 |
+| 5408 | tanara | tanara | landasan | 999999 |
+| 5409 | tanba | tanba | karena | 206 |
+| 5410 | tanbasá | tanbasá | mengapa | 999999 |
+| 5411 | tane | tane | menyangga | 999999 |
+| 5412 | tanen | tanen | telapak tangan | 999999 |
+| 5413 | tanis | tanis | menangis | 999999 |
+| 5414 | tanke | tanke | tank | 999999 |
+| 5415 | tansá | tansá | mengapa | 999999 |
+| 5416 | tansaida | tansaida | mengapa | 999999 |
+| 5417 | tantu | tantu | sesungguhnya | 999999 |
+| 5418 | tanutuk | tanutuk | palu | 999999 |
+| 5419 | tara | tara | menggantungkan | 999999 |
+| 5420 | tarak | tarak | duri | 999999 |
+| 5421 | tarata | tarata | menghina | 999999 |
+| 5422 | tarde | tarde | terlambat | 999999 |
+| 5423 | tarefa | tarefa | tugas | 999999 |
+| 5424 | taru | taru | bertaruh | 999999 |
+| 5425 | tarutu | tarutu | riuh | 999999 |
+| 5426 | tasak | tasak | tajam | 191 |
+| 5427 | tasi | tasi | laut | 154 |
+| 5428 | tasi-balun | tasi-balun | luar negeri | 999999 |
+| 5429 | tasi-boot | tasi-boot | lautan | 999999 |
+| 5430 | tasi-feto | tasi-feto | utara | 999999 |
+| 5431 | tasi-ibun | tasi-ibun | pantai | 999999 |
+| 5432 | tasi-mane | tasi-mane | selatan | 999999 |
+| 5433 | tasi-maran | tasi-maran | air surut | 999999 |
+| 5434 | tasi-nakonu | tasi-nakonu | pasang tinggi | 999999 |
+| 5435 | tasi-tun | tasi-tun | air surut | 999999 |
+| 5436 | tata | tata | gigit | 94 |
+| 5437 | tatera | tatera | mengancam | 999999 |
+| 5438 | tátika | tátika | taktik | 999999 |
+| 5439 | tatoli | tatoli | mengutus | 999999 |
+| 5440 | tau | tau | menaruh | 999999 |
+| 5441 | tau tan | tau tan | menambahkan | 999999 |
+| 5442 | taxa | taxa | pajak | 999999 |
+| 5443 | taxu | taxu | wajan | 999999 |
+| 5444 | taʼan | taʼan | raga | 999999 |
+| 5445 | taʼe | taʼe | memukul | 999999 |
+| 5446 | taʼes | taʼes | filter | 999999 |
+| 5447 | taʼuk | taʼuk | takut | 999999 |
+| 5448 | teatru | teatru | gedung sandiwara | 999999 |
+| 5449 | tebe-bola | tebe-bola | sepak bola | 999999 |
+| 5450 | tebedai | tebedai | tarian perempuan | 999999 |
+| 5451 | tebes | tebes | benar | 999999 |
+| 5452 | tee-oan | tee-oan | usus | 999999 |
+| 5453 | tee-toos | tee-toos | sembelit | 999999 |
+| 5454 | teek | teek | usus besar | 999999 |
+| 5455 | teen | teen | tahi | 999999 |
+| 5456 | tehin | tehin | menjual | 999999 |
+| 5457 | tekladu | tekladu | papan tombol jari | 999999 |
+| 5458 | téknika | téknika | teknis | 999999 |
+| 5459 | tékniku | tékniku | teknis | 999999 |
+| 5460 | teknolojia | teknolojia | teknologi | 999999 |
+| 5461 | tela | tela | layar | 999999 |
+| 5462 | telefona | telefona | menelepon | 999999 |
+| 5463 | telefone | telefone | telepon | 999999 |
+| 5464 | telefonema | telefonema | panggilan telepon | 999999 |
+| 5465 | telejornál | telejornál | acara berita televisi | 999999 |
+| 5466 | telekomandu | telekomandu | kontrol terpencil | 999999 |
+| 5467 | telemovel | telemovel | ponsel | 999999 |
+| 5468 | teleskópiu | teleskópiu | teleskop | 999999 |
+| 5469 | televizaun | televizaun | televisi | 999999 |
+| 5470 | televizór | televizór | pesawat televisi | 999999 |
+| 5471 | tella | tella | genteng atap | 999999 |
+| 5472 | tema | tema | tema | 999999 |
+| 5473 | temi | temi | mengingat | 999999 |
+| 5474 | temperamentu | temperamentu | perangai | 999999 |
+| 5475 | temperatura | temperatura | panas | 999999 |
+| 5476 | temperus | temperus | bumbu makanan | 999999 |
+| 5477 | templu | templu | candi | 999999 |
+| 5478 | tempu | tempu | waktu | 999999 |
+| 5479 | tenda | tenda | tenda | 999999 |
+| 5480 | tendénsia | tendénsia | kecenderungan | 999999 |
+| 5481 | tene | tene | mengundang | 999999 |
+| 5482 | tenente | tenente | letnan | 999999 |
+| 5483 | tenis | tenis | tenis | 999999 |
+| 5484 | tenke | tenke | harus | 999999 |
+| 5485 | tensaun | tensaun | ketegangan | 999999 |
+| 5486 | tenta | tenta | menggoda | 999999 |
+| 5487 | teolojia | teolojia | ilmu agama | 999999 |
+| 5488 | teolójika | teolójika | yang mengenai agama | 999999 |
+| 5489 | teolójiku | teolójiku | yang mengenai agama | 999999 |
+| 5490 | teon | teon | bulu babi | 999999 |
+| 5491 | teoria | teoria | teori | 999999 |
+| 5492 | terapia | terapia | pengobatan | 999999 |
+| 5493 | teri | teri | memangkas | 999999 |
+| 5494 | termómetru | termómetru | ukuran panas | 999999 |
+| 5495 | termu | termu | masa | 999999 |
+| 5496 | territóriu | territóriu | daerah | 999999 |
+| 5497 | tersa | tersa | hari selasa | 999999 |
+| 5498 | tersa-feira | tersa-feira | hari selasa | 999999 |
+| 5499 | terseira | terseira | ketiga | 999999 |
+| 5500 | terseiru | terseiru | ketiga | 999999 |
+| 5501 | tersu | tersu | tasbih | 999999 |
+| 5502 | terus | terus | menderita | 999999 |
+| 5503 | tesi | tesi | memutus | 999999 |
+| 5504 | tesi lia | tesi lia | memutuskan | 999999 |
+| 5505 | testamentu | testamentu | surat wasiat | 999999 |
+| 5506 | testemuña | testemuña | saksi | 999999 |
+| 5507 | testemuñu | testemuñu | kesaksian | 999999 |
+| 5508 | testu | testu | tes | 999999 |
+| 5509 | tetak | tetak | memotong | 999999 |
+| 5510 | tetu | tetu | menimbang | 999999 |
+| 5511 | teze | teze | tesis | 999999 |
+| 5512 | tezouraria | tezouraria | keuangan | 999999 |
+| 5513 | tezouru | tezouru | harta benda | 999999 |
+| 5514 | teʼin | teʼin | memasak | 999999 |
+| 5515 | tian | tian | bibi | 999999 |
+| 5516 | tiba | tiba | menyumbat | 999999 |
+| 5517 | tigre | tigre | harimau | 999999 |
+| 5518 | tiha | tiha | mengambil | 999999 |
+| 5519 | tiha-naʼin | tiha-naʼin | nelayan | 999999 |
+| 5520 | tilun | tilun | telinga | 73 |
+| 5521 | tilun-diuk | tilun-diuk | tuli | 999999 |
+| 5522 | tilun-hun | tilun-hun | pelipis | 999999 |
+| 5523 | tilun-teen | tilun-teen | tahi telinga | 999999 |
+| 5524 | timir | timir | dagu | 999999 |
+| 5525 | timis | timis | mencicipi | 999999 |
+| 5526 | timór | timór | negara timor | 999999 |
+| 5527 | timór loromonu | timór loromonu | timor barat | 999999 |
+| 5528 | timór lorosa'e | timór lorosa'e | timor timur | 999999 |
+| 5529 | timór lorosaʼe | timór lorosaʼe | timor leste | 999999 |
+| 5530 | timór lorosa’e | timór lorosa’e | timor timur | 999999 |
+| 5531 | timoroan | timoroan | orang timor | 999999 |
+| 5532 | timur | timur | dari timor | 999999 |
+| 5533 | tinan | tinan | tahun | 179 |
+| 5534 | tinta | tinta | tinta | 999999 |
+| 5535 | tintu | tintu | anggur merah | 999999 |
+| 5536 | típika | típika | khas | 999999 |
+| 5537 | típiku | típiku | khas | 999999 |
+| 5538 | tipu | tipu | jenis | 999999 |
+| 5539 | tiran | tiran | tiram | 999999 |
+| 5540 | tiras | tiras | pita | 999999 |
+| 5541 | tiru | tiru | tembakan | 999999 |
+| 5542 | titia | titia | bibi | 999999 |
+| 5543 | títulu | títulu | gelar | 999999 |
+| 5544 | tiun | tiun | paman | 999999 |
+| 5545 | to'o | to'o | sampai | 999999 |
+| 5546 | toalla | toalla | lap | 999999 |
+| 5547 | toba | toba | baring | 123 |
+| 5548 | toba-dukur | toba-dukur | tidur | 999999 |
+| 5549 | toba-fatin | toba-fatin | ranjang | 999999 |
+| 5550 | tobah | tobah | darah | 999999 |
+| 5551 | tobi | tobi | kamar | 999999 |
+| 5552 | tobin | tobin | pasir | 999999 |
+| 5553 | tobos | tobos | lurus | 999999 |
+| 5554 | todan | todan | berat | 31 |
+| 5555 | tohu | tohu | tebu | 999999 |
+| 5556 | toka | toka | bermain | 999999 |
+| 5557 | tókiu | tókiu | tokyo | 999999 |
+| 5558 | toko | toko | toko | 999999 |
+| 5559 | tokodede | tokodede | bahasa daerah timor | 999999 |
+| 5560 | tokon | tokon | ratus ribu | 999999 |
+| 5561 | tolan | tolan | menelan | 999999 |
+| 5562 | toldu | toldu | rumah | 999999 |
+| 5563 | toleránsia | toleránsia | toleransi | 999999 |
+| 5564 | tolok | tolok | menolong | 999999 |
+| 5565 | tolu | tolu | tiga | 24 |
+| 5566 | tolun | tolun | telur | 999999 |
+| 5567 | tolunulu | tolunulu | tiga puluh | 999999 |
+| 5568 | tomak | tomak | besok | 999999 |
+| 5569 | toman | toman | membiasakan | 999999 |
+| 5570 | tomate | tomate | buah tomat | 999999 |
+| 5571 | tonél | tonél | tong | 999999 |
+| 5572 | tonka | tonka | menyangga | 999999 |
+| 5573 | toos | toos | beku | 145 |
+| 5574 | torneira | torneira | keran | 999999 |
+| 5575 | torrada | torrada | roti panggang | 999999 |
+| 5576 | torre | torre | menara | 999999 |
+| 5577 | torsida | torsida | sumbu | 999999 |
+| 5578 | tortura | tortura | penyiksaan | 999999 |
+| 5579 | totál | totál | seluruh | 999999 |
+| 5580 | toukadebañu | toukadebañu | topi mandi dus | 999999 |
+| 5581 | toukadór | toukadór | meja rias | 999999 |
+| 5582 | toʼo | toʼo | sampai | 999999 |
+| 5583 | toʼok | toʼok | mungkin | 999999 |
+| 5584 | toʼos | toʼos | ladang | 999999 |
+| 5585 | toʼos-naʼin | toʼos-naʼin | petani | 999999 |
+| 5586 | traballadór | traballadór | yang bekerja keras | 999999 |
+| 5587 | traballadora | traballadora | yang bekerja keras | 999999 |
+| 5588 | traballista | traballista | buruh | 999999 |
+| 5589 | tradisaun | tradisaun | tradisi | 999999 |
+| 5590 | tradusaun | tradusaun | terjemahan | 999999 |
+| 5591 | tradutór | tradutór | alih bahasa | 999999 |
+| 5592 | tradutora | tradutora | alih bahasa | 999999 |
+| 5593 | traidór | traidór | pengkhianat | 999999 |
+| 5594 | traisaun | traisaun | pengkhianatan | 999999 |
+| 5595 | trajédia | trajédia | lakon sedih | 999999 |
+| 5596 | trajika | trajika | tragis | 999999 |
+| 5597 | trajiku | trajiku | tragis | 999999 |
+| 5598 | trankuila | trankuila | tenang | 999999 |
+| 5599 | trankuilu | trankuilu | tenang | 999999 |
+| 5600 | transforma | transforma | mengubah | 999999 |
+| 5601 | transformasaun | transformasaun | perubahan | 999999 |
+| 5602 | transfuzaun | transfuzaun | pemindahan | 999999 |
+| 5603 | transfuzaun-raan | transfuzaun-raan | transfusi darah | 999999 |
+| 5604 | transparente | transparente | tembus cahaya | 999999 |
+| 5605 | transporte | transporte | pengangkutan | 999999 |
+| 5606 | tranzmigra | tranzmigra | berpindah | 999999 |
+| 5607 | tranzmigrante | tranzmigrante | transmigran | 999999 |
+| 5608 | tranzmigrasaun | tranzmigrasaun | transmigrasi | 999999 |
+| 5609 | tranzmisaun | tranzmisaun | transmisi | 999999 |
+| 5610 | trasa | trasa | menemukan | 999999 |
+| 5611 | trata | trata | memperlakukan | 999999 |
+| 5612 | tratadu | tratadu | perjanjian | 999999 |
+| 5613 | trauma | trauma | luka berat | 999999 |
+| 5614 | travaun | travaun | rem | 999999 |
+| 5615 | trégua | trégua | gencatan senjata | 999999 |
+| 5616 | treina | treina | melatih | 999999 |
+| 5617 | treinadór | treinadór | pelatih | 999999 |
+| 5618 | treinadora | treinadora | pelatih | 999999 |
+| 5619 | treinu | treinu | latihan | 999999 |
+| 5620 | trexu | trexu | bagian | 999999 |
+| 5621 | triángulu | triángulu | segitiga | 999999 |
+| 5622 | tribuna | tribuna | mimbar | 999999 |
+| 5623 | tribunál | tribunál | pengadilan | 999999 |
+| 5624 | tributa | tributa | penghormatan | 999999 |
+| 5625 | tributavel | tributavel | diakibatkan oleh | 999999 |
+| 5626 | trikota | trikota | merajut | 999999 |
+| 5627 | tripulasaun | tripulasaun | awak | 999999 |
+| 5628 | triste | triste | sedih | 999999 |
+| 5629 | tristeza | tristeza | kesedihan | 999999 |
+| 5630 | troka | troka | receh | 999999 |
+| 5631 | troku | troku | uang kecil | 999999 |
+| 5632 | trombeta | trombeta | terompet | 999999 |
+| 5633 | tropa | tropa | pasukan | 999999 |
+| 5634 | tropikál | tropikál | garis balik | 999999 |
+| 5635 | truke | truke | alat | 999999 |
+| 5636 | tu'ur | tu'ur | duduk ( action | 124 |
+| 5637 | tua | tua | anggur | 999999 |
+| 5638 | tua-mutin | tua-mutin | anggur | 999999 |
+| 5639 | tua-siin | tua-siin | cuka | 999999 |
+| 5640 | tua-uvas | tua-uvas | anggur | 999999 |
+| 5641 | tuaca | tuaca | anggur | 999999 |
+| 5642 | tuak | tuak | anggur | 999999 |
+| 5643 | tuan | tuan | lama | 184 |
+| 5644 | tuba | tuba | mendaki pohon palem | 999999 |
+| 5645 | tuba rai | tuba rai | melawan | 999999 |
+| 5646 | tubaraun | tubaraun | ikan hiu | 999999 |
+| 5647 | tubérkulu | tubérkulu | akar umbi | 999999 |
+| 5648 | tubu | tubu | pipa | 999999 |
+| 5649 | tubuk | tubuk | pucuk | 999999 |
+| 5650 | tuda | tuda | melempar | 999999 |
+| 5651 | tudik | tudik | pisau | 999999 |
+| 5652 | tudik-tahan | tudik-tahan | mata pisau | 999999 |
+| 5653 | tudón | tudón | topi | 999999 |
+| 5654 | tufaun | tufaun | topan | 999999 |
+| 5655 | tuhin | tuhin | alarm | 999999 |
+| 5656 | tuir | tuir | mengikuti | 999999 |
+| 5657 | tuir aviaun | tuir aviaun | pos udara | 999999 |
+| 5658 | tuirbá | tuirbá | kemudian | 999999 |
+| 5659 | tuirmai | tuirmai | kemudian | 999999 |
+| 5660 | tuituir | tuituir | selalu | 999999 |
+| 5661 | tukir | tukir | memanggang di bambu | 999999 |
+| 5662 | tuku tuur | tuku tuur | berlutut | 999999 |
+| 5663 | tulun | tulun | menolong | 999999 |
+| 5664 | tun | tun | turun | 999999 |
+| 5665 | tun-saʼe | tun-saʼe | turun | 999999 |
+| 5666 | tuna | tuna | ikan belut | 999999 |
+| 5667 | tuni | tuni | mengeruk | 999999 |
+| 5668 | tunis | tunis | kacang timur | 999999 |
+| 5669 | tunízia | tunízia | tunisia | 999999 |
+| 5670 | tunizina | tunizina | tunisia | 999999 |
+| 5671 | tunizinu | tunizinu | tunisia | 999999 |
+| 5672 | tunu | tunu | memanggang | 999999 |
+| 5673 | turista | turista | turis | 999999 |
+| 5674 | turka | turka | turki | 999999 |
+| 5675 | turkia | turkia | turki | 999999 |
+| 5676 | turku | turku | bahasa turki | 999999 |
+| 5677 | turu | turu | menetes | 999999 |
+| 5678 | tusan | tusan | utang | 999999 |
+| 5679 | tutan | tutan | menghubungkan | 999999 |
+| 5680 | tutun | tutun | puncak | 999999 |
+| 5681 | tutur | tutur | menjunjung | 999999 |
+| 5682 | tuu | tuu | menusuk | 999999 |
+| 5683 | tuur | tuur | duduk | 999999 |
+| 5684 | tuur-fatin | tuur-fatin | tempat tinggal | 999999 |
+| 5685 | tɔ́lu | tɔ́lu | tiga | 999999 |
+| 5686 | ualo | ualo | delapan | 999999 |
+| 5687 | ualu | ualu | delapan | 999999 |
+| 5688 | ualunulu | ualunulu | delapan puluh | 999999 |
+| 5689 | uat | uat | pembuluh balik | 999999 |
+| 5690 | udan | udan | hujan | 151 |
+| 5691 | udan-boot | udan-boot | musim dingin | 999999 |
+| 5692 | udan-rihik | udan-rihik | gerimis | 999999 |
+| 5693 | udan-turun | udan-turun | rintik hujan | 999999 |
+| 5694 | ufak | ufak | tumpul | 999999 |
+| 5695 | uganda | uganda | uganda | 999999 |
+| 5696 | ugandés | ugandés | uganda | 999999 |
+| 5697 | ugandésa | ugandésa | uganda | 999999 |
+| 5698 | uhar | uhar | kulit padi | 999999 |
+| 5699 | uit | uit | sedikit | 999999 |
+| 5700 | uitoan | uitoan | sedikit | 999999 |
+| 5701 | uitoan de'it | uitoan de'it | sedikit | 20 |
+| 5702 | ukránia | ukránia | ukraina | 999999 |
+| 5703 | ukraniana | ukraniana | ukraina | 999999 |
+| 5704 | ukranianu | ukranianu | ukraina | 999999 |
+| 5705 | ukun | ukun | pemerintah | 999999 |
+| 5706 | ukun rai | ukun rai | pemerintah | 999999 |
+| 5707 | ukun rasik an | ukun rasik an | kemerdekaan | 999999 |
+| 5708 | ukun-bandu | ukun-bandu | larangan | 999999 |
+| 5709 | ukun-fuan | ukun-fuan | peraturan | 999999 |
+| 5710 | ukun-laek | ukun-laek | sembrono | 999999 |
+| 5711 | ukun-naʼin | ukun-naʼin | raja | 999999 |
+| 5712 | ular | ular | cacing | 999999 |
+| 5713 | úlsera | úlsera | ulat bulu | 999999 |
+| 5714 | ultrapasa | ultrapasa | menyusul | 999999 |
+| 5715 | uluk | uluk | dulu | 999999 |
+| 5716 | ulun | ulun | kepala | 72 |
+| 5717 | ulun-aat | ulun-aat | penjahat | 999999 |
+| 5718 | ulun-boot | ulun-boot | pemimpin | 999999 |
+| 5719 | ulun-fatuk | ulun-fatuk | kepala | 999999 |
+| 5720 | ulun-molik | ulun-molik | botak | 999999 |
+| 5721 | ulun-moras | ulun-moras | sakit kepala | 999999 |
+| 5722 | ulun-ruin | ulun-ruin | tempurung kepala | 999999 |
+| 5723 | ulun-toos | ulun-toos | tegar | 999999 |
+| 5724 | uma | uma | rumah | 999999 |
+| 5725 | uma korreiu | uma korreiu | kantor pos | 999999 |
+| 5726 | uma kreda | uma kreda | gereja | 999999 |
+| 5727 | uma-han | uma-han | rumah makan | 999999 |
+| 5728 | uma-kain | uma-kain | keluarga | 999999 |
+| 5729 | uma-kakuluk | uma-kakuluk | atap | 999999 |
+| 5730 | uma-kreda | uma-kreda | gereja | 999999 |
+| 5731 | uma-laran | uma-laran | rumah tangga | 999999 |
+| 5732 | uma-lulik | uma-lulik | rumah adat | 999999 |
+| 5733 | uma-moras | uma-moras | rumah sakit | 999999 |
+| 5734 | uma-naʼin | uma-naʼin | tuan rumah | 999999 |
+| 5735 | umakain | umakain | keluarga | 999999 |
+| 5736 | uman | uman | rumah | 999999 |
+| 5737 | umana | umana | manusia | 999999 |
+| 5738 | umanidade | umanidade | umat manusia | 999999 |
+| 5739 | umanu | umanu | manusia | 999999 |
+| 5740 | umpa | umpa | umpan | 999999 |
+| 5741 | unar | unar | sumsum | 999999 |
+| 5742 | úngara | úngara | hungaria | 999999 |
+| 5743 | úngaru | úngaru | bahasa hungaria | 999999 |
+| 5744 | ungria | ungria | hungaria | 999999 |
+| 5745 | uniaun | uniaun | uni | 999999 |
+| 5746 | uniaun europeia | uniaun europeia | uni eropa | 999999 |
+| 5747 | unidade | unidade | persatuan | 999999 |
+| 5748 | unidu | unidu | bersatu | 999999 |
+| 5749 | unifika | unifika | mempersatukan | 999999 |
+| 5750 | unifikasaun | unifikasaun | penggabungan | 999999 |
+| 5751 | uniforme | uniforme | yang sama | 999999 |
+| 5752 | unilaterál | unilaterál | secara sepihak | 999999 |
+| 5753 | universál | universál | sedunia | 999999 |
+| 5754 | universidade | universidade | universitas | 999999 |
+| 5755 | universitária | universitária | universitas | 999999 |
+| 5756 | universitáriu | universitáriu | universitas | 999999 |
+| 5757 | universu | universu | alam semesta | 999999 |
+| 5758 | urániu | urániu | uranium | 999999 |
+| 5759 | urbana | urbana | kota | 999999 |
+| 5760 | urbanu | urbanu | kota | 999999 |
+| 5761 | urjénsia | urjénsia | keadaan mendesak | 999999 |
+| 5762 | urjente | urjente | mendesak | 999999 |
+| 5763 | ursiñu | ursiñu | boneka beruang | 999999 |
+| 5764 | ursu | ursu | beruang | 999999 |
+| 5765 | uruguai | uruguai | uruguay | 999999 |
+| 5766 | util | util | berguna | 999999 |
+| 5767 | utilidade | utilidade | keperluan | 999999 |
+| 5768 | utiliza | utiliza | menggunakan | 999999 |
+| 5769 | utilizasaun | utilizasaun | penggunaan | 999999 |
+| 5770 | utu | utu | kutu | 999999 |
+| 5771 | utu-tolun | utu-tolun | telur kutu | 999999 |
+| 5772 | utur | utur | lapuk | 999999 |
+| 5773 | uu | uu | ikan hiu | 999999 |
+| 5774 | uut | uut | tepung | 999999 |
+| 5775 | uvas | uvas | buah anggur | 999999 |
+| 5776 | uza | uza | menggunakan | 999999 |
+| 5777 | vadiu | vadiu | orang gelandangan | 999999 |
+| 5778 | vagaun | vagaun | kereta | 999999 |
+| 5779 | vale | vale | berharga | 999999 |
+| 5780 | validade | validade | kebenaran | 999999 |
+| 5781 | válidu | válidu | benar | 999999 |
+| 5782 | valoriza | valoriza | berharga | 999999 |
+| 5783 | válvula | válvula | katup | 999999 |
+| 5784 | vandalizmu | vandalizmu | perusakan | 999999 |
+| 5785 | vándalu | vándalu | perusak | 999999 |
+| 5786 | vantajen | vantajen | keuntungan | 999999 |
+| 5787 | vanuatu | vanuatu | vanuatu | 999999 |
+| 5788 | vapór | vapór | asap | 999999 |
+| 5789 | varanda | varanda | serambi | 999999 |
+| 5790 | variedade | variedade | macam | 999999 |
+| 5791 | varíola | varíola | cacar | 999999 |
+| 5792 | varisela | varisela | cacar air | 999999 |
+| 5793 | vasina | vasina | vaksin | 999999 |
+| 5794 | vatikanu | vatikanu | vatikan | 999999 |
+| 5795 | veíkulu | veíkulu | kendaraan | 999999 |
+| 5796 | vejetariana | vejetariana | vegetarian | 999999 |
+| 5797 | vejetarianu | vejetarianu | vegetarian | 999999 |
+| 5798 | vela-ignisaun | vela-ignisaun | busi | 999999 |
+| 5799 | velosidade | velosidade | kecepatan | 999999 |
+| 5800 | venenu | venenu | racun | 999999 |
+| 5801 | venezuela | venezuela | venezuela | 999999 |
+| 5802 | venezuelana | venezuelana | venezuela | 999999 |
+| 5803 | venezuelanu | venezuelanu | venezuela | 999999 |
+| 5804 | ventuiña | ventuiña | kipas | 999999 |
+| 5805 | verde | verde | hijau | 173 |
+| 5806 | vernís | vernís | lapisan | 999999 |
+| 5807 | versaun | versaun | versi | 999999 |
+| 5808 | versu | versu | ayat | 999999 |
+| 5809 | vés | vés | waktu | 999999 |
+| 5810 | vestidu | vestidu | pakaian | 999999 |
+| 5811 | veterinária | veterinária | dokter hewan | 999999 |
+| 5812 | veterináriu | veterináriu | dokter hewan | 999999 |
+| 5813 | viajen | viajen | perjalanan | 999999 |
+| 5814 | viasakra | viasakra | jalan salib | 999999 |
+| 5815 | vibrasaun | vibrasaun | getaran | 999999 |
+| 5816 | vida | vida | kehidupan | 999999 |
+| 5817 | vídeo | vídeo | video | 999999 |
+| 5818 | vidru | vidru | serat gelas | 999999 |
+| 5819 | vidru-tahan | vidru-tahan | kaca gelas | 999999 |
+| 5820 | viela | viela | gang | 999999 |
+| 5821 | vietname | vietname | vietnam | 999999 |
+| 5822 | vietnamita | vietnamita | bahasa vietnam | 999999 |
+| 5823 | vila | vila | kota | 999999 |
+| 5824 | vinga | vinga | menuntut bela | 999999 |
+| 5825 | vingansa | vingansa | pembalasan dendam | 999999 |
+| 5826 | viníl | viníl | vinyl | 999999 |
+| 5827 | viola | viola | biola alto | 999999 |
+| 5828 | violasaun | violasaun | pelanggaran | 999999 |
+| 5829 | violénsia | violénsia | kekerasan | 999999 |
+| 5830 | violenta | violenta | keras | 999999 |
+| 5831 | violentu | violentu | keras | 999999 |
+| 5832 | vírgula | vírgula | koma | 999999 |
+| 5833 | virjen | virjen | perawan | 999999 |
+| 5834 | virtuál | virtuál | sebetulnya | 999999 |
+| 5835 | virtude | virtude | kebaikan | 999999 |
+| 5836 | virus | virus | virus | 999999 |
+| 5837 | viseprezidente | viseprezidente | wakil presiden | 999999 |
+| 5838 | vísiu | vísiu | sifat buruk | 999999 |
+| 5839 | vista | vista | pemandangan | 999999 |
+| 5840 | vistu | vistu | visa | 999999 |
+| 5841 | vitál | vitál | hidup | 999999 |
+| 5842 | vitamina | vitamina | vitamin | 999999 |
+| 5843 | vítima | vítima | korban | 999999 |
+| 5844 | vitória | vitória | kemenangan | 999999 |
+| 5845 | viva | viva | hidup | 999999 |
+| 5846 | vizaun | vizaun | penglihatan | 999999 |
+| 5847 | viziña | viziña | tetangga | 999999 |
+| 5848 | viziñu | viziñu | tetangga | 999999 |
+| 5849 | vizita | vizita | mengunjungi | 999999 |
+| 5850 | vizitante | vizitante | pengunjung | 999999 |
+| 5851 | vogál | vogál | huruf hidup | 999999 |
+| 5852 | vokál | vokál | suara | 999999 |
+| 5853 | vokasaun | vokasaun | pekerjaan | 999999 |
+| 5854 | vokasionál | vokasionál | kejuruan | 999999 |
+| 5855 | volante | volante | roda setir | 999999 |
+| 5856 | voleiból | voleiból | bola voli | 999999 |
+| 5857 | volt | volt | pol | 999999 |
+| 5858 | volta | volta | kembalinya | 999999 |
+| 5859 | volume | volume | volume | 999999 |
+| 5860 | voluntária | voluntária | sukarela | 999999 |
+| 5861 | voluntáriu | voluntáriu | sukarela | 999999 |
+| 5862 | vontade | vontade | kemauan | 999999 |
+| 5863 | vota | vota | memberikan suara | 999999 |
+| 5864 | votante | votante | pemberi suara | 999999 |
+| 5865 | votasaun | votasaun | pemungutan suara | 999999 |
+| 5866 | votu | votu | suara | 999999 |
+| 5867 | vou | vou | penerbangan | 999999 |
+| 5868 | vulgár | vulgár | kasar | 999999 |
+| 5869 | wainhira | wainhira | kapan | 999999 |
+| 5870 | walu | walu | delapan | 999999 |
+| 5871 | we | we | air | 999999 |
+| 5872 | wee | wee | air | 999999 |
+| 5873 | ween | ween | yang cair | 999999 |
+| 5874 | xá | xá | teh · ca | 999999 |
+| 5875 | xadrés | xadrés | catur | 999999 |
+| 5876 | xampó | xampó | pencuci rambut | 999999 |
+| 5877 | xanfaradu | xanfaradu | busuk | 999999 |
+| 5878 | xanse | xanse | kesempatan | 999999 |
+| 5879 | xanselér | xanselér | ketua | 999999 |
+| 5880 | xantajen | xantajen | nyanyian | 999999 |
+| 5881 | xapa | xapa | pelat nama | 999999 |
+| 5882 | xapeu | xapeu | topi | 999999 |
+| 5883 | xarope | xarope | sirop | 999999 |
+| 5884 | xateia | xateia | menggangu | 999999 |
+| 5885 | xave | xave | kunci | 999999 |
+| 5886 | xave-ignisaun | xave-ignisaun | kunci kontak | 999999 |
+| 5887 | xave-metin | xave-metin | mengunci | 999999 |
+| 5888 | xaveiru | xaveiru | jaringan kunci | 999999 |
+| 5889 | xefe | xefe | kepala | 999999 |
+| 5890 | xeka | xeka | ceko | 999999 |
+| 5891 | xeke | xeke | cek | 999999 |
+| 5892 | xeku | xeku | bahasa ceko | 999999 |
+| 5893 | xikra | xikra | cangkir | 999999 |
+| 5894 | xile | xile | chili | 999999 |
+| 5895 | xilena | xilena | chili | 999999 |
+| 5896 | xilenu | xilenu | chili | 999999 |
+| 5897 | xina | xina | cina | 999999 |
+| 5898 | xina-uma | xina-uma | toko | 999999 |
+| 5899 | xinelus | xinelus | sandal | 999999 |
+| 5900 | xinés | xinés | cina | 999999 |
+| 5901 | xinésa | xinésa | cina | 999999 |
+| 5902 | xipre | xipre | siprus | 999999 |
+| 5903 | xipriota | xipriota | orang siprus | 999999 |
+| 5904 | xofér | xofér | sopir | 999999 |
+| 5905 | xoka | xoka | mengejutkan | 999999 |
+| 5906 | xokante | xokante | yang mengejutkan | 999999 |
+| 5907 | xoklate | xoklate | cokelat | 999999 |
+| 5908 | xokolate | xokolate | cokelat | 999999 |
+| 5909 | xourisu | xourisu | sosis | 999999 |
+| 5910 | xumasu | xumasu | bantal | 999999 |
+| 5911 | xumingál | xumingál | permen karet | 999999 |
+| 5912 | xupeta | xupeta | dot bayi | 999999 |
+| 5913 | xuveiru | xuveiru | mandi air dus | 999999 |
+| 5914 | zeladór | zeladór | jaga | 999999 |
+| 5915 | zelándia foun | zelándia foun | selandia baru | 999999 |
+| 5916 | zero | zero | kosong | 999999 |
+| 5917 | zimbabué | zimbabué | zimbabwe | 999999 |
+| 5918 | zinku | zinku | timah sari | 999999 |
+| 5919 | zona | zona | daerah | 999999 |

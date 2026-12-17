@@ -92,7 +92,7 @@
 {"kata": "kamu", "frek": 3, "status": "kosong"}
 {"kata": "koalia", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "lima", "frek": 3, "status": "TERVERIFIKASI"}
-{"kata": "maka", "frek": 3, "status": "kosong"}
+{"kata": "maka", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "nia", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "oan", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "paham", "frek": 3, "status": "kosong"}
@@ -104,8 +104,8 @@
 {"kata": "han", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "ita", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "kasih", "frek": 4, "status": "kosong"}
-{"kata": "obrigada", "frek": 4, "status": "kosong"}
-{"kata": "obrigadu", "frek": 4, "status": "kosong"}
+{"kata": "obrigada", "frek": 4, "status": "TERVERIFIKASI"}
+{"kata": "obrigadu", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "rua", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "sanulu", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "terima", "frek": 4, "status": "kosong"}

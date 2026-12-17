@@ -6188,7 +6188,7 @@
 {"kata": "ចេង", "frek": 999999, "status": "kosong"}
 {"kata": "ចេចចាច", "frek": 999999, "status": "kosong"}
 {"kata": "ចេចៗ", "frek": 999999, "status": "kosong"}
-{"kata": "ចេញ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ចេញ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ចេញថ្ងៃ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ចេញទៅ", "frek": 999999, "status": "kosong"}
 {"kata": "ចេត", "frek": 999999, "status": "kosong"}
@@ -12197,7 +12197,7 @@
 {"kata": "បំភ្លូក", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "បំភ្លាង", "frek": 999999, "status": "kosong"}
 {"kata": "បំភ្លាត់", "frek": 999999, "status": "kosong"}
-{"kata": "បំភ្លេច", "frek": 999999, "status": "kosong"}
+{"kata": "បំភ្លេច", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "បំភ្លៃ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "បំភ្លោះ", "frek": 999999, "status": "kosong"}
 {"kata": "បំភាន់", "frek": 999999, "status": "kosong"}

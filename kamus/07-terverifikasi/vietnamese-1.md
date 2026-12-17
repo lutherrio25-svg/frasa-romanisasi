@@ -540,7 +540,7 @@
 | 534 | bấm giờ | bấm giờ | waktu | 999999 |
 | 535 | bấm ok | bấm ok | oke | 999999 |
 | 536 | bám đuôi | bám đuôi | kuntit, menguntit | 999999 |
-| 537 | bắn | bắn | tembak | 762 |
+| 537 | bạn | bạn | kamu | 66 |
 | 538 | bản án | bản án | vonis | 999999 |
 | 539 | bản báo cáo | bản báo cáo | laporan | 999999 |
 | 540 | bạn bao nhiêu tuổi? (replace bạn with an appropriate pronoun) | bạn bao nhiêu tuổi? (replace bạn with an appropriate pronoun) | berapa umurmu? | 999999 |
@@ -718,7 +718,7 @@
 | 712 | bánh xe nước | bánh xe nước | kincir air | 999999 |
 | 713 | bánh xe răng cưa | bánh xe răng cưa | roda gigi | 999999 |
 | 714 | bánh đà | bánh đà | roda gila | 999999 |
-| 715 | bào | bào | pesawat | 891 |
+| 715 | bảo | bảo | bilang | 135 |
 | 716 | bao báp | bao báp | pohon kaki gajah | 999999 |
 | 717 | bảo bình | bảo bình | akuarius | 999999 |
 | 718 | báo bờm | báo bờm | citah | 999999 |
@@ -1200,7 +1200,7 @@
 | 1194 | bồn tài | bồn tài | bonsai | 999999 |
 | 1195 | bồn tắm | bồn tắm | bak mandi | 999999 |
 | 1196 | bồn địa | bồn địa | cekungan | 999999 |
-| 1197 | bỏng | bỏng | luka bakar | 1867 |
+| 1197 | bông | bông | bunga | 430 |
 | 1198 | bóng bàn | bóng bàn | tenis meja | 999999 |
 | 1199 | bóng bán dẫn | bóng bán dẫn | transistor | 999999 |
 | 1200 | bóng bầu dục | bóng bầu dục | rugbi | 999999 |
@@ -1658,7 +1658,7 @@
 | 1652 | cắt điện | cắt điện | pemadaman listrik | 999999 |
 | 1653 | cát-man-đu | cát-man-đu | kathmandu | 999999 |
 | 1654 | cát-xét | cát-xét | kaset | 999999 |
-| 1655 | câu | câu | ungkapan | 320 |
+| 1655 | câu | câu | kalimat | 113 |
 | 1656 | câu cá | câu cá | memancing | 999999 |
 | 1657 | câu chấp | câu chấp | rewel | 999999 |
 | 1658 | cầu chì | cầu chì | sekring | 999999 |
@@ -4060,7 +4060,7 @@
 | 4054 | hồ victoria | hồ victoria | danau victoria | 999999 |
 | 4055 | họ đạo | họ đạo | paroki | 999999 |
 | 4056 | hố đen | hố đen | lubang hitam | 999999 |
-| 4057 | họa | hoa | kesialan | 967 |
+| 4057 | hoa | hoa | kembang | 193 |
 | 4058 | hoa anh đào | hoa anh đào | sakura | 999999 |
 | 4059 | hòa bình | hòa bình | kedamaian | 999999 |
 | 4060 | hoả diễm sơn | hoả diễm sơn | gunung berapi | 999999 |
@@ -7379,7 +7379,7 @@
 | 7373 | ôm | ôm | memeluk | 1519 |
 | 7374 | ôm ấp | ôm ấp | berpelukan | 999999 |
 | 7375 | ôm ấp hôn hít ai | ôm ấp hôn hít ai | bercinta | 999999 |
-| 7376 | ổn | on | brankas | 774 |
+| 7376 | ổn | ổn | baik-baik saja | 774 |
 | 7377 | ổn định | ổn định | brankas | 999999 |
 | 7378 | ông | ông | laki-laki | 45 |
 | 7379 | ông ấy | ông ấy | dia | 999999 |
@@ -12005,7 +12005,7 @@
 | 11999 | đạp lân | đạp lân | dublin | 999999 |
 | 12000 | đáp lời | đáp lời | jawaban | 999999 |
 | 12001 | đạp xe | đạp xe | bersepeda | 999999 |
-| 12002 | đất | đat | tanah | 260 |
+| 12002 | đắt | đắt | mahal | 260 |
 | 12003 | đặt chỗ | đặt chỗ | pesan | 999999 |
 | 12004 | đặt dây đất | đặt dây đất | tanah | 999999 |
 | 12005 | đặt hàng | đặt hàng | pesanan | 999999 |
@@ -12537,7 +12537,7 @@
 | 12531 | đun | đun | memanaskan | 2667 |
 | 12532 | đụn cát | đụn cát | gumuk | 999999 |
 | 12533 | đun sôi | đun sôi | didih | 999999 |
-| 12534 | đụng | đụng | menyentuh | 2065 |
+| 12534 | đừng | đừng | jangan | 380 |
 | 12535 | đứng dậy | đứng dậy | naik | 999999 |
 | 12536 | đứng không | đứng không | gabut | 999999 |
 | 12537 | đừng ngại | đừng ngại | terima kasih kembali | 999999 |

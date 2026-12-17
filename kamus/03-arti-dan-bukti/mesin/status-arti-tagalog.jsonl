@@ -18,7 +18,7 @@
 {"kata": "para", "frek": 17, "status": "TERVERIFIKASI"}
 {"kata": "mula", "frek": 18, "status": "ada-kandidat"}
 {"kata": "siya", "frek": 19, "status": "TERVERIFIKASI"}
-{"kata": "mo", "frek": 20, "status": "ada-kandidat"}
+{"kata": "mo", "frek": 20, "status": "TERVERIFIKASI"}
 {"kata": "pag", "frek": 21, "status": "kosong"}
 {"kata": "kanyang", "frek": 22, "status": "TERVERIFIKASI"}
 {"kata": "lang", "frek": 23, "status": "TERVERIFIKASI"}
@@ -478,7 +478,7 @@
 {"kata": "gamitin", "frek": 462, "status": "ada-kandidat"}
 {"kata": "halaman", "frek": 463, "status": "TERVERIFIKASI"}
 {"kata": "israel", "frek": 464, "status": "ada-kandidat"}
-{"kata": "iyo", "frek": 465, "status": "ada-kandidat"}
+{"kata": "iyo", "frek": 465, "status": "TERVERIFIKASI"}
 {"kata": "kapwa", "frek": 466, "status": "kosong"}
 {"kata": "katutubong", "frek": 467, "status": "kosong"}
 {"kata": "nagsimula", "frek": 468, "status": "kosong"}
@@ -48074,7 +48074,7 @@
 {"kata": "húyob", "frek": 999999, "status": "kosong"}
 {"kata": "huyók", "frek": 999999, "status": "kosong"}
 {"kata": "huyong", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "hwa", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hwa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hwana", "frek": 999999, "status": "kosong"}
 {"kata": "hwang", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "hwego", "frek": 999999, "status": "kosong"}

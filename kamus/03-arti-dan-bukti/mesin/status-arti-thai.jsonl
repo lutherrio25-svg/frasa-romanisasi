@@ -422,7 +422,7 @@
 {"kata": "แก้ไข", "frek": 440, "status": "ada-kandidat"}
 {"kata": "เพลง", "frek": 441, "status": "TERVERIFIKASI"}
 {"kata": "พิเศษ", "frek": 442, "status": "ada-kandidat"}
-{"kata": "จัดการ", "frek": 443, "status": "ada-kandidat"}
+{"kata": "จัดการ", "frek": 443, "status": "TERVERIFIKASI"}
 {"kata": "ปาก", "frek": 444, "status": "TERVERIFIKASI"}
 {"kata": "เป็นต้น", "frek": 445, "status": "ada-kandidat"}
 {"kata": "ความหมาย", "frek": 446, "status": "ada-kandidat"}
@@ -1943,7 +1943,7 @@
 {"kata": "ทําบุญ", "frek": 2177, "status": "kosong"}
 {"kata": "เฮ", "frek": 2179, "status": "ada-kandidat"}
 {"kata": "ล้อม", "frek": 2180, "status": "ada-kandidat"}
-{"kata": "ด้วยเหตุนี้", "frek": 2181, "status": "ada-kandidat"}
+{"kata": "ด้วยเหตุนี้", "frek": 2181, "status": "TERVERIFIKASI"}
 {"kata": "บ่อ", "frek": 2182, "status": "ada-kandidat"}
 {"kata": "คอลัมน์", "frek": 2183, "status": "ada-kandidat"}
 {"kata": "ประพันธ์", "frek": 2185, "status": "ada-kandidat"}
@@ -15134,7 +15134,7 @@
 {"kata": "กระจองอแง", "frek": 17813, "status": "kosong"}
 {"kata": "แต๊ดแต๋", "frek": 17814, "status": "kosong"}
 {"kata": "มะค่า", "frek": 17815, "status": "kosong"}
-{"kata": "บวมน้ํา", "frek": 17816, "status": "ada-kandidat"}
+{"kata": "บวมน้ํา", "frek": 17816, "status": "TERVERIFIKASI"}
 {"kata": "ปริวัตร", "frek": 17817, "status": "kosong"}
 {"kata": "อนุวัต", "frek": 17820, "status": "kosong"}
 {"kata": "ชุติมา", "frek": 17821, "status": "kosong"}
@@ -70173,7 +70173,7 @@
 {"kata": "ปล่อยปลาลงน้ำ", "frek": 999999, "status": "kosong"}
 {"kata": "ปล่อยผ่านไป", "frek": 999999, "status": "kosong"}
 {"kata": "ปล่อยลูกนกลูกกา", "frek": 999999, "status": "kosong"}
-{"kata": "ปล่อยวาง", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ปล่อยวาง", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ปล่อยออก", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ปล่อยออกจากกัน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ปล่อยออกมา", "frek": 999999, "status": "kosong"}

@@ -9041,7 +9041,7 @@
 | 9035 | жени́сь на мне | zhenís’ na mne | maukah kau menikah denganku? | 999999 |
 | 9036 | жени́тьба | zhenít’ba | pernikahan | 999999 |
 | 9037 | женитьбы | zhenit’by | pernikahan | 36876 |
-| 9038 | жени́ться | zhenít’sya | menikah | 999999 |
+| 9038 | жениться | zhenit’sya | menikah | 7240 |
 | 9039 | жени́х | zheníkh | tunangan | 999999 |
 | 9040 | жёнка | zhёnka | istri | 999999 |
 | 9041 | женой | zhenoy | istri | 2365 |
@@ -15158,7 +15158,7 @@
 | 15152 | люби́тель | lyubítel’ | amatir | 999999 |
 | 15153 | люби́тельница | lyubítel’nitsa | amatir | 999999 |
 | 15154 | люби́тельский | lyubítel’skiy | amatiran | 999999 |
-| 15155 | люби́ть | lyubít’ | cinta | 999999 |
+| 15155 | любить | lyubit’ | suka | 2531 |
 | 15156 | любишь | lyubish’ | menyukai | 2022 |
 | 15157 | люблю | lyublyu | mencintai | 342 |
 | 15158 | любля́на | lyublyána | ljubljana | 999999 |

@@ -1,0 +1,1746 @@
+{
+ "ja": {
+  "n": 98,
+  "rata2": 0.499,
+  "kelas_15_terburuk": {
+   "kosakata": 10,
+   "arti": 2,
+   "tokenisasi": 2,
+   "frasa": 1
+  },
+  "worst": [
+   {
+    "sumber": "何歳ですか？",
+    "mesin": "apa?",
+    "manusia": "Kamu umur berapa?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ロナルドはまだ独身です。",
+    "mesin": "ro narudo sol.",
+    "manusia": "Ronald masih jomblo.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "あなたのお父さんが、「もし私の息子に会ったら、家に帰るように伝えてください」と言っていました。",
+    "mesin": "-mu sudah bertemu sudah balik menyampaikan rumah jika ke putra putra saya ke itu sepertinya padaku beberapa dengan.",
+    "manusia": "Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang \"suruh dia balik\" kata bokap lo.",
+    "recall": 0.12,
+    "prec": 0.11,
+    "skor": 0.11499999999999999,
+    "kelas": "arti"
+   },
+   {
+    "sumber": "最近友だちのプロジェクトを手伝っています。",
+    "mesin": "mereka sedang bantu proyek teman baru saja.",
+    "manusia": "Akhir-akhir ini aku membantu proyek temanku.",
+    "recall": 0.14,
+    "prec": 0.14,
+    "skor": 0.14,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "むくみ（浮腫）がある場合は、必ず治療を受けなければならない。",
+    "mesin": "bengkak edema menjadi pengobatan kasus pasti.",
+    "manusia": "Kalau seseorang bengkak karena cairan, harus segera berobat.",
+    "recall": 0.12,
+    "prec": 0.17,
+    "skor": 0.14500000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "エスペラントの最初の本が1887年7月26日に出版されたことを記念し、毎年世界中で「エスペラントの日」が祝われています。",
+    "mesin": "buku pokok e su pera n to ki merayakan peringatan e su pera n to mereka sedang akan diterbitkan oleh hal ke 1887 tahun 7 bulan - selanjutnya, oksigen. hadiah padanya di tahunan dunia.",
+    "manusia": "Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.",
+    "recall": 0.21,
+    "prec": 0.13,
+    "skor": 0.16999999999999998,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "あら！彼に何があったんですか？足を引きずって歩いています。",
+    "mesin": "menyeret berjalan kaki ups mereka sedang dia apa yang ada merupakan bagaimana caranya ke.",
+    "manusia": "Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?",
+    "recall": 0.22,
+    "prec": 0.14,
+    "skor": 0.18,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "彼らは結婚式の日取りを決めている。",
+    "mesin": "mereka itu jadwal pernikahan sedang.",
+    "manusia": "Mereka lagi nentuin tanggal nikahan mereka.",
+    "recall": 0.17,
+    "prec": 0.2,
+    "skor": 0.185,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "また会えるか分からないけど、今は「またね」と言ったほうがいい。",
+    "mesin": "bisa bertemu saya tidak mengerti lagi tetapi sekarang baik orang dengan selamat tinggal.",
+    "manusia": "Walaupun kita tidak tahu apakah akan berjumpa lagi, sebaiknya sekarang kita berkata \"sampai jumpa\".",
+    "recall": 0.21,
+    "prec": 0.23,
+    "skor": 0.22,
+    "kelas": "frasa"
+   },
+   {
+    "sumber": "友達になりたいです。",
+    "mesin": "saya ingin menjadi temannya.",
+    "manusia": "Aku sangat ingin jadi temanmu.",
+    "recall": 0.2,
+    "prec": 0.25,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "木を形作るのは簡単ではない。",
+    "mesin": "bukan bentuk mudah pohon.",
+    "manusia": "Nggak mudah ngebentuk kayu.",
+    "recall": 0.25,
+    "prec": 0.25,
+    "skor": 0.25,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "その女の子たちはカダザンの伝統衣装を着ている。",
+    "mesin": "anak perempuan sudah kali itu kostum tradisi kadazan sedang.",
+    "manusia": "Cewek-cewek itu pakai baju tradisional Kadazan.",
+    "recall": 0.29,
+    "prec": 0.22,
+    "skor": 0.255,
+    "kelas": "arti"
+   },
+   {
+    "sumber": "疲れた。帰っていい？",
+    "mesin": "lelah pulang baik?",
+    "manusia": "Aku capek. Boleh pulang enggak?",
+    "recall": 0.2,
+    "prec": 0.33,
+    "skor": 0.265,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "僕はここにいない。",
+    "mesin": "saya absen sini.",
+    "manusia": "Aku tidak berada di sini.",
+    "recall": 0.2,
+    "prec": 0.33,
+    "skor": 0.265,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "なにその顔？",
+    "mesin": "muka ada apa dengan mukamu?",
+    "manusia": "Kenapa mukamu gitu?",
+    "recall": 0.33,
+    "prec": 0.2,
+    "skor": 0.265,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "km": {
+  "n": 380,
+  "rata2": 0.329,
+  "kelas_15_terburuk": {
+   "kosakata": 10,
+   "tokenisasi": 5
+  },
+  "worst": [
+   {
+    "sumber": "លាងចាន ។",
+    "mesin": "langchan",
+    "manusia": "Cuci piring.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "អ្នកចូលចិត្តភ្លេងទេ?",
+    "mesin": "amatir musik tidak?",
+    "manusia": "Kamu suka lagu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "បំភ្លេចចោលទៅ!",
+    "mesin": "bamphlech mengabaikan pergi!",
+    "manusia": "Lupakan sana!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "សូមស្វាគមន៏!",
+    "mesin": "minta tolong · tolong pendek monyet hijau!",
+    "manusia": "Selamat datang!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ចេញទៅ !",
+    "mesin": "chenhtau!",
+    "manusia": "Keluar!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ឆ្លើយមក។",
+    "mesin": "keadaan datang",
+    "manusia": "Jawab!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ខ្ញុំដែរ។",
+    "mesin": "saya semua",
+    "manusia": "Aku juga.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "អរគុណ !",
+    "mesin": "kamu!",
+    "manusia": "Terima kasih!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ខ្ញុំគឺជាមនុស្សស្រី ។",
+    "mesin": "saya keu cham no s s srei",
+    "manusia": "Aku perempuan.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ចាស ។",
+    "mesin": "ya",
+    "manusia": "Iya.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ខ្ញុំ អត់ដឹង ។",
+    "mesin": "saya ' ta doe ng",
+    "manusia": "Aku tidak tahu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "តើអ្នកឈ្មោះអ្វី?",
+    "mesin": "apa taeu kamu nama?",
+    "manusia": "Siapa namamu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "អត់យល់ ។",
+    "mesin": "' ta mengerti",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ដឹងមុននឹងទៅ។",
+    "mesin": "doe ng akan pergi yang lalu · lebih cepat",
+    "manusia": "Tahu sebelum terjadi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ដឹងមុននឹងចេញទៅ។",
+    "mesin": "doe ng akan chenhtau yang lalu · lebih cepat",
+    "manusia": "Tahu sebelum terjadi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   }
+  ]
+ },
+ "ko": {
+  "n": 92,
+  "rata2": 0.408,
+  "kelas_15_terburuk": {
+   "kosakata": 15
+  },
+  "worst": [
+   {
+    "sumber": "저 아이들 정말 시끄러워.",
+    "mesin": "bentuk jamak saya diam benar-benar.",
+    "manusia": "Anak-anak itu berisik banget.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "어!",
+    "mesin": "ya!",
+    "manusia": "Tidak!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "아야!",
+    "mesin": "aduh!",
+    "manusia": "Sakit!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "에?",
+    "mesin": "ke?",
+    "manusia": "Hah?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "저를 사랑하시나요?",
+    "mesin": "melakukan cintai aku?",
+    "manusia": "Apakah kamu mencintaiku?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "저를 사랑하세요?",
+    "mesin": "rendah cintai aku?",
+    "manusia": "Apakah kamu mencintaiku?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "저를 사랑합니까?",
+    "mesin": "melakukan cintai aku?",
+    "manusia": "Apakah kamu mencintaiku?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "운동을 잘 못합니다.",
+    "mesin": "saya rendah gerakan kesalahan.",
+    "manusia": "Aku tidak jago dalam hal olahraga.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "운동을 잘 못한다.",
+    "mesin": "saya rendah gerakan kesalahan.",
+    "manusia": "Aku tidak jago dalam hal olahraga.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "운동을 잘 못해.",
+    "mesin": "gerakan kesalahan yang sedang.",
+    "manusia": "Aku tidak jago dalam hal olahraga.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "배가 불러.",
+    "mesin": "perut bernyanyi.",
+    "manusia": "Saya kenyang.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "배가 부릅니다.",
+    "mesin": "perut bernyanyi.",
+    "manusia": "Saya kenyang.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "부종이 있으면 반드시 치료를 받아야 한다.",
+    "mesin": "pembengkakan jika ada pengobatan terima pasti harus.",
+    "manusia": "Kalau seseorang bengkak karena cairan, harus segera berobat.",
+    "recall": 0.12,
+    "prec": 0.14,
+    "skor": 0.13,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "라디오가 너무 낮아서 켜고 있어요.",
+    "mesin": "peti bicara menghidupkan terlalu hari yang kamu.",
+    "manusia": "Aku mengeraskan radionya karena suaranya terlalu pelan.",
+    "recall": 0.14,
+    "prec": 0.14,
+    "skor": 0.14,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "그 사람이 하는 말을 통역해 주세요.",
+    "mesin": "dia rendah kata penerjemah rendah orang.",
+    "manusia": "Tolong artiin apa yang dia bilang ke gue.",
+    "recall": 0.12,
+    "prec": 0.17,
+    "skor": 0.14500000000000002,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "lo": {
+  "n": 28,
+  "rata2": 0.263,
+  "kelas_15_terburuk": {
+   "kosakata": 9,
+   "tokenisasi": 6
+  },
+  "worst": [
+   {
+    "sumber": "ຂ້ອຍຮັກເຈົ້າ.",
+    "mesin": "saya.",
+    "manusia": "aku mencintaimu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ຂອບໃຈ!",
+    "mesin": "kamu!",
+    "manusia": "Terima kasih!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ລາວອາຍຸເທົ່າໃດ?",
+    "mesin": "dia bibi yu dai thao?",
+    "manusia": "Berapa umurnya?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ດີໃຈທີ່ຮູ້ກັບເຈົ້າ.",
+    "mesin": "baik hati thi tahu kembali kamu.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ຍິນດີທີ່ໄດ້ຮູ້ຈັກ.",
+    "mesin": "yindi thi bisa dikenal sebagai.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ?",
+    "mesin": "kamu hli n keyboard musik basah b?",
+    "manusia": "Bisakah kau bermain piano?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ຊ່ວຍແດ່່ !",
+    "mesin": "menolong แ d!",
+    "manusia": "Tolong!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ລາກ່ອນ!",
+    "mesin": "keledai sebelumnya!",
+    "manusia": "Sampai jumpa!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ສະບາຍດີ",
+    "mesin": "selamat pagi",
+    "manusia": "Halo.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ສະບາຍດີ!",
+    "mesin": "selamat pagi!",
+    "manusia": "Halo!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ຂໍໂທດ.",
+    "mesin": "maaf.",
+    "manusia": "Permisi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ຂ້ອຍອາຍຸຊາວຫ້າປີ.",
+    "mesin": "saya bibi yu saoha pi.",
+    "manusia": "Saya berumur dua puluh lima tahun.",
+    "recall": 0.17,
+    "prec": 0.2,
+    "skor": 0.185,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ຂ້ອຍບໍ່ຢາກໄປໂຮງຮຽນ",
+    "mesin": "saya byak berangkat sekolah",
+    "manusia": "Aku tidak mau pergi ke sekolah.",
+    "recall": 0.17,
+    "prec": 0.25,
+    "skor": 0.21000000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ເຈົ້າອາຍຸຈັກປີ?",
+    "mesin": "bagaimana kamu bibi yu pi?",
+    "manusia": "Kamu umur berapa?",
+    "recall": 0.33,
+    "prec": 0.2,
+    "skor": 0.265,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ເຈົ້າຊື່ຫຍັງ?",
+    "mesin": "apa kau nama · si?",
+    "manusia": "Siapa nama Anda?",
+    "recall": 0.33,
+    "prec": 0.25,
+    "skor": 0.29000000000000004,
+    "kelas": "tokenisasi"
+   }
+  ]
+ },
+ "ms": {
+  "n": 17,
+  "rata2": 0.505,
+  "kelas_15_terburuk": {
+   "tokenisasi": 2,
+   "kosakata": 2,
+   "frasa": 3,
+   "arti": 1,
+   "urutan": 7
+  },
+  "worst": [
+   {
+    "sumber": "Jika seseorang mengidap penyakit beri-beri dia mestilah mendapatkan rawatan.",
+    "mesin": "jika seseorang menderita penyakit dia tentu saja. mendapat penanganan beri-beri.",
+    "manusia": "Kalau seseorang bengkak karena cairan, harus segera berobat.",
+    "recall": 0.12,
+    "prec": 0.09,
+    "skor": 0.105,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "Terjemahkan apa yang dikatakannya kepada saya.",
+    "mesin": "terjemahkan katanya saya yang ia kepada.",
+    "manusia": "Tolong artiin apa yang dia bilang ke gue.",
+    "recall": 0.12,
+    "prec": 0.17,
+    "skor": 0.14500000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya \"suruh dia balik\" ayah mu bilang.",
+    "mesin": "ayah mu pesan pada saya jika kamu bertemu dengan anak saya kata pada seseorang dia pulang ayah mu berkata.",
+    "manusia": "Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang \"suruh dia balik\" kata bokap lo.",
+    "recall": 0.19,
+    "prec": 0.16,
+    "skor": 0.175,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "Dia baru sahaja pergi.",
+    "mesin": "dia baru saja berangkat.",
+    "manusia": "Dia barusan pergi.",
+    "recall": 0.33,
+    "prec": 0.25,
+    "skor": 0.29000000000000004,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut.",
+    "mesin": "ya tuhan yang berlaku padanya hingga berjalan pincang pincang.",
+    "manusia": "Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?",
+    "recall": 0.33,
+    "prec": 0.33,
+    "skor": 0.33,
+    "kelas": "frasa"
+   },
+   {
+    "sumber": "Kita mesti berhati-hati apabila menyeberangi jalan raya.",
+    "mesin": "kita mesti hati hati apabila menyeberangi jalan.",
+    "manusia": "Kita harus berhati-hati saat menyeberang jalan.",
+    "recall": 0.43,
+    "prec": 0.43,
+    "skor": 0.43,
+    "kelas": "frasa"
+   },
+   {
+    "sumber": "Apa maksud anda berkata demikian?",
+    "mesin": "apa arti anda berkata demikian?",
+    "manusia": "Apa maksudmu berkata begitu?",
+    "recall": 0.5,
+    "prec": 0.4,
+    "skor": 0.45,
+    "kelas": "arti"
+   },
+   {
+    "sumber": "Mereka menentukan tarikh perkahwinan mereka.",
+    "mesin": "mereka menetapkan tanggal pernikahan mereka.",
+    "manusia": "Mereka lagi nentuin tanggal nikahan mereka.",
+    "recall": 0.5,
+    "prec": 0.6,
+    "skor": 0.55,
+    "kelas": "frasa"
+   },
+   {
+    "sumber": "Gadis-gadis itu berpakaian baju tradisi Kadazan.",
+    "mesin": "gadis gadis itu berpakaian baju tradisional kadazan.",
+    "manusia": "Cewek-cewek itu pakai baju tradisional Kadazan.",
+    "recall": 0.57,
+    "prec": 0.57,
+    "skor": 0.57,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Budak itu cepat menjadi petah.",
+    "mesin": "anak itu cepat menjadi fasih.",
+    "manusia": "Anak itu cepat bisa ngomong.",
+    "recall": 0.6,
+    "prec": 0.6,
+    "skor": 0.6,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Budak itu fasih bertutur dalam bahasa Kadazan.",
+    "mesin": "anak itu fasih berbicara dalam bahasa kadazan.",
+    "manusia": "Anak itu lancar ngomong bahasa Kadazan.",
+    "recall": 0.67,
+    "prec": 0.57,
+    "skor": 0.62,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Kalau kita orang yang jujur tentunya mendapat ramai kawan.",
+    "mesin": "kalau kita orang yang jujur saja mendapat banyak teman.",
+    "manusia": "Kalau kita jujur, pasti punya banyak teman.",
+    "recall": 0.71,
+    "prec": 0.56,
+    "skor": 0.635,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Ronald masih bujang.",
+    "mesin": "ronald masih tembang.",
+    "manusia": "Ronald masih jomblo.",
+    "recall": 0.67,
+    "prec": 0.67,
+    "skor": 0.67,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Semua pakaian saya yang cantik musnah sama sekali setelah rumah kami terbakar.",
+    "mesin": "semua pakaian saya yang indah musnah sama sekali setelah rumah kami terbakar.",
+    "manusia": "Semua pakaian saya yang cantik ikut musnah saat rumah kami terbakar.",
+    "recall": 0.73,
+    "prec": 0.67,
+    "skor": 0.7,
+    "kelas": "urutan"
+   },
+   {
+    "sumber": "Daging ni mahal sangat.",
+    "mesin": "daging ini mahal sangat.",
+    "manusia": "Ini daging mahal banget.",
+    "recall": 0.75,
+    "prec": 0.75,
+    "skor": 0.75,
+    "kelas": "urutan"
+   }
+  ]
+ },
+ "my": {
+  "n": 153,
+  "rata2": 0.177,
+  "kelas_15_terburuk": {
+   "tokenisasi": 10,
+   "kosakata": 5
+  },
+  "worst": [
+   {
+    "sumber": "ငါ နားမလည် ဘူး။",
+    "mesin": "saya telinga mala ny kontainer",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "နားမလည်ပါဘူး။",
+    "mesin": "telinga mala ny kontainer",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ဂုဏ်ယူပါတယ်။",
+    "mesin": "saya ambil berkualitas",
+    "manusia": "Selamat!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "မသိဘူး။",
+    "mesin": "saya",
+    "manusia": "Aku tidak tahu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "နင် နောက်တစ်ခေါက် လောက် ပြန်ပြောပေးလို့ ရမလား။",
+    "mesin": "saya na jam dengan cepat bicara pe karena ra la satu berlumpur ng k tidak · bukan · tak",
+    "manusia": "Maukah kau mengatakannya sekali lagi?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ထပ် လုပ် ကြည့်ပါ။",
+    "mesin": "saya mengulang melakukan · bekerja · buat kra ny",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ထပ် စမ်းပါ ဦး။",
+    "mesin": "saya mengulang tuan mata air",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ထပ် ကြိုးစား ကြည့်ပါ။",
+    "mesin": "saya mengulang mencicipi kra ny",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ဘယ်အချိန်ပဲဖြစ်ဖြစ် ကြိုက်တဲ့အချိန် ဖုန်းခေါ်လို့ရပါတယ်။",
+    "mesin": "saya menjadi bertemu nama karena kiri waktu ercis k waktu telepon terima kasih kembali",
+    "manusia": "Kau bisa menelponku kapan saja.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "မင်္ဂလာပါ၊ နေကောင်းလား။",
+    "mesin": "selamat apa kabar",
+    "manusia": "Halo, bagaimana kabarmu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ဆေးလိပ်သောက်ခြင်းဟာ ကျန်းမာရေးကို ထိခိုက်စေတယ်။",
+    "mesin": "saya minum ha pukul seseorang cerutu bakul kesehatan",
+    "manusia": "Merokok berbahaya bagi tubuh.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "အဲဒါဘာလဲ။",
+    "mesin": "e da ba le။",
+    "manusia": "Apa ini?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "မဟုတ်ပါဘူး။",
+    "mesin": "tidak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "မဟုတ်ဘူး။",
+    "mesin": "saya benar tidak · bukan · tak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ကြိုဆိုပါတယ်။",
+    "mesin": "saya menyambut",
+    "manusia": "Selamat datang.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "ru": {
+  "n": 99,
+  "rata2": 0.51,
+  "kelas_15_terburuk": {
+   "kosakata": 13,
+   "tokenisasi": 2
+  },
+  "worst": [
+   {
+    "sumber": "Меня зовут Людовико.",
+    "mesin": "ludovico nama saya.",
+    "manusia": "Namaku adalah Ludoviko.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Попроси Алекса.",
+    "mesin": "minta alexa.",
+    "manusia": "Tanya Alex.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Попросите Алекса.",
+    "mesin": "minta alexa.",
+    "manusia": "Tanya Alex.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Да и бог с ним.",
+    "mesin": "tuhan ya dan dengannya.",
+    "manusia": "Lupakan.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "Я не хочу жениться, но хочу детей.",
+    "mesin": "saya menikah kecuali ingin bentuk jamak.",
+    "manusia": "Aku tidak mau menikah, tapi aku mau punya anak.",
+    "recall": 0.11,
+    "prec": 0.17,
+    "skor": 0.14,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Я не хочу замуж, но хочу детей.",
+    "mesin": "saya menikah kecuali ingin bentuk jamak.",
+    "manusia": "Aku tidak mau menikah, tapi aku mau punya anak.",
+    "recall": 0.11,
+    "prec": 0.17,
+    "skor": 0.14,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "То, что Вы говорите, — бессмыслица.",
+    "mesin": "itu karena kalian omong kosong.",
+    "manusia": "Yang kamu katakan itu tidak masuk akal.",
+    "recall": 0.14,
+    "prec": 0.2,
+    "skor": 0.17,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "То, что Вы говорите, лишено смысла.",
+    "mesin": "itu karena kalian dicabut makna.",
+    "manusia": "Yang kamu katakan itu tidak masuk akal.",
+    "recall": 0.14,
+    "prec": 0.2,
+    "skor": 0.17,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "То, что вы говорите, — бессмыслица.",
+    "mesin": "itu karena kalian omong kosong.",
+    "manusia": "Yang kamu katakan itu tidak masuk akal.",
+    "recall": 0.14,
+    "prec": 0.2,
+    "skor": 0.17,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "То, что ты говоришь, — бессмыслица.",
+    "mesin": "itu omong kosong omong kosong.",
+    "manusia": "Yang kamu katakan itu tidak masuk akal.",
+    "recall": 0.14,
+    "prec": 0.2,
+    "skor": 0.17,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "То, что ты говоришь, лишено смысла.",
+    "mesin": "itu omong kosong dicabut makna.",
+    "manusia": "Yang kamu katakan itu tidak masuk akal.",
+    "recall": 0.14,
+    "prec": 0.2,
+    "skor": 0.17,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Дети любят играть в футбол.",
+    "mesin": "bentuk jamak bermain di sepakbola.",
+    "manusia": "Anak-anak suka bermain sepak bola.",
+    "recall": 0.17,
+    "prec": 0.2,
+    "skor": 0.185,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Меня сейчас мало кто навещает.",
+    "mesin": "siapa saya sedikit mengunjungi sekarang.",
+    "manusia": "Akhir-akhir ini, sedikit orang mengunjungiku.",
+    "recall": 0.17,
+    "prec": 0.2,
+    "skor": 0.185,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Ещё чуть-чуть, и она бы утонула.",
+    "mesin": "sama sekali sedikit saja. dan bisa jadi tenggelam.",
+    "manusia": "Dia hampir mati tenggelam.",
+    "recall": 0.25,
+    "prec": 0.12,
+    "skor": 0.185,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "Вы уже видели его жену?",
+    "mesin": "anda sudah melihat dia istri?",
+    "manusia": "Sudahkah kamu melihat istrinya?",
+    "recall": 0.25,
+    "prec": 0.2,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "tet": {
+  "n": 23,
+  "rata2": 0.275,
+  "kelas_15_terburuk": {
+   "kosakata": 12,
+   "tokenisasi": 1,
+   "arti": 2
+  },
+  "worst": [
+   {
+    "sumber": "O nia sepatu iha ne'e.",
+    "mesin": "kamu dia sepatu dalam enam.",
+    "manusia": "Sepatumu ada di sini.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Fo o nia osan mai.",
+    "mesin": "memberi tiba dia kamu uang.",
+    "manusia": "Berikan uangmu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "Parabens!",
+    "mesin": "Parabens!",
+    "manusia": "Selamat!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Obrigadu!",
+    "mesin": "Obrigadu!",
+    "manusia": "Terima kasih!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Obrigada!",
+    "mesin": "Obrigada!",
+    "manusia": "Terima kasih!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Di'ak ka lae?",
+    "mesin": "atau tidak baik?",
+    "manusia": "Bagaimana kabar Anda?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Lae",
+    "mesin": "tidak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Obrigadu.",
+    "mesin": "Obrigadu.",
+    "manusia": "Terima kasih.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Obrigada.",
+    "mesin": "Obrigada.",
+    "manusia": "Terima kasih.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Ha'u karee.",
+    "mesin": "saya karee.",
+    "manusia": "Aku paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Ó iha nebee?",
+    "mesin": "Ó dalam nebee?",
+    "manusia": "Kamu di mana?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Labele fuma iha ne'e.",
+    "mesin": "yang hal mustahil asap dalam enam.",
+    "manusia": "Jangan merokok di sini.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Iha ema nain sanulu iha fatin ida nee.",
+    "mesin": "dalam manusia nain sepuluh dalam menempatkan satu enam.",
+    "manusia": "Ada sepuluh orang di ruangan ini.",
+    "recall": 0.17,
+    "prec": 0.12,
+    "skor": 0.14500000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Hau presija ema ida hodi koalia.",
+    "mesin": "aku perlu manusia satu mari bicara.",
+    "manusia": "Saya perlu seseorang untuk diajak bicara.",
+    "recall": 0.33,
+    "prec": 0.33,
+    "skor": 0.33,
+    "kelas": "arti"
+   },
+   {
+    "sumber": "O nia oan maka ne'e Betty?",
+    "mesin": "kamu dia anak maka Betty enam?",
+    "manusia": "Apakah ini anak laki-lakimu, Betty?",
+    "recall": 0.33,
+    "prec": 0.33,
+    "skor": 0.33,
+    "kelas": "arti"
+   }
+  ]
+ },
+ "th": {
+  "n": 89,
+  "rata2": 0.496,
+  "kelas_15_terburuk": {
+   "kosakata": 10,
+   "tokenisasi": 5
+  },
+  "worst": [
+   {
+    "sumber": "ด้วยเหตุนี้ฉันจึงโกหก",
+    "mesin": "saya berbohong oleh karena itu",
+    "manusia": "Makanya aku bohong.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ปล่อยวางนะ",
+    "mesin": "lepaskan saja",
+    "manusia": "Tenanglah.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ปล่อยให้ฉันจัดการได้เลย",
+    "mesin": "biar aku yang urus",
+    "manusia": "Serahkan padaku.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ถ้ามีอาการบวมน้ำ ต้องไปรับการรักษา",
+    "mesin": "jika punya harus pergi traktir paman kanbuam nam ra bok n",
+    "manusia": "Kalau seseorang bengkak karena cairan, harus segera berobat.",
+    "recall": 0.12,
+    "prec": 0.09,
+    "skor": 0.105,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "เด็กผู้หญิงเหล่านั้นสวมชุดประจำชาติคาดาซาน",
+    "mesin": "anak perempuan mereka itu kenakan ka da seri nasional san",
+    "manusia": "Cewek-cewek itu pakai baju tradisional Kadazan.",
+    "recall": 0.14,
+    "prec": 0.1,
+    "skor": 0.12000000000000001,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "แล้วหญิงแพศยาสองคนมาเฝ้ากษัตริย์ และยืนอยู่ต่อพระพักตร์พระองค์",
+    "mesin": "sudah menjaga diri ada dan dua kh payudara a perempuan pekerja seks komersial raja dan wajah imam ong",
+    "manusia": "Hata, maka datanglah dua orang perempuan sundal menghadap baginda, maka keduanyapun berdirilah di hadapannya.",
+    "recall": 0.14,
+    "prec": 0.11,
+    "skor": 0.125,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "ฉันสังเกตว่าโต๊ะมีความมั่นคงกว่าเก้าอี้",
+    "mesin": "saya mengamati bahwa meja punya keamanan daripada kursi",
+    "manusia": "Gue perhatiin mejanya lebih stabil daripada kursinya.",
+    "recall": 0.14,
+    "prec": 0.12,
+    "skor": 0.13,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "คนที่ชื่อคิมุระโทรหาคุณ",
+    "mesin": "orang yang nama alis mu r telepon Anda",
+    "manusia": "Ada telepon untukmu dari Pak Kimura.",
+    "recall": 0.17,
+    "prec": 0.12,
+    "skor": 0.14500000000000002,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "คุณพูดแบบนั้นหมายความว่าอะไร?",
+    "mesin": "kamu bicara seperti itu artinya apa?",
+    "manusia": "Apa maksudmu berkata begitu?",
+    "recall": 0.25,
+    "prec": 0.17,
+    "skor": 0.21000000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ทุกคนพูดแบบนั้น",
+    "mesin": "setiap orang yang berbicara seperti itu",
+    "manusia": "Semua orang bilang begitu.",
+    "recall": 0.25,
+    "prec": 0.17,
+    "skor": 0.21000000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "เลิกพูดเรื่องทอมได้แล้ว",
+    "mesin": "berhenti bicara dapat sudah cerita tomboy",
+    "manusia": "Berhenti berbicara tentang Tom.",
+    "recall": 0.25,
+    "prec": 0.17,
+    "skor": 0.21000000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ดูพระอาทิตย์ตกโน่นซิ",
+    "mesin": "lihat jatuh sana surya",
+    "manusia": "Lihatlah matahari terbenam di sana!",
+    "recall": 0.2,
+    "prec": 0.25,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "ทำไมถึงไม่เชื่อฉัน",
+    "mesin": "mengapa sampai aku tidak percaya",
+    "manusia": "Kenapa kamu tidak mempercayaiku?",
+    "recall": 0.25,
+    "prec": 0.2,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "คุณแพ้อะไรหรือปล่าว",
+    "mesin": "apa kamu kalah atau bukan?",
+    "manusia": "Apa Anda punya alergi?",
+    "recall": 0.25,
+    "prec": 0.2,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "มารีรีดเสื้อของเธอ",
+    "mesin": "datang ree menyetrika kamu baju punya",
+    "manusia": "Mary menyetrika pakaiannya.",
+    "recall": 0.33,
+    "prec": 0.17,
+    "skor": 0.25,
+    "kelas": "tokenisasi"
+   }
+  ]
+ },
+ "tl": {
+  "n": 75,
+  "rata2": 0.434,
+  "kelas_15_terburuk": {
+   "kosakata": 15
+  },
+  "worst": [
+   {
+    "sumber": "Sasakyan!",
+    "mesin": "kendaraan!",
+    "manusia": "Mobil!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Dami!",
+    "mesin": "jumlah!",
+    "manusia": "Banyak!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Basa!",
+    "mesin": "basah!",
+    "manusia": "Baca!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Sobra!",
+    "mesin": "terlalu!",
+    "manusia": "Banget!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Talaga!",
+    "mesin": "memang!",
+    "manusia": "Sungguh!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Hwa!",
+    "mesin": "hwa!",
+    "manusia": "Wah!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Makinig!",
+    "mesin": "mendengarkan!",
+    "manusia": "Dengarkan!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "mo",
+    "mesin": "",
+    "manusia": "Kamu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "iyo",
+    "mesin": "-mu",
+    "manusia": "Kamu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "niya",
+    "mesin": "miliknya",
+    "manusia": "Dia",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "amin",
+    "mesin": "amin",
+    "manusia": "Kami",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "inyo",
+    "mesin": "kamu",
+    "manusia": "Kalian",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "akin",
+    "mesin": "milikku",
+    "manusia": "Saya",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "baka",
+    "mesin": "sapi",
+    "manusia": "Mungkin",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "dito",
+    "mesin": "sini",
+    "manusia": "Disini",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "vi": {
+  "n": 99,
+  "rata2": 0.437,
+  "kelas_15_terburuk": {
+   "kosakata": 15
+  },
+  "worst": [
+   {
+    "sumber": "Ăn trộm!",
+    "mesin": "makan mencuri!",
+    "manusia": "Pencuri!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Bông hoa.",
+    "mesin": "berkembang berkembang.",
+    "manusia": "Bunga.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Tôi không có bạn bè.",
+    "mesin": "saya tanpa kamu grup.",
+    "manusia": "Aku tidak punya teman.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Má cô ấy đỏ lên.",
+    "mesin": "pipi dia merah naik.",
+    "manusia": "Pipinya memerah.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Bạn đã rửa xe ô tô chưa?",
+    "mesin": "kamu aksi tempat cuci mobil?",
+    "manusia": "Sudahkah kau mencuci mobilnya?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Mẹ bạn bảo sao?",
+    "mesin": "ibu kamu mempengaruhi bagaimana?",
+    "manusia": "Ibumu bilang apa?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Quá đắt!",
+    "mesin": "banget bisnis!",
+    "manusia": "Terlalu mahal!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Đây không phải là một câu.",
+    "mesin": "kini tidak kanan ungkapan adalah.",
+    "manusia": "Ini bukan kalimat.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Đừng di chuyển!",
+    "mesin": "bukan di pindah!",
+    "manusia": "Jangan bergerak!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Thời tiết đẹp.",
+    "mesin": "cuaca indah.",
+    "manusia": "Cuacanya bagus.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Bạn bị làm sao vậy?",
+    "mesin": "kamu agung seberapa vậy?",
+    "manusia": "Apa yang salah denganmu ?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Tôi ổn.",
+    "mesin": "saya brankas.",
+    "manusia": "Aku baik-baik saja.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Hãy tha thứ và quên đi.",
+    "mesin": "và lupa berangkat Hãy memaafkan.",
+    "manusia": "Buang yang keruh, ambil yang jernih.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Đâu?",
+    "mesin": "di mana?",
+    "manusia": "Dimana?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "Ở đâu?",
+    "mesin": "di mana?",
+    "manusia": "Dimana?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   }
+  ]
+ },
+ "zh": {
+  "n": 90,
+  "rata2": 0.468,
+  "kelas_15_terburuk": {
+   "kosakata": 10,
+   "tokenisasi": 4,
+   "arti": 1
+  },
+  "worst": [
+   {
+    "sumber": "你那是什么表情？",
+    "mesin": "kamu kursus muka apa?",
+    "manusia": "Kenapa mukamu gitu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "厉害。",
+    "mesin": "hebat.",
+    "manusia": "Mengagumkan.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "skor": 0.0,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "這是解決那個問題的最佳辦法。",
+    "mesin": "diriku..,.. kelas dibubarkan. pertanyaan itu yang optimal cara lain...",
+    "manusia": "Ini adalah metode terbaik untuk menyelesaikan masalah itu.",
+    "recall": 0.12,
+    "prec": 0.11,
+    "skor": 0.11499999999999999,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "我最近在朋友的项目里帮忙。",
+    "mesin": "saya terdekat di teman yang proyek dalam bantu.",
+    "manusia": "Akhir-akhir ini aku membantu proyek temanku.",
+    "recall": 0.14,
+    "prec": 0.12,
+    "skor": 0.13,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "我沒有時間讀書。",
+    "mesin": "saya tidak ada belajar yang telah berlalu.",
+    "manusia": "Aku tidak punya waktu untuk membaca buku.",
+    "recall": 0.14,
+    "prec": 0.14,
+    "skor": 0.14,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "他比我父亲大3岁。",
+    "mesin": "dia adu bagus qin da 3 usia.",
+    "manusia": "Dia tiga tahun lebih tua dari Ayah.",
+    "recall": 0.14,
+    "prec": 0.17,
+    "skor": 0.15500000000000003,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "我的磁带录音机需要维修。",
+    "mesin": "saya tape sebuah alat perekam. memerlukan perbaikan yang.",
+    "manusia": "Perekam pita kasetku perlu diperbaiki.",
+    "recall": 0.2,
+    "prec": 0.12,
+    "skor": 0.16,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "我喜欢听术力口音乐。",
+    "mesin": "saya xi huan ting shu kekuatan musik.",
+    "manusia": "Aku suka mendengarkan musik Vocaloid.",
+    "recall": 0.2,
+    "prec": 0.14,
+    "skor": 0.17,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "公司里工资最高的人，只用干最少的活。",
+    "mesin": "perusahaan dalam upah tertinggi manusia hanya perlu kering minimal yang hidup.",
+    "manusia": "Orang yang gajinya paling tinggi di perusahaan adalah yang kerjanya paling sedikit.",
+    "recall": 0.17,
+    "prec": 0.18,
+    "skor": 0.175,
+    "kelas": "arti"
+   },
+   {
+    "sumber": "誰都有長處和短處。",
+    "mesin": "- siapa ? semua ada kuat dan kelemahan.",
+    "manusia": "siapapun punya kelebihan dan kekurangan",
+    "recall": 0.2,
+    "prec": 0.17,
+    "skor": 0.185,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "我希望我能被人重视。",
+    "mesin": "aku harap - lihat saja. \"di... manusia mementingkan?\".",
+    "manusia": "Aku ingin merasa penting.",
+    "recall": 0.25,
+    "prec": 0.14,
+    "skor": 0.195,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "我借的書丟了。",
+    "mesin": "saya ini pinjaman. hilang membaca bukunya.",
+    "manusia": "Buku yang kupinjam hilang.",
+    "recall": 0.25,
+    "prec": 0.17,
+    "skor": 0.21000000000000002,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "為什麼植物是綠色的？",
+    "mesin": "apa zhi wu shi hijau yang?",
+    "manusia": "Mengapa tumbuhan berwarna hijau?",
+    "recall": 0.25,
+    "prec": 0.17,
+    "skor": 0.21000000000000002,
+    "kelas": "tokenisasi"
+   },
+   {
+    "sumber": "我养了一只小宠物。",
+    "mesin": "kecil binatang piaraan memelihara seekor.",
+    "manusia": "Aku punya seekor hamster.",
+    "recall": 0.25,
+    "prec": 0.2,
+    "skor": 0.225,
+    "kelas": "kosakata"
+   },
+   {
+    "sumber": "他打破了世界紀錄。",
+    "mesin": "dia hancurlah! alam sudah.",
+    "manusia": "Dia memecahkan rekor dunia.",
+    "recall": 0.25,
+    "prec": 0.25,
+    "skor": 0.25,
+    "kelas": "kosakata"
+   }
+  ]
+ }
+}

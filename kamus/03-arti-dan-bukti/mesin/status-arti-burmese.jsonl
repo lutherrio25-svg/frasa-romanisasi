@@ -603,7 +603,7 @@
 {"kata": "မစင်", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "မွန်ဂိုလီးယား", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "မယ", "frek": 4, "status": "TERVERIFIKASI"}
-{"kata": "မသ", "frek": 4, "status": "ada-kandidat"}
+{"kata": "မသ", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "မာလာဝီ", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "မော်ရိုကို", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "မြည်း", "frek": 4, "status": "TERVERIFIKASI"}
@@ -2146,7 +2146,7 @@
 {"kata": "ကြင်ဖော်", "frek": 999999, "status": "kosong"}
 {"kata": "ကြွင်း", "frek": 999999, "status": "kosong"}
 {"kata": "ကြံစည်", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ကြိုဆို", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ကြိုဆို", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ကြိုဆိုပါ၏", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ကြဉ်", "frek": 999999, "status": "kosong"}
 {"kata": "ကြည့်", "frek": 999999, "status": "ada-kandidat"}
@@ -3406,7 +3406,7 @@
 {"kata": "ဆေးပြင်းလိပ်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဆေးဘဲဥ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဆေးရုံ", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ဆေးလိပ်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဆေးလိပ်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဆေးလိပ် မသောက်ရ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဆေးလိပ်မသောက်ရ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဆိုး", "frek": 999999, "status": "TERVERIFIKASI"}

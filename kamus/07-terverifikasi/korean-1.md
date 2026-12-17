@@ -3765,7 +3765,7 @@
 | 3759 | 라 아바나 | ra abana | havana | 999999 |
 | 3760 | 라는 | raneun | yang bernama | 105 |
 | 3761 | 라도가 호 | radoga ho | danau ladoga | 999999 |
-| 3762 | 라디오 | radio | peti bicara | 2116 |
+| 3762 | 라디오 | radio | radio | 2116 |
 | 3763 | 라디오 수신기 | radio susingi | penerima radio | 999999 |
 | 3764 | 라뜨비야 | ratteubiya | latvia | 999999 |
 | 3765 | 라마 | rama | roma | 8732 |
@@ -8664,7 +8664,7 @@
 | 8658 | 시그널 | sigeuneol | anggai | 9037 |
 | 8659 | 시금치 | sigeumchi | bayam | 19448 |
 | 8660 | 시기 | sigi | musim | 993 |
-| 8661 | 시끄럽다 | sikkeureopda | ribut | 999999 |
+| 8661 | 시끄럽다 | sikkeureopda | berisik | 999999 |
 | 8662 | 시나고그 | sinagogeu | sinagoge | 999999 |
 | 8663 | 시나리오 | sinario | skenario | 4008 |
 | 8664 | 시나몬 | sinamon | kayu manis | 999999 |
@@ -10990,7 +10990,7 @@
 | 10984 | 운 | un | keberuntungan | 1306 |
 | 10985 | 운 좋게도 | un jokedo | untungnya | 999999 |
 | 10986 | 운남 | unnam | yunnan | 999999 |
-| 10987 | 운동 | undong | gerakan | 457 |
+| 10987 | 운동 | undong | olahraga | 457 |
 | 10988 | 운동 에너지 | undong eneoji | energi kinetik | 999999 |
 | 10989 | 운동량 | undongryang | impuls | 22694 |
 | 10990 | 운동선수 | undongseonsu | olahragawan | 999999 |
@@ -15145,7 +15145,7 @@
 | 15139 | 통신사 | tongsinsa | kantor berita | 7907 |
 | 15140 | 통신원 | tongsinwon | koresponden | 999999 |
 | 15141 | 통어론 | tongeoron | sintaksis | 999999 |
-| 15142 | 통역 | tongyeok | penerjemah | 7288 |
+| 15142 | 통역 | tongyeok | menerjemahkan | 7288 |
 | 15143 | 통역사 | tongyeoksa | penerjemah | 20370 |
 | 15144 | 통역인 | tongyeogin | penerjemah | 999999 |
 | 15145 | 통역자 | tongyeokja | penerjemah | 999999 |

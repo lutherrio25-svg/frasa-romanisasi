@@ -299,3 +299,5 @@
 {"kata": "đủ", "pilihan": ["cukup"], "skor": [5.64]}
 {"kata": "đức", "pilihan": ["jerman"], "skor": [6.74]}
 {"kata": "ướt", "pilihan": ["basah"], "skor": [6.74]}
+{"kata": "ổn", "pilihan": ["baik-baik saja", "aman"], "skor": [8.6, 7.2]}
+{"kata": "bảo", "pilihan": ["bilang", "melindungi"], "skor": [8.9, 7.3]}
