@@ -1,0 +1,48 @@
+frasa(02/ALT): +1.200 frasa 2-4 gram ja/km/lo/my [IBM1 EM sumber 02/ALT] · bench 12 bhs NAIK 0,421 -> 0,429
+
+Ekstraksi tabel frasa 2-4 gram dari kalimat BARU lapisan 02 [ja +26.665 ·
+km 20.102 · lo 20.088 · my 20.092 · ALT sid] pakai builder IBM Model 1 EM
+yang sudah ada [adaptasi bangun_gelombang_b2.py + bangun_pfrasa_ibm1.py]
+-> alat baru laboratorium/bangun/bangun_frasa_02_alt.py.
+
+Sumber paralel [sisi Indonesia jujur]:
+- km/lo/my : pasangan ALT [sid ALT:SNT..] di laboratorium/korpus-paralel
+             {km,lo,my}.jsonl [pivot data_id ALT, hasil panen_kering].
+- ja       : ALT-Parallel-Corpus-20191206.zip [data_ja.txt x data_id.txt,
+             kunci SNT identik] + sisa korpus-paralel/ja.jsonl.
+             [02 ja +26.665 = contoh JMdict ja<->en TANPA sisi Indonesia —
+             glosa en tak bisa jadi padanan id, jadi dipakai ALT ja<->id
+             sbg sumber paralel jujur utk ja.]
+
+Kunci = tokenisasi mesin [tok_sumber + T._kunci] · padanan <=2 per kunci ·
+filter anti-bocor [ID + teks padanan-kalimat-tatoeba.md, termasuk baris
+'Pasangan korpus-paralel' = ground-truth bench 12 bhs; dibuang 1.881 ja ·
+461 km · 37 lo · 195 my] + filter anti-artefak loader [klaster kata ganti,
+polaritas negasi, verba-bocor, frek-ind >=20, padanan[0] melayani >2 kunci
+= buang].
+
++Frasa per bahasa [APPEND kamus/03-arti-dan-bukti/mesin/frasa-<kode>-1.jsonl]:
+  ja +300 · km +300 · lo +300 [berkas baru] · my +300 = +1.200
+Self-test loader _FRASA_BELAJAR: 300/300 ja · 300/300 km · 300/300 lo ·
+300/300 my [1.200/1.200 kunci termuat · gagal-muat 0].
+
+Bench TERJEMAH_ONLINE=0 [sebelum -> sesudah, masing-masing SEKALI]:
+8 bhs  [n=709]  : recall 0,516 -> 0,516 · prec 0,494 -> 0,493 ·
+                  bigram 0,163 -> 0,163 [datar — hanya ja dari 4 bahasa
+                  sasaran yang masuk mode default 8; ja 0,491 -> 0,489]
+12 bhs [n=1304] : recall 0,421 -> 0,429 · prec 0,382 -> 0,391 ·
+                  bigram 0,123 -> 0,127 [NAIK]
+                  km 0,340 -> 0,368 · my 0,214 -> 0,225 ·
+                  lo 0,306 -> 0,296 [n=29 kecil] · ja 0,491 -> 0,489 ·
+                  tet 0,392 -> 0,349
+Catatan jujur: log pembanding --semua berasal dari run lama; tet berubah
+padahal TIDAK disentuh gelombang ini -> sebagian delta bisa berasal dari
+drift pohon kerja [mis. isi 07 km/lo/my/tet pasca-panen kering], bukan
+hanya dari +1.200 frasa ini.
+Target paritas 0,641 BELUM tercapai — dilaporkan apa adanya.
+
+Gerbang [masing-masing SEKALI]: uji_e2e SEMUA HIJAU [exit 0] ·
+uji_tahap7 SEMUA HIJAU [exit 0 · P4 01 klaim 4.470.199 = disk ·
+07 klaim 187.666 = disk].
+
+TANPA push.
