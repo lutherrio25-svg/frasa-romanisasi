@@ -33,7 +33,7 @@ DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt", "kata-th
         "russian": ["kata-russian-inventaris.txt", "kata-russian-wiktionary.txt"],
         "english": ["kata-english-standard.txt"],
         "chinese": ["kata-chinese-zdic.txt"],
-        "indonesian": ["kata-indonesian-inventaris.txt"]}
+        "indonesian": ["kata-indonesian-inventaris.txt", "kata-indonesian-leipzig.txt"]}
 # [sinkron-lisensi 2026-12-15] 4 sumber restriktif Dibuang dari repo + DICT,
 # digantikan padanan terbuka DK: orst->inventaris+pythainlp [CC0] · prpm->inventaris
 # [CC BY-SA] · kwf->inventaris · gramota->inventaris+wiktionary · kbbi->inventaris.
