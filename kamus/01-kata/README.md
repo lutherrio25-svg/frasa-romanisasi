@@ -19,7 +19,7 @@
 | thai | 134.204 |
 | vietnamese | 91.617 |
 
-| Total | **4.470.199 kata** |
+| Total | **4.530.714 kata** |
 |---|---|
 
 - Urutan sumber: **T1 > T2 > T3** (prioritas tingkat kepercayaan).
@@ -29,4 +29,4 @@
 Tatoeba (bukti penutur), kamus luar (JMDict/Zdic/NIKL/SEALang/GNU/Wiktionary/PyThaiNLP), PanLex Lite [CC0] + ALT NICT [CC BY 4.0] [panen SEA km/lo/my/tet], inventaris bahasa — lihat `laboratorium/sumber/`. Angka per bahasa diverifikasi `alat/uji_tahap7.py` (P2: kosakata 05 = 01 identik per bahasa).
 
 ## Status
-Sinkron disk 2026-12-17 · klaim README = disk (gerbang P4 ✅: 4.470.199).
+Sinkron disk 2026-12-17 · klaim README = disk (gerbang P4 ✅: 4.530.714).

@@ -4,7 +4,7 @@
 
 | Aspek | Nilai |
 |---|---|
-| Inventaris | **4.470.199** (identik dengan 01 — dijaga gerbang P2) |
+| Inventaris | **4.530.714** (identik dengan 01 — dijaga gerbang P2) |
 | Peran | peringkat frekuensi (tahap 6) + kamus segmentasi (tahap 2) |
 
 ## Sumber & bukti
@@ -16,4 +16,4 @@
 - Frekuensi dipakai untuk peringkat kandidat, bukan menambah entri.
 
 ## Status
-4.470.199 inventaris · sinkron 01 · gerbang tahap 2 & 6 hijau.
+4.530.714 inventaris · sinkron 01 · gerbang tahap 2 & 6 hijau.
