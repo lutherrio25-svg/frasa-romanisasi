@@ -102,6 +102,8 @@ def glosa_ok(g):
         return False, "inggris"
     if any(k.isupper() and len(k) <= 4 for k in kata):
         return False, "singkatan"
+    if any(k.lower().strip(",'-") in SAMP for k in kata):
+        return False, "samp"
     return True, g
 
 

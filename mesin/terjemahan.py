@@ -19,7 +19,7 @@ import urllib.request, urllib.parse
 
 # Basis data kamus: repo [dua tingkat naik dari file ini] — atau override env
 # FRASA_DATA saat dipasang sbg modul [lihat mesin/__init__.py].
-_DATA = os.environ.get("FRASA_DATA") or os.path.dirname(
+_DATA = os.environ.get("KATAID_DATA") or os.environ.get("FRASA_DATA") or os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))
 
 KAMUS = os.path.join(_DATA, "kamus")
@@ -517,7 +517,10 @@ def _siapkan_data(kode=None):
         return _DATA
     try:
         try:
-            from frasa.fetch_data import siapkan_data as _siap
+            try:
+                from .fetch_data import siapkan_data as _siap
+            except ImportError:
+                from fetch_data import siapkan_data as _siap
         except ImportError:
             from fetch_data import siapkan_data as _siap
         root = _siap(kode)
@@ -534,7 +537,7 @@ def _siapkan_data(kode=None):
 # sumber <= mtime bundle, ukuran cocok, tak ada sumber baru] pembacaan memakai
 # pickle; bila absen/basi -> jalur lama sumber kanonik 100% [perilaku identik].
 # FRASA_CEPAT=0 mematikan preferensi bundle [compiler & uji keidentikan].
-_CEPAT_OK = os.environ.get("FRASA_CEPAT", "1") != "0"
+_CEPAT_OK = (os.environ.get("KATAID_CEPAT") or os.environ.get("FRASA_CEPAT", "1")) != "0"
 _PKL_MEM = {}                        # nama bundle -> ((path, mtime), isi)
 _KOSAKATA_PKL = None                 # ((path, mtime), isi) kosakata.pkl
 
@@ -775,7 +778,7 @@ def _lm(gaya=None):
     mode santai/gaul memakai ngram-indonesian-santai.json (korpus
     percakapan & medsos), dan jatuh dengan aman ke LM baku bila file
     santai belum dibangun. Default tetap 'baku' [gerbang uji lama]."""
-    mode = (gaya or _GAYA_AKTIF or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+    mode = (gaya or _GAYA_AKTIF or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
     kunci = "santai" if mode in ("santai", "gaul") else "baku"
     if kunci in _LM_ID:
         return _LM_ID[kunci] or None
@@ -1272,7 +1275,7 @@ def _wsd(kode, kunci_kata, kand):
     jendela +/-2 token yang cocok dengan kunci kolokasi ['kata'+'tetangga'] ->
     pilih 'pilihan' ber-PMI tertinggi yang cocok dengan kandidat. None =
     perilaku lama (_rank_kand) utuh."""
-    if os.environ.get("FRASA_WSD") == "0":   # DEFAULT ON [tuning 2026-12-18]; env '0' mematikan
+    if (os.environ.get("KATAID_WSD") or os.environ.get("FRASA_WSD")) == "0":   # DEFAULT ON [tuning 2026-12-18]; env '0' mematikan
         return None
     if len(kand) <= 1:
         return None
@@ -2818,7 +2821,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
     # [GAYA] register aktif dipakai _lm() agar beam/reranking (_nbest,
     # _rank_kand, _skor_seq) memakai LM yang sama dengan register keluaran.
     global _GAYA_AKTIF
-    _GAYA_AKTIF = (gaya or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+    _GAYA_AKTIF = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
     _siapkan_data(kode)          # data lokal ATAU tarik malas ke cache
     _alias_kelas_tutup()
     _id_data()
@@ -3167,10 +3170,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
                 # -> jalur lama [online/romanisasi] apa adanya [fallback-safe].
                 _lem_jadi = None
                 try:
-                    try:
-                        from frasa.lemmatizer import lemmatize_token, gabung_arti
-                    except ImportError:
-                        from lemmatizer import lemmatize_token, gabung_arti
+                    from .lemmatizer import lemmatize_token, gabung_arti
+                except ImportError:
+                    from lemmatizer import lemmatize_token, gabung_arti
                     _ada_bank = (lambda c: bank_k.get(_kunci(kode, c),
                                  ("", ""))[1] not in ("", "\u2014"))
                     # Cek OOV cepat [indeks kosakata 06, set O(1)] sbg
@@ -3345,10 +3347,13 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
         # penguat 'sangat->banget' + partikel pragmatik (ya/dong/sih/...)
         # dari partikel nada bahasa sumber. Hanya target id & register
         # santai/gaul — mode 'baku' lewat tanpa satu pun perubahan.
-        _mode_gaya = (gaya or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+        _mode_gaya = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
         if target == "id" and _mode_gaya in ("santai", "gaul"):
             try:
-                from frasa.gaya_santai import deteksi_partikel_akhir, terapkan_gaya
+                try:
+                    from .gaya_santai import deteksi_partikel_akhir, terapkan_gaya
+                except ImportError:
+                    from gaya_santai import deteksi_partikel_akhir, terapkan_gaya
             except ImportError:
                 try:
                     from gaya_santai import deteksi_partikel_akhir, terapkan_gaya
@@ -3375,7 +3380,10 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
 def romanisasi_baris(teks: str, kode: str) -> str:
     try:
         try:
-            from frasa.romanisasi import _romanize_local
+            try:
+                from .romanisasi import _romanize_local
+            except ImportError:
+                from romanisasi import _romanize_local
         except ImportError:
             from romanisasi import _romanize_local
         if kode == "ja":

@@ -300,7 +300,7 @@
 {"kata": "-feto", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "-hun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "-inan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "aan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "aan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ababun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -329,9 +329,9 @@
 {"kata": "absurdu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "abuabu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "abuza", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "abuzu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "abuzu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "adão no eva", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "adat", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "adat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "adeus", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "adisaun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -339,7 +339,7 @@
 {"kata": "adjetivu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "administradór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "administradora", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "administrasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "administrasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "admira", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "admiravel", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "admisaun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -390,7 +390,7 @@
 {"kata": "ahin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ahu kresan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ahu-ruin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ahun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ahun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ai abut", "frek": 999999, "status": "kosong"}
 {"kata": "ai balu", "frek": 999999, "status": "kosong"}
 {"kata": "ai ben", "frek": 999999, "status": "kosong"}
@@ -485,7 +485,7 @@
 {"kata": "ain-fatin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ain-fuan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ain-fukun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ain-kabun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ain-kabun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ain-kelen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ain-kloor", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ain-liras", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -630,7 +630,7 @@
 {"kata": "anin-fuik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "anin-laek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aniversáriu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "anjing gila", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "anjing gila", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "anju", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "anoi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ansi", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -676,7 +676,7 @@
 {"kata": "aportugezada", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aportugezadu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "apóstolu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "apoték", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "apoték", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "apozentasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aprende", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aprendís", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -914,9 +914,9 @@
 {"kata": "balaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "balde", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bale", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "baleia", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "baleia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bali", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "baliran", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "baliran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "baliu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "baliza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "balkaun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -945,9 +945,9 @@
 {"kata": "barabarak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "barakliu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "barani", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "barata", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "barata", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "baratu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "barbeiru", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "barbeiru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bare", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "baria", "frek": 999999, "status": "kosong"}
 {"kata": "barku", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -990,8 +990,8 @@
 {"kata": "bee-doko", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bee-lihun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bee-matan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "bee-morin", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "bee-moris", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "bee-morin", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "bee-moris", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bee-sarani", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bee-suar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "beek", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1025,7 +1025,7 @@
 {"kata": "bero", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "besi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "besi asu", "frek": 999999, "status": "kosong"}
-{"kata": "besi-ahi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "besi-ahi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "besi-asu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "besi-kakatua", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "besi-kusan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1054,7 +1054,7 @@
 {"kata": "bíblia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "biblioteka", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bibliu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "bidan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "bidan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bidón", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bidu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bielorúsia", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1125,9 +1125,9 @@
 {"kata": "boot liu hotu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "boot sira", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "boran", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "borboleta", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "borboleta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "borbulla", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "borgol", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "borgol", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bornál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "borneu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "borra", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1194,7 +1194,7 @@
 {"kata": "burru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "busa-inan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "busa-oan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "buti", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "buti", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "buti-dodok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "buti-liman", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "butuk", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1206,7 +1206,7 @@
 {"kata": "conjestionada", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "conjestionadu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "conjunsaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "da'an", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "da'an", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dadalak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dadeer", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1223,7 +1223,7 @@
 {"kata": "dahituk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dahitunuluk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dahuluk", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "dahur", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "dahur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daktilógrafa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dala", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1254,7 +1254,7 @@
 {"kata": "datolunuluk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daualuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daualunuluk", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "daudaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "daudaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dauk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "daun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dawan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1285,7 +1285,7 @@
 {"kata": "delikadeza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "delitu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "demais", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "demam berdarah", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "demam berdarah", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "demokrasia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "demokrátika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "demokratikamente", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1293,8 +1293,8 @@
 {"kata": "demokratizasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dentál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dentista", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "denyut jantung", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "denyut nadi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "denyut jantung", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "denyut nadi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "departamentu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "depende", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dependente", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1302,7 +1302,7 @@
 {"kata": "depozita", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "depózitu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "depresaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "depresi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "depresi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "depresiva", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "depresivu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "deprime", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1335,7 +1335,7 @@
 {"kata": "deskrisaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "deskulpa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "despede", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "desportu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "desportu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "despreza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "desterra", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "destinu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1376,7 +1376,7 @@
 {"kata": "dezgosta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dezilude", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dezintegrasaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "dezisaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "dezisaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dezleál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dezmoraliza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dezmoralizadór", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1503,7 +1503,7 @@
 {"kata": "doos", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dormitóriu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "dose", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "dosis", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "dosis", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "doutór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "doutora", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "doutoranda", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1577,7 +1577,7 @@
 {"kata": "eleje", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "elementu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "elenku", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "eletrifikasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "eletrifikasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "elétriku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "eletrisidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "eletrisista", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1618,7 +1618,7 @@
 {"kata": "empresta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "empreza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "emprezáriu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "enamel", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "enamel", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "enderesu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "enerjia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "enfeita", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1793,7 +1793,7 @@
 {"kata": "estafeta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estante", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estañu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "estasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "estasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estasiona", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estatál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estatístika", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1832,7 +1832,7 @@
 {"kata": "estremizmu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estremu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estresante", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "estrika", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "estrika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estrofe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estrondu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "estrutura", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1877,7 +1877,7 @@
 {"kata": "eziladu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ézitu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ezmola naʼin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fa'an", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fa'an", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "faak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fabrika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fabrikante", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1945,7 +1945,7 @@
 {"kata": "fatál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fatalidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fatia", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fatik", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fatik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fatór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fatu kuak", "frek": 999999, "status": "kosong"}
 {"kata": "fatu-makaku", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -1964,7 +1964,7 @@
 {"kata": "federál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "federasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "feen", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fehuk", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fehuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fehuk mida", "frek": 999999, "status": "kosong"}
 {"kata": "fehuk ropa", "frek": 999999, "status": "kosong"}
 {"kata": "fehuk-malae", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2001,7 +2001,7 @@
 {"kata": "feto-oan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "feto-raan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fetok", "frek": 999999, "status": "kosong"}
-{"kata": "feton", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "feton", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fetu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fevereiru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fexu-eklér", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2044,7 +2044,7 @@
 {"kata": "fiskál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fita", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fitar", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fitis", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fitis", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fixa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fixeiru", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2082,7 +2082,7 @@
 {"kata": "foho rai", "frek": 999999, "status": "kosong"}
 {"kata": "foho-leet", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "foho-tutun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fohon", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fohon", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fohorai", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "foin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fokar", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2119,7 +2119,7 @@
 {"kata": "fortaleza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "forte", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "forum", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "fos", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "fos", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fose", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fosfatu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fota", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2194,7 +2194,7 @@
 {"kata": "furriél", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "fusyr", "frek": 999999, "status": "kosong"}
 {"kata": "futeból", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "futi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "futi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "futu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "futu-kabun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "futu-manu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2276,7 +2276,7 @@
 {"kata": "guardafatu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "guardakosta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "guru", "frek": 999999, "status": "kosong"}
-{"kata": "ha'ak", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ha'ak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ha'e", "frek": 999999, "status": "kosong"}
 {"kata": "ha'u nain", "frek": 999999, "status": "kosong"}
 {"kata": "ha7i", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2376,7 +2376,7 @@
 {"kata": "haklaken", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "haklalak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hakmahan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "hakmatek", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hakmatek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hakmumu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "haknata", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "haknees", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2400,9 +2400,9 @@
 {"kata": "haktenik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "haktuir", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hakur", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "hakurut", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hakurut", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hala", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "halai", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "halai", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "halai-taru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "halais", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "halak", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2466,7 +2466,7 @@
 {"kata": "hamulak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hamutin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hamutu", "frek": 999999, "status": "kosong"}
-{"kata": "hamutuk", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hamutuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "han-dadeer", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "han-fatin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "han-kalan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2587,7 +2587,7 @@
 {"kata": "hirus-kaek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hirus-matan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hisin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "hitin", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hitin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hitunulu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hiʼit", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ho?", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2614,14 +2614,14 @@
 {"kata": "horon katak", "frek": 999999, "status": "kosong"}
 {"kata": "horun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hosi", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "hosu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hosu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hotar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hotu-hotu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hotutiha", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "houri", "frek": 999999, "status": "kosong"}
 {"kata": "housi", "frek": 999999, "status": "kosong"}
 {"kata": "hoʼo", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "hu'in", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "hu'in", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hudi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hudi-fuan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -2632,7 +2632,7 @@
 {"kata": "husu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "husu lia", "frek": 999999, "status": "kosong"}
 {"kata": "husu-empresta", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "huun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "huun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "i", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ibun kulit", "frek": 999999, "status": "kosong"}
 {"kata": "ibun rahun", "frek": 999999, "status": "kosong"}
@@ -3045,7 +3045,7 @@
 {"kata": "jerál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "jerasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "jerente", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "jérigen", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "jérigen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "jerikán", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "jeruzalein", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "jestu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3089,7 +3089,7 @@
 {"kata": "justifikasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "justifikavel", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "justisa", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "juta", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "juta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "juveníl", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ka'an", "frek": 999999, "status": "kosong"}
 {"kata": "ka'i lisin", "frek": 999999, "status": "kosong"}
@@ -3100,7 +3100,7 @@
 {"kata": "kab ferde", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kabaas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kabala", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kabas", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kabas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kabas fatuk", "frek": 999999, "status": "kosong"}
 {"kata": "kabas lahan", "frek": 999999, "status": "kosong"}
 {"kata": "kabas-lahan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3201,12 +3201,12 @@
 {"kata": "kaldu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kaleen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalen", "frek": 999999, "status": "kosong"}
-{"kata": "kalendáriu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kalendáriu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kaleʼuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kaligrafia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalili", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalili-kuak", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kalilin", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kalilin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalix", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalkula", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kalkuladora", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3256,12 +3256,12 @@
 {"kata": "kanek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kaneta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kánfora", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kangurú", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kangurú", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kanivete", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kankru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kankun-malae", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kanonizasaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kanotak", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kanotak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kantiga", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kántiku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kantór", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3330,7 +3330,7 @@
 {"kata": "karteiru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "karu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "karudu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kasa", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kasa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kasadór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kasete", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kasian", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3415,7 +3415,7 @@
 {"kata": "kidun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kidun mean", "frek": 999999, "status": "kosong"}
 {"kata": "kidun-tahan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kiki", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kiki", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kikir", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kikit", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kilat", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3499,7 +3499,7 @@
 {"kata": "knuuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ko'a", "frek": 999999, "status": "kosong"}
 {"kata": "ko'a lia", "frek": 999999, "status": "kosong"}
-{"kata": "ko'alia", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ko'alia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kobarka", "frek": 999999, "status": "kosong"}
 {"kata": "kobertór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kobra", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3509,7 +3509,7 @@
 {"kata": "kofre", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kohe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kohen", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "koi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "koi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "koinside", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "koir", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "koitadu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3588,7 +3588,7 @@
 {"kata": "komunika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "komunikasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "komunista", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "komunitariu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "komunitariu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kona", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kona-ba", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "konde", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3793,7 +3793,7 @@
 {"kata": "kritika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "krítiku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kroásia", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "kroat", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "kroat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kroata", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kroʼat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "kruél", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3907,12 +3907,12 @@
 {"kata": "ladukur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ladún", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "laek", "frek": 999999, "status": "kosong"}
-{"kata": "laen", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "laen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "laeskola", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lafaek rai-maran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lafatik", "frek": 999999, "status": "kosong"}
 {"kata": "lafolin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "laha", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "laha", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lahakmatek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lahalimar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lahan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3927,7 +3927,7 @@
 {"kata": "lajeitu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "laka", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lakalei", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lakan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lakan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lakar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lakat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lakataru", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -3990,7 +3990,7 @@
 {"kata": "laran-taridu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "laran-todan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lasala", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lasan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lasan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lasan fuan", "frek": 999999, "status": "kosong"}
 {"kata": "lasan-been", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lasan-fuan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4009,7 +4009,7 @@
 {"kata": "latino", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "latoman", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "latoos", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "latu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "latu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lau", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lauarik", "frek": 999999, "status": "kosong"}
 {"kata": "laus", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4054,7 +4054,7 @@
 {"kata": "lerek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "les", "frek": 999999, "status": "kosong"}
 {"kata": "leste", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lesu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lesu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lesun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "let", "frek": 999999, "status": "kosong"}
 {"kata": "leten", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4189,13 +4189,13 @@
 {"kata": "lójika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lójiku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lojista", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lojistika", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lojistika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lokál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loke", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "loket", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "loket", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loko", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loko-an", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lokraik", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lokraik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lokutór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lolein", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4228,12 +4228,12 @@
 {"kata": "loron-kaben", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-kinta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-kuarta", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "loron-loron", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "loron-loron", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-sábadu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-segunda", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-sesta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loron-tersa", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "lorosa'e", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lorosa'e", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lorosaʼe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "loru", "frek": 999999, "status": "kosong"}
 {"kata": "loru tahan", "frek": 999999, "status": "kosong"}
@@ -4362,7 +4362,7 @@
 {"kata": "mama", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mamar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mambae", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "mamera", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "mamera", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mameran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mamíferu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mamiik", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4372,7 +4372,7 @@
 {"kata": "mandiik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manduko", "frek": 999999, "status": "kosong"}
 {"kata": "manduku", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "mandul", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "mandul", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mane uma-laran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mane-aman", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mane-faluk", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4381,7 +4381,7 @@
 {"kata": "maneira", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manekín", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "manen", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "manen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mangoña", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manifestante", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manifestasaun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4391,7 +4391,7 @@
 {"kata": "manobra", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mañoza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mañozu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "manset", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "manset", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "manteiga", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mantén", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mantolun", "frek": 999999, "status": "kosong"}
@@ -4475,7 +4475,7 @@
 {"kata": "maubere", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mauhuu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mauk", "frek": 999999, "status": "kosong"}
-{"kata": "maun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "maun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "maus", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "maʼar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "me'ar", "frek": 999999, "status": "kosong"}
@@ -4508,9 +4508,9 @@
 {"kata": "menina", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "menon", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "menopauza", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "mens", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "mens", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mensajeiru", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "mensajen", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "mensajen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mensaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "menstruasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "menus", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4589,7 +4589,7 @@
 {"kata": "modo ben", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "modok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "moe", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "molik", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "molik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "molok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "momentu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "momoos", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4605,7 +4605,7 @@
 {"kata": "moon", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "moos", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "morál", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "morangu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "morangu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "moras", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "moras-busa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "moras-fulan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4668,7 +4668,7 @@
 {"kata": "múziku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "na'an", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "na'in", "frek": 999999, "status": "kosong"}
-{"kata": "na'ok", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "na'ok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "na'uk", "frek": 999999, "status": "kosong"}
 {"kata": "na7an tasi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naan", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4679,7 +4679,7 @@
 {"kata": "nada", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nafatin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nafunan", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "naga", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "naga", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nahan", "frek": 999999, "status": "kosong"}
 {"kata": "nahas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nahe", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4724,8 +4724,8 @@
 {"kata": "nanarak-oan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naneʼe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nanis", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nanu", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "nanun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nanu", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "nanun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nanuʼu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naran buat", "frek": 999999, "status": "kosong"}
 {"kata": "naran ida", "frek": 999999, "status": "kosong"}
@@ -4738,7 +4738,7 @@
 {"kata": "nasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nasionál", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nasionalizmu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nasu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nasu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nata", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "natak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "natál", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4753,7 +4753,7 @@
 {"kata": "naueti", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naunau", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "navál", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nawan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nawan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naʼan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naʼan tasi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naʼan-been", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4768,7 +4768,7 @@
 {"kata": "naʼok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "naʼok-teen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "na’an", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "na’i", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "na’i", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ne'e", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ne'e ba", "frek": 999999, "status": "kosong"}
 {"kata": "ne'e be", "frek": 999999, "status": "kosong"}
@@ -4783,7 +4783,7 @@
 {"kata": "negosiante", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "negosiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nehan-isin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nehan-kraik", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nehan-kraik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nehek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nein", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "neineik", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4831,7 +4831,7 @@
 {"kata": "ninin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "niran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nisik", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nitrogen", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nitrogen", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nivel", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "niʼis", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "noi", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4859,7 +4859,7 @@
 {"kata": "novembru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "novidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "novisu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nu'u ne'e", "frek": 999999, "status": "kosong"}
 {"kata": "nu'u ne'e duni", "frek": 999999, "status": "kosong"}
 {"kata": "nu'u sa", "frek": 999999, "status": "kosong"}
@@ -4872,7 +4872,7 @@
 {"kata": "nusa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nusu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nutrisaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "nutrisionista", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nutrisionista", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nutritiva", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nutritivu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "nuu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4962,7 +4962,7 @@
 {"kata": "ondureña", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ondureñu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "onra", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ook", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ook", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "opera", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "operadór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "operadóra", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5142,7 +5142,7 @@
 {"kata": "pelumenus", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pena", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "penalidade", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "pendarahan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "pendarahan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "penetra", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "península", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "penitente", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5207,7 +5207,7 @@
 {"kata": "pianista", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pijama", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pikenike", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "piket", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "piket", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pilla", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pilotu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pimenta", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5280,7 +5280,7 @@
 {"kata": "pozitiva", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pozitivu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "praia", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "prasa", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "prasa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "prateleira", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pratika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pratikante", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5341,7 +5341,7 @@
 {"kata": "programa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "progresu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "proibisaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "projesaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "projesaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "projetu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "promesa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "promete", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5368,7 +5368,7 @@
 {"kata": "proveitu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "provérbiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "provínsia", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "PSK", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "PSK", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "publika", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "públiku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "publisidade", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5491,7 +5491,7 @@
 {"kata": "rebenta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "reboka", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "reboku", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "rebu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "rebu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "redasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "redatór", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "redatora", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5515,7 +5515,7 @@
 {"kata": "regra", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "régua", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "regulár", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "regulasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "regulasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "reinu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "reinu naklibur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "reinu unidu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5551,7 +5551,7 @@
 {"kata": "remetente", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "renda", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rende an", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "rendimentu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "rendimentu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rendisaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rentabilidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rentavel", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5635,7 +5635,7 @@
 {"kata": "ró-riin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ró-tasi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "roda", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "roha", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "roha", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rohan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "rolu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "roma", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5673,7 +5673,7 @@
 {"kata": "sa ida", "frek": 999999, "status": "kosong"}
 {"kata": "sa'e", "frek": 999999, "status": "kosong"}
 {"kata": "sa'e ro", "frek": 999999, "status": "kosong"}
-{"kata": "saa", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "saa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "saan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sábadu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sabaun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5695,7 +5695,7 @@
 {"kata": "sakrifísiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "saku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sakunar", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "sala", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "sala", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sala-jantár", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sala-laek", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sala-naʼin", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5733,7 +5733,7 @@
 {"kata": "sapateiru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sapatu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sapatu-fatin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "saraf", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "saraf", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sarak", "frek": 999999, "status": "kosong"}
 {"kata": "saran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sarani", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5759,7 +5759,7 @@
 {"kata": "sedé", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sedok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sedu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "see", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "see", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sees", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "segredu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "segunda", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5884,7 +5884,7 @@
 {"kata": "síriu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sirku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sírkula", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "sirkulasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "sirkulasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sírkulu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sirkunstánsia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sirurjia", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5947,9 +5947,9 @@
 {"kata": "souru", "frek": 999999, "status": "kosong"}
 {"kata": "souruk", "frek": 999999, "status": "kosong"}
 {"kata": "soʼi", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "SPK", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "stetoskop", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "strok", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "SPK", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "stetoskop", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "strok", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "subar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "subjetiva", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "subjetivu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5966,7 +5966,7 @@
 {"kata": "subraka siin", "frek": 999999, "status": "kosong"}
 {"kata": "subsídiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "substánsia", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "substantivu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "substantivu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "substitui", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "substitutu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "subúrbiu", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -5995,7 +5995,7 @@
 {"kata": "sulan", "frek": 999999, "status": "kosong"}
 {"kata": "sulas", "frek": 999999, "status": "kosong"}
 {"kata": "sumik", "frek": 999999, "status": "kosong"}
-{"kata": "sunat", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "sunat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "supera", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "superfísie", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "superiór", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6015,7 +6015,7 @@
 {"kata": "susede", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "susesu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "suspeita", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "suspensaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "suspensaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "susu ben", "frek": 999999, "status": "kosong"}
 {"kata": "susu matan", "frek": 999999, "status": "kosong"}
 {"kata": "susubeen", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6025,7 +6025,7 @@
 {"kata": "suut", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "taa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "taa ulun", "frek": 999999, "status": "kosong"}
-{"kata": "taan", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "taan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tabaku", "frek": 999999, "status": "kosong"}
 {"kata": "tabela", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tabelen", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6076,7 +6076,7 @@
 {"kata": "tanutuk", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tara", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tarak", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "taran", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "taran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tarata", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tarde", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tarefa", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6113,8 +6113,8 @@
 {"kata": "taʼe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "taʼes", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "taʼuk", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "te", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "te'in", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "te", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "te'in", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "teatru", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tebe dai", "frek": 999999, "status": "kosong"}
 {"kata": "tebe-bola", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6180,7 +6180,7 @@
 {"kata": "tetak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tetebes", "frek": 999999, "status": "kosong"}
 {"kata": "tetu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "Tetun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Tetun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "teze", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tezouraria", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tezouru", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6214,7 +6214,7 @@
 {"kata": "títulu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tiun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "to'o", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "to'os", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "to'os", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "toalla", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "toba-dukur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "toba-fatin", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6228,7 +6228,7 @@
 {"kata": "toko", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tokodede", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tokon", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "tolak", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "tolak", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tolan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "toldu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "toleránsia", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6271,7 +6271,7 @@
 {"kata": "transfuzaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "transfuzaun-raan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "transparente", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "transportasaun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "transportasaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "transporte", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tranzmigra", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tranzmigrante", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6302,7 +6302,7 @@
 {"kata": "trombeta", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tropa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tropikál", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "trotoár", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "trotoár", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "truke", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tua", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tua-mutin", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6310,7 +6310,7 @@
 {"kata": "tua-uvas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuaca", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuak", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "tuaka", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "tuaka", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuba", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuba rai", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tubaraun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6321,7 +6321,7 @@
 {"kata": "tudik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tudik-tahan", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tudón", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "tudu", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "tudu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tufaun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuhin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuir", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6330,7 +6330,7 @@
 {"kata": "tuirmai", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuituir", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tukir", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "tuku", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "tuku", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tuku tuur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tulun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "tun", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6371,7 +6371,7 @@
 {"kata": "ugandés", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ugandésa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uhar", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "uhi", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "uhi", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uit", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uit oan", "frek": 999999, "status": "kosong"}
 {"kata": "uit oan deit", "frek": 999999, "status": "kosong"}
@@ -6398,7 +6398,7 @@
 {"kata": "ulun-aat", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ulun-boot", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ulun-fatuk", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ulun-fuhur", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ulun-fuhur", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ulun-molik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ulun-moras", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ulun-ruin", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6412,13 +6412,13 @@
 {"kata": "uma-han", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-kain", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-kakuluk", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "uma-kidun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "uma-kidun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-kreda", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-laran", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-lulik", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-moras", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uma-naʼin", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "uma-tali", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "uma-tali", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "umakain", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uman", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "umana", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6441,7 +6441,7 @@
 {"kata": "universidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "universitária", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "universitáriu", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "universitas", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "universitas", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "universu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "urániu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "urbana", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6451,7 +6451,7 @@
 {"kata": "ursiñu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ursu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "uruguai", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "uti", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "uti", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "util", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "utilidade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "utiliza", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -6466,7 +6466,7 @@
 {"kata": "uza", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "vadiu", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "vagaun", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "vaksin", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "vaksin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "vale", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "validade", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "válidu", "frek": 999999, "status": "TERVERIFIKASI"}

@@ -71,8 +71,8 @@
   ],
   "diff": [
     {
-      "recall": 0.919,
-      "precision": 0.953,
+      "recall": 0.901,
+      "precision": 0.917,
       "kata_manusia": 300,
       "top_hilang": [
         [
@@ -81,6 +81,14 @@
         ],
         [
           "ttakajiman",
+          1
+        ],
+        [
+          "i'll",
+          1
+        ],
+        [
+          "kkoljoeunikka",
           1
         ],
         [
@@ -118,6 +126,22 @@
           1
         ],
         [
+          "i'",
+          1
+        ],
+        [
+          "ll",
+          1
+        ],
+        [
+          "kkol",
+          1
+        ],
+        [
+          "joeunikka",
+          1
+        ],
+        [
           "ireun",
           1
         ],
@@ -134,7 +158,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\nHa, how you like that? (Woo)\nYou gon' like that,",
+      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I' ll kiss you goodbye\nSilkeot biuseora kkol joeunikka\nIje neohui hana dul set\nHa, how you like that? (Woo)\nYou gon' like tha",
       "cuplikan_manusia": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie, Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rosé, Jennie, Jisoo, Lisa]\nHa, how you li",
       "ref": "manusia",
       "lagu": "BLACKPINK - How You Like That (Romanized)",
@@ -142,7 +166,7 @@
     },
     {
       "recall": 0.949,
-      "precision": 0.62,
+      "precision": 0.61,
       "kata_manusia": 168,
       "top_hilang": [
         [
@@ -172,7 +196,7 @@
           4
         ],
         [
-          "3chomyeon",
+          "myeon",
           2
         ],
         [
@@ -192,15 +216,15 @@
           2
         ],
         [
+          "3chomyeon",
+          1
+        ],
+        [
           "a",
           1
         ],
         [
           "beu",
-          1
-        ],
-        [
-          "rang",
           1
         ]
       ],
@@ -211,10 +235,14 @@
       "asli_judul": "IVE - LOVE DIVE (Fanchant Ver.)"
     },
     {
-      "recall": 0.948,
-      "precision": 0.96,
+      "recall": 0.922,
+      "precision": 0.928,
       "kata_manusia": 248,
       "top_hilang": [
+        [
+          "tangtang",
+          4
+        ],
         [
           "golla",
           1
@@ -236,11 +264,23 @@
           1
         ],
         [
+          "geoya",
+          1
+        ],
+        [
+          "bimiljaeryoga",
+          1
+        ],
+        [
           "eomneun",
           1
         ],
         [
           "immaseda",
+          1
+        ],
+        [
+          "mwodeun",
           1
         ],
         [
@@ -262,6 +302,18 @@
           1
         ],
         [
+          "ya",
+          1
+        ],
+        [
+          "bimil",
+          1
+        ],
+        [
+          "jaeryoga",
+          1
+        ],
+        [
           "eopneun",
           1
         ],
@@ -270,19 +322,23 @@
           1
         ],
         [
-          "manjokhaji",
+          "mwo",
+          1
+        ],
+        [
+          "deun",
           1
         ]
       ],
-      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golra call me up\nWonhaneun geolro da serve\nDu, du, du, du, du, du\nCooking like a chef, I'm a five star Michelin\n\"mi\"ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkyeotji ireon gamjeong\nNolral geoya gonna shock, ah, bar",
+      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tang tang\nDu, du, du, du, du, du\nIge uri tang tang tang tang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golra call me up\nWonhaneun geolro da serve\nDu, du, du, du, du, du\nCooking like a chef, I'm a five star Michelin\n\" mi\"ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkyeotji ireon gamjeong\nNolral geo ya gonna shock, ah,",
       "cuplikan_manusia": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golla call me up\nWonhaneun geollo da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
       "ref": "manusia",
       "lagu": "Stray Kids - 神메뉴 (God’s Menu) (Romanized)",
       "asli_judul": "神메뉴 (God’s Menu)"
     },
     {
-      "recall": 0.868,
-      "precision": 0.902,
+      "recall": 0.84,
+      "precision": 0.84,
       "kata_manusia": 253,
       "top_hilang": [
         [
@@ -306,6 +362,10 @@
           2
         ],
         [
+          "kkumsogeseo",
+          1
+        ],
+        [
           "pogihalkka",
           1
         ],
@@ -326,6 +386,10 @@
           1
         ],
         [
+          "can't",
+          1
+        ],
+        [
           "midji",
           1
         ],
@@ -334,15 +398,15 @@
           1
         ],
         [
-          "deuleun",
-          1
-        ],
-        [
-          "gihoeleul",
+          "kkumsoge",
           1
         ]
       ],
       "top_lebih": [
+        [
+          "kkum",
+          2
+        ],
         [
           "dasi",
           2
@@ -350,6 +414,18 @@
         [
           "sumgyeowatdeon",
           2
+        ],
+        [
+          "i'",
+          2
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "sogeseo",
+          1
         ],
         [
           "pogihalkkabwa",
@@ -366,25 +442,9 @@
         [
           "eopseo",
           1
-        ],
-        [
-          "mitji",
-          1
-        ],
-        [
-          "ana",
-          1
-        ],
-        [
-          "deureun",
-          1
-        ],
-        [
-          "gihoereul",
-          1
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDasi crying in my room\nPogihalkkabwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nNeol mideun naega jeongmal stupid\nBoyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjarithan geol wonhae who will really love me truly\nNaege gidarimeun eopseo I can't",
+      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkum sogeseo yeonseuphaetjyo kiss me ( Kiss me)\nDasi crying in my room\nPogihalkkabwa ( Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nNeol mideun naega jeongmal stupid\nBoyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjarithan geol wonhae who will really love me truly\nNaege gidarimeun eopseo I ca",
       "cuplikan_manusia": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDashi crying in my room\nPogihalkka bwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid (Bap-bap)\nNeol mideun naega jeongmal stupid (Oh-oh-oh-oh)\nBoyeojulge sumkyeowatdeon love, is it real?\nCupid is so dumb (Ah-ah, ah-ah-ah)\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjalithan geol wonhae who'll really lov",
       "ref": "manusia",
       "lagu": "FIFTY FIFTY - Cupid (Romanized)",
@@ -417,8 +477,8 @@
       "asli_judul": "(G)I-DLE - TOMBOY (Fanchant Ver.)"
     },
     {
-      "recall": 0.953,
-      "precision": 0.938,
+      "recall": 0.922,
+      "precision": 0.881,
       "kata_manusia": 184,
       "top_hilang": [
         [
@@ -430,7 +490,15 @@
           1
         ],
         [
+          "ittaeda",
+          1
+        ],
+        [
           "michyeobeorineun",
+          1
+        ],
+        [
+          "i'm",
           1
         ]
       ],
@@ -444,15 +512,31 @@
           1
         ],
         [
+          "ittae",
+          1
+        ],
+        [
+          "da",
+          1
+        ],
+        [
           "michyeo",
           1
         ],
         [
           "beorineun",
           1
+        ],
+        [
+          "i'",
+          1
+        ],
+        [
+          "m",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Chorus]\nOppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o (Eh-eh-eh, eh-eh-eh)\n[Verse 2]\nJeongsukhae boijiman nol ttaen noneun yeoja\nIttaeda sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanjeon mi",
+      "cuplikan_lokal": "[Chorus]\nOppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o ( Eh- eh- eh, eh- eh- eh)\n[Verse 2]\nJeongsukhae boijiman nol ttaen noneun yeoja\nIttae da sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanj",
       "cuplikan_manusia": "[Verse 2]\nJeongsukae boijiman nol ttaen noneun yeoja\nIttaeda sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanjeon michyeobeorineun sanai\nGeunyukboda sasangi ultungbultunghan sanai\nGeureon sanai\n[Pre-Chorus]\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nJigeumb",
       "ref": "manusia",
       "lagu": "PSY - 강남스타일 (Gangnam Style) (Romanized)",
@@ -474,9 +558,9 @@
     "jumlah_ref_manusia": 6,
     "jumlah_ref_lokal_otomatis": 0,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.938,
-    "precision_rata2": 0.892,
-    "recall_manusia_rata2": 0.938,
+    "recall_rata2": 0.921,
+    "precision_rata2": 0.86,
+    "recall_manusia_rata2": 0.921,
     "kata_hilang_paling_sering": [
       [
         "op",
@@ -503,6 +587,10 @@
         4
       ],
       [
+        "tangtang",
+        4
+      ],
+      [
         "jang",
         3
       ],
@@ -520,6 +608,14 @@
       ],
       [
         "ttakajiman",
+        1
+      ],
+      [
+        "i'll",
+        1
+      ],
+      [
+        "kkoljoeunikka",
         1
       ],
       [
@@ -564,18 +660,6 @@
       ],
       [
         "verse",
-        1
-      ],
-      [
-        "2",
-        1
-      ],
-      [
-        "nollal",
-        1
-      ],
-      [
-        "eomneun",
         1
       ]
     ]
