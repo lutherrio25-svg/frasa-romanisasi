@@ -18,7 +18,7 @@
 | Bukti penutur (Tatoeba) | **57.150** |
 | Lirik domain | **204** |
 
-Mesin bekerja **TANPA LLM** — kaskade deterministik: label-shield → frasa-unit → lematisasi 15 bahasa → chunk reorder ja/ko/my → indeks O(1). Beam ja/ko aktif · bonus `_skor_seq` · bench `--semua` (12 bahasa). WSD & uroman **gated OFF**.
+Mesin bekerja **TANPA LLM** — kaskade deterministik: label-shield → frasa-unit → lematisasi 15 bahasa → chunk reorder ja/ko/my → indeks O(1). Beam ja/ko aktif · bonus `_skor_seq` · bench `--semua` (12 bahasa). WSD **ON** [PMI 3,2, `FRASA_WSD=0` mematikan] · uroman gated OFF.
 
 ## Struktur
 
@@ -85,6 +85,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 | Tanggal | Perubahan |
 |---|---|
 | 2026-12-17 | Sinkron penuh rantai 01→07 [`dedupe_07` → `bangun_01_semua` → `bangun_05_dari_01` → `bangun_turunan_01`] pasca-panen kering +943rb: 01 = 4.470.199 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 03 = 7.456.840 jsonl + 306.283 kandidat · 04 label 1.001.359 (ja 641.236, ikut naik dgn 618rb nama baru) + POS 1.636.583 · 05 & kosakata-06 = 01 · 07 = 187.694 · cakupan-pos ja 632.937 = 01 ja · 8 gerbang uji hijau |
+| 2026-12-18 | LM re-weight percakapan x3 + Tatoeba-penuh 28.532 kalimat ind + WSD ON [PMI 3,2] + data-en frasa/kolokasi — bench 8 bhs 0,542/0,519/0,169 [BLEU 6,4] · 12 bhs 0,465/0,423/0,141 |
 | 2026-12-17 | Panen kering sumber [`panen_kering.py`, idempoten]: JMdict staging -> 02 ja +26.665 · 03 kandidat WSD +26.673 · 04 label ja +618.354; ALT -> korpus-paralel+02 km/lo/my +60.282; kamus-luar -> 03 kandidat glosa +211.338; panlex sisa +0 bersih (varian nkey sudah masuk); rantai turunan + gerbang tahap7 & e2e hijau |
 | 2026-12-17 | Panen SEA PanLex CC0 + ALT CC-BY [07 km 5.023 · lo 3.979 · my 3.967 · tet 5.916 = +16.885]; bench 0,542 (beam ja/ko + `_skor_seq`, gelombang A2–E2); README sinkron disk; 8 gerbang hijau |
 | 2026-12-16 | Gelombang J-2 & O `07-terverifikasi` |
