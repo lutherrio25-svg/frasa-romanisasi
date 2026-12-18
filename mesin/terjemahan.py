@@ -14,7 +14,7 @@ Kaskade keyakinan per token:
 
 Bench: python uji_terjemahan.py (49 pasangan Tatoeba ber-ID).
 """
-import io, os, re, json, html, unicodedata
+import io, os, re, json, html, unicodedata, pickle
 import urllib.request, urllib.parse
 
 # Basis data kamus: repo [dua tingkat naik dari file ini] — atau override env
@@ -273,6 +273,10 @@ def _glos(kode):
         return _GLOS[kode]
     h = {}
     nama = KODE_FILE.get(kode, kode)
+    cepat = _pkl("bank-%s.pkl" % nama, _daftar_sumber_bank(nama))
+    if cepat is not None and "glos" in cepat:
+        _GLOS[kode] = cepat["glos"]
+        return _GLOS[kode]
     d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
     if os.path.isdir(d):
         for f in sorted(os.listdir(d)):
@@ -525,12 +529,104 @@ def _siapkan_data(kode=None):
     return _DATA
 
 
-def muat(kode):
-    """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
-    if kode in _CACHE:
-        return _CACHE[kode]
-    _siapkan_data(kode)
-    nama = KODE_FILE.get(kode, kode)
+# ===================== BACA-CEPAT: bundle pickle mesin/cepat/ =================
+# Artefak build [perawatan/kompilasi_cepat.py]. Bila bundle ADA & SEGAR [mtime
+# sumber <= mtime bundle, ukuran cocok, tak ada sumber baru] pembacaan memakai
+# pickle; bila absen/basi -> jalur lama sumber kanonik 100% [perilaku identik].
+# FRASA_CEPAT=0 mematikan preferensi bundle [compiler & uji keidentikan].
+_CEPAT_OK = os.environ.get("FRASA_CEPAT", "1") != "0"
+_PKL_MEM = {}                        # nama bundle -> ((path, mtime), isi)
+_KOSAKATA_PKL = None                 # ((path, mtime), isi) kosakata.pkl
+
+
+def _rel(p):
+    return os.path.relpath(p, _DATA).replace("\\", "/")
+
+
+def _pkl(nama_bundle, sumber_set=None):
+    """Isi bundle mesin/cepat/<nama_bundle> bila ADA & SEGAR; None = jalur lama.
+
+    Segar = tiap sumber tercatat ADA, ukuran cocok, dan mtime sumber <= mtime
+    bundle. sumber_set [opsional] = relpath sumber yang wajib PERSIS sama
+    dengan yang tercatat [deteksi file sumber baru/hilang]."""
+    if not _CEPAT_OK:
+        return None
+    p = os.path.join(_DATA, "mesin", "cepat", nama_bundle)
+    try:
+        mb = os.path.getmtime(p)
+        kunci = (p, mb)
+        if _PKL_MEM.get(nama_bundle, (None, None))[0] != kunci:
+            with open(p, "rb") as f:
+                _PKL_MEM[nama_bundle] = (kunci, pickle.load(f))
+        d = _PKL_MEM[nama_bundle][1]
+        sumber = d.get("sumber") or {}
+        if sumber_set is not None and set(sumber) != set(sumber_set):
+            return None
+        for rel, st in sumber.items():
+            s = os.stat(os.path.join(_DATA, rel))
+            if s.st_size != st.get("size") or s.st_mtime > mb:
+                return None
+        return d.get("isi")
+    except Exception:
+        return None
+
+
+def _daftar_sumber_bank(nama):
+    """Relpath sumber yang DIBACA _baca_sumber_bank() + _glos() utk satu bahasa
+    [07-terverifikasi md + 03/mesin jsonl] — utk deteksi basi & sumber baru."""
+    try:
+        out = []
+        d07 = os.path.join(KAMUS, "07-terverifikasi")
+        for f in sorted(os.listdir(d07)):
+            if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
+                out.append(_rel(os.path.join(d07, f)))
+        d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
+        if os.path.isdir(d):
+            for f in sorted(os.listdir(d)):
+                if (f.startswith("padanan-kandidat-%s-" % nama)
+                        or f.startswith("kandidat-online-%s-" % nama)) and f.endswith(".jsonl"):
+                    out.append(_rel(os.path.join(d, f)))
+        return out
+    except Exception:
+        return ["<sumber-tak-terbaca>"]          # -> bundle dianggap basi
+
+
+def _cepat_kosakata(kode, nama):
+    """Set _kunci dari kosakata.pkl bila segar utk bahasa ini; None = jalur teks."""
+    global _KOSAKATA_PKL
+    if not _CEPAT_OK:
+        return None
+    p = os.path.join(_DATA, "mesin", "cepat", "kosakata.pkl")
+    try:
+        mb = os.path.getmtime(p)
+        if _KOSAKATA_PKL is None or _KOSAKATA_PKL[0] != (p, mb):
+            with open(p, "rb") as f:
+                _KOSAKATA_PKL = ((p, mb), pickle.load(f))
+        d = _KOSAKATA_PKL[1]
+        rel = "kamus/06-kelancaran/kosakata-01-%s.txt" % nama
+        st = (d.get("sumber") or {}).get(rel)
+        if not st:
+            return None
+        s = os.stat(os.path.join(_DATA, rel))
+        if s.st_size != st.get("size") or s.st_mtime > mb:
+            return None
+        return (d.get("isi") or {}).get(kode)
+    except Exception:
+        return None
+
+
+def _cepat_ngram(nama):
+    """Objek ngram dari ngram.pkl bila segar; None = jalur json."""
+    isi = _pkl("ngram.pkl")
+    return None if isi is None else isi.get(nama)
+
+
+def _baca_sumber_bank(kode, nama):
+    """(bank, kandidat, pilihan) dari sumber KANONIK: 07-terverifikasi/*.md +
+    03-arti-dan-bukti/mesin jsonl. Kode baca VERBATIM milik muat() & _glos() —
+    dipakai loader saat bundle absen/basi, dan oleh perawatan/kompilasi_cepat.py
+    [FRASA_CEPAT=0] sehingga isi bundle identik dengan jalur lama."""
+
     bank = {}
     rom_alias = {}                      # jalur 2: aksara -> romanisasi -> id
     for f in sorted(os.listdir(os.path.join(KAMUS, "07-terverifikasi"))):
@@ -547,17 +643,8 @@ def muat(kode):
                             rom_alias.setdefault(_kunci(kode, rom), isi)
     for rk, isi in rom_alias.items():   # alias rom hanya bila kunci masih kosong
         bank.setdefault(rk, isi)         # (kata asli menang — jalur 1 didahulukan)
-    label = {}
-    p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
-    if os.path.isfile(p):
-        d = json.load(io.open(p, encoding="utf-8"))
-        for jenis, kata2 in d.items():
-            if isinstance(kata2, list):
-                for w in kata2:
-                    label[_kunci(kode, w)] = jenis
     kandidat = {}
     pilihan = {}
-    pos = {}
     d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
     if os.path.isdir(d):
         for f in sorted(os.listdir(d)):
@@ -571,6 +658,29 @@ def muat(kode):
                         kandidat[_kunci(kode, r["kata"])] = r["kandidat"]
                     if r.get("terpilih"):
                         pilihan[_kunci(kode, r["kata"])] = r["terpilih"]
+    return bank, kandidat, pilihan
+
+
+def muat(kode):
+    """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
+    if kode in _CACHE:
+        return _CACHE[kode]
+    _siapkan_data(kode)
+    nama = KODE_FILE.get(kode, kode)
+    cepat = _pkl("bank-%s.pkl" % nama, _daftar_sumber_bank(nama))
+    if cepat is not None:
+        bank, kandidat, pilihan = cepat["bank"], cepat["kandidat"], cepat["pilihan"]
+    else:
+        bank, kandidat, pilihan = _baca_sumber_bank(kode, nama)
+    label = {}
+    p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
+    if os.path.isfile(p):
+        d = json.load(io.open(p, encoding="utf-8"))
+        for jenis, kata2 in d.items():
+            if isinstance(kata2, list):
+                for w in kata2:
+                    label[_kunci(kode, w)] = jenis
+    pos = {}
     pd = os.path.join(KAMUS, "04-tata-bahasa", "mesin")
     pos_id = {}
     for f in sorted(os.listdir(pd)):
@@ -607,7 +717,10 @@ def _lm(gaya=None):
         return _LM_ID[kunci] or None
     nama = "ngram-indonesian-santai.json" if kunci == "santai" else "ngram-indonesian.json"
     try:
-        _LM_ID[kunci] = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", nama), encoding="utf-8"))
+        isi = _cepat_ngram(nama)                # bundle ngram.pkl bila ADA & SEGAR
+        if isi is None:
+            isi = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", nama), encoding="utf-8"))
+        _LM_ID[kunci] = isi
     except Exception:
         if kunci == "santai":          # fallback aman ke LM baku
             return _lm("baku")
@@ -630,7 +743,10 @@ def _kosakata_indeks(kode):
     try:
         nama = KODE_FILE.get(kode, kode)
         p = os.path.join(KAMUS, "06-kelancaran", "kosakata-01-%s.txt" % nama)
-        if os.path.isfile(p):
+        s = _cepat_kosakata(kode, nama)
+        if s is not None:
+            hasil = s
+        elif os.path.isfile(p):
             s = set()
             for ln in io.open(p, encoding="utf-8", errors="ignore"):
                 w = ln.split("\t", 1)[0].strip()
