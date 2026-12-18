@@ -27,7 +27,7 @@ Keluaran: baris baru di bagian 07 terakhir tiap bahasa, format
   `| № | Kata | Romanisasi | Arti | Frek |` · rom = romanisasi_baris(kata, kode) ·
   frek = inventaris 05. Idempoten: nkey sudah ada di 07 = TIDAK ditulis ulang.
 
-Dipakai: python "laboratorium/bangun/bangun_kurasi_t1_80.py" [--kering]
+Dipakai: python "laboratorium/bangun/bangun_kurasi_t1_80.py" [--kering] [--bahasa th,zh,...]
 """
 import io, os, re, sys, json, glob, unicodedata
 
@@ -36,10 +36,23 @@ sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 
 KERING = "--kering" in sys.argv
+ARG_BAHASA = None
+for _i, _a in enumerate(sys.argv):
+    if _a == "--bahasa" and _i + 1 < len(sys.argv):
+        ARG_BAHASA = sys.argv[_i + 1]
 ROW07 = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
-KODE2NAMA = {"th": "thai", "tl": "tagalog", "km": "khmer"}
+KODE2NAMA = {"th": "thai", "tl": "tagalog", "km": "khmer",
+             "ru": "russian", "zh": "chinese", "ko": "korean",
+             "en": "english", "ja": "japanese", "vi": "vietnamese",
+             "my": "burmese", "lo": "lao", "ms": "malay",
+             "tet": "tetum", "id": "indonesian"}
 NAMA2KODE = {v: k for k, v in KODE2NAMA.items()}
 BAHASA = ["thai", "tagalog", "khmer"]
+if ARG_BAHASA:
+    BAHASA = [KODE2NAMA.get(x.strip(), NAMA2KODE.get(x.strip(), x.strip()))
+              for x in ARG_BAHASA.split(",") if x.strip()]
+    for _n in BAHASA:
+        assert _n in KODE2NAMA.values(), "bahasa tak dikenal: %s" % _n
 N_T1 = 10000
 
 META = ("spelling of", "plural of", "also known as", "misspelling",
@@ -122,6 +135,10 @@ def muat_glosa(nama):
     """{nkey: [glosa..]} dari padanan-kandidat + kamus-luar [urut prioritas]."""
     sumber = sorted(glob.glob(os.path.join(
         R, "kamus", "03-arti-dan-bukti", "mesin", "padanan-kandidat-%s-*.jsonl" % nama)))
+    # perluasan tahap-2: omw [arti] + kandidat-online [terpilih/kandidat]
+    for _pola in ("omw-%s-*.jsonl" % nama, "kandidat-online-%s-*.jsonl" % nama):
+        sumber.extend(sorted(glob.glob(os.path.join(
+            R, "kamus", "03-arti-dan-bukti", "mesin", _pola))))
     kl = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin", "kamus-luar-%s.jsonl" % nama)
     if os.path.isfile(kl):
         sumber.append(kl)
@@ -139,7 +156,7 @@ def muat_glosa(nama):
             if not kunci:
                 continue
             kand = []
-            for f in ("terpilih", "glosa", "kandidat"):
+            for f in ("terpilih", "glosa", "kandidat", "arti"):
                 v = d.get(f)
                 if isinstance(v, str):
                     kand.append(v)
