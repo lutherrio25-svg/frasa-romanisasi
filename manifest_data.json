@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "dibuat": "2026-12-18",
+  "dibuat": "2026-12-19",
   "generator": "perawatan/bangun_manifest.py",
   "kebijakan": {
    "kode": "Apache-2.0 murni (mesin/runner/alat)",
@@ -50,8 +50,8 @@
  "profil": {
   "lite": {
    "deskripsi": "Paket 100% permissive (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT) — 07-terverifikasi · frasa-* · ngram-ringkas · 00/04-label · romanisasi",
-   "jumlah_berkas": 33,
-   "ukuran_total": 35681228,
+   "jumlah_berkas": 37,
+   "ukuran_total": 36483133,
    "berkas": [
     "kamus/00-karakter/huruf/romanisasi-baku.md",
     "kamus/04-tata-bahasa/frasa-umum.json",
@@ -70,18 +70,22 @@
     "kamus/04-tata-bahasa/label-thai.json",
     "kamus/04-tata-bahasa/label-vietnamese.json",
     "kamus/07-terverifikasi/README.md",
+    "kamus/07-terverifikasi/burmese-02.md",
     "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
+    "kamus/07-terverifikasi/khmer-02.md",
     "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
+    "kamus/07-terverifikasi/lao-02.md",
     "kamus/07-terverifikasi/lao-1.md",
     "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
     "kamus/07-terverifikasi/tagalog-1.md",
+    "kamus/07-terverifikasi/tetum-02.md",
     "kamus/07-terverifikasi/tetum-1.md",
     "kamus/07-terverifikasi/thai-1.md",
     "kamus/07-terverifikasi/vietnamese-1.md",
@@ -90,8 +94,8 @@
   },
   "full": {
    "deskripsi": "Paket penuh: mencakup CC BY-SA (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi",
-   "jumlah_berkas": 477,
-   "ukuran_total": 1969032684,
+   "jumlah_berkas": 497,
+   "ukuran_total": 2164818017,
    "berkas": [
     "kamus/00-karakter/README.md",
     "kamus/00-karakter/angka/README.md",
@@ -542,18 +546,22 @@
     "kamus/06-kelancaran/ngram-indonesian-santai.json",
     "kamus/06-kelancaran/ngram-indonesian.json",
     "kamus/07-terverifikasi/README.md",
+    "kamus/07-terverifikasi/burmese-02.md",
     "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
+    "kamus/07-terverifikasi/khmer-02.md",
     "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
+    "kamus/07-terverifikasi/lao-02.md",
     "kamus/07-terverifikasi/lao-1.md",
     "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
     "kamus/07-terverifikasi/tagalog-1.md",
+    "kamus/07-terverifikasi/tetum-02.md",
     "kamus/07-terverifikasi/tetum-1.md",
     "kamus/07-terverifikasi/thai-1.md",
     "kamus/07-terverifikasi/vietnamese-1.md",
@@ -562,6 +570,22 @@
     "kamus/celah-lapisan.md",
     "kamus/peta-kata-silang.md",
     "mesin/__init__.py",
+    "mesin/cepat/bank-burmese.pkl",
+    "mesin/cepat/bank-chinese.pkl",
+    "mesin/cepat/bank-english.pkl",
+    "mesin/cepat/bank-indonesian.pkl",
+    "mesin/cepat/bank-japanese.pkl",
+    "mesin/cepat/bank-khmer.pkl",
+    "mesin/cepat/bank-korean.pkl",
+    "mesin/cepat/bank-lao.pkl",
+    "mesin/cepat/bank-malay.pkl",
+    "mesin/cepat/bank-russian.pkl",
+    "mesin/cepat/bank-tagalog.pkl",
+    "mesin/cepat/bank-tetum.pkl",
+    "mesin/cepat/bank-thai.pkl",
+    "mesin/cepat/bank-vietnamese.pkl",
+    "mesin/cepat/kosakata.pkl",
+    "mesin/cepat/ngram.pkl",
     "mesin/common.py",
     "mesin/fetch_data.py",
     "mesin/gaya_santai.py",
@@ -3330,8 +3354,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-chinese.jsonl",
-   "sha256": "ec27c50150d45c519d6fb7a459b0445a0c523b30c8e73dc44495904e47f31d17",
-   "ukuran": 29840892,
+   "sha256": "2c2c8a6f7bbc87e9dc11950a3d209c02055db288dc6b69550e4ecd36bcad559e",
+   "ukuran": 29845115,
    "tier": "full",
    "bahasa": "chinese",
    "lisensi": "apache-2.0",
@@ -3339,8 +3363,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-english.jsonl",
-   "sha256": "33239b718ab4b933364193575e2377d87162363b309e4a3311838eb2acbe7812",
-   "ukuran": 82184003,
+   "sha256": "e606c051546bb238334c244284dabd3e75b58b0dcf34e717362ff3121bc28e93",
+   "ukuran": 82190162,
    "tier": "full",
    "bahasa": "english",
    "lisensi": "apache-2.0",
@@ -3357,8 +3381,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-japanese.jsonl",
-   "sha256": "69d7638410c9a7841009e972252334d53ef9566e93b8d9fe59d0409a1111028b",
-   "ukuran": 40675164,
+   "sha256": "d3bb7744609ae725771d087d2604b642241dfc596fc6ccdeb3a74250b3f3db48",
+   "ukuran": 40675139,
    "tier": "full",
    "bahasa": "japanese",
    "lisensi": "apache-2.0",
@@ -3375,8 +3399,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-korean.jsonl",
-   "sha256": "755d02bda61e813974404b1ecfd3bf40004fbfe9bc9f1831f02907b21d672f8e",
-   "ukuran": 25747764,
+   "sha256": "a1fef093716f12f82adeea78d1f274f51079779b83ba07f52d3065e86b01a589",
+   "ukuran": 25749118,
    "tier": "full",
    "bahasa": "korean",
    "lisensi": "apache-2.0",
@@ -3393,8 +3417,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-malay.jsonl",
-   "sha256": "d88315681ed344aaa57fea5ce7054f66824fc0dd6b3803a568056177af020c88",
-   "ukuran": 5863428,
+   "sha256": "a43aa6b47f8cd572789a6bc2f658eb4dafb1e03a5ebd4ffd82463d9355e9bbec",
+   "ukuran": 5863426,
    "tier": "full",
    "bahasa": "malay",
    "lisensi": "apache-2.0",
@@ -3402,8 +3426,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-russian.jsonl",
-   "sha256": "eb816a66532321cc025b24fb26fdb0522e12f014a60ac6113221db51743c87b4",
-   "ukuran": 61727459,
+   "sha256": "4970ab17b814ed36069d449a6fcf383d264c89db27fa47403daef6aa9f597946",
+   "ukuran": 61730457,
    "tier": "full",
    "bahasa": "russian",
    "lisensi": "apache-2.0",
@@ -3411,8 +3435,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-tagalog.jsonl",
-   "sha256": "9aeb5c1bc8601861d8b266382098a9955c1372c7fe00c8c3f12f26eb67696af8",
-   "ukuran": 10850399,
+   "sha256": "33b2f903501022ba5aee582e8dea8971c18417caaea366d337917e37c0c52600",
+   "ukuran": 10850396,
    "tier": "full",
    "bahasa": "tagalog",
    "lisensi": "apache-2.0",
@@ -3429,8 +3453,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-thai.jsonl",
-   "sha256": "f673b9fab232b21d1a2d020cffc0abccafb000da3190934e37bc0836c0697159",
-   "ukuran": 11228141,
+   "sha256": "92928a6d5e8c55517b9bd87cff0cbba366705828a4173a41cc8419544ceef571",
+   "ukuran": 11229188,
    "tier": "full",
    "bahasa": "thai",
    "lisensi": "apache-2.0",
@@ -3438,8 +3462,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-vietnamese.jsonl",
-   "sha256": "9543ac3f4318f21fe212dcf3f9c68d16257887e0d5d06fc17d668b4f00acec94",
-   "ukuran": 5707753,
+   "sha256": "3379b1eae1529ee659c88c9a56dbf7f328899ce4f8aedfebee915824fe9144ea",
+   "ukuran": 5707745,
    "tier": "full",
    "bahasa": "vietnamese",
    "lisensi": "apache-2.0",
@@ -4608,12 +4632,21 @@
   },
   {
    "path": "kamus/07-terverifikasi/README.md",
-   "sha256": "be702a66dc6699c6033df0391d606b18177c2756854b7e08559a3bd8a31a9e93",
+   "sha256": "b2e15e5168bd6fc0cb886e74352eac98a3c4a8e45e08c1a7ae4d47c900231661",
    "ukuran": 886,
    "tier": "lite",
    "bahasa": "-",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba (header berkas)"
+  },
+  {
+   "path": "kamus/07-terverifikasi/burmese-02.md",
+   "sha256": "87e826349f780b6f93943a100ffd72dfcecae5867a7ec39e72842f926feb5616",
+   "ukuran": 330,
+   "tier": "lite",
+   "bahasa": "burmese",
+   "lisensi": "cc0",
+   "sumber_lisensi": "PanLex (header berkas)"
   },
   {
    "path": "kamus/07-terverifikasi/burmese-1.md",
@@ -4626,8 +4659,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/chinese-1.md",
-   "sha256": "e7b21e09b439a6e6c3022da43e20ac9f8cb2738d4bf85597f91769f219f4127f",
-   "ukuran": 1247623,
+   "sha256": "6b08f4dba799bcf0ed79afbd77031b33da8235ed0ab74cb11e33d96b439f8ae4",
+   "ukuran": 1442786,
    "tier": "lite",
    "bahasa": "chinese",
    "lisensi": "cc-by-sa",
@@ -4635,8 +4668,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/english-1.md",
-   "sha256": "2f228152f40130bd18964f87801544c52e7e1dbf771d78315eb64cab1c0b1f9b",
-   "ukuran": 859983,
+   "sha256": "c39459ab67a961a929bc0aa6e01277855b1787627263b428add9cc8be48f4693",
+   "ukuran": 1159467,
    "tier": "lite",
    "bahasa": "english",
    "lisensi": "cc-by-sa",
@@ -4653,12 +4686,21 @@
   },
   {
    "path": "kamus/07-terverifikasi/japanese-1.md",
-   "sha256": "2e1e38634c49a0e4f6b05c88893f8e5cb4e67b29d130c6101270576033362946",
-   "ukuran": 1519791,
+   "sha256": "f6c11c0434d5c6389ba329e482dc16e196a9ed58f2476a9f7011e72562c089c0",
+   "ukuran": 1518498,
    "tier": "lite",
    "bahasa": "japanese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
+  },
+  {
+   "path": "kamus/07-terverifikasi/khmer-02.md",
+   "sha256": "787dc4806d9013eb367848c7cfd44a07aed5a114a99f288f3542cd95c871e558",
+   "ukuran": 328,
+   "tier": "lite",
+   "bahasa": "khmer",
+   "lisensi": "cc0",
+   "sumber_lisensi": "PanLex (header berkas)"
   },
   {
    "path": "kamus/07-terverifikasi/khmer-1.md",
@@ -4671,12 +4713,21 @@
   },
   {
    "path": "kamus/07-terverifikasi/korean-1.md",
-   "sha256": "747297545f1280b22d76490f945c2ded76278eefd1d2a748211274ad406bde53",
-   "ukuran": 925973,
+   "sha256": "140a5e851de525942df14742a7dfd8295201ae4a5f7e0ac66c818bf8682d9c2e",
+   "ukuran": 993036,
    "tier": "lite",
    "bahasa": "korean",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
+  },
+  {
+   "path": "kamus/07-terverifikasi/lao-02.md",
+   "sha256": "6939c01d3b2831c7387e3713b54e56473fa41523921020d9826983a7e97cf3bf",
+   "ukuran": 326,
+   "tier": "lite",
+   "bahasa": "lao",
+   "lisensi": "cc0",
+   "sumber_lisensi": "PanLex (header berkas)"
   },
   {
    "path": "kamus/07-terverifikasi/lao-1.md",
@@ -4689,8 +4740,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/malay-1.md",
-   "sha256": "f650fc0d66ca183569687f44f4002d4986319df98b4416d01d47dba133b6e16f",
-   "ukuran": 440305,
+   "sha256": "d225fef096cc94743e256847331579cacddaf409cf2392b2f97819317fe3e71d",
+   "ukuran": 440223,
    "tier": "lite",
    "bahasa": "malay",
    "lisensi": "cc-by-sa",
@@ -4698,8 +4749,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/russian-1.md",
-   "sha256": "913977a6ccfef82aef878d87fe4c60e238a32b6a71869da78f146a6f25d318ce",
-   "ukuran": 2617854,
+   "sha256": "01ab4166efd6fbceca9c51255babc394eea5ca1b7029bbf602f51f318b25f1cb",
+   "ukuran": 2794617,
    "tier": "lite",
    "bahasa": "russian",
    "lisensi": "cc-by-sa",
@@ -4716,12 +4767,21 @@
   },
   {
    "path": "kamus/07-terverifikasi/tagalog-1.md",
-   "sha256": "bf50bbe6a1fb18d0ce4dc3c11be22c90906781d7db03575592734a87cc087317",
-   "ukuran": 217548,
+   "sha256": "f1fd6f148303ca85275eb415a1782a4d57e73eec274d79488a24252a0444631b",
+   "ukuran": 217430,
    "tier": "lite",
    "bahasa": "tagalog",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
+  },
+  {
+   "path": "kamus/07-terverifikasi/tetum-02.md",
+   "sha256": "0274d6fa42f110144ef9ade9af56c178219b4b1e5efc830efd407777deede982",
+   "ukuran": 328,
+   "tier": "lite",
+   "bahasa": "tetum",
+   "lisensi": "cc0",
+   "sumber_lisensi": "PanLex (header berkas)"
   },
   {
    "path": "kamus/07-terverifikasi/tetum-1.md",
@@ -4734,8 +4794,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/thai-1.md",
-   "sha256": "11eefce52bc0efd2cee33320dd3823cc45baf2ddb7cdf07eb0c277fe2cdcec71",
-   "ukuran": 403127,
+   "sha256": "03374fce4e601f8f20320aae26a63ab898c990b00d6caba008a338607ce311de",
+   "ukuran": 467196,
    "tier": "lite",
    "bahasa": "thai",
    "lisensi": "cc-by-sa",
@@ -4743,8 +4803,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/vietnamese-1.md",
-   "sha256": "2816eeda292a6890799254d752dcd7fdf706fb64e5d3f0b4f6705884cc84cf94",
-   "ukuran": 778520,
+   "sha256": "8b0c80b295aad4d3e0e784f5a5d11383e07c3390a1754c8841aedc88ac23575d",
+   "ukuran": 778064,
    "tier": "lite",
    "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
@@ -4794,6 +4854,150 @@
    "bahasa": "-",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-burmese.pkl",
+   "sha256": "804cc04601880727255064047d9d7270845ce4299b492b22754f0c9473960148",
+   "ukuran": 605030,
+   "tier": "full",
+   "bahasa": "burmese",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-chinese.pkl",
+   "sha256": "c27e71699b27f479611b6b9bd7b2836acc892f9ec97581f116c9bf8c107772fc",
+   "ukuran": 6324629,
+   "tier": "full",
+   "bahasa": "chinese",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-english.pkl",
+   "sha256": "6d3bdda7b5bfa784b84e8ced2e46cb6084736519f39ae1e104e1668a2101d737",
+   "ukuran": 48057827,
+   "tier": "full",
+   "bahasa": "english",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-indonesian.pkl",
+   "sha256": "27363153836ed691943c1b1f45f04d219552b32b72be393a3d76436c9dfc1f5b",
+   "ukuran": 1517818,
+   "tier": "full",
+   "bahasa": "indonesian",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-japanese.pkl",
+   "sha256": "9765f8d82d60ca46d2285cc3c5b9a3945dcf65834f2b9dd72d98caf7a0f4b326",
+   "ukuran": 3751804,
+   "tier": "full",
+   "bahasa": "japanese",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-khmer.pkl",
+   "sha256": "85a8abe2df20d163c533d7605f64ff5dc47e6c0eac170c9e94c4432d34f32604",
+   "ukuran": 785717,
+   "tier": "full",
+   "bahasa": "khmer",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-korean.pkl",
+   "sha256": "d99968a5edfd7f41e41fb0ea78fa6c7908a16faf41e2b8f23460ae4e28d38640",
+   "ukuran": 1598332,
+   "tier": "full",
+   "bahasa": "korean",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-lao.pkl",
+   "sha256": "a303fffae5a8c151b98ddf7077ce370c1cc499668e2f9cc807564313d9c8aca6",
+   "ukuran": 369082,
+   "tier": "full",
+   "bahasa": "lao",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-malay.pkl",
+   "sha256": "fa89c2591540fcf39c50384c90ed1555c9b3193771b18ee039737743d51bad4d",
+   "ukuran": 861873,
+   "tier": "full",
+   "bahasa": "malay",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-russian.pkl",
+   "sha256": "d7a91857a9923c18d6c43372033586741be34f043f2433141d5691c5a7abc56c",
+   "ukuran": 22604713,
+   "tier": "full",
+   "bahasa": "russian",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-tagalog.pkl",
+   "sha256": "8b7f5bff9da76df2e04016e1837c0ae0e6d82b226776d7f7e7df39cb93025337",
+   "ukuran": 1135460,
+   "tier": "full",
+   "bahasa": "tagalog",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-tetum.pkl",
+   "sha256": "5153d8430ef68bab30e229d5ead18751a32170d0fd9a8c4b23063386d4f0486d",
+   "ukuran": 248576,
+   "tier": "full",
+   "bahasa": "tetum",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-thai.pkl",
+   "sha256": "12d05febea7237208f499208f59abf850c57600782e5b6ca802917a61b9f6b0e",
+   "ukuran": 1590655,
+   "tier": "full",
+   "bahasa": "thai",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/bank-vietnamese.pkl",
+   "sha256": "f6f1d88879b21dceef1ef4a7915d3fc9a3455c79039f1f1e8d9bf9550259e6bf",
+   "ukuran": 1208357,
+   "tier": "full",
+   "bahasa": "vietnamese",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/kosakata.pkl",
+   "sha256": "341385a05c1056ae48600bf71dce588de7f44c07b1cb96ced6908b7a0c598722",
+   "ukuran": 74124618,
+   "tier": "full",
+   "bahasa": "-",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
+   "path": "mesin/cepat/ngram.pkl",
+   "sha256": "9f7c1968213b081b3d1b3b80abc8247dcf55149dd4b2f9ddeb0848fa8b55feba",
+   "ukuran": 30178142,
+   "tier": "full",
+   "bahasa": "-",
+   "lisensi": "cc-by",
+   "sumber_lisensi": "Tatoeba (header berkas)"
   },
   {
    "path": "mesin/common.py",
@@ -4851,8 +5055,8 @@
   },
   {
    "path": "mesin/terjemahan.py",
-   "sha256": "cba25338d4be3ca129319001e2b0c97a5cf41faec0dedb40d998014eee9948c3",
-   "ukuran": 154463,
+   "sha256": "4c29be6f5216e6624a12742b1007b57e6c19b523be422a2977c3323e6f15a80f",
+   "ukuran": 159515,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by",
