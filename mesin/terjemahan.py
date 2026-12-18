@@ -683,7 +683,7 @@ def _en2id():
 def _cari_online(kode, kunci_kata):
     """Kaskade resolver online -> padanan Indonesia; cache permanen."""
     global _CACHE_ONLINE
-    _daring = os.environ.get("TERJEMAH_ONLINE", "1") != "0"
+    _daring = os.environ.get("TERJEMAH_ONLINE", "0") == "1"
     # cache = DATA OFFLINE (hasil belajar) — tetap dipakai walau jaringan mati
     jalur = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin", "online-cache.json")
     if _CACHE_ONLINE is None:
