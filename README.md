@@ -15,8 +15,8 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
 | Inventaris frekuensi (`05`) | **4.530.714** (sinkron 01) |
 | Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.530.714** (sinkron 01) |
-| Bench (834 pasangan Tatoeba) | **0,540 / 0,517 / 0,168** (8 bahasa · BLEU 6,0 · chrF 39,3) · 12 bahasa `--semua` **0,463 / 0,421 / 0,140** |
-| Cold-start mesin | **4,17 dtk** (bundle baca-cepat `FRASA_CEPAT`) — sebelumnya 24,7 dtk |
+| Bench (834 pasangan Tatoeba) | **0,540 / 0,517 / 0,168** (8 bahasa · BLEU 6,0 · chrF 39,3) · 12 bahasa `--semua` **0,463 / 0,420 / 0,141** |
+| Cold-start mesin | **4,17 dtk** (bundle baca-cepat `KATAID_CEPAT`) — sebelumnya 24,7 dtk |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** · lirik domain **204** |
 
@@ -41,9 +41,9 @@ Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan
 
 ## Fitur
 
-- **3 register gaya**: `gaya="baku"` (default) | `"santai"` | `"gaul"` — peluluhan `membeli→beli`, penguat `sangat enak→enak banget`, partikel pragmatik (`ね→ya`, `หน่อย→dong`). Pilih via parameter `gaya=` atau env `FRASA_GAYA` / CLI `--gaya`.
+- **3 register gaya**: `gaya="baku"` (default) | `"santai"` | `"gaul"` — peluluhan `membeli→beli`, penguat `sangat enak→enak banget`, partikel pragmatik (`ね→ya`, `หน่อย→dong`). Pilih via parameter `gaya=` atau env `KATAID_GAYA` / CLI `--gaya`.
 - **Offline bawaan**: `TERJEMAH_ONLINE` default **OFF** — produk murni offline; fallback daring hanya opt-in.
-- **Baca-cepat**: kompilasi pickle (`perawatan/kompilasi_cepat.py`) → cold-start 4,17 dtk; fallback otomatis ke jalur sumber bila bundle absen/basi; kill-switch `FRASA_CEPAT=0`. Output **terbukti byte-identik** (15/15 uji).
+- **Baca-cepat**: kompilasi pickle (`perawatan/kompilasi_cepat.py`) → cold-start 4,17 dtk; fallback otomatis ke jalur sumber bila bundle absen/basi; kill-switch `KATAID_CEPAT=0`. Output **terbukti byte-identik** (15/15 uji).
 - **Romanisasi multi-skrip** untuk 13 skrip non-Latin (uroman gated OFF `FRASA_UROMAN=1`; iuliia inert untuk zh).
 
 ## Struktur
@@ -117,7 +117,7 @@ Bench bukan gerbang (hanya pengukuran) — angka dilaporkan apa adanya, termasuk
 
 ## Status & peta jalan
 
-Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · th 70,3% · zh 62,6% · ja 63,9% · ko 55,4% — target **80%** semua bahasa.
+Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · th 70,3% · zh 62,6% · ja 63,9% · **malay 64,5%** · tetum 60,5% · ko 55,4% — target **80%** semua bahasa.
 
 | Berikutnya | Isi |
 |---|---|
@@ -131,6 +131,8 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 | Tanggal | Perubahan |
 |---|---|
 | 2026-12-19 | **Tier-sort terverifikasi** · daftar 200 kata inti verifikasi-penutur · topics repo · `.gitattributes` · A/B WSD PMI |
+| 2026-12-19 | **RENAME -> KATAID** [github.com/lutherrio25-svg/kataid, paket wheel `kataid`] + fix bug impor `frasa.*` [silent no-op romanisasi] + env `KATAID_*` [fallback `FRASA_*`] |
+| 2026-12-19 | **Gelombang T1-80 tahap-3**: malay 33,3→**64,5%** · tetum → 60,5% [+3.261 arti → 07 = 215.383] · ekspansi 03 kandidat +11.864 [bahasa lemah] · label SEA km +2.136 · LM santai 2.000→3.806 kalimat [OASST2+NusaX] · audit romanisasi 13 skrip 260 kata 0 gagal |
 | 2026-12-19 | **Baca-cepat**: bundle pickle [kosakata · bank ×14 · ngram] → cold-start 24,7→**4,17 dtk**, output byte-identik 15/15, bench & gerbang identik |
 | 2026-12-18 | **Fix gol `muat()[5]→[4]`**: leksikon POS Indonesia [11.587 entri] selama ini kosong → P1 48→**53/59** · P2 183→**186/195** · homograf verba-menang · 67 baris junk Kiril dihapus dari bank china |
 | 2026-12-18 | `TERJEMAH_ONLINE` default **OFF** [produk murni offline] · purge 100 baris slang vulgar + filter SAMP di builder |
