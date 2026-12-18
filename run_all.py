@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import importlib
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -20,6 +21,29 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "mesin"))
 sys.path.insert(0, str(Path(__file__).resolve().parent / "runner"))
 
 import common
+
+
+def _ambil_opsi_gaya(argv: list[str]) -> tuple[list[str], str | None]:
+    """Ambil --gaya (baku|santai|gaul) dari argv -> (sisa, gaya).
+    Gaya valid diset ke env FRASA_GAYA sehingga seluruh pemanggilan
+    terjemahkan() (runner/*, alat/uji) ikut register tanpa ubah tanda
+    tangan fungsi."""
+    gaya = None
+    sisa: list[str] = []
+    i = 0
+    while i < len(argv):
+        if argv[i] == "--gaya" and i + 1 < len(argv):
+            gaya = argv[i + 1].strip().lower()
+            i += 2
+        elif argv[i].startswith("--gaya="):
+            gaya = argv[i].split("=", 1)[1].strip().lower()
+            i += 1
+        else:
+            sisa.append(argv[i])
+            i += 1
+    if gaya in ("baku", "santai", "gaul"):
+        os.environ["FRASA_GAYA"] = gaya
+    return sisa, gaya
 
 BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "th", "vi", "ms", "tl",
                 "km", "lo", "my", "tet"]   # 12 bahasa lingkup 2026-12-12: semua Asia Tenggara masuk (JAWA & SUNDA tidak); fr/de/hi/tr & ar dibuang permanen
@@ -59,6 +83,7 @@ def _angka(v, parsial: bool) -> str:
 
 
 def main() -> int:
+    sys.argv[1:], GAYA_AKTIF = _ambil_opsi_gaya(sys.argv[1:])
     pilih, refresh = baca_arg(sys.argv[1:])
     common.set_refresh(refresh)
     semua = []

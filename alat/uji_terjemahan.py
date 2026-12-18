@@ -17,6 +17,25 @@ import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from collections import Counter
 from terjemahan import terjemahkan
+
+
+def _ambil_opsi_gaya(argv):
+    """--gaya (baku|santai|gaul) -> (sisa_argv, gaya); gaya valid diset ke
+    env FRASA_GAYA supaya seluruh terjemahkan() ikut register [default baku]."""
+    gaya, sisa, i = None, [], 0
+    while i < len(argv):
+        if argv[i] == "--gaya" and i + 1 < len(argv):
+            gaya = argv[i + 1].strip().lower(); i += 2
+        elif argv[i].startswith("--gaya="):
+            gaya = argv[i].split("=", 1)[1].strip().lower(); i += 1
+        else:
+            sisa.append(argv[i]); i += 1
+    if gaya in ("baku", "santai", "gaul"):
+        os.environ["FRASA_GAYA"] = gaya
+    return sisa, gaya
+
+
+sys.argv[1:], GAYA_AKTIF = _ambil_opsi_gaya(sys.argv[1:])
 TARGET = "en" if "--en" in sys.argv else "id"
 TANDA = "(eng)" if TARGET == "en" else "(ind)"
 SEMUA = "--semua" in sys.argv

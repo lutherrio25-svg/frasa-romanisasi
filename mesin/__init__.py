@@ -77,10 +77,13 @@ def _deteksi(ch: str):
     return None
 
 
-def translate(teks: str, kode: str, target: str = "id") -> str:
+def translate(teks: str, kode: str, target: str = "id", gaya: str = None) -> str:
     """Terjemahan offline rute bank kata [14 bahasa]. Butuh data kamus
-    [FRASA_DATA bila terpasang sbg paket]."""
-    return _modul().terjemahkan(teks, kode, target)
+    [FRASA_DATA bila terpasang sbg paket].
+
+    gaya: register bahasa target ('baku' | 'santai' | 'gaul'); bila None
+    membaca env FRASA_GAYA atau default 'baku' [gerbang uji lama utuh]."""
+    return _modul().terjemahkan(teks, kode, target, gaya=gaya)
 
 
 def tokenisasi(kode: str, teks: str):

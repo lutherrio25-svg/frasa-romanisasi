@@ -590,19 +590,29 @@ def muat(kode):
     return _CACHE[kode]
 
 
-_LM_ID = None
+_LM_ID = {}
+_GAYA_AKTIF = None        # register aktif utk pemanggilan berjalan [baku|santai|gaul]
 
 
-def _lm():
-    """Model kelancaran ID (kamus/06-kelancaran/ngram-indonesian.json) — dibangun oleh
-    laboratorium/bangun_lm.py dari korpus yang terus bertambah (adaptif)."""
-    global _LM_ID
-    if _LM_ID is None:
-        try:
-            _LM_ID = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", "ngram-indonesian.json"), encoding="utf-8"))
-        except Exception:
-            _LM_ID = False
-    return _LM_ID or None
+def _lm(gaya=None):
+    """Model kelancaran ID — dibangun oleh laboratorium/bangun_lm*.py.
+
+    Register ('baku' | 'santai' | 'gaul') memilih ngram yang tepat:
+    mode santai/gaul memakai ngram-indonesian-santai.json (korpus
+    percakapan & medsos), dan jatuh dengan aman ke LM baku bila file
+    santai belum dibangun. Default tetap 'baku' [gerbang uji lama]."""
+    mode = (gaya or _GAYA_AKTIF or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+    kunci = "santai" if mode in ("santai", "gaul") else "baku"
+    if kunci in _LM_ID:
+        return _LM_ID[kunci] or None
+    nama = "ngram-indonesian-santai.json" if kunci == "santai" else "ngram-indonesian.json"
+    try:
+        _LM_ID[kunci] = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", nama), encoding="utf-8"))
+    except Exception:
+        if kunci == "santai":          # fallback aman ke LM baku
+            return _lm("baku")
+        _LM_ID[kunci] = False
+    return _LM_ID[kunci] or None
 
 
 _KOSAKATA_IDX = {}
@@ -2612,7 +2622,7 @@ def _alias_kelas_tutup():
 
 
 
-def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
+def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> str:
     if target not in ("id", "en") and kode != target:
         if kode == "id":
             return _dari_id(teks, target)          # id -> target langsung
@@ -2620,6 +2630,10 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         tengah = terjemahkan(teks, kode, "id")
         return _dari_id(tengah, target)
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
+    # [GAYA] register aktif dipakai _lm() agar beam/reranking (_nbest,
+    # _rank_kand, _skor_seq) memakai LM yang sama dengan register keluaran.
+    global _GAYA_AKTIF
+    _GAYA_AKTIF = (gaya or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
     _siapkan_data(kode)          # data lokal ATAU tarik malas ke cache
     _alias_kelas_tutup()
     _id_data()
@@ -3142,6 +3156,27 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         else:
             kata = _reorder(kode, kata, target)
         kata = _rapikan_tumpang_tindih(kata, titik)   # anti-repetisi: padanan tumpang tindih/berulang
+        # [GAYA] lapisan gaya bahasa: kosakata santai + peluluhan verba +
+        # penguat 'sangat->banget' + partikel pragmatik (ya/dong/sih/...)
+        # dari partikel nada bahasa sumber. Hanya target id & register
+        # santai/gaul — mode 'baku' lewat tanpa satu pun perubahan.
+        _mode_gaya = (gaya or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+        if target == "id" and _mode_gaya in ("santai", "gaul"):
+            try:
+                from frasa.gaya_santai import deteksi_partikel_akhir, terapkan_gaya
+            except ImportError:
+                try:
+                    from gaya_santai import deteksi_partikel_akhir, terapkan_gaya
+                except ImportError:          # impor lokal-sibling [terpasang sbg paket]
+                    import importlib.util as _ilu
+                    _sp = _ilu.spec_from_file_location(
+                        "gaya_santai", os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                    "gaya_santai.py"))
+                    _mod = _ilu.module_from_spec(_sp)
+                    _sp.loader.exec_module(_mod)
+                    deteksi_partikel_akhir, terapkan_gaya = _mod.deteksi_partikel_akhir, _mod.terapkan_gaya
+            _part = deteksi_partikel_akhir(kode, toks)
+            kata = terapkan_gaya(kata, gaya=_mode_gaya, partikel_akhir=_part)
         baris_keluar = " ".join(x[1] for x in kata if x[1])
         if target == "en":
             baris_keluar = _poles_en(baris_keluar)
