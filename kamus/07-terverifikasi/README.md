@@ -1,6 +1,6 @@
 # 07-terverifikasi — ARTI TERVERIFIKASI [KUNCI JAWABAN]
 
-## Ringkas (fakta disk 2026-12-17)
+## Ringkas (fakta disk 2026-12-18)
 
 | Aspek | Nilai |
 |---|---|
@@ -17,4 +17,4 @@
 - Hanya makna tunggal; ambigu ditahan di 03 sampai terverifikasi.
 
 ## Status
-187.694 arti · makna tunggal · 07⊆01 · P1/P3/P4 hijau 2026-12-18.
+196.379 arti · makna tunggal · 07⊆01 · P1/P3/P4 hijau 2026-12-18.

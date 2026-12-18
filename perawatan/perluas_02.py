@@ -14,7 +14,7 @@ KODE2NAMA = {"burmese": "my", "chinese": "zh", "english": "en", "indonesian": "i
              "japanese": "ja", "khmer": "km", "korean": "ko", "lao": "lo",
              "malay": "ms", "russian": "ru", "tagalog": "tl", "tetum": "tet",
              "thai": "th", "vietnamese": "vi"}
-TARGET = 300
+TARGET = 1000
 
 for nama, kode in KODE2NAMA.items():
     p02 = os.path.join(R, "kamus", "02-kalimat", "%s.md" % nama)

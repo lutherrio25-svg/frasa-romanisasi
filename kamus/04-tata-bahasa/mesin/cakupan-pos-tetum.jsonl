@@ -102,7 +102,7 @@
 {"kata": "betty", "frek": 4, "pos": false, "label": true}
 {"kata": "bondia", "frek": 4, "pos": false, "label": false}
 {"kata": "han", "frek": 4, "pos": true, "label": false}
-{"kata": "ita", "frek": 4, "pos": true, "label": false}
+{"kata": "ita", "frek": 4, "pos": true, "label": true}
 {"kata": "kasih", "frek": 4, "pos": false, "label": false}
 {"kata": "obrigada", "frek": 4, "pos": false, "label": false}
 {"kata": "obrigadu", "frek": 4, "pos": false, "label": false}
@@ -318,7 +318,7 @@
 {"kata": "abrelata", "frek": 999999, "pos": false, "label": false}
 {"kata": "abreviatura", "frek": 999999, "pos": false, "label": false}
 {"kata": "abridór", "frek": 999999, "pos": false, "label": false}
-{"kata": "abríl", "frek": 999999, "pos": false, "label": false}
+{"kata": "abríl", "frek": 999999, "pos": false, "label": true}
 {"kata": "abroga", "frek": 999999, "pos": false, "label": false}
 {"kata": "abrogasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "abrupta", "frek": 999999, "pos": false, "label": false}
@@ -353,17 +353,17 @@
 {"kata": "aérea", "frek": 999999, "pos": false, "label": false}
 {"kata": "aéreu", "frek": 999999, "pos": false, "label": false}
 {"kata": "aeroportu", "frek": 999999, "pos": false, "label": false}
-{"kata": "afeganistaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "afeganistaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "afinál", "frek": 999999, "pos": false, "label": false}
 {"kata": "afisionada", "frek": 999999, "pos": false, "label": false}
 {"kata": "afisionadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "áfrika", "frek": 999999, "pos": false, "label": false}
-{"kata": "áfrika kraik", "frek": 999999, "pos": false, "label": false}
-{"kata": "áfrika súl", "frek": 999999, "pos": false, "label": false}
+{"kata": "áfrika", "frek": 999999, "pos": false, "label": true}
+{"kata": "áfrika kraik", "frek": 999999, "pos": false, "label": true}
+{"kata": "áfrika súl", "frek": 999999, "pos": false, "label": true}
 {"kata": "afrikana", "frek": 999999, "pos": false, "label": false}
 {"kata": "afrikanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "agora", "frek": 999999, "pos": true, "label": false}
-{"kata": "agostu", "frek": 999999, "pos": false, "label": false}
+{"kata": "agostu", "frek": 999999, "pos": false, "label": true}
 {"kata": "agradesimentu", "frek": 999999, "pos": false, "label": false}
 {"kata": "agrava", "frek": 999999, "pos": false, "label": false}
 {"kata": "agravasaun", "frek": 999999, "pos": false, "label": false}
@@ -524,10 +524,10 @@
 {"kata": "alas", "frek": 999999, "pos": false, "label": false}
 {"kata": "albanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "albanésa", "frek": 999999, "pos": false, "label": false}
-{"kata": "albánia", "frek": 999999, "pos": false, "label": false}
+{"kata": "albánia", "frek": 999999, "pos": false, "label": true}
 {"kata": "alegre", "frek": 999999, "pos": false, "label": false}
 {"kata": "alegria", "frek": 999999, "pos": false, "label": false}
-{"kata": "alemaña", "frek": 999999, "pos": false, "label": false}
+{"kata": "alemaña", "frek": 999999, "pos": false, "label": true}
 {"kata": "alemaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "alfabetizada", "frek": 999999, "pos": false, "label": false}
 {"kata": "alfabetizadu", "frek": 999999, "pos": false, "label": false}
@@ -581,11 +581,11 @@
 {"kata": "ambisioza", "frek": 999999, "pos": false, "label": false}
 {"kata": "ambisiozu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ambispu", "frek": 999999, "pos": false, "label": false}
-{"kata": "ambon", "frek": 999999, "pos": false, "label": false}
+{"kata": "ambon", "frek": 999999, "pos": false, "label": true}
 {"kata": "ambulánsia", "frek": 999999, "pos": false, "label": false}
 {"kata": "ameasa", "frek": 999999, "pos": false, "label": false}
 {"kata": "améndua", "frek": 999999, "pos": false, "label": false}
-{"kata": "amérika", "frek": 999999, "pos": false, "label": false}
+{"kata": "amérika", "frek": 999999, "pos": false, "label": true}
 {"kata": "amerikana", "frek": 999999, "pos": false, "label": false}
 {"kata": "amerikanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ami-ata", "frek": 999999, "pos": false, "label": false}
@@ -612,13 +612,13 @@
 {"kata": "anar", "frek": 999999, "pos": false, "label": false}
 {"kata": "anar-fatuk", "frek": 999999, "pos": false, "label": false}
 {"kata": "anaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "andaluzia", "frek": 999999, "pos": false, "label": false}
+{"kata": "andaluzia", "frek": 999999, "pos": false, "label": true}
 {"kata": "andár", "frek": 999999, "pos": false, "label": false}
-{"kata": "andorra", "frek": 999999, "pos": false, "label": false}
+{"kata": "andorra", "frek": 999999, "pos": false, "label": true}
 {"kata": "anemia", "frek": 999999, "pos": false, "label": false}
 {"kata": "anemus", "frek": 999999, "pos": true, "label": false}
 {"kata": "anestezia", "frek": 999999, "pos": false, "label": false}
-{"kata": "angola", "frek": 999999, "pos": false, "label": false}
+{"kata": "angola", "frek": 999999, "pos": false, "label": true}
 {"kata": "angolana", "frek": 999999, "pos": false, "label": false}
 {"kata": "angolanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "anima", "frek": 999999, "pos": false, "label": false}
@@ -693,7 +693,7 @@
 {"kata": "ár", "frek": 999999, "pos": false, "label": false}
 {"kata": "arabi", "frek": 999999, "pos": false, "label": false}
 {"kata": "arábia", "frek": 999999, "pos": false, "label": false}
-{"kata": "arábia saudita", "frek": 999999, "pos": false, "label": false}
+{"kata": "arábia saudita", "frek": 999999, "pos": false, "label": true}
 {"kata": "arame", "frek": 999999, "pos": false, "label": false}
 {"kata": "arbiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "arbitra", "frek": 999999, "pos": false, "label": false}
@@ -704,10 +704,10 @@
 {"kata": "argumenta", "frek": 999999, "pos": false, "label": false}
 {"kata": "argumentu", "frek": 999999, "pos": false, "label": false}
 {"kata": "aritmétika", "frek": 999999, "pos": false, "label": false}
-{"kata": "arjélia", "frek": 999999, "pos": false, "label": false}
+{"kata": "arjélia", "frek": 999999, "pos": false, "label": true}
 {"kata": "arjelina", "frek": 999999, "pos": false, "label": false}
 {"kata": "arjelinu", "frek": 999999, "pos": false, "label": false}
-{"kata": "arjentina", "frek": 999999, "pos": false, "label": false}
+{"kata": "arjentina", "frek": 999999, "pos": false, "label": true}
 {"kata": "arjentinu", "frek": 999999, "pos": false, "label": false}
 {"kata": "arkiteta", "frek": 999999, "pos": false, "label": false}
 {"kata": "arkitetónika", "frek": 999999, "pos": false, "label": false}
@@ -795,7 +795,7 @@
 {"kata": "atitude", "frek": 999999, "pos": false, "label": false}
 {"kata": "ativa", "frek": 999999, "pos": false, "label": false}
 {"kata": "atividade", "frek": 999999, "pos": false, "label": false}
-{"kata": "atlántiku", "frek": 999999, "pos": false, "label": false}
+{"kata": "atlántiku", "frek": 999999, "pos": false, "label": true}
 {"kata": "atleta", "frek": 999999, "pos": false, "label": false}
 {"kata": "atletizmu", "frek": 999999, "pos": false, "label": false}
 {"kata": "atmosfera", "frek": 999999, "pos": false, "label": false}
@@ -823,7 +823,7 @@
 {"kata": "Austrália", "frek": 999999, "pos": false, "label": true}
 {"kata": "australiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "australianu", "frek": 999999, "pos": false, "label": false}
-{"kata": "áustria", "frek": 999999, "pos": false, "label": false}
+{"kata": "áustria", "frek": 999999, "pos": false, "label": true}
 {"kata": "austríaka", "frek": 999999, "pos": false, "label": false}
 {"kata": "austríaku", "frek": 999999, "pos": false, "label": false}
 {"kata": "auténtika", "frek": 999999, "pos": false, "label": false}
@@ -856,7 +856,7 @@
 {"kata": "avontade", "frek": 999999, "pos": false, "label": false}
 {"kata": "axensór", "frek": 999999, "pos": false, "label": false}
 {"kata": "azár", "frek": 999999, "pos": false, "label": false}
-{"kata": "azerbaijaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "azerbaijaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "Ázia", "frek": 999999, "pos": false, "label": true}
 {"kata": "aziátika", "frek": 999999, "pos": false, "label": false}
 {"kata": "aziátiku", "frek": 999999, "pos": false, "label": false}
@@ -905,7 +905,7 @@
 {"kata": "bakallau", "frek": 999999, "pos": false, "label": false}
 {"kata": "bakat", "frek": 999999, "pos": false, "label": false}
 {"kata": "baki", "frek": 999999, "pos": false, "label": false}
-{"kata": "baku", "frek": 999999, "pos": false, "label": false}
+{"kata": "baku", "frek": 999999, "pos": false, "label": true}
 {"kata": "baku malu", "frek": 999999, "pos": false, "label": false}
 {"kata": "bala", "frek": 999999, "pos": false, "label": false}
 {"kata": "balada", "frek": 999999, "pos": false, "label": false}
@@ -927,7 +927,7 @@
 {"kata": "bandu", "frek": 999999, "pos": false, "label": false}
 {"kata": "bañeira", "frek": 999999, "pos": false, "label": false}
 {"kata": "bangasál", "frek": 999999, "pos": false, "label": false}
-{"kata": "bangladexe", "frek": 999999, "pos": false, "label": false}
+{"kata": "bangladexe", "frek": 999999, "pos": false, "label": true}
 {"kata": "bani", "frek": 999999, "pos": false, "label": false}
 {"kata": "bani ben", "frek": 999999, "pos": false, "label": false}
 {"kata": "bani-been", "frek": 999999, "pos": false, "label": false}
@@ -1009,7 +1009,7 @@
 {"kata": "bele", "frek": 999999, "pos": false, "label": false}
 {"kata": "belga", "frek": 999999, "pos": false, "label": false}
 {"kata": "belit", "frek": 999999, "pos": false, "label": false}
-{"kata": "béljika", "frek": 999999, "pos": false, "label": false}
+{"kata": "béljika", "frek": 999999, "pos": false, "label": true}
 {"kata": "belo", "frek": 999999, "pos": false, "label": true}
 {"kata": "belu", "frek": 999999, "pos": false, "label": false}
 {"kata": "belun", "frek": 999999, "pos": false, "label": false}
@@ -1021,7 +1021,7 @@
 {"kata": "bensa", "frek": 999999, "pos": false, "label": false}
 {"kata": "benvindu", "frek": 999999, "pos": false, "label": false}
 {"kata": "beran", "frek": 999999, "pos": false, "label": false}
-{"kata": "berlín", "frek": 999999, "pos": false, "label": false}
+{"kata": "berlín", "frek": 999999, "pos": false, "label": true}
 {"kata": "bero", "frek": 999999, "pos": false, "label": false}
 {"kata": "besi", "frek": 999999, "pos": false, "label": false}
 {"kata": "besi asu", "frek": 999999, "pos": false, "label": false}
@@ -1051,13 +1051,13 @@
 {"kata": "bibi-oan", "frek": 999999, "pos": false, "label": false}
 {"kata": "bibi-rusa", "frek": 999999, "pos": false, "label": false}
 {"kata": "bibi-timur", "frek": 999999, "pos": false, "label": false}
-{"kata": "bíblia", "frek": 999999, "pos": false, "label": false}
+{"kata": "bíblia", "frek": 999999, "pos": false, "label": true}
 {"kata": "biblioteka", "frek": 999999, "pos": false, "label": false}
-{"kata": "bibliu", "frek": 999999, "pos": false, "label": false}
+{"kata": "bibliu", "frek": 999999, "pos": false, "label": true}
 {"kata": "bidan", "frek": 999999, "pos": false, "label": false}
 {"kata": "bidón", "frek": 999999, "pos": false, "label": false}
 {"kata": "bidu", "frek": 999999, "pos": false, "label": false}
-{"kata": "bielorúsia", "frek": 999999, "pos": false, "label": false}
+{"kata": "bielorúsia", "frek": 999999, "pos": false, "label": true}
 {"kata": "biin", "frek": 999999, "pos": false, "label": false}
 {"kata": "biit", "frek": 999999, "pos": false, "label": false}
 {"kata": "bikan", "frek": 999999, "pos": false, "label": false}
@@ -1072,7 +1072,7 @@
 {"kata": "birak", "frek": 999999, "pos": false, "label": false}
 {"kata": "birmanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "birmanesa", "frek": 999999, "pos": false, "label": false}
-{"kata": "birmánia", "frek": 999999, "pos": false, "label": false}
+{"kata": "birmánia", "frek": 999999, "pos": false, "label": true}
 {"kata": "biru", "frek": 999999, "pos": false, "label": false}
 {"kata": "bisikleta", "frek": 999999, "pos": false, "label": false}
 {"kata": "biskate", "frek": 999999, "pos": false, "label": false}
@@ -1103,7 +1103,7 @@
 {"kata": "boksista", "frek": 999999, "pos": false, "label": false}
 {"kata": "bola", "frek": 999999, "pos": false, "label": false}
 {"kata": "boletín", "frek": 999999, "pos": false, "label": false}
-{"kata": "bolívia", "frek": 999999, "pos": false, "label": false}
+{"kata": "bolívia", "frek": 999999, "pos": false, "label": true}
 {"kata": "boliviana", "frek": 999999, "pos": false, "label": false}
 {"kata": "bolivianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "bolsa", "frek": 999999, "pos": false, "label": false}
@@ -1129,7 +1129,7 @@
 {"kata": "borbulla", "frek": 999999, "pos": false, "label": false}
 {"kata": "borgol", "frek": 999999, "pos": false, "label": false}
 {"kata": "bornál", "frek": 999999, "pos": false, "label": false}
-{"kata": "borneu", "frek": 999999, "pos": false, "label": false}
+{"kata": "borneu", "frek": 999999, "pos": false, "label": true}
 {"kata": "borra", "frek": 999999, "pos": false, "label": false}
 {"kata": "borraxa", "frek": 999999, "pos": false, "label": false}
 {"kata": "borus", "frek": 999999, "pos": false, "label": false}
@@ -1146,17 +1146,17 @@
 {"kata": "bou", "frek": 999999, "pos": false, "label": false}
 {"kata": "boulin", "frek": 999999, "pos": false, "label": false}
 {"kata": "boviajen", "frek": 999999, "pos": false, "label": false}
-{"kata": "bóznia", "frek": 999999, "pos": false, "label": false}
+{"kata": "bóznia", "frek": 999999, "pos": false, "label": true}
 {"kata": "bóznia no erzegovina", "frek": 999999, "pos": false, "label": false}
 {"kata": "bozníaka", "frek": 999999, "pos": false, "label": false}
 {"kata": "bozníaku", "frek": 999999, "pos": false, "label": false}
 {"kata": "bragilla", "frek": 999999, "pos": false, "label": false}
 {"kata": "braselete", "frek": 999999, "pos": false, "label": false}
 {"kata": "bravu", "frek": 999999, "pos": false, "label": false}
-{"kata": "brazíl", "frek": 999999, "pos": false, "label": false}
+{"kata": "brazíl", "frek": 999999, "pos": false, "label": true}
 {"kata": "brazileira", "frek": 999999, "pos": false, "label": false}
 {"kata": "brazileiru", "frek": 999999, "pos": false, "label": false}
-{"kata": "bretaña boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "bretaña boot", "frek": 999999, "pos": false, "label": true}
 {"kata": "brinkedu", "frek": 999999, "pos": false, "label": false}
 {"kata": "britas", "frek": 999999, "pos": false, "label": false}
 {"kata": "bronze", "frek": 999999, "pos": false, "label": false}
@@ -1184,7 +1184,7 @@
 {"kata": "buka-hatene", "frek": 999999, "pos": false, "label": false}
 {"kata": "bukae", "frek": 999999, "pos": false, "label": false}
 {"kata": "buldozer", "frek": 999999, "pos": false, "label": false}
-{"kata": "bulgária", "frek": 999999, "pos": false, "label": false}
+{"kata": "bulgária", "frek": 999999, "pos": false, "label": true}
 {"kata": "bunak", "frek": 999999, "pos": false, "label": false}
 {"kata": "burgés", "frek": 999999, "pos": false, "label": false}
 {"kata": "burgeza", "frek": 999999, "pos": false, "label": false}
@@ -1366,7 +1366,7 @@
 {"kata": "dezastrozu", "frek": 999999, "pos": false, "label": false}
 {"kata": "dezekilibrada", "frek": 999999, "pos": false, "label": false}
 {"kata": "dezekilibradu", "frek": 999999, "pos": false, "label": false}
-{"kata": "dezembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "dezembru", "frek": 999999, "pos": false, "label": true}
 {"kata": "dezentope", "frek": 999999, "pos": false, "label": false}
 {"kata": "dezeñu", "frek": 999999, "pos": false, "label": false}
 {"kata": "dezenvolve", "frek": 999999, "pos": false, "label": false}
@@ -1426,7 +1426,7 @@
 {"kata": "dilijénsia", "frek": 999999, "pos": false, "label": false}
 {"kata": "dima", "frek": 999999, "pos": false, "label": false}
 {"kata": "diman", "frek": 999999, "pos": false, "label": false}
-{"kata": "dinamarka", "frek": 999999, "pos": false, "label": false}
+{"kata": "dinamarka", "frek": 999999, "pos": false, "label": true}
 {"kata": "dinamarkés", "frek": 999999, "pos": false, "label": false}
 {"kata": "dinamarkeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "dinamite", "frek": 999999, "pos": false, "label": false}
@@ -1553,7 +1553,7 @@
 {"kata": "eixu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ejípsia", "frek": 999999, "pos": false, "label": false}
 {"kata": "ejípsiu", "frek": 999999, "pos": false, "label": false}
-{"kata": "ejitu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ejitu", "frek": 999999, "pos": false, "label": true}
 {"kata": "ekilibrada", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekilibradu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekipa", "frek": 999999, "pos": false, "label": false}
@@ -1564,7 +1564,7 @@
 {"kata": "ekonómika", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekonómiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekonomista", "frek": 999999, "pos": false, "label": false}
-{"kata": "ekuadór", "frek": 999999, "pos": false, "label": false}
+{"kata": "ekuadór", "frek": 999999, "pos": false, "label": true}
 {"kata": "ekuatoriana", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekuatorianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ekuménika", "frek": 999999, "pos": false, "label": false}
@@ -1714,7 +1714,7 @@
 {"kata": "eskopu", "frek": 999999, "pos": false, "label": false}
 {"kata": "eskosés", "frek": 999999, "pos": false, "label": false}
 {"kata": "eskoseza", "frek": 999999, "pos": false, "label": false}
-{"kata": "eskósia", "frek": 999999, "pos": false, "label": false}
+{"kata": "eskósia", "frek": 999999, "pos": false, "label": true}
 {"kata": "eskova", "frek": 999999, "pos": false, "label": false}
 {"kata": "eskova-nehan", "frek": 999999, "pos": false, "label": false}
 {"kata": "eskrava", "frek": 999999, "pos": false, "label": false}
@@ -1732,16 +1732,16 @@
 {"kata": "eskultór", "frek": 999999, "pos": false, "label": false}
 {"kata": "eskursaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "eslovaka", "frek": 999999, "pos": false, "label": false}
-{"kata": "eslovákia", "frek": 999999, "pos": false, "label": false}
+{"kata": "eslovákia", "frek": 999999, "pos": false, "label": true}
 {"kata": "eslovaku", "frek": 999999, "pos": false, "label": false}
 {"kata": "eslovena", "frek": 999999, "pos": false, "label": false}
-{"kata": "eslovénia", "frek": 999999, "pos": false, "label": false}
+{"kata": "eslovénia", "frek": 999999, "pos": false, "label": true}
 {"kata": "eslovenu", "frek": 999999, "pos": false, "label": false}
 {"kata": "espagete", "frek": 999999, "pos": false, "label": false}
-{"kata": "españa", "frek": 999999, "pos": false, "label": false}
+{"kata": "españa", "frek": 999999, "pos": false, "label": true}
 {"kata": "españól", "frek": 999999, "pos": false, "label": false}
 {"kata": "españóla", "frek": 999999, "pos": false, "label": false}
-{"kata": "espanya", "frek": 999999, "pos": false, "label": false}
+{"kata": "espanya", "frek": 999999, "pos": false, "label": true}
 {"kata": "espasu", "frek": 999999, "pos": false, "label": false}
 {"kata": "espedisaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "esperansa", "frek": 999999, "pos": false, "label": false}
@@ -1788,8 +1788,8 @@
 {"kata": "estádiu", "frek": 999999, "pos": false, "label": false}
 {"kata": "estádiun", "frek": 999999, "pos": false, "label": false}
 {"kata": "estadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "estadu naklibur sira", "frek": 999999, "pos": false, "label": false}
-{"kata": "estadus unidus", "frek": 999999, "pos": false, "label": false}
+{"kata": "estadu naklibur sira", "frek": 999999, "pos": false, "label": true}
+{"kata": "estadus unidus", "frek": 999999, "pos": false, "label": true}
 {"kata": "estafeta", "frek": 999999, "pos": false, "label": false}
 {"kata": "estante", "frek": 999999, "pos": false, "label": false}
 {"kata": "estañu", "frek": 999999, "pos": false, "label": false}
@@ -1844,8 +1844,8 @@
 {"kata": "étika", "frek": 999999, "pos": false, "label": false}
 {"kata": "étiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "etíope", "frek": 999999, "pos": false, "label": false}
-{"kata": "etiópia", "frek": 999999, "pos": false, "label": false}
-{"kata": "europa", "frek": 999999, "pos": false, "label": false}
+{"kata": "etiópia", "frek": 999999, "pos": false, "label": true}
+{"kata": "europa", "frek": 999999, "pos": false, "label": true}
 {"kata": "europeia", "frek": 999999, "pos": false, "label": false}
 {"kata": "europeu", "frek": 999999, "pos": false, "label": false}
 {"kata": "evanjellu", "frek": 999999, "pos": false, "label": false}
@@ -2003,7 +2003,7 @@
 {"kata": "fetok", "frek": 999999, "pos": false, "label": false}
 {"kata": "feton", "frek": 999999, "pos": false, "label": false}
 {"kata": "fetu", "frek": 999999, "pos": true, "label": false}
-{"kata": "fevereiru", "frek": 999999, "pos": false, "label": false}
+{"kata": "fevereiru", "frek": 999999, "pos": false, "label": true}
 {"kata": "fexu-eklér", "frek": 999999, "pos": false, "label": false}
 {"kata": "fiadór", "frek": 999999, "pos": false, "label": false}
 {"kata": "fiambre", "frek": 999999, "pos": false, "label": false}
@@ -2015,7 +2015,7 @@
 {"kata": "figura", "frek": 999999, "pos": false, "label": false}
 {"kata": "figuraun", "frek": 999999, "pos": false, "label": false}
 {"kata": "fihir", "frek": 999999, "pos": false, "label": false}
-{"kata": "fiji", "frek": 999999, "pos": false, "label": false}
+{"kata": "fiji", "frek": 999999, "pos": false, "label": true}
 {"kata": "fijiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "fijianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "fiksaun", "frek": 999999, "pos": false, "label": false}
@@ -2023,10 +2023,10 @@
 {"kata": "fila rai", "frek": 999999, "pos": false, "label": false}
 {"kata": "filafali", "frek": 999999, "pos": false, "label": false}
 {"kata": "filipina", "frek": 999999, "pos": false, "label": false}
-{"kata": "filipinas", "frek": 999999, "pos": false, "label": false}
+{"kata": "filipinas", "frek": 999999, "pos": false, "label": true}
 {"kata": "filipinu", "frek": 999999, "pos": false, "label": false}
 {"kata": "filka", "frek": 999999, "pos": false, "label": false}
-{"kata": "fillu", "frek": 999999, "pos": false, "label": false}
+{"kata": "fillu", "frek": 999999, "pos": false, "label": true}
 {"kata": "filme", "frek": 999999, "pos": false, "label": false}
 {"kata": "filozofia", "frek": 999999, "pos": false, "label": false}
 {"kata": "filózofu", "frek": 999999, "pos": false, "label": false}
@@ -2039,7 +2039,7 @@
 {"kata": "finje", "frek": 999999, "pos": false, "label": false}
 {"kata": "finlandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "finlandeza", "frek": 999999, "pos": false, "label": false}
-{"kata": "finlándia", "frek": 999999, "pos": false, "label": false}
+{"kata": "finlándia", "frek": 999999, "pos": false, "label": true}
 {"kata": "finta", "frek": 999999, "pos": false, "label": false}
 {"kata": "fiskál", "frek": 999999, "pos": false, "label": false}
 {"kata": "fita", "frek": 999999, "pos": false, "label": false}
@@ -2109,7 +2109,7 @@
 {"kata": "formál", "frek": 999999, "pos": false, "label": false}
 {"kata": "formalidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "formatu", "frek": 999999, "pos": false, "label": false}
-{"kata": "formoza", "frek": 999999, "pos": false, "label": false}
+{"kata": "formoza", "frek": 999999, "pos": false, "label": true}
 {"kata": "fórmula", "frek": 999999, "pos": false, "label": false}
 {"kata": "formuláriu", "frek": 999999, "pos": false, "label": false}
 {"kata": "fornese", "frek": 999999, "pos": false, "label": false}
@@ -2143,7 +2143,7 @@
 {"kata": "franka", "frek": 999999, "pos": false, "label": false}
 {"kata": "frankamente", "frek": 999999, "pos": false, "label": false}
 {"kata": "franku", "frek": 999999, "pos": false, "label": false}
-{"kata": "fransa", "frek": 999999, "pos": false, "label": false}
+{"kata": "fransa", "frek": 999999, "pos": false, "label": true}
 {"kata": "fransés", "frek": 999999, "pos": false, "label": false}
 {"kata": "franseza", "frek": 999999, "pos": false, "label": false}
 {"kata": "frasaun", "frek": 999999, "pos": false, "label": false}
@@ -2185,7 +2185,7 @@
 {"kata": "funsaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "funsionária", "frek": 999999, "pos": false, "label": false}
 {"kata": "funsionáriu", "frek": 999999, "pos": false, "label": false}
-{"kata": "funu malirin", "frek": 999999, "pos": false, "label": false}
+{"kata": "funu malirin", "frek": 999999, "pos": false, "label": true}
 {"kata": "funu-balun", "frek": 999999, "pos": false, "label": false}
 {"kata": "funu-maluk", "frek": 999999, "pos": false, "label": false}
 {"kata": "furak", "frek": 999999, "pos": false, "label": false}
@@ -2207,12 +2207,12 @@
 {"kata": "fuʼi", "frek": 999999, "pos": false, "label": false}
 {"kata": "gaba", "frek": 999999, "pos": false, "label": false}
 {"kata": "gaiola", "frek": 999999, "pos": false, "label": false}
-{"kata": "gales", "frek": 999999, "pos": false, "label": false}
+{"kata": "gales", "frek": 999999, "pos": false, "label": true}
 {"kata": "galeza", "frek": 999999, "pos": false, "label": false}
-{"kata": "galileia", "frek": 999999, "pos": false, "label": false}
+{"kata": "galileia", "frek": 999999, "pos": false, "label": true}
 {"kata": "galolen", "frek": 999999, "pos": false, "label": false}
 {"kata": "gama", "frek": 999999, "pos": false, "label": false}
-{"kata": "gana", "frek": 999999, "pos": false, "label": false}
+{"kata": "gana", "frek": 999999, "pos": false, "label": true}
 {"kata": "gansu", "frek": 999999, "pos": false, "label": false}
 {"kata": "garajen", "frek": 999999, "pos": false, "label": false}
 {"kata": "garantia", "frek": 999999, "pos": false, "label": false}
@@ -2226,12 +2226,12 @@
 {"kata": "gazolina", "frek": 999999, "pos": false, "label": false}
 {"kata": "gerrilleiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "giadór", "frek": 999999, "pos": false, "label": false}
-{"kata": "giné foun", "frek": 999999, "pos": false, "label": false}
+{"kata": "giné foun", "frek": 999999, "pos": false, "label": true}
 {"kata": "gitarra", "frek": 999999, "pos": false, "label": false}
 {"kata": "gixé", "frek": 999999, "pos": false, "label": false}
-{"kata": "glázgua", "frek": 999999, "pos": false, "label": false}
+{"kata": "glázgua", "frek": 999999, "pos": false, "label": true}
 {"kata": "glória", "frek": 999999, "pos": false, "label": false}
-{"kata": "goa", "frek": 999999, "pos": false, "label": false}
+{"kata": "goa", "frek": 999999, "pos": false, "label": true}
 {"kata": "goés", "frek": 999999, "pos": false, "label": false}
 {"kata": "goeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "goiabas", "frek": 999999, "pos": false, "label": false}
@@ -2267,7 +2267,7 @@
 {"kata": "graxa", "frek": 999999, "pos": false, "label": false}
 {"kata": "grega", "frek": 999999, "pos": false, "label": false}
 {"kata": "gregu", "frek": 999999, "pos": false, "label": false}
-{"kata": "grésia", "frek": 999999, "pos": false, "label": false}
+{"kata": "grésia", "frek": 999999, "pos": false, "label": true}
 {"kata": "greve", "frek": 999999, "pos": false, "label": false}
 {"kata": "grua", "frek": 999999, "pos": false, "label": false}
 {"kata": "grupu", "frek": 999999, "pos": false, "label": false}
@@ -2646,10 +2646,10 @@
 {"kata": "ida ne'e mazi", "frek": 999999, "pos": false, "label": false}
 {"kata": "ida seluk", "frek": 999999, "pos": false, "label": false}
 {"kata": "ida-idak", "frek": 999999, "pos": false, "label": false}
-{"kata": "idade besi nian", "frek": 999999, "pos": false, "label": false}
-{"kata": "idade bronze nian", "frek": 999999, "pos": false, "label": false}
-{"kata": "idade fatuk nian", "frek": 999999, "pos": false, "label": false}
-{"kata": "idade média", "frek": 999999, "pos": false, "label": false}
+{"kata": "idade besi nian", "frek": 999999, "pos": false, "label": true}
+{"kata": "idade bronze nian", "frek": 999999, "pos": false, "label": true}
+{"kata": "idade fatuk nian", "frek": 999999, "pos": false, "label": true}
+{"kata": "idade média", "frek": 999999, "pos": false, "label": true}
 {"kata": "idalaka", "frek": 999999, "pos": false, "label": false}
 {"kata": "ide ne'e", "frek": 999999, "pos": false, "label": false}
 {"kata": "ide ne'e ba", "frek": 999999, "pos": false, "label": false}
@@ -2713,7 +2713,7 @@
 {"kata": "ilójika", "frek": 999999, "pos": false, "label": false}
 {"kata": "ilójiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "iluminasaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "iluminizmu", "frek": 999999, "pos": false, "label": false}
+{"kata": "iluminizmu", "frek": 999999, "pos": false, "label": true}
 {"kata": "ilustrasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "imajen", "frek": 999999, "pos": false, "label": false}
 {"kata": "imajina", "frek": 999999, "pos": false, "label": false}
@@ -2782,9 +2782,9 @@
 {"kata": "indestrutivel", "frek": 999999, "pos": false, "label": false}
 {"kata": "indeterminada", "frek": 999999, "pos": false, "label": false}
 {"kata": "indeterminadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "índia", "frek": 999999, "pos": false, "label": false}
+{"kata": "índia", "frek": 999999, "pos": false, "label": true}
 {"kata": "indiana", "frek": 999999, "pos": false, "label": false}
-{"kata": "indianu", "frek": 999999, "pos": false, "label": false}
+{"kata": "indianu", "frek": 999999, "pos": false, "label": true}
 {"kata": "indíjena", "frek": 999999, "pos": false, "label": false}
 {"kata": "indika", "frek": 999999, "pos": false, "label": false}
 {"kata": "indikasaun", "frek": 999999, "pos": false, "label": false}
@@ -2828,9 +2828,9 @@
 {"kata": "infraestrutura", "frek": 999999, "pos": false, "label": false}
 {"kata": "infundada", "frek": 999999, "pos": false, "label": false}
 {"kata": "infundadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "inglatera", "frek": 999999, "pos": false, "label": false}
-{"kata": "inglaterra", "frek": 999999, "pos": false, "label": false}
-{"kata": "inglés", "frek": 999999, "pos": false, "label": false}
+{"kata": "inglatera", "frek": 999999, "pos": false, "label": true}
+{"kata": "inglaterra", "frek": 999999, "pos": false, "label": true}
+{"kata": "inglés", "frek": 999999, "pos": false, "label": true}
 {"kata": "inglésa", "frek": 999999, "pos": false, "label": false}
 {"kata": "inimiga", "frek": 999999, "pos": false, "label": false}
 {"kata": "inimigu", "frek": 999999, "pos": false, "label": false}
@@ -2938,15 +2938,15 @@
 {"kata": "ipokrítika", "frek": 999999, "pos": false, "label": false}
 {"kata": "ipokrítiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "ipokrizia", "frek": 999999, "pos": false, "label": false}
-{"kata": "irake", "frek": 999999, "pos": false, "label": false}
+{"kata": "irake", "frek": 999999, "pos": false, "label": true}
 {"kata": "irakiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "irakianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "iraniana", "frek": 999999, "pos": false, "label": false}
 {"kata": "iranianu", "frek": 999999, "pos": false, "label": false}
-{"kata": "iraun", "frek": 999999, "pos": false, "label": false}
-{"kata": "irlanda", "frek": 999999, "pos": false, "label": false}
-{"kata": "irlanda leten", "frek": 999999, "pos": false, "label": false}
-{"kata": "irlanda norte", "frek": 999999, "pos": false, "label": false}
+{"kata": "iraun", "frek": 999999, "pos": false, "label": true}
+{"kata": "irlanda", "frek": 999999, "pos": false, "label": true}
+{"kata": "irlanda leten", "frek": 999999, "pos": false, "label": true}
+{"kata": "irlanda norte", "frek": 999999, "pos": false, "label": true}
 {"kata": "irlandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "irlandeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "irmán", "frek": 999999, "pos": false, "label": false}
@@ -2980,12 +2980,12 @@
 {"kata": "istóriku", "frek": 999999, "pos": false, "label": false}
 {"kata": "ita nia", "frek": 999999, "pos": false, "label": false}
 {"kata": "ita nian", "frek": 999999, "pos": false, "label": false}
-{"kata": "ita-boot", "frek": 999999, "pos": false, "label": false}
-{"kata": "ita-na'i", "frek": 999999, "pos": false, "label": false}
+{"kata": "ita-boot", "frek": 999999, "pos": false, "label": true}
+{"kata": "ita-na'i", "frek": 999999, "pos": false, "label": true}
 {"kata": "ita-na’i", "frek": 999999, "pos": false, "label": false}
 {"kata": "ita-nia", "frek": 999999, "pos": false, "label": false}
 {"kata": "ita-nian", "frek": 999999, "pos": false, "label": false}
-{"kata": "itália", "frek": 999999, "pos": false, "label": false}
+{"kata": "itália", "frek": 999999, "pos": false, "label": true}
 {"kata": "italiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "italianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "itineráriu", "frek": 999999, "pos": false, "label": false}
@@ -2996,29 +2996,29 @@
 {"kata": "izlámiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "izlandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "izlandeza", "frek": 999999, "pos": false, "label": false}
-{"kata": "izlándia", "frek": 999999, "pos": false, "label": false}
-{"kata": "izlaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "izlándia", "frek": 999999, "pos": false, "label": true}
+{"kata": "izlaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "izola", "frek": 999999, "pos": false, "label": false}
 {"kata": "izolada", "frek": 999999, "pos": false, "label": false}
 {"kata": "izoladu", "frek": 999999, "pos": false, "label": false}
 {"kata": "izraél", "frek": 999999, "pos": false, "label": false}
 {"kata": "izraelita", "frek": 999999, "pos": false, "label": false}
-{"kata": "jakarta", "frek": 999999, "pos": false, "label": false}
-{"kata": "jamaika", "frek": 999999, "pos": false, "label": false}
+{"kata": "jakarta", "frek": 999999, "pos": false, "label": true}
+{"kata": "jamaika", "frek": 999999, "pos": false, "label": true}
 {"kata": "jamaikana", "frek": 999999, "pos": false, "label": false}
 {"kata": "jamaikanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "jambata", "frek": 999999, "pos": false, "label": false}
 {"kata": "jambua", "frek": 999999, "pos": false, "label": false}
-{"kata": "janeiru", "frek": 999999, "pos": false, "label": false}
+{"kata": "janeiru", "frek": 999999, "pos": false, "label": true}
 {"kata": "janela", "frek": 999999, "pos": false, "label": false}
 {"kata": "jantar", "frek": 999999, "pos": false, "label": false}
-{"kata": "japaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "japaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "japonés", "frek": 999999, "pos": false, "label": false}
 {"kata": "japoneza", "frek": 999999, "pos": false, "label": false}
 {"kata": "jardín", "frek": 999999, "pos": false, "label": false}
 {"kata": "jardineira", "frek": 999999, "pos": false, "label": false}
 {"kata": "jardineiru", "frek": 999999, "pos": false, "label": false}
-{"kata": "java", "frek": 999999, "pos": false, "label": false}
+{"kata": "java", "frek": 999999, "pos": false, "label": true}
 {"kata": "javanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "javaneza", "frek": 999999, "pos": false, "label": false}
 {"kata": "jeitu", "frek": 999999, "pos": false, "label": false}
@@ -3063,7 +3063,7 @@
 {"kata": "jogu", "frek": 999999, "pos": false, "label": false}
 {"kata": "jókei", "frek": 999999, "pos": false, "label": false}
 {"kata": "jordana", "frek": 999999, "pos": false, "label": false}
-{"kata": "jordánia", "frek": 999999, "pos": false, "label": false}
+{"kata": "jordánia", "frek": 999999, "pos": false, "label": true}
 {"kata": "jordanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "jornál", "frek": 999999, "pos": false, "label": false}
 {"kata": "jornalista", "frek": 999999, "pos": false, "label": false}
@@ -3072,14 +3072,14 @@
 {"kata": "judisiál", "frek": 999999, "pos": false, "label": false}
 {"kata": "judu", "frek": 999999, "pos": false, "label": false}
 {"kata": "jugoslava", "frek": 999999, "pos": false, "label": false}
-{"kata": "jugoslávia", "frek": 999999, "pos": false, "label": false}
+{"kata": "jugoslávia", "frek": 999999, "pos": false, "label": true}
 {"kata": "jugoslavu", "frek": 999999, "pos": false, "label": false}
 {"kata": "juis", "frek": 999999, "pos": false, "label": false}
 {"kata": "julga", "frek": 999999, "pos": false, "label": false}
 {"kata": "julgamentu", "frek": 999999, "pos": false, "label": false}
-{"kata": "jullu", "frek": 999999, "pos": false, "label": false}
+{"kata": "jullu", "frek": 999999, "pos": false, "label": true}
 {"kata": "junta", "frek": 999999, "pos": false, "label": false}
-{"kata": "juñu", "frek": 999999, "pos": false, "label": false}
+{"kata": "juñu", "frek": 999999, "pos": false, "label": true}
 {"kata": "jura", "frek": 999999, "pos": false, "label": false}
 {"kata": "jurada", "frek": 999999, "pos": false, "label": false}
 {"kata": "juradu", "frek": 999999, "pos": false, "label": false}
@@ -3097,7 +3097,7 @@
 {"kata": "ka'ut", "frek": 999999, "pos": false, "label": false}
 {"kata": "kaan", "frek": 999999, "pos": false, "label": false}
 {"kata": "kaan-teen", "frek": 999999, "pos": false, "label": false}
-{"kata": "kab ferde", "frek": 999999, "pos": false, "label": false}
+{"kata": "kab ferde", "frek": 999999, "pos": false, "label": true}
 {"kata": "kabaas", "frek": 999999, "pos": false, "label": false}
 {"kata": "kabala", "frek": 999999, "pos": false, "label": false}
 {"kata": "kabas", "frek": 999999, "pos": false, "label": false}
@@ -3124,7 +3124,7 @@
 {"kata": "kabun-teek", "frek": 999999, "pos": false, "label": false}
 {"kata": "kabun-teen", "frek": 999999, "pos": false, "label": false}
 {"kata": "kabura", "frek": 999999, "pos": false, "label": false}
-{"kata": "kabuverde", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabuverde", "frek": 999999, "pos": false, "label": true}
 {"kata": "kabuverdiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "kabuverdianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kadadak", "frek": 999999, "pos": false, "label": false}
@@ -3223,8 +3223,8 @@
 {"kata": "kamarada", "frek": 999999, "pos": false, "label": false}
 {"kata": "kamarua", "frek": 999999, "pos": false, "label": false}
 {"kata": "kambate", "frek": 999999, "pos": false, "label": false}
-{"kata": "kamberra", "frek": 999999, "pos": false, "label": false}
-{"kata": "kamboja", "frek": 999999, "pos": false, "label": false}
+{"kata": "kamberra", "frek": 999999, "pos": false, "label": true}
+{"kata": "kamboja", "frek": 999999, "pos": false, "label": true}
 {"kata": "kambojana", "frek": 999999, "pos": false, "label": false}
 {"kata": "kambojanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kameli", "frek": 999999, "pos": false, "label": false}
@@ -3244,7 +3244,7 @@
 {"kata": "kamudi", "frek": 999999, "pos": false, "label": false}
 {"kata": "kamuflajen", "frek": 999999, "pos": false, "label": false}
 {"kata": "kan", "frek": 999999, "pos": false, "label": false}
-{"kata": "kanadá", "frek": 999999, "pos": false, "label": false}
+{"kata": "kanadá", "frek": 999999, "pos": false, "label": true}
 {"kata": "kanadianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kanál", "frek": 999999, "pos": false, "label": false}
 {"kata": "káñamu", "frek": 999999, "pos": false, "label": false}
@@ -3392,7 +3392,7 @@
 {"kata": "keleur ona", "frek": 999999, "pos": false, "label": false}
 {"kata": "kelu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kemak", "frek": 999999, "pos": false, "label": false}
-{"kata": "kénia", "frek": 999999, "pos": false, "label": false}
+{"kata": "kénia", "frek": 999999, "pos": false, "label": true}
 {"kata": "keniana", "frek": 999999, "pos": false, "label": false}
 {"kata": "kenianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kepena", "frek": 999999, "pos": false, "label": false}
@@ -3533,7 +3533,7 @@
 {"kata": "koleta", "frek": 999999, "pos": false, "label": false}
 {"kata": "kolete", "frek": 999999, "pos": false, "label": false}
 {"kata": "koloka", "frek": 999999, "pos": false, "label": false}
-{"kata": "kolómbia", "frek": 999999, "pos": false, "label": false}
+{"kata": "kolómbia", "frek": 999999, "pos": false, "label": true}
 {"kata": "kolombiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "kolombianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kolónia", "frek": 999999, "pos": false, "label": false}
@@ -3625,11 +3625,11 @@
 {"kata": "konsagrada", "frek": 999999, "pos": false, "label": false}
 {"kata": "konsagradu", "frek": 999999, "pos": false, "label": false}
 {"kata": "konsagrasaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "konseisaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "konseisaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "konseitu", "frek": 999999, "pos": false, "label": false}
 {"kata": "konsekuénsia", "frek": 999999, "pos": false, "label": false}
 {"kata": "konselleiru", "frek": 999999, "pos": false, "label": false}
-{"kata": "konsellu", "frek": 999999, "pos": false, "label": false}
+{"kata": "konsellu", "frek": 999999, "pos": false, "label": true}
 {"kata": "konsellu-funu", "frek": 999999, "pos": false, "label": false}
 {"kata": "konselludegerra", "frek": 999999, "pos": false, "label": false}
 {"kata": "konsensu", "frek": 999999, "pos": false, "label": false}
@@ -3719,10 +3719,10 @@
 {"kata": "kore", "frek": 999999, "pos": false, "label": false}
 {"kata": "koreana", "frek": 999999, "pos": false, "label": false}
 {"kata": "koreanu", "frek": 999999, "pos": false, "label": false}
-{"kata": "koreia", "frek": 999999, "pos": false, "label": false}
-{"kata": "koreia kraik", "frek": 999999, "pos": false, "label": false}
-{"kata": "koreia leten", "frek": 999999, "pos": false, "label": false}
-{"kata": "koreia súl", "frek": 999999, "pos": false, "label": false}
+{"kata": "koreia", "frek": 999999, "pos": false, "label": true}
+{"kata": "koreia kraik", "frek": 999999, "pos": false, "label": true}
+{"kata": "koreia leten", "frek": 999999, "pos": false, "label": true}
+{"kata": "koreia súl", "frek": 999999, "pos": false, "label": true}
 {"kata": "korkundu", "frek": 999999, "pos": false, "label": false}
 {"kata": "koroa", "frek": 999999, "pos": false, "label": false}
 {"kata": "koronél", "frek": 999999, "pos": false, "label": false}
@@ -3749,7 +3749,7 @@
 {"kata": "kosar-been", "frek": 999999, "pos": false, "label": false}
 {"kata": "kosok", "frek": 999999, "pos": false, "label": false}
 {"kata": "kosok-oan", "frek": 999999, "pos": false, "label": false}
-{"kata": "kostarrika", "frek": 999999, "pos": false, "label": false}
+{"kata": "kostarrika", "frek": 999999, "pos": false, "label": true}
 {"kata": "kostarrikeña", "frek": 999999, "pos": false, "label": false}
 {"kata": "kostarrikeñu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kosteleta", "frek": 999999, "pos": false, "label": false}
@@ -3762,7 +3762,7 @@
 {"kata": "kotu kotuk", "frek": 999999, "pos": false, "label": false}
 {"kata": "kotuk-ruin", "frek": 999999, "pos": false, "label": false}
 {"kata": "kou'us", "frek": 999999, "pos": false, "label": false}
-{"kata": "koweit", "frek": 999999, "pos": false, "label": false}
+{"kata": "koweit", "frek": 999999, "pos": false, "label": true}
 {"kata": "koweitiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "koweitianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "koziñeira", "frek": 999999, "pos": false, "label": false}
@@ -3788,11 +3788,11 @@
 {"kata": "kristál", "frek": 999999, "pos": false, "label": false}
 {"kata": "kristaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "kristianizmu", "frek": 999999, "pos": false, "label": false}
-{"kata": "kristu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kristu", "frek": 999999, "pos": false, "label": true}
 {"kata": "kritériu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kritika", "frek": 999999, "pos": false, "label": false}
 {"kata": "krítiku", "frek": 999999, "pos": false, "label": false}
-{"kata": "kroásia", "frek": 999999, "pos": false, "label": false}
+{"kata": "kroásia", "frek": 999999, "pos": false, "label": true}
 {"kata": "kroat", "frek": 999999, "pos": false, "label": false}
 {"kata": "kroata", "frek": 999999, "pos": false, "label": false}
 {"kata": "kroʼat", "frek": 999999, "pos": false, "label": false}
@@ -3800,9 +3800,9 @@
 {"kata": "krueldade", "frek": 999999, "pos": false, "label": false}
 {"kata": "krukut", "frek": 999999, "pos": false, "label": false}
 {"kata": "krús", "frek": 999999, "pos": false, "label": false}
-{"kata": "krús mean", "frek": 999999, "pos": false, "label": false}
+{"kata": "krús mean", "frek": 999999, "pos": false, "label": true}
 {"kata": "krusta", "frek": 999999, "pos": false, "label": false}
-{"kata": "kruzada", "frek": 999999, "pos": false, "label": false}
+{"kata": "kruzada", "frek": 999999, "pos": false, "label": true}
 {"kata": "kruzeiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "ktodan", "frek": 999999, "pos": false, "label": false}
 {"kata": "ku'u", "frek": 999999, "pos": false, "label": false}
@@ -3864,7 +3864,7 @@
 {"kata": "kuñadu", "frek": 999999, "pos": false, "label": false}
 {"kata": "kunir", "frek": 999999, "pos": false, "label": false}
 {"kata": "kunus", "frek": 999999, "pos": false, "label": false}
-{"kata": "kupan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kupan", "frek": 999999, "pos": false, "label": true}
 {"kata": "kupaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "kura", "frek": 999999, "pos": false, "label": false}
 {"kata": "kurakuran", "frek": 999999, "pos": false, "label": false}
@@ -3881,7 +3881,7 @@
 {"kata": "kusta", "frek": 999999, "pos": false, "label": false}
 {"kata": "kutun", "frek": 999999, "pos": false, "label": false}
 {"kata": "kuus", "frek": 999999, "pos": false, "label": false}
-{"kata": "kuwait", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuwait", "frek": 999999, "pos": false, "label": true}
 {"kata": "kuʼu", "frek": 999999, "pos": false, "label": false}
 {"kata": "la bele", "frek": 999999, "pos": false, "label": false}
 {"kata": "la buat ida", "frek": 999999, "pos": false, "label": false}
@@ -4012,7 +4012,7 @@
 {"kata": "latu", "frek": 999999, "pos": false, "label": false}
 {"kata": "lau", "frek": 999999, "pos": false, "label": false}
 {"kata": "lauarik", "frek": 999999, "pos": false, "label": false}
-{"kata": "laus", "frek": 999999, "pos": false, "label": false}
+{"kata": "laus", "frek": 999999, "pos": false, "label": true}
 {"kata": "lautiana", "frek": 999999, "pos": false, "label": false}
 {"kata": "lautianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "lavatóriu", "frek": 999999, "pos": false, "label": false}
@@ -4058,7 +4058,7 @@
 {"kata": "lesun", "frek": 999999, "pos": false, "label": false}
 {"kata": "let", "frek": 999999, "pos": false, "label": false}
 {"kata": "leten", "frek": 999999, "pos": true, "label": false}
-{"kata": "letónia", "frek": 999999, "pos": false, "label": false}
+{"kata": "letónia", "frek": 999999, "pos": false, "label": true}
 {"kata": "letra", "frek": 999999, "pos": false, "label": false}
 {"kata": "leʼu", "frek": 999999, "pos": false, "label": false}
 {"kata": "leʼuk", "frek": 999999, "pos": false, "label": false}
@@ -4084,13 +4084,13 @@
 {"kata": "lian-laek", "frek": 999999, "pos": false, "label": false}
 {"kata": "libanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "libaneza", "frek": 999999, "pos": false, "label": false}
-{"kata": "líbanu", "frek": 999999, "pos": false, "label": false}
+{"kata": "líbanu", "frek": 999999, "pos": false, "label": true}
 {"kata": "libera", "frek": 999999, "pos": false, "label": false}
 {"kata": "liberasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "liberdade", "frek": 999999, "pos": false, "label": false}
 {"kata": "liberta", "frek": 999999, "pos": false, "label": false}
 {"kata": "libertasaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "líbia", "frek": 999999, "pos": false, "label": false}
+{"kata": "líbia", "frek": 999999, "pos": false, "label": true}
 {"kata": "líbiu", "frek": 999999, "pos": false, "label": false}
 {"kata": "libra", "frek": 999999, "pos": false, "label": false}
 {"kata": "libru", "frek": 999999, "pos": false, "label": false}
@@ -4147,7 +4147,7 @@
 {"kata": "lisensiatura", "frek": 999999, "pos": false, "label": false}
 {"kata": "liseu", "frek": 999999, "pos": false, "label": false}
 {"kata": "lista", "frek": 999999, "pos": false, "label": false}
-{"kata": "listenstaina", "frek": 999999, "pos": false, "label": false}
+{"kata": "listenstaina", "frek": 999999, "pos": false, "label": true}
 {"kata": "lita", "frek": 999999, "pos": false, "label": false}
 {"kata": "literál", "frek": 999999, "pos": false, "label": false}
 {"kata": "literalmente", "frek": 999999, "pos": false, "label": false}
@@ -4169,7 +4169,7 @@
 {"kata": "liurai-feto", "frek": 999999, "pos": false, "label": false}
 {"kata": "liurai-feto-oan", "frek": 999999, "pos": false, "label": false}
 {"kata": "liurai-oan", "frek": 999999, "pos": false, "label": false}
-{"kata": "liurai-oan ki’ik", "frek": 999999, "pos": false, "label": false}
+{"kata": "liurai-oan ki’ik", "frek": 999999, "pos": false, "label": true}
 {"kata": "liután", "frek": 999999, "pos": false, "label": false}
 {"kata": "liutiha", "frek": 999999, "pos": false, "label": false}
 {"kata": "livraria", "frek": 999999, "pos": false, "label": false}
@@ -4180,7 +4180,7 @@
 {"kata": "livru", "frek": 999999, "pos": false, "label": false}
 {"kata": "livru-xeke", "frek": 999999, "pos": false, "label": false}
 {"kata": "lixu", "frek": 999999, "pos": false, "label": false}
-{"kata": "lizboa", "frek": 999999, "pos": false, "label": false}
+{"kata": "lizboa", "frek": 999999, "pos": false, "label": true}
 {"kata": "liʼur", "frek": 999999, "pos": false, "label": false}
 {"kata": "lohi", "frek": 999999, "pos": false, "label": false}
 {"kata": "loiru", "frek": 999999, "pos": false, "label": false}
@@ -4203,7 +4203,7 @@
 {"kata": "loloos", "frek": 999999, "pos": false, "label": false}
 {"kata": "lolur", "frek": 999999, "pos": false, "label": false}
 {"kata": "lona", "frek": 999999, "pos": false, "label": false}
-{"kata": "londres", "frek": 999999, "pos": false, "label": false}
+{"kata": "londres", "frek": 999999, "pos": false, "label": true}
 {"kata": "longar", "frek": 999999, "pos": false, "label": false}
 {"kata": "look", "frek": 999999, "pos": false, "label": false}
 {"kata": "loos", "frek": 999999, "pos": false, "label": false}
@@ -4265,7 +4265,7 @@
 {"kata": "luun", "frek": 999999, "pos": false, "label": false}
 {"kata": "luun turu", "frek": 999999, "pos": false, "label": false}
 {"kata": "luvas", "frek": 999999, "pos": false, "label": false}
-{"kata": "luxemburgu", "frek": 999999, "pos": false, "label": false}
+{"kata": "luxemburgu", "frek": 999999, "pos": false, "label": true}
 {"kata": "luxu", "frek": 999999, "pos": false, "label": false}
 {"kata": "luxuoza", "frek": 999999, "pos": false, "label": false}
 {"kata": "luxuozu", "frek": 999999, "pos": false, "label": false}
@@ -4276,7 +4276,7 @@
 {"kata": "luzofobia", "frek": 999999, "pos": false, "label": false}
 {"kata": "luzofonia", "frek": 999999, "pos": false, "label": false}
 {"kata": "maas", "frek": 999999, "pos": false, "label": false}
-{"kata": "madagaskar", "frek": 999999, "pos": false, "label": false}
+{"kata": "madagaskar", "frek": 999999, "pos": false, "label": true}
 {"kata": "madre", "frek": 999999, "pos": false, "label": false}
 {"kata": "madura", "frek": 999999, "pos": false, "label": false}
 {"kata": "madureza", "frek": 999999, "pos": false, "label": false}
@@ -4293,7 +4293,7 @@
 {"kata": "main-kolu", "frek": 999999, "pos": false, "label": false}
 {"kata": "maioria", "frek": 999999, "pos": false, "label": false}
 {"kata": "mais", "frek": 999999, "pos": false, "label": false}
-{"kata": "maiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "maiu", "frek": 999999, "pos": false, "label": true}
 {"kata": "maizumenus", "frek": 999999, "pos": false, "label": false}
 {"kata": "majia", "frek": 999999, "pos": false, "label": false}
 {"kata": "májika", "frek": 999999, "pos": false, "label": false}
@@ -4304,8 +4304,8 @@
 {"kata": "makaer", "frek": 999999, "pos": false, "label": false}
 {"kata": "makaku", "frek": 999999, "pos": false, "label": false}
 {"kata": "makalero", "frek": 999999, "pos": false, "label": false}
-{"kata": "makasár", "frek": 999999, "pos": false, "label": false}
-{"kata": "makau", "frek": 999999, "pos": false, "label": false}
+{"kata": "makasár", "frek": 999999, "pos": false, "label": true}
+{"kata": "makau", "frek": 999999, "pos": false, "label": true}
 {"kata": "makaʼas", "frek": 999999, "pos": false, "label": false}
 {"kata": "makdadi", "frek": 999999, "pos": false, "label": false}
 {"kata": "makdunik", "frek": 999999, "pos": false, "label": false}
@@ -4350,13 +4350,13 @@
 {"kata": "malisan", "frek": 999999, "pos": false, "label": false}
 {"kata": "malkriada", "frek": 999999, "pos": false, "label": false}
 {"kata": "malkriadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "malta", "frek": 999999, "pos": false, "label": false}
+{"kata": "malta", "frek": 999999, "pos": false, "label": true}
 {"kata": "malte", "frek": 999999, "pos": false, "label": false}
 {"kata": "maltés", "frek": 999999, "pos": false, "label": false}
 {"kata": "malteza", "frek": 999999, "pos": false, "label": false}
 {"kata": "malu", "frek": 999999, "pos": false, "label": false}
 {"kata": "maluk", "frek": 999999, "pos": false, "label": false}
-{"kata": "maluku", "frek": 999999, "pos": false, "label": false}
+{"kata": "maluku", "frek": 999999, "pos": false, "label": true}
 {"kata": "malus", "frek": 999999, "pos": false, "label": false}
 {"kata": "malus tahan", "frek": 999999, "pos": false, "label": false}
 {"kata": "mama", "frek": 999999, "pos": false, "label": false}
@@ -4418,11 +4418,11 @@
 {"kata": "mariñeiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "marka", "frek": 999999, "pos": false, "label": false}
 {"kata": "markadór", "frek": 999999, "pos": false, "label": false}
-{"kata": "maromak", "frek": 999999, "pos": false, "label": false}
+{"kata": "maromak", "frek": 999999, "pos": false, "label": true}
 {"kata": "marrokina", "frek": 999999, "pos": false, "label": false}
 {"kata": "marrokinu", "frek": 999999, "pos": false, "label": false}
-{"kata": "marrokus", "frek": 999999, "pos": false, "label": false}
-{"kata": "marsu", "frek": 999999, "pos": false, "label": false}
+{"kata": "marrokus", "frek": 999999, "pos": false, "label": true}
+{"kata": "marsu", "frek": 999999, "pos": false, "label": true}
 {"kata": "martelu", "frek": 999999, "pos": false, "label": false}
 {"kata": "martir", "frek": 999999, "pos": false, "label": false}
 {"kata": "mas", "frek": 999999, "pos": true, "label": false}
@@ -4481,7 +4481,7 @@
 {"kata": "me'ar", "frek": 999999, "pos": false, "label": false}
 {"kata": "meak", "frek": 999999, "pos": false, "label": false}
 {"kata": "mean", "frek": 999999, "pos": true, "label": false}
-{"kata": "meda", "frek": 999999, "pos": false, "label": false}
+{"kata": "meda", "frek": 999999, "pos": false, "label": true}
 {"kata": "medalla", "frek": 999999, "pos": false, "label": false}
 {"kata": "medievál", "frek": 999999, "pos": false, "label": false}
 {"kata": "médika", "frek": 999999, "pos": false, "label": false}
@@ -4545,7 +4545,7 @@
 {"kata": "metru", "frek": 999999, "pos": false, "label": false}
 {"kata": "mexikana", "frek": 999999, "pos": false, "label": false}
 {"kata": "mexikanu", "frek": 999999, "pos": false, "label": false}
-{"kata": "méxiku", "frek": 999999, "pos": false, "label": false}
+{"kata": "méxiku", "frek": 999999, "pos": false, "label": true}
 {"kata": "meza", "frek": 999999, "pos": false, "label": false}
 {"kata": "meziña", "frek": 999999, "pos": false, "label": false}
 {"kata": "meʼar", "frek": 999999, "pos": false, "label": false}
@@ -4596,7 +4596,7 @@
 {"kata": "monetária", "frek": 999999, "pos": false, "label": false}
 {"kata": "monetáriu", "frek": 999999, "pos": false, "label": false}
 {"kata": "mongól", "frek": 999999, "pos": false, "label": false}
-{"kata": "mongólia", "frek": 999999, "pos": false, "label": false}
+{"kata": "mongólia", "frek": 999999, "pos": false, "label": true}
 {"kata": "monok", "frek": 999999, "pos": false, "label": false}
 {"kata": "monopóliu", "frek": 999999, "pos": false, "label": false}
 {"kata": "monótona", "frek": 999999, "pos": false, "label": false}
@@ -4616,7 +4616,7 @@
 {"kata": "morun", "frek": 999999, "pos": false, "label": false}
 {"kata": "mosambikana", "frek": 999999, "pos": false, "label": false}
 {"kata": "mosambikanu", "frek": 999999, "pos": false, "label": false}
-{"kata": "mosambike", "frek": 999999, "pos": false, "label": false}
+{"kata": "mosambike", "frek": 999999, "pos": false, "label": true}
 {"kata": "moskiteiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "mosteiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "mostra", "frek": 999999, "pos": false, "label": false}
@@ -4647,7 +4647,7 @@
 {"kata": "mundu", "frek": 999999, "pos": false, "label": false}
 {"kata": "mundu-raiklaran", "frek": 999999, "pos": false, "label": false}
 {"kata": "mungu", "frek": 999999, "pos": false, "label": false}
-{"kata": "munike", "frek": 999999, "pos": false, "label": false}
+{"kata": "munike", "frek": 999999, "pos": false, "label": true}
 {"kata": "munisaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "munisipál", "frek": 999999, "pos": false, "label": false}
 {"kata": "munisípiu", "frek": 999999, "pos": false, "label": false}
@@ -4741,7 +4741,7 @@
 {"kata": "nasu", "frek": 999999, "pos": false, "label": false}
 {"kata": "nata", "frek": 999999, "pos": false, "label": false}
 {"kata": "natak", "frek": 999999, "pos": false, "label": false}
-{"kata": "natál", "frek": 999999, "pos": false, "label": false}
+{"kata": "natál", "frek": 999999, "pos": false, "label": true}
 {"kata": "natalidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "natar", "frek": 999999, "pos": false, "label": false}
 {"kata": "natar-naʼin", "frek": 999999, "pos": false, "label": false}
@@ -4795,7 +4795,7 @@
 {"kata": "neon-sala", "frek": 999999, "pos": false, "label": false}
 {"kata": "neozelandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "neozelandeza", "frek": 999999, "pos": false, "label": false}
-{"kata": "nepál", "frek": 999999, "pos": false, "label": false}
+{"kata": "nepál", "frek": 999999, "pos": false, "label": true}
 {"kata": "nepalés", "frek": 999999, "pos": false, "label": false}
 {"kata": "nepaleza", "frek": 999999, "pos": false, "label": false}
 {"kata": "nepotizmu", "frek": 999999, "pos": false, "label": false}
@@ -4822,7 +4822,7 @@
 {"kata": "nia arti", "frek": 999999, "pos": false, "label": false}
 {"kata": "nian", "frek": 999999, "pos": false, "label": false}
 {"kata": "nihi", "frek": 999999, "pos": false, "label": false}
-{"kata": "nijéria", "frek": 999999, "pos": false, "label": false}
+{"kata": "nijéria", "frek": 999999, "pos": false, "label": true}
 {"kata": "nijeriana", "frek": 999999, "pos": false, "label": false}
 {"kata": "nijerianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "nikel", "frek": 999999, "pos": false, "label": false}
@@ -4849,14 +4849,14 @@
 {"kata": "normál", "frek": 999999, "pos": false, "label": false}
 {"kata": "normalidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "norte", "frek": 999999, "pos": false, "label": false}
-{"kata": "noruega", "frek": 999999, "pos": false, "label": false}
+{"kata": "noruega", "frek": 999999, "pos": false, "label": true}
 {"kata": "noruegés", "frek": 999999, "pos": false, "label": false}
 {"kata": "noruegeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "nota", "frek": 999999, "pos": false, "label": false}
-{"kata": "nova zelándia", "frek": 999999, "pos": false, "label": false}
-{"kata": "novaiorke", "frek": 999999, "pos": false, "label": false}
+{"kata": "nova zelándia", "frek": 999999, "pos": false, "label": true}
+{"kata": "novaiorke", "frek": 999999, "pos": false, "label": true}
 {"kata": "novela", "frek": 999999, "pos": false, "label": false}
-{"kata": "novembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "novembru", "frek": 999999, "pos": false, "label": true}
 {"kata": "novidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "novisu", "frek": 999999, "pos": false, "label": false}
 {"kata": "nu", "frek": 999999, "pos": false, "label": false}
@@ -4945,7 +4945,7 @@
 {"kata": "okupa", "frek": 999999, "pos": false, "label": false}
 {"kata": "okupasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "Olá", "frek": 999999, "pos": false, "label": false}
-{"kata": "olanda", "frek": 999999, "pos": false, "label": false}
+{"kata": "olanda", "frek": 999999, "pos": false, "label": true}
 {"kata": "olandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "olandeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "olimpíadas", "frek": 999999, "pos": false, "label": false}
@@ -4958,7 +4958,7 @@
 {"kata": "omite", "frek": 999999, "pos": false, "label": false}
 {"kata": "ona", "frek": 999999, "pos": false, "label": false}
 {"kata": "onde", "frek": 999999, "pos": true, "label": false}
-{"kata": "onduras", "frek": 999999, "pos": false, "label": false}
+{"kata": "onduras", "frek": 999999, "pos": false, "label": true}
 {"kata": "ondureña", "frek": 999999, "pos": false, "label": false}
 {"kata": "ondureñu", "frek": 999999, "pos": false, "label": false}
 {"kata": "onra", "frek": 999999, "pos": false, "label": false}
@@ -5020,14 +5020,14 @@
 {"kata": "osan-mutin", "frek": 999999, "pos": false, "label": false}
 {"kata": "osan-rahun", "frek": 999999, "pos": false, "label": false}
 {"kata": "osan-troka", "frek": 999999, "pos": false, "label": false}
-{"kata": "oseania", "frek": 999999, "pos": false, "label": false}
+{"kata": "oseania", "frek": 999999, "pos": false, "label": true}
 {"kata": "oseanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ospedeira", "frek": 999999, "pos": false, "label": false}
 {"kata": "ospitál", "frek": 999999, "pos": false, "label": false}
 {"kata": "otas", "frek": 999999, "pos": false, "label": false}
 {"kata": "otimista", "frek": 999999, "pos": false, "label": false}
 {"kata": "outonu", "frek": 999999, "pos": false, "label": false}
-{"kata": "outubru", "frek": 999999, "pos": false, "label": false}
+{"kata": "outubru", "frek": 999999, "pos": false, "label": true}
 {"kata": "ováriu", "frek": 999999, "pos": false, "label": false}
 {"kata": "padrastu", "frek": 999999, "pos": false, "label": false}
 {"kata": "padraun", "frek": 999999, "pos": false, "label": false}
@@ -5043,28 +5043,28 @@
 {"kata": "pájina", "frek": 999999, "pos": false, "label": false}
 {"kata": "pakistanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "pakistaneza", "frek": 999999, "pos": false, "label": false}
-{"kata": "pakistaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "pakistaun", "frek": 999999, "pos": false, "label": true}
 {"kata": "pakote", "frek": 999999, "pos": false, "label": false}
 {"kata": "palavraun", "frek": 999999, "pos": false, "label": false}
-{"kata": "palestina", "frek": 999999, "pos": false, "label": false}
+{"kata": "palestina", "frek": 999999, "pos": false, "label": true}
 {"kata": "palestinu", "frek": 999999, "pos": false, "label": false}
 {"kata": "palestra", "frek": 999999, "pos": false, "label": false}
 {"kata": "palitu", "frek": 999999, "pos": false, "label": false}
 {"kata": "pallasu", "frek": 999999, "pos": false, "label": false}
 {"kata": "palmeira", "frek": 999999, "pos": false, "label": false}
-{"kata": "panamá", "frek": 999999, "pos": false, "label": false}
+{"kata": "panamá", "frek": 999999, "pos": false, "label": true}
 {"kata": "panamense", "frek": 999999, "pos": false, "label": false}
 {"kata": "papa", "frek": 999999, "pos": false, "label": false}
 {"kata": "papél", "frek": 999999, "pos": false, "label": false}
 {"kata": "papél-ijiéniku", "frek": 999999, "pos": false, "label": false}
-{"kata": "papua-giné foun", "frek": 999999, "pos": false, "label": false}
+{"kata": "papua-giné foun", "frek": 999999, "pos": false, "label": true}
 {"kata": "pár", "frek": 999999, "pos": false, "label": false}
 {"kata": "para", "frek": 999999, "pos": false, "label": false}
 {"kata": "parabriza", "frek": 999999, "pos": false, "label": false}
 {"kata": "parada", "frek": 999999, "pos": false, "label": false}
 {"kata": "paradeiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "parágrafu", "frek": 999999, "pos": false, "label": false}
-{"kata": "paraguai", "frek": 999999, "pos": false, "label": false}
+{"kata": "paraguai", "frek": 999999, "pos": false, "label": true}
 {"kata": "paraguaia", "frek": 999999, "pos": false, "label": false}
 {"kata": "paraguaiu", "frek": 999999, "pos": false, "label": false}
 {"kata": "paraízu", "frek": 999999, "pos": false, "label": false}
@@ -5077,7 +5077,7 @@
 {"kata": "parente", "frek": 999999, "pos": false, "label": false}
 {"kata": "parénteze", "frek": 999999, "pos": false, "label": false}
 {"kata": "parese", "frek": 999999, "pos": false, "label": false}
-{"kata": "parís", "frek": 999999, "pos": false, "label": false}
+{"kata": "parís", "frek": 999999, "pos": false, "label": true}
 {"kata": "parke", "frek": 999999, "pos": false, "label": false}
 {"kata": "parlamentar", "frek": 999999, "pos": false, "label": false}
 {"kata": "parlamentária", "frek": 999999, "pos": false, "label": false}
@@ -5106,10 +5106,10 @@
 {"kata": "paseiu", "frek": 999999, "pos": false, "label": false}
 {"kata": "pasiénsia", "frek": 999999, "pos": false, "label": false}
 {"kata": "pasiente", "frek": 999999, "pos": false, "label": false}
-{"kata": "pasífiku", "frek": 999999, "pos": false, "label": false}
+{"kata": "pasífiku", "frek": 999999, "pos": false, "label": true}
 {"kata": "pasiva", "frek": 999999, "pos": false, "label": false}
 {"kata": "pasivu", "frek": 999999, "pos": false, "label": false}
-{"kata": "páskua", "frek": 999999, "pos": false, "label": false}
+{"kata": "páskua", "frek": 999999, "pos": false, "label": true}
 {"kata": "pasta", "frek": 999999, "pos": false, "label": false}
 {"kata": "pasta-nehan", "frek": 999999, "pos": false, "label": false}
 {"kata": "pasu", "frek": 999999, "pos": false, "label": false}
@@ -5181,7 +5181,7 @@
 {"kata": "persuade", "frek": 999999, "pos": false, "label": false}
 {"kata": "pertense", "frek": 999999, "pos": false, "label": false}
 {"kata": "pertinente", "frek": 999999, "pos": false, "label": false}
-{"kata": "peru", "frek": 999999, "pos": false, "label": false}
+{"kata": "peru", "frek": 999999, "pos": false, "label": true}
 {"kata": "peruana", "frek": 999999, "pos": false, "label": false}
 {"kata": "peruanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "peruka", "frek": 999999, "pos": false, "label": false}
@@ -5238,7 +5238,7 @@
 {"kata": "polisiamentu", "frek": 999999, "pos": false, "label": false}
 {"kata": "polítika", "frek": 999999, "pos": false, "label": false}
 {"kata": "polítiku", "frek": 999999, "pos": false, "label": false}
-{"kata": "polónia", "frek": 999999, "pos": false, "label": false}
+{"kata": "polónia", "frek": 999999, "pos": false, "label": true}
 {"kata": "poluisaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "pombu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ponta", "frek": 999999, "pos": false, "label": false}
@@ -5260,8 +5260,8 @@
 {"kata": "portatoalla", "frek": 999999, "pos": false, "label": false}
 {"kata": "portavós", "frek": 999999, "pos": false, "label": false}
 {"kata": "porteiru", "frek": 999999, "pos": false, "label": false}
-{"kata": "portu", "frek": 999999, "pos": false, "label": false}
-{"kata": "portugál", "frek": 999999, "pos": false, "label": false}
+{"kata": "portu", "frek": 999999, "pos": false, "label": true}
+{"kata": "portugál", "frek": 999999, "pos": false, "label": true}
 {"kata": "portugés", "frek": 999999, "pos": false, "label": false}
 {"kata": "portugeza", "frek": 999999, "pos": false, "label": false}
 {"kata": "posesiva", "frek": 999999, "pos": false, "label": false}
@@ -5517,8 +5517,8 @@
 {"kata": "regulár", "frek": 999999, "pos": false, "label": false}
 {"kata": "regulasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "reinu", "frek": 999999, "pos": false, "label": false}
-{"kata": "reinu naklibur", "frek": 999999, "pos": false, "label": false}
-{"kata": "reinu unidu", "frek": 999999, "pos": false, "label": false}
+{"kata": "reinu naklibur", "frek": 999999, "pos": false, "label": true}
+{"kata": "reinu unidu", "frek": 999999, "pos": false, "label": true}
 {"kata": "rejeita", "frek": 999999, "pos": false, "label": false}
 {"kata": "rejiaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "rejionál", "frek": 999999, "pos": false, "label": false}
@@ -5567,8 +5567,8 @@
 {"kata": "reprezentante", "frek": 999999, "pos": false, "label": false}
 {"kata": "reprezentasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "repúblika", "frek": 999999, "pos": false, "label": false}
-{"kata": "repúblika franseza", "frek": 999999, "pos": false, "label": false}
-{"kata": "repúblika xeka", "frek": 999999, "pos": false, "label": false}
+{"kata": "repúblika franseza", "frek": 999999, "pos": false, "label": true}
+{"kata": "repúblika xeka", "frek": 999999, "pos": false, "label": true}
 {"kata": "reputasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "reseita", "frek": 999999, "pos": false, "label": false}
 {"kata": "resenseamentu", "frek": 999999, "pos": false, "label": false}
@@ -5600,7 +5600,7 @@
 {"kata": "revista", "frek": 999999, "pos": false, "label": false}
 {"kata": "revolta", "frek": 999999, "pos": false, "label": false}
 {"kata": "revolusaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "revolusaun industriál", "frek": 999999, "pos": false, "label": false}
+{"kata": "revolusaun industriál", "frek": 999999, "pos": false, "label": true}
 {"kata": "reza", "frek": 999999, "pos": false, "label": false}
 {"kata": "rezduxaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "rezerva", "frek": 999999, "pos": false, "label": false}
@@ -5638,22 +5638,22 @@
 {"kata": "roha", "frek": 999999, "pos": false, "label": false}
 {"kata": "rohan", "frek": 999999, "pos": false, "label": false}
 {"kata": "rolu", "frek": 999999, "pos": false, "label": false}
-{"kata": "roma", "frek": 999999, "pos": false, "label": false}
-{"kata": "roman", "frek": 999999, "pos": false, "label": false}
+{"kata": "roma", "frek": 999999, "pos": false, "label": true}
+{"kata": "roman", "frek": 999999, "pos": false, "label": true}
 {"kata": "romana", "frek": 999999, "pos": false, "label": false}
 {"kata": "romanse", "frek": 999999, "pos": false, "label": false}
 {"kata": "romántika", "frek": 999999, "pos": false, "label": false}
 {"kata": "romántiku", "frek": 999999, "pos": false, "label": false}
 {"kata": "romanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "romena", "frek": 999999, "pos": false, "label": false}
-{"kata": "roménia", "frek": 999999, "pos": false, "label": false}
+{"kata": "roménia", "frek": 999999, "pos": false, "label": true}
 {"kata": "romenu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ronda", "frek": 999999, "pos": false, "label": false}
 {"kata": "roo", "frek": 999999, "pos": true, "label": false}
 {"kata": "ropa", "frek": 999999, "pos": false, "label": false}
 {"kata": "rosak", "frek": 999999, "pos": false, "label": false}
 {"kata": "rota", "frek": 999999, "pos": false, "label": false}
-{"kata": "rote", "frek": 999999, "pos": false, "label": false}
+{"kata": "rote", "frek": 999999, "pos": false, "label": true}
 {"kata": "roupa", "frek": 999999, "pos": false, "label": false}
 {"kata": "roza", "frek": 999999, "pos": false, "label": false}
 {"kata": "ruanulu", "frek": 999999, "pos": false, "label": false}
@@ -5666,7 +5666,7 @@
 {"kata": "rumah", "frek": 999999, "pos": false, "label": false}
 {"kata": "rupia", "frek": 999999, "pos": false, "label": false}
 {"kata": "rusa", "frek": 999999, "pos": false, "label": false}
-{"kata": "rúsia", "frek": 999999, "pos": false, "label": false}
+{"kata": "rúsia", "frek": 999999, "pos": false, "label": true}
 {"kata": "rusu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ruu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sá", "frek": 999999, "pos": true, "label": false}
@@ -5716,7 +5716,7 @@
 {"kata": "sanan besi", "frek": 999999, "pos": false, "label": false}
 {"kata": "sani", "frek": 999999, "pos": false, "label": false}
 {"kata": "sanolu", "frek": 999999, "pos": false, "label": false}
-{"kata": "santa", "frek": 999999, "pos": false, "label": false}
+{"kata": "santa", "frek": 999999, "pos": false, "label": true}
 {"kata": "santan", "frek": 999999, "pos": false, "label": false}
 {"kata": "santidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "santu", "frek": 999999, "pos": false, "label": false}
@@ -5748,12 +5748,12 @@
 {"kata": "sasoro", "frek": 999999, "pos": false, "label": false}
 {"kata": "sasuit", "frek": 999999, "pos": false, "label": false}
 {"kata": "satan", "frek": 999999, "pos": false, "label": false}
-{"kata": "satanas", "frek": 999999, "pos": false, "label": false}
+{"kata": "satanas", "frek": 999999, "pos": false, "label": true}
 {"kata": "satisfás", "frek": 999999, "pos": false, "label": false}
 {"kata": "satisfeita", "frek": 999999, "pos": false, "label": false}
 {"kata": "satisfeitu", "frek": 999999, "pos": false, "label": false}
-{"kata": "saun", "frek": 999999, "pos": false, "label": false}
-{"kata": "saun mariñu", "frek": 999999, "pos": false, "label": false}
+{"kata": "saun", "frek": 999999, "pos": false, "label": true}
+{"kata": "saun mariñu", "frek": 999999, "pos": false, "label": true}
 {"kata": "saʼe", "frek": 999999, "pos": false, "label": false}
 {"kata": "sebi", "frek": 999999, "pos": false, "label": false}
 {"kata": "sedé", "frek": 999999, "pos": false, "label": false}
@@ -5781,7 +5781,7 @@
 {"kata": "selae", "frek": 999999, "pos": false, "label": false}
 {"kata": "selan", "frek": 999999, "pos": false, "label": false}
 {"kata": "sele", "frek": 999999, "pos": false, "label": false}
-{"kata": "selebes", "frek": 999999, "pos": false, "label": false}
+{"kata": "selebes", "frek": 999999, "pos": false, "label": true}
 {"kata": "selebra", "frek": 999999, "pos": false, "label": false}
 {"kata": "selebrasaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "selu", "frek": 999999, "pos": false, "label": false}
@@ -5794,7 +5794,7 @@
 {"kata": "senadór", "frek": 999999, "pos": false, "label": false}
 {"kata": "senadora", "frek": 999999, "pos": false, "label": false}
 {"kata": "senadu", "frek": 999999, "pos": false, "label": false}
-{"kata": "senegál", "frek": 999999, "pos": false, "label": false}
+{"kata": "senegál", "frek": 999999, "pos": false, "label": true}
 {"kata": "senegalés", "frek": 999999, "pos": false, "label": false}
 {"kata": "senegaleza", "frek": 999999, "pos": false, "label": false}
 {"kata": "señór", "frek": 999999, "pos": false, "label": false}
@@ -5821,7 +5821,7 @@
 {"kata": "serveja", "frek": 999999, "pos": false, "label": false}
 {"kata": "serventa", "frek": 999999, "pos": false, "label": false}
 {"kata": "servente", "frek": 999999, "pos": false, "label": false}
-{"kata": "sérvia", "frek": 999999, "pos": false, "label": false}
+{"kata": "sérvia", "frek": 999999, "pos": false, "label": true}
 {"kata": "servisu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sérviu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sesarfogu", "frek": 999999, "pos": false, "label": false}
@@ -5829,7 +5829,7 @@
 {"kata": "sesta", "frek": 999999, "pos": false, "label": false}
 {"kata": "sesta-feira", "frek": 999999, "pos": false, "label": false}
 {"kata": "sestu", "frek": 999999, "pos": false, "label": false}
-{"kata": "setembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "setembru", "frek": 999999, "pos": false, "label": true}
 {"kata": "si'ak", "frek": 999999, "pos": false, "label": false}
 {"kata": "si'ik", "frek": 999999, "pos": false, "label": false}
 {"kata": "sianulu", "frek": 999999, "pos": false, "label": false}
@@ -5867,7 +5867,7 @@
 {"kata": "sindikalizmu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sindikatu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sinema", "frek": 999999, "pos": false, "label": false}
-{"kata": "singapura", "frek": 999999, "pos": false, "label": false}
+{"kata": "singapura", "frek": 999999, "pos": false, "label": true}
 {"kata": "singapurense", "frek": 999999, "pos": false, "label": false}
 {"kata": "sínika", "frek": 999999, "pos": false, "label": false}
 {"kata": "síniku", "frek": 999999, "pos": false, "label": false}
@@ -5880,7 +5880,7 @@
 {"kata": "sira-nia", "frek": 999999, "pos": false, "label": false}
 {"kata": "sira-nian", "frek": 999999, "pos": false, "label": false}
 {"kata": "sirasiʼak", "frek": 999999, "pos": false, "label": false}
-{"kata": "síria", "frek": 999999, "pos": false, "label": false}
+{"kata": "síria", "frek": 999999, "pos": false, "label": true}
 {"kata": "síriu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sirku", "frek": 999999, "pos": false, "label": false}
 {"kata": "sírkula", "frek": 999999, "pos": false, "label": false}
@@ -5974,11 +5974,11 @@
 {"kata": "sudi", "frek": 999999, "pos": false, "label": false}
 {"kata": "sueka", "frek": 999999, "pos": false, "label": false}
 {"kata": "sueku", "frek": 999999, "pos": false, "label": false}
-{"kata": "suésia", "frek": 999999, "pos": false, "label": false}
+{"kata": "suésia", "frek": 999999, "pos": false, "label": true}
 {"kata": "sufiksu", "frek": 999999, "pos": false, "label": false}
 {"kata": "suhuk", "frek": 999999, "pos": false, "label": false}
 {"kata": "sui", "frek": 999999, "pos": false, "label": false}
-{"kata": "suisa", "frek": 999999, "pos": false, "label": false}
+{"kata": "suisa", "frek": 999999, "pos": false, "label": true}
 {"kata": "suisídiu", "frek": 999999, "pos": false, "label": false}
 {"kata": "suisu", "frek": 999999, "pos": false, "label": false}
 {"kata": "sujeitu", "frek": 999999, "pos": false, "label": false}
@@ -6008,7 +6008,7 @@
 {"kata": "surat", "frek": 999999, "pos": true, "label": false}
 {"kata": "surat-tahan", "frek": 999999, "pos": false, "label": false}
 {"kata": "surik", "frek": 999999, "pos": true, "label": false}
-{"kata": "suriname", "frek": 999999, "pos": false, "label": false}
+{"kata": "suriname", "frek": 999999, "pos": false, "label": true}
 {"kata": "surpreza", "frek": 999999, "pos": false, "label": false}
 {"kata": "suru", "frek": 999999, "pos": false, "label": false}
 {"kata": "susar", "frek": 999999, "pos": false, "label": false}
@@ -6039,9 +6039,9 @@
 {"kata": "tai tetu", "frek": 999999, "pos": false, "label": false}
 {"kata": "tailandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "tailandésa", "frek": 999999, "pos": false, "label": false}
-{"kata": "tailándia", "frek": 999999, "pos": false, "label": false}
+{"kata": "tailándia", "frek": 999999, "pos": false, "label": true}
 {"kata": "tais", "frek": 999999, "pos": false, "label": false}
-{"kata": "taiwán", "frek": 999999, "pos": false, "label": false}
+{"kata": "taiwán", "frek": 999999, "pos": false, "label": true}
 {"kata": "taiwanés", "frek": 999999, "pos": false, "label": false}
 {"kata": "taiwanésa", "frek": 999999, "pos": false, "label": false}
 {"kata": "taka", "frek": 999999, "pos": true, "label": false}
@@ -6196,10 +6196,10 @@
 {"kata": "timir", "frek": 999999, "pos": false, "label": false}
 {"kata": "timis", "frek": 999999, "pos": false, "label": false}
 {"kata": "timór", "frek": 999999, "pos": false, "label": true}
-{"kata": "timór loromonu", "frek": 999999, "pos": false, "label": false}
+{"kata": "timór loromonu", "frek": 999999, "pos": false, "label": true}
 {"kata": "timór lorosa'e", "frek": 999999, "pos": false, "label": true}
-{"kata": "timór lorosaʼe", "frek": 999999, "pos": false, "label": false}
-{"kata": "timór lorosa’e", "frek": 999999, "pos": false, "label": false}
+{"kata": "timór lorosaʼe", "frek": 999999, "pos": false, "label": true}
+{"kata": "timór lorosa’e", "frek": 999999, "pos": false, "label": true}
 {"kata": "timoroan", "frek": 999999, "pos": false, "label": false}
 {"kata": "timur", "frek": 999999, "pos": false, "label": false}
 {"kata": "tinta", "frek": 999999, "pos": false, "label": false}
@@ -6224,7 +6224,7 @@
 {"kata": "tobos", "frek": 999999, "pos": true, "label": false}
 {"kata": "tohu", "frek": 999999, "pos": false, "label": false}
 {"kata": "toka", "frek": 999999, "pos": false, "label": false}
-{"kata": "tókiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tókiu", "frek": 999999, "pos": false, "label": true}
 {"kata": "toko", "frek": 999999, "pos": false, "label": false}
 {"kata": "tokodede", "frek": 999999, "pos": false, "label": false}
 {"kata": "tokon", "frek": 999999, "pos": false, "label": false}
@@ -6338,13 +6338,13 @@
 {"kata": "tuna", "frek": 999999, "pos": false, "label": false}
 {"kata": "tuni", "frek": 999999, "pos": false, "label": false}
 {"kata": "tunis", "frek": 999999, "pos": false, "label": false}
-{"kata": "tunízia", "frek": 999999, "pos": false, "label": false}
+{"kata": "tunízia", "frek": 999999, "pos": false, "label": true}
 {"kata": "tunizina", "frek": 999999, "pos": false, "label": false}
 {"kata": "tunizinu", "frek": 999999, "pos": false, "label": false}
 {"kata": "tunu", "frek": 999999, "pos": false, "label": false}
 {"kata": "turista", "frek": 999999, "pos": false, "label": false}
 {"kata": "turka", "frek": 999999, "pos": false, "label": false}
-{"kata": "turkia", "frek": 999999, "pos": false, "label": false}
+{"kata": "turkia", "frek": 999999, "pos": false, "label": true}
 {"kata": "turku", "frek": 999999, "pos": false, "label": false}
 {"kata": "turu", "frek": 999999, "pos": false, "label": false}
 {"kata": "tusan", "frek": 999999, "pos": false, "label": false}
@@ -6367,7 +6367,7 @@
 {"kata": "udan-turun", "frek": 999999, "pos": false, "label": false}
 {"kata": "ue", "frek": 999999, "pos": false, "label": false}
 {"kata": "ufak", "frek": 999999, "pos": false, "label": false}
-{"kata": "uganda", "frek": 999999, "pos": false, "label": false}
+{"kata": "uganda", "frek": 999999, "pos": false, "label": true}
 {"kata": "ugandés", "frek": 999999, "pos": false, "label": false}
 {"kata": "ugandésa", "frek": 999999, "pos": false, "label": false}
 {"kata": "uhar", "frek": 999999, "pos": false, "label": false}
@@ -6376,7 +6376,7 @@
 {"kata": "uit oan", "frek": 999999, "pos": false, "label": false}
 {"kata": "uit oan deit", "frek": 999999, "pos": false, "label": false}
 {"kata": "uitoan", "frek": 999999, "pos": false, "label": false}
-{"kata": "ukránia", "frek": 999999, "pos": false, "label": false}
+{"kata": "ukránia", "frek": 999999, "pos": false, "label": true}
 {"kata": "ukraniana", "frek": 999999, "pos": false, "label": false}
 {"kata": "ukranianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ukun", "frek": 999999, "pos": false, "label": false}
@@ -6428,9 +6428,9 @@
 {"kata": "unar", "frek": 999999, "pos": false, "label": false}
 {"kata": "úngara", "frek": 999999, "pos": false, "label": false}
 {"kata": "úngaru", "frek": 999999, "pos": false, "label": false}
-{"kata": "ungria", "frek": 999999, "pos": false, "label": false}
+{"kata": "ungria", "frek": 999999, "pos": false, "label": true}
 {"kata": "uniaun", "frek": 999999, "pos": false, "label": false}
-{"kata": "uniaun europeia", "frek": 999999, "pos": false, "label": false}
+{"kata": "uniaun europeia", "frek": 999999, "pos": false, "label": true}
 {"kata": "unidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "unidu", "frek": 999999, "pos": false, "label": false}
 {"kata": "unifika", "frek": 999999, "pos": false, "label": false}
@@ -6450,7 +6450,7 @@
 {"kata": "urjente", "frek": 999999, "pos": false, "label": false}
 {"kata": "ursiñu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ursu", "frek": 999999, "pos": false, "label": false}
-{"kata": "uruguai", "frek": 999999, "pos": false, "label": false}
+{"kata": "uruguai", "frek": 999999, "pos": false, "label": true}
 {"kata": "uti", "frek": 999999, "pos": false, "label": false}
 {"kata": "util", "frek": 999999, "pos": false, "label": false}
 {"kata": "utilidade", "frek": 999999, "pos": false, "label": false}
@@ -6475,21 +6475,21 @@
 {"kata": "vandalizmu", "frek": 999999, "pos": false, "label": false}
 {"kata": "vándalu", "frek": 999999, "pos": false, "label": false}
 {"kata": "vantajen", "frek": 999999, "pos": false, "label": false}
-{"kata": "vanuatu", "frek": 999999, "pos": false, "label": false}
+{"kata": "vanuatu", "frek": 999999, "pos": false, "label": true}
 {"kata": "vapór", "frek": 999999, "pos": false, "label": false}
 {"kata": "varanda", "frek": 999999, "pos": false, "label": false}
 {"kata": "variedade", "frek": 999999, "pos": false, "label": false}
 {"kata": "varíola", "frek": 999999, "pos": false, "label": false}
 {"kata": "varisela", "frek": 999999, "pos": false, "label": false}
 {"kata": "vasina", "frek": 999999, "pos": false, "label": false}
-{"kata": "vatikanu", "frek": 999999, "pos": false, "label": false}
+{"kata": "vatikanu", "frek": 999999, "pos": false, "label": true}
 {"kata": "veíkulu", "frek": 999999, "pos": false, "label": false}
 {"kata": "vejetariana", "frek": 999999, "pos": false, "label": false}
 {"kata": "vejetarianu", "frek": 999999, "pos": false, "label": false}
 {"kata": "vela-ignisaun", "frek": 999999, "pos": false, "label": false}
 {"kata": "velosidade", "frek": 999999, "pos": false, "label": false}
 {"kata": "venenu", "frek": 999999, "pos": false, "label": false}
-{"kata": "venezuela", "frek": 999999, "pos": false, "label": false}
+{"kata": "venezuela", "frek": 999999, "pos": false, "label": true}
 {"kata": "venezuelana", "frek": 999999, "pos": false, "label": false}
 {"kata": "venezuelanu", "frek": 999999, "pos": false, "label": false}
 {"kata": "ventuiña", "frek": 999999, "pos": false, "label": false}
@@ -6508,7 +6508,7 @@
 {"kata": "vidru", "frek": 999999, "pos": false, "label": false}
 {"kata": "vidru-tahan", "frek": 999999, "pos": false, "label": false}
 {"kata": "viela", "frek": 999999, "pos": false, "label": false}
-{"kata": "vietname", "frek": 999999, "pos": false, "label": false}
+{"kata": "vietname", "frek": 999999, "pos": false, "label": true}
 {"kata": "vietnamita", "frek": 999999, "pos": false, "label": false}
 {"kata": "vila", "frek": 999999, "pos": false, "label": false}
 {"kata": "vinga", "frek": 999999, "pos": false, "label": false}
@@ -6581,15 +6581,15 @@
 {"kata": "xeke", "frek": 999999, "pos": false, "label": false}
 {"kata": "xeku", "frek": 999999, "pos": false, "label": false}
 {"kata": "xikra", "frek": 999999, "pos": false, "label": false}
-{"kata": "xile", "frek": 999999, "pos": false, "label": false}
+{"kata": "xile", "frek": 999999, "pos": false, "label": true}
 {"kata": "xilena", "frek": 999999, "pos": false, "label": false}
 {"kata": "xilenu", "frek": 999999, "pos": false, "label": false}
-{"kata": "xina", "frek": 999999, "pos": false, "label": false}
+{"kata": "xina", "frek": 999999, "pos": false, "label": true}
 {"kata": "xina-uma", "frek": 999999, "pos": false, "label": false}
 {"kata": "xinelus", "frek": 999999, "pos": false, "label": false}
 {"kata": "xinés", "frek": 999999, "pos": false, "label": false}
 {"kata": "xinésa", "frek": 999999, "pos": false, "label": false}
-{"kata": "xipre", "frek": 999999, "pos": false, "label": false}
+{"kata": "xipre", "frek": 999999, "pos": false, "label": true}
 {"kata": "xipriota", "frek": 999999, "pos": false, "label": false}
 {"kata": "xofér", "frek": 999999, "pos": false, "label": false}
 {"kata": "xoka", "frek": 999999, "pos": false, "label": false}
@@ -6602,8 +6602,8 @@
 {"kata": "xupeta", "frek": 999999, "pos": false, "label": false}
 {"kata": "xuveiru", "frek": 999999, "pos": false, "label": false}
 {"kata": "zeladór", "frek": 999999, "pos": false, "label": false}
-{"kata": "zelándia foun", "frek": 999999, "pos": false, "label": false}
+{"kata": "zelándia foun", "frek": 999999, "pos": false, "label": true}
 {"kata": "zero", "frek": 999999, "pos": false, "label": false}
-{"kata": "zimbabué", "frek": 999999, "pos": false, "label": false}
+{"kata": "zimbabué", "frek": 999999, "pos": false, "label": true}
 {"kata": "zinku", "frek": 999999, "pos": false, "label": false}
 {"kata": "zona", "frek": 999999, "pos": false, "label": false}

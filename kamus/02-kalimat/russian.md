@@ -335,3 +335,703 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 298 | Я ненавижу кота Тома. | Ya nenavizhu kota Toma. | `12461860` |
 | 299 | Я ненавижу кошку Тома. | Ya nenavizhu koshku Toma. | `12461861` |
 | 300 | Когда Том ушёл, все дети начали плакать. | Kogda Tom ushёl, vse deti nachali plakat’. | `12467175` |
+| 301 | Осторожно! | Ostorozhno ! | `500069` |
+| 302 | Я Том. | Ya  Tom . | `3300363` |
+| 303 | Почему сейчас? | Pochemu  seychas ? | `3555260` |
+| 304 | Мам, где кошка? | Mam ,  gde  koshka ? | `5270964` |
+| 305 | Я тоже берлинец. | Ya  tozhe  berlinets . | `6543794` |
+| 306 | Добро пожаловать в Японию! | Dobro  pozhalovat’  v  Yaponiyu ! | `7107460` |
+| 307 | Какой твой номер телефона? | Kakoy  tvoy  nomer  telefona ? | `8057425` |
+| 308 | Простите, пожалуйста, где туалет? | Prostite ,  pozhaluysta ,  gde  tualet ? | `8847376` |
+| 309 | Кто его жена? | Kto  yego  zhena ? | `8949076` |
+| 310 | У него два компьютера. | U  nego  dva  komp’yutera . | `10180693` |
+| 311 | Почему она пользуется Татоэбой? | Pochemu  ona  pol’zuyet·sya  Tatoeboy ? | `13422708` |
+| 312 | Её книги интересные. | Yeyё  knigi  interesnyye . | `11875572` |
+| 313 | Мне уже семьдесят лет. | Mne  uzhe  sem’desyat  let . | `14117333` |
+| 314 | Это рог буйвола или коровы? | Eto  rog  buyvola  ili  korovy ? | `14105373` |
+| 315 | Что говорит твоя мать? | Chto  govorit  tvoya  mat’ ? | `13899870` |
+| 316 | Я комик. | Ya  komik . | `13948004` |
+| 317 | В чём разница между слоном и львом? | V  chёm  raznitsa  mezhdu  slonom  i  l’vom ? | `14099623` |
+| 318 | Сегодня 9 июля. | Segodnya   9  iyulya . | `13973219` |
+| 319 | Он всегда в своей комнате. | On  vsegda  v  svoyey  komnate . | `14049240` |
+| 320 | Отто восемь лет, а Анне десять. | Otto  vosem’  let ,  a  Anne  desyat’ . | `14071877` |
+| 321 | К сожалению, у меня нет билета. | K  sozhaleniyu ,  u  menya  net  bileta . | `14088592` |
+| 322 | По-твоему, это зелёный или синий? | Po -tvoyemu ,  eto  zelёnyy  ili  siniy ? | `14098088` |
+| 323 | Какая экзопланета ближе всего к нам? | Kakaya  ekzoplaneta  blizhe  vsego  k  nam ? | `14115881` |
+| 324 | Нас трое братьев и сестёр. | Nas  troye  brat’yev  i  sestёr . | `14115875` |
+| 325 | Сколько стоит тарелка супа в Турции? | Skol’ko  stoit  tarelka  supa  v  Turtsii ? | `14115876` |
+| 326 | У Тома карандаш и два яблока. | U  Toma  karandash  i  dva  yabloka . | `14104626` |
+| 327 | У него рак. | U  nego  rak . | `1934017` |
+| 328 | Я готова! | Ya  gotova ! | `2750928` |
+| 329 | Что значит "онкология"? | Chto  znachit   "onkologiya " ? | `5073671` |
+| 330 | Я готов! | Ya  gotov ! | `5221738` |
+| 331 | Где твой словарь? | Gde  tvoy  slovar’ ? | `6466177` |
+| 332 | Том тоже учитель? | Tom  tozhe  uchitel’ ? | `6597740` |
+| 333 | У Тома аллергия на пенициллин. | U  Toma  allergiya  na  penitsillin . | `7766538` |
+| 334 | Когда Том научился готовить пиццу? | Kogda  Tom  nauchilsya  gotovit’  pitstsu ? | `7917324` |
+| 335 | Мне двадцать восемь лет. | Mne  dvadtsat’  vosem’  let . | `8196859` |
+| 336 | Этот мужчина узбек. | Etot  muzhchina  uzbek . | `8356813` |
+| 337 | Люксембург — одна из богатейших стран мира. | Lyuksemburg   —  odna  iz  bogateyshikh  stran  mira . | `14154093` |
+| 338 | Он очень хороший человек, правда? | On  ochen’  khoroshiy  chelovek ,  pravda ? | `14154092` |
+| 339 | Почему она написала эту книгу? | Pochemu  ona  napisala  etu  knigu ? | `14154090` |
+| 340 | Этот напиток содержит алкоголь? | Etot  napitok  soderzhit  alkogol’ ? | `14154086` |
+| 341 | Это полотенце чистое. | Eto  polotentse  chistoye . | `14154085` |
+| 342 | Кто этот мужчина, который стоит рядом с Томом? | Kto  etot  muzhchina ,  kotoryy  stoit  ryadom  s  Tomom ? | `14154084` |
+| 343 | Они тоже мои друзья. | Oni  tozhe  moi  druz’ya . | `13933393` |
+| 344 | Опять снег идёт? | Opyat’  sneg  idёt ? | `14032072` |
+| 345 | Скарлатина — инфекционное заболевание. | Skarlatina   —  infektsionnoye  zabolevaniye . | `14111064` |
+| 346 | Любовь важнее денег. | Lyubov’  vazhneye  deneg . | `14132210` |
+| 347 | Здесь тоже больно, когда я нажимаю? | Zdes’  tozhe  bol’no ,  kogda  ya  nazhimayu ? | `14148387` |
+| 348 | Его убили? | Yego  ubili ? | `14148322` |
+| 349 | Её убили? | Yeyё  ubili ? | `14148323` |
+| 350 | Кто это на фото? | Kto  eto  na  foto ? | `14148324` |
+| 351 | Молоко холодное? | Moloko  kholodnoye ? | `14149412` |
+| 352 | Я не человек, я робот. | Ya  ne  chelovek ,  ya  robot . | `10003923` |
+| 353 | Вчерась? | Vcheras’ ? | `10004170` |
+| 354 | Подозреваемая - женщина европеоидной расы. | Podozrevayemaya   -  zhenshchina  yevropeoidnoy  rasy . | `10012555` |
+| 355 | Что ты ему купил? | Chto  ty  yemu  kupil ? | `10072441` |
+| 356 | У Вас трое детей. | U  Vas  troye  detey . | `10072453` |
+| 357 | У вас трое детей. | U  vas  troye  detey . | `10072482` |
+| 358 | У тебя трое детей. | U  tebya  troye  detey . | `10072485` |
+| 359 | Вау! | Vau ! | `10090925` |
+| 360 | Ты феминист? | Ty  feminist ? | `10129644` |
+| 361 | Что они нам говорят? | Chto  oni  nam  govoryat ? | `10150019` |
+| 362 | Прыгни! | Prygni ! | `10161290` |
+| 363 | У меня нет детей. | U  menya  net  detey . | `1016964` |
+| 364 | Ты говоришь по-индонезийски? | Ty  govorish’  po -indoneziyski ? | `10226982` |
+| 365 | Вы говорите по-индонезийски? | Vy  govorite  po -indoneziyski ? | `10226983` |
+| 366 | Да, я в это не верю. Ещё вопросы? | Da ,  ya  v  eto  ne  veryu .  Yeshchё  voprosy ? | `10250299` |
+| 367 | Том! | Tom ! | `10270266` |
+| 368 | Том - мужчина. | Tom   -  muzhchina . | `10311371` |
+| 369 | Она блондинка. | Ona  blondinka . | `1039738` |
+| 370 | У львиц нет гривы. | U  l’vits  net  grivy . | `10568974` |
+| 371 | У нас две собаки. | U  nas  dve  sobaki . | `10592494` |
+| 372 | Как зовут его собаку? | Kak  zovut  yego  sobaku ? | `10654384` |
+| 373 | Как зовут её собаку? | Kak  zovut  yeyё  sobaku ? | `10654385` |
+| 374 | Я рыба. | Ya  ryba . | `10684600` |
+| 375 | Это лишь провокация от него. | Eto  lish’  provokatsiya  ot  nego . | `10685296` |
+| 376 | Это лишь провокация от неё. | Eto  lish’  provokatsiya  ot  neyё . | `10685319` |
+| 377 | Что вы ему говорите? | Chto  vy  yemu  govorite ? | `10690551` |
+| 378 | Что вы ей говорите? | Chto  vy  yey  govorite ? | `10690552` |
+| 379 | Он в Париже. | On  v  Parizhe . | `10731290` |
+| 380 | «Ты где?» – «Здесь!» | « Ty  gde ? »   –   «Zdes’ ! » | `10746426` |
+| 381 | «Где ты?» – «Здесь!» | « Gde  ty ? »   –   «Zdes’ ! » | `10746427` |
+| 382 | «Где ты?» – «Тут!» | « Gde  ty ? »   –   «Tut ! » | `10746429` |
+| 383 | «Ты где?» – «Тут!» | « Ty  gde ? »   –   «Tut ! » | `10746430` |
+| 384 | У Вас есть дети? | U  Vas  yest’  deti ? | `1085759` |
+| 385 | Ку-ка-ре-ку! | Ku -ka -re -ku ! | `10925997` |
+| 386 | Он венгр? | On  vengr ? | `10978506` |
+| 387 | Неа. | Nea . | `11056889` |
+| 388 | Обращайся! | Obrashchaysya ! | `11059669` |
+| 389 | В этой комнате около тридцати человек. | V  etoy  komnate  okolo  tridtsati  chelovek . | `11102607` |
+| 390 | Согласен? | Soglasen ? | `11161431` |
+| 391 | Согласна? | Soglasna ? | `11161432` |
+| 392 | Спасибо за рекомендацию! | Spasibo  za  rekomendatsiyu ! | `11202238` |
+| 393 | Ау! | Au ! | `11215542` |
+| 394 | Уй! | Uy ! | `11215553` |
+| 395 | Пон. | Pon . | `11223787` |
+| 396 | Я в церкви. | Ya  v  tserkvi . | `11231462` |
+| 397 | Сейчас у Тома много друзей. | Seychas  u  Toma  mnogo  druzey . | `11234015` |
+| 398 | Это чашка Тома. | Eto  chashka  Toma . | `11358199` |
+| 399 | Волк живет в лесу. | Volk  zhivet  v  lesu . | `11383361` |
+| 400 | У неё нечитаемый почерк. | U  neyё  nechitayemyy  pocherk . | `11470494` |
+| 401 | Где моя старшая сестра? | Gde  moya  starshaya  sestra ? | `11482718` |
+| 402 | Почему ты хочешь изучать голландский язык? | Pochemu  ty  khochesh’  izuchat’  gollandskiy  yazyk ? | `11510355` |
+| 403 | Почему? Его здесь нет. | Pochemu ?  Yego  zdes’  net . | `11595804` |
+| 404 | У меня даже парня нет. | U  menya  dazhe  parnya  net . | `11671849` |
+| 405 | У меня и парня-то нет. | U  menya  i  parnya -to  net . | `11671885` |
+| 406 | Почему ты боишься? | Pochemu  ty  boish’sya ? | `1175816` |
+| 407 | Где мой старший брат? | Gde  moy  starshiy  brat ? | `11760704` |
+| 408 | Давно? | Davno ? | `11767093` |
+| 409 | Ты бывал за границей? | Ty  byval  za  granitsey ? | `11789282` |
+| 410 | Хочешь сигаретку? | Khochesh’  sigaretku ? | `11827450` |
+| 411 | Это внучка Тома. | Eto  vnuchka  Toma . | `11835515` |
+| 412 | Машина маленькая. | Mashina  malen’kaya . | `11835735` |
+| 413 | Поняла? | Ponyala ? | `11847968` |
+| 414 | Молоко в чашке. | Moloko  v  chashke . | `11863208` |
+| 415 | Где чашка? | Gde  chashka ? | `11863211` |
+| 416 | Как ты сегодня? | Kak  ty  segodnya ? | `1188586` |
+| 417 | Это ты, Том? | Eto  ty ,  Tom ? | `11902938` |
+| 418 | Вы все готовы? | Vy  vse  gotovy ? | `1192300` |
+| 419 | Молоко ещё есть? | Moloko  yeshchё  yest’ ? | `11923319` |
+| 420 | Россия - светское государство. | Rossiya   -  svet·skoye  gosudarstvo . | `11939309` |
+| 421 | Почему вы оба ещё не спите? | Pochemu  vy  oba  yeshchё  ne  spite ? | `11983359` |
+| 422 | Почему вы обе ещё не спите? | Pochemu  vy  obe  yeshchё  ne  spite ? | `11987487` |
+| 423 | У тебя есть отец? | U  tebya  yest’  otets ? | `12006096` |
+| 424 | Книжные магазины — это не библиотеки. | Knizhnyye  magaziny   —  eto  ne  biblioteki . | `12009548` |
+| 425 | Эта еда слишком солёная. | Eta  yeda  slishkom  solёnaya . | `12014242` |
+| 426 | Где ты завтра будешь есть? | Gde  ty  zavtra  budesh’  yest’ ? | `12025330` |
+| 427 | Почему она хочет здесь работать? | Pochemu  ona  khochet  zdes’  rabotat’ ? | `12099271` |
+| 428 | Он продаёт минералку? | On  prodayёt  mineralku ? | `12118639` |
+| 429 | Исправлено. | Ispravleno . | `12126156` |
+| 430 | Отремонтировано. | Otremontirovano . | `12126157` |
+| 431 | Привет, Том. Это я. | Privet ,  Tom .  Eto  ya . | `12134622` |
+| 432 | У него белоснежные зубы. | U  nego  belosnezhnyye  zuby . | `12138888` |
+| 433 | У неё белоснежные зубы. | U  neyё  belosnezhnyye  zuby . | `12138889` |
+| 434 | Мы ваши враги? | My  vashi  vragi ? | `12141637` |
+| 435 | Мы твои враги? | My  tvoi  vragi ? | `12141638` |
+| 436 | Салат полезнее жареной картошки. | Salat  polezneye  zharenoy  kartoshki . | `12160144` |
+| 437 | Он на рынке. | On  na  rynke . | `12167446` |
+| 438 | Аминь. | Amin’ . | `12184729` |
+| 439 | Он в парке. | On  v  parke . | `12202931` |
+| 440 | Она в парке. | Ona  v  parke . | `12202932` |
+| 441 | Вашего имени нет в списке. | Vashego  imeni  net  v  spiske . | `12249559` |
+| 442 | Который Ваш муж? | Kotoryy  Vash  muzh ? | `12260492` |
+| 443 | Где твой стул? | Gde  tvoy  stul ? | `12300642` |
+| 444 | Когда Том там был? | Kogda  Tom  tam  byl ? | `12391234` |
+| 445 | Он учитель в нашей школе. | On  uchitel’  v  nashey  shkole . | `12398419` |
+| 446 | Ну и как мы будем отсюда выбираться? | Nu  i  kak  my  budem  ot·syuda  vybirat’sya ? | `12406964` |
+| 447 | Это кость. | Eto  kost’ . | `12409272` |
+| 448 | Объединяйтесь! | Ob”yedinyaytes’ ! | `12411951` |
+| 449 | Объединитесь! | Ob”yedinites’ ! | `12411952` |
+| 450 | Книги сделаны из бумаги. | Knigi  sdelany  iz  bumagi . | `12414635` |
+| 451 | У Тома жена из России. | U  Toma  zhena  iz  Rossii . | `12423086` |
+| 452 | Том пьёт красное вино? | Tom  p’yёt  krasnoye  vino ? | `12430238` |
+| 453 | Ты знаешь этого ребёнка? | Ty  znayesh’  etogo  rebёnka ? | `12443635` |
+| 454 | Теперь я работаю здесь. | Teper’  ya  rabotayu  zdes’ . | `12470688` |
+| 455 | Привет! Куда хочешь пойти? | Privet !  Kuda  khochesh’  poyti ? | `12470689` |
+| 456 | У каждой страны есть свой флаг. | U  kazhdoy  strany  yest’  svoy  flag . | `12471329` |
+| 457 | Том не будет с нами обедать. | Tom  ne  budet  s  nami  obedat’ . | `12474101` |
+| 458 | Сейчас она дома, с семьёй. | Seychas  ona  doma ,  s  sem’yёy . | `12478960` |
+| 459 | Не ходи туда. Стой здесь. | Ne  khodi  tuda .  Stoy  zdes’ . | `12482698` |
+| 460 | Не ходите туда. Стойте здесь. | Ne  khodite  tuda .  Stoyte  zdes’ . | `12482699` |
+| 461 | Я вчера видел здесь змею. | Ya  vchera  videl  zdes’  zmeyu . | `12483140` |
+| 462 | На этот вопрос правильного ответа не существует. | Na  etot  vopros  pravil’nogo  otveta  ne  sushchestvuyet . | `12483579` |
+| 463 | Да, это мой. | Da ,  eto  moy . | `12483761` |
+| 464 | Да, это моя. | Da ,  eto  moya . | `12483768` |
+| 465 | Она начала танцевать. | Ona  nachala  tantsevat’ . | `12508110` |
+| 466 | Я женился, и у меня двое детей. | Ya  zhenilsya ,  i  u  menya  dvoye  detey . | `12508118` |
+| 467 | Люди любят говорить о своих детях. | Lyudi  lyubyat  govorit’  o  svoikh  detyakh . | `12510317` |
+| 468 | Где мои друзья? | Gde  moi  druz’ya ? | `12513481` |
+| 469 | Он не может нас забыть. | On  ne  mozhet  nas  zabyt’ . | `12535078` |
+| 470 | У меня в телефоне нет этого приложения. | U  menya  v  telefone  net  etogo  prilozheniya . | `12536551` |
+| 471 | Тебе надо остаться здесь с Томом. | Tebe  nado  ostat’sya  zdes’  s  Tomom . | `12537370` |
+| 472 | Вам надо остаться здесь с Томом. | Vam  nado  ostat’sya  zdes’  s  Tomom . | `12537372` |
+| 473 | Она знает, что она красивая. | Ona  znayet ,  chto  ona  krasivaya . | `12537568` |
+| 474 | Она знает, что она красива. | Ona  znayet ,  chto  ona  krasiva . | `12537570` |
+| 475 | Они его съели. | Oni  yego  s”yeli . | `12543285` |
+| 476 | Венгерский не индоевропейский язык. | Vengerskiy  ne  indoyevropeyskiy  yazyk . | `12546087` |
+| 477 | Мы не хотим войны. Мы хотим мира. | My  ne  khotim  voyny .  My  khotim  mira . | `12547953` |
+| 478 | Он очень любит тебя. | On  ochen’  lyubit  tebya . | `12555715` |
+| 479 | Это остров или полуостров? | Eto  ostrov  ili  poluostrov ? | `12557547` |
+| 480 | Я боялся потерять работу. | Ya  boyalsya  poteryat’  rabotu . | `12558507` |
+| 481 | Я не знал, что делать, поэтому ничего не сделал. | Ya  ne  znal ,  chto  delat’ ,  poetomu  nichego  ne  sdelal . | `12558657` |
+| 482 | У Тома есть новый план. | U  Toma  yest’  novyy  plan . | `12568671` |
+| 483 | Рыбы - водные животные. | Ryby   -  vodnyye  zhivotnyye . | `12571232` |
+| 484 | Ты купила арбуз? | Ty  kupila  arbuz ? | `12575347` |
+| 485 | Она ждёт поезд. | Ona  zhdёt  poyezd . | `12575541` |
+| 486 | Вы хотите подождать его в офисе? | Vy  khotite  podozhdat’  yego  v  ofise ? | `12576502` |
+| 487 | Вы хотите подождать её в офисе? | Vy  khotite  podozhdat’  yeyё  v  ofise ? | `12576503` |
+| 488 | Мы сидели там. | My  sideli  tam . | `12576689` |
+| 489 | До свидания, друг мой. | Do  svidaniya ,  drug  moy . | `12581071` |
+| 490 | Учите венгерский язык! | Uchite  vengerskiy  yazyk ! | `12583474` |
+| 491 | Том любит кофе. | Tom  lyubit  kofe . | `12588842` |
+| 492 | Я не хочу, чтобы они меня видели. | Ya  ne  khochu ,  chtoby  oni  menya  videli . | `12595032` |
+| 493 | Это очень интересный вопрос! | Eto  ochen’  interesnyy  vopros ! | `12597845` |
+| 494 | Он её там видел. | On  yeyё  tam  videl . | `12597988` |
+| 495 | Быть принцем не так просто. | Byt’  printsem  ne  tak  prosto . | `12618945` |
+| 496 | В ЕС 24 официальных языка. | V  YeS   2 4  ofitsial’nykh  yazyka . | `12625564` |
+| 497 | Эсперанто — простой язык. | Esperanto   —  prostoy  yazyk . | `12627890` |
+| 498 | Почему вы не хотите? | Pochemu  vy  ne  khotite ? | `12632813` |
+| 499 | Почему кровь красная? | Pochemu  krov’  krasnaya ? | `12645468` |
+| 500 | Он не мой парень! | On  ne  moy  paren’ ! | `12648196` |
+| 501 | Куда идёт этот человек? | Kuda  idёt  etot  chelovek ? | `12663199` |
+| 502 | Куда идёт этот мужчина? | Kuda  idёt  etot  muzhchina ? | `12663200` |
+| 503 | Её муж - француз. | Yeyё  muzh   -  frantsuz . | `12682218` |
+| 504 | Этот дом - его. | Etot  dom   -  yego . | `12682318` |
+| 505 | Я сейчас учусь играть на гитаре. | Ya  seychas  uchus’  igrat’  na  gitare . | `12693323` |
+| 506 | Это то, что я выбрал. | Eto  to ,  chto  ya  vybral . | `12699584` |
+| 507 | Она не может сказать ни слова. | Ona  ne  mozhet  skazat’  ni  slova . | `12699595` |
+| 508 | Не стойте перед дверью! | Ne  stoyte  pered  dver’yu ! | `12699597` |
+| 509 | Она тут ничего не нашла. | Ona  tut  nichego  ne  nashla . | `12699598` |
+| 510 | Пляши. | Plyashi . | `12707890` |
+| 511 | Танцуйте! | Tantsuyte ! | `12707996` |
+| 512 | У меня отец русский. | U  menya  otets  russkiy . | `12710307` |
+| 513 | У него отец русский. | U  nego  otets  russkiy . | `12710312` |
+| 514 | Этот художник очень популярен. | Etot  khudozhnik  ochen’  populyaren . | `12715935` |
+| 515 | Откройте, пожалуйста, сумку, чтобы мы могли видеть, что внутри. | Otkroyte ,  pozhaluysta ,  sumku ,  chtoby  my  mogli  videt’ ,  chto  vnutri . | `12716745` |
+| 516 | Откройте, пожалуйста, свою сумку, чтобы мы могли видеть, что внутри. | Otkroyte ,  pozhaluysta ,  svoyu  sumku ,  chtoby  my  mogli  videt’ ,  chto  vnutri . | `12716749` |
+| 517 | Я хочу курить. | Ya  khochu  kurit’ . | `12721906` |
+| 518 | Ты ещё у Тома? | Ty  yeshchё  u  Toma ? | `12729392` |
+| 519 | Он дал мне его адрес. | On  dal  mne  yego  adres . | `12741719` |
+| 520 | Он дал мне её адрес. | On  dal  mne  yeyё  adres . | `12741721` |
+| 521 | Чай или кофе? | Chay  ili  kofe ? | `12741915` |
+| 522 | Он наш отец. | On  nash  otets . | `12742202` |
+| 523 | Этот бриллиант очень дорогой. | Etot  brilliant  ochen’  dorogoy . | `12742248` |
+| 524 | Она наша мать. | Ona  nasha  mat’ . | `12743025` |
+| 525 | Мне надо приготовить ему завтрак. | Mne  nado  prigotovit’  yemu  zavtrak . | `12743877` |
+| 526 | Том был болен, и Мэри тоже. | Tom  byl  bolen ,  i  M·eri  tozhe . | `12747521` |
+| 527 | Я знаю, что у меня проблема. | Ya  znayu ,  chto  u  menya  problema . | `12747975` |
+| 528 | В настоящий момент я работаю учителем в школе. | V  nastoyashchiy  moment  ya  rabotayu  uchitelem  v  shkole . | `12762077` |
+| 529 | В настоящий момент я работаю учительницей в школе. | V  nastoyashchiy  moment  ya  rabotayu  uchitel’nitsey  v  shkole . | `12762078` |
+| 530 | Мы раньше работали в Алжире. | My  ran’she  rabotali  v  Alzhire . | `12763036` |
+| 531 | Ты выглядишь мужественно. | Ty  vyglyadish’  muzhestvenno . | `12774523` |
+| 532 | Ты выглядишь очень элегантно. | Ty  vyglyadish’  ochen’  elegantno . | `12774524` |
+| 533 | Я забыл название этого фильма. | Ya  zabyl  nazvaniye  etogo  fil’ma . | `12796227` |
+| 534 | Он сам это сказал. | On  sam  eto  skazal . | `12819286` |
+| 535 | Эта программа работает уже несколько недель. | Eta  programma  rabotayet  uzhe  neskol’ko  nedel’ . | `12823399` |
+| 536 | Я умею писать. | Ya  umeyu  pisat’ . | `12824426` |
+| 537 | Я вижу фейерверк. | Ya  vizhu  feyyerverk . | `12825819` |
+| 538 | Я живу на Аляске. | Ya  zhivu  na  Alyaske . | `12835312` |
+| 539 | Он не может завтра прийти. | On  ne  mozhet  zavtra  priyti . | `12837858` |
+| 540 | Думаешь, Том может быть прав? | Dumayesh’ ,  Tom  mozhet  byt’  prav ? | `12841381` |
+| 541 | Я живу в Тбилиси. | Ya  zhivu  v  Tbilisi . | `1284442` |
+| 542 | Она ждала в комнате. | Ona  zhdala  v  komnate . | `12850243` |
+| 543 | Я слышу пение птиц. | Ya  slyshu  peniye  ptits . | `12851932` |
+| 544 | Он хочет знать. | On  khochet  znat’ . | `12856662` |
+| 545 | У тебя есть лошадь? | U  tebya  yest’  loshad’ ? | `12866180` |
+| 546 | Я буду спать в машине. | Ya  budu  spat’  v  mashine . | `12884604` |
+| 547 | Я хочу играть в шахматы. | Ya  khochu  igrat’  v  shakhmaty . | `12886129` |
+| 548 | Сколько стоит этот фен? | Skol’ko  stoit  etot  fen ? | `12886236` |
+| 549 | Я живу с мамой. | Ya  zhivu  s  mamoy . | `12892488` |
+| 550 | Мы не едим кошек. | My  ne  yedim  koshek . | `12894987` |
+| 551 | Зачем они всё это купили? | Zachem  oni  vsё  eto  kupili ? | `12895070` |
+| 552 | У меня новая книга. | U  menya  novaya  kniga . | `12896783` |
+| 553 | Теннис ему нравится больше, чем баскетбол. | Tennis  yemu  nravit·sya  bol’she ,  chem  basketbol . | `12896883` |
+| 554 | Мне нравятся пингвины. | Mne  nravyat·sya  pingviny . | `12899649` |
+| 555 | Она не идеальна, но и я тоже. | Ona  ne  ideal’na ,  no  i  ya  tozhe . | `12899785` |
+| 556 | Она звонит мне каждый день. | Ona  zvonit  mne  kazhdyy  den’ . | `12901343` |
+| 557 | Я хочу эту куклу. | Ya  khochu  etu  kuklu . | `12901530` |
+| 558 | Они сейчас живут со своим папой. | Oni  seychas  zhivut  so  svoim  papoy . | `12905472` |
+| 559 | Париж очень красивый. | Parizh  ochen’  krasivyy . | `12912230` |
+| 560 | У нас две чёрных кошки. | U  nas  dve  chёrnykh  koshki . | `12912306` |
+| 561 | Я рад, что тебе нравится твоя новая работа. | Ya  rad ,  chto  tebe  nravit·sya  tvoya  novaya  rabota . | `12912318` |
+| 562 | Мы никого в Лондоне не знаем. | My  nikogo  v  Londone  ne  znayem . | `12914346` |
+| 563 | Я пишу что хочу. | Ya  pishu  chto  khochu . | `12914371` |
+| 564 | Французский язык - самый прекрасный язык в мире! | Frantsuzskiy  yazyk   -  samyy  prekrasnyy  yazyk  v  mire ! | `12916958` |
+| 565 | Французский язык - самый красивый язык в мире! | Frantsuzskiy  yazyk   -  samyy  krasivyy  yazyk  v  mire ! | `12916959` |
+| 566 | Друзья мне не верят. | Druz’ya  mne  ne  veryat . | `12929129` |
+| 567 | Подруги мне не верят. | Podrugi  mne  ne  veryat . | `12929130` |
+| 568 | Он дал мне денег и совет. | On  dal  mne  deneg  i  sovet . | `12931004` |
+| 569 | Она хочет знать. | Ona  khochet  znat’ . | `12931445` |
+| 570 | Тому нужна помощь с домашним заданием? | Tomu  nuzhna  pomoshch’  s  domashnim  zadaniyem ? | `12948310` |
+| 571 | Мы родились в один год: я в январе, он в декабре. | My  rodilis’  v  odin  god :  ya  v  yanvare ,  on  v  dekabre . | `12948907` |
+| 572 | Наша школа большая и красивая. | Nasha  shkola  bol’shaya  i  krasivaya . | `12969271` |
+| 573 | Я умею читать по губам. | Ya  umeyu  chitat’  po  gubam . | `12989583` |
+| 574 | У неё есть белая кошка. | U  neyё  yest’  belaya  koshka . | `12993763` |
+| 575 | Все птицы вьют гнёзда. | Vse  ptitsy  v’yut  gnёzda . | `12997603` |
+| 576 | Мой кот болен. | Moy  kot  bolen . | `13000156` |
+| 577 | Моя кошка больна. | Moya  koshka  bol’na . | `13000157` |
+| 578 | Дик попал в ДТП. | Dik  popal  v  DTP . | `1300140` |
+| 579 | Эти яблоки маленькие. | Eti  yabloki  malen’kiye . | `13002482` |
+| 580 | Мне нужен мир и покой. | Mne  nuzhen  mir  i  pokoy . | `13011415` |
+| 581 | Мы едем на машине. | My  yedem  na  mashine . | `13013109` |
+| 582 | Ты ешь как свинья! | Ty  yesh’  kak  svin’ya ! | `13014664` |
+| 583 | Мы всё ещё работаем из дома. | My  vsё  yeshchё  rabotayem  iz  doma . | `13018533` |
+| 584 | Том всё ещё не знает, что делать. | Tom  vsё  yeshchё  ne  znayet ,  chto  delat’ . | `13018539` |
+| 585 | Слоны очень умные животные. | Slony  ochen’  umnyye  zhivotnyye . | `13019139` |
+| 586 | Он сейчас работает во Франции. | On  seychas  rabotayet  vo  Frantsii . | `13019336` |
+| 587 | Она сейчас работает во Франции. | Ona  seychas  rabotayet  vo  Frantsii . | `13019340` |
+| 588 | Я не говорю по-чешски. | Ya  ne  govoryu  po -cheshski . | `13029832` |
+| 589 | Пицца в холодильнике. | Pitstsa  v  kholodil’nike . | `13030707` |
+| 590 | Я хочу в больницу. | Ya  khochu  v  bol’nitsu . | `13035480` |
+| 591 | Дети играли в футбол в парке. | Deti  igrali  v  futbol  v  parke . | `13038550` |
+| 592 | Музыка — язык ангелов. | Muzyka   —  yazyk  angelov . | `13042946` |
+| 593 | У неё волосы как шёлк. | U  neyё  volosy  kak  shёlk . | `13081901` |
+| 594 | У него волосы как шёлк. | U  nego  volosy  kak  shёlk . | `13081902` |
+| 595 | Его волосы как шёлк. | Yego  volosy  kak  shёlk . | `13081903` |
+| 596 | Как меня зовут? | Kak  menya  zovut ? | `13090674` |
+| 597 | Он был в маске, чтобы его никто не узнал. | On  byl  v  maske ,  chtoby  yego  nikto  ne  uznal . | `13093998` |
+| 598 | Вы или я? | Vy  ili  ya ? | `13100943` |
+| 599 | Нам нужно больше стульев. | Nam  nuzhno  bol’she  stul’yev . | `13103034` |
+| 600 | Блядь! | Blyad’ ! | `13167302` |
+| 601 | Алё! | Alё ! | `13175037` |
+| 602 | Нисколько! | Niskol’ko ! | `13189793` |
+| 603 | Привет? | Privet ? | `13190726` |
+| 604 | Холодильник сломан. | Kholodil’nik  sloman . | `13195415` |
+| 605 | Папа очень любит маму. | Papa  ochen’  lyubit  mamu . | `13195416` |
+| 606 | Холодильник сломался. | Kholodil’nik  slomalsya . | `13195421` |
+| 607 | Я бы хотел иметь такое тело. | Ya  by  khotel  imet’  takoye  telo . | `13195475` |
+| 608 | Я бы хотела иметь такое тело. | Ya  by  khotela  imet’  takoye  telo . | `13195476` |
+| 609 | В Чикаго есть больница? | V  Chikago  yest’  bol’nitsa ? | `13195511` |
+| 610 | Сегодня утром я видел новости по телевизору. | Segodnya  utrom  ya  videl  novosti  po  televizoru . | `13202204` |
+| 611 | Сегодня утром я видела новости по телевизору. | Segodnya  utrom  ya  videla  novosti  po  televizoru . | `13202205` |
+| 612 | Он пишет письмо матери. | On  pishet  pis’mo  materi . | `13202607` |
+| 613 | Воздух сегодня сухой. | Vozdukh  segodnya  sukhoy . | `13204575` |
+| 614 | Вы часто едите грибы? | Vy  chasto  yedite  griby ? | `13205708` |
+| 615 | Ты часто ешь грибы? | Ty  chasto  yesh’  griby ? | `13205709` |
+| 616 | Здрасте! | Zdraste ! | `13205957` |
+| 617 | Здрасьте! | Zdras’te ! | `13206344` |
+| 618 | Поела? | Poyela ? | `13218474` |
+| 619 | Мне сорок семь лет. | Mne  sorok  sem’  let . | `13221034` |
+| 620 | Я учу английский в школе. | Ya  uchu  angliyskiy  v  shkole . | `13223886` |
+| 621 | Родители работают. | Roditeli  rabotayut . | `13241690` |
+| 622 | Половина дома моя. | Polovina  doma  moya . | `13241850` |
+| 623 | Как выучить иностранный язык? | Kak  vy·uchit’  inostrannyy  yazyk ? | `13249265` |
+| 624 | Есть меню на английском? | Yest’  menyu  na  angliyskom ? | `13254094` |
+| 625 | Не! | Ne ! | `13290613` |
+| 626 | Окак. | Okak . | `13293827` |
+| 627 | Почему грамматика так важна? | Pochemu  grammatika  tak  vazhna ? | `13296765` |
+| 628 | Ему нравится шоколад. | Yemu  nravit·sya  shokolad . | `13298544` |
+| 629 | Он любит шоколад. | On  lyubit  shokolad . | `13298547` |
+| 630 | Я поймал только одну рыбу. | Ya  poymal  tol’ko  odnu  rybu . | `13303739` |
+| 631 | Занятно. | Zanyatno . | `13306011` |
+| 632 | Ты написал письмо? | Ty  napisal  pis’mo ? | `13313908` |
+| 633 | Я слишком старый, чтобы с вами играть. | Ya  slishkom  staryy ,  chtoby  s  vami  igrat’ . | `13314624` |
+| 634 | Кошки не пьют чай. | Koshki  ne  p’yut  chay . | `13320623` |
+| 635 | Сколько стоят яблоки? | Skol’ko  stoyat  yabloki ? | `13320641` |
+| 636 | Дети бегают в парке. | Deti  begayut  v  parke . | `13320759` |
+| 637 | Птица большая. | Ptitsa  bol’shaya . | `13321330` |
+| 638 | Ты живёшь в Индии или в Индонезии? | Ty  zhivёsh’  v  Indii  ili  v  Indonezii ? | `13329060` |
+| 639 | Моя кошка спала рядом со мной. | Moya  koshka  spala  ryadom  so  mnoy . | `13332644` |
+| 640 | Лев - плотоядное животное. | Lev   -  plotoyadnoye  zhivotnoye . | `13333488` |
+| 641 | Он не мой друг, но он хороший человек. | On  ne  moy  drug ,  no  on  khoroshiy  chelovek . | `13345214` |
+| 642 | Он меня убил. | On  menya  ubil . | `13409909` |
+| 643 | Она меня убила. | Ona  menya  ubila . | `13409916` |
+| 644 | Может, Том сегодня придёт. | Mozhet ,  Tom  segodnya  pridёt . | `13414764` |
+| 645 | Том в Белоруссии. | Tom  v  Belorussii . | `13428186` |
+| 646 | Тебе надо выучить французский язык. | Tebe  nado  vy·uchit’  frantsuzskiy  yazyk . | `13429996` |
+| 647 | Мы забыли закрыть окно. | My  zabyli  zakryt’  okno . | `13447179` |
+| 648 | Пишите. | Pishite . | `13449936` |
+| 649 | Я лев. | Ya  lev . | `13452056` |
+| 650 | Ей надо выучить эсперанто. | Yey  nado  vy·uchit’  esperanto . | `13459788` |
+| 651 | Они все такие. | Oni  vse  takiye . | `13462256` |
+| 652 | Я не шпионка. | Ya  ne  shpionka . | `13466293` |
+| 653 | "Я есть хочу". - "Я тоже". | " Ya  yest’  khochu " .   -   "Ya  tozhe " . | `13488229` |
+| 654 | Ок. | Ok . | `13496095` |
+| 655 | Что ты делаешь тут один в темноте? | Chto  ty  delayesh’  tut  odin  v  temnote ? | `13498704` |
+| 656 | Что ты делаешь тут одна в темноте? | Chto  ty  delayesh’  tut  odna  v  temnote ? | `13498706` |
+| 657 | Она пишет левой рукой. | Ona  pishet  levoy  rukoy . | `1350891` |
+| 658 | Яблоки — это фрукты. | Yabloki   —  eto  frukty . | `13544067` |
+| 659 | Том не лошадь. | Tom  ne  loshad’ . | `13578250` |
+| 660 | Воскресенье, понедельник, вторник, среда, четверг, пятница и суббота. | Voskresen’ye ,  ponedel’nik ,  vtornik ,  sreda ,  chetverg ,  pyatnitsa  i  subbota . | `13579496` |
+| 661 | «Ты всё ещё в Бостоне живёшь?» — «Нет, я в Бостоне уже не живу». | « Ty  vsё  yeshchё  v  Bostone  zhivёsh’ ? »   —   «Net ,  ya  v  Bostone  uzhe  ne  zhivu » . | `13596556` |
+| 662 | Вода синяя? | Voda  sinyaya ? | `13602198` |
+| 663 | Я хочу меч! | Ya  khochu  mech ! | `1361998` |
+| 664 | Ты не знаешь, кто я. | Ty  ne  znayesh’ ,  kto  ya . | `1362053` |
+| 665 | Вор! | Vor ! | `13630756` |
+| 666 | Нам надо купить хлеба. | Nam  nado  kupit’  khleba . | `13631270` |
+| 667 | Чёрные кошки красивые. | Chёrnyye  koshki  krasivyye . | `13631857` |
+| 668 | В холодильнике много еды? | V  kholodil’nike  mnogo  yedy ? | `1364210` |
+| 669 | Вчера была пятница, сегодня суббота, а завтра будет воскресенье. | Vchera  byla  pyatnitsa ,  segodnya  subbota ,  a  zavtra  budet  voskresen’ye . | `13644763` |
+| 670 | Позавчера был понедельник, вчера вторник, сегодня среда, завтра будет четверг, а послезавтра — пятница. | Pozavchera  byl  ponedel’nik ,  vchera  vtornik ,  segodnya  sreda ,  zavtra  budet  chetverg ,  a  poslezavtra   —  pyatnitsa . | `13644765` |
+| 671 | Завтра будет лучше, чем сегодня. | Zavtra  budet  luchshe ,  chem  segodnya . | `13648601` |
+| 672 | Понедельник, вторник, среда, четверг, пятница, суббота, воскресенье. | Ponedel’nik ,  vtornik ,  sreda ,  chetverg ,  pyatnitsa ,  subbota ,  voskresen’ye . | `13658266` |
+| 673 | Кто видел аварию? | Kto  videl  avariyu ? | `13659658` |
+| 674 | Есть и неофициальная версия. | Yest’  i  neofitsial’naya  versiya . | `13661041` |
+| 675 | Это не мой карандаш. | Eto  ne  moy  karandash . | `13662206` |
+| 676 | Где она выучила эсперанто? | Gde  ona  vy·uchila  esperanto ? | `13662487` |
+| 677 | Где он учил эсперанто? | Gde  on  uchil  esperanto ? | `13662489` |
+| 678 | Где она учила эсперанто? | Gde  ona  uchila  esperanto ? | `13662490` |
+| 679 | Все устали. Не ты одна. | Vse  ustali .  Ne  ty  odna . | `13665052` |
+| 680 | Я не нашёл ножницы. | Ya  ne  nashёl  nozhnitsy . | `13668370` |
+| 681 | Пуэрто-Рико — это страна? | Puerto -Riko   —  eto  strana ? | `13668387` |
+| 682 | Что Том будет делать с деньгами? | Chto  Tom  budet  delat’  s  den’gami ? | `13668388` |
+| 683 | Дети учатся, а взрослые работают. | Deti  uchat·sya ,  a  vzroslyye  rabotayut . | `13670336` |
+| 684 | Он не спал из-за боли. | On  ne  spal  iz -za  boli . | `13673533` |
+| 685 | Ты хочешь понять. | Ty  khochesh’  ponyat’ . | `13676581` |
+| 686 | Ему не нужна машина. | Yemu  ne  nuzhna  mashina . | `13680597` |
+| 687 | Ей не нужна машина. | Yey  ne  nuzhna  mashina . | `13680598` |
+| 688 | Я из Индонезии. | Ya  iz  Indonezii . | `13682414` |
+| 689 | Я хочу купить пальто. | Ya  khochu  kupit’  pal’to . | `13682647` |
+| 690 | Хлеб белый. | Khleb  belyy . | `13685986` |
+| 691 | Турция больше Франции. | Turtsiya  bol’she  Frantsii . | `13686034` |
+| 692 | Когда он туда приехал, его сердце остановилось. | Kogda  on  tuda  priyekhal ,  yego  serdtse  ostanovilos’ . | `13690120` |
+| 693 | Что ты будешь покупать в супермаркете? | Chto  ty  budesh’  pokupat’  v  supermarkete ? | `13690129` |
+| 694 | Я очень уважаю его как учителя. | Ya  ochen’  uvazhayu  yego  kak  uchitelya . | `13690474` |
+| 695 | Ты знаешь, как он учит латынь? | Ty  znayesh’ ,  kak  on  uchit  latyn’ ? | `13690738` |
+| 696 | Мой друг родился в Берлине. | Moy  drug  rodilsya  v  Berline . | `13698950` |
+| 697 | Я хочу есть. | Ya  khochu  yest’ . | `1369913` |
+| 698 | Мама испекла мне торт на день рождения. | Mama  ispekla  mne  tort  na  den’  rozhdeniya . | `13699946` |
+| 699 | Квартира маленькая и тёмная. | Kvartira  malen’kaya  i  tёmnaya . | `13701400` |
+| 700 | Ноль — чётное число. | Nol’   —  chёtnoye  chislo . | `13701553` |
+| 701 | Я очень люблю своего внука. | Ya  ochen’  lyublyu  svoyego  vnuka . | `13701695` |
+| 702 | Я начал учить испанский. | Ya  nachal  uchit’  ispanskiy . | `13702108` |
+| 703 | Год начинается. | God  nachinayet·sya . | `13702350` |
+| 704 | Я начал учить английский. | Ya  nachal  uchit’  angliyskiy . | `13703684` |
+| 705 | Я начала учить английский. | Ya  nachala  uchit’  angliyskiy . | `13703685` |
+| 706 | Вчера я начал учить испанский. | Vchera  ya  nachal  uchit’  ispanskiy . | `13703769` |
+| 707 | Я пообедал в двенадцать часов. | Ya  poobedal  v  dvenadtsat’  chasov . | `13704776` |
+| 708 | Я пообедала в двенадцать часов. | Ya  poobedala  v  dvenadtsat’  chasov . | `13704777` |
+| 709 | Оба варианта правильные. | Oba  varianta  pravil’nyye . | `13705244` |
+| 710 | Я умею играть в шахматы. | Ya  umeyu  igrat’  v  shakhmaty . | `13705442` |
+| 711 | Я начал играть в футбол. | Ya  nachal  igrat’  v  futbol . | `13705880` |
+| 712 | Собаки умеют плавать. | Sobaki  umeyut  plavat’ . | `1370594` |
+| 713 | Я учусь играть в шахматы. | Ya  uchus’  igrat’  v  shakhmaty . | `13707376` |
+| 714 | Я начала учить испанский. | Ya  nachala  uchit’  ispanskiy . | `13707850` |
+| 715 | У меня тоже есть чёрная собака. | U  menya  tozhe  yest’  chёrnaya  sobaka . | `13710350` |
+| 716 | Белая машина тоже моя. | Belaya  mashina  tozhe  moya . | `13710836` |
+| 717 | Нет, эта книга не моя. | Net ,  eta  kniga  ne  moya . | `13711235` |
+| 718 | Только несколько человек пришли вовремя. | Tol’ko  neskol’ko  chelovek  prishli  vovremya . | `13711751` |
+| 719 | Я купила лошадь. | Ya  kupila  loshad’ . | `13711782` |
+| 720 | Лошадь спит. | Loshad’  spit . | `13711785` |
+| 721 | Лошадь сейчас ест. | Loshad’  seychas  yest . | `13711799` |
+| 722 | Тому сделают операцию. | Tomu  sdelayut  operatsiyu . | `13711817` |
+| 723 | Он начал изучать турецкий язык несколько дней назад. | On  nachal  izuchat’  turetskiy  yazyk  neskol’ko  dney  nazad . | `13715676` |
+| 724 | «Какие цвета у бразильского флага?» — «Зелёный, жёлтый и синий». | « Kakiye  tsveta  u  brazil’skogo  flaga ? »   —   «Zelёnyy ,  zhёltyy  i  siniy » . | `13717307` |
+| 725 | Я пишу письмо маме. | Ya  pishu  pis’mo  mame . | `13717727` |
+| 726 | Сегодня я выучил пять новых слов по-турецки. | Segodnya  ya  vy·uchil  pyat’  novykh  slov  po -turetski . | `13719065` |
+| 727 | Он вернулся в Данию. | On  vernulsya  v  Daniyu . | `13719320` |
+| 728 | У меня большая машина. | U  menya  bol’shaya  mashina . | `13719976` |
+| 729 | Она вернулась в Данию. | Ona  vernulas’  v  Daniyu . | `13720053` |
+| 730 | «Сколько у тебя денег?» — «Не очень много». | « Skol’ko  u  tebya  deneg ? »   —   «Ne  ochen’  mnogo » . | `13720528` |
+| 731 | Это Тинтин? | Eto  Tintin ? | `13723000` |
+| 732 | Мы ходим гулять каждый день. | My  khodim  gulyat’  kazhdyy  den’ . | `13723256` |
+| 733 | Столица Дагестана — Махачкала. | Stolitsa  Dagestana   —  Makhachkala . | `13724015` |
+| 734 | Они нам его вернули. | Oni  nam  yego  vernuli . | `13725930` |
+| 735 | Они нам её вернули. | Oni  nam  yeyё  vernuli . | `13725940` |
+| 736 | Я плавать умею, но не люблю. | Ya  plavat’  umeyu ,  no  ne  lyublyu . | `13730007` |
+| 737 | Она меня ещё помнит. | Ona  menya  yeshchё  pomnit . | `13731745` |
+| 738 | До свидания, брат. | Do  svidaniya ,  brat . | `13734920` |
+| 739 | Язык — душа литературы. | Yazyk   —  dusha  literatury . | `13734968` |
+| 740 | Мне нравится эта улица. | Mne  nravit·sya  eta  ulitsa . | `13735684` |
+| 741 | Я не ем мяса. Я вегетарианец. | Ya  ne  yem  myasa .  Ya  vegetarianets . | `13736081` |
+| 742 | Я не ем мяса. Я вегетарианка. | Ya  ne  yem  myasa .  Ya  vegetarianka . | `13736082` |
+| 743 | Ты не ребёнок. | Ty  ne  rebёnok . | `13738795` |
+| 744 | Он написал этот роман, когда ему было двадцать лет. | On  napisal  etot  roman ,  kogda  yemu  bylo  dvadtsat’  let . | `13738909` |
+| 745 | Мой брат знал о моих планах. | Moy  brat  znal  o  moikh  planakh . | `13740363` |
+| 746 | Львы — плотоядные животные. | L’vy   —  plotoyadnyye  zhivotnyye . | `13742765` |
+| 747 | Арабский алфавит пишется справа налево и состоит из двадцати восьми букв. | Arabskiy  alfavit  pishet·sya  sprava  nalevo  i  sostoit  iz  dvadtsati  vos’mi  bukv . | `13743154` |
+| 748 | Масштаб карты — 1:1000. | Masshtab  karty   —   1 : 1 0 0 0 . | `13743427` |
+| 749 | Зачем ты учишь турецкий? | Zachem  ty  uchish’  turetskiy ? | `13746955` |
+| 750 | Дети играют. | Deti  igrayut . | `13750335` |
+| 751 | «Кто разбил окно?» — «Она». | « Kto  razbil  okno ? »   —   «Ona » . | `13757808` |
+| 752 | Токио — столица какой страны? | Tokio   —  stolitsa  kakoy  strany ? | `13757810` |
+| 753 | Я Ваш врач. | Ya  Vash  vrach . | `13761488` |
+| 754 | Он не хочет выходить из своей комнаты. | On  ne  khochet  vykhodit’  iz  svoyey  komnaty . | `13763804` |
+| 755 | Каково значение этой истории? | Kakovo  znacheniye  etoy  istorii ? | `13764544` |
+| 756 | Вода и масло — жидкости. | Voda  i  maslo   —  zhidkosti . | `13764566` |
+| 757 | Том — идеалист. | Tom   —  idealist . | `13771457` |
+| 758 | Я хочу чай без сахара. | Ya  khochu  chay  bez  sakhara . | `13771596` |
+| 759 | Том объяснил это по-французски, поэтому я и понял. | Tom  ob”yasnil  eto  po -frantsuzski ,  poetomu  ya  i  ponyal . | `13774350` |
+| 760 | Сколько стоит бензин в России? | Skol’ko  stoit  benzin  v  Rossii ? | `13775398` |
+| 761 | Мне не хватает денег, чтобы купить эту книгу. | Mne  ne  khvatayet  deneg ,  chtoby  kupit’  etu  knigu . | `13775561` |
+| 762 | В доме много дорогих вещей. | V  dome  mnogo  dorogikh  veshchey . | `13779221` |
+| 763 | Камень твёрдый. | Kamen’  tvёrdyy . | `13784478` |
+| 764 | Том пишет романы. | Tom  pishet  romany . | `13785519` |
+| 765 | Я твоя мать? | Ya  tvoya  mat’ ? | `13798404` |
+| 766 | Я ваша мать? | Ya  vasha  mat’ ? | `13798406` |
+| 767 | Я женщина из Ирана. | Ya  zhenshchina  iz  Irana . | `13798548` |
+| 768 | Я каждый день изучаю турецкий язык. | Ya  kazhdyy  den’  izuchayu  turetskiy  yazyk . | `13799757` |
+| 769 | Я уже не живу в Риге. | Ya  uzhe  ne  zhivu  v  Rige . | `13802961` |
+| 770 | Я больше не живу в Риге. | Ya  bol’she  ne  zhivu  v  Rige . | `13802977` |
+| 771 | Я записала её имя, чтобы не забыть. | Ya  zapisala  yeyё  imya ,  chtoby  ne  zabyt’ . | `13803334` |
+| 772 | Я записала его имя, чтобы не забыть. | Ya  zapisala  yego  imya ,  chtoby  ne  zabyt’ . | `13803335` |
+| 773 | Какая самая длинная кость в человеческом теле? | Kakaya  samaya  dlinnaya  kost’  v  chelovecheskom  tele ? | `13814807` |
+| 774 | Она из Греции. | Ona  iz  Gretsii . | `13814840` |
+| 775 | Видишь мой глаз? | Vidish’  moy  glaz ? | `13831960` |
+| 776 | Я в комнате Тома. | Ya  v  komnate  Toma . | `13839924` |
+| 777 | Пивные бутылки сделаны из стекла. | Pivnyye  butylki  sdelany  iz  stekla . | `1384182` |
+| 778 | У моего отца семнадцать внуков. | U  moyego  ottsa  semnadtsat’  vnukov . | `13844050` |
+| 779 | Сын у него тоже хирург. | Syn  u  nego  tozhe  khirurg . | `13871733` |
+| 780 | В зоопарке животные. | V  zooparke  zhivotnyye . | `13875514` |
+| 781 | У автомобиля Тома четыре колеса. | U  avtomobilya  Toma  chetyre  kolesa . | `13875524` |
+| 782 | У машины Тома четыре колеса. | U  mashiny  Toma  chetyre  kolesa . | `13875525` |
+| 783 | Мы оба знаем, что будет, если ты этого не сделаешь. | My  oba  znayem ,  chto  budet ,  yesli  ty  etogo  ne  sdelayesh’ . | `13894854` |
+| 784 | Мы обе знаем, что будет, если ты этого не сделаешь. | My  obe  znayem ,  chto  budet ,  yesli  ty  etogo  ne  sdelayesh’ . | `13894857` |
+| 785 | Мы с тобой оба знаем, что будет, если ты этого не сделаешь. | My  s  toboy  oba  znayem ,  chto  budet ,  yesli  ty  etogo  ne  sdelayesh’ . | `13894867` |
+| 786 | Мы с тобой обе знаем, что будет, если ты этого не сделаешь. | My  s  toboy  obe  znayem ,  chto  budet ,  yesli  ty  etogo  ne  sdelayesh’ . | `13894868` |
+| 787 | Они давно друг друга знают. | Oni  davno  drug  druga  znayut . | `13917458` |
+| 788 | Почему вы не помогаете своим родителям? | Pochemu  vy  ne  pomogayete  svoim  roditelyam ? | `13935624` |
+| 789 | Почему вы не помогаете родителям? | Pochemu  vy  ne  pomogayete  roditelyam ? | `13935625` |
+| 790 | Том — мой друг. | Tom   —  moy  drug . | `1393685` |
+| 791 | Иногда и одна жена — это слишком много. | Inogda  i  odna  zhena   —  eto  slishkom  mnogo . | `13964153` |
+| 792 | Эта страна тоже наша. | Eta  strana  tozhe  nasha . | `13971944` |
+| 793 | Почему жизнь такая? | Pochemu  zhizn’  takaya ? | `13971945` |
+| 794 | Твоя подушка для меня слишком мягкая. | Tvoya  podushka  dlya  menya  slishkom  myagkaya . | `13972450` |
+| 795 | Небо сегодня красивое. | Nebo  segodnya  krasivoye . | `13973377` |
+| 796 | Смерть — это естественно. | Smert’   —  eto  yestestvenno . | `13974005` |
+| 797 | Они выиграли чемпионат мира. | Oni  vyigrali  chempionat  mira . | `13975934` |
+| 798 | Они не хотят иметь детей. | Oni  ne  khotyat  imet’  detey . | `13975958` |
+| 799 | Я должен Тому тридцать баксов. | Ya  dolzhen  Tomu  tridtsat’  baksov . | `13976182` |
+| 800 | Это ваш дядя Том. | Eto  vash  dyadya  Tom . | `13976219` |
+| 801 | Здравствуйте и добро пожаловать на Татоэбу! | Zdravstvuyte  i  dobro  pozhalovat’  na  Tatoebu ! | `13976673` |
+| 802 | Почему ты в больнице? | Pochemu  ty  v  bol’nitse ? | `13976998` |
+| 803 | Я в Огайо. | Ya  v  Ogayo . | `13982162` |
+| 804 | Как думаешь, сколько мне лет? | Kak  dumayesh’ ,  skol’ko  mne  let ? | `1398804` |
+| 805 | У меня чистая обувь. | U  menya  chistaya  obuv’ . | `13992883` |
+| 806 | У меня чистые ботинки. | U  menya  chistyye  botinki . | `13992884` |
+| 807 | Вчера я играл в футбол. | Vchera  ya  igral  v  futbol . | `1404177` |
+| 808 | Рыба - моя любимая еда. | Ryba   -  moya  lyubimaya  yeda . | `14044361` |
+| 809 | Я не знаю, почему я её люблю. | Ya  ne  znayu ,  pochemu  ya  yeyё  lyublyu . | `14057520` |
+| 810 | Я не знаю, почему я его люблю. | Ya  ne  znayu ,  pochemu  ya  yego  lyublyu . | `14057521` |
+| 811 | Животные не люди. | Zhivotnyye  ne  lyudi . | `14061143` |
+| 812 | Его компьютер очень тяжёлый. | Yego  komp’yuter  ochen’  tyazhёlyy . | `14072642` |
+| 813 | Её компьютер очень тяжёлый. | Yeyё  komp’yuter  ochen’  tyazhёlyy . | `14072643` |
+| 814 | Мой друг всегда со мной. | Moy  drug  vsegda  so  mnoy . | `14072646` |
+| 815 | Мне нравятся твои руки. | Mne  nravyat·sya  tvoi  ruki . | `14072714` |
+| 816 | Родной язык Тома — клингонский. | Rodnoy  yazyk  Toma   —  klingonskiy . | `14073604` |
+| 817 | Тому не нужна машина. | Tomu  ne  nuzhna  mashina . | `14073758` |
+| 818 | Он заболел из-за того, что слишком много съел. | On  zabolel  iz -za  togo ,  chto  slishkom  mnogo  s”yel . | `14076382` |
+| 819 | Говорят, в этом доме водятся привидения. | Govoryat ,  v  etom  dome  vodyat·sya  privideniya . | `14077056` |
+| 820 | Я купил этот зонт три недели назад. | Ya  kupil  etot  zont  tri  nedeli  nazad . | `14077058` |
+| 821 | Моя сестра хорошо плавает. | Moya  sestra  khorosho  plavayet . | `14080504` |
+| 822 | Тебе хватает денег? | Tebe  khvatayet  deneg ? | `14080634` |
+| 823 | В этой комнате очень жарко, да? | V  etoy  komnate  ochen’  zharko ,  da ? | `14080640` |
+| 824 | Я чувствовал беспричинную грусть. | Ya  chuvstvoval  besprichinnuyu  grust’ . | `14080642` |
+| 825 | В каком классе твой младший брат? | V  kakom  klasse  tvoy  mladshiy  brat ? | `14080670` |
+| 826 | Она играет с куклой. | Ona  igrayet  s  kukloy . | `14081428` |
+| 827 | Немедленно идите к врачу! | Nemedlenno  idite  k  vrachu ! | `14085666` |
+| 828 | Том намного красивее Джона. | Tom  namnogo  krasiveye  Dzhona . | `14090674` |
+| 829 | Ясность важнее простоты. | Yasnost’  vazhneye  prostoty . | `14090681` |
+| 830 | Том его не трогал. | Tom  yego  ne  trogal . | `14090688` |
+| 831 | Это вредная для здоровья пища. | Eto  vrednaya  dlya  zdorov’ya  pishcha . | `14090717` |
+| 832 | В университете есть столовая. | V  universitete  yest’  stolovaya . | `14092901` |
+| 833 | Сунданцы живут в Индонезии. | Sundantsy  zhivut  v  Indonezii . | `14097191` |
+| 834 | Я даже видеть тебя не хочу! | Ya  dazhe  videt’  tebya  ne  khochu ! | `14099575` |
+| 835 | Даже судья заплакал. | Dazhe  sud’ya  zaplakal . | `14099581` |
+| 836 | Она носит маску, чтобы её не узнали. | Ona  nosit  masku ,  chtoby  yeyё  ne  uznali . | `14099592` |
+| 837 | Я приготовил грибной суп. | Ya  prigotovil  gribnoy  sup . | `14099605` |
+| 838 | Том сказал, что я ему нужен. | Tom  skazal ,  chto  ya  yemu  nuzhen . | `14099815` |
+| 839 | Говорят, что он миллионер. | Govoryat ,  chto  on  millioner . | `14099819` |
+| 840 | Он понял, что ему придётся это сделать. | On  ponyal ,  chto  yemu  pridёt·sya  eto  sdelat’ . | `14099868` |
+| 841 | Джон знает, что ты здесь? | Dzhon  znayet ,  chto  ty  zdes’ ? | `14099869` |
+| 842 | Я не знал, что она говорит по-турецки. | Ya  ne  znal ,  chto  ona  govorit  po -turetski . | `14100546` |
+| 843 | Все уверены, что это сделал он. | Vse  uvereny ,  chto  eto  sdelal  on . | `14100739` |
+| 844 | Оливковое масло слишком дорогое. | Olivkovoye  maslo  slishkom  dorogoye . | `14100768` |
+| 845 | Том обычно не ест шпинат. | Tom  obychno  ne  yest  shpinat . | `14100776` |
+| 846 | Я рядом с тобой. | Ya  ryadom  s  toboy . | `14103198` |
+| 847 | Я рядом с вами. | Ya  ryadom  s  vami . | `14103200` |
+| 848 | Это мой вам подарок. | Eto  moy  vam  podarok . | `14103498` |
+| 849 | Том хочет взобраться на Фудзияму. | Tom  khochet  vzobrat’sya  na  Fudziyamu . | `14105370` |
+| 850 | Этот сыр сделан из молока буйволицы. | Etot  syr  sdelan  iz  moloka  buyvolitsy . | `14105374` |
+| 851 | Несколько человек работают в поле. | Neskol’ko  chelovek  rabotayut  v  pole . | `14105406` |
+| 852 | Почему в этом озере нет рыбы? | Pochemu  v  etom  ozere  net  ryby ? | `14105411` |
+| 853 | Мне нужно сократить свою статью. | Mne  nuzhno  sokratit’  svoyu  stat’yu . | `14105685` |
+| 854 | Миска белая. | Miska  belaya . | `14107331` |
+| 855 | В холодильнике почти нет еды. | V  kholodil’nike  pochti  net  yedy . | `14107346` |
+| 856 | На стене висит календарь. | Na  stene  visit  kalendar’ . | `14107400` |
+| 857 | На мамином ковре спят три собаки. | Na  maminom  kovre  spyat  tri  sobaki . | `14107441` |
+| 858 | Он рассказал о своём опыте. | On  rasskazal  o  svoyёm  opyte . | `14107578` |
+| 859 | Я увидел в саду голубя. | Ya  uvidel  v  sadu  golubya . | `14108579` |
+| 860 | Том — это голубь, который очень быстро летает. | Tom   —  eto  golub’ ,  kotoryy  ochen’  bystro  letayet . | `14108580` |
+| 861 | У него острый нос. | U  nego  ostryy  nos . | `14108588` |
+| 862 | У неё заострённый нос. | U  neyё  zaostrёnnyy  nos . | `14108589` |
+| 863 | Тигры быстрее и сильнее кошек. | Tigry  bystreye  i  sil’neye  koshek . | `14108594` |
+| 864 | Щёки Тома покраснели. | Shchёki  Toma  pokrasneli . | `14108596` |
+| 865 | Мы иностранцы. | My  inostrantsy . | `14108672` |
+| 866 | Он умер в возрасте 71 года. | On  umer  v  vozraste   7 1  goda . | `14108706` |
+| 867 | 1 мая — международный день трудящихся. | 1  maya   —  mezhdunarodnyy  den’  trudyashchikhsya . | `14108709` |
+| 868 | Леонор открыла бутылку зубами. | Leonor  otkryla  butylku  zubami . | `14108719` |
+| 869 | У него трое детей и пятеро внуков. | U  nego  troye  detey  i  pyatero  vnukov . | `14108747` |
+| 870 | За моим домом лес. | Za  moim  domom  les . | `14108757` |
+| 871 | Не играйте в лесу после захода солнца! | Ne  igrayte  v  lesu  posle  zakhoda  solntsa ! | `14108767` |
+| 872 | Этот письменный стол для меня слишком низкий. | Etot  pis’mennyy  stol  dlya  menya  slishkom  nizkiy . | `14108841` |
+| 873 | Времени ещё достаточно. | Vremeni  yeshchё  dostatochno . | `14108954` |
+| 874 | Я хочу купить этот фиолетовый свитер. | Ya  khochu  kupit’  etot  fioletovyy  sviter . | `14108964` |
+| 875 | Он фиолетовый. | On  fioletovyy . | `14108969` |
+| 876 | Эта лестница сделана из тикового дерева. | Eta  lestnitsa  sdelana  iz  tikovogo  dereva . | `14109326` |
+| 877 | Мне нужно выбросить мусор. | Mne  nuzhno  vybrosit’  musor . | `14109327` |
+| 878 | Воздух в горах очень чистый. | Vozdukh  v  gorakh  ochen’  chistyy . | `14109328` |
+| 879 | Её убила соседка. | Yeyё  ubila  sosedka . | `14109331` |
+| 880 | После обеда мы пошли кататься на лыжах. | Posle  obeda  my  poshli  katat’sya  na  lyzhakh . | `14111169` |
+| 881 | Моя жена скоро вернётся домой. | Moya  zhena  skoro  vernёt·sya  domoy . | `14115053` |
+| 882 | Надеемся, она скоро поправится. | Nadeyemsya ,  ona  skoro  popravit·sya . | `14115056` |
+| 883 | Я не канадец. | Ya  ne  kanadets . | `1422548` |
+| 884 | Он диджей. | On  didzhey . | `1425764` |
+| 885 | Это всё, что у меня есть. | Eto  vsё ,  chto  u  menya  yest’ . | `1430469` |
+| 886 | Он показал нам несколько фотографий. | On  pokazal  nam  neskol’ko  fotografiy . | `1434769` |
+| 887 | Мне не нравится, как он сказал мне это. | Mne  ne  nravit·sya ,  kak  on  skazal  mne  eto . | `1435065` |
+| 888 | У тебя есть друзья в Антигуа? | U  tebya  yest’  druz’ya  v  Antigua ? | `1436532` |
+| 889 | Я изучаю турецкий язык. | Ya  izuchayu  turetskiy  yazyk . | `1437335` |
+| 890 | Лошади - это животные. | Loshadi   -  eto  zhivotnyye . | `1438229` |
+| 891 | Я хочу жить. | Ya  khochu  zhit’ . | `1446191` |
+| 892 | У него два кота. | U  nego  dva  kota . | `1450969` |
+| 893 | Да, иногда. | Da ,  inogda . | `1451171` |
+| 894 | Поезд прибыл по расписанию. | Poyezd  pribyl  po  raspisaniyu . | `1453515` |
+| 895 | Я не говорю по-китайски. | Ya  ne  govoryu  po -kitayski . | `1459153` |
+| 896 | Меня только что укусил комар. | Menya  tol’ko  chto  ukusil  komar . | `1467659` |
+| 897 | Том — студент. | Tom   —  student . | `1472571` |
+| 898 | Кто я? | Kto  ya ? | `1493479` |
+| 899 | Он всегда занят. | On  vsegda  zanyat . | `1496125` |
+| 900 | Он не всегда дома по воскресеньям. | On  ne  vsegda  doma  po  voskresen’yam . | `1496157` |
+| 901 | Я голодна. | Ya  golodna . | `1498780` |
+| 902 | Ей нравятся короткие юбки. | Yey  nravyat·sya  korotkiye  yubki . | `1505885` |
+| 903 | Я люблю свежий воздух. | Ya  lyublyu  svezhiy  vozdukh . | `1507810` |
+| 904 | Она пишет письмо. | Ona  pishet  pis’mo . | `1509365` |
+| 905 | Он пишет письмо. | On  pishet  pis’mo . | `1509371` |
+| 906 | У меня чёрные глаза. | U  menya  chёrnyye  glaza . | `1512497` |
+| 907 | Кошка спала на столе. | Koshka  spala  na  stole . | `1515648` |
+| 908 | Мы едим яблоки. | My  yedim  yabloki . | `1518631` |
+| 909 | Я никого не знаю. | Ya  nikogo  ne  znayu . | `1520936` |
+| 910 | Я не врач. | Ya  ne  vrach . | `1533500` |
+| 911 | Ты с ума сошёл? | Ty  s  uma  soshёl ? | `1537485` |
+| 912 | Том не умеет плавать. | Tom  ne  umeyet  plavat’ . | `1545497` |
+| 913 | "Сколько тебе лет?" - "Мне 16 лет". | " Skol’ko  tebe  let ? "   -   "Mne   1 6  let " . | `1560495` |
+| 914 | Том свалился с лестницы. | Tom  svalilsya  s  lestnitsy . | `1568642` |
+| 915 | Лев ест мясо. | Lev  yest  myaso . | `1569337` |
+| 916 | Эта рыба большая. | Eta  ryba  bol’shaya . | `1591927` |
+| 917 | Я люблю пить природную минеральную воду. | Ya  lyublyu  pit’  prirodnuyu  mineral’nuyu  vodu . | `1632823` |
+| 918 | Я знаю, что я прав. | Ya  znayu ,  chto  ya  prav . | `1642194` |
+| 919 | Ага, я тоже так думаю. | Aga ,  ya  tozhe  tak  dumayu . | `1655573` |
+| 920 | Я люблю смотреть телевизор. | Ya  lyublyu  smotret’  televizor . | `1670258` |
+| 921 | Чай горячий. | Chay  goryachiy . | `1672257` |
+| 922 | У него есть белая кошка. | U  nego  yest’  belaya  koshka . | `1676991` |
+| 923 | Я из Австралии. | Ya  iz  Avstralii . | `1677377` |
+| 924 | Мэри очень любит молоко. | M·eri  ochen’  lyubit  moloko . | `1679022` |
+| 925 | «Кто там?» — «Это я». | « Kto  tam ? »   —   «Eto  ya » . | `1680112` |
+| 926 | Кто эта женщина? | Kto  eta  zhenshchina ? | `1680208` |
+| 927 | Она посмотрела на небо. | Ona  posmotrela  na  nebo . | `1703288` |
+| 928 | Я не могу ответить на твой вопрос. | Ya  ne  mogu  otvetit’  na  tvoy  vopros . | `1722189` |
+| 929 | Я перфекционист. | Ya  perfektsionist . | `1722497` |
+| 930 | Где деньги? | Gde  den’gi ? | `1730136` |
+| 931 | Я часто хожу в кино. | Ya  chasto  khozhu  v  kino . | `1740972` |
+| 932 | Это отличная книга. | Eto  otlichnaya  kniga . | `1742541` |
+| 933 | Это лишь вопрос времени. | Eto  lish’  vopros  vremeni . | `1745069` |
+| 934 | Ты убийца. | Ty  ubiytsa . | `1772529` |
+| 935 | Кот спал на столе. | Kot  spal  na  stole . | `1774897` |
+| 936 | Он садовник. | On  sadovnik . | `1778559` |
+| 937 | Она так сказала? | Ona  tak  skazala ? | `1787871` |
+| 938 | Том не любит кошек. | Tom  ne  lyubit  koshek . | `1789831` |
+| 939 | Я даже не знаю его. | Ya  dazhe  ne  znayu  yego . | `1796281` |
+| 940 | У него есть собака. | U  nego  yest’  sobaka . | `1801136` |
+| 941 | Курение вредно для здоровья. | Kureniye  vredno  dlya  zdorov’ya . | `1801530` |
+| 942 | Тебе нравится этот цвет? | Tebe  nravit·sya  etot  tsvet ? | `1802052` |
+| 943 | Ты ждёшь автобус? | Ty  zhdёsh’  avtobus ? | `1803092` |
+| 944 | Добро пожаловать. | Dobro  pozhalovat’ . | `1834862` |
+| 945 | Она моя первая любовь. | Ona  moya  pervaya  lyubov’ . | `1836865` |
+| 946 | Я хочу стать врачом. | Ya  khochu  stat’  vrachom . | `1837125` |
+| 947 | Моё имя Жак. | Moyё  imya  Zhak . | `1862811` |
+| 948 | Этот флаг очень красивый. | Etot  flag  ochen’  krasivyy . | `1877937` |
+| 949 | Большинство японцев едят рис по крайней мере один раз в день. | Bol’shinstvo  yapontsev  yedyat  ris  po  krayney  mere  odin  raz  v  den’ . | `1882527` |
+| 950 | Сумо - японское боевое искусство. | Sumo   -  yaponskoye  boyevoye  iskusstvo . | `1889626` |
+| 951 | Окономияки была очень вкусной. | Okonomiyaki  byla  ochen’  vkusnoy . | `1894888` |
+| 952 | Это любой может сделать. | Eto  lyuboy  mozhet  sdelat’ . | `1913834` |
+| 953 | Простите, Вы знаете, который час? | Prostite ,  Vy  znayete ,  kotoryy  chas ? | `1927576` |
+| 954 | Мне надо домой. | Mne  nado  domoy . | `1938713` |
+| 955 | Она купила новую машину. | Ona  kupila  novuyu  mashinu . | `1944789` |
+| 956 | Это кто угодно может сделать. | Eto  kto  ugodno  mozhet  sdelat’ . | `1945446` |
+| 957 | Кошки не любят воду. | Koshki  ne  lyubyat  vodu . | `1946358` |
+| 958 | Он пишет письма своей матери. | On  pishet  pis’ma  svoyey  materi . | `1949203` |
+| 959 | Это не рыба. | Eto  ne  ryba . | `1949705` |
+| 960 | Я красивая. | Ya  krasivaya . | `1968359` |
+| 961 | Ты мой герой. | Ty  moy  geroy . | `1991551` |
+| 962 | Где моя машина? | Gde  moya  mashina ? | `1997715` |
+| 963 | Где мой чай? | Gde  moy  chay ? | `1997723` |
+| 964 | Мать готовит на кухне. | Mat’  gotovit  na  kukhne . | `2010765` |
+| 965 | Он ещё здесь. | On  yeshchё  zdes’ . | `2012571` |
+| 966 | Где я сейчас? | Gde  ya  seychas ? | `2017143` |
+| 967 | Мне нужны деньги. | Mne  nuzhny  den’gi . | `2024898` |
+| 968 | Читай эту книгу. | Chitay  etu  knigu . | `2035987` |
+| 969 | Читайте эту книгу. | Chitayte  etu  knigu . | `2035989` |
+| 970 | Это не может быть Том. | Eto  ne  mozhet  byt’  Tom . | `2036650` |
+| 971 | Не смотри на меня так. | Ne  smotri  na  menya  tak . | `2045547` |
+| 972 | Грамматика эсперанто очень проста. | Grammatika  esperanto  ochen’  prosta . | `2053929` |
+| 973 | Это моя комната. | Eto  moya  komnata . | `2055285` |
+| 974 | Сколько стоит самая дорогая машина? | Skol’ko  stoit  samaya  dorogaya  mashina ? | `2055775` |
+| 975 | Это хорошая идея? | Eto  khoroshaya  ideya ? | `2059570` |
+| 976 | Я уверен, что он ошибается. | Ya  uveren ,  chto  on  oshibayet·sya . | `2061779` |
+| 977 | Откуда? | Otkuda ? | `2062542` |
+| 978 | Я люблю плавать. | Ya  lyublyu  plavat’ . | `2071694` |
+| 979 | Она всегда занята. | Ona  vsegda  zanyata . | `2074945` |
+| 980 | Мой отец дома. | Moy  otets  doma . | `2076355` |
+| 981 | Мне восемнадцать лет. | Mne  vosemnadtsat’  let . | `2079664` |
+| 982 | Если хочешь. | Yesli  khochesh’ . | `2091677` |
+| 983 | Как твое имя? | Kak  tvoye  imya ? | `2092400` |
+| 984 | Он мой учитель. | On  moy  uchitel’ . | `2093765` |
+| 985 | Мне не нравится это место. | Mne  ne  nravit·sya  eto  mesto . | `2104791` |
+| 986 | Я иногда хожу в библиотеку. | Ya  inogda  khozhu  v  biblioteku . | `2104884` |
+| 987 | У меня есть план. | U  menya  yest’  plan . | `2106430` |
+| 988 | Как зовут твоего друга? | Kak  zovut  tvoyego  druga ? | `2124455` |
+| 989 | Ты беременна? | Ty  beremenna ? | `2129397` |
+| 990 | Маленький холодильник грязный. | Malen’kiy  kholodil’nik  gryaznyy . | `2130438` |
+| 991 | Озеро Байкал в России - самое глубокое озеро в мире. | Ozero  Baykal  v  Rossii   -  samoye  glubokoye  ozero  v  mire . | `2138387` |
+| 992 | Он мой брат. | On  moy  brat . | `2140007` |
+| 993 | Я не студент. | Ya  ne  student . | `2151136` |
+| 994 | Есть ли жизнь на Марсе? | Yest’  li  zhizn’  na  Marse ? | `2154992` |
+| 995 | Кажется, что у него проблемы. | Kazhet·sya ,  chto  u  nego  problemy . | `2158215` |
+| 996 | Это не моя проблема. | Eto  ne  moya  problema . | `2164423` |
+| 997 | Твоя мать дома? | Tvoya  mat’  doma ? | `2181965` |
+| 998 | Ты мой ангел. | Ty  moy  angel . | `2187575` |
+| 999 | Как ты думаешь? | Kak  ty  dumayesh’ ? | `2198689` |
+| 1000 | Я не ем мясо. | Ya  ne  yem  myaso . | `2205087` |

@@ -1,14 +1,14 @@
 # FRASA — Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa
 
-## Ringkas (fakta disk 2026-12-17)
+## Ringkas (fakta disk 2026-12-18)
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.122.971**) |
+| Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
 | Arti terverifikasi (`07`) | **196.379** makna tunggal (07⊆01) |
-| Kalimat (`02`) | **90.559** (taat pola hukum) |
-| Baris kandidat mesin (`03`) | **7.456.840** jsonl + **306.283** baris kandidat md (glosa·WSD·frasa) |
-| Label + POS (`04`) | **1.001.359** label + **1.636.583** POS (ja label **641.236**) |
+| Kalimat (`02`) | **96.748** (taat pola hukum) |
+| Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
+| Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
 | Inventaris frekuensi (`05`) | **4.530.714** (sinkron 01) |
 | Ngram kelancaran (`06`) | unigram **60.000** + bigram **167.905** + trigram **1.022.398** · kosakata-01 **4.530.714** (sinkron 01) |
 | Hukum pola | 14 bahasa |
@@ -72,7 +72,7 @@ Panggilan pertama modul menarik data ke `%LOCALAPPDATA%/frasa/data` (atau `~/.ca
 
 ## Status
 
-Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 01 = 4.530.714 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 07 = 196.379 · 03 = 7.456.840+306.283 · 04 label = 1.001.359 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
+Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-18: 01 = 4.530.714 (T1 100.210 · T2 247.018 · T3 4.183.486) · 02 = 96.748 · 07 = 196.379 · 03 = 7.518.555+307.794 · 04 label = 1.008.594 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
 
 ## Deskripsi repo GitHub (disarankan)
 
@@ -84,6 +84,7 @@ Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-17: 
 
 | Tanggal | Perubahan |
 |---|---|
+| 2026-12-18 | **Tahap B**: 3 skrip perawatan baru [`tambal_label_sea` · `promosi_kandidat_80` · `sinkron_audit_lapisan`] — label-shield SEA +7.289 (km 3.066 · lo 3.334 · my 2.613 · tet 318); promosi kandidat lolos gerbang >80% **+0** (th tertahan 72,1% · tl 70,8% — semua < ambang); irisan 05∩01 175.820 · 04∩01 27.697 · 03∩01 46.599; rantai `dedupe_07` → `bangun_01` → `bangun_05` → `bangun_turunan_01` sinkron; README = disk; gerbang tahap7 & e2e hijau |
 | 2026-12-17 | Sinkron penuh rantai 01→07 [`dedupe_07` → `bangun_01_semua` → `bangun_05_dari_01` → `bangun_turunan_01`] pasca-panen kering +943rb: 01 = 4.530.714 (T1 100.210 · T2 247.018 · T3 4.122.971) · 02 = 90.559 · 03 = 7.456.840 jsonl + 306.283 kandidat · 04 label 1.001.359 (ja 641.236, ikut naik dgn 618rb nama baru) + POS 1.636.583 · 05 & kosakata-06 = 01 · 07 = 196.379 · cakupan-pos ja 632.937 = 01 ja · 8 gerbang uji hijau |
 | 2026-12-18 | LM re-weight percakapan x3 + Tatoeba-penuh 28.532 kalimat ind + WSD ON [PMI 3,2] + data-en frasa/kolokasi — bench 8 bhs 0,542/0,519/0,169 [BLEU 6,4] · 12 bhs 0,465/0,423/0,141 |
 | 2026-12-17 | Panen kering sumber [`panen_kering.py`, idempoten]: JMdict staging -> 02 ja +26.665 · 03 kandidat WSD +26.673 · 04 label ja +618.354; ALT -> korpus-paralel+02 km/lo/my +60.282; kamus-luar -> 03 kandidat glosa +211.338; panlex sisa +0 bersih (varian nkey sudah masuk); rantai turunan + gerbang tahap7 & e2e hijau |

@@ -1,13 +1,13 @@
 # 01-kata — KATA LENGKAP 14 bahasa [INDUK LEKSIKON]
 
-## Ringkas (fakta disk 2026-12-17)
+## Ringkas (fakta disk 2026-12-18)
 
 | Bahasa | Kata | Bahasa | Kata |
 |---|---|---|---|
 | burmese | 9.628 |
 | chinese | 503.938 |
 | english | 1.267.357 |
-| indonesian | 210.906 |
+| indonesian | 271.421 |
 | japanese | 632.937 |
 | khmer | 28.459 |
 | korean | 419.890 |

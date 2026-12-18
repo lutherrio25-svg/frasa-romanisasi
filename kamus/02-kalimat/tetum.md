@@ -101,3 +101,9 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 47 | Ha'u hemu bein husi toko | Ha'u hemu bein husi toko | contoh pola turunan mesin [dari 01] |
 | 48 | Ha'u hemu bein iha cidade | Ha'u hemu bein iha cidade | contoh pola turunan mesin [dari 01] |
 | 49 | Ha'u la hatene | Ha'u la hatene | `11294980` |
+| 50 | Parabens! | Parabens! | `11295012` |
+| 51 | Ó iha nebee? | Ó iha nebee? | `7356152` |
+| 52 | Ha'u ema | Ha'u ema | `11294960` |
+| 53 | Nonók! | Nonók! | `11295010` |
+| 54 | Olá | Olá | `11295003` |
+| 55 | Dadeer di'ak | Dadeer di'ak | `11294976` |

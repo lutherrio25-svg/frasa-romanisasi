@@ -341,3 +341,71 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 298 | Saya membeli roti di dapur | Saya membeli roti di dapur | contoh pola turunan mesin [dari 01] |
 | 299 | Saya membeli roti ke sungai | Saya membeli roti ke sungai | contoh pola turunan mesin [dari 01] |
 | 300 | Saya membawa air di rumah | Saya membawa air di rumah | contoh pola turunan mesin [dari 01] |
+| 301 | Sungai ini bermuara di Samudra Pasifik. | — | `11260874` |
+| 302 | Apakah pekerjaannya? | — | `6000221` |
+| 303 | Maaf, jam berapa sekarang? | — | `986168` |
+| 304 | Kamar ini tidak terlalu besar. | — | `11023679` |
+| 305 | Aku bukan dokter. | — | `5018129` |
+| 306 | Makasih! | — | `4701310` |
+| 307 | Selamat tahun baru! | — | `12245313` |
+| 308 | Aku bukan temanmu | — | `8818236` |
+| 309 | Lu pernah nggak bakarin jas lu sama sebatang rokok? | — | `8223090` |
+| 310 | Aku membutuhkan uang. | — | `4321289` |
+| 311 | Gue cuman bilangin si Tom apa yang Mary bilangin ama gue. | — | `8274899` |
+| 312 | Iya. | — | `11479327` |
+| 313 | Tom lebih tua daripada aku. | — | `4454951` |
+| 314 | Tom lebih tua ketimbang aku. | — | `4454941` |
+| 315 | Kenapa? | — | `11307122` |
+| 316 | Saya bukan dokter. | — | `2661428` |
+| 317 | Apa pekerjaannya? | — | `751461` |
+| 318 | Aku bukan temanmu. | — | `3939381` |
+| 319 | Di mana dia? Aku ingin menemuinya! Antarkan aku! | — | `9649062` |
+| 320 | Di mana dia? Aku ingin melihatnya! Antarkan aku! | — | `9649057` |
+| 321 | Saya anak kelas delapan. | — | `9665552` |
+| 322 | Saya anak SMP kelas dua. | — | `9665551` |
+| 323 | Milik siapakah Bulan? | — | `9993430` |
+| 324 | Zamenhof, penggagas Esperanto. | — | `1033777` |
+| 325 | Sekarang jam sepuluh. | — | `10567200` |
+| 326 | Tipe kepribadianku ENTJ. | — | `10648829` |
+| 327 | Aku ENTJ. | — | `10648828` |
+| 328 | Ini kertas impor. | — | `10671845` |
+| 329 | Kertas ini diimpor. | — | `10671843` |
+| 330 | Di kota itu gedung tingginya banyak. | — | `10690582` |
+| 331 | Aku membutuhkan bantuannya. | — | `10970099` |
+| 332 | Gajinya bagus. | — | `10970822` |
+| 333 | Bayarannya bagus. | — | `10970821` |
+| 334 | Ayahku sedang sibuk. | — | `10984116` |
+| 335 | Ayahku sibuk. | — | `10984114` |
+| 336 | Aku di mana? | — | `11008337` |
+| 337 | Di mana aku? | — | `11008336` |
+| 338 | Ruangan ini tidak terlalu besar. | — | `1257144` |
+| 339 | Sungai ini bermuara di Pasifik. | — | `397153` |
+| 340 | Mengapa? | — | `4556751` |
+| 341 | Ya. | — | `4345417` |
+| 342 | Ia membakarnya. | — | `11677579` |
+| 343 | Akar kuadrat dari enam ratus sembilan ribu sembilan ratus enam puluh satu adalah tujuh ratus delapan puluh satu. | — | `11247318` |
+| 344 | Kamu cantik sekali. | — | `12162537` |
+| 345 | Kamu sangat cantik. | — | `12162536` |
+| 346 | Buku ini harganya 4 dolar. | — | `12164340` |
+| 347 | Umur saya enam belas tahun. | — | `12229385` |
+| 348 | Umur saya 16 tahun. | — | `12227416` |
+| 349 | Selamat tahun baru. | — | `3362873` |
+| 350 | Anakku cuma dua. | — | `12409086` |
+| 351 | Tom sedang menyarap. | — | `12461877` |
+| 352 | Tom mengilhamiku. | — | `12468438` |
+| 353 | Tom menginspirasiku. | — | `12468435` |
+| 354 | Sini, gelasnya! | — | `12682383` |
+| 355 | Aku siapa? | — | `12747680` |
+| 356 | Siapa aku? | — | `12747678` |
+| 357 | Anaknya seorang dokter. | — | `12885120` |
+| 358 | Anaknya dokter. | — | `12885119` |
+| 359 | siapa nama kamu | — | `13210890` |
+| 360 | si ngasang ite | — | `13210889` |
+| 361 | Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Ahad. | — | `13658277` |
+| 362 | Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu. | — | `13658276` |
+| 363 | Kalian saudaraan? | — | `13711875` |
+| 364 | Kalian bersaudara? | — | `13711870` |
+| 365 | Kamus ini milik kakakku. | — | `13711885` |
+| 366 | Kamus ini milik kakak perempuanku. | — | `13711884` |
+| 367 | Semua orang menggunakan Internet. | — | `11863445` |
+| 368 | Penghidupan kami dari turisme. | — | `13934890` |
