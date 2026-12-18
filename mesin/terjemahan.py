@@ -661,17 +661,33 @@ def _baca_sumber_bank(kode, nama):
     return bank, kandidat, pilihan
 
 
-def muat(kode):
-    """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
-    if kode in _CACHE:
-        return _CACHE[kode]
-    _siapkan_data(kode)
-    nama = KODE_FILE.get(kode, kode)
-    cepat = _pkl("bank-%s.pkl" % nama, _daftar_sumber_bank(nama))
-    if cepat is not None:
-        bank, kandidat, pilihan = cepat["bank"], cepat["kandidat"], cepat["pilihan"]
-    else:
-        bank, kandidat, pilihan = _baca_sumber_bank(kode, nama)
+_POS_PKL = None                   # ((path, mtime), isi) pos.pkl
+
+
+def _daftar_sumber_pos(nama):
+    """Relpath sumber 04 yang DIBACA _baca_sumber_pos() utk satu bahasa
+    [label-<bhs>.json + 04-tata-bahasa/mesin pos-*.jsonl] — utk deteksi basi
+    & sumber baru [bundle pos.pkl]."""
+    try:
+        out = []
+        p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
+        if os.path.isfile(p):
+            out.append(_rel(p))
+        pd = os.path.join(KAMUS, "04-tata-bahasa", "mesin")
+        for f in sorted(os.listdir(pd)):
+            if f.endswith(".jsonl") and (f.startswith("pos-%s-" % nama)
+                                         or f.startswith("pos-indonesian-")):
+                out.append(_rel(os.path.join(pd, f)))
+        return out
+    except Exception:
+        return ["<sumber-tak-terbaca>"]          # -> bundle dianggap basi
+
+
+def _baca_sumber_pos(kode, nama):
+    """(label, pos, pos_id) dari sumber KANONIK 04-tata-bahasa. Kode baca
+    VERBATIM milik muat() — dipakai loader saat bundle absen/basi, dan oleh
+    perawatan/kompilasi_cepat.py [FRASA_CEPAT=0] sehingga isi bundle identik
+    dengan jalur lama."""
     label = {}
     p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
     if os.path.isfile(p):
@@ -696,6 +712,54 @@ def muat(kode):
                 continue
             if r.get("golongan"):
                 target[_kunci(kode, r["kata"])] = set(r["golongan"])
+    return label, pos, pos_id
+
+
+def _cepat_pos(kode, nama):
+    """(label, pos, pos_id) dari pos.pkl bila ADA & SEGAR utk bahasa ini;
+    None = jalur sumber kanonik 04. Sumber baru utk bahasa ini -> basi."""
+    global _POS_PKL
+    if not _CEPAT_OK:
+        return None
+    p = os.path.join(_DATA, "mesin", "cepat", "pos.pkl")
+    try:
+        mb = os.path.getmtime(p)
+        if _POS_PKL is None or _POS_PKL[0] != (p, mb):
+            with open(p, "rb") as f:
+                _POS_PKL = ((p, mb), pickle.load(f))
+        d = _POS_PKL[1]
+        rel = _daftar_sumber_pos(nama)
+        sumber = d.get("sumber") or {}
+        if not rel or set(rel) - set(sumber):
+            return None
+        for r in rel:
+            st = sumber.get(r)
+            if not st:
+                return None
+            s = os.stat(os.path.join(_DATA, r))
+            if s.st_size != st.get("size") or s.st_mtime > mb:
+                return None
+        return (d.get("isi") or {}).get(kode)
+    except Exception:
+        return None
+
+
+def muat(kode):
+    """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
+    if kode in _CACHE:
+        return _CACHE[kode]
+    _siapkan_data(kode)
+    nama = KODE_FILE.get(kode, kode)
+    cepat = _pkl("bank-%s.pkl" % nama, _daftar_sumber_bank(nama))
+    if cepat is not None:
+        bank, kandidat, pilihan = cepat["bank"], cepat["kandidat"], cepat["pilihan"]
+    else:
+        bank, kandidat, pilihan = _baca_sumber_bank(kode, nama)
+    pos_cep = _cepat_pos(kode, nama)      # bundle pos.pkl bila ADA & SEGAR
+    if pos_cep is not None:
+        label, pos, pos_id = pos_cep
+    else:
+        label, pos, pos_id = _baca_sumber_pos(kode, nama)
     _CACHE[kode] = (bank, label, kandidat, pilihan, pos, pos_id)
     return _CACHE[kode]
 

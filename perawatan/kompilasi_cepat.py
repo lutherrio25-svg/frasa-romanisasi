@@ -8,6 +8,9 @@ Artefak BUILD (di-gitignore; dibangun ulang bila sumber berubah):
                               kamus/07-terverifikasi/*.md + kamus/03-arti-dan-bukti/
                               mesin/*.jsonl [yang dibaca muat() & _glos()]
   mesin/cepat/ngram.pkl       {nama-file: objek} dari kamus/06-kelancaran/ngram*.json
+  mesin/cepat/pos.pkl         {kode: (label, pos, pos_id)} dari
+                              kamus/04-tata-bahasa/label-*.json +
+                              04-tata-bahasa/mesin/pos-*.jsonl [pos/label 04]
 
 Pakai:
     python perawatan/kompilasi_cepat.py
@@ -100,10 +103,25 @@ def bangun_ngram():
     tulis("ngram.pkl", isi, rel)
 
 
+def bangun_pos():
+    """bundle pos.pkl: label + pos + pos_id 04-tata-bahasa utk 14 bahasa."""
+    isi, rel = {}, []
+    for kode, nama in sorted(T.KODE_FILE.items()):
+        t0 = time.time()
+        label, pos, pos_id = T._baca_sumber_pos(kode, nama)   # verbatim jalur lama
+        isi[kode] = (label, pos, pos_id)
+        for r in T._daftar_sumber_pos(nama):
+            if r not in rel:
+                rel.append(r)
+        print("  pos %-4s  label %d | pos %d | pos_id %d  %.1fs" % (
+            kode, len(label), len(pos), len(pos_id), time.time() - t0))
+    tulis("pos.pkl", isi, rel)
+
+
 def utama():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--hanya", default="semua",
-                    choices=["semua", "kosakata", "bank", "ngram"])
+                    choices=["semua", "kosakata", "bank", "pos", "ngram"])
     ap.add_argument("--kode", default="",
                     help="csv kode bahasa utk --hanya bank [default: 14 bahasa]")
     a = ap.parse_args()
@@ -115,6 +133,8 @@ def utama():
         for kode in ([k.strip() for k in a.kode.split(",") if k.strip()]
                      or sorted(T.KODE_FILE)):
             bangun_bank(kode)
+    if a.hanya in ("semua", "pos"):
+        bangun_pos()
     if a.hanya in ("semua", "ngram"):
         bangun_ngram()
     print("selesai %.1fs -> %s" % (time.time() - mula,
