@@ -1,0 +1,41 @@
+lanjutan kerja agent stuck: data-en [frasa +15.743 · kolokasi +1.775] + wiring WSD default ON [PMI 3.2]
+
+Data parsial DIPAKAI [divalidasi, bukan dibuang]:
+- laboratorium/mesin/frasa-en-2.jsonl: 16.251 baris JSON valid · 0 dup internal ·
+  append-only dari 508 baris HEAD [+15.743 kunci nkey baru · 0 kunci hilang].
+  9.535 kunci = salinan frasa-en-1 [union bangun_ulang_frasa_kolokasi ditulis ke
+  files[-1]] — tertimpa loader [sorted() -> en-1 dulu, setdefault = kunci lama
+  menang], jadi nol perubahan perilaku; 9.315 baris identik, 220 hanya beda urut.
+- laboratorium/mesin/kolokasi-pmi-en.jsonl: 4.812 baris valid {kata,pilihan,skor}
+  [dari 3.037 · +1.775 kunci baru · 0 dup internal · 0 hilang].
+- Loader self-test: _FRASA_BELAJAR('en') 8.277 kunci [4.290 kunci baru frasa-en-2
+  termuat, 2.426 tersaring filter anti-artefak] · _kolok('en') 4.812 kunci
+  [1.775 kunci baru termuat semua] · smoke en->id / th->id / ja->id jalan.
+
+Wiring mesin/terjemahan.py [9 baris, LENGKAP — py_compile OK, tak perlu checkout]:
+- _PMI_MIN 7.0 -> 3.2 [tuning 2026-12-18]; WSD default ON [FRASA_WSD=0 mematikan];
+  panggilan _wsd di jalur utama tak lagi diblokir punya_utuh.
+- 3 titik panggil [_wsd def 1075, dipanggil 1387/1389/3057] semuanya melewati
+  gate di dalam _wsd [<=1 kandidat / jendela kosong / file hilang -> None],
+  jadi jalur lama tetap utuh bila data kolokasi absen.
+
+Provenance data: laboratorium/bangun/bangun_ulang_frasa_kolokasi.py [BARU, idempoten].
+
+Rantai gerbang: dedupe_07 [187.694 -> 187.694] -> bangun_01_semua [TOTAL 4.470.199]
+-> bangun_05_dari_01 [T1 100.210 · T2 247.018 · T3 4.122.971] -> bangun_turunan_01
+[status-arti khmer/thai tersinkron, 02:+0 semua bahasa] · README sinkron
+[P4 README 01 klaim 4.470.199 = disk · P4 README 07 klaim 187.694 = disk].
+
+Gerbang [SEKALI]: alat/uji_tahap7.py exit 0 SEMUA HIJAU · alat/uji_e2e.py exit 0
+SEMUA HIJAU.
+
+Bench 2 mode [SEKALI, jujur]:
+- 8 bhs  n=709  : recall 0,540 -> 0,542 · prec 0,517 -> 0,519 · bigram 0,167 -> 0,169
+                  [sacreBLEU 6,4 · chrF 39,6]
+- 12 bhs n=1304 : recall 0,463 -> 0,465 · prec 0,423 · bigram 0,141
+                  [sacreBLEU 5,0 · chrF 36,5] — datar/naik tipis, tanpa regresi
+                  [run paralel 13:00 dengan ngram lama: 0,462/0,421/0,139]
+
+Bersih: _explore1.txt/_explore2.txt/_explore3.txt/_explore4.txt [catatan kerja
+agent stuck] dihapus. Perubahan agen paralel [LM re-weight, Tatoeba-penuh,
+README, panen_leipzig] sudah masuk di c6b3cef sebelum commit ini. TANPA push.
