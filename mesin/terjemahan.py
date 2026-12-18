@@ -998,11 +998,17 @@ def _FRASA_BELAJAR(kode):
                 # — bug 2026-12-14: loader hanya mencari bentuk -N sehingga output
                 # ibm1 [frasa-<kode>.jsonl] pernah tak terbaca.
                 if (re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f)
-                        or re.fullmatch(r"frasa-%s\.jsonl" % re.escape(kode), f)):
+                        or re.fullmatch(r"frasa-%s\.jsonl" % re.escape(kode), f)
+                        # [distilasi-opus 2026-12-19] tabel frasa-guru hasil
+                        # distilasi OPUS-MT [CC-BY-4.0] — skema {"frasa",
+                        # "padanan", "skor"} dgn padanan string tunggal.
+                        or re.fullmatch(r"frasa-%s-guru\.jsonl" % re.escape(kode), f)):
                     for ln in io.open(os.path.join(dasar, f), encoding="utf-8"):
                         r = json.loads(ln)
                         k = r["frasa"]
                         v = r.get("padanan") or []
+                        if isinstance(v, str):          # skema frasa-guru
+                            v = [v]
                         if k and v:
                             mentah.setdefault(k, v)
         except Exception:
