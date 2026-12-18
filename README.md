@@ -5,7 +5,7 @@
 | Metrik | Nilai |
 |---|---|
 | Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
-| Arti terverifikasi (`07`) | **212.289** makna tunggal (07⊆01) |
+| Arti terverifikasi (`07`) | **212.122** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **96.748** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
@@ -72,7 +72,7 @@ Panggilan pertama modul menarik data ke `%LOCALAPPDATA%/frasa/data` (atau `~/.ca
 
 ## Status
 
-Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-18: 01 = 4.530.714 (T1 100.210 · T2 247.018 · T3 4.183.486) · 02 = 96.748 · 07 = 212.289 · 03 = 7.518.555+307.794 · 04 label = 1.008.594 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
+Aktif · semua gerbang hijau · P4 (angka README = disk) dijalankan 2026-12-18: 01 = 4.530.714 (T1 100.210 · T2 247.018 · T3 4.183.486) · 02 = 96.748 · 07 = 212.122 · 03 = 7.518.555+307.794 · 04 label = 1.008.594 · 05 = 06 kosakata = 01 · manifest lite 20,08 MB / full 1.724 MB
 
 ## Deskripsi repo GitHub (disarankan)
 
