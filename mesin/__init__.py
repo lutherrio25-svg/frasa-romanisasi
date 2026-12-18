@@ -3,7 +3,7 @@
 
 Pemakaian::
 
-    from frasa import romanize, translate
+    from kataid import romanize, translate
 
     romanize("プロバシ")          -> "puraibashii"   # otomatis deteksi skrip
     romanize("프라이버시", "ko")   -> "peuraibeosi"

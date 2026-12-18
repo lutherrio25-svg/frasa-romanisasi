@@ -8,7 +8,7 @@ import json, os, re, time, urllib.parse, urllib.request
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 API = "https://lrclib.net/api/search"
-UA = {"User-Agent": "frasa-romanisasi-research/0.1 (internal test corpus)"}
+UA = {"User-Agent": "kataid-research/0.1 (internal test corpus)"}
 
 ARTIS = {
     "en": ["The Beatles", "Queen", "Adele", "Ed Sheeran", "Taylor Swift",

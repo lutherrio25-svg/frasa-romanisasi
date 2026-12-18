@@ -145,7 +145,7 @@ def langkah5_release_notes(manifest):
         lisensi[b.get("lisensi", "?")] = lisensi.get(b.get("lisensi", "?"), 0) + 1
     baris_lis = "\n".join("  - %s : %d berkas" % (k, v)
                           for k, v in sorted(lisensi.items(), key=lambda x: -x[1]))
-    isi = """# Rilis frasa-romanisasi v{vp} [data v{vd}]
+    isi = """# Rilis kataid v{vp} [data v{vd}]
 
 Dibangun otomatis oleh `perawatan/kemas_rilis.py`.
 
@@ -153,8 +153,8 @@ Dibangun otomatis oleh `perawatan/kemas_rilis.py`.
 
 | Aset | Isi |
 | --- | --- |
-| `frasa_romanisasi-{vp}-py3-none-any.whl` | paket `frasa` (mesin/) — kode Apache-2.0 |
-| `frasa_romanisasi-{vp}.tar.gz` | sdist |
+| `kataid-{vp}-py3-none-any.whl` | paket `frasa` (mesin/) — kode Apache-2.0 |
+| `kataid-{vp}.tar.gz` | sdist |
 | `frasa-data-lite-v{vd}.zip` | data lite + manifest_data.json + LICENSE |
 | `frasa-data-full-v{vd}.zip` | data full + manifest_data.json + LICENSE |
 | `SHA256SUMS.txt` | checksum seluruh aset |
@@ -190,7 +190,7 @@ untuk data kamus termodifikasi.
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Kemas rilis frasa-romanisasi ke dist/.")
+    ap = argparse.ArgumentParser(description="Kemas rilis kataid ke dist/.")
     ap.add_argument("--skip-uji", action="store_true",
                     help="lewati 8 gerbang uji [untuk CI]")
     args = ap.parse_args()

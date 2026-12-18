@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "frasa-romanisasi"
+name = "kataid"
 version = "1.1.0"
 description = "Romanisasi & terjemahan offline sadar-bahasa (API ala anyascii) — 14 bahasa"
 readme = "README.md"
@@ -24,14 +24,14 @@ classifiers = [
 dependencies = [ "iuliia", "anyascii",]
 
 [project.urls]
-Homepage = "https://github.com/lutherrio25-svg/frasa-romanisasi"
-Source = "https://github.com/lutherrio25-svg/frasa-romanisasi"
+Homepage = "https://github.com/lutherrio25-svg/kataid"
+Source = "https://github.com/lutherrio25-svg/kataid"
 
 [tool.setuptools]
 # Paket 'frasa' = folder mesin/ [API ala anyascii: romanize/translate].
 # bench_tool/run_all/laboratorium = alat dev, tidak ikut wheel.
-package-dir = { "frasa" = "mesin" }
-packages = ["frasa"]
+package-dir = { "kataid" = "mesin" }
+packages = ["kataid"]
 
 [project.optional-dependencies]
 ja = ["pykakasi", "fugashi"]

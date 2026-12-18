@@ -14,7 +14,7 @@ Pemakaian: `siapkan_data("ms")` -> path root yang memuat kamus/."""
 import io, os, json, urllib.request
 
 BASE_URL = ("https://raw.githubusercontent.com/lutherrio25-svg/"
-            "frasa-romanisasi/main/")
+            "kataid/main/")
 _TIMEOUT = 60
 
 

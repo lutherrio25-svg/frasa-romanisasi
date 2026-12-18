@@ -1,4 +1,4 @@
-# FRASA — Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa
+# KATAID — Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa
 
 Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · th · vi · tl · ms · km · lo · my · tet**) yang berjalan **sepenuhnya offline tanpa LLM dan tanpa jaringan** — kaskade lookup kamus berlapis, aturan tata bahasa, dan model ngram kelancaran. Satu-satunya "otak" adalah data yang dikurasi di 8 lapisan kamus, bukan model statistik raksasa.
 
@@ -90,8 +90,8 @@ python perawatan/kompilasi_cepat.py
 
 ```bash
 # pasang sebagai modul
-pip install frasa_romanisasi-1.0.0-py3-none-any.whl   # dari wheel (Release)
-pip install "git+https://github.com/lutherrio25-svg/frasa-romanisasi.git"
+pip install kataid-1.0.0-py3-none-any.whl   # dari wheel (Release)
+pip install "git+https://github.com/lutherrio25-svg/kataid.git"
 ```
 
 ## Gerbang mutu (kontrak exit)
