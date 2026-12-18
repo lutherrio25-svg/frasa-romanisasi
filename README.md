@@ -9,8 +9,8 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | Metrik | Nilai |
 |---|---|
 | Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
-| Arti terverifikasi (`07`) | **212.122** makna tunggal (07⊆01) |
-| Kalimat (`02`) | **96.748** (taat pola hukum) |
+| Arti terverifikasi (`07`) | **215.383** makna tunggal (07⊆01) |
+| Kalimat (`02`) | **96.233** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
 | Inventaris frekuensi (`05`) | **4.530.714** (sinkron 01) |
@@ -26,12 +26,12 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 |---|---|---|
 | `00-karakter` | Normalisasi & inventaris karakter dunia (UCD 18.0.0 + CLDR) | tabel karakter 14 bahasa |
 | `01-kata` | **Induk leksikon** — sumber kebenaran "kata apa yang ada" + frekuensi | 4,53 juta kata, dedupe nkey global |
-| `02-kalimat` | Pola sintaksis + contoh kalimat nyata (JMdict, ALT, Tatoeba) | 96.748 kalimat |
+| `02-kalimat` | Pola sintaksis + contoh kalimat nyata (JMdict, ALT, Tatoeba) | 96.233 kalimat |
 | `03-arti-dan-bukti` | Kandidat glosa, bukti padanan, frasa 2–4 gram, WSD kolokasi | 7,5 juta baris kandidat |
 | `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1,6 jt POS · 1 jt label |
 | `05-perluasan-frekuensi` | Tier frekuensi T1/T2/T3 (sinkron persis dengan 01) | prioritas lookup mesin |
 | `06-kelancaran` | Model ngram kelancaran (baku & santai) + indeks OOV O(1) | uni 209rb · bi 239rb · tri 1,02 jt |
-| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 212.122 entri (07⊆01 dijaga gerbang) |
+| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 215.383 entri (07⊆01 dijaga gerbang) |
 
 Aturan integritas dijaga otomatis oleh gerbang: **07⊆01** (tak ada arti tanpa induk), **05 = 01** (frekuensi sinkron), **README = disk** (angka klaim = fakta fisik).
 
@@ -130,6 +130,7 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 
 | Tanggal | Perubahan |
 |---|---|
+| 2026-12-19 | **Tier-sort terverifikasi** · daftar 200 kata inti verifikasi-penutur · topics repo · `.gitattributes` · A/B WSD PMI |
 | 2026-12-19 | **Baca-cepat**: bundle pickle [kosakata · bank ×14 · ngram] → cold-start 24,7→**4,17 dtk**, output byte-identik 15/15, bench & gerbang identik |
 | 2026-12-18 | **Fix gol `muat()[5]→[4]`**: leksikon POS Indonesia [11.587 entri] selama ini kosong → P1 48→**53/59** · P2 183→**186/195** · homograf verba-menang · 67 baris junk Kiril dihapus dari bank china |
 | 2026-12-18 | `TERJEMAH_ONLINE` default **OFF** [produk murni offline] · purge 100 baris slang vulgar + filter SAMP di builder |
