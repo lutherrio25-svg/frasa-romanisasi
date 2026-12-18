@@ -1,6 +1,6 @@
 # Kamus — 8 lapisan data mesin romanisasi & terjemahan
 
-## Ringkas (fakta disk 2026-12-17)
+## Ringkas (fakta disk 2026-12-18)
 
 | Lapisan | Isi | Ukuran |
 |---|---|---|
@@ -32,4 +32,4 @@ MASUKAN → [00] normalisasi karakter → [04]+[05] tokenisasi & label-shield
 Tatoeba (57.150 bukti penutur), kamus luar (JMDict/Zdic/NIKL/SEALang/GNU/Wiktionary/PyThaiNLP), UCD 18.0.0.
 
 ## Status
-Semua lapisan sinkron disk 2026-12-17 · 8 gerbang uji SEMUA HIJAU.
+Semua lapisan sinkron disk 2026-12-18 · 8 gerbang uji SEMUA HIJAU.
