@@ -1061,7 +1061,7 @@ _KONTEKS = []          # kata terakhir yang sudah diterjemahkan (utk bigram)
 # === WSD kolokasi-pmi [laboratorium/mesin/kolokasi-pmi-<kode>.jsonl] =========
 # HANYA jalur multi-kandidat; exact-match / arti bank / gloss tak tersentuh.
 # Loader lazy + try/except: file hilang atau kosong -> perilaku lama utuh.
-_PMI_MIN = 3.2        # [tuning WSD 2026-12-18] ambang PMI (skala log) utk WSD [7.0 -> 3.2]
+_PMI_MIN = 5.0        # [tuning WSD 2026-12-18] ambang PMI (skala log) utk WSD [7.0 -> 3.2]
 _WIN = [[], -1]         # (tokens sumber, indeks) -> jendela +/-2 utk WSD
 _KOLOK = {}
 
