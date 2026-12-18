@@ -50,8 +50,8 @@
  "profil": {
   "lite": {
    "deskripsi": "Paket 100% permissive (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT) — 07-terverifikasi · frasa-* · ngram-ringkas · 00/04-label · romanisasi",
-   "jumlah_berkas": 37,
-   "ukuran_total": 36483133,
+   "jumlah_berkas": 33,
+   "ukuran_total": 36691883,
    "berkas": [
     "kamus/00-karakter/huruf/romanisasi-baku.md",
     "kamus/04-tata-bahasa/frasa-umum.json",
@@ -70,22 +70,18 @@
     "kamus/04-tata-bahasa/label-thai.json",
     "kamus/04-tata-bahasa/label-vietnamese.json",
     "kamus/07-terverifikasi/README.md",
-    "kamus/07-terverifikasi/burmese-02.md",
     "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
-    "kamus/07-terverifikasi/khmer-02.md",
     "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
-    "kamus/07-terverifikasi/lao-02.md",
     "kamus/07-terverifikasi/lao-1.md",
     "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
     "kamus/07-terverifikasi/tagalog-1.md",
-    "kamus/07-terverifikasi/tetum-02.md",
     "kamus/07-terverifikasi/tetum-1.md",
     "kamus/07-terverifikasi/thai-1.md",
     "kamus/07-terverifikasi/vietnamese-1.md",
@@ -94,8 +90,8 @@
   },
   "full": {
    "deskripsi": "Paket penuh: mencakup CC BY-SA (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi",
-   "jumlah_berkas": 497,
-   "ukuran_total": 2164818017,
+   "jumlah_berkas": 495,
+   "ukuran_total": 2241422144,
    "berkas": [
     "kamus/00-karakter/README.md",
     "kamus/00-karakter/angka/README.md",
@@ -546,22 +542,18 @@
     "kamus/06-kelancaran/ngram-indonesian-santai.json",
     "kamus/06-kelancaran/ngram-indonesian.json",
     "kamus/07-terverifikasi/README.md",
-    "kamus/07-terverifikasi/burmese-02.md",
     "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
-    "kamus/07-terverifikasi/khmer-02.md",
     "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
-    "kamus/07-terverifikasi/lao-02.md",
     "kamus/07-terverifikasi/lao-1.md",
     "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
     "kamus/07-terverifikasi/tagalog-1.md",
-    "kamus/07-terverifikasi/tetum-02.md",
     "kamus/07-terverifikasi/tetum-1.md",
     "kamus/07-terverifikasi/thai-1.md",
     "kamus/07-terverifikasi/vietnamese-1.md",
@@ -569,6 +561,7 @@
     "kamus/README.md",
     "kamus/celah-lapisan.md",
     "kamus/peta-kata-silang.md",
+    "mesin/README.md",
     "mesin/__init__.py",
     "mesin/cepat/bank-burmese.pkl",
     "mesin/cepat/bank-chinese.pkl",
@@ -586,6 +579,7 @@
     "mesin/cepat/bank-vietnamese.pkl",
     "mesin/cepat/kosakata.pkl",
     "mesin/cepat/ngram.pkl",
+    "mesin/cepat/pos.pkl",
     "mesin/common.py",
     "mesin/fetch_data.py",
     "mesin/gaya_santai.py",
@@ -3417,8 +3411,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-malay.jsonl",
-   "sha256": "a43aa6b47f8cd572789a6bc2f658eb4dafb1e03a5ebd4ffd82463d9355e9bbec",
-   "ukuran": 5863426,
+   "sha256": "b1a5d126a3061b0ca27f4fcc3eaa99598578903a0754e9b49847e76e86f94af6",
+   "ukuran": 5866553,
    "tier": "full",
    "bahasa": "malay",
    "lisensi": "apache-2.0",
@@ -3444,8 +3438,8 @@
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-tetum.jsonl",
-   "sha256": "d5fe67f10b3d51aa0c0c11ac4358214a30282afb00947a605e048d77c5dd35af",
-   "ukuran": 414776,
+   "sha256": "75bb1959b5c3b27450ce9809cc52ffdc14d13569d39695d45a9871d1f7aea224",
+   "ukuran": 414910,
    "tier": "full",
    "bahasa": "tetum",
    "lisensi": "apache-2.0",
@@ -3849,8 +3843,8 @@
   },
   {
    "path": "kamus/04-tata-bahasa/label-khmer.json",
-   "sha256": "6fa7a862d617bc6d5af51f64aee9f3ed1d15edc47056f5ded356a80671ce788c",
-   "ukuran": 134235,
+   "sha256": "46fa3339d406ea1f2db65cceb8457537d418de055e64388a785469a4995954cf",
+   "ukuran": 191158,
    "tier": "lite",
    "bahasa": "khmer",
    "lisensi": "cc-by-sa",
@@ -4614,8 +4608,8 @@
   },
   {
    "path": "kamus/06-kelancaran/ngram-indonesian-santai.json",
-   "sha256": "9554ee9208a48cbf85a889f7c818fa5e13028f709289810a2172244246e61224",
-   "ukuran": 58704,
+   "sha256": "40d199837d872d6f3b88a2cabba574b81b97487375c1d891f62f216f1c4cf346",
+   "ukuran": 1004443,
    "tier": "full",
    "bahasa": "indonesian",
    "lisensi": "cc-by",
@@ -4632,21 +4626,12 @@
   },
   {
    "path": "kamus/07-terverifikasi/README.md",
-   "sha256": "b2e15e5168bd6fc0cb886e74352eac98a3c4a8e45e08c1a7ae4d47c900231661",
-   "ukuran": 886,
+   "sha256": "9ca8e74eb403e18cc5819c8ea8307fd34afa7557848543aca06fc497ad0d0daa",
+   "ukuran": 1035,
    "tier": "lite",
    "bahasa": "-",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/burmese-02.md",
-   "sha256": "87e826349f780b6f93943a100ffd72dfcecae5867a7ec39e72842f926feb5616",
-   "ukuran": 330,
-   "tier": "lite",
-   "bahasa": "burmese",
-   "lisensi": "cc0",
-   "sumber_lisensi": "PanLex (header berkas)"
   },
   {
    "path": "kamus/07-terverifikasi/burmese-1.md",
@@ -4694,15 +4679,6 @@
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
-   "path": "kamus/07-terverifikasi/khmer-02.md",
-   "sha256": "787dc4806d9013eb367848c7cfd44a07aed5a114a99f288f3542cd95c871e558",
-   "ukuran": 328,
-   "tier": "lite",
-   "bahasa": "khmer",
-   "lisensi": "cc0",
-   "sumber_lisensi": "PanLex (header berkas)"
-  },
-  {
    "path": "kamus/07-terverifikasi/khmer-1.md",
    "sha256": "35b9e39a8490f74e6e765aa73ab6f6dbb5d108d92c49e358e361af59c4d8d275",
    "ukuran": 465394,
@@ -4721,15 +4697,6 @@
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
-   "path": "kamus/07-terverifikasi/lao-02.md",
-   "sha256": "6939c01d3b2831c7387e3713b54e56473fa41523921020d9826983a7e97cf3bf",
-   "ukuran": 326,
-   "tier": "lite",
-   "bahasa": "lao",
-   "lisensi": "cc0",
-   "sumber_lisensi": "PanLex (header berkas)"
-  },
-  {
    "path": "kamus/07-terverifikasi/lao-1.md",
    "sha256": "a5217d840363f36fa6b25bc135361931dd3e79d71e2479f540dbfdb20baf31c4",
    "ukuran": 281381,
@@ -4740,8 +4707,8 @@
   },
   {
    "path": "kamus/07-terverifikasi/malay-1.md",
-   "sha256": "d225fef096cc94743e256847331579cacddaf409cf2392b2f97819317fe3e71d",
-   "ukuran": 440223,
+   "sha256": "2b5f356bc767b05c7ce89af614af084da004c7f07c4a725dbf754f416583ee83",
+   "ukuran": 586818,
    "tier": "lite",
    "bahasa": "malay",
    "lisensi": "cc-by-sa",
@@ -4775,18 +4742,9 @@
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
-   "path": "kamus/07-terverifikasi/tetum-02.md",
-   "sha256": "0274d6fa42f110144ef9ade9af56c178219b4b1e5efc830efd407777deede982",
-   "ukuran": 328,
-   "tier": "lite",
-   "bahasa": "tetum",
-   "lisensi": "cc0",
-   "sumber_lisensi": "PanLex (header berkas)"
-  },
-  {
    "path": "kamus/07-terverifikasi/tetum-1.md",
-   "sha256": "8a353002b19db75259250f024c3ba5e0c81eb43812264cc4a8b3dea84192897a",
-   "ukuran": 298884,
+   "sha256": "2acb2fe63369a6d405170237595907b6abbcbefc8b153d1cadeb630896bd2316",
+   "ukuran": 305279,
    "tier": "lite",
    "bahasa": "tetum",
    "lisensi": "cc-by-sa",
@@ -4821,7 +4779,7 @@
   },
   {
    "path": "kamus/README.md",
-   "sha256": "ba30f3f40717c810677374945d7d407a12272972be7bbb1f8af7badec439262b",
+   "sha256": "8ff40c9b62918f7536f0448c8966d6ac5db0bf58623611a606efe391d5208132",
    "ukuran": 1602,
    "tier": "full",
    "bahasa": "-",
@@ -4830,7 +4788,7 @@
   },
   {
    "path": "kamus/celah-lapisan.md",
-   "sha256": "7ba8c2fc15db417b42b3669cdca2c6ce9e23e503ee2a323abc6a6d82192ebbe2",
+   "sha256": "c0191d00cdc04841631d1ab13d4a7ec9c52f5aabfcdd9fb8d102b803e906bbf3",
    "ukuran": 1054,
    "tier": "full",
    "bahasa": "-",
@@ -4839,7 +4797,7 @@
   },
   {
    "path": "kamus/peta-kata-silang.md",
-   "sha256": "6c02432d7e2d3c1ae72ea612a63f903b463b8a7d8646d52f95aa6f1ce48b5492",
+   "sha256": "1e7938e5dbe43d2ffa65533d79aabc50578fe051ca1c50ae088f98853f293e83",
    "ukuran": 3322,
    "tier": "full",
    "bahasa": "-",
@@ -4847,9 +4805,18 @@
    "sumber_lisensi": "CC-CEDICT (header berkas)"
   },
   {
+   "path": "mesin/README.md",
+   "sha256": "04bf27bc90dedb8ce88b862d1e4b4f8205e906ff38e572238c8070f258723771",
+   "ukuran": 1614,
+   "tier": "full",
+   "bahasa": "-",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
    "path": "mesin/__init__.py",
-   "sha256": "b40fe3ae32b9d415583b8bb3d81addcb03101ff1f821303fd0a6508dd378a770",
-   "ukuran": 3330,
+   "sha256": "435191364b7aeaec887a5feaef6f72f7d462f3518361a81cea4aed1c9ec4d660",
+   "ukuran": 3331,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "apache-2.0",
@@ -5000,6 +4967,15 @@
    "sumber_lisensi": "Tatoeba (header berkas)"
   },
   {
+   "path": "mesin/cepat/pos.pkl",
+   "sha256": "6bd7ce3073ea4b3be5c279d692d944df4e6d63d8b43d22bb65bb080fcd5fc98b",
+   "ukuran": 75441872,
+   "tier": "full",
+   "bahasa": "-",
+   "lisensi": "apache-2.0",
+   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
+  },
+  {
    "path": "mesin/common.py",
    "sha256": "3f4157a4b2194f8cad97d087e43331c35ca62779bcc22f00a4488410b2a4272f",
    "ukuran": 28769,
@@ -5010,8 +4986,8 @@
   },
   {
    "path": "mesin/fetch_data.py",
-   "sha256": "b41f5137421e916ed5ea16ba1e382dd0a0a1c8b7715e2c53484114078d2a7892",
-   "ukuran": 2724,
+   "sha256": "92b9132ebe6c333fcbd03a42afaecc2099e4b706e0050379d19bf9c3edd8584f",
+   "ukuran": 2714,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "apache-2.0",
@@ -5055,8 +5031,8 @@
   },
   {
    "path": "mesin/terjemahan.py",
-   "sha256": "4c29be6f5216e6624a12742b1007b57e6c19b523be422a2977c3323e6f15a80f",
-   "ukuran": 159515,
+   "sha256": "da4abcb6e08fe88754dcd74b283f6ab9b620ad106def8f8e43f181f4634eb64b",
+   "ukuran": 162415,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by",
