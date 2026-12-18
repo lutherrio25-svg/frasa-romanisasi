@@ -12,7 +12,7 @@
 | Inventaris frekuensi (`05`) | **4.470.199** (sinkron 01) |
 | Ngram kelancaran (`06`) | unigram **60.000** + bigram **167.905** + trigram **1.022.398** · kosakata-01 **4.470.199** (sinkron 01) |
 | Hukum pola | 14 bahasa |
-| Bench terjemahan (834 pasangan Tatoeba) | **0,542 / 0,494 / 0,163** (8 bahasa) · 12 bahasa `--semua` **0,421 / 0,382 / 0,123** — target paritas Google **0,641** |
+| Bench terjemahan (834 pasangan Tatoeba) | **0,542 / 0,519 / 0,169** (8 bahasa, BLEU 6,4 · chrF 39,6) · 12 bahasa `--semua` **0,465 / 0,423 / 0,141** — target paritas Google **0,641** |
 | sacreBLEU / chrF | **6,3 / 39,5** |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** |
