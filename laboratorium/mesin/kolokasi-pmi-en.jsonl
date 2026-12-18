@@ -3035,3 +3035,1778 @@
 {"kata": "zero", "pilihan": ["nol", "derajat"], "skor": [8.56, 7.46]}
 {"kata": "ziri", "pilihan": ["ziri", "rima"], "skor": [6.61, 6.27]}
 {"kata": "zoo", "pilihan": ["kebun", "binatang"], "skor": [7.5, 6.98]}
+{"kata": "there", "pilihan": ["sana"], "skor": [3.55]}
+{"kata": "know", "pilihan": ["tahu", "mengenal"], "skor": [3.33, 3.59]}
+{"kata": "right", "pilihan": ["benar", "kanan", "belok", "memang"], "skor": [3.44, 4.73, 4.25, 3.77]}
+{"kata": "harm", "pilihan": ["tetapi"], "skor": [5.35]}
+{"kata": "who", "pilihan": ["siapa", "siapakah"], "skor": [4.0, 4.17]}
+{"kata": "all", "pilihan": ["semua", "sepanjang"], "skor": [3.52, 3.77]}
+{"kata": "said", "pilihan": ["bilang", "berkata", "mengatakan"], "skor": [4.18, 4.21, 3.58]}
+{"kata": "but", "pilihan": ["tetapi", "tapi", "namun"], "skor": [4.72, 4.61, 4.53]}
+{"kata": "ogawa", "pilihan": ["ogawa", "tn", "bantu", "bukankah"], "skor": [9.89, 8.1, 7.21, 7.03]}
+{"kata": "help", "pilihan": ["membantu", "bantuan", "membantumu", "membantunya"], "skor": [4.44, 4.74, 4.79, 4.69]}
+{"kata": "aren", "pilihan": ["kan", "sempurna"], "skor": [3.77, 4.48]}
+{"kata": "and", "pilihan": ["dan"], "skor": [3.46]}
+{"kata": "good", "pilihan": ["bagus", "ide"], "skor": [3.97, 3.86]}
+{"kata": "so", "pilihan": ["jadi", "begitu", "banget"], "skor": [3.79, 3.64, 3.93]}
+{"kata": "take", "pilihan": ["ambil", "lepas"], "skor": [4.12, 4.06]}
+{"kata": "nice", "pilihan": ["bagus", "suasananya", "senang"], "skor": [4.08, 6.49, 3.63]}
+{"kata": "if", "pilihan": ["jika", "kalau", "bila"], "skor": [4.22, 3.4, 4.39]}
+{"kata": "only", "pilihan": ["hanya", "satunya", "satu"], "skor": [4.54, 4.81, 3.37]}
+{"kata": "here", "pilihan": ["sini", "kemari", "disini"], "skor": [3.95, 3.98, 4.07]}
+{"kata": "very", "pilihan": ["sangat"], "skor": [3.52]}
+{"kata": "ll", "pilihan": ["nanti"], "skor": [3.38]}
+{"kata": "gets", "pilihan": ["marah", "sampai", "mudah", "pengacara"], "skor": [4.25, 3.56, 3.99, 4.82]}
+{"kata": "give", "pilihan": ["berikan", "menyerah", "beri", "memberimu"], "skor": [4.63, 4.31, 3.91, 4.64]}
+{"kata": "book", "pilihan": ["buku", "bukunya", "membaca"], "skor": [4.32, 4.6, 3.49]}
+{"kata": "oops", "pilihan": ["aduh"], "skor": [9.48]}
+{"kata": "possibly", "pilihan": ["terbayang", "maksudku", "menyadarinya", "begini"], "skor": [8.97, 8.57, 8.28, 7.72]}
+{"kata": "beyond", "pilihan": ["terbayang", "maksudku", "menyadarinya", "begini"], "skor": [8.28, 7.87, 7.59, 7.03]}
+{"kata": "imagination", "pilihan": ["terbayang", "imaginasiku", "melampaui", "maksudku"], "skor": [8.79, 8.79, 8.39, 8.39]}
+{"kata": "just", "pilihan": ["saja", "baru", "hanya", "cuma"], "skor": [3.61, 3.6, 3.49, 4.26]}
+{"kata": "er", "pilihan": ["terbayang", "maksudku", "menyadarinya", "begini"], "skor": [9.48, 9.08, 8.79, 8.23]}
+{"kata": "now", "pilihan": ["sekarang"], "skor": [4.21]}
+{"kata": "thing", "pilihan": ["hal", "terbodoh", "kuucapkan"], "skor": [3.81, 6.08, 6.08]}
+{"kata": "eat", "pilihan": ["makan", "daging", "dimakan", "memakan"], "skor": [3.79, 4.02, 3.99, 3.43]}
+{"kata": "they", "pilihan": ["mereka", "berpelukan"], "skor": [3.71, 3.92]}
+{"kata": "why", "pilihan": ["kenapa", "mengapa"], "skor": [4.35, 4.45]}
+{"kata": "child", "pilihan": ["anak", "kecil", "manja", "tunggal"], "skor": [4.21, 4.22, 6.35, 5.94]}
+{"kata": "dear", "pilihan": ["anakku", "mahal"], "skor": [5.96, 5.01]}
+{"kata": "siblings", "pilihan": ["bersaudara", "saudara", "kalian"], "skor": [8.57, 6.03, 4.08]}
+{"kata": "any", "pilihan": ["menahannya"], "skor": [4.2]}
+{"kata": "where", "pilihan": ["mana", "dimana"], "skor": [3.93, 4.19]}
+{"kata": "anymore", "pilihan": ["lagi", "menahannya"], "skor": [4.01, 4.79]}
+{"kata": "still", "pilihan": ["masih", "dilakukan"], "skor": [4.43, 3.33]}
+{"kata": "live", "pilihan": ["tinggal", "hidup"], "skor": [4.2, 3.99]}
+{"kata": "please", "pilihan": ["tolong", "silakan", "ambilkan", "nyalakan"], "skor": [3.87, 3.86, 3.73, 3.72]}
+{"kata": "does", "pilihan": ["artinya"], "skor": [4.01]}
+{"kata": "moment", "pilihan": ["sebentar", "permisi"], "skor": [4.96, 4.69]}
+{"kata": "opposite", "pilihan": ["dari"], "skor": [3.21]}
+{"kata": "says", "pilihan": ["bilang", "berkata"], "skor": [4.44, 4.23]}
+{"kata": "granted", "pilihan": ["mengabulkan", "permintaan"], "skor": [9.48, 7.98]}
+{"kata": "his", "pilihan": ["ayahnya"], "skor": [3.32]}
+{"kata": "as", "pilihan": ["sebagai", "setinggi", "sebaik"], "skor": [4.04, 4.64, 4.46]}
+{"kata": "get", "pilihan": ["bangun"], "skor": [3.77]}
+{"kata": "mary", "pilihan": ["mary"], "skor": [3.89]}
+{"kata": "with", "pilihan": ["bersama"], "skor": [3.35]}
+{"kata": "went", "pilihan": ["lilinnya"], "skor": [4.94]}
+{"kata": "never", "pilihan": ["pernah"], "skor": [4.15]}
+{"kata": "time", "pilihan": ["waktu", "waktunya"], "skor": [3.72, 4.04]}
+{"kata": "up", "pilihan": ["bangun", "menyerah", "bangunkan"], "skor": [4.21, 4.01, 4.26]}
+{"kata": "when", "pilihan": ["kapan", "ketika", "saat"], "skor": [4.26, 4.09, 3.29]}
+{"kata": "much", "pilihan": ["harganya"], "skor": [3.82]}
+{"kata": "money", "pilihan": ["uang", "uangnya", "uangku"], "skor": [4.79, 4.86, 4.85]}
+{"kata": "how", "pilihan": ["berapa", "bagaimana", "cara"], "skor": [3.48, 3.65, 3.29]}
+{"kata": "let", "pilihan": ["mari", "biarkan", "ayo"], "skor": [3.58, 4.33, 4.37]}
+{"kata": "something", "pilihan": ["sesuatu", "menyembunyikan"], "skor": [4.62, 4.27]}
+{"kata": "say", "pilihan": ["katakan", "mengatakan", "berkata"], "skor": [4.02, 4.04, 3.41]}
+{"kata": "could", "pilihan": ["bisakah", "garamnya", "dapatkah"], "skor": [3.42, 3.94, 3.85]}
+{"kata": "some", "pilihan": ["beberapa", "teh"], "skor": [4.02, 3.76]}
+{"kata": "tone", "pilihan": ["nada"], "skor": [9.48]}
+{"kata": "need", "pilihan": ["perlu", "butuh", "membutuhkan"], "skor": [3.86, 4.18, 4.27]}
+{"kata": "gorgeous", "pilihan": ["indah"], "skor": [6.06]}
+{"kata": "come", "pilihan": ["datang", "datanglah"], "skor": [3.69, 4.34]}
+{"kata": "by", "pilihan": ["oleh", "tertabrak", "naik"], "skor": [4.03, 4.27, 3.22]}
+{"kata": "too", "pilihan": ["terlalu", "juga"], "skor": [4.35, 3.7]}
+{"kata": "three", "pilihan": ["tiga", "ekor"], "skor": [4.88, 4.05]}
+{"kata": "disaster", "pilihan": ["ekologis", "bencana", "sebuah"], "skor": [9.2, 8.79, 4.02]}
+{"kata": "blow", "pilihan": ["pukulan", "akibat"], "skor": [8.97, 7.27]}
+{"kata": "vision", "pilihan": ["burung", "melihat"], "skor": [5.67, 3.83]}
+{"kata": "one", "pilihan": ["satu"], "skor": [3.71]}
+{"kata": "than", "pilihan": ["lebih", "daripada", "ketimbang", "dariku"], "skor": [3.81, 4.47, 4.42, 4.37]}
+{"kata": "field", "pilihan": ["linguistik", "bidang"], "skor": [7.98, 7.69]}
+{"kata": "huh", "pilihan": ["sia", "seumur", "simpan", "iya"], "skor": [8.64, 8.39, 8.1, 7.49]}
+{"kata": "autograph", "pilihan": ["sia", "seumur", "simpan", "iya"], "skor": [8.64, 8.39, 8.1, 7.49]}
+{"kata": "signature", "pilihan": ["tanda", "tangan"], "skor": [7.18, 5.64]}
+{"kata": "been", "pilihan": ["sejak"], "skor": [3.41]}
+{"kata": "leave", "pilihan": ["tinggalkan", "berangkat", "meninggalkan"], "skor": [5.0, 4.03, 3.85]}
+{"kata": "angrily", "pilihan": ["biarkan", "marah", "berkata", "sendiri"], "skor": [6.15, 6.01, 5.59, 5.06]}
+{"kata": "shall", "pilihan": ["tahunmu", "bioskop"], "skor": [5.04, 4.01]}
+{"kata": "massachusetts", "pilihan": ["massachusetts"], "skor": [9.89]}
+{"kata": "may", "pilihan": ["bolehkah", "boleh", "mungkin", "mei"], "skor": [4.28, 3.74, 3.34, 4.97]}
+{"kata": "might", "pilihan": ["mungkin", "terluka", "merasakan"], "skor": [4.5, 4.05, 4.65]}
+{"kata": "about", "pilihan": ["tentang", "membicarakan", "sekitar"], "skor": [3.96, 4.23, 3.63]}
+{"kata": "comes", "pilihan": ["berasal", "datang", "sebelum"], "skor": [4.82, 3.54, 3.51]}
+{"kata": "from", "pilihan": ["dari", "berasal", "jauh"], "skor": [3.37, 4.05, 3.34]}
+{"kata": "aime", "pilihan": ["aime", "je", "mencintaimu", "terima"], "skor": [9.89, 9.48, 8.1, 5.44]}
+{"kata": "should", "pilihan": ["seharusnya", "sebaiknya"], "skor": [4.21, 3.76]}
+{"kata": "ones", "pilihan": ["mawar", "merah", "putih", "daripada"], "skor": [5.93, 4.84, 4.66, 3.65]}
+{"kata": "mention", "pilihan": ["terima", "kasih", "kembali", "karena"], "skor": [4.34, 4.13, 4.09, 3.92]}
+{"kata": "pleasure", "pilihan": ["tamori", "senang", "berjumpa", "pak"], "skor": [8.28, 4.72, 5.39, 5.21]}
+{"kata": "worries", "pilihan": ["khawatir"], "skor": [5.64]}
+{"kata": "were", "pilihan": ["mencariku"], "skor": [4.82]}
+{"kata": "really", "pilihan": ["benar", "sungguh", "beneran"], "skor": [3.33, 3.88, 4.63]}
+{"kata": "everyone", "pilihan": ["semua", "orang", "semuanya", "penemu"], "skor": [4.07, 3.41, 3.84, 5.65]}
+{"kata": "think", "pilihan": ["pikir", "menurutmu", "rasa", "berpikir"], "skor": [4.0, 4.22, 3.81, 3.74]}
+{"kata": "these", "pilihan": ["tebang", "dilangsungkan", "didesain"], "skor": [5.65, 5.65, 5.65]}
+{"kata": "alpha centauri", "pilihan": ["centauri", "alpha", "jawabannya", "terdekat"], "skor": [9.89, 9.89, 7.75, 7.36]}
+{"kata": "little", "pilihan": ["sedikit", "agak", "kecil", "pelan"], "skor": [4.66, 4.49, 3.5, 4.19]}
+{"kata": "sri lanka", "pilihan": ["sri", "lanka"], "skor": [9.48, 9.48]}
+{"kata": "sri", "pilihan": ["kotte", "sri", "lanka", "ibu"], "skor": [9.89, 9.48, 9.48, 5.64]}
+{"kata": "matter", "pilihan": ["plagiarisme", "masalah", "kincir", "gue"], "skor": [6.52, 3.7, 5.83, 4.73]}
+{"kata": "her", "pilihan": ["mencintainya"], "skor": [3.38]}
+{"kata": "got", "pilihan": ["mendapat", "nilai"], "skor": [3.48, 4.31]}
+{"kata": "fucking", "pilihan": ["sialan"], "skor": [7.03]}
+{"kata": "term", "pilihan": ["jangka", "istilah", "efek"], "skor": [8.97, 8.57, 8.06]}
+{"kata": "see", "pilihan": ["melihat", "melihatnya"], "skor": [3.47, 3.75]}
+{"kata": "goat", "pilihan": ["kambing"], "skor": [9.2]}
+{"kata": "cubed", "pilihan": ["pangkat", "tujuh", "puluh", "tiga"], "skor": [8.64, 6.69, 5.89, 4.98]}
+{"kata": "more", "pilihan": ["lebih"], "skor": [3.37]}
+{"kata": "replace", "pilihan": ["menggantikan"], "skor": [9.48]}
+{"kata": "nouns", "pilihan": ["benda", "kata"], "skor": [7.94, 5.52]}
+{"kata": "flamingo", "pilihan": ["flamingo"], "skor": [9.89]}
+{"kata": "workman", "pilihan": ["berjungkit", "dikatakan", "menari", "lantai"], "skor": [8.57, 6.41, 6.08, 5.54]}
+{"kata": "big", "pilihan": ["besar", "sebesar", "lubang"], "skor": [4.95, 4.89, 4.49]}
+{"kata": "out", "pilihan": ["keluar", "kehabisan"], "skor": [4.13, 4.03]}
+{"kata": "eating", "pilihan": ["makan", "memakan", "apel"], "skor": [3.84, 3.98, 3.88]}
+{"kata": "again", "pilihan": ["lagi", "bertemu"], "skor": [4.01, 3.41]}
+{"kata": "him", "pilihan": ["dengannya", "padanya"], "skor": [3.72, 3.69]}
+{"kata": "car", "pilihan": ["mobil", "mobilnya", "mobilku", "mobilmu"], "skor": [4.52, 4.6, 4.69, 4.69]}
+{"kata": "carry", "pilihan": ["menggendongku", "koper", "dibawa", "bisakah"], "skor": [7.13, 5.93, 5.83, 3.93]}
+{"kata": "essential", "pilihan": ["penting"], "skor": [6.16]}
+{"kata": "veranda", "pilihan": ["beranda", "kucingnya", "masuk", "ke"], "skor": [8.97, 8.18, 5.78, 3.37]}
+{"kata": "onto", "pilihan": ["masuk"], "skor": [5.37]}
+{"kata": "person", "pilihan": ["orang", "orangnya"], "skor": [3.33, 4.91]}
+{"kata": "link", "pilihan": ["tautan", "kirimkan", "dibuka"], "skor": [8.5, 7.94, 7.59]}
+{"kata": "complex", "pilihan": ["kompleks", "bilangan", "rumit"], "skor": [9.2, 7.81, 7.69]}
+{"kata": "expressed", "pilihan": ["dalam", "dapat"], "skor": [3.82, 4.34]}
+{"kata": "relieved", "pilihan": ["meredakan"], "skor": [8.5]}
+{"kata": "deal", "pilihan": ["kesepakatan", "permasalahan", "membuat"], "skor": [6.94, 5.85, 3.21]}
+{"kata": "nation", "pilihan": ["bangsa", "negara", "memiliki"], "skor": [7.03, 5.02, 3.97]}
+{"kata": "pona", "pilihan": ["toki", "pona", "bahasa"], "skor": [8.97, 8.97, 3.93]}
+{"kata": "toki", "pilihan": ["toki", "pona", "bahasa"], "skor": [8.97, 8.97, 3.93]}
+{"kata": "gravity", "pilihan": ["gravitasi"], "skor": [9.89]}
+{"kata": "handy", "pilihan": ["berguna", "mungkin"], "skor": [7.29, 4.93]}
+{"kata": "hexagon", "pilihan": ["segi", "sisi", "mempunyai", "enam"], "skor": [9.2, 7.94, 6.71, 6.12]}
+{"kata": "house", "pilihan": ["rumah", "rumahku", "rumahnya"], "skor": [3.74, 4.53, 4.45]}
+{"kata": "barking", "pilihan": ["anjing"], "skor": [5.23]}
+{"kata": "gonna", "pilihan": ["seumur", "hukuman", "berarti", "penjara"], "skor": [6.78, 6.49, 5.93, 5.54]}
+{"kata": "louder", "pilihan": ["kencang", "lebih"], "skor": [8.1, 3.95]}
+{"kata": "lot", "pilihan": ["banyak", "menghemat"], "skor": [3.85, 4.5]}
+{"kata": "arrive", "pilihan": ["tiba", "simpulan", "tercapai", "segera"], "skor": [4.93, 6.81, 6.52, 4.51]}
+{"kata": "bloom", "pilihan": ["bermekaran", "bunga"], "skor": [9.48, 6.23]}
+{"kata": "done", "pilihan": ["melakukan", "selesai", "dilakukan"], "skor": [3.37, 4.02, 3.91]}
+{"kata": "majority", "pilihan": ["jepang"], "skor": [4.88]}
+{"kata": "today", "pilihan": ["hari", "tanggal"], "skor": [4.02, 3.96]}
+{"kata": "vending", "pilihan": ["penjual", "otomatis", "mesin"], "skor": [9.89, 9.2, 7.4]}
+{"kata": "penny", "pilihan": ["sedang"], "skor": [3.2]}
+{"kata": "thoughts", "pilihan": ["pikiran", "membaca"], "skor": [6.49, 4.47]}
+{"kata": "speak", "pilihan": ["berbicara", "berbahasa", "bahasa"], "skor": [3.95, 4.56, 3.28]}
+{"kata": "photograph", "pilihan": ["menunjukkanku", "fotonya", "album", "mengambil"], "skor": [8.1, 8.1, 7.94, 5.59]}
+{"kata": "telling", "pilihan": ["meyakinkan", "sebenarnya", "mengatakan", "berbohong"], "skor": [6.2, 4.62, 4.22, 4.3]}
+{"kata": "rabbi", "pilihan": ["rabi", "seorang"], "skor": [9.89, 4.52]}
+{"kata": "bartender", "pilihan": ["bar", "pelayan", "seorang"], "skor": [9.2, 8.64, 4.52]}
+{"kata": "minister", "pilihan": ["menteri"], "skor": [9.48]}
+{"kata": "mark", "pilihan": ["tanda"], "skor": [6.49]}
+{"kata": "punctuation", "pilihan": ["tanda", "baca"], "skor": [7.18, 6.54]}
+{"kata": "compromise", "pilihan": ["pada"], "skor": [3.33]}
+{"kata": "recession", "pilihan": ["resesi"], "skor": [9.89]}
+{"kata": "gorilla", "pilihan": ["koko", "gorila"], "skor": [9.89, 9.89]}
+{"kata": "interviewing", "pilihan": ["mewawancarai", "mereka"], "skor": [8.79, 3.44]}
+{"kata": "koko", "pilihan": ["koko", "gorila"], "skor": [9.89, 9.89]}
+{"kata": "equal", "pilihan": ["hadapan", "sama", "empat", "semua"], "skor": [7.47, 4.39, 5.15, 3.55]}
+{"kata": "else", "pilihan": ["lain"], "skor": [4.61]}
+{"kata": "tapped", "pilihan": ["menepuk", "pundakku", "kenalannya", "belakang"], "skor": [9.48, 9.08, 8.57, 6.81]}
+{"kata": "marijuana", "pilihan": ["ganja"], "skor": [9.48]}
+{"kata": "swan", "pilihan": ["adalah"], "skor": [3.51]}
+{"kata": "inhabitants", "pilihan": ["penduduk"], "skor": [8.18]}
+{"kata": "killing", "pilihan": ["meledak", "bom", "bandara", "waktu"], "skor": [8.79, 8.39, 7.18, 4.8]}
+{"kata": "cliff", "pilihan": ["tebing", "terjatuh", "dari"], "skor": [9.48, 8.28, 3.72]}
+{"kata": "coming", "pilihan": ["datang", "awas", "lewat"], "skor": [3.64, 5.54, 4.74]}
+{"kata": "alert", "pilihan": ["berhati"], "skor": [7.18]}
+{"kata": "whale", "pilihan": ["mamalia", "paus", "binatang", "adalah"], "skor": [8.97, 8.79, 6.94, 3.51]}
+{"kata": "mammal", "pilihan": ["mamalia", "paus", "binatang", "adalah"], "skor": [8.97, 8.79, 6.94, 3.51]}
+{"kata": "widow", "pilihan": ["janda"], "skor": [9.89]}
+{"kata": "above", "pilihan": ["kecurigaan", "atas", "bebas", "terbang"], "skor": [7.81, 4.63, 5.51, 4.67]}
+{"kata": "lamp", "pilihan": ["lampu"], "skor": [7.32]}
+{"kata": "exceeded", "pilihan": ["melebihi"], "skor": [9.2]}
+{"kata": "acetaminophen", "pilihan": ["asetaminofen"], "skor": [9.89]}
+{"kata": "paracetamol", "pilihan": ["parasetamol", "dan"], "skor": [9.89, 3.65]}
+{"kata": "phenomenon", "pilihan": ["fenomena", "asam", "alami", "bukanlah"], "skor": [9.89, 8.79, 8.28, 6.75]}
+{"kata": "requires", "pilihan": ["membutuhkan"], "skor": [6.33]}
+{"kata": "element", "pilihan": ["unsur", "adalah"], "skor": [9.48, 3.51]}
+{"kata": "radioactive", "pilihan": ["radioaktif"], "skor": [9.89]}
+{"kata": "adam", "pilihan": ["adam"], "skor": [9.48]}
+{"kata": "lots", "pilihan": ["banyak", "restoran", "dekat"], "skor": [4.17, 5.46, 3.82]}
+{"kata": "beat", "pilihan": ["putar", "berputar", "bicara"], "skor": [7.36, 7.03, 4.5]}
+{"kata": "admission", "pilihan": ["dollar", "museum", "tiket", "puluh"], "skor": [9.2, 6.67, 6.56, 5.2]}
+{"kata": "everywhere", "pilihan": ["mana", "darah"], "skor": [4.11, 5.71]}
+{"kata": "tajikistan", "pilihan": ["tajikistan", "pakistan", "afganistan", "berbatasan"], "skor": [9.89, 9.89, 9.48, 7.94]}
+{"kata": "pakistan", "pilihan": ["tajikistan", "pakistan", "afganistan", "berbatasan"], "skor": [9.89, 9.89, 9.48, 7.94]}
+{"kata": "inspiration", "pilihan": ["inspirasi", "puisi", "fuji", "mendaki"], "skor": [9.89, 7.87, 7.49, 7.4]}
+{"kata": "repairing", "pilihan": ["diperbaiki", "memperbaiki", "perlu"], "skor": [7.18, 7.0, 4.39]}
+{"kata": "net", "pilihan": ["bersih"], "skor": [7.18]}
+{"kata": "back", "pilihan": ["kembali", "pulang", "kembalikan"], "skor": [4.65, 3.29, 4.93]}
+{"kata": "working", "pilihan": ["bekerja", "terus", "laporanku", "seharian"], "skor": [4.85, 4.06, 5.86, 4.76]}
+{"kata": "objects", "pilihan": ["menggunakan"], "skor": [5.75]}
+{"kata": "recognize", "pilihan": ["mengenalinya", "mengenali", "topeng", "agar"], "skor": [8.39, 8.39, 7.87, 5.59]}
+{"kata": "identify", "pilihan": ["mengidentifikasi", "orang", "adalah"], "skor": [9.89, 3.69, 3.51]}
+{"kata": "persons", "pilihan": ["gangguan", "orang"], "skor": [8.79, 3.69]}
+{"kata": "disorder", "pilihan": ["gangguan", "dengan"], "skor": [9.2, 3.36]}
+{"kata": "ai", "pilihan": ["ai", "dibuat", "kalimat", "oleh"], "skor": [8.97, 6.67, 5.27, 4.87]}
+{"kata": "cannot", "pilihan": ["tanpa", "mode"], "skor": [3.74, 6.08]}
+{"kata": "distances", "pilihan": ["jarak", "jauh", "dengan"], "skor": [9.48, 6.01, 3.36]}
+{"kata": "enable", "pilihan": ["berkat", "pesawat", "dapat"], "skor": [8.28, 6.07, 5.03]}
+{"kata": "archery", "pilihan": ["memanah", "akira", "berlatih", "jumat"], "skor": [9.89, 8.97, 8.28, 7.45]}
+{"kata": "spacecraft", "pilihan": ["pertama"], "skor": [6.31]}
+{"kata": "albanians", "pilihan": ["albania", "orang"], "skor": [8.79, 3.69]}
+{"kata": "halal", "pilihan": ["halal", "daging", "hanya", "makan"], "skor": [9.89, 6.69, 5.14, 4.07]}
+{"kata": "also", "pilihan": ["juga", "kanton", "beroperasi"], "skor": [4.78, 6.31, 5.9]}
+{"kata": "alessia", "pilihan": ["alessia", "berbahasa", "inggris", "bisa"], "skor": [9.89, 6.06, 5.11, 3.26]}
+{"kata": "algiers", "pilihan": ["aljir"], "skor": [9.89]}
+{"kata": "nests", "pilihan": ["semua"], "skor": [4.36]}
+{"kata": "brotherhood", "pilihan": ["persaudaraan", "nurani", "martabat", "dikaruniai"], "skor": [9.2, 9.2, 9.2, 9.2]}
+{"kata": "spirit", "pilihan": ["persaudaraan", "nurani", "martabat", "dikaruniai"], "skor": [8.97, 8.97, 8.97, 8.97]}
+{"kata": "conscience", "pilihan": ["persaudaraan", "nurani", "martabat", "dikaruniai"], "skor": [9.2, 9.2, 9.2, 9.2]}
+{"kata": "towards", "pilihan": ["mencobanya", "mari"], "skor": [4.07, 3.59]}
+{"kata": "dignity", "pilihan": ["persaudaraan", "nurani", "martabat", "dikaruniai"], "skor": [9.2, 9.2, 9.2, 9.2]}
+{"kata": "beings", "pilihan": ["manusia"], "skor": [5.36]}
+{"kata": "daughters", "pilihan": ["anak"], "skor": [4.08]}
+{"kata": "many", "pilihan": ["banyak", "berapa"], "skor": [3.8, 3.57]}
+{"kata": "roads", "pilihan": ["jalan"], "skor": [4.66]}
+{"kata": "canceled", "pilihan": ["dibatalkan", "penerbangan", "karena"], "skor": [8.39, 7.61, 4.61]}
+{"kata": "schools", "pilihan": ["sekolah"], "skor": [4.82]}
+{"kata": "admired", "pilihan": ["mengaguminya", "mengenalnya", "semua", "orang"], "skor": [9.48, 7.13, 3.95, 3.28]}
+{"kata": "knows", "pilihan": ["tahu", "mengetahui"], "skor": [3.39, 4.07]}
+{"kata": "alright", "pilihan": ["baiklah", "saja", "semuanya", "baik"], "skor": [5.66, 3.71, 4.34, 3.41]}
+{"kata": "speaking", "pilihan": ["berbicara", "wisata", "umum"], "skor": [4.35, 6.23, 4.88]}
+{"kata": "beard", "pilihan": ["berjenggot", "janggut"], "skor": [8.79, 8.39]}
+{"kata": "anything", "pilihan": ["pun"], "skor": [3.44]}
+{"kata": "grammatical", "pilihan": ["tata", "kesalahan", "pada", "bahasa"], "skor": [7.75, 6.38, 4.25, 3.93]}
+{"kata": "aluminium", "pilihan": ["aluminium"], "skor": [9.89]}
+{"kata": "vague", "pilihan": ["jelas"], "skor": [6.42]}
+{"kata": "dreaming", "pilihan": ["mimpi"], "skor": [7.4]}
+{"kata": "able", "pilihan": ["mampu", "mengobati", "aids"], "skor": [4.28, 5.7, 5.7]}
+{"kata": "vote", "pilihan": ["hak", "pilih", "wanita", "amerika"], "skor": [8.02, 7.64, 6.06, 5.94]}
+{"kata": "total", "pilihan": ["total"], "skor": [8.5]}
+{"kata": "moral", "pilihan": ["moral"], "skor": [8.79]}
+{"kata": "arrow", "pilihan": ["panah"], "skor": [9.48]}
+{"kata": "differently", "pilihan": ["berbeda"], "skor": [6.73]}
+{"kata": "occurred", "pilihan": ["terjadi", "telah"], "skor": [4.86, 3.87]}
+{"kata": "internal", "pilihan": ["internal", "sebuah"], "skor": [8.97, 3.79]}
+{"kata": "factors", "pilihan": ["faktor"], "skor": [9.89]}
+{"kata": "determined", "pilihan": ["bertekad", "oleh", "merokok", "berhenti"], "skor": [9.2, 5.09, 4.85, 4.7]}
+{"kata": "regular", "pilihan": ["reguler", "tolong"], "skor": [8.97, 3.48]}
+{"kata": "began", "pilihan": ["mulai", "menangis", "berteriak", "dimulai"], "skor": [4.87, 4.1, 4.59, 4.09]}
+{"kata": "anne", "pilihan": ["anne"], "skor": [9.89]}
+{"kata": "antares", "pilihan": ["antares", "bintang", "adalah"], "skor": [9.89, 6.89, 3.51]}
+{"kata": "effort", "pilihan": ["kami"], "skor": [3.7]}
+{"kata": "aoi", "pilihan": ["aoi", "menari"], "skor": [9.89, 7.0]}
+{"kata": "apart", "pilihan": ["semua"], "skor": [3.66]}
+{"kata": "hardware", "pilihan": ["perangkat", "keras"], "skor": [9.2, 6.15]}
+{"kata": "aramaic", "pilihan": ["bahasa"], "skor": [3.93]}
+{"kata": "cowards", "pilihan": ["pengecut"], "skor": [8.97]}
+{"kata": "emergency", "pilihan": ["darurat"], "skor": [9.89]}
+{"kata": "messages", "pilihan": ["disampaikan", "ingin"], "skor": [9.08, 3.31]}
+{"kata": "ostriches", "pilihan": ["unta", "burung"], "skor": [9.48, 6.36]}
+{"kata": "sinking", "pilihan": ["tenggelam"], "skor": [7.4]}
+{"kata": "ukrainian", "pilihan": ["ukraina"], "skor": [8.18]}
+{"kata": "believer", "pilihan": ["apakah"], "skor": [3.59]}
+{"kata": "drinker", "pilihan": ["seorang"], "skor": [4.52]}
+{"kata": "instructor", "pilihan": ["instruktur"], "skor": [9.89]}
+{"kata": "home", "pilihan": ["pulang", "rumah"], "skor": [4.51, 3.77]}
+{"kata": "attempting", "pilihan": ["menghubunginya", "mencoba", "mereka"], "skor": [7.98, 5.24, 3.44]}
+{"kata": "buying", "pilihan": ["mainan", "membelikan", "membeli", "anaknya"], "skor": [6.15, 6.11, 4.55, 5.48]}
+{"kata": "father", "pilihan": ["ayah", "ayahnya", "ayahku", "ayahmu"], "skor": [4.78, 4.93, 4.81, 4.79]}
+{"kata": "closer", "pilihan": ["mendekat", "lebih"], "skor": [8.1, 3.26]}
+{"kata": "expecting", "pilihan": ["hamil", "menunggu", "seseorang", "semalam"], "skor": [5.66, 4.19, 4.56, 4.86]}
+{"kata": "freaking", "pilihan": ["bercanda", "kau"], "skor": [5.61, 3.39]}
+{"kata": "shoot", "pilihan": ["menembak"], "skor": [7.25]}
+{"kata": "secrets", "pilihan": ["rahasiamu", "menjaga", "rahasia"], "skor": [8.28, 7.32, 6.31]}
+{"kata": "guys", "pilihan": ["kalian"], "skor": [3.91]}
+{"kata": "mood", "pilihan": ["sedang"], "skor": [3.89]}
+{"kata": "rush", "pilihan": ["buru", "tergesa", "santai", "gesa"], "skor": [6.69, 6.5, 6.5, 6.44]}
+{"kata": "saying", "pilihan": ["serius", "katakan", "mengatakannya", "paham"], "skor": [5.07, 4.21, 5.03, 4.48]}
+{"kata": "journal", "pilihan": ["harian", "menulis", "buku"], "skor": [9.2, 5.53, 4.51]}
+{"kata": "double", "pilihan": ["ganda"], "skor": [9.2]}
+{"kata": "messing", "pilihan": ["bercanda"], "skor": [5.32]}
+{"kata": "committee", "pilihan": ["komite"], "skor": [9.48]}
+{"kata": "thanksgiving", "pilihan": ["hari"], "skor": [4.08]}
+{"kata": "facts", "pilihan": ["dengan"], "skor": [3.36]}
+{"kata": "grandparents", "pilihan": ["kakek", "dan"], "skor": [8.1, 3.65]}
+{"kata": "everybody", "pilihan": ["semua", "orang", "semuanya", "hai"], "skor": [4.03, 3.41, 3.95, 4.64]}
+{"kata": "tearoom", "pilihan": ["gulat", "pertandingan", "pemuda", "memasuki"], "skor": [8.5, 7.81, 7.81, 7.54]}
+{"kata": "scene", "pilihan": ["pemandangan", "mengingat"], "skor": [6.84, 5.77]}
+{"kata": "security", "pilihan": ["satpam", "keamanan", "sebagai"], "skor": [9.2, 9.2, 5.55]}
+{"kata": "tests", "pilihan": ["tes"], "skor": [7.61]}
+{"kata": "complete", "pilihan": ["sekarang"], "skor": [3.46]}
+{"kata": "wasn", "pilihan": ["menyadari"], "skor": [4.44]}
+{"kata": "santas", "pilihan": ["santa", "berapa", "orang"], "skor": [8.28, 4.51, 3.69]}
+{"kata": "gods", "pilihan": ["tuhan"], "skor": [5.94]}
+{"kata": "shinto", "pilihan": ["shinto"], "skor": [9.89]}
+{"kata": "goddess", "pilihan": ["dewi"], "skor": [9.48]}
+{"kata": "service", "pilihan": ["pelayanannya", "pelayanan"], "skor": [8.5, 7.4]}
+{"kata": "passing", "pilihan": ["lewat", "ketika", "waktu"], "skor": [6.49, 4.57, 3.88]}
+{"kata": "figure", "pilihan": ["diselesaikan", "berpikir", "menemukan", "cara"], "skor": [6.88, 4.55, 4.27, 4.14]}
+{"kata": "ashgabat", "pilihan": ["ashgabat", "turkmenistan", "ibu", "kota"], "skor": [9.89, 9.48, 5.64, 5.22]}
+{"kata": "deals", "pilihan": ["tentang"], "skor": [3.96]}
+{"kata": "ease", "pilihan": ["istirahatlah", "mudah"], "skor": [8.06, 5.05]}
+{"kata": "mario", "pilihan": ["mario"], "skor": [9.89]}
+{"kata": "correctly", "pilihan": ["jawaban", "benar"], "skor": [5.68, 4.29]}
+{"kata": "athens", "pilihan": ["athena", "yunani", "ibu", "kota"], "skor": [9.48, 7.32, 5.64, 5.22]}
+{"kata": "defense", "pilihan": ["pertahanan", "efektif", "menyerang", "paling"], "skor": [9.48, 9.08, 8.1, 5.42]}
+{"kata": "south america", "pilihan": ["selatan", "amerika"], "skor": [7.87, 5.94]}
+{"kata": "oceania", "pilihan": ["oseania"], "skor": [9.89]}
+{"kata": "boredom", "pilihan": ["bosan"], "skor": [6.8]}
+{"kata": "avocado", "pilihan": ["alpukat"], "skor": [9.89]}
+{"kata": "baku", "pilihan": ["baku", "azerbaijan", "ibu", "kota"], "skor": [9.48, 9.48, 5.64, 5.22]}
+{"kata": "bats", "pilihan": ["kelelawar"], "skor": [8.97]}
+{"kata": "bauxite", "pilihan": ["bauksit", "utama", "adalah"], "skor": [9.89, 7.69, 3.51]}
+{"kata": "hornet", "pilihan": ["hati"], "skor": [6.04]}
+{"kata": "stir", "pilihan": ["hati"], "skor": [6.04]}
+{"kata": "creative", "pilihan": ["kreatif"], "skor": [9.2]}
+{"kata": "grave", "pilihan": ["kuburan", "kubur"], "skor": [8.64, 8.64]}
+{"kata": "tend", "pilihan": ["cenderung", "diberi", "berlaku", "cahaya"], "skor": [8.79, 8.1, 7.78, 7.61]}
+{"kata": "technical", "pilihan": ["teknis"], "skor": [9.89]}
+{"kata": "worked", "pilihan": ["bekerja", "keras", "mengundurkan", "pensiun"], "skor": [4.78, 4.72, 5.98, 5.66]}
+{"kata": "cpr", "pilihan": ["rjp", "jantung"], "skor": [9.48, 7.87]}
+{"kata": "anticonstitutionnellement", "pilihan": ["anticonstitutionnellement", "terpanjang", "kata", "prancis"], "skor": [9.89, 8.5, 5.52, 5.2]}
+{"kata": "ginger", "pilihan": ["jahe"], "skor": [9.89]}
+{"kata": "bronze", "pilihan": ["perunggu"], "skor": [9.89]}
+{"kata": "ben", "pilihan": ["ben"], "skor": [9.89]}
+{"kata": "bend", "pilihan": ["menekuk", "membengkokkan", "bengkokkan", "dapat"], "skor": [8.28, 8.28, 8.28, 3.42]}
+{"kata": "bern", "pilihan": ["bern", "swiss", "negara", "ibu"], "skor": [9.89, 8.28, 5.94, 5.64]}
+{"kata": "beware", "pilihan": ["waspadalah", "berbulu", "terhadap"], "skor": [8.97, 8.97, 5.75]}
+{"kata": "wealthiest", "pilihan": ["terkaya", "dunia", "adalah"], "skor": [8.79, 5.56, 3.51]}
+{"kata": "seattle", "pilihan": ["seattle", "tanggal", "pada"], "skor": [9.89, 6.35, 4.25]}
+{"kata": "biggest", "pilihan": ["paling", "besar"], "skor": [5.42, 4.79]}
+{"kata": "argues", "pilihan": ["bill", "lain", "pernah", "orang"], "skor": [6.92, 5.48, 4.35, 3.69]}
+{"kata": "fails", "pilihan": ["mengirim", "hadiah", "ulang", "lupa"], "skor": [8.28, 7.25, 5.91, 5.73]}
+{"kata": "bin", "pilihan": ["bin"], "skor": [9.48]}
+{"kata": "porch", "pilihan": ["beranda"], "skor": [8.57]}
+{"kata": "appetit", "pilihan": ["makananmu", "nikmati"], "skor": [7.99, 7.43]}
+{"kata": "monsters", "pilihan": ["monster", "dinosaurus", "kecil", "tentang"], "skor": [9.2, 8.64, 5.57, 5.21]}
+{"kata": "houses", "pilihan": ["membakar", "rumah", "habis", "api"], "skor": [7.18, 4.33, 5.15, 4.92]}
+{"kata": "survived", "pilihan": ["selamat"], "skor": [5.41]}
+{"kata": "eh", "pilihan": ["makin", "aja", "cuacanya", "ya"], "skor": [7.4, 7.32, 6.36, 4.73]}
+{"kata": "brace", "pilihan": ["bersiaplah"], "skor": [8.64]}
+{"kata": "comprised", "pilihan": ["terdiri", "dari"], "skor": [8.18, 3.72]}
+{"kata": "dinner", "pilihan": ["malam", "makan", "siang"], "skor": [4.85, 4.06, 3.46]}
+{"kata": "buddhism", "pilihan": ["buddhisme", "bermula", "india", "dari"], "skor": [9.48, 8.57, 7.78, 3.31]}
+{"kata": "argentina", "pilihan": ["argentina"], "skor": [9.89]}
+{"kata": "bullshit", "pilihan": ["omong", "kosong"], "skor": [6.56, 5.67]}
+{"kata": "collapsed", "pilihan": ["runtuh", "jatuh"], "skor": [8.5, 5.52]}
+{"kata": "incorrect", "pilihan": ["salah", "benar"], "skor": [4.63, 3.22]}
+{"kata": "translations", "pilihan": ["terjemahan", "bahasa"], "skor": [7.49, 3.65]}
+{"kata": "retires", "pilihan": ["pensiun", "ayahku", "nanti", "hampir"], "skor": [7.78, 5.82, 5.59, 5.19]}
+{"kata": "doing", "pilihan": ["lakukan"], "skor": [3.97]}
+{"kata": "whom", "pilihan": ["siapa", "kepada"], "skor": [4.12, 3.52]}
+{"kata": "est", "pilihan": ["begitulah", "hidup"], "skor": [8.1, 5.25]}
+{"kata": "la", "pilihan": ["begitulah", "hidup"], "skor": [7.69, 4.84]}
+{"kata": "vie", "pilihan": ["begitulah", "hidup"], "skor": [8.1, 5.25]}
+{"kata": "co2", "pilihan": ["tahun"], "skor": [4.32]}
+{"kata": "levels", "pilihan": ["naik"], "skor": [6.13]}
+{"kata": "cardiopulmonary", "pilihan": ["resusitasi", "paru", "jantung", "adalah"], "skor": [9.89, 8.28, 8.28, 3.51]}
+{"kata": "resuscitation", "pilihan": ["resusitasi", "paru", "jantung", "adalah"], "skor": [9.89, 8.28, 8.28, 3.51]}
+{"kata": "brochure", "pilihan": ["brosur", "bisakah"], "skor": [9.08, 5.18]}
+{"kata": "ishmael", "pilihan": ["ishmael", "panggil"], "skor": [9.48, 7.81]}
+{"kata": "sip", "pilihan": ["menyeruput", "kopinya", "panas", "terlalu"], "skor": [9.48, 7.47, 5.22, 4.61]}
+{"kata": "tour", "pilihan": ["wisatanya", "pemandu"], "skor": [9.89, 9.2]}
+{"kata": "pick", "pilihan": ["jemput", "menjemput", "angkat", "memilih"], "skor": [7.59, 7.18, 4.95, 4.75]}
+{"kata": "medical", "pilihan": ["asuransi", "kesehatan", "menggunakan", "bisakah"], "skor": [8.39, 7.21, 5.75, 5.59]}
+{"kata": "finger", "pilihan": ["berdarah", "jarinya", "jari"], "skor": [7.94, 7.72, 6.62]}
+{"kata": "phrased", "pilihan": ["bisakan", "diungkapkan", "cara", "lain"], "skor": [9.48, 8.97, 5.64, 5.48]}
+{"kata": "tire", "pilihan": ["bannya", "ban", "sepeda"], "skor": [8.57, 7.59, 4.94]}
+{"kata": "discount", "pilihan": ["diskon", "murah", "sedikit", "boleh"], "skor": [9.2, 5.98, 5.12, 4.49]}
+{"kata": "efficient", "pilihan": ["pendingin", "efisien", "menurut", "ruangan"], "skor": [9.89, 9.89, 7.75, 5.97]}
+{"kata": "dating", "pilihan": ["kencan", "mary"], "skor": [8.28, 3.22]}
+{"kata": "century", "pilihan": ["abad"], "skor": [9.89]}
+{"kata": "laboratory", "pilihan": ["laboratorium", "dalam", "dari"], "skor": [9.48, 3.7, 3.31]}
+{"kata": "produce", "pilihan": ["memproduksi"], "skor": [7.98]}
+{"kata": "recommend", "pilihan": ["merekomendasikan", "enak", "belajar"], "skor": [8.23, 4.85, 3.36]}
+{"kata": "alaska", "pilihan": ["alaska"], "skor": [9.48]}
+{"kata": "mastered", "pilihan": ["bahasa"], "skor": [3.65]}
+{"kata": "cardboard", "pilihan": ["kardus", "kotak", "kucing"], "skor": [9.2, 5.96, 4.62]}
+{"kata": "making", "pilihan": ["membuat", "pembuatan", "pangsit", "daniel"], "skor": [4.83, 7.06, 7.06, 7.06]}
+{"kata": "dumplings", "pilihan": ["pangsit", "dapur", "membuat"], "skor": [9.89, 6.92, 5.46]}
+{"kata": "cells", "pilihan": ["sel"], "skor": [9.48]}
+{"kata": "confirm", "pilihan": ["anda"], "skor": [3.7]}
+{"kata": "respond", "pilihan": ["menjawab"], "skor": [5.52]}
+{"kata": "chin", "pilihan": ["semangat"], "skor": [8.1]}
+{"kata": "companies", "pilihan": ["perusahaan"], "skor": [6.56]}
+{"kata": "nepal", "pilihan": ["nepal"], "skor": [9.89]}
+{"kata": "kazakhstan", "pilihan": ["kazakstan"], "skor": [9.89]}
+{"kata": "north korea", "pilihan": ["utara", "korea"], "skor": [7.75, 7.32]}
+{"kata": "tastes", "pilihan": ["berlain", "pendapat", "kepala", "hitam"], "skor": [8.06, 6.45, 5.7, 5.26]}
+{"kata": "beans", "pilihan": ["biji", "kacang", "pria", "kopi"], "skor": [8.28, 7.4, 5.26, 5.21]}
+{"kata": "coffees", "pilihan": ["kopi"], "skor": [5.9]}
+{"kata": "compass", "pilihan": ["kompas"], "skor": [9.89]}
+{"kata": "cables", "pilihan": ["kabel"], "skor": [9.2]}
+{"kata": "limitless", "pilihan": ["terbatas"], "skor": [8.64]}
+{"kata": "consciousness", "pilihan": ["kesadaran", "pingsan"], "skor": [8.97, 6.57]}
+{"kata": "theories", "pilihan": ["teori"], "skor": [8.02]}
+{"kata": "construction", "pilihan": ["pembangunannya", "oktober", "dimulai", "bulan"], "skor": [8.97, 5.93, 5.73, 4.55]}
+{"kata": "ahead", "pilihan": ["lurus", "bertanyalah", "terus"], "skor": [7.18, 6.89, 4.46]}
+{"kata": "contributing", "pilihan": ["berkontribusi"], "skor": [9.48]}
+{"kata": "exist", "pilihan": ["hantu", "tuhan"], "skor": [5.62, 4.64]}
+{"kata": "detail", "pilihan": ["rinci", "menjelaskannya", "lebih", "anda"], "skor": [9.48, 7.54, 3.54, 3.29]}
+{"kata": "countless", "pilihan": ["terkian", "berkerlapan", "bintang", "langit"], "skor": [9.89, 9.89, 6.89, 6.61]}
+{"kata": "tails", "pilihan": ["ekor", "panjang"], "skor": [6.87, 6.69]}
+{"kata": "destroys", "pilihan": ["menghancurkan", "budaya", "bahasa"], "skor": [8.5, 8.5, 3.93]}
+{"kata": "curry", "pilihan": ["enak", "sepertinya", "jika", "malam"], "skor": [6.1, 5.83, 5.37, 4.98]}
+{"kata": "officials", "pilihan": ["petugas", "cukai", "bea", "dan"], "skor": [7.98, 7.69, 7.54, 3.24]}
+{"kata": "carried", "pilihan": ["melakukan"], "skor": [3.52]}
+{"kata": "cloth", "pilihan": ["kainnya", "diagonal", "potong", "secara"], "skor": [9.48, 9.48, 7.09, 5.91]}
+{"kata": "impatient", "pilihan": ["sabaran", "sabar"], "skor": [9.2, 7.4]}
+{"kata": "daddy", "pilihan": ["menggendongku", "kuat", "berjalan", "ayah"], "skor": [9.48, 6.94, 5.81, 5.72]}
+{"kata": "syria", "pilihan": ["suriah", "damaskus", "terletak"], "skor": [9.89, 9.48, 7.12]}
+{"kata": "damn", "pilihan": ["sialan"], "skor": [7.25]}
+{"kata": "episode", "pilihan": ["episode"], "skor": [9.89]}
+{"kata": "affair", "pilihan": ["berselingkuh"], "skor": [9.08]}
+{"kata": "daniel", "pilihan": ["daniel", "jus", "membuat", "sedang"], "skor": [9.89, 7.36, 5.46, 3.89]}
+{"kata": "darwin", "pilihan": ["darwin"], "skor": [9.89]}
+{"kata": "24th", "pilihan": ["desember", "tanggal", "hari"], "skor": [8.23, 5.94, 4.08]}
+{"kata": "new year's eve", "pilihan": ["malam", "baru", "tahun"], "skor": [4.98, 4.8, 4.32]}
+{"kata": "delete", "pilihan": ["hapus", "kalimat"], "skor": [9.2, 5.49]}
+{"kata": "batteries", "pilihan": ["baterai"], "skor": [8.79]}
+{"kata": "describe", "pilihan": ["jelaskan"], "skor": [8.64]}
+{"kata": "despite", "pilihan": ["meskipun", "dan"], "skor": [6.04, 3.36]}
+{"kata": "risks", "pilihan": ["resiko"], "skor": [9.48]}
+{"kata": "conditions", "pilihan": ["kondisi", "dan", "dalam"], "skor": [7.9, 3.36, 3.41]}
+{"kata": "constant", "pilihan": ["konstan", "dari"], "skor": [9.2, 3.43]}
+{"kata": "involved", "pilihan": ["terlibat", "mengalami", "kecelakaan"], "skor": [8.79, 6.15, 5.66]}
+{"kata": "force", "pilihan": ["memaksa", "melakukan"], "skor": [8.28, 3.7]}
+{"kata": "propose", "pilihan": ["melamarnya", "melamarmu", "ia"], "skor": [9.2, 9.2, 4.2]}
+{"kata": "properly", "pilihan": ["menutup", "dengan", "benar"], "skor": [6.36, 3.36, 3.78]}
+{"kata": "anywhere", "pilihan": ["mana", "selain", "pun"], "skor": [3.52, 5.19, 3.78]}
+{"kata": "cigar", "pilihan": ["pipa", "cerutu", "apakah"], "skor": [9.89, 9.89, 3.59]}
+{"kata": "pronounced", "pilihan": ["nama"], "skor": [5.57]}
+{"kata": "kiribati", "pilihan": ["kiribati"], "skor": [9.89]}
+{"kata": "manners", "pilihan": ["santun", "sopan"], "skor": [8.79, 7.23]}
+{"kata": "divide", "pilihan": ["bagilah"], "skor": [9.2]}
+{"kata": "patronize", "pilihan": ["merendahkanku", "jangan"], "skor": [9.48, 4.14]}
+{"kata": "infected", "pilihan": ["terinfeksi"], "skor": [9.48]}
+{"kata": "takes", "pilihan": ["diperlukan", "berjalan", "kaki", "memakan"], "skor": [6.19, 4.53, 4.79, 4.6]}
+{"kata": "tells", "pilihan": ["berbohong", "pernah"], "skor": [5.24, 3.44]}
+{"kata": "astrology", "pilihan": ["astrologi"], "skor": [9.89]}
+{"kata": "fate", "pilihan": ["takdir", "percaya"], "skor": [8.79, 5.82]}
+{"kata": "celebrate", "pilihan": ["merayakan", "baru", "tahun"], "skor": [7.94, 4.11, 3.62]}
+{"kata": "chinese new year", "pilihan": ["merayakan", "baru", "tahun"], "skor": [8.64, 4.8, 4.32]}
+{"kata": "delivery", "pilihan": ["pengiriman", "biaya"], "skor": [9.89, 7.45]}
+{"kata": "commute", "pilihan": ["pergi"], "skor": [3.54]}
+{"kata": "weekends", "pilihan": ["pekan", "akhir"], "skor": [7.36, 6.33]}
+{"kata": "guy", "pilihan": ["petugasnya", "penyelesaian", "barangmu", "orangnya"], "skor": [7.21, 7.21, 5.61, 5.51]}
+{"kata": "menu", "pilihan": ["menu", "berbahasa", "inggris"], "skor": [9.48, 5.66, 4.7]}
+{"kata": "mobile", "pilihan": ["hp", "handphone", "bawa"], "skor": [8.28, 8.28, 6.53]}
+{"kata": "non", "pilihan": ["non", "berbisa", "membedakan", "ular"], "skor": [8.64, 8.64, 6.93, 6.76]}
+{"kata": "cds", "pilihan": ["cd"], "skor": [9.2]}
+{"kata": "armenia", "pilihan": ["armenia"], "skor": [9.48]}
+{"kata": "alcoholic", "pilihan": ["minuman"], "skor": [6.51]}
+{"kata": "euros", "pilihan": ["euro"], "skor": [9.48]}
+{"kata": "version", "pilihan": ["versi"], "skor": [9.89]}
+{"kata": "diary", "pilihan": ["menulis"], "skor": [5.53]}
+{"kata": "fixing", "pilihan": ["memperbaiki"], "skor": [7.29]}
+{"kata": "conversation", "pilihan": ["percakapan", "pembicaraan"], "skor": [8.39, 8.1]}
+{"kata": "kid", "pilihan": ["anak", "kecil", "masing", "ketika"], "skor": [3.61, 4.18, 5.32, 3.91]}
+{"kata": "comic", "pilihan": ["komik", "membaca"], "skor": [9.08, 4.76]}
+{"kata": "happening", "pilihan": ["terjadi"], "skor": [4.74]}
+{"kata": "peanut", "pilihan": ["selai", "kacang", "suka"], "skor": [8.79, 8.1, 3.86]}
+{"kata": "surprises", "pilihan": ["kejutan"], "skor": [9.48]}
+{"kata": "draw", "pilihan": ["peta", "menggambar"], "skor": [7.59, 6.89]}
+{"kata": "paint", "pilihan": ["cat", "melukis"], "skor": [8.28, 7.06]}
+{"kata": "turning", "pilihan": ["tolong", "bisa"], "skor": [4.39, 3.26]}
+{"kata": "saito", "pilihan": ["saito", "tn", "ingat", "anda"], "skor": [9.89, 8.1, 6.36, 3.7]}
+{"kata": "reacted", "pilihan": ["reaksi", "bareng", "gimana", "soal"], "skor": [9.2, 8.79, 7.4, 7.12]}
+{"kata": "themselves", "pilihan": ["tugas", "melindungi", "memberitahukan", "sendiri"], "skor": [6.51, 6.13, 6.08, 4.48]}
+{"kata": "metal", "pilihan": ["logam"], "skor": [8.79]}
+{"kata": "skype", "pilihan": ["skype"], "skor": [9.89]}
+{"kata": "wanna", "pilihan": ["mau"], "skor": [3.67]}
+{"kata": "cigarette", "pilihan": ["rokok"], "skor": [8.5]}
+{"kata": "wrapped", "pilihan": ["dibungkus"], "skor": [9.48]}
+{"kata": "pudding", "pilihan": ["puding"], "skor": [9.48]}
+{"kata": "divorce", "pilihan": ["perceraian", "bercerai", "mau"], "skor": [9.2, 7.81, 3.67]}
+{"kata": "earn", "pilihan": ["peroleh", "per", "bulan", "banyak"], "skor": [8.5, 6.84, 4.78, 3.95]}
+{"kata": "outer", "pilihan": ["pergi", "ke"], "skor": [3.54, 3.37]}
+{"kata": "xylophone", "pilihan": ["xilofon"], "skor": [9.89]}
+{"kata": "meals", "pilihan": ["makan", "pelan", "sebelum", "ketika"], "skor": [4.07, 5.9, 4.6, 4.23]}
+{"kata": "becoming", "pilihan": ["menjadi"], "skor": [4.58]}
+{"kata": "contain", "pilihan": ["mengandung"], "skor": [7.69]}
+{"kata": "cola", "pilihan": ["cola"], "skor": [9.2]}
+{"kata": "jenny", "pilihan": ["jenny"], "skor": [9.89]}
+{"kata": "feels", "pilihan": ["terasa", "merasa", "bagaimana"], "skor": [6.51, 3.91, 3.45]}
+{"kata": "familiar", "pilihan": ["terdengar", "asing"], "skor": [6.89, 5.77]}
+{"kata": "laundry", "pilihan": ["cuci", "mencuci"], "skor": [6.71, 5.77]}
+{"kata": "pessimistic", "pilihan": ["pesimis"], "skor": [9.08]}
+{"kata": "feeds", "pilihan": ["tuba", "dibalas", "susu", "air"], "skor": [8.57, 8.57, 6.05, 4.82]}
+{"kata": "cheat", "pilihan": ["menyontek", "jangan"], "skor": [9.2, 3.45]}
+{"kata": "confuse", "pilihan": ["jangan"], "skor": [4.14]}
+{"kata": "cookies", "pilihan": ["kuki", "kue"], "skor": [8.97, 6.41]}
+{"kata": "earned", "pilihan": ["boros", "uang", "dapat", "baru"], "skor": [9.48, 5.0, 4.63, 4.4]}
+{"kata": "newly", "pilihan": ["boros", "dapat", "uang", "baru"], "skor": [9.89, 5.03, 5.0, 4.8]}
+{"kata": "kick", "pilihan": ["menendang"], "skor": [7.87]}
+{"kata": "pull", "pilihan": ["tarik", "buta"], "skor": [8.28, 5.42]}
+{"kata": "steps", "pilihan": ["tangga", "duduk"], "skor": [7.64, 5.63]}
+{"kata": "state", "pilihan": ["bersekolah", "jelas", "negeri", "negara"], "skor": [7.18, 5.72, 5.05, 4.84]}
+{"kata": "dining", "pilihan": ["makan"], "skor": [3.78]}
+{"kata": "rubbish", "pilihan": ["sampah", "omong", "kosong", "bercanda"], "skor": [6.69, 6.0, 5.11, 4.77]}
+{"kata": "suck", "pilihan": ["diajar", "dadih", "tua", "jangan"], "skor": [8.57, 8.57, 5.21, 3.74]}
+{"kata": "tease", "pilihan": ["jangan"], "skor": [4.14]}
+{"kata": "treat", "pilihan": ["jika"], "skor": [4.67]}
+{"kata": "troubles", "pilihan": ["hambat", "dihambat", "badak", "anak"], "skor": [7.94, 7.94, 7.81, 4.49]}
+{"kata": "fine", "pilihan": ["baik", "saja", "terima", "cuacanya"], "skor": [3.86, 3.84, 3.54, 4.47]}
+{"kata": "conditioner", "pilihan": ["ac", "punya"], "skor": [8.39, 3.61]}
+{"kata": "tattoo", "pilihan": ["tato"], "skor": [9.89]}
+{"kata": "dragons", "pilihan": ["naga"], "skor": [9.08]}
+{"kata": "signal", "pilihan": ["para"], "skor": [6.04]}
+{"kata": "drop", "pilihan": ["turunkan", "mampir", "stasiun"], "skor": [7.69, 6.31, 4.5]}
+{"kata": "released", "pilihan": ["tahun"], "skor": [4.32]}
+{"kata": "acquaintance", "pilihan": ["kenalannya", "smith", "tuan"], "skor": [8.28, 7.69, 6.89]}
+{"kata": "hardly", "pilihan": ["hampir", "pernah", "sedikit"], "skor": [4.91, 3.25, 4.02]}
+{"kata": "cancelled", "pilihan": ["dibatalkan"], "skor": [8.79]}
+{"kata": "builds", "pilihan": ["sarang", "membangun", "burung", "semua"], "skor": [8.39, 7.94, 6.36, 4.36]}
+{"kata": "locker", "pilihan": ["lokernya"], "skor": [9.48]}
+{"kata": "quality", "pilihan": ["kualitasnya", "kualitas", "bagus"], "skor": [8.64, 8.23, 4.09]}
+{"kata": "improves", "pilihan": ["meningkatkan"], "skor": [8.97]}
+{"kata": "edward", "pilihan": ["edward"], "skor": [9.89]}
+{"kata": "media", "pilihan": ["media"], "skor": [9.89]}
+{"kata": "primary", "pilihan": ["utama"], "skor": [7.29]}
+{"kata": "elon", "pilihan": ["musk", "elon"], "skor": [9.89, 9.89]}
+{"kata": "musk", "pilihan": ["musk", "elon"], "skor": [9.89, 9.89]}
+{"kata": "vessels", "pilihan": ["beriak", "tanda", "tak", "air"], "skor": [9.48, 6.78, 4.86, 4.82]}
+{"kata": "global", "pilihan": ["global"], "skor": [8.79]}
+{"kata": "mandatory", "pilihan": ["wajib"], "skor": [8.97]}
+{"kata": "englishmen", "pilihan": ["konservatif", "inggris", "orang"], "skor": [9.48, 5.11, 3.69]}
+{"kata": "bones", "pilihan": ["tulang"], "skor": [7.87]}
+{"kata": "pronunciation", "pilihan": ["pelafalan", "kurang", "benar"], "skor": [8.57, 5.4, 3.55]}
+{"kata": "eternity", "pilihan": ["keabadian"], "skor": [9.89]}
+{"kata": "greeks", "pilihan": ["yunani", "orang"], "skor": [7.32, 3.69]}
+{"kata": "judge", "pilihan": ["hakim"], "skor": [9.48]}
+{"kata": "noon", "pilihan": ["tengah", "tiba", "hari"], "skor": [6.52, 4.9, 3.39]}
+{"kata": "architecture", "pilihan": ["musik"], "skor": [6.13]}
+{"kata": "exceptions", "pilihan": ["pengecualian", "peraturan", "selalu", "dalam"], "skor": [8.97, 6.87, 5.16, 4.11]}
+{"kata": "flaws", "pilihan": ["kekurangan", "semua"], "skor": [6.41, 3.44]}
+{"kata": "pushy", "pilihan": ["berperilaku", "ajar", "kurang", "semuanya"], "skor": [9.2, 8.64, 6.32, 5.73]}
+{"kata": "staring", "pilihan": ["kenapa", "semua"], "skor": [3.86, 3.26]}
+{"kata": "ate", "pilihan": ["makan", "memakan", "delima", "potong"], "skor": [3.82, 4.4, 6.17, 4.87]}
+{"kata": "faults", "pilihan": ["kesalahannya", "kesalahan"], "skor": [6.24, 5.12]}
+{"kata": "interests", "pilihan": ["tertarik"], "skor": [6.23]}
+{"kata": "bell", "pilihan": ["penemu", "bell", "telepon", "bahwa"], "skor": [9.48, 9.48, 5.86, 4.45]}
+{"kata": "master", "pilihan": ["takdirnya", "tujuannya", "tuan", "bagi"], "skor": [8.79, 8.28, 6.89, 5.71]}
+{"kata": "ought", "pilihan": ["takdirnya", "tujuannya", "harus", "tuan"], "skor": [7.69, 7.18, 3.69, 5.79]}
+{"kata": "stared", "pilihan": ["menatap", "semua", "orang"], "skor": [8.57, 3.95, 3.28]}
+{"kata": "clown", "pilihan": ["badut", "seperti", "semua", "orang"], "skor": [9.89, 4.73, 4.36, 3.69]}
+{"kata": "ok.", "pilihan": ["baik", "saja", "semuanya", "masalah"], "skor": [3.77, 3.75, 3.69, 3.53]}
+{"kata": "arranged", "pilihan": ["mengaturnya", "sudah"], "skor": [9.48, 3.52]}
+{"kata": "visible", "pilihan": ["terlihat", "dari", "sini"], "skor": [4.82, 3.21, 3.28]}
+{"kata": "temperatures", "pilihan": ["suhu"], "skor": [7.59]}
+{"kata": "interrupting", "pilihan": ["pembicaraannya", "menyela", "maaf"], "skor": [9.48, 9.08, 5.06]}
+{"kata": "tied", "pilihan": ["sibuk"], "skor": [5.38]}
+{"kata": "concept", "pilihan": ["konsep"], "skor": [8.79]}
+{"kata": "exercise", "pilihan": ["latihan", "olahraga"], "skor": [7.54, 6.24]}
+{"kata": "financial", "pilihan": ["finansial", "dari"], "skor": [8.79, 3.31]}
+{"kata": "fancy", "pilihan": ["minuman", "bagaimana", "kalau"], "skor": [6.51, 4.55, 4.25]}
+{"kata": "heater", "pilihan": ["pemanas", "pemanasnya", "berbahan", "bakar"], "skor": [9.2, 8.79, 8.79, 7.94]}
+{"kata": "nap", "pilihan": ["tidur", "siang"], "skor": [4.7, 4.96]}
+{"kata": "feta", "pilihan": ["feta", "mengandung", "garam", "keju"], "skor": [9.89, 8.39, 7.59, 7.29]}
+{"kata": "fetch", "pilihan": ["satu", "lagi"], "skor": [4.33, 3.77]}
+{"kata": "fingernails", "pilihan": ["kuku", "patah"], "skor": [7.59, 7.32]}
+{"kata": "finland", "pilihan": ["finlandia"], "skor": [8.5]}
+{"kata": "flowing", "pilihan": ["air"], "skor": [5.23]}
+{"kata": "fats", "pilihan": ["lemak", "protein", "karbohidrat", "dan"], "skor": [9.89, 9.48, 9.48, 3.65]}
+{"kata": "pathetic", "pilihan": ["menyedihkan"], "skor": [8.1]}
+{"kata": "supper", "pilihan": ["malam", "makan", "mendingin", "malamnya"], "skor": [4.8, 4.07, 7.0, 6.78]}
+{"kata": "sins", "pilihan": ["dosaku", "ampunilah", "dosa"], "skor": [9.89, 9.89, 9.2]}
+{"kata": "forks", "pilihan": ["garpu", "dan"], "skor": [8.1, 3.65]}
+{"kata": "guinea", "pilihan": ["guinea", "dulunya", "dan"], "skor": [9.48, 7.18, 3.24]}
+{"kata": "frankly", "pilihan": ["jujur", "boleh", "salah", "kalau"], "skor": [6.31, 4.49, 4.27, 3.96]}
+{"kata": "electrical", "pilihan": ["listrik"], "skor": [7.32]}
+{"kata": "essence", "pilihan": ["inti", "kebebasan", "matematika", "dari"], "skor": [9.89, 8.39, 6.78, 3.72]}
+{"kata": "vowels", "pilihan": ["vokal", "bunyi", "jepang", "daripada"], "skor": [9.89, 9.48, 5.28, 5.26]}
+{"kata": "amazed", "pilihan": ["pada"], "skor": [3.55]}
+{"kata": "analysis", "pilihan": ["analisis"], "skor": [9.48]}
+{"kata": "sung", "pilihan": ["lagu", "pernah"], "skor": [6.65, 4.35]}
+{"kata": "fellow", "pilihan": ["murah", "hati", "baik"], "skor": [5.57, 4.94, 3.81]}
+{"kata": "opportunities", "pilihan": ["dengan"], "skor": [3.36]}
+{"kata": "galician", "pilihan": ["galisia", "sama", "dengan"], "skor": [9.89, 4.98, 3.36]}
+{"kata": "onion", "pilihan": ["bawang"], "skor": [9.48]}
+{"kata": "repeats", "pilihan": ["sejarah"], "skor": [7.18]}
+{"kata": "citizens", "pilihan": ["warga", "penduduk", "para", "kepada"], "skor": [7.27, 7.27, 5.12, 4.62]}
+{"kata": "central europe", "pilihan": ["tengah", "terletak", "eropa", "jerman"], "skor": [7.21, 7.12, 6.82, 6.38]}
+{"kata": "gear", "pilihan": ["perlengkapanmu", "ambil"], "skor": [9.48, 6.65]}
+{"kata": "gin", "pilihan": ["gin", "temanku"], "skor": [9.89, 6.52]}
+{"kata": "toothpick", "pilihan": ["tusuk", "gigi"], "skor": [9.89, 6.87]}
+{"kata": "kilo", "pilihan": ["tomat", "kilogram", "setengah", "beri"], "skor": [8.23, 8.1, 6.42, 6.17]}
+{"kata": "chalk", "pilihan": ["kapur", "buah", "berikan", "tiga"], "skor": [9.89, 6.41, 6.01, 4.98]}
+{"kata": "downtown", "pilihan": ["pusat", "kota"], "skor": [7.34, 4.82]}
+{"kata": "reach", "pilihan": ["jangkauan", "jauhkan", "obatan", "obat"], "skor": [8.18, 7.49, 7.09, 5.29]}
+{"kata": "barber", "pilihan": ["tukang"], "skor": [7.29]}
+{"kata": "devil", "pilihan": ["iblis", "tuhan"], "skor": [8.97, 5.43]}
+{"kata": "gives", "pilihan": ["memberikan", "tuhan", "memberi"], "skor": [5.15, 4.56, 4.32]}
+{"kata": "omnipresent", "pilihan": ["tuhan"], "skor": [6.35]}
+{"kata": "preserved", "pilihan": ["harus"], "skor": [3.88]}
+{"kata": "gordon", "pilihan": ["gordon"], "skor": [9.89]}
+{"kata": "gosh", "pilihan": ["astaga"], "skor": [8.1]}
+{"kata": "gotcha", "pilihan": ["mengerti"], "skor": [5.49]}
+{"kata": "gotta", "pilihan": ["harus"], "skor": [3.47]}
+{"kata": "greetings", "pilihan": ["salam"], "skor": [8.97]}
+{"kata": "sesame", "pilihan": ["wijennya", "digiling", "biji", "dimakan"], "skor": [9.89, 9.89, 8.97, 6.75]}
+{"kata": "gross", "pilihan": ["jorok"], "skor": [8.57]}
+{"kata": "noh", "pilihan": ["noh", "hannya", "setan", "topeng"], "skor": [9.89, 9.89, 9.48, 8.97]}
+{"kata": "hannya", "pilihan": ["noh", "hannya", "setan", "topeng"], "skor": [9.89, 9.89, 9.48, 8.97]}
+{"kata": "demon", "pilihan": ["noh", "hannya", "setan", "topeng"], "skor": [9.89, 9.89, 9.48, 8.97]}
+{"kata": "aiba", "pilihan": ["aiba", "nona", "ulang", "selamat"], "skor": [9.89, 8.79, 5.91, 5.82]}
+{"kata": "dwarf", "pilihan": ["kerdil", "planet", "merupakan"], "skor": [9.48, 6.81, 6.57]}
+{"kata": "booked", "pilihan": ["pesan"], "skor": [7.64]}
+{"kata": "burnt", "pilihan": ["membakar"], "skor": [8.57]}
+{"kata": "decorated", "pilihan": ["menghias"], "skor": [8.97]}
+{"kata": "poisoning", "pilihan": ["keracunan", "makanan", "pernah", "kau"], "skor": [8.97, 5.83, 4.35, 3.8]}
+{"kata": "disney", "pilihan": ["disney", "pernahkah", "menonton", "film"], "skor": [9.89, 6.89, 5.91, 5.9]}
+{"kata": "squeezed", "pilihan": ["memeras", "jeruk"], "skor": [8.57, 6.78]}
+{"kata": "vietnamese", "pilihan": ["vietnam", "punya"], "skor": [9.48, 4.01]}
+{"kata": "reported", "pilihan": ["polisi"], "skor": [6.52]}
+{"kata": "theft", "pilihan": ["pencurian", "polisi"], "skor": [9.48, 6.12]}
+{"kata": "slight", "pilihan": ["kepalaku", "agak", "awal", "jadi"], "skor": [7.4, 6.24, 6.12, 5.41]}
+{"kata": "cinnamon", "pilihan": ["kayu", "manis"], "skor": [7.75, 7.45]}
+{"kata": "description", "pilihan": ["tertulis", "koran", "cocok", "dengan"], "skor": [8.1, 6.84, 6.81, 3.36]}
+{"kata": "blank", "pilihan": ["untuk"], "skor": [3.62]}
+{"kata": "assured", "pilihan": ["meyakinkannya", "bahwa", "saja", "baik"], "skor": [9.89, 4.85, 4.58, 4.5]}
+{"kata": "attached", "pilihan": ["benang", "layang"], "skor": [9.89, 8.39]}
+{"kata": "string", "pilihan": ["benang", "layang"], "skor": [9.2, 7.69]}
+{"kata": "attributes", "pilihan": ["menganggap", "dirinya", "berhasil", "kalau"], "skor": [7.81, 6.46, 6.12, 4.66]}
+{"kata": "avoids", "pilihan": ["menghindariku"], "skor": [9.89]}
+{"kata": "pianist", "pilihan": ["pianis", "seorang"], "skor": [9.08, 4.12]}
+{"kata": "financially", "pilihan": ["finansial", "secara"], "skor": [9.2, 6.32]}
+{"kata": "badly", "pilihan": ["parah", "terluka", "kecelakaan", "lintas"], "skor": [6.39, 5.85, 5.66, 5.59]}
+{"kata": "lip", "pilihan": ["bibirnya", "menggigit"], "skor": [9.89, 8.28]}
+{"kata": "counted", "pilihan": ["menghitung", "seratus", "hingga"], "skor": [8.39, 7.23, 5.91]}
+{"kata": "relied", "pilihan": ["bisa"], "skor": [3.26]}
+{"kata": "trusted", "pilihan": ["percaya"], "skor": [5.41]}
+{"kata": "obstacle", "pilihan": ["rintangan"], "skor": [9.89]}
+{"kata": "eve", "pilihan": ["baru", "malam", "tahun"], "skor": [4.8, 4.58, 3.91]}
+{"kata": "fists", "pilihan": ["mengepalkan", "tangannya"], "skor": [9.89, 7.0]}
+{"kata": "clenched", "pilihan": ["mengepalkan", "tangannya"], "skor": [9.89, 7.0]}
+{"kata": "combed", "pilihan": ["menyisir", "rambutnya"], "skor": [8.97, 7.36]}
+{"kata": "sydney", "pilihan": ["sydney", "kembali", "hari", "dari"], "skor": [9.89, 5.18, 4.08, 3.72]}
+{"kata": "contributed", "pilihan": ["untuk"], "skor": [3.21]}
+{"kata": "coughed", "pilihan": ["batuk"], "skor": [9.2]}
+{"kata": "crawled", "pilihan": ["merangkak"], "skor": [9.48]}
+{"kata": "deceased", "pilihan": ["meninggal"], "skor": [5.79]}
+{"kata": "declared", "pilihan": ["kemerdekaannya", "menyatakan"], "skor": [9.2, 7.94]}
+{"kata": "declined", "pilihan": ["menolak"], "skor": [6.63]}
+{"kata": "demanded", "pilihan": ["meminta"], "skor": [6.36]}
+{"kata": "devoted", "pilihan": ["untuk"], "skor": [3.62]}
+{"kata": "sew", "pilihan": ["menjahit"], "skor": [9.89]}
+{"kata": "capacity", "pilihan": ["kemampuan"], "skor": [7.12]}
+{"kata": "dried", "pilihan": ["mengeringkan", "ketiaknya", "handuk"], "skor": [9.48, 8.23, 8.1]}
+{"kata": "drove", "pilihan": ["hakone", "berkendara", "sekolah"], "skor": [8.18, 7.09, 4.04]}
+{"kata": "dyed", "pilihan": ["rambutnya"], "skor": [7.36]}
+{"kata": "encouraged", "pilihan": ["giat", "pak", "guru", "belajar"], "skor": [7.87, 6.42, 5.62, 4.2]}
+{"kata": "contest", "pilihan": ["kontes"], "skor": [9.48]}
+{"kata": "scholarship", "pilihan": ["beasiswa"], "skor": [9.48]}
+{"kata": "uncomfortable", "pilihan": ["nyaman"], "skor": [7.36]}
+{"kata": "fooled", "pilihan": ["menipu"], "skor": [7.69]}
+{"kata": "a.", "pilihan": ["nilai", "mendapat"], "skor": [8.1, 6.35]}
+{"kata": "greatly", "pilihan": ["sepak", "bola", "sangat"], "skor": [5.92, 5.64, 3.25]}
+{"kata": "farm", "pilihan": ["luas", "kebun"], "skor": [6.65, 6.35]}
+{"kata": "shoulders", "pilihan": ["otak", "cerdas", "pintar"], "skor": [6.63, 6.25, 5.09]}
+{"kata": "deceived", "pilihan": ["ditipu", "menipu", "telah"], "skor": [8.97, 6.78, 3.64]}
+{"kata": "progress", "pilihan": ["kemajuan", "perkembangan"], "skor": [7.81, 7.59]}
+{"kata": "elder", "pilihan": ["kakakku", "kakak"], "skor": [5.95, 5.9]}
+{"kata": "stepped", "pilihan": ["kaki"], "skor": [6.29]}
+{"kata": "cosmonaut", "pilihan": ["astronaut", "seorang"], "skor": [9.2, 4.52]}
+{"kata": "dreamer", "pilihan": ["pemimpi", "seorang", "adalah"], "skor": [9.89, 4.52, 3.51]}
+{"kata": "painter", "pilihan": ["cat", "tukang", "pada"], "skor": [8.57, 7.29, 3.84]}
+{"kata": "upon", "pilihan": ["pada"], "skor": [3.4]}
+{"kata": "suspicion", "pilihan": ["kecurigaan", "bebas"], "skor": [9.2, 6.89]}
+{"kata": "absorbed", "pilihan": ["tergila", "gila", "pekerjaan", "sedang"], "skor": [8.57, 5.91, 5.36, 3.49]}
+{"kata": "origin", "pilihan": ["berasal", "dari"], "skor": [6.17, 3.72]}
+{"kata": "anxious", "pilihan": ["kesehatanmu", "cemas", "khawatir", "denganmu"], "skor": [6.89, 6.67, 5.28, 3.98]}
+{"kata": "circumcised", "pilihan": ["disunat"], "skor": [9.89]}
+{"kata": "eager", "pilihan": ["ingin"], "skor": [3.72]}
+{"kata": "economically", "pilihan": ["ekonomi", "tuanya", "secara", "orang"], "skor": [8.18, 6.82, 6.32, 3.69]}
+{"kata": "grows", "pilihan": ["padi", "menanam", "tumbuh", "dokter"], "skor": [7.94, 7.12, 7.4, 4.58]}
+{"kata": "scarf", "pilihan": ["syal", "merajut", "sedang"], "skor": [9.48, 8.79, 3.49]}
+{"kata": "beggar", "pilihan": ["pengemis"], "skor": [9.48]}
+{"kata": "demands", "pilihan": ["permintaannya", "akal", "masuk"], "skor": [8.97, 7.49, 5.78]}
+{"kata": "reputed", "pilihan": ["sebagai"], "skor": [6.24]}
+{"kata": "spitting", "pilihan": ["ayahnya"], "skor": [5.83]}
+{"kata": "pigeons", "pilihan": ["merpati"], "skor": [8.79]}
+{"kata": "forehead", "pilihan": ["mencium"], "skor": [7.13]}
+{"kata": "lifted", "pilihan": ["kepalanya", "mengangkat"], "skor": [8.02, 7.29]}
+{"kata": "tigers", "pilihan": ["macan", "harimau"], "skor": [8.79, 8.1]}
+{"kata": "lord", "pilihan": ["tuhan"], "skor": [6.35]}
+{"kata": "luxury", "pilihan": ["mewah", "hidup"], "skor": [9.48, 4.84]}
+{"kata": "corner", "pilihan": ["pojok", "museumnya", "kiri", "dekat"], "skor": [8.18, 8.18, 5.58, 4.6]}
+{"kata": "campus", "pilihan": ["kampus"], "skor": [9.2]}
+{"kata": "discovery", "pilihan": ["penemuan"], "skor": [9.48]}
+{"kata": "efforts", "pilihan": ["menghargai", "keras"], "skor": [8.39, 5.75]}
+{"kata": "misunderstood", "pilihan": ["paham", "salah"], "skor": [6.92, 4.96]}
+{"kata": "measured", "pilihan": ["mengukur"], "skor": [9.2]}
+{"kata": "silence", "pilihan": ["sekam", "manikam", "dimuntahkan", "dikulum"], "skor": [8.5, 8.5, 8.5, 8.5]}
+{"kata": "saw", "pilihan": ["melihat", "melihatnya", "menyeberang", "melihatmu"], "skor": [4.16, 4.1, 4.83, 4.51]}
+{"kata": "sleeps", "pilihan": ["tidur"], "skor": [4.62]}
+{"kata": "owns", "pilihan": ["memiliki"], "skor": [3.97]}
+{"kata": "imam", "pilihan": ["imam"], "skor": [9.89]}
+{"kata": "pollutes", "pilihan": ["udara"], "skor": [7.21]}
+{"kata": "prefers", "pilihan": ["teh", "daripada", "lebih", "suka"], "skor": [5.57, 4.75, 3.95, 3.86]}
+{"kata": "pressed", "pilihan": ["menekan"], "skor": [8.1]}
+{"kata": "reads", "pilihan": ["membaca", "setiap", "buku"], "skor": [4.98, 4.23, 3.41]}
+{"kata": "bedtime", "pilihan": ["waktunya", "tidur"], "skor": [6.07, 4.7]}
+{"kata": "recommended", "pilihan": ["menyarankan", "untuk"], "skor": [7.4, 3.21]}
+{"kata": "huge", "pilihan": ["besar"], "skor": [4.5]}
+{"kata": "remained", "pilihan": ["menjomblo", "terdiam", "selamanya", "tetap"], "skor": [8.79, 7.4, 6.84, 5.15]}
+{"kata": "rested", "pilihan": ["beristirahat", "sebentar"], "skor": [7.94, 5.85]}
+{"kata": "threatened", "pilihan": ["terancam", "merasa"], "skor": [8.28, 4.72]}
+{"kata": "desperate", "pilihan": ["asa", "putus"], "skor": [8.1, 7.69]}
+{"kata": "watches", "pilihan": ["tv", "jam"], "skor": [5.24, 3.73]}
+{"kata": "sees", "pilihan": ["melihat"], "skor": [4.3]}
+{"kata": "shook", "pilihan": ["dan"], "skor": [3.24]}
+{"kata": "intentions", "pilihan": ["sebenarnya", "baik"], "skor": [5.56, 3.59]}
+{"kata": "smelled", "pilihan": ["menciumnya"], "skor": [7.4]}
+{"kata": "cantonese", "pilihan": ["kanton", "juga", "berbicara", "bahasa"], "skor": [9.89, 4.93, 4.8, 3.93]}
+{"kata": "malaysian", "pilihan": ["malaysia"], "skor": [7.94]}
+{"kata": "nunukan", "pilihan": ["nunukan"], "skor": [9.89]}
+{"kata": "nara", "pilihan": ["nara", "memberitahuku", "mengunjungi", "bulan"], "skor": [9.48, 6.57, 6.31, 5.06]}
+{"kata": "advantage", "pilihan": ["kelebihan", "teknologi", "memanfaatkan", "keuntungan"], "skor": [8.79, 7.87, 7.69, 7.18]}
+{"kata": "urged", "pilihan": ["mematuhi", "peraturan", "meminta", "kami"], "skor": [7.36, 6.87, 6.36, 3.7]}
+{"kata": "afford", "pilihan": ["sebanyak", "membayar"], "skor": [6.65, 5.63]}
+{"kata": "mcdonald's", "pilihan": ["mcdonald"], "skor": [9.89]}
+{"kata": "reduce", "pilihan": ["mengurangi"], "skor": [8.64]}
+{"kata": "necklace", "pilihan": ["kalung"], "skor": [9.89]}
+{"kata": "estonian", "pilihan": ["estonia", "bahasa"], "skor": [9.2, 3.93]}
+{"kata": "accompanied", "pilihan": ["ditemani", "pacarnya", "oleh"], "skor": [9.2, 7.18, 5.09]}
+{"kata": "angrier", "pilihan": ["marah", "lebih"], "skor": [6.01, 3.95]}
+{"kata": "forgetful", "pilihan": ["pelupa"], "skor": [9.48]}
+{"kata": "chosen", "pilihan": ["terpilih"], "skor": [8.28]}
+{"kata": "condemned", "pilihan": ["dijatuhi", "hukuman", "mati"], "skor": [8.64, 8.1, 5.37]}
+{"kata": "texas", "pilihan": ["texas"], "skor": [9.89]}
+{"kata": "given", "pilihan": ["harapan", "kehilangan", "berikan"], "skor": [5.68, 4.09, 3.81]}
+{"kata": "instantly", "pilihan": ["langsung"], "skor": [6.52]}
+{"kata": "puzzle", "pilihan": ["terfokus", "teki", "teka", "pada"], "skor": [9.89, 9.89, 9.89, 4.25]}
+{"kata": "persuaded", "pilihan": ["mengajakku", "dipikir", "senang", "pikir"], "skor": [8.57, 8.57, 4.5, 4.37]}
+{"kata": "rushed", "pilihan": ["masuk", "rumah"], "skor": [5.09, 3.64]}
+{"kata": "spreading", "pilihan": ["menyebar"], "skor": [8.5]}
+{"kata": "tool", "pilihan": ["alat"], "skor": [8.39]}
+{"kata": "jerusalem", "pilihan": ["dan", "ke"], "skor": [3.65, 3.37]}
+{"kata": "islamic", "pilihan": ["islam"], "skor": [7.54]}
+{"kata": "whispered", "pilihan": ["membisikkan", "padanya", "sesuatu", "ia"], "skor": [9.2, 5.61, 4.3, 4.2]}
+{"kata": "within", "pilihan": ["dalam", "membantumu", "waktu", "stasiun"], "skor": [3.74, 5.31, 3.84, 4.54]}
+{"kata": "wished", "pilihan": ["berharap", "lebih", "memiliki", "waktu"], "skor": [6.62, 3.95, 4.48, 4.39]}
+{"kata": "provide", "pilihan": ["menyediakan", "memberikan"], "skor": [8.23, 5.69]}
+{"kata": "norwegian", "pilihan": ["norwegia"], "skor": [8.1]}
+{"kata": "bum", "pilihan": ["gelandangan"], "skor": [9.89]}
+{"kata": "gardener", "pilihan": ["tukang", "kebun", "seorang"], "skor": [7.69, 7.45, 4.52]}
+{"kata": "madman", "pilihan": ["gila"], "skor": [6.32]}
+{"kata": "astronaut", "pilihan": ["astronot", "astronaut", "seorang", "ayahnya"], "skor": [9.2, 8.5, 4.52, 5.55]}
+{"kata": "dependable", "pilihan": ["diandalkan", "bukan", "bisa"], "skor": [8.1, 4.24, 3.26]}
+{"kata": "somalia", "pilihan": ["somalia", "dari"], "skor": [9.89, 3.72]}
+{"kata": "intolerant", "pilihan": ["intoleran"], "skor": [9.48]}
+{"kata": "loud", "pilihan": ["berteriak", "suara", "keras", "terlalu"], "skor": [5.48, 5.19, 4.77, 3.63]}
+{"kata": "panting", "pilihan": ["terengah", "engah"], "skor": [9.89, 9.89]}
+{"kata": "postcard", "pilihan": ["kartu"], "skor": [6.89]}
+{"kata": "sending", "pilihan": ["mengirimkan", "kartu"], "skor": [7.18, 6.49]}
+{"kata": "waving", "pilihan": ["melambaikan", "tangannya", "ia"], "skor": [8.64, 7.0, 4.89]}
+{"kata": "heartfelt", "pilihan": ["kasih"], "skor": [5.23]}
+{"kata": "necessary", "pilihan": ["penghangat", "diperlukan", "dibutuhkan", "pemeriksaan"], "skor": [8.02, 6.51, 6.23, 6.07]}
+{"kata": "keller", "pilihan": ["keller", "helen", "bisu", "tuli"], "skor": [9.89, 8.97, 8.5, 7.87]}
+{"kata": "champagne", "pilihan": ["sampanye"], "skor": [9.89]}
+{"kata": "helsinki", "pilihan": ["helsinki"], "skor": [9.89]}
+{"kata": "grandchild", "pilihan": ["cucunya", "belanda", "tinggal"], "skor": [8.97, 7.21, 4.64]}
+{"kata": "silk", "pilihan": ["sutra"], "skor": [9.89]}
+{"kata": "style", "pilihan": ["gaya"], "skor": [7.59]}
+{"kata": "toe", "pilihan": ["berdarah", "kakinya", "jari"], "skor": [9.2, 7.94, 7.87]}
+{"kata": "1st", "pilihan": ["adalah"], "skor": [3.51]}
+{"kata": "justice", "pilihan": ["keadilan"], "skor": [9.89]}
+{"kata": "deserve", "pilihan": ["layak"], "skor": [7.12]}
+{"kata": "ya", "pilihan": ["ya"], "skor": [4.61]}
+{"kata": "general", "pilihan": ["umumnya", "umum", "perempuan", "laki"], "skor": [7.18, 6.75, 5.24, 4.91]}
+{"kata": "appointment", "pilihan": ["janji"], "skor": [7.18]}
+{"kata": "hooray", "pilihan": ["hore"], "skor": [8.5]}
+{"kata": "hip", "pilihan": ["hip"], "skor": [9.48]}
+{"kata": "gain", "pilihan": ["banyak"], "skor": [3.32]}
+{"kata": "muscular", "pilihan": ["berotot"], "skor": [9.89]}
+{"kata": "character", "pilihan": ["pemeran", "karakter", "peka", "utama"], "skor": [8.1, 8.1, 7.25, 6.31]}
+{"kata": "accurate", "pilihan": ["akurat"], "skor": [8.57]}
+{"kata": "rough", "pilihan": ["kasar"], "skor": [8.18]}
+{"kata": "improving", "pilihan": ["meningkat", "demi", "sedikit", "bahasa"], "skor": [8.1, 6.96, 5.41, 3.53]}
+{"kata": "istanbul", "pilihan": ["istanbul"], "skor": [9.89]}
+{"kata": "drugstore", "pilihan": ["apotek"], "skor": [8.97]}
+{"kata": "constantly", "pilihan": ["selalu"], "skor": [4.75]}
+{"kata": "lawyers", "pilihan": ["pengacara", "anaknya", "menjadi", "ingin"], "skor": [7.49, 6.73, 4.87, 3.72]}
+{"kata": "musicians", "pilihan": ["musisi", "jadi", "anak", "semua"], "skor": [8.64, 5.82, 4.49, 4.36]}
+{"kata": "particle", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "observer", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "observed", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "affects", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.48, 9.48, 9.48, 9.08]}
+{"kata": "kennedy", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "wave", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "assassination", "pilihan": ["partikel", "kennedy", "diamati", "gelombang"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "plagiarism", "pilihan": ["plagiarisme", "sejujurnya", "masalah", "pikir"], "skor": [9.89, 8.18, 5.57, 5.29]}
+{"kata": "honesty", "pilihan": ["kejujurannya", "kejujuran"], "skor": [9.2, 9.2]}
+{"kata": "hong", "pilihan": ["hong"], "skor": [9.89]}
+{"kata": "improve", "pilihan": ["meningkatkan", "kemampuan", "memperbaiki", "bahasa"], "skor": [7.87, 6.71, 6.59, 3.53]}
+{"kata": "dishes", "pilihan": ["piringnya", "piring", "mencuci"], "skor": [8.1, 7.69, 6.18]}
+{"kata": "dish", "pilihan": ["piring", "sabun", "cuci"], "skor": [7.29, 7.0, 6.71]}
+{"kata": "awful", "pilihan": ["mengerikan"], "skor": [7.47]}
+{"kata": "forgiven", "pilihan": ["memaafkannya", "telah"], "skor": [6.83, 4.34]}
+{"kata": "venomous", "pilihan": ["berbisa", "membedakan", "ular", "cara"], "skor": [9.89, 8.18, 8.02, 5.64]}
+{"kata": "banjo", "pilihan": ["banjo", "bermain", "kenapa", "lagi"], "skor": [9.89, 5.09, 4.96, 4.18]}
+{"kata": "robots", "pilihan": ["robot"], "skor": [9.2]}
+{"kata": "vegetable", "pilihan": ["inggrisnya", "sayuran", "bahasa"], "skor": [8.79, 7.87, 3.53]}
+{"kata": "convince", "pilihan": ["membujuknya", "membujuk", "cara", "dapat"], "skor": [7.94, 7.38, 4.79, 4.19]}
+{"kata": "fascinating", "pilihan": ["sangat"], "skor": [3.95]}
+{"kata": "horrible", "pilihan": ["mengerikan"], "skor": [7.69]}
+{"kata": "toothbrush", "pilihan": ["sikat", "gigi"], "skor": [8.79, 6.87]}
+{"kata": "phones", "pilihan": ["berapa", "banyak"], "skor": [4.1, 3.83]}
+{"kata": "churches", "pilihan": ["gereja"], "skor": [7.87]}
+{"kata": "idioms", "pilihan": ["pelajari", "berapa", "sudah", "kita"], "skor": [8.1, 4.51, 3.52, 3.48]}
+{"kata": "diplomat", "pilihan": ["diplomat", "berapa", "bahasa", "harus"], "skor": [9.89, 4.51, 3.93, 3.88]}
+{"kata": "rings", "pilihan": ["cincin", "berapa", "banyak", "punya"], "skor": [8.18, 4.51, 4.23, 4.01]}
+{"kata": "fare", "pilihan": ["berapa"], "skor": [4.51]}
+{"kata": "aeroplane", "pilihan": ["pesawat"], "skor": [6.07]}
+{"kata": "shameful", "pilihan": ["memalukan"], "skor": [9.48]}
+{"kata": "unfortunate", "pilihan": ["sayang", "sekali"], "skor": [6.71, 4.72]}
+{"kata": "trafficking", "pilihan": ["perdagangan"], "skor": [9.48]}
+{"kata": "meant", "pilihan": ["menyakitimu", "bermaksud", "bercanda", "tadi"], "skor": [6.93, 6.48, 4.31, 4.19]}
+{"kata": "indo", "pilihan": ["indo", "eropa", "bahasa"], "skor": [9.89, 6.82, 3.93]}
+{"kata": "sulfur", "pilihan": ["belerang"], "skor": [9.89]}
+{"kata": "exercises", "pilihan": ["berolahraga", "badanku", "setelah", "sakit"], "skor": [8.1, 8.1, 5.36, 4.54]}
+{"kata": "ache", "pilihan": ["berolahraga", "badanku", "perutku", "sakit"], "skor": [7.59, 7.59, 7.36, 4.95]}
+{"kata": "envelope", "pilihan": ["amplopnya", "nama", "pada"], "skor": [9.48, 5.16, 4.25]}
+{"kata": "goals", "pilihan": ["tujuan"], "skor": [8.18]}
+{"kata": "harp", "pilihan": ["harpa", "bermain"], "skor": [9.89, 5.09]}
+{"kata": "towels", "pilihan": ["handuk"], "skor": [8.5]}
+{"kata": "doctors", "pilihan": ["dokter"], "skor": [5.68]}
+{"kata": "antonio", "pilihan": ["antonio"], "skor": [9.89]}
+{"kata": "oxford", "pilihan": ["oxford", "mahasiswa", "universitas"], "skor": [9.89, 7.64, 7.54]}
+{"kata": "acquainted", "pilihan": ["mengenalnya"], "skor": [6.84]}
+{"kata": "swiss", "pilihan": ["swiss"], "skor": [8.28]}
+{"kata": "polluted", "pilihan": ["berpolusi"], "skor": [9.89]}
+{"kata": "maybe", "pilihan": ["mungkin", "ukuran", "lain"], "skor": [4.82, 5.12, 3.42]}
+{"kata": "images", "pilihan": ["gambar"], "skor": [7.03]}
+{"kata": "fourteen", "pilihan": ["umur", "tahun"], "skor": [6.17, 4.32]}
+{"kata": "happiest", "pilihan": ["keluarga", "bahagia", "bersama", "paling"], "skor": [6.25, 5.63, 5.15, 5.14]}
+{"kata": "knackered", "pilihan": ["capek", "benar"], "skor": [6.47, 4.47]}
+{"kata": "mahjong", "pilihan": ["mahyong", "bermain"], "skor": [9.89, 5.09]}
+{"kata": "nineteen", "pilihan": ["tahun"], "skor": [4.32]}
+{"kata": "handyman", "pilihan": ["tukang", "bukanlah", "seorang"], "skor": [7.69, 6.75, 4.52]}
+{"kata": "shattered", "pilihan": ["capek", "benar"], "skor": [6.07, 4.06]}
+{"kata": "liquid", "pilihan": ["cairan"], "skor": [9.2]}
+{"kata": "shift", "pilihan": ["perawat", "malam"], "skor": [7.94, 4.29]}
+{"kata": "constellations", "pilihan": ["menghafalkan", "rasi", "bintang", "mencoba"], "skor": [9.89, 8.1, 6.89, 5.64]}
+{"kata": "reasons", "pilihan": ["alasan", "karena"], "skor": [6.86, 4.32]}
+{"kata": "lobsters", "pilihan": ["lobster"], "skor": [9.89]}
+{"kata": "suggestion", "pilihan": ["saran"], "skor": [6.78]}
+{"kata": "tomato", "pilihan": ["tomat", "roti", "dengan"], "skor": [8.64, 6.69, 3.36]}
+{"kata": "lettuce", "pilihan": ["selada"], "skor": [9.89]}
+{"kata": "mayo", "pilihan": ["mayones"], "skor": [9.2]}
+{"kata": "attended", "pilihan": ["menghadiri"], "skor": [7.27]}
+{"kata": "differ", "pilihan": ["setuju"], "skor": [5.36]}
+{"kata": "beg", "pilihan": ["setuju"], "skor": [5.64]}
+{"kata": "pardon", "pilihan": ["maaf", "lagi", "datang"], "skor": [4.48, 3.48, 3.56]}
+{"kata": "exercising", "pilihan": ["berolahraga"], "skor": [8.5]}
+{"kata": "blacked", "pilihan": ["pingsan"], "skor": [7.49]}
+{"kata": "online", "pilihan": ["daring", "secara", "membeli"], "skor": [9.48, 5.91, 4.7]}
+{"kata": "pencils", "pilihan": ["pensil"], "skor": [7.36]}
+{"kata": "spoons", "pilihan": ["sendok"], "skor": [9.48]}
+{"kata": "shampoo", "pilihan": ["sampo", "pasta", "gigi", "membeli"], "skor": [9.89, 8.5, 6.87, 5.11]}
+{"kata": "vehicle", "pilihan": ["kendaraan"], "skor": [7.94]}
+{"kata": "nail", "pilihan": ["kuku"], "skor": [7.87]}
+{"kata": "fingernail", "pilihan": ["kuku"], "skor": [8.28]}
+{"kata": "tama", "pilihan": ["kuberi", "tama", "nama", "kucing"], "skor": [9.48, 8.79, 5.57, 5.31]}
+{"kata": "whistling", "pilihan": ["bersiul", "mendengarnya", "bisa"], "skor": [8.64, 7.15, 3.26]}
+{"kata": "seem", "pilihan": ["sepertinya", "terlihat", "sibuk"], "skor": [4.94, 4.29, 3.93]}
+{"kata": "memory", "pilihan": ["ingatan", "daya", "ingat", "belajar"], "skor": [8.79, 7.29, 5.26, 3.51]}
+{"kata": "melody", "pilihan": ["melodi", "mengingat", "lagu", "bisa"], "skor": [9.48, 7.03, 6.65, 3.26]}
+{"kata": "tune", "pilihan": ["lagu"], "skor": [6.65]}
+{"kata": "possibility", "pilihan": ["kemungkinan"], "skor": [6.88]}
+{"kata": "proposal", "pilihan": ["proposal", "menyambut", "ketertarikan", "tawaran"], "skor": [8.5, 7.81, 7.0, 6.71]}
+{"kata": "weeping", "pilihan": ["mendengar", "menangis", "bisa"], "skor": [5.83, 5.82, 3.26]}
+{"kata": "knight", "pilihan": ["kesatria", "seorang"], "skor": [9.2, 3.83]}
+{"kata": "rooks", "pilihan": ["menyekakmat", "lawanku", "bentengku", "kedua"], "skor": [9.89, 9.89, 9.89, 6.56]}
+{"kata": "checkmated", "pilihan": ["menyekakmat", "lawanku", "bentengku", "kedua"], "skor": [9.89, 9.89, 9.89, 6.56]}
+{"kata": "opponent", "pilihan": ["menyekakmat", "lawanku", "bentengku", "kedua"], "skor": [9.89, 9.89, 9.89, 6.56]}
+{"kata": "anticipate", "pilihan": ["menduga", "terjadi", "kalau"], "skor": [8.5, 5.15, 4.66]}
+{"kata": "beneath", "pilihan": ["bawah"], "skor": [5.95]}
+{"kata": "detest", "pilihan": ["benci"], "skor": [6.65]}
+{"kata": "hay", "pilihan": ["serbuk", "alergi"], "skor": [8.23, 7.18]}
+{"kata": "keyboard", "pilihan": ["turki", "punya", "bahasa"], "skor": [7.23, 3.61, 3.53]}
+{"kata": "clue", "pilihan": ["sama", "sekali", "tahu"], "skor": [4.69, 4.43, 3.39]}
+{"kata": "argue", "pilihan": ["untuk"], "skor": [3.62]}
+{"kata": "preparing", "pilihan": ["mempersiapkan", "menyiapkan", "dapur", "sarapan"], "skor": [8.23, 7.13, 5.67, 5.25]}
+{"kata": "hunt", "pilihan": ["hunt", "berburu", "tn", "kepala"], "skor": [9.2, 8.28, 7.4, 5.92]}
+{"kata": "site", "pilihan": ["produktif", "perkembangannya", "lokasi"], "skor": [8.97, 8.28, 7.72]}
+{"kata": "log", "pilihan": ["masuk"], "skor": [5.78]}
+{"kata": "suitcases", "pilihan": ["koper"], "skor": [8.28]}
+{"kata": "pepperoni", "pilihan": ["pepperoni", "pizza"], "skor": [9.89, 8.28]}
+{"kata": "scrambled", "pilihan": ["orak", "arik", "telur", "suka"], "skor": [9.89, 9.89, 6.84, 3.86]}
+{"kata": "traveling", "pilihan": ["bepergian", "perjalanan", "sendirian", "suka"], "skor": [6.94, 6.39, 5.59, 3.58]}
+{"kata": "ties", "pilihan": ["dasi"], "skor": [8.64]}
+{"kata": "object", "pilihan": ["keberatan"], "skor": [6.89]}
+{"kata": "sincere", "pilihan": ["jujur", "sepertinya"], "skor": [7.0, 5.83]}
+{"kata": "truthful", "pilihan": ["jujur"], "skor": [7.0]}
+{"kata": "mattered", "pilihan": ["kupikir", "masalah"], "skor": [7.69, 5.57]}
+{"kata": "safekeeping", "pilihan": ["petugasnya", "penyelesaian", "barangmu", "lanjut"], "skor": [9.89, 9.89, 8.28, 7.54]}
+{"kata": "false", "pilihan": ["palsu", "pernyataan", "salah"], "skor": [7.0, 6.8, 4.49]}
+{"kata": "share", "pilihan": ["berbagi", "bagilah", "pekerjaanmu", "lain"], "skor": [8.79, 8.1, 6.39, 4.38]}
+{"kata": "emptied", "pilihan": ["mengosongkan", "ember"], "skor": [9.89, 8.64]}
+{"kata": "wasting", "pilihan": ["buang", "membuang", "kalau"], "skor": [7.06, 7.0, 3.96]}
+{"kata": "seasick", "pilihan": ["laut", "mabuk"], "skor": [6.82, 6.71]}
+{"kata": "slightly", "pilihan": ["merasa"], "skor": [4.72]}
+{"kata": "unwell", "pilihan": ["badan", "enak"], "skor": [6.82, 6.1]}
+{"kata": "humiliated", "pilihan": ["mempermalukanku", "dipermalukan", "merasa"], "skor": [8.97, 8.97, 4.5]}
+{"kata": "direct", "pilihan": ["langsung"], "skor": [6.81]}
+{"kata": "barn", "pilihan": ["lumbungnya"], "skor": [9.89]}
+{"kata": "blast", "pilihan": ["menyenangkan", "sangat"], "skor": [6.65, 3.95]}
+{"kata": "hadn", "pilihan": ["menyelamatkanku", "tenggelam", "jika", "jadi"], "skor": [7.59, 6.2, 4.45, 4.21]}
+{"kata": "cops", "pilihan": ["polisi"], "skor": [6.52]}
+{"kata": "lessons", "pilihan": ["mandarin", "memintanya", "tiongkok", "seminggu"], "skor": [8.1, 7.49, 6.8, 6.49]}
+{"kata": "cookie", "pilihan": ["cookie"], "skor": [9.2]}
+{"kata": "stepbrother", "pilihan": ["tiri", "punya"], "skor": [8.79, 4.01]}
+{"kata": "stuffed", "pilihan": ["tersumbat", "hidung"], "skor": [8.97, 8.39]}
+{"kata": "pains", "pilihan": ["sakit"], "skor": [4.54]}
+{"kata": "aches", "pilihan": ["sakit"], "skor": [4.66]}
+{"kata": "oriental", "pilihan": ["oriental", "tembikar", "tertarik", "dengan"], "skor": [9.89, 8.97, 6.63, 3.36]}
+{"kata": "appetite", "pilihan": ["nafsu", "makan"], "skor": [8.64, 4.07]}
+{"kata": "hiroshima", "pilihan": ["hiroshima"], "skor": [9.89]}
+{"kata": "begun", "pilihan": ["memulainya", "baru", "saja", "mulai"], "skor": [8.23, 4.47, 4.02, 4.25]}
+{"kata": "spades", "pilihan": ["waru", "as", "punya"], "skor": [9.48, 7.87, 4.01]}
+{"kata": "express", "pilihan": ["mengekspresikan", "kereta"], "skor": [8.57, 4.87]}
+{"kata": "trim", "pilihan": ["harus"], "skor": [3.88]}
+{"kata": "effective", "pilihan": ["efektif"], "skor": [9.08]}
+{"kata": "whistle", "pilihan": ["seseorang", "mendengar"], "skor": [5.25, 5.14]}
+{"kata": "himalayas", "pilihan": ["himalaya", "pegunungan", "kudengar", "mengerikan"], "skor": [9.2, 8.64, 8.5, 8.39]}
+{"kata": "himalayan mountains", "pilihan": ["himalaya", "pegunungan", "kudengar", "mengerikan"], "skor": [9.2, 8.64, 8.5, 8.39]}
+{"kata": "interrupt", "pilihan": ["mengganggumu"], "skor": [7.98]}
+{"kata": "passes", "pilihan": ["lulus", "ujian", "harap"], "skor": [6.84, 6.68, 5.61]}
+{"kata": "realise", "pilihan": ["menyadari"], "skor": [7.06]}
+{"kata": "peacefully", "pilihan": ["dengan"], "skor": [3.36]}
+{"kata": "lebanese", "pilihan": ["lebanon"], "skor": [9.89]}
+{"kata": "consent", "pilihan": ["mereka"], "skor": [3.84]}
+{"kata": "assumed", "pilihan": ["beranggapan", "pacarnya", "bahwa", "mary"], "skor": [9.48, 7.87, 4.85, 3.92]}
+{"kata": "hurting", "pilihan": ["kakiku", "sakit"], "skor": [7.03, 4.72]}
+{"kata": "admirer", "pilihan": ["penggemar"], "skor": [8.97]}
+{"kata": "advertisement", "pilihan": ["iklan"], "skor": [9.2]}
+{"kata": "anchovies", "pilihan": ["teri", "ikan", "suka"], "skor": [9.89, 5.91, 3.86]}
+{"kata": "eggplant", "pilihan": ["terung", "suka"], "skor": [9.2, 3.86]}
+{"kata": "shrimps", "pilihan": ["udang"], "skor": [8.64]}
+{"kata": "costume", "pilihan": ["kostum", "suka"], "skor": [9.89, 3.86]}
+{"kata": "photos", "pilihan": ["foto"], "skor": [6.42]}
+{"kata": "skirts", "pilihan": ["rok", "suka"], "skor": [7.4, 3.46]}
+{"kata": "tail", "pilihan": ["ekormu"], "skor": [9.48]}
+{"kata": "secular", "pilihan": ["sekuler", "negara"], "skor": [9.89, 5.94]}
+{"kata": "yolks", "pilihan": ["kuning", "telur", "suka"], "skor": [7.25, 6.84, 3.86]}
+{"kata": "martial", "pilihan": ["bela", "seni", "diri"], "skor": [9.89, 7.59, 5.6]}
+{"kata": "circumstances", "pilihan": ["situasinya"], "skor": [8.79]}
+{"kata": "depend", "pilihan": ["mengandalkan", "jack"], "skor": [7.72, 6.33]}
+{"kata": "messed", "pilihan": ["gagal"], "skor": [7.18]}
+{"kata": "christine", "pilihan": ["christine", "bertemu", "kemarin", "sini"], "skor": [9.89, 5.3, 5.2, 4.2]}
+{"kata": "organize", "pilihan": ["mengatur", "untuk"], "skor": [8.5, 3.62]}
+{"kata": "cable", "pilihan": ["kabel"], "skor": [9.2]}
+{"kata": "sack", "pilihan": ["tidur"], "skor": [4.7]}
+{"kata": "skills", "pilihan": ["kemampuan"], "skor": [7.12]}
+{"kata": "arrives", "pilihan": ["pengacara", "api", "tiba", "sepuluh"], "skor": [6.39, 5.61, 4.9, 5.24]}
+{"kata": "focus", "pilihan": ["fokus", "harus", "pada"], "skor": [9.2, 3.59, 3.55]}
+{"kata": "topic", "pilihan": ["topik"], "skor": [9.89]}
+{"kata": "sunbathe", "pilihan": ["berjemur"], "skor": [9.48]}
+{"kata": "compete", "pilihan": ["bersaing"], "skor": [9.48]}
+{"kata": "noticed", "pilihan": ["perhatikan", "topi", "menyadari", "mengenakan"], "skor": [7.72, 6.5, 5.8, 5.62]}
+{"kata": "dreams", "pilihan": ["bermimpi"], "skor": [7.87]}
+{"kata": "practiced", "pilihan": ["kaligrafi", "menggambar", "guru", "ketika"], "skor": [9.48, 7.18, 5.62, 5.08]}
+{"kata": "calligraphy", "pilihan": ["kaligrafi", "menggambar", "guru", "ketika"], "skor": [9.48, 7.18, 5.62, 5.08]}
+{"kata": "poetry", "pilihan": ["puisi"], "skor": [7.87]}
+{"kata": "pulled", "pilihan": ["menarik"], "skor": [4.99]}
+{"kata": "rare", "pilihan": ["langka"], "skor": [9.08]}
+{"kata": "kindness", "pilihan": ["kebaikan", "kasih", "tapi", "atas"], "skor": [8.28, 4.71, 4.75, 4.4]}
+{"kata": "brand", "pilihan": ["merek"], "skor": [9.89]}
+{"kata": "vividly", "pilihan": ["jelas", "ingat", "sangat", "dengan"], "skor": [6.82, 6.36, 3.95, 3.36]}
+{"kata": "removed", "pilihan": ["tautan", "menghapus", "jepang", "inggris"], "skor": [8.5, 8.1, 4.59, 4.42]}
+{"kata": "links", "pilihan": ["tautan", "menghapus", "jepang", "inggris"], "skor": [9.2, 8.79, 5.28, 5.11]}
+{"kata": "rented", "pilihan": ["mobil"], "skor": [4.83]}
+{"kata": "polar", "pilihan": ["beruang", "kemarin"], "skor": [8.02, 5.2]}
+{"kata": "palm", "pilihan": ["palem", "pantai", "pohon", "dekat"], "skor": [9.48, 6.92, 5.91, 5.49]}
+{"kata": "dan.", "pilihan": ["melihat", "dan"], "skor": [4.52, 3.65]}
+{"kata": "concerts", "pilihan": ["konser"], "skor": [8.28]}
+{"kata": "daily", "pilihan": ["setiap"], "skor": [4.92]}
+{"kata": "simply", "pilihan": ["pengguna", "mixi", "dimaksud", "memahami"], "skor": [8.18, 8.18, 8.18, 5.27]}
+{"kata": "spilled", "pilihan": ["menumpahkan"], "skor": [9.2]}
+{"kata": "dizzy", "pilihan": ["pusing"], "skor": [8.57]}
+{"kata": "swear", "pilihan": ["bersumpah", "bukan"], "skor": [8.79, 3.84]}
+{"kata": "mistakenly", "pilihan": ["salah"], "skor": [4.56]}
+{"kata": "influenced", "pilihan": ["berpengaruh", "hidupmu", "bersamamu", "hidupku"], "skor": [8.97, 7.59, 7.59, 6.49]}
+{"kata": "blunt", "pilihan": ["saku", "tumpul", "pisaunya", "memotong"], "skor": [9.08, 8.79, 8.1, 7.04]}
+{"kata": "unexpected", "pilihan": ["terduga"], "skor": [9.48]}
+{"kata": "thud", "pilihan": ["debuk", "suara", "sepertinya", "mendengar"], "skor": [9.89, 6.57, 5.83, 5.83]}
+{"kata": "perhaps", "pilihan": ["mungkin", "mengantarmu", "hujan", "kemungkinan"], "skor": [4.83, 6.49, 3.82, 4.98]}
+{"kata": "remark", "pilihan": ["pendapat", "menarik", "anda"], "skor": [6.96, 5.97, 3.29]}
+{"kata": "yawn", "pilihan": ["menguap"], "skor": [9.48]}
+{"kata": "updated", "pilihan": ["memperbarui"], "skor": [8.79]}
+{"kata": "microscope", "pilihan": ["mikroskop"], "skor": [9.89]}
+{"kata": "mp3", "pilihan": ["mp", "pemutar", "sebuah", "ingin"], "skor": [9.89, 9.2, 4.71, 3.72]}
+{"kata": "eternal", "pilihan": ["abadi"], "skor": [8.79]}
+{"kata": "textbook", "pilihan": ["buku", "untuk"], "skor": [4.51, 3.62]}
+{"kata": "actress", "pilihan": ["aktris", "menjadi", "ingin"], "skor": [9.89, 4.87, 3.72]}
+{"kata": "kitadake", "pilihan": ["kitadake", "puncak", "gunung", "naik"], "skor": [9.89, 7.94, 6.16, 6.13]}
+{"kata": "jaani", "pilihan": ["jaani", "getter", "bersama", "mati"], "skor": [9.89, 9.89, 5.85, 5.37]}
+{"kata": "getter", "pilihan": ["jaani", "getter", "bersama", "mati"], "skor": [9.89, 9.89, 5.85, 5.37]}
+{"kata": "serbian", "pilihan": ["serbia", "bahasa"], "skor": [8.64, 3.93]}
+{"kata": "estonia", "pilihan": ["estonia"], "skor": [9.2]}
+{"kata": "luxembourg", "pilihan": ["luxembourg"], "skor": [9.89]}
+{"kata": "reconsider", "pilihan": ["kembali"], "skor": [5.18]}
+{"kata": "eighth", "pilihan": ["kedelapan", "kelas", "delapan", "anak"], "skor": [8.79, 5.37, 5.34, 3.39]}
+{"kata": "camp", "pilihan": ["kamp"], "skor": [9.48]}
+{"kata": "soviet union", "pilihan": ["soviet", "uni"], "skor": [9.2, 8.64]}
+{"kata": "absence", "pilihan": ["rumah"], "skor": [3.92]}
+{"kata": "weren", "pilihan": ["kan", "kemarin"], "skor": [4.23, 3.69]}
+{"kata": "inspired", "pilihan": ["oleh"], "skor": [5.09]}
+{"kata": "wondering", "pilihan": ["tanya", "mengingat", "anaknya", "bertanya"], "skor": [6.92, 6.62, 6.33, 6.0]}
+{"kata": "stunned", "pilihan": ["terkejut"], "skor": [6.46]}
+{"kata": "nowhere", "pilihan": ["tempat"], "skor": [4.42]}
+{"kata": "puffs", "pilihan": ["sus", "kue", "beli", "tadi"], "skor": [9.89, 7.32, 6.49, 5.89]}
+{"kata": "disneyland", "pilihan": ["disneyland", "kemarin", "pergi", "ke"], "skor": [9.89, 5.2, 3.54, 3.37]}
+{"kata": "devour", "pilihan": ["memakan", "kecil", "anak"], "skor": [5.7, 5.16, 4.08]}
+{"kata": "attractive", "pilihan": ["tampan"], "skor": [7.4]}
+{"kata": "conditioned", "pilihan": ["ruangan"], "skor": [5.56]}
+{"kata": "participate", "pilihan": ["kalinya", "kok", "kedua", "gak"], "skor": [8.39, 7.06, 6.56, 6.49]}
+{"kata": "cashier", "pilihan": ["kasir"], "skor": [8.64]}
+{"kata": "central", "pilihan": ["pada"], "skor": [4.25]}
+{"kata": "nights", "pilihan": ["malam", "musim"], "skor": [4.98, 5.32]}
+{"kata": "court", "pilihan": ["jasku"], "skor": [8.5]}
+{"kata": "miami", "pilihan": ["miami", "dari"], "skor": [9.89, 3.72]}
+{"kata": "via", "pilihan": ["ke"], "skor": [3.37]}
+{"kata": "placed", "pilihan": ["untuk"], "skor": [3.62]}
+{"kata": "kilos", "pilihan": ["kilo"], "skor": [8.5]}
+{"kata": "destroy", "pilihan": ["menghancurkan"], "skor": [7.81]}
+{"kata": "happily", "pilihan": ["tersenyum", "bahagia", "mencobanya", "mari"], "skor": [6.03, 5.4, 4.07, 3.59]}
+{"kata": "bakir", "pilihan": ["bakir"], "skor": [9.89]}
+{"kata": "punishment", "pilihan": ["hukuman"], "skor": [7.69]}
+{"kata": "procrastinating", "pilihan": ["nunda", "menunda", "berhenti", "mulai"], "skor": [9.89, 8.97, 5.39, 5.1]}
+{"kata": "alex", "pilihan": ["alex"], "skor": [8.97]}
+{"kata": "hiv", "pilihan": ["hiv"], "skor": [9.89]}
+{"kata": "cop", "pilihan": ["polisi"], "skor": [6.52]}
+{"kata": "fisherman", "pilihan": ["nelayan"], "skor": [9.48]}
+{"kata": "addict", "pilihan": ["pencandu", "narkoba"], "skor": [9.89, 8.5]}
+{"kata": "prostitute", "pilihan": ["pelacur", "seorang"], "skor": [8.39, 4.52]}
+{"kata": "accountant", "pilihan": ["seorang"], "skor": [4.52]}
+{"kata": "loss", "pilihan": ["kehilangan"], "skor": [5.38]}
+{"kata": "colorblind", "pilihan": ["buta", "warna"], "skor": [7.03, 6.39]}
+{"kata": "confident", "pilihan": ["yakin"], "skor": [5.29]}
+{"kata": "hanoi", "pilihan": ["hanoi", "terbang", "besok", "ke"], "skor": [9.89, 6.75, 5.1, 3.37]}
+{"kata": "originally", "pilihan": ["norwegia", "dari"], "skor": [7.69, 3.72]}
+{"kata": "south korea", "pilihan": ["korea"], "skor": [7.32]}
+{"kata": "united states of america", "pilihan": ["amerika"], "skor": [5.94]}
+{"kata": "welsh", "pilihan": ["wales", "belajar", "bahasa"], "skor": [9.48, 4.61, 3.93]}
+{"kata": "anna", "pilihan": ["anna"], "skor": [9.89]}
+{"kata": "darth vader", "pilihan": ["vader", "darth", "bukan"], "skor": [9.89, 9.89, 4.24]}
+{"kata": "butler", "pilihan": ["pelayan"], "skor": [8.64]}
+{"kata": "personal", "pilihan": ["pribadi"], "skor": [8.39]}
+{"kata": "impressed", "pilihan": ["terkesan", "sangat"], "skor": [9.48, 3.54]}
+{"kata": "super", "pilihan": ["lapar", "sangat"], "skor": [5.14, 3.66]}
+{"kata": "unsure", "pilihan": ["yakin"], "skor": [5.69]}
+{"kata": "wanting", "pilihan": ["denganmu", "bertemu", "ingin", "selalu"], "skor": [5.08, 4.79, 3.49, 4.24]}
+{"kata": "kylie", "pilihan": ["minogue", "kylie"], "skor": [9.89, 9.89]}
+{"kata": "minogue", "pilihan": ["minogue", "kylie"], "skor": [9.89, 9.89]}
+{"kata": "urban", "pilihan": ["urban", "transportasi", "pribadi", "area"], "skor": [9.2, 8.28, 8.1, 8.1]}
+{"kata": "watering", "pilihan": ["bunga"], "skor": [6.23]}
+{"kata": "fountain", "pilihan": ["penaku", "kehilangan", "membeli", "besok"], "skor": [9.48, 5.89, 4.7, 4.7]}
+{"kata": "recovered", "pilihan": ["sudah"], "skor": [3.52]}
+{"kata": "danish", "pilihan": ["denmark", "inggris", "bahasa", "dan"], "skor": [8.5, 5.11, 3.93, 3.65]}
+{"kata": "reincarnated", "pilihan": ["terlahir", "kucing", "kembali", "ingin"], "skor": [8.97, 5.31, 5.18, 3.72]}
+{"kata": "translating", "pilihan": ["menerjemahkan", "kalimat", "lain"], "skor": [7.87, 6.19, 5.48]}
+{"kata": "level", "pilihan": ["mencapai", "dalam"], "skor": [7.59, 3.82]}
+{"kata": "target", "pilihan": ["mencapai", "dalam", "untuk"], "skor": [8.28, 4.11, 3.62]}
+{"kata": "swahili", "pilihan": ["swahili", "inggris", "dan"], "skor": [9.89, 5.11, 3.65]}
+{"kata": "foolishness", "pilihan": ["kita"], "skor": [3.48]}
+{"kata": "lemonade", "pilihan": ["limun", "lemon", "buatlah", "memberikanmu"], "skor": [9.48, 9.48, 9.08, 8.23]}
+{"kata": "lemons", "pilihan": ["limun", "lemon", "buatlah", "memberikanmu"], "skor": [9.48, 9.48, 9.08, 8.23]}
+{"kata": "bubble", "pilihan": ["gelembung", "properti", "uangku", "ekonomi"], "skor": [9.89, 9.48, 8.28, 8.18]}
+{"kata": "montenegro", "pilihan": ["montenegro"], "skor": [9.89]}
+{"kata": "basement", "pilihan": ["lantai"], "skor": [6.05]}
+{"kata": "download", "pilihan": ["mendownloadnya", "mengunduh", "aplikasi", "program"], "skor": [9.2, 8.28, 8.1, 7.49]}
+{"kata": "fleas", "pilihan": ["pencecak", "pemaling", "bercampur", "sekurang"], "skor": [9.89, 9.89, 9.48, 8.79]}
+{"kata": "mix", "pilihan": ["campuran", "rasanya"], "skor": [8.28, 5.96]}
+{"kata": "compare", "pilihan": ["hewan", "menurutmu", "kalau"], "skor": [6.17, 6.05, 4.25]}
+{"kata": "prevented", "pilihan": ["karena", "sakit"], "skor": [4.73, 4.25]}
+{"kata": "established", "pilihan": ["khan", "didirikan", "tahun", "pada"], "skor": [8.79, 8.1, 4.03, 3.96]}
+{"kata": "diplomatic", "pilihan": ["hubungan", "negara"], "skor": [8.39, 5.94]}
+{"kata": "genghis khan", "pilihan": ["jenghis", "khan"], "skor": [9.89, 9.48]}
+{"kata": "hacker", "pilihan": ["peretas"], "skor": [9.89]}
+{"kata": "malay", "pilihan": ["melayu", "indonesia", "bahasa", "dengan"], "skor": [9.89, 6.47, 3.93, 3.36]}
+{"kata": "new zealand", "pilihan": ["selandia", "inggris", "baru", "berbicara"], "skor": [9.48, 5.11, 4.8, 4.8]}
+{"kata": "north america", "pilihan": ["utara", "amerika"], "skor": [7.34, 5.53]}
+{"kata": "operates", "pilihan": ["beroperasi", "pabrik", "malam", "pada"], "skor": [8.79, 6.75, 4.29, 3.55]}
+{"kata": "bicycles", "pilihan": ["sepeda"], "skor": [5.85]}
+{"kata": "dial", "pilihan": ["hubungi", "kebakaran", "kalau"], "skor": [8.18, 7.69, 4.66]}
+{"kata": "dolls", "pilihan": ["boneka", "perempuan", "anak"], "skor": [7.54, 5.94, 4.49]}
+{"kata": "hindsight", "pilihan": ["mengajakku", "dipikir", "senang", "pikir"], "skor": [9.48, 9.48, 5.42, 5.29]}
+{"kata": "clocks", "pilihan": ["kamarku", "jam"], "skor": [6.96, 4.42]}
+{"kata": "precisely", "pilihan": ["tepat", "sekarang", "pada"], "skor": [5.09, 3.64, 3.33]}
+{"kata": "identical", "pilihan": ["persis", "sama", "dengan"], "skor": [8.23, 4.57, 3.36]}
+{"kata": "fourth", "pilihan": ["hampir"], "skor": [5.19]}
+{"kata": "fashion", "pilihan": ["ngetren", "pakaian", "baru"], "skor": [8.39, 5.99, 3.71]}
+{"kata": "twins", "pilihan": ["kembar"], "skor": [8.1]}
+{"kata": "lawn", "pilihan": ["halaman"], "skor": [7.45]}
+{"kata": "development", "pilihan": ["produktif", "perkembangannya", "lokasi"], "skor": [9.48, 8.79, 8.23]}
+{"kata": "productive", "pilihan": ["produktif", "perkembangannya", "lokasi"], "skor": [9.89, 9.2, 8.64]}
+{"kata": "aspect", "pilihan": ["aspek"], "skor": [9.89]}
+{"kata": "scarcely", "pilihan": ["hampir"], "skor": [5.19]}
+{"kata": "treats", "pilihan": ["dengan"], "skor": [3.36]}
+{"kata": "broom", "pilihan": ["sapu"], "skor": [9.2]}
+{"kata": "temples", "pilihan": ["kuil"], "skor": [8.57]}
+{"kata": "dynasty", "pilihan": ["dinasti", "pada"], "skor": [9.89, 4.25]}
+{"kata": "arose", "pilihan": ["muncul"], "skor": [7.18]}
+{"kata": "buddhist", "pilihan": ["buddha"], "skor": [9.48]}
+{"kata": "comfortably", "pilihan": ["nyaman", "duduk"], "skor": [7.36, 5.63]}
+{"kata": "gracious", "pilihan": ["penyayang", "pengasih", "menyebut", "maha"], "skor": [9.89, 9.89, 8.97, 8.79]}
+{"kata": "merciful", "pilihan": ["penyayang", "pengasih", "menyebut", "maha"], "skor": [9.89, 9.89, 8.97, 8.79]}
+{"kata": "final", "pilihan": ["keputusan", "terakhir"], "skor": [6.89, 5.71]}
+{"kata": "strength", "pilihan": ["persatuan", "tenaga", "kekuatan"], "skor": [8.97, 7.72, 7.72]}
+{"kata": "unity", "pilihan": ["persatuan", "kekuatan", "dalam"], "skor": [9.2, 7.94, 3.41]}
+{"kata": "folder", "pilihan": ["folder"], "skor": [9.48]}
+{"kata": "south-east asia", "pilihan": ["tenggara", "asia", "terbesar", "indonesia"], "skor": [8.5, 7.87, 7.06, 6.47]}
+{"kata": "situated", "pilihan": ["berada"], "skor": [5.35]}
+{"kata": "ultraviolet", "pilihan": ["ultraviolet", "cahaya"], "skor": [9.48, 7.61]}
+{"kata": "infrared", "pilihan": ["inframerah"], "skor": [9.89]}
+{"kata": "insulin", "pilihan": ["insulin", "pankreas"], "skor": [9.89, 9.48]}
+{"kata": "speed", "pilihan": ["kecepatan", "lebih"], "skor": [8.5, 3.26]}
+{"kata": "lending", "pilihan": ["meminjamkan", "telah", "kepada", "terima"], "skor": [8.23, 4.56, 5.13, 5.04]}
+{"kata": "broad", "pilihan": ["lebar", "jalan", "memiliki"], "skor": [7.94, 4.66, 4.2]}
+{"kata": "businesses", "pilihan": ["bisnis"], "skor": [8.5]}
+{"kata": "iodine", "pilihan": ["yodium"], "skor": [9.89]}
+{"kata": "irene", "pilihan": ["pepperberg", "irene", "beo", "burung"], "skor": [9.89, 9.89, 9.48, 6.36]}
+{"kata": "pepperberg", "pilihan": ["pepperberg", "irene", "beo", "burung"], "skor": [9.89, 9.89, 9.48, 6.36]}
+{"kata": "marika", "pilihan": ["marika"], "skor": [9.89]}
+{"kata": "oilier", "pilihan": ["berminyak", "kulit", "benarkah", "wanita"], "skor": [9.48, 8.18, 8.1, 6.06]}
+{"kata": "big dipper", "pilihan": ["biduk", "bintang"], "skor": [9.89, 6.89]}
+{"kata": "chemist", "pilihan": ["apotek", "dekat", "sini", "apakah"], "skor": [8.97, 5.9, 4.2, 3.59]}
+{"kata": "particular", "pilihan": ["juara", "inilah", "sepertinya", "tahun"], "skor": [8.57, 6.96, 4.91, 3.4]}
+{"kata": "drinkable", "pilihan": ["diminum", "air"], "skor": [7.64, 5.23]}
+{"kata": "rainy", "pilihan": ["hujan"], "skor": [5.21]}
+{"kata": "fundamental", "pilihan": ["mendasar"], "skor": [9.89]}
+{"kata": "weapon", "pilihan": ["senjata"], "skor": [8.97]}
+{"kata": "context", "pilihan": ["konteks", "tergantung", "pada"], "skor": [9.89, 8.39, 4.25]}
+{"kata": "eighties", "pilihan": ["puluhan", "delapan", "terjadi", "tahun"], "skor": [9.89, 6.44, 5.15, 4.32]}
+{"kata": "lithuania", "pilihan": ["lituania"], "skor": [9.89]}
+{"kata": "considered", "pilihan": ["dianggap", "masa", "sebagai"], "skor": [9.2, 5.9, 5.55]}
+{"kata": "haystack", "pilihan": ["bagai", "mencari", "dalam"], "skor": [8.02, 6.13, 4.11]}
+{"kata": "marvellous", "pilihan": ["biasa", "indah", "luar"], "skor": [6.59, 6.06, 5.41]}
+{"kata": "marvelous", "pilihan": ["biasa", "indah", "luar"], "skor": [6.59, 6.06, 5.41]}
+{"kata": "safer", "pilihan": ["aman", "lebih"], "skor": [7.81, 3.95]}
+{"kata": "preceded", "pilihan": ["viking", "benua", "columbus", "bangsa"], "skor": [8.64, 8.5, 8.1, 7.94]}
+{"kata": "childish", "pilihan": ["kekanak", "kanakan"], "skor": [9.48, 9.48]}
+{"kata": "violence", "pilihan": ["adalah"], "skor": [3.51]}
+{"kata": "overeat", "pilihan": ["terlalu", "baik", "banyak", "makan"], "skor": [5.02, 4.5, 4.23, 4.07]}
+{"kata": "scarecrow", "pilihan": ["orangan", "sawah", "terlihat", "seperti"], "skor": [9.89, 9.2, 5.34, 4.73]}
+{"kata": "row", "pilihan": ["berturut", "turut", "lima", "turun"], "skor": [8.79, 8.39, 6.08, 5.7]}
+{"kata": "revived", "pilihan": ["semangat", "besar", "kembali", "lebih"], "skor": [7.69, 4.79, 4.78, 3.54]}
+{"kata": "greater", "pilihan": ["semangat", "lebih", "besar", "kembali"], "skor": [7.4, 3.95, 4.5, 4.49]}
+{"kata": "scent", "pilihan": ["pemburu", "aroma", "rubah", "bau"], "skor": [8.5, 8.5, 8.28, 6.89]}
+{"kata": "smells", "pilihan": ["bau", "ruangan"], "skor": [7.59, 5.97]}
+{"kata": "fake", "pilihan": ["imitasi", "palsu"], "skor": [8.28, 7.47]}
+{"kata": "tamori", "pilihan": ["tamori", "berjumpa", "pak", "senang"], "skor": [9.89, 7.0, 6.82, 5.42]}
+{"kata": "nightmare", "pilihan": ["mimpi", "buruk", "hanya"], "skor": [7.81, 6.33, 5.14]}
+{"kata": "bare", "pilihan": ["gundul", "pepohonan", "lama", "menjadi"], "skor": [9.48, 9.08, 4.81, 4.47]}
+{"kata": "singers", "pilihan": ["penyanyi"], "skor": [7.54]}
+{"kata": "dissatisfied", "pilihan": ["dengan"], "skor": [3.36]}
+{"kata": "misunderstanding", "pilihan": ["paham", "salah"], "skor": [6.51, 4.56]}
+{"kata": "sunflower", "pilihan": ["matahari", "bunga"], "skor": [6.44, 6.23]}
+{"kata": "inches", "pilihan": ["inci"], "skor": [9.89]}
+{"kata": "amazing", "pilihan": ["mengejutkan"], "skor": [7.32]}
+{"kata": "imperfect", "pilihan": ["sempurna", "baik"], "skor": [7.29, 4.5]}
+{"kata": "priced", "pilihan": ["lumayan", "kuat", "harganya", "ya"], "skor": [7.54, 6.94, 6.36, 5.01]}
+{"kata": "nutritious", "pilihan": ["gizinya", "nilai", "meskipun", "murah"], "skor": [9.48, 7.69, 6.33, 6.26]}
+{"kata": "clearly", "pilihan": ["jelas"], "skor": [6.42]}
+{"kata": "chris", "pilihan": ["chris"], "skor": [9.89]}
+{"kata": "solid", "pilihan": ["keras"], "skor": [5.05]}
+{"kata": "magnificent", "pilihan": ["biasa", "indah", "luar"], "skor": [6.59, 6.06, 5.41]}
+{"kata": "nobel", "pilihan": ["nobel", "penghargaan"], "skor": [9.89, 8.97]}
+{"kata": "partner", "pilihan": ["rekan"], "skor": [9.89]}
+{"kata": "grape", "pilihan": ["jus", "anggur"], "skor": [6.96, 6.24]}
+{"kata": "self", "pilihan": ["otodidak", "diri", "sendiri"], "skor": [8.5, 4.62, 3.68]}
+{"kata": "remarkable", "pilihan": ["kemajuan", "menakjubkan", "kedokteran", "belakangan"], "skor": [8.28, 8.06, 7.87, 7.59]}
+{"kata": "evident", "pilihan": ["jelas"], "skor": [6.82]}
+{"kata": "user", "pilihan": ["pengguna", "mixi", "dimaksud", "aneh"], "skor": [9.89, 9.89, 9.89, 6.18]}
+{"kata": "oddball", "pilihan": ["pengguna", "mixi", "dimaksud", "aneh"], "skor": [9.89, 9.89, 9.89, 6.18]}
+{"kata": "mixi", "pilihan": ["pengguna", "mixi", "dimaksud", "aneh"], "skor": [9.89, 9.89, 9.89, 6.18]}
+{"kata": "standard", "pilihan": ["standar"], "skor": [9.08]}
+{"kata": "powers", "pilihan": ["kekuatan", "ekonomi", "dunia", "jepang"], "skor": [7.94, 7.49, 4.87, 4.59]}
+{"kata": "changing", "pilihan": ["berubah"], "skor": [5.91]}
+{"kata": "shortage", "pilihan": ["kurangnya"], "skor": [8.1]}
+{"kata": "uniforms", "pilihan": ["seragam"], "skor": [8.57]}
+{"kata": "javascript", "pilihan": ["javascript"], "skor": [9.89]}
+{"kata": "guestbook", "pilihan": ["tamu", "buku"], "skor": [8.28, 4.51]}
+{"kata": "judy", "pilihan": ["judy"], "skor": [9.89]}
+{"kata": "nuisance", "pilihan": ["ukurannya", "sari", "masker", "serbuk"], "skor": [9.48, 9.2, 8.79, 8.64]}
+{"kata": "block", "pilihan": ["ukurannya", "sari", "masker", "serbuk"], "skor": [9.08, 8.79, 8.39, 8.23]}
+{"kata": "tatarstan", "pilihan": ["tatarstan", "kazan", "ibu", "kota"], "skor": [9.89, 9.48, 5.64, 5.22]}
+{"kata": "neat", "pilihan": ["rapi", "dan"], "skor": [8.79, 3.65]}
+{"kata": "alike", "pilihan": ["mirip", "setuju", "laki"], "skor": [5.7, 4.95, 4.5]}
+{"kata": "kenya", "pilihan": ["kenya"], "skor": [9.89]}
+{"kata": "colony", "pilihan": ["koloni", "kemerdekaannya", "jajahan"], "skor": [9.2, 9.2, 8.79]}
+{"kata": "knowing", "pilihan": ["harus"], "skor": [3.47]}
+{"kata": "khan", "pilihan": ["kubilai", "khan"], "skor": [9.89, 9.48]}
+{"kata": "kublai", "pilihan": ["kubilai", "khan"], "skor": [9.89, 9.48]}
+{"kata": "grandson", "pilihan": ["cucu"], "skor": [7.1]}
+{"kata": "sumber", "pilihan": ["mencobanya", "mari"], "skor": [4.48, 4.0]}
+{"kata": "lain", "pilihan": ["mencobanya", "mari"], "skor": [4.48, 4.0]}
+{"kata": "saya", "pilihan": ["mencobanya", "mari", "kita"], "skor": [4.99, 4.51, 3.48]}
+{"kata": "kurasi", "pilihan": ["mencobanya", "mari"], "skor": [4.48, 4.0]}
+{"kata": "based", "pilihan": ["didasarkan", "novel", "film", "pada"], "skor": [8.57, 5.84, 4.98, 3.74]}
+{"kata": "helmet", "pilihan": ["helm"], "skor": [9.48]}
+{"kata": "carcass", "pilihan": ["bangkai"], "skor": [8.5]}
+{"kata": "whore", "pilihan": ["pelacur", "seorang"], "skor": [8.39, 4.52]}
+{"kata": "bends", "pilihan": ["timbal"], "skor": [9.48]}
+{"kata": "opens", "pilihan": ["membuka"], "skor": [6.26]}
+{"kata": "gander", "pilihan": ["coba"], "skor": [5.86]}
+{"kata": "approach", "pilihan": ["berbeda", "masalah", "mari", "dari"], "skor": [6.33, 5.16, 4.1, 3.31]}
+{"kata": "angle", "pilihan": ["berbeda", "masalah", "mari", "dari"], "skor": [6.73, 5.57, 4.51, 3.72]}
+{"kata": "hurrying", "pilihan": ["tergesa", "gesa", "melakukannya", "mari"], "skor": [7.34, 7.29, 4.87, 4.1]}
+{"kata": "pace", "pilihan": ["tergesa", "gesa", "melakukannya", "mari"], "skor": [7.75, 7.69, 5.27, 4.51]}
+{"kata": "kites", "pilihan": ["layang", "ayo"], "skor": [8.39, 6.31]}
+{"kata": "whirl", "pilihan": ["mari", "kita"], "skor": [4.51, 3.48]}
+{"kata": "rid", "pilihan": ["saja"], "skor": [3.66]}
+{"kata": "systems", "pilihan": ["sistem"], "skor": [8.18]}
+{"kata": "compatible", "pilihan": ["kompatibel", "dengan"], "skor": [9.89, 3.36]}
+{"kata": "breeds", "pilihan": ["dari"], "skor": [3.72]}
+{"kata": "giraffes", "pilihan": ["jerapah"], "skor": [8.79]}
+{"kata": "lina", "pilihan": ["lina", "ilokano", "belajar", "bahasa"], "skor": [9.89, 9.89, 4.61, 3.93]}
+{"kata": "ilokano", "pilihan": ["lina", "ilokano", "belajar", "bahasa"], "skor": [9.89, 9.89, 4.61, 3.93]}
+{"kata": "lincoln", "pilihan": ["lincoln"], "skor": [9.48]}
+{"kata": "mane", "pilihan": ["surai", "betina", "singa"], "skor": [9.89, 8.79, 7.69]}
+{"kata": "lionesses", "pilihan": ["surai", "betina", "singa"], "skor": [9.89, 8.79, 7.69]}
+{"kata": "lithuanian", "pilihan": ["lituavi", "bahasa"], "skor": [9.89, 3.93]}
+{"kata": "mysterious", "pilihan": ["misterius"], "skor": [9.2]}
+{"kata": "cultures", "pilihan": ["dari"], "skor": [3.31]}
+{"kata": "brown's", "pilihan": ["brown", "tn", "milik", "lihat"], "skor": [8.79, 8.1, 6.24, 5.75]}
+{"kata": "lovely", "pilihan": ["indah"], "skor": [5.14]}
+{"kata": "mary's", "pilihan": ["temannya", "kan", "mary", "kalau"], "skor": [6.56, 5.04, 3.92, 3.96]}
+{"kata": "sex", "pilihan": ["berbeda", "dan"], "skor": [6.33, 3.24]}
+{"kata": "luckily", "pilihan": ["untungnya"], "skor": [8.39]}
+{"kata": "nations", "pilihan": ["negara", "dunia"], "skor": [5.24, 4.87]}
+{"kata": "organisation", "pilihan": ["organisasi"], "skor": [8.97]}
+{"kata": "treasure", "pilihan": ["harta", "mencari"], "skor": [8.23, 5.72]}
+{"kata": "technique", "pilihan": ["teknik", "untuk"], "skor": [9.89, 3.62]}
+{"kata": "breast", "pilihan": ["payudara", "kanker"], "skor": [9.89, 7.87]}
+{"kata": "screening", "pilihan": ["skrining", "untuk"], "skor": [9.48, 3.21]}
+{"kata": "mickle", "pilihan": ["bukit", "demi", "sedikit", "lama"], "skor": [7.81, 7.36, 5.81, 5.22]}
+{"kata": "criminals", "pilihan": ["kecanduan", "obatan", "kriminal", "obat"], "skor": [9.2, 8.79, 8.5, 7.0]}
+{"kata": "addicted", "pilihan": ["kecanduan", "obatan", "kriminal", "obat"], "skor": [9.2, 8.79, 8.5, 7.0]}
+{"kata": "flooded", "pilihan": ["tergenang", "raya", "jalan", "air"], "skor": [8.57, 7.87, 4.95, 4.82]}
+{"kata": "spends", "pilihan": ["menghabiskan", "banyak", "waktu"], "skor": [6.06, 4.01, 3.88]}
+{"kata": "gained", "pilihan": ["bertambah"], "skor": [7.09]}
+{"kata": "violation", "pilihan": ["pelanggaran", "hak", "terhadap", "adalah"], "skor": [9.89, 8.02, 6.67, 3.51]}
+{"kata": "mermaid", "pilihan": ["duyung", "putri"], "skor": [9.89, 8.18]}
+{"kata": "salad", "pilihan": ["salad"], "skor": [9.89]}
+{"kata": "denied", "pilihan": ["menyangkal", "bahwa", "mary"], "skor": [9.08, 4.45, 3.51]}
+{"kata": "bookworm", "pilihan": ["kutu", "buku"], "skor": [9.48, 4.51]}
+{"kata": "pleasant", "pilihan": ["menyenangkan"], "skor": [5.73]}
+{"kata": "decorating", "pilihan": ["tembikarnya", "menghias"], "skor": [9.89, 8.97]}
+{"kata": "lame", "pilihan": ["lumpuh", "kaki"], "skor": [9.48, 5.89]}
+{"kata": "hopscotch", "pilihan": ["engklek", "bermain"], "skor": [9.89, 5.09]}
+{"kata": "untied", "pilihan": ["terikat", "ikatan", "sepatumu", "melepas"], "skor": [9.2, 8.79, 7.81, 7.69]}
+{"kata": "ponytail", "pilihan": ["ikatan", "melepas", "mary"], "skor": [9.48, 8.39, 3.92]}
+{"kata": "waitress", "pilihan": ["seorang", "mary"], "skor": [4.52, 3.92]}
+{"kata": "washes", "pilihan": ["mencuci", "mobilnya", "setiap", "mary"], "skor": [6.87, 6.65, 5.32, 3.92]}
+{"kata": "adjusted", "pilihan": ["menyesuaikan", "adat", "kebiasaan", "bukankah"], "skor": [9.89, 8.97, 7.87, 7.03]}
+{"kata": "bi", "pilihan": ["biseksual"], "skor": [8.1]}
+{"kata": "formulas", "pilihan": ["menghafal", "rumus", "sekadar", "matematika"], "skor": [9.89, 9.48, 8.79, 6.78]}
+{"kata": "max", "pilihan": ["max", "ia", "ke"], "skor": [9.89, 4.89, 3.37]}
+{"kata": "switch", "pilihan": ["lampunya"], "skor": [6.49]}
+{"kata": "mayonnaise", "pilihan": ["mayones"], "skor": [9.2]}
+{"kata": "meg", "pilihan": ["meg"], "skor": [9.89]}
+{"kata": "melanie", "pilihan": ["melanie"], "skor": [9.89]}
+{"kata": "paragraph", "pilihan": ["paragraf"], "skor": [9.48]}
+{"kata": "memorize", "pilihan": ["hafalkan"], "skor": [9.48]}
+{"kata": "marker", "pilihan": ["spidol"], "skor": [9.89]}
+{"kata": "meow", "pilihan": ["meong"], "skor": [9.48]}
+{"kata": "peaceful", "pilihan": ["damai", "dari", "kami"], "skor": [8.79, 3.31, 3.3]}
+{"kata": "checked", "pilihan": ["memeriksa"], "skor": [7.87]}
+{"kata": "belarus", "pilihan": ["belarus"], "skor": [9.2]}
+{"kata": "singly", "pilihan": ["sudah"], "skor": [3.52]}
+{"kata": "misfortunes", "pilihan": ["sudah"], "skor": [3.52]}
+{"kata": "methods", "pilihan": ["cara", "telah"], "skor": [4.95, 3.87]}
+{"kata": "industry", "pilihan": ["industri"], "skor": [9.48]}
+{"kata": "monica", "pilihan": ["monica", "belajar", "banyak"], "skor": [9.89, 4.61, 4.23]}
+{"kata": "hollywood", "pilihan": ["hollywood"], "skor": [9.89]}
+{"kata": "pollution", "pilihan": ["polusi"], "skor": [9.48]}
+{"kata": "damage", "pilihan": ["kerusakan"], "skor": [8.5]}
+{"kata": "hers", "pilihan": ["kenalannya", "smith", "tuan"], "skor": [8.28, 7.69, 6.89]}
+{"kata": "soarez", "pilihan": ["soarez", "bertahun", "tuan", "temanku"], "skor": [9.89, 7.69, 7.59, 6.52]}
+{"kata": "stationery", "pilihan": ["nafkah", "tanaka", "alat", "tulis"], "skor": [9.89, 8.79, 8.39, 7.12]}
+{"kata": "wilson", "pilihan": ["wilson", "dennis", "pak", "marah"], "skor": [9.89, 9.48, 6.82, 6.01]}
+{"kata": "su", "pilihan": ["su", "pak", "rumah"], "skor": [9.89, 6.82, 4.33]}
+{"kata": "dementia", "pilihan": ["demensia"], "skor": [9.89]}
+{"kata": "content", "pilihan": ["konten"], "skor": [9.48]}
+{"kata": "minecraft", "pilihan": ["minecraft"], "skor": [9.89]}
+{"kata": "arabia", "pilihan": ["arab"], "skor": [7.81]}
+{"kata": "ear", "pilihan": ["telingaku"], "skor": [8.5]}
+{"kata": "painful", "pilihan": ["sakit"], "skor": [4.54]}
+{"kata": "insisted", "pilihan": ["bersikeras", "tempat"], "skor": [8.79, 5.11]}
+{"kata": "frank", "pilihan": ["frank", "adalah", "baik", "dan"], "skor": [9.48, 3.51, 4.1, 3.24]}
+{"kata": "tango", "pilihan": ["tango"], "skor": [9.48]}
+{"kata": "aching", "pilihan": ["kakiku", "sakit"], "skor": [7.94, 4.95]}
+{"kata": "bilingual", "pilihan": ["teman"], "skor": [5.56]}
+{"kata": "digger", "pilihan": ["pacarku"], "skor": [7.15]}
+{"kata": "chef", "pilihan": ["koki", "kakekku", "dulu", "seorang"], "skor": [8.97, 8.18, 5.92, 4.52]}
+{"kata": "communist", "pilihan": ["komunis"], "skor": [9.89]}
+{"kata": "coins", "pilihan": ["koin", "mengoleksi"], "skor": [8.97, 8.5]}
+{"kata": "collect", "pilihan": ["mengumpulkan"], "skor": [7.69]}
+{"kata": "withstand", "pilihan": ["dirancang", "gempa", "tahan", "agar"], "skor": [9.48, 7.98, 6.39, 6.28]}
+{"kata": "designed", "pilihan": ["dirancang", "didesain", "khusus", "gempa"], "skor": [8.79, 8.79, 8.39, 7.29]}
+{"kata": "pierre", "pilihan": ["pierre"], "skor": [9.89]}
+{"kata": "jerry", "pilihan": ["jerry"], "skor": [9.89]}
+{"kata": "unimportant", "pilihan": ["penting"], "skor": [6.16]}
+{"kata": "neck", "pilihan": ["leher"], "skor": [9.48]}
+{"kata": "blocked", "pilihan": ["tersumbat", "hidung"], "skor": [8.57, 7.98]}
+{"kata": "loose", "pilihan": ["longgar"], "skor": [9.89]}
+{"kata": "aichi", "pilihan": ["prefektur", "aichi", "lahir", "orang"], "skor": [9.89, 9.89, 6.03, 3.69]}
+{"kata": "prefecture", "pilihan": ["prefektur", "aichi", "lahir", "orang"], "skor": [9.89, 9.89, 6.03, 3.69]}
+{"kata": "tight", "pilihan": ["jadwalku", "padat"], "skor": [9.2, 8.28]}
+{"kata": "sibling", "pilihan": ["saudaraku"], "skor": [7.98]}
+{"kata": "father christmas", "pilihan": ["claus", "santa", "lakiku", "percaya"], "skor": [8.97, 8.28, 7.15, 5.82]}
+{"kata": "monster", "pilihan": ["monster"], "skor": [9.2]}
+{"kata": "obsessed", "pilihan": ["terobsesi", "dengan"], "skor": [9.89, 3.36]}
+{"kata": "naoko", "pilihan": ["naoko"], "skor": [9.89]}
+{"kata": "corsica", "pilihan": ["napoleon", "korsika", "bonaparte", "lahir"], "skor": [9.89, 9.89, 9.89, 6.03]}
+{"kata": "napoleon", "pilihan": ["napoleon", "korsika", "bonaparte", "lahir"], "skor": [9.89, 9.89, 9.89, 6.03]}
+{"kata": "bonaparte", "pilihan": ["napoleon", "korsika", "bonaparte", "lahir"], "skor": [9.89, 9.89, 9.89, 6.03]}
+{"kata": "anime", "pilihan": ["naruto", "anime", "adalah"], "skor": [9.89, 9.89, 3.51]}
+{"kata": "naruto", "pilihan": ["naruto", "anime", "adalah"], "skor": [9.89, 9.89, 3.51]}
+{"kata": "naypyidaw", "pilihan": ["myanmar", "ibu", "kota", "adalah"], "skor": [9.48, 5.64, 5.22, 3.51]}
+{"kata": "nestor", "pilihan": ["nestor", "makan"], "skor": [9.89, 4.07]}
+{"kata": "dig", "pilihan": ["menggali"], "skor": [8.79]}
+{"kata": "depth", "pilihan": ["kedalaman"], "skor": [9.89]}
+{"kata": "hanged", "pilihan": ["digantung"], "skor": [9.89]}
+{"kata": "civilians", "pilihan": ["sipil"], "skor": [9.89]}
+{"kata": "separate", "pilihan": ["mereka"], "skor": [3.44]}
+{"kata": "replied", "pilihan": ["menjawab"], "skor": [6.1]}
+{"kata": "tobias", "pilihan": ["tobias"], "skor": [9.89]}
+{"kata": "forecast", "pilihan": ["cuaca"], "skor": [6.65]}
+{"kata": "grown", "pilihan": ["dewasa"], "skor": [7.23]}
+{"kata": "grocery", "pilihan": ["toko"], "skor": [6.01]}
+{"kata": "sized", "pilihan": ["adalah"], "skor": [3.51]}
+{"kata": "objection", "pilihan": ["keberatan"], "skor": [7.59]}
+{"kata": "cincinnati", "pilihan": ["cincinnati", "dan"], "skor": [9.89, 3.65]}
+{"kata": "okey", "pilihan": ["baiklah"], "skor": [7.45]}
+{"kata": "scale", "pilihan": ["skala"], "skor": [8.5]}
+{"kata": "telegram", "pilihan": ["telegram"], "skor": [9.89]}
+{"kata": "comprises", "pilihan": ["detik", "menit", "satu"], "skor": [8.28, 6.2, 4.74]}
+{"kata": "earrings", "pilihan": ["anting"], "skor": [9.89]}
+{"kata": "engines", "pilihan": ["mesin"], "skor": [7.4]}
+{"kata": "aircraft", "pilihan": ["pesawat"], "skor": [6.07]}
+{"kata": "plus", "pilihan": ["ditambah", "sama", "dua", "dengan"], "skor": [9.48, 4.98, 4.97, 3.36]}
+{"kata": "equals", "pilihan": ["tambah", "sama", "dua", "dengan"], "skor": [7.69, 4.98, 4.97, 3.36]}
+{"kata": "protest", "pilihan": ["hanya"], "skor": [5.14]}
+{"kata": "oslo", "pilihan": ["oslo", "norwegia", "ibu", "kota"], "skor": [9.89, 8.1, 5.64, 5.22]}
+{"kata": "affect", "pilihan": ["memengaruhi", "lain", "orang", "kita"], "skor": [9.2, 5.48, 3.69, 3.48]}
+{"kata": "expectations", "pilihan": ["memengaruhi", "lain"], "skor": [8.5, 4.79]}
+{"kata": "ottawa", "pilihan": ["ottawa", "kanada", "ibu", "kota"], "skor": [9.89, 6.33, 5.64, 5.22]}
+{"kata": "employs", "pilihan": ["mempekerjakan", "orang"], "skor": [9.48, 3.69]}
+{"kata": "circle", "pilihan": ["lingkaran"], "skor": [9.48]}
+{"kata": "laughs", "pilihan": ["tertawa"], "skor": [6.47]}
+{"kata": "leading", "pilihan": ["indonesia", "adalah"], "skor": [6.47, 3.51]}
+{"kata": "parks", "pilihan": ["taman"], "skor": [6.38]}
+{"kata": "urgent", "pilihan": ["mendesak", "kebutuhan"], "skor": [9.48, 9.08]}
+{"kata": "peaches", "pilihan": ["aprikot", "persik", "buah", "besar"], "skor": [9.89, 8.79, 6.41, 5.19]}
+{"kata": "apricots", "pilihan": ["aprikot", "persik", "buah", "besar"], "skor": [9.89, 8.79, 6.41, 5.19]}
+{"kata": "rescue", "pilihan": ["menyelamatkan", "dapat", "kami"], "skor": [7.81, 5.03, 3.7]}
+{"kata": "blazing", "pilihan": ["terbakar"], "skor": [7.29]}
+{"kata": "pipe", "pilihan": ["tenang", "diam", "harap"], "skor": [6.71, 6.28, 5.32]}
+{"kata": "soil", "pilihan": ["menyerap", "tumbuhan", "tanah", "air"], "skor": [9.08, 8.57, 6.59, 4.82]}
+{"kata": "adopt", "pilihan": ["adopsi", "kalimat"], "skor": [9.89, 6.19]}
+{"kata": "remain", "pilihan": ["tetap", "duduk"], "skor": [5.56, 4.94]}
+{"kata": "intersection", "pilihan": ["persimpangan", "belok", "berikutnya", "kanan"], "skor": [9.48, 7.64, 7.49, 7.21]}
+{"kata": "pluto", "pilihan": ["pluto", "planet"], "skor": [9.89, 7.21]}
+{"kata": "politicians", "pilihan": ["politikus"], "skor": [9.48]}
+{"kata": "severe", "pilihan": ["parah"], "skor": [7.09]}
+{"kata": "compared", "pilihan": ["lainnya", "dibandingkan", "sehat", "murah"], "skor": [7.4, 7.4, 6.39, 6.26]}
+{"kata": "snack", "pilihan": ["camilan", "lainnya", "dibandingkan", "sehat"], "skor": [9.2, 7.12, 7.12, 6.1]}
+{"kata": "steadily", "pilihan": ["perlahan"], "skor": [8.28]}
+{"kata": "risen", "pilihan": ["telah"], "skor": [4.15]}
+{"kata": "diana", "pilihan": ["diana"], "skor": [9.89]}
+{"kata": "organic", "pilihan": ["organik"], "skor": [9.89]}
+{"kata": "prove", "pilihan": ["buktikan"], "skor": [9.89]}
+{"kata": "ab", "pilihan": ["ab"], "skor": [9.89]}
+{"kata": "hanger", "pilihan": ["penggantung", "gantung", "jasmu", "baju"], "skor": [9.89, 9.2, 7.45, 7.0]}
+{"kata": "flow", "pilihan": ["air"], "skor": [4.82]}
+{"kata": "issue", "pilihan": ["masalah"], "skor": [4.87]}
+{"kata": "advances", "pilihan": ["kemajuan", "menakjubkan", "kedokteran", "belakangan"], "skor": [9.2, 8.97, 8.79, 8.5]}
+{"kata": "release", "pilihan": ["bebaskan"], "skor": [9.48]}
+{"kata": "regulated", "pilihan": ["diatur", "beras", "pemerintah", "harga"], "skor": [9.48, 8.64, 8.1, 6.78]}
+{"kata": "miller", "pilihan": ["miller", "roger"], "skor": [9.89, 9.48]}
+{"kata": "romanisasi", "pilihan": ["mencobanya", "mari", "kita"], "skor": [4.99, 4.51, 3.48]}
+{"kata": "mesin", "pilihan": ["mencobanya", "mari", "kita"], "skor": [4.99, 4.51, 3.48]}
+{"kata": "accidentally", "pilihan": ["sengaja"], "skor": [6.49]}
+{"kata": "salima", "pilihan": ["salima", "berteman", "layla", "sami"], "skor": [9.89, 7.87, 6.97, 6.03]}
+{"kata": "abusive", "pilihan": ["kasar", "sami"], "skor": [7.78, 5.62]}
+{"kata": "cairo", "pilihan": ["kairo", "sami"], "skor": [9.89, 6.03]}
+{"kata": "tricked", "pilihan": ["menipu"], "skor": [7.29]}
+{"kata": "search", "pilihan": ["berdasarkan", "cari", "oleh", "nama"], "skor": [8.23, 6.11, 4.53, 4.31]}
+{"kata": "automatically", "pilihan": ["otomatis"], "skor": [9.2]}
+{"kata": "salty", "pilihan": ["asin"], "skor": [9.89]}
+{"kata": "select", "pilihan": ["pilih", "jawaban", "benar"], "skor": [7.23, 6.37, 4.06]}
+{"kata": "sharks", "pilihan": ["hiu", "tajam", "ikan"], "skor": [8.97, 8.28, 5.91]}
+{"kata": "blushed", "pilihan": ["tersipu", "malu", "ia"], "skor": [9.08, 6.35, 4.48]}
+{"kata": "continues", "pilihan": ["terus"], "skor": [6.07]}
+{"kata": "housewife", "pilihan": ["tangga", "ibu", "rumah"], "skor": [7.64, 5.64, 4.33]}
+{"kata": "belgium", "pilihan": ["belgia"], "skor": [9.89]}
+{"kata": "deserved", "pilihan": ["pantas"], "skor": [8.64]}
+{"kata": "inform", "pilihan": ["memberi", "harus", "tahu"], "skor": [5.71, 3.47, 3.27]}
+{"kata": "drives", "pilihan": ["impor", "mengemudi", "mobil"], "skor": [8.28, 6.33, 3.92]}
+{"kata": "grades", "pilihan": ["nilai", "mendapatkan"], "skor": [8.1, 6.46]}
+{"kata": "undressed", "pilihan": ["pakaiannya", "membuka"], "skor": [8.28, 6.67]}
+{"kata": "butt", "pilihan": ["pantatnya"], "skor": [9.48]}
+{"kata": "designer", "pilihan": ["desainer", "menjadi", "ingin"], "skor": [9.89, 4.87, 3.72]}
+{"kata": "skier", "pilihan": ["hebat", "sangat"], "skor": [7.94, 3.95]}
+{"kata": "current", "pilihan": ["trendi", "trend", "slalu", "peka"], "skor": [8.5, 8.5, 8.5, 7.94]}
+{"kata": "kinds", "pilihan": ["jenis"], "skor": [7.0]}
+{"kata": "poured", "pilihan": ["menuangkan", "air", "dingin", "ke"], "skor": [9.2, 4.94, 5.12, 3.37]}
+{"kata": "cage", "pilihan": ["burung"], "skor": [6.36]}
+{"kata": "brooch", "pilihan": ["bros", "memakai"], "skor": [9.89, 6.19]}
+{"kata": "assertive", "pilihan": ["tegas"], "skor": [9.48]}
+{"kata": "faking", "pilihan": ["mendengkur", "pura", "itulah"], "skor": [9.48, 7.75, 6.71]}
+{"kata": "sweetheart", "pilihan": ["benar"], "skor": [4.06]}
+{"kata": "cautious", "pilihan": ["berhati", "hati"], "skor": [7.59, 6.04]}
+{"kata": "worrying", "pilihan": ["khawatirkan", "khawatir"], "skor": [6.65, 5.79]}
+{"kata": "waters", "pilihan": ["menghanyutkan", "tenang", "air"], "skor": [9.48, 7.4, 5.23]}
+{"kata": "skip", "pilihan": ["loncati", "bab", "membosankan", "saja"], "skor": [9.89, 9.48, 7.0, 4.58]}
+{"kata": "slovak", "pilihan": ["slovak", "bahasa"], "skor": [9.48, 3.53]}
+{"kata": "civilized", "pilihan": ["beradab"], "skor": [9.89]}
+{"kata": "ruined", "pilihan": ["berlumpur", "baruku", "hancur", "merusak"], "skor": [8.39, 7.54, 7.09, 7.0]}
+{"kata": "chloride", "pilihan": ["klorida", "natrium", "garam"], "skor": [9.89, 8.97, 7.59]}
+{"kata": "discrimination", "pilihan": ["diskriminasi", "tersebut", "dan"], "skor": [9.08, 5.68, 3.24]}
+{"kata": "youth", "pilihan": ["muda", "bahwa"], "skor": [5.55, 4.45]}
+{"kata": "sophia", "pilihan": ["sophia", "mereka", "adalah"], "skor": [9.89, 3.84, 3.51]}
+{"kata": "explaining", "pilihan": ["penjelasannya", "guru", "baik"], "skor": [7.81, 5.34, 3.81]}
+{"kata": "expired", "pilihan": ["kedaluwarsa", "kupon", "pak", "maaf"], "skor": [9.2, 8.1, 6.13, 4.77]}
+{"kata": "coupon", "pilihan": ["kedaluwarsa", "kupon", "pak", "maaf"], "skor": [9.89, 8.79, 6.82, 5.46]}
+{"kata": "trips", "pilihan": ["wisata", "kobe", "tentang", "berbicara"], "skor": [9.48, 8.79, 5.21, 4.8]}
+{"kata": "covid", "pilihan": ["covid"], "skor": [9.48]}
+{"kata": "statistics", "pilihan": ["statistik"], "skor": [9.48]}
+{"kata": "indicate", "pilihan": ["menunjukkan"], "skor": [7.18]}
+{"kata": "stop the car", "pilihan": ["mobilnya", "hentikan"], "skor": [6.65, 6.56]}
+{"kata": "yelling", "pilihan": ["berteriak"], "skor": [6.46]}
+{"kata": "ruler", "pilihan": ["penggaris"], "skor": [9.89]}
+{"kata": "design", "pilihan": ["direncanakan", "semacam", "kecelakaan", "ketimbang"], "skor": [8.79, 7.23, 6.35, 6.31]}
+{"kata": "oldest", "pilihan": ["tertua", "dunia"], "skor": [9.08, 5.15]}
+{"kata": "sumo", "pilihan": ["jepang"], "skor": [5.28]}
+{"kata": "taipei", "pilihan": ["taipei", "taiwan", "ibu", "kota"], "skor": [9.89, 8.97, 5.64, 5.22]}
+{"kata": "meds", "pilihan": ["obatmu", "minum"], "skor": [8.79, 5.16]}
+{"kata": "spacious", "pilihan": ["luas"], "skor": [7.75]}
+{"kata": "tata", "pilihan": ["sayur", "pasar", "tata", "buah"], "skor": [8.28, 7.81, 7.75, 6.41]}
+{"kata": "community", "pilihan": ["komunitas"], "skor": [9.89]}
+{"kata": "rapid", "pilihan": ["pesat"], "skor": [9.89]}
+{"kata": "venus", "pilihan": ["venus"], "skor": [9.89]}
+{"kata": "bunch", "pilihan": ["berterima", "kasih", "benar"], "skor": [6.74, 4.82, 4.06]}
+{"kata": "artist", "pilihan": ["seniman", "populer", "sangat"], "skor": [8.79, 7.49, 3.25]}
+{"kata": "suffice", "pilihan": ["cukup"], "skor": [5.55]}
+{"kata": "unreasonable", "pilihan": ["dipaksakan", "penjelasannya", "terlalu"], "skor": [9.48, 8.1, 4.61]}
+{"kata": "manufactures", "pilihan": ["memproduksi", "pabrik", "mainan"], "skor": [8.39, 7.45, 7.4]}
+{"kata": "produces", "pilihan": ["memproduksi", "pabrik", "mainan"], "skor": [7.98, 7.04, 7.0]}
+{"kata": "gentleman", "pilihan": ["siapakah", "pria"], "skor": [7.54, 5.55]}
+{"kata": "faroese", "pilihan": ["faroe", "menyanyikannya", "sayang", "lagu"], "skor": [9.89, 9.2, 6.71, 6.65]}
+{"kata": "reputable", "pilihan": ["toko"], "skor": [6.01]}
+{"kata": "resorted", "pilihan": ["saku", "tumpul", "pisaunya", "memotong"], "skor": [9.48, 9.2, 8.5, 7.45]}
+{"kata": "grabbed", "pilihan": ["meraih", "tangan"], "skor": [7.87, 4.72]}
+{"kata": "annoying", "pilihan": ["sangat"], "skor": [3.95]}
+{"kata": "noun", "pilihan": ["maupun", "benda", "kerja", "kata"], "skor": [8.1, 7.94, 6.42, 5.52]}
+{"kata": "lizard", "pilihan": ["kadal"], "skor": [9.89]}
+{"kata": "inedible", "pilihan": ["jamur", "dimakan", "bisa"], "skor": [7.94, 6.75, 3.26]}
+{"kata": "believable", "pilihan": ["dipercaya", "dapat"], "skor": [8.02, 5.03]}
+{"kata": "ludicrous", "pilihan": ["menggelikan"], "skor": [8.02]}
+{"kata": "beeswax", "pilihan": ["urusanmu"], "skor": [7.06]}
+{"kata": "preposterous", "pilihan": ["gila"], "skor": [6.32]}
+{"kata": "erected", "pilihan": ["didirikan", "tahun"], "skor": [8.79, 4.32]}
+{"kata": "lunar", "pilihan": ["gerhana", "bulan", "tahun"], "skor": [9.48, 5.06, 3.91]}
+{"kata": "sued", "pilihan": ["menggugat", "mary"], "skor": [9.2, 3.22]}
+{"kata": "eu", "pilihan": ["uni", "resmi", "eropa", "memiliki"], "skor": [8.64, 7.75, 6.82, 4.89]}
+{"kata": "fbi", "pilihan": ["fbi", "untuk"], "skor": [9.89, 3.62]}
+{"kata": "founded", "pilihan": ["tahun"], "skor": [4.32]}
+{"kata": "milky", "pilihan": ["sakti", "bima"], "skor": [8.97, 8.97]}
+{"kata": "nile", "pilihan": ["nil", "terpanjang", "sungai", "dunia"], "skor": [9.89, 8.5, 6.39, 5.56]}
+{"kata": "terrorists", "pilihan": ["teroris"], "skor": [9.48]}
+{"kata": "palestinians", "pilihan": ["palestina", "orang"], "skor": [8.28, 3.69]}
+{"kata": "connects", "pilihan": ["menghubungkan"], "skor": [9.89]}
+{"kata": "holy", "pilihan": ["kitab", "suci", "qur", "an"], "skor": [9.48, 8.39, 8.23, 7.98]}
+{"kata": "shinano", "pilihan": ["shinano", "sungai", "jepang"], "skor": [9.89, 6.39, 5.28]}
+{"kata": "tokaido", "pilihan": ["tokaido", "jalur", "tokyo", "berhenti"], "skor": [9.48, 8.39, 6.15, 4.99]}
+{"kata": "signed", "pilihan": ["ditandatangani", "menandatangani"], "skor": [8.79, 7.87]}
+{"kata": "increase", "pilihan": ["meningkat", "kendaraan", "jumlah"], "skor": [7.81, 7.25, 6.94]}
+{"kata": "fossil", "pilihan": ["fosil"], "skor": [9.89]}
+{"kata": "overdose", "pilihan": ["overdosis", "karena"], "skor": [9.89, 5.02]}
+{"kata": "trunk", "pilihan": ["pohonnya", "buah", "jatuh", "jauh"], "skor": [7.18, 5.49, 5.3, 5.09]}
+{"kata": "scheduled", "pilihan": ["jam", "pada"], "skor": [4.42, 3.84]}
+{"kata": "copper", "pilihan": ["tembaga", "atom", "nomor", "adalah"], "skor": [9.89, 8.97, 6.82, 3.51]}
+{"kata": "fairy", "pilihan": ["dongeng", "ketika"], "skor": [9.08, 5.08]}
+{"kata": "automobile", "pilihan": ["mengubah", "kehidupan", "mobil", "telah"], "skor": [7.36, 7.0, 4.83, 4.56]}
+{"kata": "band", "pilihan": ["band"], "skor": [9.48]}
+{"kata": "merrily", "pilihan": ["bernyanyi", "burung", "dengan"], "skor": [6.65, 6.36, 3.36]}
+{"kata": "bees", "pilihan": ["menyengat", "lebah", "setelah", "mengapa"], "skor": [9.48, 8.79, 5.36, 5.13]}
+{"kata": "fractured", "pilihan": ["retak", "tempurung"], "skor": [8.64, 8.02]}
+{"kata": "fog", "pilihan": ["kabut", "tebal"], "skor": [9.48, 8.39]}
+{"kata": "mouldy", "pilihan": ["berjamur", "rotinya"], "skor": [9.89, 8.39]}
+{"kata": "flames", "pilihan": ["terbakar", "api"], "skor": [7.29, 6.31]}
+{"kata": "kyiv", "pilihan": ["ukraina", "adalah"], "skor": [8.18, 3.51]}
+{"kata": "hidden", "pilihan": ["tersembunyi", "balik"], "skor": [9.2, 6.42]}
+{"kata": "kittens", "pilihan": ["melindungi", "anaknya", "kucing", "anak"], "skor": [7.64, 6.73, 5.31, 4.49]}
+{"kata": "crows", "pilihan": ["berkokok", "kukuruyuk", "jantan", "ayam"], "skor": [9.89, 9.2, 8.64, 7.59]}
+{"kata": "independence", "pilihan": ["kemerdekaannya"], "skor": [9.48]}
+{"kata": "compensation", "pilihan": ["kompensasinya", "nih", "bakal", "gila"], "skor": [9.89, 7.54, 7.49, 6.32]}
+{"kata": "examined", "pilihan": ["dan"], "skor": [3.24]}
+{"kata": "prescribed", "pilihan": ["meresepkannya", "obat", "dokter"], "skor": [9.48, 6.59, 5.27]}
+{"kata": "lured", "pilihan": ["dalam"], "skor": [3.7]}
+{"kata": "political", "pilihan": ["suaka", "pengungsi", "kedutaan", "politik"], "skor": [9.89, 8.97, 8.79, 8.64]}
+{"kata": "asylum", "pilihan": ["suaka", "pengungsi", "kedutaan", "politik"], "skor": [9.89, 8.97, 8.79, 8.64]}
+{"kata": "superior", "pilihan": ["lebih"], "skor": [3.95]}
+{"kata": "army", "pilihan": ["pasukan", "musuh", "tentara", "telah"], "skor": [8.97, 7.36, 7.27, 3.64]}
+{"kata": "machines", "pilihan": ["mesin"], "skor": [7.4]}
+{"kata": "mysteriously", "pilihan": ["misterius", "secara"], "skor": [9.2, 6.32]}
+{"kata": "dripping", "pilihan": ["kerannya", "bocor"], "skor": [9.48, 8.79]}
+{"kata": "faucet", "pilihan": ["kerannya", "bocor", "keran", "membuka"], "skor": [8.79, 8.1, 7.94, 5.98]}
+{"kata": "fireman", "pilihan": ["pemadam", "petugas"], "skor": [9.89, 8.39]}
+{"kata": "losses", "pilihan": ["kerugian"], "skor": [9.08]}
+{"kata": "flood", "pilihan": ["banjir"], "skor": [9.2]}
+{"kata": "slippery", "pilihan": ["licin"], "skor": [9.48]}
+{"kata": "collector", "pilihan": ["sampah"], "skor": [7.94]}
+{"kata": "seized", "pilihan": ["dan"], "skor": [3.65]}
+{"kata": "imposed", "pilihan": ["pajak", "pada"], "skor": [7.69, 4.25]}
+{"kata": "transported", "pilihan": ["ke"], "skor": [3.37]}
+{"kata": "sickle", "pilihan": ["melambangkan", "komunisme", "arit", "palu"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "hammer", "pilihan": ["melambangkan", "komunisme", "arit", "palu"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "communism", "pilihan": ["melambangkan", "komunisme", "arit", "palu"], "skor": [9.89, 9.89, 9.89, 9.48]}
+{"kata": "household", "pilihan": ["mereka"], "skor": [3.84]}
+{"kata": "hummingbird", "pilihan": ["kolibri", "terkecil", "burung", "dunia"], "skor": [9.89, 9.2, 6.36, 5.56]}
+{"kata": "hut", "pilihan": ["gubuk"], "skor": [9.89]}
+{"kata": "irresponsible", "pilihan": ["bertanggung", "jawab"], "skor": [7.94, 7.21]}
+{"kata": "wool", "pilihan": ["buta"], "skor": [6.33]}
+{"kata": "becomes", "pilihan": ["menjadi"], "skor": [4.87]}
+{"kata": "laws", "pilihan": ["peraturan", "lintas", "lalu"], "skor": [6.18, 6.0, 4.54]}
+{"kata": "carnivorous", "pilihan": ["singa", "binatang", "adalah"], "skor": [7.69, 6.94, 3.51]}
+{"kata": "broadcast", "pilihan": ["berita"], "skor": [7.29]}
+{"kata": "confessed", "pilihan": ["mengaku"], "skor": [7.87]}
+{"kata": "the man", "pilihan": ["gerakan", "mencurigakan", "aneh", "pria"], "skor": [9.2, 7.81, 6.18, 5.96]}
+{"kata": "movements", "pilihan": ["gerakan", "mencurigakan", "aneh", "pria"], "skor": [9.2, 7.81, 6.18, 5.96]}
+{"kata": "mayor", "pilihan": ["walikota"], "skor": [9.48]}
+{"kata": "explosion", "pilihan": ["ledakan"], "skor": [9.89]}
+{"kata": "damaged", "pilihan": ["mengalami"], "skor": [6.56]}
+{"kata": "navy", "pilihan": ["laut"], "skor": [6.82]}
+{"kata": "departs", "pilihan": ["pukul"], "skor": [5.65]}
+{"kata": "shirts", "pilihan": ["datangnya", "kaus", "baju", "mengenakan"], "skor": [8.28, 6.89, 6.08, 5.95]}
+{"kata": "showing", "pilihan": ["tanda", "menunjukkan"], "skor": [6.49, 6.49]}
+{"kata": "practically", "pilihan": ["hampir"], "skor": [5.19]}
+{"kata": "executed", "pilihan": ["dieksekusi", "subuh", "mati", "saat"], "skor": [9.2, 7.94, 4.67, 4.49]}
+{"kata": "completed", "pilihan": ["selesai"], "skor": [5.46]}
+{"kata": "rainforests", "pilihan": ["hutan", "hujan"], "skor": [7.21, 5.21]}
+{"kata": "organizations", "pilihan": ["keagamaan", "dukungan", "pengungsi", "organisasi"], "skor": [9.89, 9.48, 8.97, 8.97]}
+{"kata": "negative", "pilihan": ["negatif"], "skor": [9.48]}
+{"kata": "rhinoceros", "pilihan": ["badak"], "skor": [7.81]}
+{"kata": "natives", "pilihan": ["pribumi"], "skor": [9.89]}
+{"kata": "horizon", "pilihan": ["cakrawala", "ujung"], "skor": [9.89, 8.97]}
+{"kata": "transports", "pilihan": ["mengangkut", "mentah", "bahan", "indonesia"], "skor": [9.89, 7.87, 7.87, 6.47]}
+{"kata": "shoppers", "pilihan": ["mengantre", "para"], "skor": [9.89, 6.04]}
+{"kata": "queue", "pilihan": ["mengantre", "para"], "skor": [9.2, 5.35]}
+{"kata": "darker", "pilihan": ["langitnya", "semakin", "gelap", "dan"], "skor": [8.1, 6.94, 6.71, 3.65]}
+{"kata": "overcast", "pilihan": ["mendung", "langitnya", "menjadi"], "skor": [8.23, 7.69, 4.47]}
+{"kata": "reminded", "pilihan": ["teringat", "melihat"], "skor": [8.57, 4.11]}
+{"kata": "surrounding", "pilihan": ["mengelilingi"], "skor": [8.39]}
+{"kata": "brighter", "pilihan": ["ketimbang", "wanita", "pria", "lebih"], "skor": [6.31, 5.66, 5.55, 3.95]}
+{"kata": "caucasian", "pilihan": ["tersangkanya"], "skor": [9.89]}
+{"kata": "assembled", "pilihan": ["mengumpulkan"], "skor": [8.39]}
+{"kata": "belarusian", "pilihan": ["belarus", "teks", "diterjemahkan", "bahasa"], "skor": [9.2, 8.64, 7.54, 3.93]}
+{"kata": "cases", "pilihan": ["perkara", "terkait", "dua"], "skor": [9.48, 8.57, 4.56]}
+{"kata": "related", "pilihan": ["perkara", "terkait", "dua"], "skor": [9.48, 8.57, 4.56]}
+{"kata": "galaxies", "pilihan": ["galaksi", "semesta", "alam"], "skor": [8.28, 8.02, 7.64]}
+{"kata": "victim", "pilihan": ["korban"], "skor": [9.48]}
+{"kata": "graffiti", "pilihan": ["grafiti", "dindingnya", "tertutupi"], "skor": [9.89, 9.48, 8.5]}
+{"kata": "unpredictable", "pilihan": ["sangat"], "skor": [3.95]}
+{"kata": "calmed", "pilihan": ["tiupan", "anginnya", "pelan", "semakin"], "skor": [8.64, 8.02, 7.15, 6.94]}
+{"kata": "revolve", "pilihan": ["mengelilingimu", "berputar", "dunia"], "skor": [9.89, 8.64, 5.56]}
+{"kata": "healed", "pilihan": ["lukanya", "sembuh", "belum", "masih"], "skor": [8.28, 7.75, 4.64, 4.58]}
+{"kata": "rejected", "pilihan": ["mereka"], "skor": [3.84]}
+{"kata": "pagodas", "pilihan": ["pagoda", "banyak", "sini"], "skor": [9.89, 4.23, 4.2]}
+{"kata": "airlines", "pilihan": ["maskapai", "penerbangan", "banyak"], "skor": [9.48, 7.61, 3.83]}
+{"kata": "bacteria", "pilihan": ["bakteri"], "skor": [9.48]}
+{"kata": "knives", "pilihan": ["pisaunya"], "skor": [8.5]}
+{"kata": "tables", "pilihan": ["meja", "kamar", "dalam"], "skor": [5.52, 5.49, 3.7]}
+{"kata": "rowboat", "pilihan": ["dayung", "perahu"], "skor": [9.48, 8.79]}
+{"kata": "viruses", "pilihan": ["virus"], "skor": [8.28]}
+{"kata": "messenger", "pilihan": ["utusan", "muhammad", "allah", "tiada"], "skor": [9.89, 8.97, 7.94, 7.54]}
+{"kata": "limit", "pilihan": ["batasan"], "skor": [9.2]}
+{"kata": "passengers", "pilihan": ["penumpang", "pesawat"], "skor": [9.08, 5.67]}
+{"kata": "radios", "pilihan": ["radio", "saat", "pada"], "skor": [7.29, 5.18, 4.25]}
+{"kata": "accounting", "pilihan": ["hitam", "sama"], "skor": [5.77, 4.57]}
+{"kata": "infinite", "pilihan": ["terbatas", "diragukan", "semesta", "alam"], "skor": [8.23, 8.1, 7.61, 7.23]}
+{"kata": "poison", "pilihan": ["beracun", "ikan"], "skor": [7.87, 5.5]}
+{"kata": "specifically", "pilihan": ["didesain", "khusus", "apartemen", "keluarga"], "skor": [9.89, 9.48, 7.36, 6.94]}
+{"kata": "accused", "pilihan": ["menuduh", "mereka"], "skor": [8.79, 3.44]}
+{"kata": "praying", "pilihan": ["berdoa", "sedang", "mereka"], "skor": [8.5, 3.89, 3.84]}
+{"kata": "vegetarians", "pilihan": ["vegetarian", "mereka"], "skor": [9.2, 3.84]}
+{"kata": "giraffe", "pilihan": ["jerapah"], "skor": [8.79]}
+{"kata": "handcuffed", "pilihan": ["memborgol", "diborgol"], "skor": [9.2, 8.79]}
+{"kata": "bills", "pilihan": ["membayar"], "skor": [6.73]}
+{"kata": "wheelchair", "pilihan": ["roda", "kursi"], "skor": [9.89, 6.84]}
+{"kata": "tube", "pilihan": ["tanah", "bawah", "kereta", "mereka"], "skor": [7.0, 5.95, 5.79, 3.84]}
+{"kata": "xenophobia", "pilihan": ["xenofobia"], "skor": [9.89]}
+{"kata": "victorious", "pilihan": ["menang"], "skor": [6.42]}
+{"kata": "interrogating", "pilihan": ["mereka"], "skor": [3.84]}
+{"kata": "herbivore", "pilihan": ["hewan"], "skor": [6.57]}
+{"kata": "kilogram", "pilihan": ["kilogram", "satu", "buku"], "skor": [8.5, 4.74, 4.51]}
+{"kata": "briefcase", "pilihan": ["tas"], "skor": [6.89]}
+{"kata": "usage", "pilihan": ["kasar", "digunakan", "pasti", "cara"], "skor": [8.18, 6.67, 5.72, 5.64]}
+{"kata": "adaptation", "pilihan": ["novel", "film"], "skor": [6.75, 5.9]}
+{"kata": "scorpion", "pilihan": ["kalajengking"], "skor": [9.48]}
+{"kata": "credible", "pilihan": ["dipercaya", "dapat"], "skor": [8.02, 5.03]}
+{"kata": "hypothesis", "pilihan": ["sebuah"], "skor": [4.71]}
+{"kata": "drill", "pilihan": ["bor", "latihan", "bukan"], "skor": [8.79, 8.1, 4.24]}
+{"kata": "turtle", "pilihan": ["kura"], "skor": [8.64]}
+{"kata": "straw", "pilihan": ["terakhir"], "skor": [6.0]}
+{"kata": "excessively", "pilihan": ["pemeran", "peka", "utama", "terlalu"], "skor": [9.48, 8.64, 7.69, 5.02]}
+{"kata": "bores", "pilihan": ["novel"], "skor": [6.75]}
+{"kata": "stinks", "pilihan": ["bau"], "skor": [7.18]}
+{"kata": "dos", "pilihan": ["mode", "dos", "dijalankan", "program"], "skor": [9.89, 9.89, 9.2, 8.18]}
+{"kata": "mode", "pilihan": ["mode", "dos", "dijalankan", "program"], "skor": [9.89, 9.89, 9.2, 8.18]}
+{"kata": "capabilities", "pilihan": ["mengunggah", "mengunduh", "program", "kemampuan"], "skor": [9.48, 8.97, 8.18, 7.81]}
+{"kata": "uploading", "pilihan": ["mengunggah", "mengunduh", "program", "kemampuan"], "skor": [9.48, 8.97, 8.18, 7.81]}
+{"kata": "conditioning", "pilihan": ["ac", "ruangan"], "skor": [8.79, 5.97]}
+{"kata": "tense", "pilihan": ["bentuk", "kalimat", "waktu", "sekarang"], "skor": [7.78, 5.78, 4.39, 4.15]}
+{"kata": "generated", "pilihan": ["dibuat", "kalimat", "oleh"], "skor": [7.18, 5.78, 5.38]}
+{"kata": "derived", "pilihan": ["berasal", "kata", "dari", "bahasa"], "skor": [6.17, 5.11, 3.72, 3.53]}
+{"kata": "weaponry", "pilihan": ["persenjataan", "berdaya", "kita", "dengan"], "skor": [9.89, 9.2, 3.48, 3.36]}
+{"kata": "edison", "pilihan": ["edison", "thomas", "menciptakan", "lampu"], "skor": [9.89, 8.79, 8.5, 7.32]}
+{"kata": "reject", "pilihan": ["menolak"], "skor": [6.63]}
+{"kata": "convicted", "pilihan": ["dinyatakan", "bersalah"], "skor": [8.39, 6.26]}
+{"kata": "tinned", "pilihan": ["sausnya", "kemasan", "kaleng", "enak"], "skor": [9.89, 9.89, 8.97, 6.1]}
+{"kata": "dipping", "pilihan": ["sausnya", "kemasan", "kaleng", "enak"], "skor": [9.89, 9.89, 8.97, 6.1]}
+{"kata": "sauce", "pilihan": ["sausnya", "kemasan", "kaleng", "enak"], "skor": [9.48, 9.48, 8.57, 5.7]}
+{"kata": "tiziri", "pilihan": ["tiziri"], "skor": [9.89]}
+{"kata": "err", "pilihan": ["manusiawi", "ilahi", "memaafkan", "berbuat"], "skor": [9.48, 9.48, 7.87, 7.4]}
+{"kata": "divine", "pilihan": ["manusiawi", "ilahi", "memaafkan", "berbuat"], "skor": [9.89, 9.89, 8.28, 7.81]}
+{"kata": "2nd", "pilihan": ["januari", "tanggal", "sekarang"], "skor": [8.18, 6.35, 4.56]}
+{"kata": "twelfth", "pilihan": ["agustus", "tanggal", "hari"], "skor": [8.79, 6.35, 4.08]}
+{"kata": "celsius", "pilihan": ["suhu"], "skor": [7.59]}
+{"kata": "c.", "pilihan": ["suhu", "hari"], "skor": [7.59, 4.08]}
+{"kata": "defeated", "pilihan": ["kekalahannya", "mengakui", "tadi"], "skor": [9.48, 7.18, 5.49]}
+{"kata": "complain", "pilihan": ["mengeluh"], "skor": [7.78]}
+{"kata": "rescued", "pilihan": ["diselamatkan", "menyelamatkan"], "skor": [8.28, 6.89]}
+{"kata": "bulletin", "pilihan": ["setiap"], "skor": [5.32]}
+{"kata": "graduation", "pilihan": ["mary"], "skor": [3.51]}
+{"kata": "loudly", "pilihan": ["sekeras", "usah", "kok", "dengar"], "skor": [8.28, 7.49, 6.36, 6.31]}
+{"kata": "begged", "pilihan": ["mary", "untuk"], "skor": [3.92, 3.62]}
+{"kata": "chased", "pilihan": ["mengejar", "mary"], "skor": [8.39, 3.92]}
+{"kata": "clicked", "pilihan": ["mematikan", "lampunya"], "skor": [6.62, 6.49]}
+{"kata": "excitement", "pilihan": ["antusiasmenya", "menyembunyikan", "mampu"], "skor": [9.89, 7.25, 6.56]}
+{"kata": "mule", "pilihan": ["bagal"], "skor": [9.89]}
+{"kata": "touched", "pilihan": ["menyentuh"], "skor": [7.69]}
+{"kata": "folding", "pilihan": ["melipat"], "skor": [9.89]}
+{"kata": "fatter", "pilihan": ["bertambah", "gemuk"], "skor": [8.18, 7.54]}
+{"kata": "acquaintances", "pilihan": ["banyak"], "skor": [4.23]}
+{"kata": "insulted", "pilihan": ["menghinaku"], "skor": [9.2]}
+{"kata": "wavy", "pilihan": ["bergelombang", "rambut"], "skor": [9.48, 7.18]}
+{"kata": "briton", "pilihan": ["inggris", "orang"], "skor": [5.11, 3.69]}
+{"kata": "programmer", "pilihan": ["pemrogram", "komputer", "seorang", "adalah"], "skor": [9.89, 7.21, 4.52, 3.51]}
+{"kata": "guitarist", "pilihan": ["bukan"], "skor": [4.24]}
+{"kata": "traveler", "pilihan": ["penjelajah", "waktu", "seorang"], "skor": [9.2, 4.8, 4.52]}
+{"kata": "entrepreneur", "pilihan": ["seorang", "adalah"], "skor": [4.52, 3.51]}
+{"kata": "beating", "pilihan": ["memukuli", "mary"], "skor": [8.79, 3.22]}
+{"kata": "cleverer", "pilihan": ["cerdas", "ketimbang", "wanita", "pria"], "skor": [7.23, 6.31, 5.66, 5.55]}
+{"kata": "cutting", "pilihan": ["kukunya", "dipotong", "rambutmu", "memotong"], "skor": [8.97, 8.06, 6.89, 6.53]}
+{"kata": "attic", "pilihan": ["loteng"], "skor": [9.89]}
+{"kata": "mountaineering", "pilihan": ["pendakian", "gunung", "pada"], "skor": [9.48, 6.16, 4.25]}
+{"kata": "mentally", "pilihan": ["mental"], "skor": [9.89]}
+{"kata": "peeling", "pilihan": ["mengupasi", "kentangnya", "kentang", "sedang"], "skor": [9.89, 9.48, 8.97, 3.89]}
+{"kata": "resting", "pilihan": ["beristirahat", "pohon", "bawah", "sedang"], "skor": [7.94, 6.32, 5.95, 3.89]}
+{"kata": "strict", "pilihan": ["keras"], "skor": [6.15]}
+{"kata": "sweeping", "pilihan": ["menyapu", "lantai"], "skor": [9.2, 6.46]}
+{"kata": "newest", "pilihan": ["terbaru", "anggota", "tim"], "skor": [8.18, 7.4, 7.25]}
+{"kata": "tidying", "pilihan": ["merapikan", "kamarnya", "sedang"], "skor": [9.2, 7.32, 3.89]}
+{"kata": "wicked", "pilihan": ["jahat"], "skor": [7.87]}
+{"kata": "slapped", "pilihan": ["menampar", "mary"], "skor": [9.48, 3.51]}
+{"kata": "lacks", "pilihan": ["percaya", "diri"], "skor": [5.13, 4.91]}
+{"kata": "laid", "pilihan": ["meletakkan", "meja", "atas"], "skor": [7.29, 5.52, 4.91]}
+{"kata": "aeroplanes", "pilihan": ["kertas", "pesawat", "membuat", "suka"], "skor": [6.8, 6.07, 5.46, 3.86]}
+{"kata": "patiently", "pilihan": ["sabar", "mendengarkan", "mary", "dengan"], "skor": [8.1, 6.35, 3.92, 3.36]}
+{"kata": "bewildered", "pilihan": ["bimbang", "terlihat"], "skor": [9.48, 4.93]}
+{"kata": "dumbfounded", "pilihan": ["tercengang"], "skor": [8.97]}
+{"kata": "lowered", "pilihan": ["suaranya"], "skor": [7.64]}
+{"kata": "apology", "pilihan": ["meminta", "maaf"], "skor": [5.96, 5.06]}
+{"kata": "homesick", "pilihan": ["rindu", "mungkin", "rumah"], "skor": [7.81, 4.93, 4.33]}
+{"kata": "mumbled", "pilihan": ["bergumam"], "skor": [8.97]}
+{"kata": "mumbles", "pilihan": ["bergumam"], "skor": [8.97]}
+{"kata": "scratches", "pilihan": ["menggaruk"], "skor": [9.2]}
+{"kata": "bothering", "pilihan": ["khawatirkan", "sedang"], "skor": [7.06, 3.2]}
+{"kata": "preferred", "pilihan": ["ditakuti", "daripada", "lebih", "suka"], "skor": [9.08, 4.85, 3.54, 3.46]}
+{"kata": "feared", "pilihan": ["ditakuti", "daripada", "lebih"], "skor": [8.79, 4.57, 3.26]}
+{"kata": "rolled", "pilihan": ["pemanggang", "potong", "dapur", "roti"], "skor": [8.57, 6.57, 6.0, 5.77]}
+{"kata": "shuffled", "pilihan": ["pemanggang", "potong", "dapur", "roti"], "skor": [9.48, 7.49, 6.92, 6.69]}
+{"kata": "toaster", "pilihan": ["pemanggang", "potong", "dapur", "roti"], "skor": [9.48, 7.49, 6.92, 6.69]}
+{"kata": "expert", "pilihan": ["ahlinya"], "skor": [9.48]}
+{"kata": "canteen", "pilihan": ["kantin", "sendirian", "duduk"], "skor": [8.23, 5.87, 5.23]}
+{"kata": "solved", "pilihan": ["menyelesaikan"], "skor": [6.56]}
+{"kata": "stabbed", "pilihan": ["kali", "tiga"], "skor": [5.07, 4.58]}
+{"kata": "suggests", "pilihan": ["menyarankan", "agar", "menunggu", "sini"], "skor": [7.81, 6.69, 5.28, 4.2]}
+{"kata": "otherwise", "pilihan": ["berpikiran"], "skor": [8.79]}
+{"kata": "tripped", "pilihan": ["tersandung"], "skor": [9.48]}
+{"kata": "vet", "pilihan": ["hewan", "dokter", "menjadi", "ingin"], "skor": [6.57, 5.68, 4.87, 3.72]}
+{"kata": "elated", "pilihan": ["merasa"], "skor": [5.42]}
+{"kata": "seventh", "pilihan": ["tanggal"], "skor": [5.94]}
+{"kata": "wiped", "pilihan": ["mengelap"], "skor": [9.48]}
+{"kata": "worsened", "pilihan": ["memburuk", "kondisi"], "skor": [8.79, 8.18]}
+{"kata": "payday", "pilihan": ["gajian", "besok", "hari"], "skor": [9.48, 5.1, 4.08]}
+{"kata": "divided", "pilihan": ["teguh", "bersatu", "runtuh", "bercerai"], "skor": [8.97, 8.57, 8.28, 7.59]}
+{"kata": "ursa", "pilihan": ["ursa", "rasi", "utara", "bintang"], "skor": [9.89, 8.1, 7.75, 6.89]}
+{"kata": "successfully", "pilihan": ["vikings", "prob", "permukaan", "antariksa"], "skor": [9.48, 9.48, 8.39, 8.23]}
+{"kata": "waiter", "pilihan": ["pelayan", "air"], "skor": [8.23, 4.82]}
+{"kata": "romantic", "pilihan": ["romantis"], "skor": [9.89]}
+{"kata": "wars", "pilihan": ["perang"], "skor": [6.84]}
+{"kata": "f.", "pilihan": ["mendidih", "suhu", "air", "pada"], "skor": [8.28, 7.59, 5.23, 4.25]}
+{"kata": "bonus", "pilihan": ["natal", "mendapat", "semua", "kami"], "skor": [7.75, 6.35, 4.36, 3.7]}
+{"kata": "omelette", "pilihan": ["telur", "tanpa", "membuat", "bisa"], "skor": [6.84, 5.75, 5.46, 3.26]}
+{"kata": "criticized", "pilihan": ["perilakunya", "atas", "kami"], "skor": [8.64, 5.32, 3.7]}
+{"kata": "cultivate", "pilihan": ["padi", "kami"], "skor": [8.64, 3.7]}
+{"kata": "hakone", "pilihan": ["hakone", "berkendara", "minggu", "lalu"], "skor": [9.89, 8.79, 5.86, 5.24]}
+{"kata": "abide", "pilihan": ["peraturan", "kita", "harus"], "skor": [6.46, 3.48, 3.47]}
+{"kata": "regulations", "pilihan": ["mematuhi", "peraturan", "harus", "kita"], "skor": [7.36, 6.87, 3.88, 3.48]}
+{"kata": "conform", "pilihan": ["mematuhi", "harus"], "skor": [7.36, 3.88]}
+{"kata": "signals", "pilihan": ["rambu", "memperhatikan", "lintas", "lalu"], "skor": [9.2, 7.69, 6.69, 5.24]}
+{"kata": "mustn", "pilihan": ["percuma", "energi", "buang", "membuang"], "skor": [8.97, 8.28, 6.83, 6.78]}
+{"kata": "announcement", "pilihan": ["pengumuman", "memperhatikan", "seharusnya", "benar"], "skor": [9.2, 7.69, 5.98, 4.47]}
+{"kata": "toshi", "pilihan": ["toshi", "biasanya", "kami"], "skor": [9.89, 6.21, 3.7]}
+{"kata": "liars", "pilihan": ["pembohong"], "skor": [7.36]}
+{"kata": "cardiologists", "pilihan": ["jantung", "ahli", "kami"], "skor": [7.59, 7.4, 3.7]}
+{"kata": "searching", "pilihan": ["mencari"], "skor": [6.13]}
+{"kata": "san francisco", "pilihan": ["san"], "skor": [9.89]}
+{"kata": "punishing", "pilihan": ["menghukum", "mereka", "kau"], "skor": [9.89, 3.84, 3.8]}
+{"kata": "sovietologist", "pilihan": ["sovietolog", "dipelajari", "apakah"], "skor": [9.89, 8.1, 3.59]}
+{"kata": "finds", "pilihan": ["mengetahuinya", "istriku", "senang"], "skor": [7.47, 7.47, 5.01]}
+{"kata": "sabi", "pilihan": ["wabi", "sabi"], "skor": [9.89, 9.89]}
+{"kata": "wabi", "pilihan": ["wabi", "sabi"], "skor": [9.89, 9.89]}
+{"kata": "wage", "pilihan": ["upah", "minimum", "berapa"], "skor": [9.48, 9.2, 4.51]}
+{"kata": "astrological", "pilihan": ["zodiakmu"], "skor": [8.64]}
+{"kata": "destination", "pilihan": ["tujuanmu", "menuju", "mana", "ke"], "skor": [8.28, 6.0, 4.11, 3.37]}
+{"kata": "status", "pilihan": ["status", "perkawinanmu"], "skor": [9.89, 9.89]}
+{"kata": "marital", "pilihan": ["status", "perkawinanmu"], "skor": [9.89, 9.89]}
+{"kata": "occupation", "pilihan": ["pekerjaan"], "skor": [5.08]}
+{"kata": "reaction", "pilihan": ["bagaimana"], "skor": [4.55]}
+{"kata": "resolution", "pilihan": ["resolusi", "layarnya", "berapa"], "skor": [9.89, 9.48, 4.51]}
+{"kata": "scariest", "pilihan": ["menakutkan", "hal", "pernah"], "skor": [8.64, 4.73, 4.35]}
+{"kata": "zodiac", "pilihan": ["zodiakmu"], "skor": [8.64]}
+{"kata": "takoyaki", "pilihan": ["takoyaki", "lauknya", "hah", "pakai"], "skor": [9.89, 9.89, 9.89, 6.89]}
+{"kata": "gallery", "pilihan": ["galeri", "seni"], "skor": [9.89, 7.59]}
+{"kata": "karen", "pilihan": ["karen", "mana", "dari"], "skor": [9.89, 4.11, 3.72]}
+{"kata": "where are you from", "pilihan": ["karen", "asalmu", "dari", "mana"], "skor": [8.97, 7.87, 3.72, 3.89]}
+{"kata": "terminal", "pilihan": ["busnya", "mana"], "skor": [7.45, 4.11]}
+{"kata": "midwife", "pilihan": ["bidannya", "mana"], "skor": [9.48, 3.71]}
+{"kata": "backpack", "pilihan": ["ranselmu", "mana"], "skor": [9.48, 3.71]}
+{"kata": "mommy", "pilihan": ["mama", "mana"], "skor": [8.18, 4.11]}
+{"kata": "catching", "pilihan": ["kereta", "mana"], "skor": [5.79, 4.11]}
+{"kata": "beatles", "pilihan": ["beatles", "the", "anggota", "siapa"], "skor": [9.89, 8.79, 7.4, 4.43]}
+{"kata": "stinging", "pilihan": ["menyengat", "lebah", "setelah", "mengapa"], "skor": [9.89, 8.79, 5.76, 5.53]}
+{"kata": "william", "pilihan": ["william"], "skor": [9.89]}
+{"kata": "wooden", "pilihan": ["kayu", "kursi", "mahal"], "skor": [7.75, 6.84, 6.1]}
+{"kata": "luggage", "pilihan": ["anda"], "skor": [3.29]}
+{"kata": "shutting", "pilihan": ["keberatan", "menutup", "pintunya", "anda"], "skor": [7.18, 6.65, 5.87, 3.29]}
+{"kata": "excused", "pilihan": ["bebas"], "skor": [6.89]}
+{"kata": "shape", "pilihan": ["kondisi", "berada", "daripada", "baik"], "skor": [7.49, 5.06, 4.57, 3.81]}
+{"kata": "mere", "pilihan": ["kecil", "seorang", "anak", "bukan"], "skor": [4.87, 3.83, 3.8, 3.55]}
+{"kata": "courageous", "pilihan": ["berani", "sekali"], "skor": [7.87, 4.72]}
+{"kata": "respected", "pilihan": ["dihormati", "oleh", "semua", "anda"], "skor": [8.23, 5.38, 3.95, 3.29]}
+{"kata": "leaf", "pilihan": ["daun", "rambutmu"], "skor": [8.5, 7.12]}
+{"kata": "fulfill", "pilihan": ["tugasmu", "melaksanakan", "harus", "kau"], "skor": [8.57, 8.39, 3.88, 3.8]}
+{"kata": "perform", "pilihan": ["harus"], "skor": [3.47]}
+{"kata": "employer", "pilihan": ["majikan", "konferensi", "mantan", "sebuah"], "skor": [9.48, 8.79, 8.57, 4.3]}
+{"kata": "significantly", "pilihan": ["peningkatan", "inggrismu", "mengalami", "banyak"], "skor": [8.79, 8.79, 7.25, 4.23]}
+{"kata": "sis", "pilihan": ["kakakmu"], "skor": [8.5]}
+{"kata": "settings", "pilihan": ["pengaturan", "telah", "anda"], "skor": [9.89, 4.56, 3.7]}
+{"kata": "yuck", "pilihan": ["ih"], "skor": [8.79]}
+{"kata": "champion", "pilihan": ["ziri", "seorang"], "skor": [6.15, 4.12]}
+{"kata": "tigzirt", "pilihan": ["tigzirt", "ziri"], "skor": [9.89, 6.56]}

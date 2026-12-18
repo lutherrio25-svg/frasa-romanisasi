@@ -930,7 +930,7 @@ _KONTEKS = []          # kata terakhir yang sudah diterjemahkan (utk bigram)
 # === WSD kolokasi-pmi [laboratorium/mesin/kolokasi-pmi-<kode>.jsonl] =========
 # HANYA jalur multi-kandidat; exact-match / arti bank / gloss tak tersentuh.
 # Loader lazy + try/except: file hilang atau kosong -> perilaku lama utuh.
-_PMI_MIN = 7.0        # [tuning WSD 2026-12-16] ambang PMI (skala log) utk WSD
+_PMI_MIN = 3.2        # [tuning WSD 2026-12-18] ambang PMI (skala log) utk WSD [7.0 -> 3.2]
 _WIN = [[], -1]         # (tokens sumber, indeks) -> jendela +/-2 utk WSD
 _KOLOK = {}
 
@@ -1077,8 +1077,8 @@ def _wsd(kode, kunci_kata, kand):
     jendela +/-2 token yang cocok dengan kunci kolokasi ['kata'+'tetangga'] ->
     pilih 'pilihan' ber-PMI tertinggi yang cocok dengan kandidat. None =
     perilaku lama (_rank_kand) utuh."""
-    if os.environ.get("FRASA_WSD") != "1":   # DEFAULT OFF [pola uroman FRASA_UROMAN]
-        return None                          # flip WSD meleset: prec 0,453->0,445
+    if os.environ.get("FRASA_WSD") == "0":   # DEFAULT ON [tuning 2026-12-18]; env '0' mematikan
+        return None
     if len(kand) <= 1:
         return None
     toks, i = _WIN
@@ -3054,7 +3054,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     titik.append((len(kata), opsi[:4]))
             # id: kata ASLI = maknanya sendiri; kolom Arti utk variasi gaya saja
             _pilih_an = k if (kode == "id" and target == "id" and k) else \
-                ((not punya_utuh and _wsd(kode, k, opsi)) or opsi[0])
+                (_wsd(kode, k, opsi) or opsi[0])   # WSD tetap jalan walau punya_utuh
+            # bila kata polisemi [>1 kandidat] [_wsd sendiri bila <=1 kandidat]
             kata.append((g or "lain", _pilih_an))
             # KOLOKASI ID [rumah sakit, terima kasih, ...] tak boleh diubah
             # sinonim variasi ['rumah sakit' jangan jadi 'kediaman sakit']

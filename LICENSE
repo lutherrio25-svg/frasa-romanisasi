@@ -200,3 +200,33 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+------------------------------------------------------------------------------
+KEBIJAKAN LISENSI DUAL-TIER (berlaku untuk repo frasa)
+------------------------------------------------------------------------------
+
+1. KODE (mesin/, runner, alat/) = Apache-2.0 murni — lisensi Apache License
+   Version 2.0 di atas, tanpa lapisan tambahan.
+
+2. DATA (kamus/ dan data turunan) = DUAL-TIER:
+
+   a. TIER LITE — 100% permissive (tanpa ShareAlike):
+      - PanLex ........................ CC0 1.0
+      - ALT (Asian Language Treebank) . CC BY 4.0
+      - Tatoeba ........................ CC BY 2.0 FR
+      - Wordnet ........................ MIT
+      Isi tier: 07-terverifikasi/ · frasa-* · ngram-ringkas · label-* di
+      00-karakter & 04-tata-bahasa · romanisasi (data).
+
+   b. TIER FULL — menyertakan materi CC BY-SA:
+      - JMdict ......................... CC BY-SA
+      - Wiktionary .................... CC BY-SA
+      - NIKL .......................... CC BY-SA
+      Isi tier: padanan-kandidat-* · kamus-luar-* · 01-kata/ ·
+      05 inventaris-* · ngram penuh, plus seluruh tier lite.
+      SAH untuk penggunaan komersial dengan atribusi + ShareAlike untuk
+      data kamus yang dimodifikasi.
+
+3. Label lisensi per berkas dicatat di manifest_data.json (root). Berkas
+   yang sumbernya belum terpetakan ditandai "perlu-verifikasi" — tidak
+   diasumsikan lisensinya.

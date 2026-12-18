@@ -1,0 +1,156 @@
+### tail explore2
+ P4 ANGKA README     : klaim README tiap lapis = angka disk
+
+Keluar: laporan hijau/merah per properti. Dipakai: python alat/uji_tahap7.py"""
+import io, os, re, json, glob, unicodedata
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def nkey(w):
+    w = unicodedata.normalize("NFKD", w.strip().lower())
+    w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
+ROW01 = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
+ROW07 = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
+NAMA = ["burmese","chinese","english","indonesian","japanese","khmer","korean",
+        "lao","malay","russian","tagalog","tetum","thai","vietnamese"]
+gagal = []
+== finalisasi_bench12.py
+# -*- coding: utf-8 -*-
+"""Finalisasi: baca log bench 2 mode -> pesan commit -> git commit -F (tanpa push)."""
+import io, os, re, subprocess
+R = "C:/Users/STAR Corps/Documents/frasa"
+def total(path):
+    for ln in reversed(io.open(path, encoding="utf-8", errors="ignore").read().splitlines()):
+        if ln.startswith("TOTAL"):
+            return ln.strip()
+    return "?"
+def agregat(path):
+    rc = pc = 0.0; n = 0; per = {}
+    for ln in io.open(path, encoding="utf-8", errors="ignore"):
+        m = re.match(r"^\[(\w+)\] sumber", ln)
+        if m: k = m.group(1)
+        mm = re.search(r"\(recall ([\d.]+) prec ([\d.]+)\)", ln)
+        if mm:
+            r_, p_ = float(mm.group(1)), float(mm.group(2))
+            rc += r_; pc += p_; n += 1
+            a = per.setdefault(k, [0.0, 0])
+            a[0] += (r_ + p_) / 2; a[1] += 1
+    return rc / n, pc / n, n, {k: round(v[0] / v[1], 3) for k, v in per.items()}
+t8 = total(os.path.join(R, "hasil", "bench-kamus", "uji-terjemahan.log"))
+t12 = total(os.path.join(R, "hasil", "bench-kamus", "uji-terjemahan-semua.log"))
+r8, p8, n8, per8 = agregat(os.path.join(R, "hasil", "bench-kamus", "uji-terjemahan.log"))
+r12, p12, n12, per12 = agregat(os.path.join(R, "hasil", "bench-kamus", "uji-terjemahan-semua.log"))
+#### how bench counts: grep neto/0,540/prec
+---
+alat/uji_e2e.py:4:Cakupan: kompilasi semua kode · fungsi mesin (romanisasi 12 bahasa + terjemahan 8)
+alat/uji_e2e.py:154:cek("romanisasi (8 bahasa + Latin utuh)", t_romanisasi)
+alat/uji_terjemahan.py:7:  [default] : 8 bahasa historis [th/ja/zh/ko/vi/tl/ms/ru] — komparasi
+alat/uji_terjemahan.py:9:  --semua   : 12 bahasa [+ km/lo/my/tet dari 'Pasangan korpus-paralel']
+alat/uji_terjemahan.py:55:    # format lama: | nomor | sumber | rom | (ind) ref | ... [8 bahasa]
+alat/uji_terjemahan.py:72:print("pasangan (%s) terbaca: %d [%s]" % (TANDA, len(uji), "12 bhs --semua" if SEMUA else "8 bhs"), flush=True)
+laboratorium/bangun/bangun_frasa_02_alt.py:18:'Pasangan korpus-paralel' = ground-truth bench 12 bhs] + filter anti-artefak
+laboratorium/bangun/bangun_frasa_02_alt.py:108:    """Anti-bocor: ID + TEKS ground-truth bench 8 & 12 bhs.
+laboratorium/bangun/bangun_frasa_02_alt.py:299:print("anti-bocor: %d ID · %d teks [termasuk ground-truth 12 bhs]" %
+laboratorium/bangun/bangun_kurasi_bench12.py:3:Sumber: bedah log hasil/bench-kamus/uji-terjemahan-semua.log [12 bahasa] —
+finalisasi_bench12.py:28:Bedah log uji-terjemahan-semua.log [12 bhs] · 15 kalimat skor-terendah per bahasa
+finalisasi_bench12.py:31:- kosakata DOMINAN 12/12 bhs [ko tl vi 15/15; ja 10; th zh km 10]
+finalisasi_bench12.py:52:- 8 bhs  recall %.3f prec %.3f [sebelum 0,516] · %s
+finalisasi_bench12.py:53:- 12 bhs recall %.3f prec %.3f [sebelum 0,429] · %s
+### data formats
+/usr/bin/bash: line 38: cd: %s: No such file or directory
+
+**Pertanyaan: contoh kalimat asli Jepang bagaimana — dan tersusunnya pola apa?**
+
+Aturan **identik dengan lapisan karakter & kata** ([`../karakter/README.md`](../00-karakter/README.md),
+-- id md
+
+**Pertanyaan: contoh kalimat asli Bahasa Indonesia bagaimana — dan tersusunnya pola apa?**
+
+Aturan **identik dengan lapisan karakter & kata** ([`../karakter/README.md`](../00-karakter/README.md),
+-- wsd ja
+
+Glosa en = terjemahan resmi contoh JMdict per kalimat ja (ID `sequence-idx`). Dipakai sebagai **kandidat arti** saat pembacaan kata ja dalam konteks (word-sense disambiguation) — bukan padanan kata tunggal.
+
+Sumber: JMdict examples via jmdict-yomitan · CC BY-SA 4.0 · atribusi EDRDG.
+-- frasa jsonl
+{"frasa": "１ 時間", "padanan": ["satu jam"]}
+{"frasa": "１０ 分 前", "padanan": ["sepuluh menit", "sepuluh menit yang"]}
+-- kolok jsonl
+{"kata": "atm", "pilihan": ["atm", "sekitar", "dekat"], "skor": [7.5, 5.8, 5.0]}
+{"kata": "facebook", "pilihan": ["facebook"], "skor": [8.29]}
+-- counts kalimat
+kamus/02-kalimat/burmese.md 20308
+kamus/02-kalimat/chinese.md 304
+kamus/02-kalimat/english.md 304
+kamus/02-kalimat/indonesian.md 304
+kamus/02-kalimat/japanese.md 26970
+kamus/02-kalimat/khmer.md 20407
+kamus/02-kalimat/korean.md 304
+kamus/02-kalimat/lao.md 20145
+kamus/02-kalimat/malay.md 304
+kamus/02-kalimat/pola-kalimat-dunia.md 30
+kamus/02-kalimat/README.md 4
+kamus/02-kalimat/russian.md 304
+kamus/02-kalimat/sumber-kalimat.md 17
+kamus/02-kalimat/tagalog.md 304
+kamus/02-kalimat/tetum.md 53
+kamus/02-kalimat/thai.md 304
+kamus/02-kalimat/vietnamese.md 304
+### bench runner 8/12 + neto
+alat/bench_sacrebleu.py
+alat/uji_terjemahan.py
+laboratorium/audit/cakupan_frasa.py
+laboratorium/audit/penilai_cakupan.py
+laboratorium/audit/ukur_wordnet_id.py
+laboratorium/audit/ukur_zh_fairness.py
+laboratorium/bangun/bangun_domain_lirik.py
+laboratorium/bangun/bangun_gelombang_b2.py
+laboratorium/bangun/bangun_kurasi_bench12.py
+laboratorium/bangun/bangun_kurasi_gelombang_c2.py
+---
+__pycache__
+bench_kamus.py
+bench_kandidat_genius.py
+uji_domain_lirik.py
+uji_head_to_head.py
+uji_online_kunci.py
+"""Bench silang akurasi bank-kata: bank vs referensi BUTA (pengetahuan model).
+
+Prinsip: referensi INDEPENDEN dari data pembangun bank, dan penilaian BLIND —
+penerjemah referensi HANYA melihat daftar `kata` (tanpa `arti`) sebelum
+menulis terjemahannya sendiri.
+
+Tiga subperintah (offline, stdlib):
+
+  1. extract  — ekstrak HANYA daftar `kata` dari bank.json ke file kerja
+                (penerjemah referensi tidak pernah membuka `arti`):
+        python laboratorium/bench_kamus.py extract --bahasa ms
+        -> laboratorium/bench/ms/_bench_kata.txt   (satu kata per baris)
+
+  2. referensi — (dikerjakan MANUSIA/model di luar skrip; format:
+                `kata = arti` per baris, `?` = ragu, dihitung terpisah)
+                -> laboratorium/bench/ms/_bench_referensi.txt
+
+  3. compare — bandingkan bank vs referensi buta:
+        python laboratorium/bench_kamus.py compare --bahasa ms
+        -> skor persentase + daftar BEDA (kedua nilai berdampingan)
+           + daftar HILANG di salah satu sisi
+
+Normalisasi sebelum banding (kedua sisi): lowercase, buang tanda baca,
+buang spasi ganda -> strip. Ragam/sinonim TIDAK dianggap otomatis sama:
+semua beda dikeluarkan untuk review manual (klasifikasi: bank salah /
+referensi salah / sama-sama benar).
+
+Keluaran mesin-baca: laboratorium/bench/<bahasa>/_bench_hasil.json
+"""
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+AKAR = Path(__file__).resolve().parent.parent   # laboratorium/ [pindah ke uji/ 2026-12-13]
