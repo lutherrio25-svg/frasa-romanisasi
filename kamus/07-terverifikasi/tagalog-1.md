@@ -1821,2914 +1821,2911 @@
 | 1815 | kantahan | kantahan | to sing a song for someone | 11902 |
 | 1816 | kantahin | kantahin | to sing | 6472 |
 | 1817 | kantidad | kantidad | quantity | 19322 |
-| 1818 | kantot | kantot | entot | 6136 |
-| 1819 | kantutan | kantutan | sexual intercourse | 8893 |
-| 1820 | kanya | kanya | miliknya | 105 |
-| 1821 | kanyang | kanyang | punya dia | 25190 |
-| 1822 | kanyon | kanyon | meriam | 9972 |
-| 1823 | kapag | kapag | ketika | 60 |
-| 1824 | kapal | kapal | saraf | 3279 |
-| 1825 | kapalaran | kapalaran | keberuntungan | 2871 |
-| 1826 | kapalit | kapalit | substitute | 1098 |
-| 1827 | kapamilya | kapamilya | anggota | 928 |
-| 1828 | kapanahunan | kapanahunan | zaman | 975 |
-| 1829 | kapanganakan | kapanganakan | kelahiran | 1763 |
-| 1830 | kapangyarihan | kapangyarihan | kendali | 316 |
-| 1831 | kapansanan | kapansanan | injury | 3820 |
-| 1832 | kaparangan | kaparangan | wide, open space or field | 18015 |
-| 1833 | kapasidad | kapasidad | kapasitas | 4042 |
-| 1834 | kapatagan | kapatagan | dataran | 5828 |
-| 1835 | kapatid | kapatid | saudara | 206 |
-| 1836 | kapayapaan | kapayapaan | damai | 1099 |
-| 1837 | kape | kape | kopi | 951 |
-| 1838 | kapinsalaan | kapinsalaan | luka | 9973 |
-| 1839 | kapisanan | kapisanan | persatuan | 3593 |
-| 1840 | kapit | kapit | influence | 3821 |
-| 1841 | kapital | kapital | modal | 5040 |
-| 1842 | kapitalismo | kapitalismo | capitalism | 7359 |
-| 1843 | kapitalista | kapitalista | capitalist | 12691 |
-| 1844 | kapitan | kapitan | kapten | 1802 |
-| 1845 | kapitbahay | kapitbahay | tetangga | 1651 |
-| 1846 | kapitulo | kapitulo | chapter of a book | 9824 |
-| 1847 | kapulisan | kapulisan | polisi | 5128 |
-| 1848 | kapuluan | kapuluan | kepulauan | 3822 |
-| 1849 | kapulungan | kapulungan | pertemuan | 3281 |
-| 1850 | kapuso | kapuso | seseorang | 1280 |
-| 1851 | kapuwa | kapuwa | ada | 5041 |
-| 1852 | karagatan | karagatan | samudra | 2395 |
-| 1853 | karahasan | karahasan | kekerasan | 2514 |
-| 1854 | karakter | karakter | ciri-ciri | 1281 |
-| 1855 | karamihan | karamihan | mayoritas | 279 |
-| 1856 | karanasan | karanasan | pengalaman | 1161 |
-| 1857 | karangalan | karangalan | kehormatan | 1974 |
-| 1858 | karaniwan | karaniwan | kebiasaan | 1226 |
-| 1859 | karaoke | karaoke | karaoke | 9975 |
-| 1860 | karapatan | karapatan | hak | 612 |
-| 1861 | karayom | karayom | jarum | 6966 |
-| 1862 | karbon | karbon | charcoal | 5925 |
-| 1863 | karera | karera | karier | 2396 |
-| 1864 | karibal | karibal | rival | 6693 |
-| 1865 | karisma | karisma | charisma | 17439 |
-| 1866 | karne | karne | daging | 998 |
-| 1867 | karpet | karpet | carpet | 27934 |
-| 1868 | kartada | kartada | tangan | 999999 |
-| 1869 | karunungan | karunungan | kebijaksanaan | 2298 |
-| 1870 | kasabihan | kasabihan | pepatah | 5235 |
-| 1871 | kasaganaan | kasaganaan | limpah-ruah | 5532 |
-| 1872 | kasal | kasal | pernikahan | 871 |
-| 1873 | kasalanan | kasalanan | kesalahan | 280 |
-| 1874 | kasali | kasali | contestant | 3594 |
-| 1875 | kasalukuyan | kasalukuyan | kontemporer | 565 |
-| 1876 | kasama | kasama | dengan | 91 |
-| 1877 | kasamaan | kasamaan | jahat | 3748 |
-| 1878 | kasamahan | kasamahan | kolega | 3500 |
-| 1879 | kasambahay | kasambahay | asisten rumah tangga | 4112 |
-| 1880 | kasangkapan | kasangkapan | komposisi | 1395 |
-| 1881 | kasapi | kasapi | pemegang saham | 1330 |
-| 1882 | kasarian | kasarian | jenis kelamin | 2993 |
-| 1883 | kasarinlan | kasarinlan | kemerdekaan | 6137 |
-| 1884 | kasaysayan | kasaysayan | sejarah | 415 |
-| 1885 | kasi | kasi | karena | 69 |
-| 1886 | kasikatan | kasikatan | popularitas | 5722 |
-| 1887 | kasintahan | kasintahan | pacar | 2458 |
-| 1888 | kasinungalingan | kasinungalingan | bohong | 2345 |
-| 1889 | kasiyahan | kasiyahan | kebahagiaan | 1695 |
-| 1890 | kaso | kaso | tetapi | 252 |
-| 1891 | kasosyo | kasosyo | bisnis | 5723 |
-| 1892 | kastila | kastila | spanyol | 1075 |
-| 1893 | kasulatan | kasulatan | kitab suci | 1396 |
-| 1894 | kasunduan | kasunduan | perjanjian | 1507 |
-| 1895 | kasuotan | kasuotan | pakaian | 2756 |
-| 1896 | katabi | katabi | di samping | 2346 |
-| 1897 | katahimikan | katahimikan | ketenteraman | 3823 |
-| 1898 | katal | katal | menggigil | 999999 |
-| 1899 | katalinuhan | katalinuhan | kecerdasan | 5436 |
-| 1900 | katalogo | katalogo | catalogue | 29003 |
-| 1901 | katamaran | katamaran | kemalasan | 9507 |
-| 1902 | katangian | katangian | atribut | 550 |
-| 1903 | katanungan | katanungan | pertanyaan | 4398 |
-| 1904 | katao | katao | singel | 1696 |
-| 1905 | katapangan | katapangan | keberanian | 7505 |
-| 1906 | katapat | katapat | equivalent | 3282 |
-| 1907 | katapatan | katapatan | honesty | 3145 |
-| 1908 | katapusan | katapusan | akhir | 1227 |
-| 1909 | katarungan | katarungan | keadilan | 2254 |
-| 1910 | katas | katas | jus | 2874 |
-| 1911 | katatagan | katatagan | organisasi | 4662 |
-| 1912 | katauhan | katauhan | personhood | 2689 |
-| 1913 | katawagan | katawagan | terminologi | 8030 |
-| 1914 | katawan | katawan | tubuh | 190 |
-| 1915 | katayuan | katayuan | social status | 2515 |
-| 1916 | kate | kate | betina | 6833 |
-| 1917 | kategorya | kategorya | kelas | 2875 |
-| 1918 | katesismo | katesismo | catechism | 26213 |
-| 1919 | katha | katha | literary composition | 6040 |
-| 1920 | kati | kati | nafsu | 5724 |
-| 1921 | katibayan | katibayan | bukti | 3146 |
-| 1922 | katihan | katihan | dry land | 25816 |
-| 1923 | katinig | katinig | huruf mati | 8741 |
-| 1924 | katipunan | katipunan | kompilasi | 3750 |
-| 1925 | katiwalian | katiwalian | korupsi | 5829 |
-| 1926 | katiyakan | katiyakan | spesifisitas | 3751 |
-| 1927 | Katolika | Katolika | katolik | 6835 |
-| 1928 | katoliko | katoliko | katolik | 1508 |
-| 1929 | katorse | katorse | fourteen | 23129 |
-| 1930 | katotohanan | katotohanan | kebenaran | 613 |
-| 1931 | katrabaho | katrabaho | kolega | 9828 |
-| 1932 | katulad | katulad | serupa | 271 |
-| 1933 | katulong | katulong | dalam negeri | 2690 |
-| 1934 | katumbas | katumbas | sederajat | 1546 |
-| 1935 | katunayan | katunayan | kebenaran | 1547 |
-| 1936 | katunggali | katunggali | lawan | 9344 |
-| 1937 | katungkulan | katungkulan | tanggung jawab | 4399 |
-| 1938 | katuparan | katuparan | realisasi | 5830 |
-| 1939 | katuruan | katuruan | pendidikan | 2757 |
-| 1940 | katutubo | katutubo | inlander | 2255 |
-| 1941 | katuwang | katuwang | mitra | 3595 |
-| 1942 | katuwiran | katuwiran | alasan | 9508 |
-| 1943 | katwiran | katwiran | alasan | 3596 |
-| 1944 | kaugalian | kaugalian | tradisi | 2398 |
-| 1945 | kaugnayan | kaugnayan | hubungan | 896 |
-| 1946 | kaunlaran | kaunlaran | perkembangan | 3353 |
-| 1947 | kaunti | kaunti | sedikit | 1697 |
-| 1948 | kausap | kausap | second person | 1764 |
-| 1949 | kausapin | kausapin | berbicara dengan | 2927 |
-| 1950 | kautusan | kautusan | aba-aba | 1548 |
-| 1951 | kawal | kawal | prajurit | 2758 |
-| 1952 | kawalan | kawalan | kekurangan | 725 |
-| 1953 | kawali | kawali | wajan | 9663 |
-| 1954 | kawan | kawan | kawanan | 6967 |
-| 1955 | kawani | kawani | pegawai | 3425 |
-| 1956 | kawawa | kawawa | buruk | 2928 |
-| 1957 | kawayan | kawayan | buluh | 4331 |
-| 1958 | kawikaan | kawikaan | idiom | 8743 |
-| 1959 | kay | kay | kepada | 47 |
-| 1960 | kaya | kaya | kemampuan | 33 |
-| 1961 | kayabangan | kayabangan | angkuh | 9173 |
-| 1962 | kayamanan | kayamanan | harta | 1837 |
-| 1963 | kayarian | kayarian | struktur | 9829 |
-| 1964 | kaye | kaye | uniseks | 8608 |
-| 1965 | kayo | kayo | kalian | 106 |
-| 1966 | kaysa | kaysa | daripada | 324 |
-| 1967 | kayumanggi | kayumanggi | cokelat | 7360 |
-| 1968 | ke | ke | bahkan | 5237 |
-| 1969 | kelan | kelan | cara baca | 3284 |
-| 1970 | kemikal | kemikal | zat kimia | 2629 |
-| 1971 | kemist | kemist | kimiawan | 999999 |
-| 1972 | kendi | kendi | permen | 9345 |
-| 1973 | kenji | kenji | jantan | 7763 |
-| 1974 | kesa | kesa | cara baca | 1045 |
-| 1975 | keso | keso | keju | 4332 |
-| 1976 | key | key | ka | 4485 |
-| 1977 | keyk | keyk | kue | 13684 |
-| 1978 | kidlat | kidlat | petir | 3958 |
-| 1979 | kiev | kiev | kiev | 8895 |
-| 1980 | kiko | kiko | jantan | 4768 |
-| 1981 | kilabot | kilabot | angsa | 7362 |
-| 1982 | kilala | kilala | mengenal | 272 |
-| 1983 | kilalanin | kilalanin | kenal | 4044 |
-| 1984 | kilay | kilay | alis | 2929 |
-| 1985 | kilig | kilig | merah merona | 5043 |
-| 1986 | kilikili | kilikili | ketiak | 7078 |
-| 1987 | kiliti | kiliti | geletik | 9511 |
-| 1988 | kilo | kilo | kilo | 8183 |
-| 1989 | kilometro | kilometro | kilometer | 2996 |
-| 1990 | kilos | kilos | aksi | 1283 |
-| 1991 | kilusan | kilusan | kinetika | 3752 |
-| 1992 | kina | kina | markus | 1618 |
-| 1993 | kinabukasan | kinabukasan | masa depan | 1585 |
-| 1994 | kinagabihan | kinagabihan | in the evening of that day | 17712 |
-| 1995 | kinahapunan | kinahapunan | in the afternoon of that day | 15706 |
-| 1996 | kinahinatnan | kinahinatnan | akibat | 9029 |
-| 1997 | kinain | kinain | complete aspect of kainin | 3825 |
-| 1998 | kinalabasan | kinalabasan | akibat | 5535 |
-| 1999 | kinalaman | kinalaman | hubungan | 1653 |
-| 2000 | kinaroroonan | kinaroroonan | tempat | 3826 |
-| 2001 | kinatawan | kinatawan | wakil | 1765 |
-| 2002 | kinaumagahan | kinaumagahan | in the morning of that day | 14169 |
-| 2003 | king | king | bahasa china | 1429 |
-| 2004 | kinilig | kinilig | complete aspect of kiligin | 10625 |
-| 2005 | kinopya | kinopya | complete aspect of kopyahin | 12901 |
-| 2006 | kinse | kinse | fifteen | 18986 |
-| 2007 | kirot | kirot | tajam | 6474 |
-| 2008 | kisame | kisame | langit-langit | 8031 |
-| 2009 | kita | kita | kita | 225 |
-| 2010 | kitakits | kitakits | see you! | 27364 |
-| 2011 | klase | klase | kelas | 513 |
-| 2012 | klerk | klerk | pegawai | 999999 |
-| 2013 | klik | klik | klik | 999999 |
-| 2014 | klima | klima | iklim | 2347 |
-| 2015 | klinika | klinika | clinic | 8452 |
-| 2016 | kliyente | kliyente | klien | 7894 |
-| 2017 | ko | ko | saya | 10 |
-| 2018 | kobra | kobra | ular kobra | 999999 |
-| 2019 | kodigo | kodigo | kitab undang-undang | 3960 |
-| 2020 | kolehiyo | kolehiyo | college | 952 |
-| 2021 | kolon | kolon | usus besar | 999999 |
-| 2022 | kolonya | kolonya | koloni | 9979 |
-| 2023 | kolonyalismo | kolonyalismo | colonialism | 13479 |
-| 2024 | kombinasyon | kombinasyon | kombinasi | 8897 |
-| 2025 | komedya | komedya | moro-moro play | 8453 |
-| 2026 | komedyante | komedyante | pelawak | 5632 |
-| 2027 | komento | komento | komentar | 6242 |
-| 2028 | komersiyal | komersiyal | commercial (of or pertaining to commerce) | 20149 |
-| 2029 | komiks | komiks | comic book | 4665 |
-| 2030 | komisyon | komisyon | komisi | 2256 |
-| 2031 | komite | komite | komite | 4256 |
-| 2032 | kompanya | kompanya | perusahaan | 1698 |
-| 2033 | kompensasyon | kompensasyon | compensation | 21049 |
-| 2034 | kompetisyon | kompetisyon | kompetisi | 5133 |
-| 2035 | komplikado | komplikado | complicated | 10830 |
-| 2036 | komplikasyon | komplikasyon | komplikasi | 6694 |
-| 2037 | komposisyon | komposisyon | essay | 2023 |
-| 2038 | kompyuter | kompyuter | komputer | 1925 |
-| 2039 | komunidad | komunidad | komunitas | 849 |
-| 2040 | komunikasyon | komunikasyon | komunikasi | 1369 |
-| 2041 | komunismo | komunismo | komunisme | 9175 |
-| 2042 | kondisyon | kondisyon | keadaan | 1046 |
-| 2043 | kong | kong | aku | 76 |
-| 2044 | kongkreto | kongkreto | beton | 7507 |
-| 2045 | kongregasyon | kongregasyon | congregation | 8033 |
-| 2046 | kongresista | kongresista | wakil | 6043 |
-| 2047 | kongreso | kongreso | kongres | 1463 |
-| 2048 | konotasyon | konotasyon | connotation | 26649 |
-| 2049 | konseho | konseho | advis | 4334 |
-| 2050 | konsentrasyon | konsentrasyon | konsentrasi | 8313 |
-| 2051 | konsepto | konsepto | konsep | 1228 |
-| 2052 | konstitusyon | konstitusyon | konstitusi | 3147 |
-| 2053 | konstruksiyon | konstruksiyon | konstruksi | 4666 |
-| 2054 | konstruksyon | konstruksyon | pembangunan | 8034 |
-| 2055 | konsul | konsul | konsul | 999999 |
-| 2056 | kontakin | kontakin | menghubungi | 999999 |
-| 2057 | konteksto | konteksto | konteks | 4577 |
-| 2058 | konti | konti | sedikit | 2024 |
-| 2059 | kontinente | kontinente | benua | 7363 |
-| 2060 | kontrabida | kontrabida | antagonis | 3827 |
-| 2061 | kontrata | kontrata | kontrak | 1370 |
-| 2062 | kontribusyon | kontribusyon | sumbangsih | 2691 |
-| 2063 | kontrobersiya | kontrobersiya | kontroversi | 5239 |
-| 2064 | kontrobersiyal | kontrobersiyal | controversial | 6839 |
-| 2065 | kooperasyon | kooperasyon | kerja sama | 8746 |
-| 2066 | kopas | kopas | hati | 999999 |
-| 2067 | koponan | koponan | tim | 1804 |
-| 2068 | kopya | kopya | salin | 2348 |
-| 2069 | kordero | kordero | anak domba | 7765 |
-| 2070 | korea | korea | korea | 1430 |
-| 2071 | korean | korean | korea | 2300 |
-| 2072 | koreano | koreano | orang Korea | 5836 |
-| 2073 | korona | korona | mahkota | 4114 |
-| 2074 | korporasyon | korporasyon | perseroan terbatas terbuka | 4667 |
-| 2075 | kort | kort | gelanggang | 999999 |
-| 2076 | korte | korte | court | 1196 |
-| 2077 | korupsiyon | korupsiyon | korupsi | 9176 |
-| 2078 | kostumer | kostumer | customer | 14173 |
-| 2079 | kotse | kotse | mobil | 1654 |
-| 2080 | kredibilidad | kredibilidad | credibility | 18992 |
-| 2081 | krema | krema | krim | 9177 |
-| 2082 | krimen | krimen | kejahatan | 1509 |
-| 2083 | kriminal | kriminal | kriminal | 2459 |
-| 2084 | krisis | krisis | krisis | 2460 |
-| 2085 | kristal | kristal | apa pun | 9349 |
-| 2086 | kristiyanismo | kristiyanismo | kristen | 3215 |
-| 2087 | Kristiyano | Kristiyano | Kristen | 658 |
-| 2088 | kristo | kristo | kristus | 1100 |
-| 2089 | kristyano | kristyano | kristen | 6971 |
-| 2090 | kritikal | kritikal | kritis | 3671 |
-| 2091 | kritiko | kritiko | kritik | 4045 |
-| 2092 | krokodilo | krokodilo | buaya | 999999 |
-| 2093 | krus | krus | cross | 953 |
-| 2094 | kubeta | kubeta | toilet | 23453 |
-| 2095 | kubo | kubo | mereka | 4116 |
-| 2096 | kuha | kuha | ambil | 1927 |
-| 2097 | kuko | kuko | kuku | 2692 |
-| 2098 | kukuha | kukuha | mengambil | 3597 |
-| 2099 | kulalaying | kulalaying | bulan | 999999 |
-| 2100 | kulang | kulang | kurang | 676 |
-| 2101 | kulay | kulay | warna | 289 |
-| 2102 | kulit | kulit | kegigihan | 9350 |
-| 2103 | kulog | kulog | guntur | 6695 |
-| 2104 | kulto | kulto | sekte | 8454 |
-| 2105 | kultura | kultura | budaya | 645 |
-| 2106 | kultural | kultural | budaya | 5536 |
-| 2107 | kulugo | kulugo | kutil | 9031 |
-| 2108 | kulungan | kulungan | sangkar | 5537 |
-| 2109 | kumagat | kumagat | menggigit | 12508 |
-| 2110 | kumain | kumain | makan | 273 |
-| 2111 | kumakain | kumakain | sedang makan | 1229 |
-| 2112 | kumalat | kumalat | sebar | 2164 |
-| 2113 | kumanta | kumanta | menyanyi | 3673 |
-| 2114 | kumapit | kumapit | memegang | 6045 |
-| 2115 | kumatawan | kumatawan | seseorang | 6138 |
-| 2116 | kumbaga | kumbaga | contoh | 6476 |
-| 2117 | kumbento | kumbento | pastoran | 6972 |
-| 2118 | kumita | kumita | berpenghasilan | 3894 |
-| 2119 | kumot | kumot | selimut | 4668 |
-| 2120 | kumpara | kumpara | daripada | 1549 |
-| 2121 | kumpol | kumpol | gugus | 9513 |
-| 2122 | kumuha | kumuha | ambil | 1397 |
-| 2123 | kumulang | kumulang | mengulang | 2570 |
-| 2124 | kumusta | kumusta | apa kabar | 4486 |
-| 2125 | kundi | kundi | ember | 318 |
-| 2126 | kuneho | kuneho | kelinci | 5926 |
-| 2127 | kung | kung | jika | 11 |
-| 2128 | kunin | kunin | ambil | 1464 |
-| 2129 | kuno | kuno | dia | 5727 |
-| 2130 | kunwari | kunwari | berpura-pura | 4578 |
-| 2131 | kura | kura | botram | 6973 |
-| 2132 | kurason | kurason | hati | 999999 |
-| 2133 | kuro | kuro | opinion | 5728 |
-| 2134 | kurso | kurso | kursus | 1465 |
-| 2135 | kusa | kusa | inisiatif | 4258 |
-| 2136 | kusina | kusina | dapur | 2461 |
-| 2137 | kuta | kuta | benteng | 4259 |
-| 2138 | kuting | kuting | anak kucing | 8036 |
-| 2139 | kutis | kutis | warna kulit muka | 6974 |
-| 2140 | kuto | kuto | kutu | 10834 |
-| 2141 | kutsara | kutsara | sendok | 11709 |
-| 2142 | kutsilyo | kutsilyo | pisau | 7767 |
-| 2143 | kuwait | kuwait | kuwait | 5729 |
-| 2144 | kuwalipikasyon | kuwalipikasyon | qualification | 27547 |
-| 2145 | kuwarto | kuwarto | kamar | 8455 |
-| 2146 | kuwatro | kuwatro | empat | 999999 |
-| 2147 | kuwenta | kuwenta | berguna | 14825 |
-| 2148 | kuwento | kuwento | kisah | 356 |
-| 2149 | kuwintas | kuwintas | kalung | 9831 |
-| 2150 | kuya | kuya | saudara | 566 |
-| 2151 | kwento | kwento | cerita | 424 |
-| 2152 | la | la | binatang | 659 |
-| 2153 | laang | laang | satu-satunya | 4858 |
-| 2154 | laban | laban | perjuangan | 167 |
-| 2155 | labanan | labanan | pertempuran | 595 |
-| 2156 | labas | labas | luar | 290 |
-| 2157 | labasan | labasan | jalan keluar | 3286 |
-| 2158 | labi | labi | bibir | 1024 |
-| 2159 | labing | labing | belas | 1838 |
-| 2160 | laboratoryo | laboratoryo | laboratorium | 7082 |
-| 2161 | lacson | lacson | marga | 5243 |
-| 2162 | laga | laga | merebus | 999999 |
-| 2163 | laganap | laganap | banyak | 4260 |
-| 2164 | lagay | lagay | suap | 1975 |
-| 2165 | lagi | lagi | selalu | 416 |
-| 2166 | lagim | lagim | kesedihan | 9832 |
-| 2167 | lagnat | lagnat | demam | 3072 |
-| 2168 | lagong | lagong | panjang | 999999 |
-| 2169 | lagpas | lagpas | melebihi | 5732 |
-| 2170 | lagundi | lagundi | chinese chaste tree (vitex negundo) | 25198 |
-| 2171 | lagusan | lagusan | lintas bawah | 3599 |
-| 2172 | lagutok | lagutok | pendek | 999999 |
-| 2173 | lagyan | lagyan | memperkenalkan | 2401 |
-| 2174 | lahar | lahar | lahar (volcanic mudflow) | 26951 |
-| 2175 | lahat | lahat | semua | 26 |
-| 2176 | lahi | lahi | ras | 929 |
-| 2177 | lakad | lakad | jalan | 1699 |
-| 2178 | lakas | lakas | kuat | 342 |
-| 2179 | laki | laki | ukuran | 310 |
-| 2180 | lala | lala | menenun | 6363 |
-| 2181 | lalagyan | lalagyan | kontainer | 3502 |
-| 2182 | lalake | lalake | laki-laki | 402 |
-| 2183 | lalaki | lalaki | laki-laki | 152 |
-| 2184 | lalamunan | lalamunan | tenggorok | 1431 |
-| 2185 | lalawigan | lalawigan | propinsi | 708 |
-| 2186 | lalim | lalim | kedalaman | 2632 |
-| 2187 | lalo | lalo | lebih | 134 |
-| 2188 | lam | lam | bahasa china | 5135 |
-| 2189 | laman | laman | daging | 596 |
-| 2190 | laman ng laman | laman ng laman | anak | 999999 |
-| 2191 | lamang | lamang | hanya | 6980 |
-| 2192 | lambak | lambak | lembah | 6842 |
-| 2193 | lambat | lambat | net | 6245 |
-| 2194 | lambot | lambot | lembut | 8456 |
-| 2195 | lamesa | lamesa | table | 7235 |
-| 2196 | lamig | lamig | dingin | 3149 |
-| 2197 | lamok | lamok | nyamuk | 4952 |
-| 2198 | lampas | lampas | kala lampau | 4953 |
-| 2199 | lana | lana | wol | 7896 |
-| 2200 | lanao | lanao | danau | 9664 |
-| 2201 | landa | landa | gagang kapak | 999999 |
-| 2202 | landas | landas | jalan | 1371 |
-| 2203 | lang | lang | hanya | 23 |
-| 2204 | langaw | langaw | lalat | 7625 |
-| 2205 | langgam | langgam | semut | 6975 |
-| 2206 | langis | langis | minyak | 1129 |
-| 2207 | langit | langit | langit | 726 |
-| 2208 | lansangan | lansangan | jalan | 2518 |
-| 2209 | lanubo | lanubo | panjang | 999999 |
-| 2210 | laos | laos | laos | 6697 |
-| 2211 | lapad | lapad | lebar | 4579 |
-| 2212 | lapis | lapis | pensil | 8314 |
-| 2213 | lapit | lapit | dekat | 5839 |
-| 2214 | lapitan | lapitan | mendekati | 6364 |
-| 2215 | laptop | laptop | komputer jinjing | 3216 |
-| 2216 | lara | lara | black pepper | 9351 |
-| 2217 | larangan | larangan | battlefield | 1000 |
-| 2218 | larawan | larawan | gambar | 435 |
-| 2219 | laro | laro | main | 196 |
-| 2220 | laruan | laruan | mainan | 3961 |
-| 2221 | lasa | lasa | liking | 2350 |
-| 2222 | lasak | lasak | merah | 999999 |
-| 2223 | lasing | lasing | mabuk | 2999 |
-| 2224 | lason | lason | racun | 5438 |
-| 2225 | lata | lata | kaleng | 4859 |
-| 2226 | lathalain | lathalain | artikel | 8186 |
-| 2227 | lato | lato | anggur laut | 999999 |
-| 2228 | laurel | laurel | marga | 6843 |
-| 2229 | lawa | lawa | danau | 2204 |
-| 2230 | lawak | lawak | besar | 3754 |
-| 2231 | lawas | lawas | teeth of a trident | 20662 |
-| 2232 | laway | laway | air ludah | 4402 |
-| 2233 | layo | layo | jauh | 1076 |
-| 2234 | layon | layon | object | 6976 |
-| 2235 | layunin | layunin | tujuan | 476 |
-| 2236 | lazaro | lazaro | lazarus | 7897 |
-| 2237 | lebadura | lebadura | ragi | 9516 |
-| 2238 | lee | lee | bahasa china | 3506 |
-| 2239 | leeg | leeg | leher | 2402 |
-| 2240 | legal | legal | sah | 1130 |
-| 2241 | legazpi | legazpi | marga | 6048 |
-| 2242 | leksiyon | leksiyon | lesson | 27959 |
-| 2243 | lengguwahe | lengguwahe | bahasa | 16216 |
-| 2244 | leo | leo | leo | 4861 |
-| 2245 | leon | leon | singa | 1976 |
-| 2246 | leopardo | leopardo | macan tutul | 999999 |
-| 2247 | leslie | leslie | lesbian | 18441 |
-| 2248 | letra | letra | huruf | 4862 |
-| 2249 | leyte | leyte | leyte | 5244 |
-| 2250 | li | li | bahasa china | 5930 |
-| 2251 | liberalisasyon | liberalisasyon | liberalization | 25207 |
-| 2252 | liberalismo | liberalismo | liberalism | 25208 |
-| 2253 | libing | libing | pemakaman | 6977 |
-| 2254 | libingan | libingan | kubur | 2521 |
-| 2255 | libis | libis | lereng | 7510 |
-| 2256 | liblib | liblib | hadapan | 9834 |
-| 2257 | libo | libo | seribu | 2634 |
-| 2258 | libog | libog | libido | 2876 |
-| 2259 | libre | libre | gratis | 897 |
-| 2260 | libro | libro | buku | 1101 |
-| 2261 | lider | lider | leader | 1929 |
-| 2262 | liderato | liderato | leadership | 23464 |
-| 2263 | liga | liga | liga | 4863 |
-| 2264 | ligaw | ligaw | perayu | 2522 |
-| 2265 | ligaya | ligaya | kebahagiaan | 3509 |
-| 2266 | ligtas | ligtas | brankas | 2302 |
-| 2267 | liham | liham | surat | 2074 |
-| 2268 | lihim | lihim | rahasia | 1331 |
-| 2269 | liit | liit | menjadi | 6978 |
-| 2270 | likas | likas | alamiah | 694 |
-| 2271 | likha | likha | ciptaan | 4118 |
-| 2272 | likido | likido | cairan | 2635 |
-| 2273 | likod | likod | punggung | 361 |
-| 2274 | likuran | likuran | belakang | 2930 |
-| 2275 | lilang | lilang | the act of being blind | 19486 |
-| 2276 | lily | lily | betina | 6246 |
-| 2277 | lim | lim | bahasa china | 3287 |
-| 2278 | lima | lima | lima | 1432 |
-| 2279 | limit | limit | frequency | 7771 |
-| 2280 | limitado | limitado | terbatas | 3151 |
-| 2281 | limitasyon | limitasyon | limitation | 3602 |
-| 2282 | lindol | lindol | gempa | 2817 |
-| 2283 | linggo | linggo | minggu | 403 |
-| 2284 | lingkod | lingkod | pelayan | 4580 |
-| 2285 | linib | linib | kecil | 999999 |
-| 2286 | linya | linya | baris | 748 |
-| 2287 | lipad | lipad | terbang | 7772 |
-| 2288 | lipat | lipat | endorsement | 5137 |
-| 2289 | lipi | lipi | race | 3896 |
-| 2290 | lipunan | lipunan | masyarakat | 514 |
-| 2291 | lisa | lisa | telur kutu | 7511 |
-| 2292 | lisensiya | lisensiya | license | 8037 |
-| 2293 | listahan | listahan | daftar | 597 |
-| 2294 | literal | literal | harfiah | 2133 |
-| 2295 | literatura | literatura | kesusasteraan | 4581 |
-| 2296 | litrato | litrato | foto | 2693 |
-| 2297 | litro | litro | liter | 8903 |
-| 2298 | liwanag | liwanag | cahaya | 709 |
-| 2299 | liwayway | liwayway | betina | 5439 |
-| 2300 | lo | lo | bahasa china | 6702 |
-| 2301 | lobo | lobo | serigala | 4183 |
-| 2302 | locsin | locsin | marga | 5046 |
-| 2303 | lodi | lodi | berhala | 6584 |
-| 2304 | logo | logo | logo | 4955 |
-| 2305 | lohika | lohika | logika | 7629 |
-| 2306 | lokasyon | lokasyon | menempatkan | 1619 |
-| 2307 | loko | loko | gila | 8748 |
-| 2308 | lola | lola | nenek | 605 |
-| 2309 | lolo | lolo | kakek | 1724 |
-| 2310 | londres | londres | London | 21572 |
-| 2311 | loob | loob | dalam | 101 |
-| 2312 | look | look | kapisa | 1766 |
-| 2313 | lopez | lopez | marga | 3355 |
-| 2314 | losa | losa | porselen | 999999 |
-| 2315 | lourdes | lourdes | betina | 9353 |
-| 2316 | love | love | betina | 266 |
-| 2317 | lubid | lubid | tali | 7899 |
-| 2318 | lubos | lubos | komplit | 1077 |
-| 2319 | lucas | lucas | lukas | 2462 |
-| 2320 | lucena | lucena | mantan | 8904 |
-| 2321 | lucy | lucy | betina | 7773 |
-| 2322 | lugar | lugar | tempat | 140 |
-| 2323 | lugaw | lugaw | bubur | 9984 |
-| 2324 | lugi | lugi | business failure | 9836 |
-| 2325 | luha | luha | air mata | 1165 |
-| 2326 | luhaan | luhaan | to have tears fallen on | 17455 |
-| 2327 | luhod | luhod | berlutut | 999999 |
-| 2328 | luis | luis | jantan | 2025 |
-| 2329 | luklukan | luklukan | kursi | 4404 |
-| 2330 | lulan | lulan | kargo | 7368 |
-| 2331 | luma | luma | lama | 4338 |
-| 2332 | lumabag | lumabag | mematahkan | 9985 |
-| 2333 | lumaban | lumaban | berkelahi | 2351 |
-| 2334 | lumabas | lumabas | keluar | 325 |
-| 2335 | lumaganap | lumaganap | farak | 6979 |
-| 2336 | lumago | lumago | menjadi | 2134 |
-| 2337 | lumakad | lumakad | berangkat | 9519 |
-| 2338 | lumakas | lumakas | menjadi | 4669 |
-| 2339 | lumaki | lumaki | sebar | 1102 |
-| 2340 | lumalakad | lumalakad | berjalan | 16222 |
-| 2341 | lumangoy | lumangoy | berenang | 6366 |
-| 2342 | lumapit | lumapit | datang | 2636 |
-| 2343 | lumawak | lumawak | menjadi | 9037 |
-| 2344 | lumayo | lumayo | jauh | 3510 |
-| 2345 | lumikha | lumikha | menciptakan | 930 |
-| 2346 | lumiko | lumiko | berputar | 16680 |
-| 2347 | lumipad | lumipad | terbang | 4120 |
-| 2348 | lumubog | lumubog | wastafel | 6705 |
-| 2349 | lumutang | lumutang | mengapung | 19007 |
-| 2350 | luna | luna | betina | 3604 |
-| 2351 | lunas | lunas | antidote | 2760 |
-| 2352 | lunes | lunes | Senin | 1702 |
-| 2353 | luneta | luneta | parkir | 8188 |
-| 2354 | lungkot | lungkot | kesedihan | 2571 |
-| 2355 | lungsod | lungsod | kota | 281 |
-| 2356 | lungti | lungti | hijau | 999999 |
-| 2357 | lungtian | lungtian | hijau | 999999 |
-| 2358 | lunsad | lunsad | meluncurkan | 999999 |
-| 2359 | lunti | lunti | hijau | 999999 |
-| 2360 | luntian | luntian | hijau | 15073 |
-| 2361 | lupa | lupa | tanah | 267 |
-| 2362 | lupain | lupain | wilayah | 515 |
-| 2363 | lupalop | lupalop | benua | 9838 |
-| 2364 | lupon | lupon | committee | 2026 |
-| 2365 | lutang | lutang | levitation | 8905 |
-| 2366 | luto | luto | cooking | 4582 |
-| 2367 | lutuin | lutuin | kuliner | 6706 |
-| 2368 | luya | luya | jahe | 8189 |
-| 2369 | luzon | luzon | luzon | 2027 |
-| 2370 | ma | ma | menamai | 242 |
-| 2371 | maaari | maaari | boleh | 253 |
-| 2372 | maaaring | maaaring | mungkin | 58 |
-| 2373 | maaga | maaga | awal | 1049 |
-| 2374 | maalat | maalat | asin | 9521 |
-| 2375 | maamong tupa | maamong tupa | baik | 999999 |
-| 2376 | maanghang | maanghang | pedas | 9522 |
-| 2377 | maari | maari | boleh | 1978 |
-| 2378 | maasim | maasim | asam | 8319 |
-| 2379 | maayos | maayos | oke | 326 |
-| 2380 | mababa | mababa | bermaksud | 742 |
-| 2381 | mababait | mababait | bentuk jamak | 7239 |
-| 2382 | mababaw | mababaw | dangkal | 4670 |
-| 2383 | mabagal | mabagal | lambat | 2572 |
-| 2384 | mabagsik | mabagsik | ganas | 17181 |
-| 2385 | mabaho | mabaho | berbau | 8190 |
-| 2386 | mabait | mabait | baik hati | 1372 |
-| 2387 | mabango | mabango | wangi | 8619 |
-| 2388 | mabantot | mabantot | berbau busuk | 999999 |
-| 2389 | mabasa | mabasa | baca | 2931 |
-| 2390 | mabibigat | mabibigat | bentuk jamak | 5349 |
-| 2391 | mabigat | mabigat | berat | 1806 |
-| 2392 | mabilis | mabilis | cepat | 498 |
-| 2393 | mabilog | mabilog | bulat | 16683 |
-| 2394 | mabini | mabini | beradab | 7775 |
-| 2395 | mabisa | mabisa | efektif | 5139 |
-| 2396 | mabubuhay | mabubuhay | hidup | 3356 |
-| 2397 | mabuhay | mabuhay | hidup | 710 |
-| 2398 | mabusisi | mabusisi | meticulous | 26248 |
-| 2399 | mabuti | mabuti | baik | 378 |
-| 2400 | macapagal | macapagal | marga | 5635 |
-| 2401 | madalang | madalang | kurus | 7371 |
-| 2402 | madalas | madalas | sering | 258 |
-| 2403 | madali | madali | mudah | 764 |
-| 2404 | madaling | madaling | mudah | 436 |
-| 2405 | madam | madam | nyonya | 6248 |
-| 2406 | madilim | madilim | gelap | 2463 |
-| 2407 | madla | madla | publik | 3290 |
-| 2408 | madrasa | madrasa | madrasah | 999999 |
-| 2409 | madrastra | madrastra | ibu tiri | 999999 |
-| 2410 | madre | madre | biarawati | 5441 |
-| 2411 | madumi | madumi | kotor | 12329 |
-| 2412 | mae | mae | betina | 4046 |
-| 2413 | maestro | maestro | guru | 5735 |
-| 2414 | mag-isip | mag-isip | pikir | 104 |
-| 2415 | maga | maga | penyerap | 5442 |
-| 2416 | magaan | magaan | ringan | 3964 |
-| 2417 | magaganap | magaganap | kala mendatang | 3829 |
-| 2418 | magaganda | magaganda | bentuk jamak | 4185 |
-| 2419 | magalang | magalang | sopan | 9360 |
-| 2420 | magaling | magaling | baik | 804 |
-| 2421 | magalit | magalit | marah | 3898 |
-| 2422 | magalona | magalona | marga | 9361 |
-| 2423 | maganap | maganap | boleh | 3965 |
-| 2424 | maganda | maganda | cantik | 231 |
-| 2425 | magasin | magasin | majalah | 6368 |
-| 2426 | magaspang | magaspang | kasar | 6849 |
-| 2427 | magat | magat | title given to particular nobility | 25839 |
-| 2428 | magawa | magawa | to be able to be done | 1104 |
-| 2429 | magbabasa | magbabasa | reader (person) | 12152 |
-| 2430 | magbago | magbago | berubah | 2695 |
-| 2431 | magbakasyon | magbakasyon | berlibur | 6587 |
-| 2432 | magbalik | magbalik | kembali | 5932 |
-| 2433 | magbasa | magbasa | membaca | 2075 |
-| 2434 | magbayad | magbayad | membayar | 4773 |
-| 2435 | magbenta | magbenta | menjual | 8192 |
-| 2436 | magbigay | magbigay | memberi | 1078 |
-| 2437 | magbihis | magbihis | berubah | 9988 |
-| 2438 | magbilang | magbilang | menghitung | 16228 |
-| 2439 | magdagdag | magdagdag | tambahkan | 6141 |
-| 2440 | magdala | magdala | membawa | 2206 |
-| 2441 | magdamag | magdamag | sepanjang malam | 3292 |
-| 2442 | magdasal | magdasal | berdoa | 5934 |
-| 2443 | magdiwang | magdiwang | to celebrate | 10291 |
-| 2444 | magduda | magduda | to doubt | 22176 |
-| 2445 | magdulot | magdulot | kausa | 3966 |
-| 2446 | maghanap | maghanap | mencari | 1550 |
-| 2447 | maghapon | maghapon | sehari penuh | 4865 |
-| 2448 | maghilamos | maghilamos | to wash one's face | 29053 |
-| 2449 | maghintay | maghintay | menunggu | 2573 |
-| 2450 | maghiwalay | maghiwalay | memisahkan | 7631 |
-| 2451 | maghugas | maghugas | mencuci | 6588 |
-| 2452 | maghuhugas | maghuhugas | mencuci | 29054 |
-| 2453 | maging | maging | menjadi | 98 |
-| 2454 | magiting | magiting | patriotik | 9666 |
-| 2455 | magkaintindihan | magkaintindihan | to understand each other | 19015 |
-| 2456 | magkaisa | magkaisa | kuk | 6982 |
-| 2457 | magkakakilala | magkakakilala | known or acquainted to each other | 21198 |
-| 2458 | magkakapatid | magkakapatid | anak | 2761 |
-| 2459 | magkakilala | magkakilala | terjadi | 8043 |
-| 2460 | magkamali | magkamali | punya | 6707 |
-| 2461 | magkano | magkano | berapa | 1131 |
-| 2462 | magkapatid | magkapatid | child and a sibling collectively | 2575 |
-| 2463 | magkaroon | magkaroon | punya | 516 |
-| 2464 | magkasakit | magkasakit | punya | 6983 |
-| 2465 | magkasundo | magkasundo | perjanjian | 7902 |
-| 2466 | magkausap | magkausap | talking to each other | 12330 |
-| 2467 | magkita | magkita | bertemu | 3899 |
-| 2468 | magkuskos | magkuskos | gosok | 131 |
-| 2469 | maglaba | maglaba | to wash (one's clothes) | 17458 |
-| 2470 | maglabas | maglabas | bawa | 5247 |
-| 2471 | maglagay | maglagay | menyuap | 4490 |
-| 2472 | maglaho | maglaho | to vanish | 14197 |
-| 2473 | maglakad | maglakad | berjalan | 3432 |
-| 2474 | maglakbay | maglakbay | perjalanan | 5350 |
-| 2475 | maglaro | maglaro | bermain | 2028 |
-| 2476 | maglingkod | maglingkod | dinas | 5351 |
-| 2477 | maglinis | maglinis | bersih | 9363 |
-| 2478 | magluto | magluto | masak | 3433 |
-| 2479 | magma | magma | magma | 23480 |
-| 2480 | magmahal | magmahal | bercinta | 3512 |
-| 2481 | magmakaawa | magmakaawa | to beg for mercy | 24123 |
-| 2482 | magmaneho | magmaneho | mengemudi | 27980 |
-| 2483 | magmula | magmula | mulai | 3830 |
-| 2484 | magmura | magmura | to become cheap | 18452 |
-| 2485 | magna | magna | magna cum laude | 17192 |
-| 2486 | magnakaw | magnakaw | mencuri | 9844 |
-| 2487 | magnanakaw | magnanakaw | pencuri | 3434 |
-| 2488 | magnet | magnet | magnet | 9845 |
-| 2489 | mago | mago | magician | 17459 |
-| 2490 | magpaalam | magpaalam | berkata | 7776 |
-| 2491 | magpagawa | magpagawa | to ask someone to do something | 14407 |
-| 2492 | magpahinga | magpahinga | beristirahat | 3967 |
-| 2493 | magpakamatay | magpakamatay | bunuh diri | 8193 |
-| 2494 | magpakasal | magpakasal | menikah | 6370 |
-| 2495 | magpakita | magpakita | tunjuk | 3294 |
-| 2496 | magpakumbaba | magpakumbaba | to show humility | 16443 |
-| 2497 | magpaliwanag | magpaliwanag | menjelaskan | 8622 |
-| 2498 | magpanggap | magpanggap | to pretend | 12155 |
-| 2499 | magpasikat | magpasikat | to show off | 21594 |
-| 2500 | magpatuloy | magpatuloy | pergi | 5142 |
-| 2501 | magpatupad | magpatupad | to implement | 17194 |
-| 2502 | magpinsan | magpinsan | sepupu | 22178 |
-| 2503 | magpunas | magpunas | hapus | 133 |
-| 2504 | magpunta | magpunta | datang | 4583 |
-| 2505 | magreklamo | magreklamo | to complain | 7778 |
-| 2506 | magsabi | magsabi | mengatakan | 4124 |
-| 2507 | magsagawa | magsagawa | perkakas | 2877 |
-| 2508 | magsalita | magsalita | berbicara | 1025 |
-| 2509 | magsama | magsama | kuk | 5143 |
-| 2510 | magsarili | magsarili | diri sendiri | 999999 |
-| 2511 | magsasaka | magsasaka | petani | 1807 |
-| 2512 | magsayaw | magsayaw | to dance | 22853 |
-| 2513 | magsaysay | magsaysay | marga | 7515 |
-| 2514 | magselos | magselos | to become jealous | 21200 |
-| 2515 | magsimula | magsimula | memulai | 2639 |
-| 2516 | magsisi | magsisi | menyesal | 5736 |
-| 2517 | magsiyasat | magsiyasat | to investigate | 26258 |
-| 2518 | magsuklay | magsuklay | to comb (one's hair) | 25537 |
-| 2519 | magsulat | magsulat | menulis | 3006 |
-| 2520 | magsunog | magsunog | membakar | 14847 |
-| 2521 | magsuot | magsuot | pakaian | 5636 |
-| 2522 | magtago | magtago | bersembunyi | 7374 |
-| 2523 | magtagumpay | magtagumpay | kemenangan | 6852 |
-| 2524 | magtahi | magtahi | jahit | 138 |
-| 2525 | magtali | magtali | ikat | 137 |
-| 2526 | magtanggol | magtanggol | jantan | 9183 |
-| 2527 | magtanong | magtanong | tanya | 2304 |
-| 2528 | magtapon | magtapon | melempar | 15298 |
-| 2529 | magtapos | magtapos | akhir | 6853 |
-| 2530 | magtataho | magtataho | ambulant taho or bean curd vendor | 27987 |
-| 2531 | magtiwala | magtiwala | kepercayaan | 3606 |
-| 2532 | magtrabaho | magtrabaho | bekerja | 2932 |
-| 2533 | magtulungan | magtulungan | to help each other | 13283 |
-| 2534 | magturo | magturo | ajar | 6250 |
-| 2535 | maguindanao | maguindanao | kesultanan | 6708 |
-| 2536 | magulang | magulang | orang tua | 425 |
-| 2537 | magulo | magulo | ribut | 4047 |
-| 2538 | magustuhan | magustuhan | suka | 7240 |
-| 2539 | mahaba | mahaba | panjang | 1373 |
-| 2540 | mahal | mahal | mahal | 221 |
-| 2541 | mahalaga | mahalaga | penting | 369 |
-| 2542 | mahalumigmig | mahalumigmig | moist, damp, humid | 29066 |
-| 2543 | maharlika | maharlika | kelas | 8911 |
-| 2544 | mahigit | mahigit | lebih dari | 567 |
-| 2545 | mahigpit | mahigpit | tight | 1703 |
-| 2546 | mahilig | mahilig | suka | 898 |
-| 2547 | mahina | mahina | lemah | 1704 |
-| 2548 | mahinahon | mahinahon | tenang | 12161 |
-| 2549 | mahirap | mahirap | sulit | 297 |
-| 2550 | mahirapan | mahirapan | punya | 8046 |
-| 2551 | mahistrado | mahistrado | magistrat | 6856 |
-| 2552 | mahiya | mahiya | berasa | 6590 |
-| 2553 | mahiyain | mahiyain | pecundang | 8912 |
-| 2554 | mahuli | mahuli | boleh | 4264 |
-| 2555 | mahulog | mahulog | jatuh | 1399 |
-| 2556 | mahusay | mahusay | terampil | 660 |
-| 2557 | mai | mai | word loaded with meaning | 3008 |
-| 2558 | maibalik | maibalik | boleh | 5540 |
-| 2559 | maibsan | maibsan | to be able to be relieved | 10455 |
-| 2560 | maigi | maigi | bagus | 6051 |
-| 2561 | maikli | maikli | pendek | 4491 |
-| 2562 | maiksi | maiksi | pendek | 12918 |
-| 2563 | mainam | mainam | denda | 2136 |
-| 2564 | maingat | maingat | hati-hati | 4584 |
-| 2565 | maingay | maingay | ribut | 4048 |
-| 2566 | mainit | mainit | panas | 661 |
-| 2567 | maintindihan | maintindihan | mengerti | 1198 |
-| 2568 | mais | mais | jagung | 4049 |
-| 2569 | maisip | maisip | boleh | 3358 |
-| 2570 | maitama | maitama | to be able to correct something | 21606 |
-| 2571 | maitim | maitim | gelap | 3900 |
-| 2572 | maka | maka | kali | 875 |
-| 2573 | makabago | makabago | modern | 11034 |
-| 2574 | makabayan | makabayan | patriotic | 4265 |
-| 2575 | makagawa | makagawa | boleh | 2354 |
-| 2576 | makaintindi | makaintindi | to be able to understand | 23143 |
-| 2577 | makakain | makakain | terjadi | 3514 |
-| 2578 | makakalimutin | makakalimutin | forgetful | 29072 |
-| 2579 | makakita | makakita | boleh | 2933 |
-| 2580 | makakuha | makakuha | boleh | 1981 |
-| 2581 | makalangit | makalangit | bagai langit | 9671 |
-| 2582 | makalimot | makalimot | to happen to forget | 10853 |
-| 2583 | makalimutan | makalimutan | lupa | 5144 |
-| 2584 | makapal | makapal | tebal | 2640 |
-| 2585 | makaramdam | makaramdam | merasakan | 6053 |
-| 2586 | makaranas | makaranas | boleh | 8047 |
-| 2587 | makarinig | makarinig | dengar | 7093 |
-| 2588 | makaroni | makaroni | makaroni | 999999 |
-| 2589 | makasarili | makasarili | egoistis | 7781 |
-| 2590 | makata | makata | penyair | 4406 |
-| 2591 | makatapos | makatapos | to be able to graduate | 9850 |
-| 2592 | makatulog | makatulog | ketiduran | 4125 |
-| 2593 | makausap | makausap | diajak bicara | 2697 |
-| 2594 | makilala | makilala | mengenal | 1933 |
-| 2595 | makina | makina | mesin | 2305 |
-| 2596 | makinang | makinang | berlian | 7908 |
-| 2597 | makinig | makinig | dengarkan | 1655 |
-| 2598 | makinis | makinis | licin | 6144 |
-| 2599 | makipot | makipot | narrow | 10297 |
-| 2600 | makita | makita | melihat | 207 |
-| 2601 | makitid | makitid | sempit | 6145 |
-| 2602 | makoto | makoto | tas | 999999 |
-| 2603 | makuha | makuha | boleh | 1002 |
-| 2604 | makulit | makulit | nakal | 5936 |
-| 2605 | malabo | malabo | keras | 3832 |
-| 2606 | malagkit | malagkit | beras ketan | 8469 |
-| 2607 | malakanyang | malakanyang | pemerintah | 6710 |
-| 2608 | malakas | malakas | kuat | 327 |
-| 2609 | malaki | malaki | besar | 598 |
-| 2610 | malakihan | malakihan | to find something big | 28467 |
-| 2611 | malala | malala | asam | 4867 |
-| 2612 | malalakas | malalakas | bentuk jamak | 5050 |
-| 2613 | malalaki | malalaki | bentuk jamak | 6373 |
-| 2614 | malaman | malaman | tahu | 303 |
-| 2615 | malamang | malamang | kemungkinan | 743 |
-| 2616 | malambot | malambot | lembut | 2698 |
-| 2617 | malamig | malamig | dingin | 1285 |
-| 2618 | malaon | malaon | panjang | 999999 |
-| 2619 | malapad | malapad | lebar | 8913 |
-| 2620 | malapit | malapit | dekat | 191 |
-| 2621 | malapitan | malapitan | marga | 7633 |
-| 2622 | malas | malas | kesialan | 5541 |
-| 2623 | malawak | malawak | luas | 695 |
-| 2624 | malay | malay | sadar | 1026 |
-| 2625 | malaya | malaya | bebas | 1511 |
-| 2626 | malayang | malayang | bebas | 1769 |
-| 2627 | malayo | malayo | jauh | 749 |
-| 2628 | Malaysia | Malaysia | malaysia | 3152 |
-| 2629 | mali | mali | salah | 554 |
-| 2630 | maliban | maliban | kecuali | 632 |
-| 2631 | malibog | malibog | sensual | 7244 |
-| 2632 | maligamgam | maligamgam | hangat | 17208 |
-| 2633 | maligaya | maligaya | senang | 6987 |
-| 2634 | maligo | maligo | mandi | 3969 |
-| 2635 | maliit | maliit | kecil | 218 |
-| 2636 | malikhain | malikhain | kreatif | 10649 |
-| 2637 | maliligaw | maliligaw | tersesat | 20686 |
-| 2638 | maliliit | maliliit | kecil | 568 |
-| 2639 | malinaw | malinaw | bening | 977 |
-| 2640 | malinis | malinis | bersih | 2699 |
-| 2641 | maliwanag | maliwanag | pintar | 1332 |
-| 2642 | mall | mall | barang belanjaan | 1552 |
-| 2643 | malubha | malubha | serius | 7909 |
-| 2644 | malungkot | malungkot | sedih | 1726 |
-| 2645 | malupit | malupit | kejam | 4407 |
-| 2646 | malusog | malusog | bunyi | 5937 |
-| 2647 | maluwag | maluwag | lebar | 4585 |
-| 2648 | mama | mama | om | 957 |
-| 2649 | mamad | mamad | melunak | 999999 |
-| 2650 | mamaga | mamaga | membengkak | 23149 |
-| 2651 | mamahalin | mamahalin | mahal | 3901 |
-| 2652 | mamamahayag | mamamahayag | jurnalis | 4340 |
-| 2653 | mamamayan | mamamayan | warga negara | 517 |
-| 2654 | mamasa | mamasa | to become damp | 12922 |
-| 2655 | mamatay | mamatay | mati | 832 |
-| 2656 | mamay | mamay | grandfather | 17766 |
-| 2657 | mamaya | mamaya | nanti | 2258 |
-| 2658 | mambabasa | mambabasa | pembaca | 3075 |
-| 2659 | mambabatas | mambabatas | legislator | 3217 |
-| 2660 | mamili | mamili | pembelian | 4494 |
-| 2661 | mamimili | mamimili | buyer | 2464 |
-| 2662 | mampat | mampat | tiga | 999999 |
-| 2663 | mamumuhunan | mamumuhunan | investor | 8050 |
-| 2664 | mamuno | mamuno | timbal | 7634 |
-| 2665 | man | man | bahkan | 99 |
-| 2666 | mana | mana | mana | 3678 |
-| 2667 | managinip | managinip | to dream | 19836 |
-| 2668 | manahimik | manahimik | membungkam | 6988 |
-| 2669 | manalo | manalo | marga | 1080 |
-| 2670 | mananakop | mananakop | conqueror | 6484 |
-| 2671 | mananaliksik | mananaliksik | peneliti | 1934 |
-| 2672 | mananalo | mananalo | pemenang | 4127 |
-| 2673 | manang | manang | ibu | 6485 |
-| 2674 | manatili | manatili | tetap | 3515 |
-| 2675 | mandato | mandato | mandate | 12923 |
-| 2676 | mandirigma | mandirigma | pendekar | 4408 |
-| 2677 | mang | mang | bung | 379 |
-| 2678 | manga | manga | manga | 5938 |
-| 2679 | mangabayo | mangabayo | kuda | 999999 |
-| 2680 | mangangalakal | mangangalakal | pedagang | 5051 |
-| 2681 | mangangaral | mangangaral | preacher | 9366 |
-| 2682 | mangarap | mangarap | bermimpi | 4186 |
-| 2683 | mangaso | mangaso | buru | 112 |
-| 2684 | mangga | mangga | pohon mangga | 5253 |
-| 2685 | manggagamot | manggagamot | dokter | 3076 |
-| 2686 | manggagawa | manggagawa | buruh | 958 |
-| 2687 | manggulo | manggulo | to cause trouble or disorder | 21624 |
-| 2688 | manghusga | manghusga | to judge | 21625 |
-| 2689 | mangingisda | mangingisda | nelayan | 4586 |
-| 2690 | mangkok | mangkok | mangkok | 8914 |
-| 2691 | manguna | manguna | to lead (to be ahead) | 14208 |
-| 2692 | mangyari | mangyari | terjadi | 662 |
-| 2693 | manhid | manhid | mati rasa | 6374 |
-| 2694 | mani | mani | kacang tanah | 5052 |
-| 2695 | manigarilyo | manigarilyo | merokok | 29092 |
-| 2696 | manika | manika | boneka | 7520 |
-| 2697 | manipis | manipis | nipis | 3516 |
-| 2698 | manipula | manipula | manipulasi | 999999 |
-| 2699 | manirahan | manirahan | tinggal | 4868 |
-| 2700 | maniwala | maniwala | percaya | 2137 |
-| 2701 | manlalaro | manlalaro | pemain | 1256 |
-| 2702 | manliligaw | manliligaw | perayu | 6255 |
-| 2703 | manloloko | manloloko | unfaithful spouse | 8051 |
-| 2704 | manny | manny | jantan | 3153 |
-| 2705 | mano | mano | marga | 6055 |
-| 2706 | manok | manok | ayam | 1133 |
-| 2707 | manong | manong | bung | 3154 |
-| 2708 | manonood | manonood | pemirsa | 1467 |
-| 2709 | manood | manood | menonton | 2763 |
-| 2710 | mansanas | mansanas | apel | 4779 |
-| 2711 | mantika | mantika | minyak | 6147 |
-| 2712 | manuel | manuel | jantan | 3435 |
-| 2713 | manukan | manukan | chicken coop | 16957 |
-| 2714 | manunulat | manunulat | penulis | 1081 |
-| 2715 | manwal | manwal | manual (booklet that instructs) | 18172 |
-| 2716 | manzano | manzano | marga | 9187 |
-| 2717 | mapa | mapa | peta | 1468 |
-| 2718 | mapagbigay | mapagbigay | dermawan | 11936 |
-| 2719 | mapagbigyan | mapagbigyan | to be able to accommodate someone/something | 15083 |
-| 2720 | mapagtanto | mapagtanto | to come to realize something | 19844 |
-| 2721 | mapahiya | mapahiya | hilang | 9527 |
-| 2722 | mapait | mapait | pahit | 8197 |
-| 2723 | mapalad | mapalad | marga | 8915 |
-| 2724 | mapanganib | mapanganib | berbahaya | 3077 |
-| 2725 | mapansin | mapansin | mewujudkan | 3297 |
-| 2726 | mapatay | mapatay | membungkam | 8470 |
-| 2727 | mapayapa | mapayapa | ramah tamah | 7247 |
-| 2728 | mapuno | mapuno | covered with trees | 8916 |
-| 2729 | mapurol | mapurol | tumpul | 23502 |
-| 2730 | maputi | maputi | lightskinned | 2356 |
-| 2731 | marahas | marahas | agresif | 3833 |
-| 2732 | marahil | marahil | kemungkinan | 1027 |
-| 2733 | maramdaman | maramdaman | merasa | 1842 |
-| 2734 | marami | marami | banyak | 192 |
-| 2735 | maraming | maraming | banyak | 92 |
-| 2736 | maranasan | maranasan | dialami | 4587 |
-| 2737 | marangal | marangal | jujur | 4588 |
-| 2738 | marco | marco | markus | 2466 |
-| 2739 | marcos | marcos | markus | 614 |
-| 2740 | mare | mare | dekat | 7635 |
-| 2741 | maria | maria | mariam | 778 |
-| 2742 | mariano | mariano | jantan | 8199 |
-| 2743 | marinduque | marinduque | propinsi | 5147 |
-| 2744 | marinig | marinig | mendengar | 1134 |
-| 2745 | mario | mario | jantan | 3834 |
-| 2746 | mark | mark | markus | 932 |
-| 2747 | marka | marka | markus | 2764 |
-| 2748 | marquez | marquez | marga | 5843 |
-| 2749 | marso | marso | maret | 1587 |
-| 2750 | martes | martes | Selasa | 4673 |
-| 2751 | martin | martin | jantan | 1620 |
-| 2752 | martinez | martinez | marga | 9675 |
-| 2753 | martir | martir | martyr | 7097 |
-| 2754 | marunong | marunong | bijaksana | 959 |
-| 2755 | mary | mary | Mary | 3436 |
-| 2756 | mas | mas | lebih | 39 |
-| 2757 | masa | masa | adonan | 1882 |
-| 2758 | masagana | masagana | makmur | 8052 |
-| 2759 | masagip | masagip | to be able to be rescued | 26667 |
-| 2760 | masahe | masahe | massage | 13091 |
-| 2761 | masakit | masakit | sakit | 713 |
-| 2762 | masaklap | masaklap | menyinggung | 6486 |
-| 2763 | masaklaw | masaklaw | comprehensive | 21640 |
-| 2764 | masaktan | masaktan | terluka | 4187 |
-| 2765 | masalimuot | masalimuot | rumit | 5352 |
-| 2766 | masama | masama | buruk | 437 |
-| 2767 | masangsang | masangsang | having a strong, disagreeable odor | 24828 |
-| 2768 | masarap | masarap | enak | 779 |
-| 2769 | masaya | masaya | senang | 291 |
-| 2770 | masigasig | masigasig | rajin | 4780 |
-| 2771 | masigla | masigla | antusias | 6713 |
-| 2772 | masikip | masikip | tight | 6990 |
-| 2773 | masilayan | masilayan | to take a glimpse of | 9189 |
-| 2774 | masining | masining | seniah | 7638 |
-| 2775 | masipag | masipag | rajin | 4341 |
-| 2776 | masira | masira | patah | 3902 |
-| 2777 | masjid | masjid | mosque | 27376 |
-| 2778 | maskara | maskara | topeng | 8471 |
-| 2779 | maski | maski | bahkan | 4674 |
-| 2780 | masugid | masugid | diligent | 8918 |
-| 2781 | masyado | masyado | terlalu | 1106 |
-| 2782 | mata | mata | mata | 148 |
-| 2783 | mataas | mataas | tinggi | 243 |
-| 2784 | mataba | mataba | gemuk | 2641 |
-| 2785 | matabang | matabang | lemah | 9043 |
-| 2786 | matagal | matagal | panjang | 298 |
-| 2787 | matagumpay | matagumpay | successful | 1028 |
-| 2788 | matakot | matakot | takut | 2408 |
-| 2789 | matalas | matalas | tajam | 9677 |
-| 2790 | matalik | matalik | akrab | 3759 |
-| 2791 | matalim | matalim | tajam | 12928 |
-| 2792 | matalino | matalino | pintar | 2138 |
-| 2793 | matalo | matalo | kalah | 3760 |
-| 2794 | matamis | matamis | manis | 3009 |
-| 2795 | matanda | matanda | tua | 1469 |
-| 2796 | matanggal | matanggal | boleh | 5053 |
-| 2797 | matanggap | matanggap | boleh | 1982 |
-| 2798 | matangkad | matangkad | tinggi | 5355 |
-| 2799 | matapang | matapang | berani | 2409 |
-| 2800 | matapat | matapat | jujur | 6260 |
-| 2801 | matapos | matapos | berakhirkan | 158 |
-| 2802 | matataas | matataas | bentuk jamak | 3519 |
-| 2803 | matatag | matatag | marga | 1286 |
-| 2804 | mate | mate | syahmat | 9855 |
-| 2805 | matematika | matematika | matematika | 4781 |
-| 2806 | matematiko | matematiko | mathematician | 26304 |
-| 2807 | mateo | mateo | matius | 1512 |
-| 2808 | materyal | materyal | bahan | 1621 |
-| 2809 | matibay | matibay | keuletan | 2306 |
-| 2810 | matigas | matigas | keras | 2358 |
-| 2811 | matindi | matindi | sangat | 2701 |
-| 2812 | matingkad | matingkad | pintar | 9190 |
-| 2813 | matino | matino | waras | 6714 |
-| 2814 | matres | matres | mattress | 22188 |
-| 2815 | matris | matris | rahim | 9191 |
-| 2816 | matsing | matsing | small monkey | 17783 |
-| 2817 | matulog | matulog | tidur | 1771 |
-| 2818 | matuto | matuto | belajar | 1588 |
-| 2819 | matuwid | matuwid | lurus | 5054 |
-| 2820 | mauna | mauna | kesatu | 8325 |
-| 2821 | maunawaan | maunawaan | tahu | 3360 |
-| 2822 | maunlad | maunlad | progressive | 4675 |
-| 2823 | mawala | mawala | menghilang | 329 |
-| 2824 | may | may | ada | 12 |
-| 2825 | maya | maya | sparrow | 851 |
-| 2826 | mayabang | mayabang | pongah | 6056 |
-| 2827 | mayaman | mayaman | kaya | 1168 |
-| 2828 | mayayaman | mayayaman | bentuk jamak | 6261 |
-| 2829 | maybahay | maybahay | ibu rumah tangga | 6864 |
-| 2830 | maykapal | maykapal | allah | 4869 |
-| 2831 | maynila | maynila | manila | 555 |
-| 2832 | mayo | mayo | mei | 1169 |
-| 2833 | mayon | mayon | tanda elipsis | 9371 |
-| 2834 | mayor | mayor | major | 1843 |
-| 2835 | mayora | mayora | mayoress of a city or municipality/town | 25230 |
-| 2836 | mayorya | mayorya | mayoritas | 8628 |
-| 2837 | mayroon | mayroon | beberapa | 174 |
-| 2838 | medalya | medalya | medali | 6597 |
-| 2839 | medina | medina | madinah | 9858 |
-| 2840 | medisina | medisina | obat | 4267 |
-| 2841 | medyas | medyas | kaus kaki | 11415 |
-| 2842 | medyo | medyo | sedikit | 343 |
-| 2843 | megan | megan | betina | 9532 |
-| 2844 | meme | meme | act of going to sleep | 7912 |
-| 2845 | memorya | memorya | ingatan | 6262 |
-| 2846 | mendiola | mendiola | marga | 8201 |
-| 2847 | mendoza | mendoza | marga | 2209 |
-| 2848 | menor | menor | anak | 4129 |
-| 2849 | mensahe | mensahe | komunikasi | 1844 |
-| 2850 | mental | mental | mental | 4677 |
-| 2851 | mercado | mercado | marga | 4268 |
-| 2852 | merkado | merkado | pasar | 1589 |
-| 2853 | meron | meron | ada | 330 |
-| 2854 | mes | mes | bulan | 999999 |
-| 2855 | mesa | mesa | meja | 2031 |
-| 2856 | mesiyas | mesiyas | mesias | 7103 |
-| 2857 | metal | metal | logam | 2766 |
-| 2858 | metapisika | metapisika | metaphysics | 28031 |
-| 2859 | metodolohiya | metodolohiya | methodology | 17220 |
-| 2860 | metro | metro | meter | 606 |
-| 2861 | migmig | migmig | petugas imigrasi | 999999 |
-| 2862 | miguel | miguel | jantan | 2307 |
-| 2863 | mika | mika | mika | 8473 |
-| 2864 | mikrobyo | mikrobyo | mikrob | 5847 |
-| 2865 | mikropono | mikropono | microphone | 13939 |
-| 2866 | mikroskopyo | mikroskopyo | mikroskop | 7913 |
-| 2867 | mil | mil | thousand | 19502 |
-| 2868 | milagro | milagro | mukjizat | 8921 |
-| 2869 | milan | milan | milan | 6150 |
-| 2870 | milenyo | milenyo | millennium | 16968 |
-| 2871 | militar | militar | tentara | 876 |
-| 2872 | milya | milya | mil | 4678 |
-| 2873 | milyon | milyon | sejuta | 960 |
-| 2874 | milyonaryo | milyonaryo | millionaire | 13521 |
-| 2875 | mima | mima | teman wanita | 999999 |
-| 2876 | mina | mina | tambang | 5148 |
-| 2877 | minahan | minahan | ranjau | 8326 |
-| 2878 | minamahal | minamahal | tercinta | 1470 |
-| 2879 | mindanao | mindanao | marga | 1029 |
-| 2880 | mineral | mineral | mineral | 2410 |
-| 2881 | minero | minero | miner | 15310 |
-| 2882 | ministeryo | ministeryo | kementerian | 5256 |
-| 2883 | ministro | ministro | menteri | 1883 |
-| 2884 | minsan | minsan | kadang | 208 |
-| 2885 | minutero | minutero | jarum menit | 999999 |
-| 2886 | minuto | minuto | menit | 1334 |
-| 2887 | mira | mira | betina | 9195 |
-| 2888 | mirasol | mirasol | bunga matahari | 6376 |
-| 2889 | misa | misa | misa | 3221 |
-| 2890 | misil | misil | misil | 999999 |
-| 2891 | misis | misis | ibu | 3682 |
-| 2892 | mismo | mismo | tepat | 607 |
-| 2893 | mister | mister | mister | 5150 |
-| 2894 | misteryo | misteryo | misteri | 5257 |
-| 2895 | misteryoso | misteryoso | mysterious | 21212 |
-| 2896 | misyon | misyon | tugas | 2467 |
-| 2897 | misyonaryo | misyonaryo | missionary | 15989 |
-| 2898 | mitolohiya | mitolohiya | mythology | 7915 |
-| 2899 | miyembro | miyembro | anggota | 385 |
-| 2900 | miyerkules | miyerkules | Rabu | 5258 |
-| 2901 | mo | mo | kamu | 20 |
-| 2902 | modelo | modelo | model | 1400 |
-| 2903 | moises | moises | musa | 2411 |
-| 2904 | monasteryo | monasteryo | biara | 3971 |
-| 2905 | mong | mong | kamu | 83 |
-| 2906 | mongol | mongol | pencil | 19860 |
-| 2907 | montano | montano | marga | 9535 |
-| 2908 | monte | monte | marga | 9536 |
-| 2909 | monumento | monumento | monument | 9196 |
-| 2910 | moral | moral | moral | 3299 |
-| 2911 | morales | morales | marga | 7642 |
-| 2912 | moralidad | moralidad | morality | 6264 |
-| 2913 | moro | moro | bahasa spanyol | 4130 |
-| 2914 | morpolohiya | morpolohiya | morphology | 21066 |
-| 2915 | motor | motor | enjin | 2703 |
-| 2916 | motorsiklo | motorsiklo | sepeda motor | 6058 |
-| 2917 | mudra | mudra | ibu | 23836 |
-| 2918 | muhammad | muhammad | muhammad | 5260 |
-| 2919 | mukha | mukha | wajah | 117 |
-| 2920 | mula | mula | bagal | 18 |
-| 2921 | mulat | mulat | perbuatan | 7388 |
-| 2922 | muli | muli | lagi | 304 |
-| 2923 | multo | multo | hantu | 3683 |
-| 2924 | muna | muna | sementara | 222 |
-| 2925 | mundo | mundo | dunia | 146 |
-| 2926 | mungkahi | mungkahi | mosi | 4343 |
-| 2927 | muni | muni | logika | 8476 |
-| 2928 | munisipyo | munisipyo | balai kota | 4679 |
-| 2929 | munti | munti | kecil | 32 |
-| 2930 | muntik | muntik | hampir | 3223 |
-| 2931 | mura | mura | murah | 1107 |
-| 2932 | museo | museo | museum | 8329 |
-| 2933 | musika | musika | musik | 1287 |
-| 2934 | Muslim | Muslim | Muslim | 1200 |
-| 2935 | muwebles | muwebles | furnitur | 21067 |
-| 2936 | Myanmar | Myanmar | myanmar | 8330 |
-| 2937 | na | na | yang | 3 |
-| 2938 | naapektuhan | naapektuhan | complete aspect of maapektuhan | 3524 |
-| 2939 | nabasa | nabasa | complete aspect of mabasa | 1335 |
-| 2940 | nabubulok | nabubulok | kemerosotan | 8333 |
-| 2941 | nabuhay | nabuhay | complete aspect of mabuhay | 2171 |
-| 2942 | nadine | nadine | betina | 3525 |
-| 2943 | naga | naga | dragon | 2882 |
-| 2944 | nagaganap | nagaganap | kala kini | 1727 |
-| 2945 | naganap | naganap | kala lampau | 934 |
-| 2946 | nagandahan | nagandahan | complete aspect of magandahan | 18181 |
-| 2947 | nagbilin | nagbilin | memerintah | 999999 |
-| 2948 | naghugas | naghugas | complete aspect of maghugas | 16450 |
-| 2949 | naging | naging | menjadi | 93 |
-| 2950 | nagkaroon | nagkaroon | memiliki | 274 |
-| 2951 | nagkuwento | nagkuwento | complete aspect of magkuwento | 26329 |
-| 2952 | nagnakaw | nagnakaw | complete aspect of magnakaw | 10157 |
-| 2953 | nagpaubaya | nagpaubaya | complete aspect of magpaubaya | 24187 |
-| 2954 | nagsasalita | nagsasalita | berbicara | 901 |
-| 2955 | nagustuhan | nagustuhan | complete aspect of magustuhan | 2038 |
-| 2956 | nahanap | nahanap | menemukan | 5751 |
-| 2957 | nais | nais | ingin | 679 |
-| 2958 | naisakatuparan | naisakatuparan | complete aspect of maisakatuparan | 11425 |
-| 2959 | nakagawa | nakagawa | marga | 3906 |
-| 2960 | nakain | nakain | complete aspect of makain | 11965 |
-| 2961 | nakainom | nakainom | drunk | 11057 |
-| 2962 | nakakaloka | nakakaloka | feminin | 9208 |
-| 2963 | nakakita | nakakita | gergaji | 1513 |
-| 2964 | nakalalasing | nakalalasing | alcoholic | 28076 |
-| 2965 | nakaraan | nakaraan | masa lalu | 978 |
-| 2966 | nakatayo | nakatayo | standing | 1514 |
-| 2967 | nakatulong | nakatulong | instrumental | 2940 |
-| 2968 | nakaw | nakaw | act of stealing | 10307 |
-| 2969 | nakawin | nakawin | to steal | 13957 |
-| 2970 | nakibahagi | nakibahagi | complete aspect of makibahagi | 16003 |
-| 2971 | nakita | nakita | gergaji | 169 |
-| 2972 | naku | naku | ampun | 1472 |
-| 2973 | naligaw | naligaw | complete aspect of maligaw | 8930 |
-| 2974 | naman | naman | saja | 24 |
-| 2975 | namatay | namatay | meninggal | 456 |
-| 2976 | nami | nami | india | 6067 |
-| 2977 | namin | namin | kami | 84 |
-| 2978 | nana | nana | nanah | 4685 |
-| 2979 | nanaginip | nanaginip | complete aspect of managinip | 8067 |
-| 2980 | nanaman | nanaman | lagi | 3841 |
-| 2981 | nanay | nanay | ibu | 469 |
-| 2982 | nandito | nandito | di sini | 1622 |
-| 2983 | nandiyan | nandiyan | cup cup | 3614 |
-| 2984 | nandoon | nandoon | di sana | 8068 |
-| 2985 | nang | nang | jika | 42 |
-| 2986 | nangailangan | nangailangan | complete aspect of mangailangan | 15335 |
-| 2987 | nangyari | nangyari | terjadi | 344 |
-| 2988 | naninigarilyo | naninigarilyo | merokok | 10164 |
-| 2989 | naniniwala | naniniwala | percaya | 478 |
-| 2990 | naniwala | naniwala | complete aspect of maniwala | 3227 |
-| 2991 | nanlaban | nanlaban | complete aspect of manlaban | 21708 |
-| 2992 | napapanahon | napapanahon | tepat waktu | 12731 |
-| 2993 | napoles | napoles | marga | 4686 |
-| 2994 | narito | narito | di sini | 2266 |
-| 2995 | nariyan | nariyan | cup cup | 8934 |
-| 2996 | naroon | naroon | cup cup | 4507 |
-| 2997 | nars | nars | perawat | 6273 |
-| 2998 | nasa | nasa | di | 77 |
-| 2999 | nasaan | nasaan | di mana | 1590 |
-| 3000 | nasama | nasama | complete aspect of masama | 14899 |
-| 3001 | nasyon | nasyon | negara | 6877 |
-| 3002 | nasyonalidad | nasyonalidad | nationality | 16453 |
-| 3003 | nasyonalismo | nasyonalismo | kebangsaan | 8774 |
-| 3004 | natauhan | natauhan | complete aspect of matauhan | 12534 |
-| 3005 | natin | natin | kita | 68 |
-| 3006 | natural | natural | alami | 698 |
-| 3007 | navarro | navarro | marga | 7652 |
-| 3008 | nawa | nawa | tersebut | 4058 |
-| 3009 | nay | nay | alamat | 6604 |
-| 3010 | nayon | nayon | desa | 2532 |
-| 3011 | ne | ne | pertanyaan | 6995 |
-| 3012 | nega | nega | pessimistic | 8491 |
-| 3013 | negatibo | negatibo | negative | 4688 |
-| 3014 | negosasyon | negosasyon | negotiation | 7397 |
-| 3015 | negosyante | negosyante | pengusaha | 1937 |
-| 3016 | negosyo | negosyo | perusahaan | 539 |
-| 3017 | nene | nene | saudari | 9873 |
-| 3018 | nepotismo | nepotismo | nepotisme | 999999 |
-| 3019 | nerbiyos | nerbiyos | saraf | 8775 |
-| 3020 | neutral | neutral | neutral | 12537 |
-| 3021 | nga | nga | memang | 50 |
-| 3022 | ngalan | ngalan | nama | 2267 |
-| 3023 | ngayon | ngayon | sekarang | 48 |
-| 3024 | ngima | ngima | kecil | 999999 |
-| 3025 | ngipin | ngipin | gigi | 1005 |
-| 3026 | ngiti | ngiti | senyum | 1258 |
-| 3027 | ngiyaw | ngiyaw | meong | 999999 |
-| 3028 | ngo | ngo | bahasa china | 8776 |
-| 3029 | ngumiti | ngumiti | tersenyum | 2647 |
-| 3030 | ngunit | ngunit | tetapi | 72 |
-| 3031 | ni | ni | milik | 13 |
-| 3032 | nicole | nicole | betina | 5755 |
-| 3033 | Nihongo | Nihongo | bahasa Jepang | 999999 |
-| 3034 | nila | nila | mereka | 36 |
-| 3035 | nilabasan | nilabasan | complete aspect of labasan | 8071 |
-| 3036 | nilalang | nilalang | makhluk | 1053 |
-| 3037 | nilamon | nilamon | makan | 9875 |
-| 3038 | nina | nina | oleh | 358 |
-| 3039 | ninakaw | ninakaw | complete aspect of nakawin | 5756 |
-| 3040 | ninang | ninang | ibu baptis | 6723 |
-| 3041 | ningning | ningning | perbuatan | 8778 |
-| 3042 | ninong | ninong | bapak baptis | 5456 |
-| 3043 | ninoy | ninoy | jantan | 4191 |
-| 3044 | ninuno | ninuno | leluhur | 1886 |
-| 3045 | ninyo | ninyo | kalian | 556 |
-| 3046 | nita | nita | complete aspect of mita | 27105 |
-| 3047 | nito | nito | ini | 14239 |
-| 3048 | nitso | nitso | niche (all senses) | 18188 |
-| 3049 | niya | niya | dia | 25 |
-| 3050 | niyebe | niyebe | salju | 13110 |
-| 3051 | niyo | niyo | kalian | 320 |
-| 3052 | niyog | niyog | kelapa | 4059 |
-| 3053 | niyon | niyon | balik halaman | 9054 |
-| 3054 | no | no | tidak | 197 |
-| 3055 | nobela | nobela | novel | 2177 |
-| 3056 | nobenta | nobenta | ninety | 23561 |
-| 3057 | noble | noble | mulia | 999999 |
-| 3058 | nobya | nobya | pacar | 9394 |
-| 3059 | nobyembre | nobyembre | november | 1337 |
-| 3060 | noe | noe | noah | 5649 |
-| 3061 | nones | nones | ganjil | 999999 |
-| 3062 | noo | noo | dahi | 2084 |
-| 3063 | nood | nood | act of watching or viewing something | 21229 |
-| 3064 | noon | noon | dahulu | 286 |
-| 3065 | noong | noong | ketika | 67 |
-| 3066 | nordeste | nordeste | timur laut | 999999 |
-| 3067 | normal | normal | normal | 805 |
-| 3068 | norte | norte | utara | 2770 |
-| 3069 | north | north | nusa | 2085 |
-| 3070 | nosi | nosi | siapa | 999999 |
-| 3071 | nu | nu | gnu | 4793 |
-| 3072 | nuklear | nuklear | nuclear | 23563 |
-| 3073 | numero | numero | angka | 879 |
-| 3074 | nutrisyon | nutrisyon | nutrisi | 5269 |
-| 3075 | nuwebe | nuwebe | sembilan | 19899 |
-| 3076 | o | o | atau | 29613 |
-| 3077 | oa | oa | overaktif | 8073 |
-| 3078 | obispo | obispo | uskup | 3444 |
-| 3079 | obligasyon | obligasyon | tanggung jawab | 6159 |
-| 3080 | oblo | oblo | penjara | 999999 |
-| 3081 | obra | obra | literary work | 5161 |
-| 3082 | obserbasyon | obserbasyon | observation | 5652 |
-| 3083 | ocampo | ocampo | marga | 9215 |
-| 3084 | oeste | oeste | barat | 999999 |
-| 3085 | ok | ok | oke | 854 |
-| 3086 | okasyon | okasyon | kejadian | 3532 |
-| 3087 | okey | okey | sama | 4595 |
-| 3088 | oktubre | oktubre | oktober | 1291 |
-| 3089 | olanda | olanda | Belanda | 26380 |
-| 3090 | olandes | olandes | belanda | 7542 |
-| 3091 | oliba | oliba | zaitun | 9695 |
-| 3092 | olibo | olibo | olive (tree) | 11577 |
-| 3093 | omelet | omelet | telur dadar | 999999 |
-| 3094 | on | on | in a relationship with someone | 176 |
-| 3095 | onesto | onesto | jujur | 999999 |
-| 3096 | ong | ong | bahasa china | 5855 |
-| 3097 | onse | onse | eleven | 26382 |
-| 3098 | oo | oo | ya | 362 |
-| 3099 | opera | opera | opera | 4794 |
-| 3100 | operasyon | operasyon | operasi | 729 |
-| 3101 | opinyon | opinyon | opini | 3087 |
-| 3102 | opisina | opisina | kantor | 1558 |
-| 3103 | opisyal | opisyal | pejabat | 371 |
-| 3104 | opo | opo | ya | 4419 |
-| 3105 | oportunidad | oportunidad | kesempatan | 5758 |
-| 3106 | oposisyon | oposisyon | oposisi | 5162 |
-| 3107 | opsiyon | opsiyon | option | 21088 |
-| 3108 | ora | ora | hour (only in certain expressions) | 19531 |
-| 3109 | oras | oras | waktu | 123 |
-| 3110 | orasan | orasan | jam | 7400 |
-| 3111 | order | order | pesanan | 880 |
-| 3112 | organisasyon | organisasyon | organisasi | 1259 |
-| 3113 | organisme | organisme | organisme | 999999 |
-| 3114 | organismo | organismo | organism | 2311 |
-| 3115 | organo | organo | organ | 7925 |
-| 3116 | orig | orig | original (not fake) | 18052 |
-| 3117 | orihinal | orihinal | orisinal | 1082 |
-| 3118 | oro | oro | gold | 6727 |
-| 3119 | oros | oros | berlian | 999999 |
-| 3120 | ospital | ospital | rumah sakit | 1231 |
-| 3121 | otel | otel | hotel | 25271 |
-| 3122 | otso | otso | delapan | 7122 |
-| 3123 | pa | pa | masih | 16 |
-| 3124 | paa | paa | kaki | 447 |
-| 3125 | paalala | paalala | pemakluman | 2708 |
-| 3126 | paalam | paalam | selamat tinggal | 5164 |
-| 3127 | paanan | paanan | jari kaki | 3619 |
-| 3128 | paano | paano | bagaimana | 126 |
-| 3129 | paaralan | paaralan | sekolah | 479 |
-| 3130 | pabagalin | pabagalin | to slow down | 22931 |
-| 3131 | pabahay | pabahay | proyek | 5363 |
-| 3132 | pabango | pabango | parfum | 6277 |
-| 3133 | pabayaan | pabayaan | mengabaikan | 6072 |
-| 3134 | pabigat | pabigat | burden | 7655 |
-| 3135 | pabilisin | pabilisin | to speed up | 29208 |
-| 3136 | pablo | pablo | paul | 855 |
-| 3137 | pabrika | pabrika | pabrik | 4596 |
-| 3138 | pacquiao | pacquiao | marga | 4420 |
-| 3139 | padala | padala | delivered item | 6391 |
-| 3140 | pader | pader | dinding | 1292 |
-| 3141 | padilla | padilla | marga | 1623 |
-| 3142 | padrastro | padrastro | ayah tiri | 999999 |
-| 3143 | padre | padre | ayah | 2365 |
-| 3144 | pagalingin | pagalingin | to be cured by someone | 17848 |
-| 3145 | pagamutan | pagamutan | rumah sakit | 9878 |
-| 3146 | pagawaan | pagawaan | pabrik | 5554 |
-| 3147 | pagbabago | pagbabago | perubahan | 321 |
-| 3148 | pagbabahagi | pagbabahagi | distribution | 5653 |
-| 3149 | pagbabalik | pagbabalik | balik | 1203 |
-| 3150 | pagbabalita | pagbabalita | act of reporting | 13978 |
-| 3151 | pagbabasa | pagbabasa | membaca | 1984 |
-| 3152 | pagbabawal | pagbabawal | cekal | 5857 |
-| 3153 | pagbalik | pagbalik | balik | 2891 |
-| 3154 | pagbati | pagbati | hormat | 6884 |
-| 3155 | pagbawas | pagbawas | penyederhanaan | 5555 |
-| 3156 | pagbigkas | pagbigkas | lafal | 2772 |
-| 3157 | pagbili | pagbili | penjualan | 3018 |
-| 3158 | pagbubuntis | pagbubuntis | kehamilan | 4194 |
-| 3159 | pagdaan | pagdaan | the act of passing | 5273 |
-| 3160 | pagdalaw | pagdalaw | kunjung | 6498 |
-| 3161 | pagdarasal | pagdarasal | doa | 7262 |
-| 3162 | pagdating | pagdating | kedatangan | 531 |
-| 3163 | pagdinig | pagdinig | mendengar | 9218 |
-| 3164 | pagdiriwang | pagdiriwang | pesta | 1138 |
-| 3165 | pagdurugo | pagdurugo | bleeding | 9056 |
-| 3166 | paggalang | paggalang | hormat | 3446 |
-| 3167 | paggawa | paggawa | pembangunan | 386 |
-| 3168 | paggising | paggising | act of waking up from sleep | 6608 |
-| 3169 | paghahambing | paghahambing | perbandingan | 4276 |
-| 3170 | paghahanda | paghahanda | persiapan | 1518 |
-| 3171 | paghihiganti | paghihiganti | balas dendam | 7927 |
-| 3172 | paghihintay | paghihintay | menunggu | 4879 |
-| 3173 | paghinga | paghinga | respirasi | 2830 |
-| 3174 | paghuhukom | paghuhukom | court trial | 7928 |
-| 3175 | pagitan | pagitan | spasi | 168 |
-| 3176 | pagkabalisa | pagkabalisa | kekhawatiran | 6392 |
-| 3177 | pagkabigo | pagkabigo | gagal | 5655 |
-| 3178 | pagkabuhay | pagkabuhay | penghidupan | 1985 |
-| 3179 | pagkain | pagkain | makanan | 181 |
-| 3180 | pagkakaiba | pagkakaiba | perbedaan | 806 |
-| 3181 | pagkakaibigan | pagkakaibigan | persahabatan | 3370 |
-| 3182 | pagkakaintindihan | pagkakaintindihan | mutual understanding | 13323 |
-| 3183 | pagkakaisa | pagkakaisa | konjugasi | 2086 |
-| 3184 | pagkakakilanlan | pagkakakilanlan | identifikasi | 2269 |
-| 3185 | pagkakasundo | pagkakasundo | rekonsiliasi | 6886 |
-| 3186 | pagkakataon | pagkakataon | kesempatan | 448 |
-| 3187 | pagkakaunawa | pagkakaunawa | one's understanding about something | 11446 |
-| 3188 | pagkakaunawaan | pagkakaunawaan | mutual understanding | 6609 |
-| 3189 | pagkalugi | pagkalugi | bangkrut | 8498 |
-| 3190 | pagkaraan | pagkaraan | setelah | 2312 |
-| 3191 | pagkatao | pagkatao | kepribadian | 1478 |
-| 3192 | pagkatapos | pagkatapos | setelah | 94 |
-| 3193 | pagkilala | pagkilala | recognition | 1403 |
-| 3194 | pagkukulang | pagkukulang | bawaan | 4978 |
-| 3195 | paglakad | paglakad | jalan | 9882 |
-| 3196 | paglalarawan | paglalarawan | deskripsi | 1109 |
-| 3197 | paglilikha | paglilikha | creation | 26403 |
-| 3198 | paglilitis | paglilitis | sidang | 6731 |
-| 3199 | paglipas | paglipas | expiration | 1707 |
-| 3200 | pagluluto | pagluluto | kuliner | 3021 |
-| 3201 | pagmamahal | pagmamahal | cinta | 492 |
-| 3202 | pagmimina | pagmimina | penambangan | 4692 |
-| 3203 | pagnanakaw | pagnanakaw | pencurian | 3981 |
-| 3204 | pagnanasa | pagnanasa | hasrat | 8078 |
-| 3205 | pagod | pagod | kelelahan | 1006 |
-| 3206 | pagong | pagong | kura-kura | 5365 |
-| 3207 | pagpapakamatay | pagpapakamatay | bunuh diri | 8080 |
-| 3208 | pagpapala | pagpapala | anugerah | 8944 |
-| 3209 | pagpaparami | pagpaparami | multiplication | 8783 |
-| 3210 | pagpapatuloy | pagpapatuloy | kontinuitas | 3372 |
-| 3211 | pagpapatupad | pagpapatupad | implementasi | 2473 |
-| 3212 | pagpapaunlad | pagpapaunlad | perkembangan | 2773 |
-| 3213 | pagpatay | pagpatay | pembunuhan | 1480 |
-| 3214 | pagpipinta | pagpipinta | painting (artistic application of paint) | 7268 |
-| 3215 | pagsabog | pagsabog | ledakan | 3447 |
-| 3216 | pagsagot | pagsagot | perbuatan | 5762 |
-| 3217 | pagsalakay | pagsalakay | penggerebekan | 5367 |
-| 3218 | pagsasaayos | pagsasaayos | konfigurasi | 3620 |
-| 3219 | pagsasabi | pagsasabi | perbuatan | 8642 |
-| 3220 | pagsasaka | pagsasaka | farming | 5459 |
-| 3221 | pagsasalin | pagsasalin | penerjemahan | 2474 |
-| 3222 | pagsasama | pagsasama | konjugasi | 1624 |
-| 3223 | pagsasanay | pagsasanay | latihan | 816 |
-| 3224 | pagsisisi | pagsisisi | menyesal | 3912 |
-| 3225 | pagsisisihan | pagsisisihan | blaming of each other | 17867 |
-| 3226 | pagsisiyasat | pagsisiyasat | wawas diri | 4351 |
-| 3227 | pagsulat | pagsulat | karangan | 1055 |
-| 3228 | pagsunod | pagsunod | kepatuhan | 2710 |
-| 3229 | pagsunog | pagsunog | luka bakar | 9222 |
-| 3230 | pagsusulat | pagsusulat | menulis | 2213 |
-| 3231 | pagsusulit | pagsusulit | tes | 3373 |
-| 3232 | pagsusuri | pagsusuri | analisis | 599 |
-| 3233 | pagsuway | pagsuway | violation | 9884 |
-| 3234 | pagtakas | pagtakas | kabur | 8087 |
-| 3235 | pagtanggap | pagtanggap | akseptasi | 1174 |
-| 3236 | pagtatae | pagtatae | diare | 7271 |
-| 3237 | pagtatalik | pagtatalik | kopulasi | 4196 |
-| 3238 | pagtatanghal | pagtatanghal | pertunjukan | 2419 |
-| 3239 | pagtatapos | pagtatapos | kelulusan | 1295 |
-| 3240 | pagtayo | pagtayo | pembangunan | 8500 |
-| 3241 | pagtingin | pagtingin | gebetan | 2534 |
-| 3242 | pagtutulungan | pagtutulungan | cooperation | 9402 |
-| 3243 | pagyakap | pagyakap | act of embracing another | 21763 |
-| 3244 | pahalagahan | pahalagahan | berterima kasih | 5660 |
-| 3245 | pahalang | pahalang | horisontal | 9700 |
-| 3246 | pahayag | pahayag | wahyu | 699 |
-| 3247 | pahayagan | pahayagan | koran | 3093 |
-| 3248 | pahina | pahina | halaman | 1056 |
-| 3249 | pahinga | pahinga | istirahat | 3233 |
-| 3250 | pahingi | pahingi | berikan | 24950 |
-| 3251 | pahintulot | pahintulot | izin | 2946 |
-| 3252 | pahiram | pahiram | lent | 15359 |
-| 3253 | pain | pain | umpan | 5767 |
-| 3254 | pak | pak | berisik | 8785 |
-| 3255 | pakahulugan | pakahulugan | interpretation (sense given by an interpreter) | 7003 |
-| 3256 | pakainin | pakainin | memberi makan | 8945 |
-| 3257 | pakana | pakana | determination | 9224 |
-| 3258 | paki | paki | kata padanan | 2711 |
-| 3259 | pakialam | pakialam | peduli | 1987 |
-| 3260 | pakikipagsapalaran | pakikipagsapalaran | petualangan | 3845 |
-| 3261 | pakikipagtalik | pakikipagtalik | engagement in sex | 5661 |
-| 3262 | pakinabang | pakinabang | bobot | 2214 |
-| 3263 | pakinggan | pakinggan | dengarkan | 2088 |
-| 3264 | pakiramdam | pakiramdam | perasaan | 418 |
-| 3265 | pakiusap | pakiusap | permisi | 5953 |
-| 3266 | pako | pako | paku | 1657 |
-| 3267 | pakpak | pakpak | sayap | 4066 |
-| 3268 | paksa | paksa | subject | 767 |
-| 3269 | paktor | paktor | factor | 18766 |
-| 3270 | pakwan | pakwan | semangka | 13331 |
-| 3271 | pala | pala | pengki | 187 |
-| 3272 | palaban | palaban | competitive | 8786 |
-| 3273 | palabas | palabas | keluar | 881 |
-| 3274 | palabasin | palabasin | datang | 8787 |
-| 3275 | palad | palad | telapak tangan | 2585 |
-| 3276 | palagay | palagay | opini | 1436 |
-| 3277 | palagi | palagi | selalu | 1007 |
-| 3278 | palaisipan | palaisipan | tebakan | 8501 |
-| 3279 | palaka | palaka | kodok | 7406 |
-| 3280 | palakasan | palakasan | olahraga | 8088 |
-| 3281 | palakpakan | palakpakan | tepuk tangan | 6612 |
-| 3282 | palang | palang | mengetik | 1083 |
-| 3283 | palapag | palapag | lantai | 3846 |
-| 3284 | palapit | palapit | konvergen | 5070 |
-| 3285 | palasyo | palasyo | istana | 2313 |
-| 3286 | palatandaan | palatandaan | markah tanah | 1481 |
-| 3287 | palatuntunan | palatuntunan | program (of activities) | 5860 |
-| 3288 | palay | palay | padi | 3917 |
-| 3289 | palayan | palayan | sawah | 7806 |
-| 3290 | palayaw | palayaw | panggilan | 8644 |
-| 3291 | palayok | palayok | clay pot used for cooking | 7664 |
-| 3292 | palda | palda | rok | 9062 |
-| 3293 | palengke | palengke | pasar | 4693 |
-| 3294 | palestino | palestino | Palestina | 23198 |
-| 3295 | palibhasa | palibhasa | untuk | 6613 |
-| 3296 | palibot | palibot | surat edaran | 2649 |
-| 3297 | paligsahan | paligsahan | kompetisi | 4603 |
-| 3298 | paliguan | paliguan | dus | 8356 |
-| 3299 | palihim | palihim | rahasia | 6398 |
-| 3300 | palikuran | palikuran | toilet | 14254 |
-| 3301 | paliparan | paliparan | bandar udara | 4278 |
-| 3302 | palit | palit | pertukaran | 7133 |
-| 3303 | palitan | palitan | pertukaran | 1008 |
-| 3304 | paliwanag | paliwanag | penjelasan | 2089 |
-| 3305 | palo | palo | gebuk | 7134 |
-| 3306 | palpak | palpak | failed | 7933 |
-| 3307 | palusot | palusot | alibi | 9064 |
-| 3308 | pamagat | pamagat | hak kebendaan | 1812 |
-| 3309 | pamahalaan | pamahalaan | pemerintah | 287 |
-| 3310 | pamamaga | pamamaga | peradangan | 1813 |
-| 3311 | pamamagitan | pamamagitan | melalui | 66 |
-| 3312 | pamamahala | pamamahala | kendali | 768 |
-| 3313 | pamamahayag | pamamahayag | journalism | 7135 |
-| 3314 | pamamaraan | pamamaraan | metode | 584 |
-| 3315 | pamamaril | pamamaril | pistol | 7136 |
-| 3316 | pamana | pamana | warisan | 3622 |
-| 3317 | pamangkin | pamangkin | keponakan | 2774 |
-| 3318 | pamantasan | pamantasan | universitas | 4197 |
-| 3319 | pamantayan | pamantayan | standar | 1437 |
-| 3320 | pamasahe | pamasahe | duit | 3918 |
-| 3321 | pamayanan | pamayanan | komunitas | 2271 |
-| 3322 | pambabae | pambabae | perempuan | 6399 |
-| 3323 | pambansa | pambansa | nasional | 1888 |
-| 3324 | pambungad | pambungad | kata pengantar | 9065 |
-| 3325 | pambura | pambura | penghapus | 999999 |
-| 3326 | pamilihan | pamilihan | memasarkan | 2775 |
-| 3327 | pamilya | pamilya | keluarga | 199 |
-| 3328 | pamilyar | pamilyar | familier | 4881 |
-| 3329 | pamimili | pamimili | belanja | 8503 |
-| 3330 | paminta | paminta | lada | 5369 |
-| 3331 | pampang | pampang | pantai | 6733 |
-| 3332 | pampubliko | pampubliko | public | 6734 |
-| 3333 | pamumuhay | pamumuhay | budaya | 1204 |
-| 3334 | pamumuhunan | pamumuhunan | investasi | 3623 |
-| 3335 | pamunuan | pamunuan | bestir | 3919 |
-| 3336 | pan | pan | bahasa china | 4513 |
-| 3337 | pana | pana | busur | 4979 |
-| 3338 | panaginip | panaginip | mimpi | 769 |
-| 3339 | panaguri | panaguri | predikat | 9558 |
-| 3340 | panahon | panahon | masa | 78 |
-| 3341 | panalangin | panalangin | doa | 2179 |
-| 3342 | panalo | panalo | pemenang | 1733 |
-| 3343 | pananagutan | pananagutan | tanggung jawab | 3770 |
-| 3344 | pananakit | pananakit | nyeri | 2947 |
-| 3345 | pananalapi | pananalapi | keuangan | 3625 |
-| 3346 | pananalita | pananalita | bahasa | 2215 |
-| 3347 | pananamit | pananamit | pakaian | 5662 |
-| 3348 | pananampalataya | pananampalataya | keyakinan | 1110 |
-| 3349 | pananaw | pananaw | pandangan | 573 |
-| 3350 | panandalian | panandalian | short-term | 6735 |
-| 3351 | pananghalian | pananghalian | food eaten at lunch | 20812 |
-| 3352 | pananim | pananim | seeds | 5370 |
-| 3353 | panatag | panatag | tenteram | 9559 |
-| 3354 | panatilihin | panatilihin | simpan | 3234 |
-| 3355 | panauhin | panauhin | pengunjung | 5663 |
-| 3356 | panay | panay | panay | 1561 |
-| 3357 | panayam | panayam | interview | 2586 |
-| 3358 | pandaigdig | pandaigdig | sedunia | 3309 |
-| 3359 | pandak | pandak | pendek | 19933 |
-| 3360 | pandaraya | pandaraya | penipuan | 5169 |
-| 3361 | panday | panday | swordmaker | 6073 |
-| 3362 | pandemya | pandemya | pandemi | 6616 |
-| 3363 | pandinig | pandinig | pendengaran | 6280 |
-| 3364 | pandiwa | pandiwa | kata kerja | 6074 |
-| 3365 | pang | pang | bahasa china | 52 |
-| 3366 | panga | panga | rahang | 4799 |
-| 3367 | pangako | pangako | janji | 1009 |
-| 3368 | pangalan | pangalan | nama | 154 |
-| 3369 | pangalanan | pangalanan | to be named | 9702 |
-| 3370 | pangalawa | pangalawa | kedua | 1775 |
-| 3371 | panganay | panganay | anak sulung | 3163 |
-| 3372 | pangangailangan | pangangailangan | keperluan | 817 |
-| 3373 | pangangalaga | pangangalaga | care | 1854 |
-| 3374 | pangangalakal | pangangalakal | perdagangan | 5371 |
-| 3375 | panganganak | panganganak | parturisi | 5556 |
-| 3376 | pangangasiwa | pangangasiwa | administrasi | 3449 |
-| 3377 | panganib | panganib | bahaya | 856 |
-| 3378 | panganiban | panganiban | marga | 6165 |
-| 3379 | pangaral | pangaral | pelajaran | 9225 |
-| 3380 | pangarap | pangarap | impian | 405 |
-| 3381 | pangasinan | pangasinan | bahasa | 3987 |
-| 3382 | pangasiwaan | pangasiwaan | administrasi | 6505 |
-| 3383 | panggagahasa | panggagahasa | pemerkosaan | 8091 |
-| 3384 | panghalip | panghalip | pronomina | 8645 |
-| 3385 | panghihinayang | panghihinayang | regret | 22951 |
-| 3386 | panghimpapawid | panghimpapawid | aerial | 6506 |
-| 3387 | pangilinan | pangilinan | marga | 6075 |
-| 3388 | panginoon | panginoon | tuhan | 1084 |
-| 3389 | pangit | pangit | jelek | 1988 |
-| 3390 | pangitain | pangitain | gejala | 4514 |
-| 3391 | pangkalahatan | pangkalahatan | menyeluruh | 2181 |
-| 3392 | pangkaraniwan | pangkaraniwan | dataran | 4605 |
-| 3393 | pangkasaysayan | pangkasaysayan | historis | 7810 |
-| 3394 | pangkat | pangkat | seksi | 835 |
-| 3395 | pangkultura | pangkultura | cultural | 9407 |
-| 3396 | pangngalan | pangngalan | kata benda | 8220 |
-| 3397 | pangulo | pangulo | presiden | 345 |
-| 3398 | pangunahan | pangunahan | matang | 8790 |
-| 3399 | pangunahin | pangunahin | primer | 5071 |
-| 3400 | pangunguna | pangunguna | precedence | 3536 |
-| 3401 | pangungusap | pangungusap | kalimat | 1482 |
-| 3402 | pangyayari | pangyayari | kejadian | 480 |
-| 3403 | panig | panig | sisi | 903 |
-| 3404 | paniki | paniki | kelelawar | 20363 |
-| 3405 | paninda | paninda | barang-barang | 7811 |
-| 3406 | panindigan | panindigan | berdiri | 8948 |
-| 3407 | paningin | paningin | penglihatan | 1233 |
-| 3408 | paninigarilyo | paninigarilyo | merokok | 4980 |
-| 3409 | paninindigan | paninindigan | berdiri | 7409 |
-| 3410 | paniniwala | paniniwala | kepercayaan | 681 |
-| 3411 | panipi | panipi | quotation marks | 27628 |
-| 3412 | panitik | panitik | writing style or ability | 16466 |
-| 3413 | panitikan | panitikan | kesusasteraan | 1140 |
-| 3414 | paniwala | paniwala | kepercayaan | 7547 |
-| 3415 | panlabas | panlabas | luar | 1406 |
-| 3416 | panlasa | panlasa | rasa | 7138 |
-| 3417 | panloob | panloob | dalam | 1658 |
-| 3418 | panrelihiyon | panrelihiyon | religious | 12977 |
-| 3419 | pansin | pansin | perhatian | 836 |
-| 3420 | pansinin | pansinin | siap | 3022 |
-| 3421 | pansit | pansit | mie | 9703 |
-| 3422 | pansol | pansol | spring of hot or cold water | 27151 |
-| 3423 | pantalon | pantalon | celana | 9704 |
-| 3424 | pantao | pantao | insan | 1296 |
-| 3425 | pantas | pantas | sarjana | 7272 |
-| 3426 | pantasya | pantasya | fantasi | 6890 |
-| 3427 | pantay | pantay | rata | 1206 |
-| 3428 | pantig | pantig | suku kata | 4067 |
-| 3429 | panukala | panukala | proposal | 2366 |
-| 3430 | panulat | panulat | writing instrument | 4695 |
-| 3431 | panulukan | panulukan | corner or two roads or streets | 19159 |
-| 3432 | panuntunan | panuntunan | kriteria | 4518 |
-| 3433 | panunuhol | panunuhol | bribery | 22953 |
-| 3434 | panyo | panyo | saputangan | 9706 |
-| 3435 | papa | papa | bapa | 332 |
-| 3436 | papag | papag | low bamboo bed or bench | 27154 |
-| 3437 | papan | papan | bebek Filipina | 999999 |
-| 3438 | papasukin | papasukin | dalam | 7139 |
-| 3439 | papawirin | papawirin | langit | 999999 |
-| 3440 | papel | papel | kertas | 439 |
-| 3441 | papunta | papunta | menuju | 882 |
-| 3442 | papuri | papuri | pujian | 3376 |
-| 3443 | paputok | paputok | air mancur api | 7273 |
-| 3444 | para | para | untuk | 17 |
-| 3445 | paraan | paraan | jalan | 228 |
-| 3446 | parabula | parabula | parable | 28170 |
-| 3447 | parada | parada | parade | 8791 |
-| 3448 | paraiso | paraiso | surga | 4606 |
-| 3449 | parang | parang | sepertinya | 127 |
-| 3450 | paraon | paraon | firaun | 9888 |
-| 3451 | paratang | paratang | tuduhan | 6166 |
-| 3452 | parati | parati | selalu | 3377 |
-| 3453 | pare | pare | sobat | 1407 |
-| 3454 | parehas | parehas | sama | 3628 |
-| 3455 | pareho | pareho | sama | 700 |
-| 3456 | pares | pares | pasang | 2948 |
-| 3457 | pari | pari | pendeta | 857 |
-| 3458 | parirala | parirala | ungkapan | 5664 |
-| 3459 | paris | paris | paris | 3847 |
-| 3460 | parisukat | parisukat | persegi | 9069 |
-| 3461 | park | park | memarkir | 1890 |
-| 3462 | parke | parke | taman | 6077 |
-| 3463 | parokya | parokya | paroki | 3629 |
-| 3464 | parte | parte | pecahan | 1177 |
-| 3465 | partido | partido | partai | 1340 |
-| 3466 | partisipasyon | partisipasyon | participation | 10508 |
-| 3467 | paruparo | paruparo | kupu-kupu | 16316 |
-| 3468 | parusa | parusa | vonis | 3450 |
-| 3469 | pasa | pasa | bonyok | 2712 |
-| 3470 | pasabog | pasabog | wahyu | 9707 |
-| 3471 | pasahero | pasahero | penumpang | 1563 |
-| 3472 | pasalubong | pasalubong | hadiah | 7411 |
-| 3473 | pasaporte | pasaporte | paspor | 8221 |
-| 3474 | pasaway | pasaway | naughty | 5665 |
-| 3475 | pasayahin | pasayahin | to be made happy | 14004 |
-| 3476 | pascual | pascual | jantan | 4426 |
-| 3477 | pasensiya | pasensiya | sabar | 8647 |
-| 3478 | pasensya | pasensya | kesabaran | 2949 |
-| 3479 | pasilidad | pasilidad | fasilitas | 2833 |
-| 3480 | pasilyo | pasilyo | koridor | 14635 |
-| 3481 | pasimula | pasimula | asal-usul | 5073 |
-| 3482 | pasipiko | pasipiko | lautan | 6618 |
-| 3483 | pasko | pasko | Natal | 1341 |
-| 3484 | paso | paso | luka bakar | 7006 |
-| 3485 | pasok | pasok | admission | 1261 |
-| 3486 | password | password | kata sandi | 4427 |
-| 3487 | pasta | pasta | pasta | 7276 |
-| 3488 | pastol | pastol | shepherd | 5862 |
-| 3489 | pastor | pastor | pendeta | 4353 |
-| 3490 | pastulan | pastulan | pasture | 13557 |
-| 3491 | pasukan | pasukan | jalan masuk | 2834 |
-| 3492 | pasyalan | pasyalan | promenade | 8360 |
-| 3493 | pasyente | pasyente | pasien | 1815 |
-| 3494 | pataasan | pataasan | a competition of height or amount | 27411 |
-| 3495 | patag | patag | datar | 9228 |
-| 3496 | patakaran | patakaran | kebijakan | 904 |
-| 3497 | patalastas | patalastas | iklan | 7812 |
-| 3498 | patapos | patapos | akan | 9891 |
-| 3499 | patas | patas | saham | 3921 |
-| 3500 | patatas | patatas | kentang | 4607 |
-| 3501 | patawad | patawad | maaf | 9562 |
-| 3502 | patay | patay | mati | 500 |
-| 3503 | patayin | patayin | membunuh | 1408 |
-| 3504 | pate | pate | saudara | 999999 |
-| 3505 | pati | pati | juga | 200 |
-| 3506 | patinig | patinig | huruf hidup | 8092 |
-| 3507 | patlang | patlang | lat | 9229 |
-| 3508 | patnubay | patnubay | pemandu | 4697 |
-| 3509 | patnugot | patnugot | editor | 9071 |
-| 3510 | pato | pato | duck | 13342 |
-| 3511 | patok | patok | melompat | 5954 |
-| 3512 | patong | patong | tingkat | 4428 |
-| 3513 | patpat | patpat | batang | 13558 |
-| 3514 | patron | patron | patron saint | 9892 |
-| 3515 | patubig | patubig | irrigation | 12979 |
-| 3516 | patuloy | patuloy | berlanjut | 393 |
-| 3517 | patunay | patunay | pengesahan | 3539 |
-| 3518 | patungkol | patungkol | bakti | 2092 |
-| 3519 | patungo | patungo | terhadap | 752 |
-| 3520 | paul | paul | jantan | 2420 |
-| 3521 | paulit | paulit | eksponen | 1141 |
-| 3522 | paumanhin | paumanhin | maaf | 10024 |
-| 3523 | pauwi | pauwi | cara | 2951 |
-| 3524 | pawa | pawa | semua | 999999 |
-| 3525 | pawis | pawis | keringat | 2041 |
-| 3526 | payag | payag | perjanjian | 7412 |
-| 3527 | payagan | payagan | mengizinkan | 4200 |
-| 3528 | payak | payak | sederhana | 3989 |
-| 3529 | payat | payat | kurus | 3164 |
-| 3530 | payo | payo | advis | 1989 |
-| 3531 | payola | payola | suapan | 999999 |
-| 3532 | payong | payong | payung | 6403 |
-| 3533 | payuhan | payuhan | to be given an advice | 20825 |
-| 3534 | pebrero | pebrero | februari | 1660 |
-| 3535 | pederal | pederal | federal | 7813 |
-| 3536 | pedro | pedro | petrus | 858 |
-| 3537 | peg | peg | cara | 7548 |
-| 3538 | peke | peke | gadungan | 7142 |
-| 3539 | peligro | peligro | danger | 9408 |
-| 3540 | pelikula | pelikula | film | 260 |
-| 3541 | peninsula | peninsula | peninsula | 8792 |
-| 3542 | penoy | penoy | hard-boiled duck egg | 26439 |
-| 3543 | pepe | pepe | vagina | 7008 |
-| 3544 | pera | pera | uang | 223 |
-| 3545 | perez | perez | marga | 5376 |
-| 3546 | perito | perito | ahli | 999999 |
-| 3547 | perlas | perlas | mutiara | 6167 |
-| 3548 | permanente | permanente | permanen | 5558 |
-| 3549 | pero | pero | tetapi | 40 |
-| 3550 | perpekto | perpekto | sempurna | 1438 |
-| 3551 | peru | peru | peru | 9711 |
-| 3552 | peryodiko | peryodiko | newspaper | 17881 |
-| 3553 | peryodista | peryodista | journalist | 22961 |
-| 3554 | pesante | pesante | petani | 999999 |
-| 3555 | pet | pet | pet (animal kept as a companion) | 8951 |
-| 3556 | petalo | petalo | kelopak bunga | 999999 |
-| 3557 | petisyon | petisyon | petisi | 6080 |
-| 3558 | petrolyo | petrolyo | minyak bumi | 5773 |
-| 3559 | petsa | petsa | tanggal | 1661 |
-| 3560 | pi | pi | menamai | 8361 |
-| 3561 | pigil | pigil | act of restraining, withholding, prevention | 7010 |
-| 3562 | piglas | piglas | perlawanan | 999999 |
-| 3563 | pikit | pikit | act of closing the eyes | 8223 |
-| 3564 | pila | pila | antre | 3849 |
-| 3565 | pilak | pilak | perak | 2538 |
-| 3566 | pilar | pilar | menamai | 6893 |
-| 3567 | Pilato | Pilato | pilatus | 7550 |
-| 3568 | pili | pili | memilih | 4203 |
-| 3569 | piliin | piliin | ambil | 2218 |
-| 3570 | piling | piling | side | 1564 |
-| 3571 | pilipina | pilipina | filipina | 7413 |
-| 3572 | pilipinas | pilipinas | filipina | 119 |
-| 3573 | pilipino | pilipino | filipina | 178 |
-| 3574 | pilipit | pilipit | act of twisting or wresting | 27640 |
-| 3575 | pilit | pilit | matang | 1142 |
-| 3576 | pilosopiya | pilosopiya | filsafat | 3630 |
-| 3577 | pilosopo | pilosopo | filsuf | 8652 |
-| 3578 | piloto | piloto | pilot | 9233 |
-| 3579 | pimentel | pimentel | marga | 7814 |
-| 3580 | pinabulaanan | pinabulaanan | complete aspect of pabulaanan | 12216 |
-| 3581 | pinaganda | pinaganda | complete aspect of pagandahin | 24261 |
-| 3582 | pinagmulan | pinagmulan | cause | 1297 |
-| 3583 | pinagtawanan | pinagtawanan | complete aspect of pagtawanan | 14941 |
-| 3584 | pinakamalaki | pinakamalaki | relative superlative degree of malaki | 8508 |
-| 3585 | pinakauna | pinakauna | relative superlative degree of una | 20838 |
-| 3586 | pinalayas | pinalayas | complete aspect of palayasin | 6898 |
-| 3587 | pinanatili | pinanatili | complete aspect of panatilihin | 13129 |
-| 3588 | pinanggalingan | pinanggalingan | narasumber | 4204 |
-| 3589 | pinansiyal | pinansiyal | finansial | 4072 |
-| 3590 | pinay | pinay | filipina | 6285 |
-| 3591 | pinggan | pinggan | piring | 7552 |
-| 3592 | pinirmahan | pinirmahan | complete aspect of pirmahan | 8098 |
-| 3593 | pino | pino | tusam | 6737 |
-| 3594 | pinoy | pinoy | filipina | 786 |
-| 3595 | pinsala | pinsala | kerusakan | 905 |
-| 3596 | pinsan | pinsan | sepupu | 1593 |
-| 3597 | pinta | pinta | act of painting | 22073 |
-| 3598 | pinto | pinto | pintu | 1776 |
-| 3599 | pintor | pintor | painter | 9714 |
-| 3600 | pintu | pintu | pintu | 999999 |
-| 3601 | pintuan | pintuan | pintu | 3541 |
-| 3602 | pintura | pintura | paint | 7144 |
-| 3603 | pinuno | pinuno | pemimpin | 635 |
-| 3604 | pinuntahan | pinuntahan | complete aspect of puntahan | 5379 |
-| 3605 | pinya | pinya | nanas | 10513 |
-| 3606 | piraso | piraso | potong | 1777 |
-| 3607 | pirma | pirma | paraf | 9076 |
-| 3608 | pisan | pisan | menempel | 999999 |
-| 3609 | pisaw | pisaw | panjang | 999999 |
-| 3610 | pisika | pisika | fisika | 8796 |
-| 3611 | pisikal | pisikal | fisik | 1178 |
-| 3612 | piskal | piskal | fiscal | 13131 |
-| 3613 | pisngi | pisngi | pipi | 2141 |
-| 3614 | piso | piso | peso | 1855 |
-| 3615 | pista | pista | pesta | 3166 |
-| 3616 | pistola | pistola | pistol | 999999 |
-| 3617 | pito | pito | tujuh | 5171 |
-| 3618 | piyano | piyano | piano | 999999 |
-| 3619 | piyesa | piyesa | bagian | 9077 |
-| 3620 | plaka | plaka | pelat | 7818 |
-| 3621 | planeta | planeta | planet | 2650 |
-| 3622 | plano | plano | rencana | 682 |
-| 3623 | planta | planta | pabrik | 4142 |
-| 3624 | plastik | plastik | plastik | 3542 |
-| 3625 | plat | plat | datar | 999999 |
-| 3626 | plato | plato | piring | 3454 |
-| 3627 | plaza | plaza | lapangan | 4523 |
-| 3628 | po | po | penanda hormat | 41 |
-| 3629 | pobre | pobre | poor | 24994 |
-| 3630 | pogi | pogi | tampan | 6170 |
-| 3631 | polen | polen | serbuk sari | 999999 |
-| 3632 | polisiya | polisiya | policy | 9897 |
-| 3633 | politeismo | politeismo | politeisme | 999999 |
-| 3634 | politika | politika | politik | 3378 |
-| 3635 | politiko | politiko | politikus | 3242 |
-| 3636 | polo | polo | kutub | 4804 |
-| 3637 | polusyon | polusyon | polusi | 5172 |
-| 3638 | pomelo | pomelo | jeruk bali | 999999 |
-| 3639 | pondo | pondo | dana | 1991 |
-| 3640 | pondohan | pondohan | to fund | 13564 |
-| 3641 | pong | pong | jika | 617 |
-| 3642 | pook | pook | tempat | 2481 |
-| 3643 | poot | poot | kebencian | 8099 |
-| 3644 | popular | popular | populer | 837 |
-| 3645 | popularidad | popularidad | popularitas | 9898 |
-| 3646 | populasyon | populasyon | populasi | 942 |
-| 3647 | por | por | masing-masing | 9715 |
-| 3648 | porke | porke | just because | 10904 |
-| 3649 | porket | porket | just because | 12004 |
-| 3650 | porma | porma | borang | 4356 |
-| 3651 | pormula | pormula | formula | 11591 |
-| 3652 | pormulasyon | pormulasyon | formulation | 26698 |
-| 3653 | porsiyento | porsiyento | persen | 1992 |
-| 3654 | port | port | pelabuhan | 4205 |
-| 3655 | portugal | portugal | portugal | 8953 |
-| 3656 | posibilidad | posibilidad | kemungkinan | 2368 |
-| 3657 | posible | posible | mungkin | 2540 |
-| 3658 | poste | poste | tiang utilitas | 6408 |
-| 3659 | poster | poster | poster | 6409 |
-| 3660 | potensiyal | potensiyal | potential | 10905 |
-| 3661 | praktikal | praktikal | praktis | 2588 |
-| 3662 | prangkisa | prangkisa | franchise | 11464 |
-| 3663 | pranses | pranses | Prancis | 3543 |
-| 3664 | pransiya | pransiya | perancis | 7145 |
-| 3665 | pre | pre | sobat | 1993 |
-| 3666 | premyo | premyo | ganjaran | 4986 |
-| 3667 | prend | prend | teman | 999999 |
-| 3668 | preparasyon | preparasyon | preparation | 12226 |
-| 3669 | presensiya | presensiya | presence | 7280 |
-| 3670 | presidente | presidente | presiden | 1892 |
-| 3671 | presyo | presyo | harga | 883 |
-| 3672 | presyon | presyon | tekanan | 2185 |
-| 3673 | presyur | presyur | pressure | 19392 |
-| 3674 | pribado | pribado | pribadi | 5078 |
-| 3675 | primera | primera | lowest gear in a motor vehicle | 23622 |
-| 3676 | prince | prince | jantan | 3457 |
-| 3677 | princess | princess | betina | 3634 |
-| 3678 | prinsesa | prinsesa | putri | 2142 |
-| 3679 | prinsipe | prinsipe | pangeran | 2838 |
-| 3680 | prinsipyo | prinsipyo | prinsip | 1778 |
-| 3681 | prisma | prisma | prisma | 999999 |
-| 3682 | priyoridad | priyoridad | priority | 22616 |
-| 3683 | probinsiya | probinsiya | propinsi | 2892 |
-| 3684 | probisyon | probisyon | provision | 7417 |
-| 3685 | problema | problema | masalah | 188 |
-| 3686 | produksiyon | produksiyon | produksi | 5174 |
-| 3687 | produkto | produkto | hasil kali | 501 |
-| 3688 | prodyuser | prodyuser | pembuat | 9419 |
-| 3689 | programa | programa | acara | 346 |
-| 3690 | proklamasyon | proklamasyon | proclamation | 10033 |
-| 3691 | propaganda | propaganda | propaganda | 6172 |
-| 3692 | propesiya | propesiya | nubuat | 5469 |
-| 3693 | propesyon | propesyon | profesi | 4987 |
-| 3694 | propeta | propeta | nabi | 1779 |
-| 3695 | proroga | proroga | perpanjangan waktu | 999999 |
-| 3696 | prosa | prosa | prose | 23216 |
-| 3697 | proseso | proseso | proses | 558 |
-| 3698 | prostitusyon | prostitusyon | prostitution | 14644 |
-| 3699 | proteksiyon | proteksiyon | perlindungan | 3991 |
-| 3700 | protestante | protestante | protestan | 9242 |
-| 3701 | protina | protina | protein | 2043 |
-| 3702 | proyekto | proyekto | proyek | 683 |
-| 3703 | prusisyon | prusisyon | ambalan | 7674 |
-| 3704 | prutas | prutas | buah | 1484 |
-| 3705 | pu | pu | sepuluh | 6173 |
-| 3706 | publikasyon | publikasyon | publication | 10331 |
-| 3707 | publiko | publiko | publik | 770 |
-| 3708 | pugad | pugad | sarang | 7283 |
-| 3709 | puhunan | puhunan | investment | 7675 |
-| 3710 | puka | puka | busuk | 999999 |
-| 3711 | puke | puke | tempik | 6410 |
-| 3712 | puki | puki | vagina | 6622 |
-| 3713 | pula | pula | merah | 982 |
-| 3714 | pulbos | pulbos | bubuk | 5668 |
-| 3715 | pulgada | pulgada | inch | 6623 |
-| 3716 | pulis | pulis | polisi | 1343 |
-| 3717 | pulisya | pulisya | polisi | 1941 |
-| 3718 | pulmonya | pulmonya | pneumonia | 14457 |
-| 3719 | pulo | pulo | pulau | 2044 |
-| 3720 | pulong | pulong | pertemuan | 1942 |
-| 3721 | pulot | pulot | perbuatan | 7148 |
-| 3722 | pulso | pulso | pulsa | 9421 |
-| 3723 | pulubi | pulubi | pengemis | 7822 |
-| 3724 | pulutong | pulutong | platoon | 6084 |
-| 3725 | pumanaw | pumanaw | meninggal | 3855 |
-| 3726 | pumasok | pumasok | masuk | 406 |
-| 3727 | pumatay | pumatay | membunuh | 2369 |
-| 3728 | pumayag | pumayag | berjanji | 2423 |
-| 3729 | pumili | pumili | memilih | 2186 |
-| 3730 | pumirma | pumirma | menandatangani | 5470 |
-| 3731 | pumisil | pumisil | peras | 130 |
-| 3732 | pumunta | pumunta | pergi | 347 |
-| 3733 | pumuti | pumuti | belok | 8956 |
-| 3734 | pumutok | pumutok | meletus | 7938 |
-| 3735 | pumutol | pumutol | memotong | 23628 |
-| 3736 | puna | puna | pengamatan | 5176 |
-| 3737 | pundasyon | pundasyon | dasar | 2716 |
-| 3738 | punga | punga | orang Tionghoa | 999999 |
-| 3739 | puno | puno | pohon | 457 |
-| 3740 | punongkahoy | punongkahoy | pohon | 16821 |
-| 3741 | punta | punta | tujuan | 3313 |
-| 3742 | puntahan | puntahan | datang | 2778 |
-| 3743 | puntir | puntir | memutar | 999999 |
-| 3744 | punto | punto | koma | 1085 |
-| 3745 | puntod | puntod | te | 7014 |
-| 3746 | puntos | puntos | poin | 2274 |
-| 3747 | punyeta | punyeta | said in anger | 23631 |
-| 3748 | puri | puri | pujian | 5560 |
-| 3749 | puro | puro | murni | 716 |
-| 3750 | purok | purok | distrik | 9423 |
-| 3751 | pusa | pusa | kucing | 1112 |
-| 3752 | puso | puso | hati | 155 |
-| 3753 | pusod | pusod | pusat | 4886 |
-| 3754 | puson | puson | perut | 4208 |
-| 3755 | pusong | pusong | badut | 2315 |
-| 3756 | puta | puta | entot | 5380 |
-| 3757 | puti | puti | putih | 1485 |
-| 3758 | putik | putik | lumpur | 3635 |
-| 3759 | putok | putok | meletus | 5669 |
-| 3760 | putol | putol | perbuatan | 6514 |
-| 3761 | putot | putot | pendek | 999999 |
-| 3762 | putulin | putulin | to be cut | 8655 |
-| 3763 | puwang | puwang | spasi | 3099 |
-| 3764 | puwede | puwede | boleh | 5670 |
-| 3765 | puwego | puwego | api | 999999 |
-| 3766 | puwersa | puwersa | gaya | 2316 |
-| 3767 | puwesto | puwesto | memasarkan | 1708 |
-| 3768 | puwit | puwit | bokong | 4076 |
-| 3769 | pwet | pwet | bokong | 2717 |
-| 3770 | qatar | qatar | qatar | 7151 |
-| 3771 | que | que | bahasa china | 7825 |
-| 3772 | quezon | quezon | marga | 684 |
-| 3773 | quirino | quirino | marga | 7418 |
-| 3774 | qur'an | qur'an | al-qur'an | 5671 |
-| 3775 | ra | ra | menamai | 3696 |
-| 3776 | radikal | radikal | radical | 8232 |
-| 3777 | radyo | radyo | radio | 2143 |
-| 3778 | rafael | rafael | jantan | 4704 |
-| 3779 | ramon | ramon | jantan | 3167 |
-| 3780 | ramos | ramos | marga | 2956 |
-| 3781 | ranggo | ranggo | kelas | 5561 |
-| 3782 | raso | raso | satin | 999999 |
-| 3783 | rason | rason | alasan | 2893 |
-| 3784 | rasyon | rasyon | ration | 27194 |
-| 3785 | raw | raw | mereka | 717 |
-| 3786 | reaksiyon | reaksiyon | reaction | 2780 |
-| 3787 | reaksyon | reaksyon | reaksi | 2718 |
-| 3788 | real | real | benar | 963 |
-| 3789 | realidad | realidad | kenyataan | 4612 |
-| 3790 | rebelde | rebelde | defaulter | 4434 |
-| 3791 | rebelyon | rebelyon | pemberontakan | 8800 |
-| 3792 | rebolusyon | rebolusyon | revolusi | 3697 |
-| 3793 | rebulto | rebulto | statue | 9080 |
-| 3794 | recto | recto | marga | 6175 |
-| 3795 | ref | ref | kulkas | 7826 |
-| 3796 | regalo | regalo | hadiah | 1522 |
-| 3797 | regular | regular | beraturan | 906 |
-| 3798 | regulasyon | regulasyon | peraturan | 4078 |
-| 3799 | rehabilitasyon | rehabilitasyon | rehabilitasi | 7153 |
-| 3800 | rehimen | rehimen | rezim | 6085 |
-| 3801 | rehiyon | rehiyon | wilayah | 788 |
-| 3802 | reklamo | reklamo | berkeberatan | 2317 |
-| 3803 | rekomendasyon | rekomendasyon | rekomendasi | 7154 |
-| 3804 | rekord | rekord | phonograph record | 6626 |
-| 3805 | rektor | rektor | rektor | 999999 |
-| 3806 | relasyon | relasyon | hubungan | 364 |
-| 3807 | relihiyon | relihiyon | agama | 754 |
-| 3808 | relihiyoso | relihiyoso | religious | 6742 |
-| 3809 | relo | relo | jam | 5562 |
-| 3810 | rentas | rentas | pendapatan pemerintah | 999999 |
-| 3811 | representasyon | representasyon | representative | 7941 |
-| 3812 | republika | republika | republik | 2093 |
-| 3813 | republikano | republikano | republican | 20231 |
-| 3814 | reputasyon | reputasyon | reputation | 4888 |
-| 3815 | resibo | resibo | kuitansi | 5178 |
-| 3816 | residente | residente | penduduk | 1857 |
-| 3817 | resolusyon | resolusyon | resolusi | 4359 |
-| 3818 | respeto | respeto | penghormatan | 2187 |
-| 3819 | respondente | respondente | responden | 999999 |
-| 3820 | responsable | responsable | bertanggung jawab | 3244 |
-| 3821 | responsibilidad | responsibilidad | tanggung jawab | 2894 |
-| 3822 | restawran | restawran | restoran | 6743 |
-| 3823 | restoran | restoran | restaurant | 18605 |
-| 3824 | resulta | resulta | hasil | 427 |
-| 3825 | retorika | retorika | rhetoric | 8524 |
-| 3826 | reyes | reyes | marga | 1858 |
-| 3827 | reyna | reyna | ratu | 1058 |
-| 3828 | ricardo | ricardo | jantan | 4527 |
-| 3829 | ricky | ricky | jantan | 5388 |
-| 3830 | riles | riles | jalan rel | 5781 |
-| 3831 | rin | rin | juga | 28 |
-| 3832 | ringgit | ringgit | ringgit | 999999 |
-| 3833 | rini | rini | di sini | 999999 |
-| 3834 | ritmo | ritmo | ritme | 8959 |
-| 3835 | rito | rito | sini | 365 |
-| 3836 | ritwal | ritwal | ritual | 4988 |
-| 3837 | rizal | rizal | marga | 585 |
-| 3838 | roberto | roberto | jantan | 9901 |
-| 3839 | robot | robot | robot | 5389 |
-| 3840 | rodrigo | rodrigo | jantan | 2221 |
-| 3841 | rodriguez | rodriguez | marga | 5285 |
-| 3842 | rogelio | rogelio | jantan | 5782 |
-| 3843 | roma | roma | roma | 1237 |
-| 3844 | Romano | Romano | romawi | 2781 |
-| 3845 | rombo | rombo | belah ketupat | 999999 |
-| 3846 | romero | romero | rosemary | 8526 |
-| 3847 | roon | roon | di sana | 2651 |
-| 3848 | ropero | ropero | keranjang cucian | 999999 |
-| 3849 | rosa | rosa | betina | 3102 |
-| 3850 | rosales | rosales | marga | 8237 |
-| 3851 | rosas | rosas | merah muda | 3992 |
-| 3852 | rose | rose | betina | 3460 |
-| 3853 | roxas | roxas | marga | 3103 |
-| 3854 | ruler | ruler | ruler (tool) | 16340 |
-| 3855 | rumor | rumor | rumor | 28573 |
-| 3856 | rurok | rurok | koma | 9425 |
-| 3857 | ruso | ruso | rusia | 7560 |
-| 3858 | rusya | rusya | Rusia | 5564 |
-| 3859 | ruta | ruta | relasi | 2589 |
-| 3860 | ruth | ruth | rut | 9720 |
-| 3861 | sa | sa | di | 1 |
-| 3862 | saan | saan | mana | 61 |
-| 3863 | sabado | sabado | Sabtu | 1302 |
-| 3864 | sabaw | sabaw | sup | 2896 |
-| 3865 | sabay | sabay | bersamaan | 380 |
-| 3866 | sabi | sabi | pepatah | 120 |
-| 3867 | sabihan | sabihan | memberitahu | 6413 |
-| 3868 | sabihin | sabihin | katakan | 128 |
-| 3869 | sabik | sabik | panjang | 5180 |
-| 3870 | sabikin | sabikin | bersemangat | 999999 |
-| 3871 | sabog | sabog | ledakan | 12993 |
-| 3872 | sabon | sabon | sabun | 5565 |
-| 3873 | sadya | sadya | sengaja | 6414 |
-| 3874 | sagad | sagad | lewat | 5783 |
-| 3875 | sagana | sagana | kaya | 6744 |
-| 3876 | saging | saging | pisang | 2898 |
-| 3877 | sagisag | sagisag | lambang | 5474 |
-| 3878 | saglit | saglit | saat | 2095 |
-| 3879 | sagot | sagot | jawaban | 300 |
-| 3880 | sagubang | sagubang | kecil | 999999 |
-| 3881 | sagutin | sagutin | liabilities | 1893 |
-| 3882 | sahig | sahig | lantai | 3035 |
-| 3883 | sahod | sahod | gaji | 2047 |
-| 3884 | said | said | segala sesuatu | 4990 |
-| 3885 | saka | saka | dan | 532 |
-| 3886 | sakahan | sakahan | ladang | 6521 |
-| 3887 | sakali | sakali | kesempatan | 3036 |
-| 3888 | sakay | sakay | pasasir | 4437 |
-| 3889 | sakit | sakit | sakit | 135 |
-| 3890 | saklaw | saklaw | ranah | 1894 |
-| 3891 | saklolo | saklolo | tolong | 13360 |
-| 3892 | sako | sako | karung | 6087 |
-| 3893 | sakon | sakon | tokek | 999999 |
-| 3894 | sakong | sakong | tumit | 8106 |
-| 3895 | sakop | sakop | pekerjaan | 1595 |
-| 3896 | sakripisyo | sakripisyo | pengorbanan | 7680 |
-| 3897 | saksak | saksak | tikam | 9721 |
-| 3898 | saksi | saksi | saksi yehuwa | 2590 |
-| 3899 | saktan | saktan | melukai | 3548 |
-| 3900 | sakto | sakto | exact | 4528 |
-| 3901 | sakuna | sakuna | kecelakaan | 3315 |
-| 3902 | sala | sala | patahan | 1710 |
-| 3903 | salabat | salabat | ginger tea | 28223 |
-| 3904 | salagubang | salagubang | june beetle | 19997 |
-| 3905 | salamat | salamat | terima kasih | 348 |
-| 3906 | salamin | salamin | cermin | 1895 |
-| 3907 | salang | salang | ada | 9722 |
-| 3908 | salapi | salapi | uang | 1896 |
-| 3909 | salara | salara | salad | 999999 |
-| 3910 | salarin | salarin | kriminal | 9426 |
-| 3911 | salat | salat | buruk | 9723 |
-| 3912 | salawal | salawal | celana | 11799 |
-| 3913 | salawikain | salawikain | peribahasa | 6906 |
-| 3914 | salaysay | salaysay | cerita | 2483 |
-| 3915 | salazar | salazar | marga | 9903 |
-| 3916 | sales | sales | marga | 5475 |
-| 3917 | saligan | saligan | barang | 6415 |
-| 3918 | salik | salik | faktor | 3698 |
-| 3919 | salin | salin | terjemahan | 2839 |
-| 3920 | saling | saling | cahaya | 8527 |
-| 3921 | salinlahi | salinlahi | generasi | 8370 |
-| 3922 | salita | salita | kata | 255 |
-| 3923 | sally | sally | betina | 8808 |
-| 3924 | salmo | salmo | mazmur | 7562 |
-| 3925 | salo | salo | bantalan | 9252 |
-| 3926 | saloobin | saloobin | mental | 5081 |
-| 3927 | salot | salot | wabah | 4438 |
-| 3928 | saludo | saludo | hormat | 7285 |
-| 3929 | salungat | salungat | bukan | 4707 |
-| 3930 | salvador | salvador | jantan | 4145 |
-| 3931 | sam | sam | jantan | 2048 |
-| 3932 | sama | sama | bersama | 586 |
-| 3933 | samahan | samahan | perkumpulan | 984 |
-| 3934 | samantala | samantala | sementara | 1179 |
-| 3935 | samat | samat | daun sirih | 999999 |
-| 3936 | sambayanan | sambayanan | masyarakat | 9575 |
-| 3937 | sampal | sampal | tamparan | 9428 |
-| 3938 | sampalin | sampalin | to slap | 22232 |
-| 3939 | sampol | sampol | sample | 18616 |
-| 3940 | sampu | sampu | sepuluh | 4809 |
-| 3941 | samson | samson | marga | 6522 |
-| 3942 | samuel | samuel | samuel | 4360 |
-| 3943 | sana | sana | di sana | 147 |
-| 3944 | sanay | sanay | teradaptasi | 1817 |
-| 3945 | sanaysay | sanaysay | esai | 2542 |
-| 3946 | sanchez | sanchez | marga | 5871 |
-| 3947 | sandali | sandali | sandal | 1180 |
-| 3948 | sandalo | sandalo | cendana | 999999 |
-| 3949 | sandata | sandata | senjata | 2592 |
-| 3950 | sando | sando | singlet | 7945 |
-| 3951 | sanga | sanga | dahan | 3462 |
-| 3952 | sangay | sangay | fakultas | 2719 |
-| 3953 | sanggol | sanggol | bayi | 1145 |
-| 3954 | sanggunian | sanggunian | dewan | 3105 |
-| 3955 | sangkap | sangkap | kimia | 964 |
-| 3956 | sangkatauhan | sangkatauhan | sama | 2096 |
-| 3957 | sangkla | sangkla | menimbang | 999999 |
-| 3958 | sangkot | sangkot | implikasi | 4210 |
-| 3959 | sanglaan | sanglaan | pasar | 999999 |
-| 3960 | sanhi | sanhi | sebab | 334 |
-| 3961 | sanlibutan | sanlibutan | galaksi | 5963 |
-| 3962 | sansinukob | sansinukob | alam semesta | 4286 |
-| 3963 | santa | santa | hak kebendaan | 2144 |
-| 3964 | santiago | santiago | yakobus | 2485 |
-| 3965 | santo | santo | santo | 1059 |
-| 3966 | santos | santos | kristen | 1208 |
-| 3967 | sapa | sapa | anak sungai | 7421 |
-| 3968 | sapagkat | sapagkat | untuk | 481 |
-| 3969 | sapang | sapang | sapan (biancaea sappan) | 29310 |
-| 3970 | sapat | sapat | cukup | 521 |
-| 3971 | sapatos | sapatos | sepatu | 1737 |
-| 3972 | sapilitan | sapilitan | forsa | 9085 |
-| 3973 | sapin | sapin | paking | 9576 |
-| 3974 | sara | sara | tutup | 5477 |
-| 3975 | sarado | sarado | tertutup | 4287 |
-| 3976 | sarah | sarah | betina | 1897 |
-| 3977 | sarap | sarap | lezat | 407 |
-| 3978 | sarhento | sarhento | sergeant | 24285 |
-| 3979 | sari | sari | spesies | 2222 |
-| 3980 | sarili | sarili | sendiri | 110 |
-| 3981 | sariwa | sariwa | hijau | 8371 |
-| 3982 | sasakyan | sasakyan | kendaraan | 1146 |
-| 3983 | sasama | sasama | sesama | 5566 |
-| 3984 | saserdote | saserdote | imam | 2958 |
-| 3985 | sashimi | sashimi | sashimi | 999999 |
-| 3986 | Satanas | Satanas | Iblis | 5478 |
-| 3987 | satin | satin | satin | 8529 |
-| 3988 | saudi | saudi | tanda elipsis | 2783 |
-| 3989 | sawa | sawa | piton | 5391 |
-| 3990 | sawang | sawang | perspektif | 6747 |
-| 3991 | sawing | sawing | kecil | 28578 |
-| 3992 | saya | saya | kebahagiaan | 1209 |
-| 3993 | sayang | sayang | payah | 1664 |
-| 3994 | sayaw | sayaw | tari | 1412 |
-| 3995 | sayo | sayo | saya | 686 |
-| 3996 | saysay | saysay | bobot | 6629 |
-| 3997 | sean | sean | jantan | 9725 |
-| 3998 | see | see | bahasa china | 1945 |
-| 3999 | segundo | segundo | saat | 3038 |
-| 4000 | seguridad | seguridad | keamanan | 1946 |
-| 4001 | seguro | seguro | insurance | 8811 |
-| 4002 | seis | seis | enam | 999999 |
-| 4003 | sekreto | sekreto | secret | 12562 |
-| 4004 | seksiyon | seksiyon | section | 8963 |
-| 4005 | seksuwal | seksuwal | sexual | 8660 |
-| 4006 | sekta | sekta | sekte | 8964 |
-| 4007 | sekular | sekular | secular | 14034 |
-| 4008 | selena | selena | betina | 7288 |
-| 4009 | selos | selos | cemburu | 8661 |
-| 4010 | selula | selula | sel | 4147 |
-| 4011 | sementeryo | sementeryo | pusara | 5567 |
-| 4012 | semento | semento | semen | 7946 |
-| 4013 | seminaryo | seminaryo | seminary | 8813 |
-| 4014 | senado | senado | senat | 1238 |
-| 4015 | senador | senador | senator | 965 |
-| 4016 | sensitibo | sensitibo | easily affected | 7424 |
-| 4017 | sentimo | sentimo | sen | 16349 |
-| 4018 | sentral | sentral | sentral | 4710 |
-| 4019 | sentro | sentro | pusat | 1596 |
-| 4020 | serbesa | serbesa | bir | 7289 |
-| 4021 | serbi | serbi | servis | 999999 |
-| 4022 | serbisyo | serbisyo | layanan | 428 |
-| 4023 | seremonya | seremonya | upacara | 4890 |
-| 4024 | sermon | sermon | moral lecture | 4810 |
-| 4025 | sertipikasyon | sertipikasyon | certification | 12997 |
-| 4026 | serye | serye | cerbung | 907 |
-| 4027 | seryoso | seryoso | serius | 2223 |
-| 4028 | sesyon | sesyon | session | 5082 |
-| 4029 | setenta | setenta | tujuh puluh | 999999 |
-| 4030 | setyembre | setyembre | september | 1666 |
-| 4031 | shabu | shabu | metamfetamin | 5181 |
-| 4032 | shahada | shahada | syahadat | 999999 |
-| 4033 | sharon | sharon | bungkus makanan | 4439 |
-| 4034 | shet | shet | shit | 12402 |
-| 4035 | si | si | penanda nama | 14 |
-| 4036 | sia | sia | bahasa china | 9254 |
-| 4037 | sibat | sibat | harpoon | 7833 |
-| 4038 | sibil | sibil | beradab | 3701 |
-| 4039 | sibilisasyon | sibilisasyon | civilization | 7947 |
-| 4040 | sibilyan | sibilyan | madani | 5676 |
-| 4041 | sibuyas | sibuyas | bawang | 4712 |
-| 4042 | sigarilyo | sigarilyo | rokok | 8662 |
-| 4043 | sigaro | sigaro | cerutu | 999999 |
-| 4044 | sigaw | sigaw | berteriak | 1998 |
-| 4045 | sige | sige | baiklah | 966 |
-| 4046 | siglo | siglo | abad | 1305 |
-| 4047 | sigurado | sigurado | yakin | 1344 |
-| 4048 | siguro | siguro | mungkin | 245 |
-| 4049 | siid | siid | kecil | 999999 |
-| 4050 | siit | siit | kecil | 999999 |
-| 4051 | sikap | sikap | upaya | 9907 |
-| 4052 | sikat | sikat | bangkit | 601 |
-| 4053 | sikip | sikip | antariksa | 9255 |
-| 4054 | sikmura | sikmura | lambung | 8111 |
-| 4055 | siko | siko | saudara | 6750 |
-| 4056 | sikologo | sikologo | psychologist | 28582 |
-| 4057 | sikolohiya | sikolohiya | psikologi | 8112 |
-| 4058 | sikreto | sikreto | rahasia | 5569 |
-| 4059 | sila | sila | mereka | 38 |
-| 4060 | silang | silang | silang | 276 |
-| 4061 | silangan | silangan | timur | 1264 |
-| 4062 | silbi | silbi | berguna | 4081 |
-| 4063 | sili | sili | cabai | 5289 |
-| 4064 | silid | silid | kamar | 1061 |
-| 4065 | silya | silya | kursi | 12234 |
-| 4066 | silyo | silyo | kursi | 999999 |
-| 4067 | sim | sim | sim card | 6295 |
-| 4068 | simbahan | simbahan | gereja | 349 |
-| 4069 | simon | simon | simon | 3702 |
-| 4070 | simple | simple | mudah | 908 |
-| 4071 | simula | simula | mulai | 311 |
-| 4072 | simulain | simulain | prinsip | 8816 |
-| 4073 | simulan | simulan | mulai | 1900 |
-| 4074 | sin | sin | marga | 6180 |
-| 4075 | sina | sina | bentuk jamak | 292 |
-| 4076 | sinabunutan | sinabunutan | complete aspect of sabunutan | 27224 |
-| 4077 | sinag | sinag | balok | 2720 |
-| 4078 | sinagoga | sinagoga | sinagoge | 8663 |
-| 4079 | sinakyan | sinakyan | complete aspect of sakyan | 12235 |
-| 4080 | sinamay | sinamay | kain abaka | 999999 |
-| 4081 | sinapupunan | sinapupunan | rahim | 6090 |
-| 4082 | sine | sine | film | 4441 |
-| 4083 | sinehan | sinehan | bioskop | 2721 |
-| 4084 | singaw | singaw | asap | 2789 |
-| 4085 | singil | singil | koleksi | 7290 |
-| 4086 | singit | singit | groin | 6091 |
-| 4087 | singko | singko | lima | 11274 |
-| 4088 | singsing | singsing | cincin | 4531 |
-| 4089 | sining | sining | seni | 1181 |
-| 4090 | sink | sink | seng | 9086 |
-| 4091 | sino | sino | siapa | 162 |
-| 4092 | sintomas | sintomas | gejala | 789 |
-| 4093 | sinturon | sinturon | sabuk | 8666 |
-| 4094 | sinuman | sinuman | siapa pun | 3861 |
-| 4095 | sinungaling | sinungaling | pembohong | 5083 |
-| 4096 | sipag | sipag | bekerja | 6525 |
-| 4097 | sipi | sipi | eksemplar | 5967 |
-| 4098 | sipon | sipon | flu | 4715 |
-| 4099 | sira | sira | rusak | 2318 |
-| 4100 | siraan | siraan | punya | 9088 |
-| 4101 | sirain | sirain | patah | 4083 |
-| 4102 | sirena | sirena | putri duyung | 8533 |
-| 4103 | sirkulasyon | sirkulasyon | peredaran | 6417 |
-| 4104 | sisi | sisi | hardik | 9258 |
-| 4105 | sisidlan | sisidlan | tertutup | 7291 |
-| 4106 | sisihin | sisihin | menyalahkan | 5480 |
-| 4107 | sisiw | sisiw | anak ayam | 8244 |
-| 4108 | sison | sison | marga | 7683 |
-| 4109 | sistema | sistema | sistem | 458 |
-| 4110 | sistematiko | sistematiko | systematic | 25329 |
-| 4111 | sitwasyon | sitwasyon | situasi | 909 |
-| 4112 | siya | siya | dia | 19 |
-| 4113 | siyam | siyam | sembilan | 1819 |
-| 4114 | siyempre | siyempre | tentu saja | 2428 |
-| 4115 | siyensiya | siyensiya | sains | 9580 |
-| 4116 | siyentipiko | siyentipiko | ilmuwan | 3862 |
-| 4117 | siyentista | siyentista | scientist | 25046 |
-| 4118 | siyete | siyete | tujuh | 21882 |
-| 4119 | siyudad | siyudad | kota | 2373 |
-| 4120 | smith | smith | marga | 6754 |
-| 4121 | so | so | jadi | 277 |
-| 4122 | soberano | soberano | sovereign | 10918 |
-| 4123 | soberanya | soberanya | kedaulatan | 9260 |
-| 4124 | sobra | sobra | terlalu | 702 |
-| 4125 | sobrang | sobrang | sangat | 250 |
-| 4126 | software | software | perangkat lunak | 1211 |
-| 4127 | solo | solo | alone | 1629 |
-| 4128 | solusyon | solusyon | solusi | 1598 |
-| 4129 | sombrero | sombrero | topi | 18641 |
-| 4130 | son | son | marga | 5395 |
-| 4131 | sona | sona | kawasan | 3994 |
-| 4132 | soon | soon | bahasa china | 7684 |
-| 4133 | sori | sori | expresses regret, remorse, or sorrow: sorry | 16850 |
-| 4134 | soriano | soriano | marga | 4085 |
-| 4135 | sorpresa | sorpresa | surprise (something unexpected) | 7427 |
-| 4136 | sorsogon | sorsogon | sorsogon | 5969 |
-| 4137 | sosyal | sosyal | ramah | 5085 |
-| 4138 | sosyedad | sosyedad | society | 28249 |
-| 4139 | sotto | sotto | marga | 3551 |
-| 4140 | stella | stella | betina | 6635 |
-| 4141 | stroke | stroke | strok | 5184 |
-| 4142 | subalit | subalit | namun | 336 |
-| 4143 | subasta | subasta | lelang | 999999 |
-| 4144 | subo | subo | jumlah | 7019 |
-| 4145 | subok | subok | ujian | 7567 |
-| 4146 | subukan | subukan | mencoba | 1378 |
-| 4147 | sugat | sugat | luka | 2320 |
-| 4148 | sugnay | sugnay | clause | 9261 |
-| 4149 | sugo | sugo | duta | 4717 |
-| 4150 | sugod | sugod | serang | 15880 |
-| 4151 | suhulan | suhulan | to bribe | 29344 |
-| 4152 | suka | suka | cuka | 4533 |
-| 4153 | sukat | sukat | ukuran | 820 |
-| 4154 | sukdulan | sukdulan | orgasme | 8537 |
-| 4155 | suki | suki | beraturan | 9262 |
-| 4156 | sulat | sulat | surat | 1012 |
-| 4157 | sulatin | sulatin | catat | 5787 |
-| 4158 | suliranin | suliranin | problem | 1569 |
-| 4159 | sulit | sulit | bobot | 4292 |
-| 4160 | sulok | sulok | sudut | 2903 |
-| 4161 | sultan | sultan | sultan | 5572 |
-| 4162 | sulu | sulu | kepulauan | 6638 |
-| 4163 | sulyap | sulyap | sideglance | 7835 |
-| 4164 | sumabay | sumabay | mulai | 7166 |
-| 4165 | sumabog | sumabog | meletus | 4535 |
-| 4166 | sumagot | sumagot | menjawab | 967 |
-| 4167 | sumailalim | sumailalim | bawah | 3386 |
-| 4168 | sumakay | sumakay | panel | 3387 |
-| 4169 | sumakit | sumakit | menjadi | 7020 |
-| 4170 | sumaksak | sumaksak | tusuk | 116 |
-| 4171 | sumama | sumama | ikut | 1670 |
-| 4172 | sumangguni | sumangguni | mencari | 6757 |
-| 4173 | sumayaw | sumayaw | menari | 6299 |
-| 4174 | sumigaw | sumigaw | berteriak | 2959 |
-| 4175 | sumikat | sumikat | bangkit | 3705 |
-| 4176 | sumipsip | sumipsip | menghisap | 17352 |
-| 4177 | summer | summer | betina | 1212 |
-| 4178 | sumobra | sumobra | to exceed | 14297 |
-| 4179 | sumpa | sumpa | kutuk | 3706 |
-| 4180 | sumuka | sumuka | muntah | 13380 |
-| 4181 | sumuko | sumuko | menyerah | 2544 |
-| 4182 | sumulat | sumulat | menulis | 1671 |
-| 4183 | sumulong | sumulong | marga | 8539 |
-| 4184 | sumunod | sumunod | mengikuti | 533 |
-| 4185 | sun | sun | bahasa china | 3707 |
-| 4186 | sundalo | sundalo | tentara | 1115 |
-| 4187 | sundan | sundan | mengejar | 5189 |
-| 4188 | sundang | sundang | pendek | 25057 |
-| 4189 | sundin | sundin | apa | 2145 |
-| 4190 | sungay | sungay | tanduk | 5573 |
-| 4191 | sunod | sunod | berikutnya | 494 |
-| 4192 | sunog | sunog | kebakaran | 2001 |
-| 4193 | suntok | suntok | pukulan | 7168 |
-| 4194 | sunugin | sunugin | luka bakar | 8118 |
-| 4195 | suot | suot | pakaian | 862 |
-| 4196 | superintendente | superintendente | pengawas | 999999 |
-| 4197 | suplay | suplay | pasokan | 3864 |
-| 4198 | supling | supling | anakan | 7021 |
-| 4199 | suporta | suporta | penyangga | 910 |
-| 4200 | suportado | suportado | supported financially | 4362 |
-| 4201 | suportahan | suportahan | mendukung | 2429 |
-| 4202 | supot | supot | tas | 6915 |
-| 4203 | sur | sur | selatan | 2596 |
-| 4204 | sura | sura | sura (chapter of the qur'an) | 15882 |
-| 4205 | surigao | surigao | kota | 8249 |
-| 4206 | susi | susi | kunci | 3467 |
-| 4207 | suso | suso | payudara | 1948 |
-| 4208 | suspende | suspende | penangguhan | 999999 |
-| 4209 | susunod | susunod | berikutnya | 337 |
-| 4210 | suweldo | suweldo | gaji | 8968 |
-| 4211 | suwero | suwero | panjang | 21902 |
-| 4212 | swak | swak | adjustar | 6530 |
-| 4213 | swastika | swastika | swastika | 999999 |
-| 4214 | sy | sy | bahasa china | 7838 |
-| 4215 | syota | syota | pacar | 9436 |
-| 4216 | ta | ta | menamai | 3170 |
-| 4217 | taas | taas | tinggi | 636 |
-| 4218 | taasan | taasan | tinggi | 8969 |
-| 4219 | taba | taba | lemak | 718 |
-| 4220 | tabak | tabak | pedang | 6302 |
-| 4221 | tabako | tabako | tembakau | 8540 |
-| 4222 | tabi | tabi | sebelah | 731 |
-| 4223 | tabing | tabing | menayangkan | 3865 |
-| 4224 | tadhana | tadhana | nasib | 3711 |
-| 4225 | tae | tae | tahi | 4813 |
-| 4226 | taga | taga | tebasan | 307 |
-| 4227 | tagahanga | tagahanga | penyuka | 2321 |
-| 4228 | tagal | tagal | panjang | 1032 |
-| 4229 | tagalog | tagalog | uji darah | 372 |
-| 4230 | tagapagligtas | tagapagligtas | juruselamat | 4996 |
-| 4231 | tagapagmana | tagapagmana | pewaris | 8251 |
-| 4232 | tagapagsalita | tagapagsalita | spokesperson | 4086 |
-| 4233 | tagapagturo | tagapagturo | guru | 7952 |
-| 4234 | tagapakinig | tagapakinig | pendengar | 8378 |
-| 4235 | tagapamahala | tagapamahala | komisaris | 4537 |
-| 4236 | tagapangasiwa | tagapangasiwa | administrator | 5878 |
-| 4237 | tagapangulo | tagapangulo | ketua | 7172 |
-| 4238 | tagapayo | tagapayo | konselor | 6762 |
-| 4239 | tagasuporta | tagasuporta | supporter | 6917 |
-| 4240 | tagaytay | tagaytay | pegunungan | 7293 |
-| 4241 | tagiliran | tagiliran | badan | 8252 |
-| 4242 | taglamig | taglamig | musim dingin | 3556 |
-| 4243 | taglay | taglay | kerasukan | 3557 |
-| 4244 | tago | tago | rahasia | 9735 |
-| 4245 | tagpo | tagpo | pertemuan | 5190 |
-| 4246 | tagpuan | tagpuan | pertemuan | 6092 |
-| 4247 | tagsibol | tagsibol | musim semi | 6423 |
-| 4248 | taguan | taguan | bersurukan | 9437 |
-| 4249 | tagubilin | tagubilin | advis | 5879 |
-| 4250 | tagumpay | tagumpay | kemenangan | 771 |
-| 4251 | tahan | tahan | tahan | 21907 |
-| 4252 | tahanan | tahanan | rumah | 502 |
-| 4253 | tahas | tahas | menempa | 999999 |
-| 4254 | tahimik | tahimik | diam | 1013 |
-| 4255 | tainga | tainga | telinga | 3866 |
-| 4256 | taiwan | taiwan | taiwan | 2843 |
-| 4257 | taka | taka | perasaan | 7688 |
-| 4258 | takap | takap | panjang | 999999 |
-| 4259 | takas | takas | kabur | 7173 |
-| 4260 | takbir | takbir | takbir | 999999 |
-| 4261 | takbo | takbo | lari | 1738 |
-| 4262 | takbuhan | takbuhan | running competition | 9911 |
-| 4263 | takdang | takdang | bukan | 4214 |
-| 4264 | takilya | takilya | kotak | 7174 |
-| 4265 | taking | taking | boy | 15888 |
-| 4266 | takip | takip | tutup | 2488 |
-| 4267 | takong | takong | heel (of a shoe, boot, etc.) | 16363 |
-| 4268 | takot | takot | takut | 419 |
-| 4269 | takpan | takpan | menutup | 7431 |
-| 4270 | taktika | taktika | tactics | 9736 |
-| 4271 | tala | tala | bintang | 2277 |
-| 4272 | talaan | talaan | list | 2228 |
-| 4273 | talaga | talaga | sungguh | 104 |
-| 4274 | talagang | talagang | sangat | 216 |
-| 4275 | talahanayan | talahanayan | tabel | 3867 |
-| 4276 | talahib | talahib | kans grass (saccharum spontaneum) | 22665 |
-| 4277 | talakayan | talakayan | diskusi | 4294 |
-| 4278 | talakdan | talakdan | menggoda | 999999 |
-| 4279 | talamak | talamak | serius | 8971 |
-| 4280 | talambuhay | talambuhay | biografi | 4893 |
-| 4281 | talampakan | talampakan | kaki | 3558 |
-| 4282 | talata | talata | paragraph | 2278 |
-| 4283 | talbos | talbos | hijau | 999999 |
-| 4284 | talento | talento | bakat | 2844 |
-| 4285 | tali | tali | tali | 6531 |
-| 4286 | talikuran | talikuran | belakang | 7294 |
-| 4287 | talim | talim | bilah | 8824 |
-| 4288 | taling | taling | mole | 24540 |
-| 4289 | talinghaga | talinghaga | alegori | 9438 |
-| 4290 | talino | talino | kecerdasan | 3639 |
-| 4291 | taliwas | taliwas | pola | 4622 |
-| 4292 | talo | talo | tersesat | 3926 |
-| 4293 | talon | talon | meloncat | 5678 |
-| 4294 | talong | talong | terung | 9092 |
-| 4295 | taludtod | taludtod | baris | 4623 |
-| 4296 | talumpati | talumpati | pidato | 3247 |
-| 4297 | talunin | talunin | mengalahkan | 4814 |
-| 4298 | tama | tama | betul | 261 |
-| 4299 | tamaan | tamaan | tembak | 8379 |
-| 4300 | tamad | tamad | malas | 3248 |
-| 4301 | tambakan | tambakan | dumping place (as of garbage, etc.) | 15429 |
-| 4302 | tambakol | tambakol | besar | 999999 |
-| 4303 | tambalan | tambalan | kata majemuk | 5483 |
-| 4304 | tambay | tambay | orang | 4815 |
-| 4305 | tambayan | tambayan | tongkrongan | 8380 |
-| 4306 | Tamil | Tamil | bahasa tamil | 24311 |
-| 4307 | tamis | tamis | manis | 6093 |
-| 4308 | tamod | tamod | sperma | 1739 |
-| 4309 | tampok | tampok | kata dasar | 1240 |
-| 4310 | tan | tan | bahasa china | 3318 |
-| 4311 | tanaw | tanaw | jarak | 4444 |
-| 4312 | tanawin | tanawin | visual | 2598 |
-| 4313 | tanda | tanda | giliran | 1524 |
-| 4314 | tandaan | tandaan | ingat | 863 |
-| 4315 | tandang | tandang | jago | 4718 |
-| 4316 | tanga | tanga | bodoh | 2545 |
-| 4317 | tanggapan | tanggapan | kantor | 1379 |
-| 4318 | tanggapin | tanggapin | menerima | 821 |
-| 4319 | tanghalan | tanghalan | pameran | 3319 |
-| 4320 | tanghali | tanghali | siang | 3559 |
-| 4321 | tanghalian | tanghalian | makan siang | 5294 |
-| 4322 | tangi | tangi | sol | 3560 |
-| 4323 | tangkad | tangkad | tinggi | 6763 |
-| 4324 | tangke | tangke | tangki | 5484 |
-| 4325 | taniman | taniman | tanam | 8255 |
-| 4326 | tanod | tanod | garda | 7295 |
-| 4327 | tanong | tanong | pertanyaan | 238 |
-| 4328 | tanso | tanso | tembaga | 3249 |
-| 4329 | tanungin | tanungin | minta | 1672 |
-| 4330 | tanyag | tanyag | populer | 2655 |
-| 4331 | tao | tao | orang | 35 |
-| 4332 | taon | taon | tahun | 73 |
-| 4333 | taong | taong | orang | 23716 |
-| 4334 | taos | taos | bawah | 5971 |
-| 4335 | tapang | tapang | berani | 3388 |
-| 4336 | tapat | tapat | setia | 911 |
-| 4337 | tapeta | tapeta | tafeta | 999999 |
-| 4338 | taping | taping | pes | 2724 |
-| 4339 | tapos | tapos | selesai | 211 |
-| 4340 | tapusin | tapusin | selesaikan | 2375 |
-| 4341 | tara | tara | ayo | 6095 |
-| 4342 | tarp | tarp | terpal | 999999 |
-| 4343 | tasa | tasa | cangkir | 6918 |
-| 4344 | tatag | tatag | organ | 5679 |
-| 4345 | tatak | tatak | jenama | 2229 |
-| 4346 | tatawagan | tatawagan | menelepon | 12412 |
-| 4347 | tatay | tatay | ayah | 687 |
-| 4348 | tatlo | tatlo | tiga | 944 |
-| 4349 | tauhan | tauhan | ciri-ciri | 649 |
-| 4350 | tawa | tawa | tawa | 1861 |
-| 4351 | tawad | tawad | diskon | 5972 |
-| 4352 | tawag | tawag | telepon | 495 |
-| 4353 | tawagan | tawagan | telepon | 2147 |
-| 4354 | tawanan | tawanan | menertawakan | 5790 |
-| 4355 | taxi | taxi | taksi | 6424 |
-| 4356 | tay | tay | bapa | 9738 |
-| 4357 | taya | taya | itu | 6921 |
-| 4358 | taylandiya | taylandiya | Thailand | 7571 |
-| 4359 | tayo | tayo | kita | 102 |
-| 4360 | tayong | tayong | kita | 293 |
-| 4361 | te | te | menamai | 3469 |
-| 4362 | teatro | teatro | teater | 6534 |
-| 4363 | teka | teka | jati | 3171 |
-| 4364 | teknolohiya | teknolohiya | teknologi | 703 |
-| 4365 | teksto | teksto | teks | 1489 |
-| 4366 | tela | tela | kain | 3562 |
-| 4367 | telebisyon | telebisyon | televisi | 1148 |
-| 4368 | telegrama | telegrama | telegram | 27260 |
-| 4369 | telekomunikasyon | telekomunikasyon | telecommunication | 19412 |
-| 4370 | telepono | telepono | telepon | 2960 |
-| 4371 | tema | tema | tema | 1347 |
-| 4372 | temperatura | temperatura | suhu | 1348 |
-| 4373 | templo | templo | kuil | 1631 |
-| 4374 | teng | teng | bahasa china | 8120 |
-| 4375 | tenga | tenga | cara baca | 2231 |
-| 4376 | tenyente | tenyente | lieutenant | 19243 |
-| 4377 | teorya | teorya | theory | 2099 |
-| 4378 | terasa | terasa | teras | 999999 |
-| 4379 | teritoryal | teritoryal | territorial | 27262 |
-| 4380 | teritoryo | teritoryo | wilayah | 2904 |
-| 4381 | terminal | terminal | terminal | 2657 |
-| 4382 | termino | termino | keadaan | 2725 |
-| 4383 | terorismo | terorismo | terorisme | 4895 |
-| 4384 | terorista | terorista | teroris | 3996 |
-| 4385 | tesis | tesis | thesis | 7690 |
-| 4386 | teste | teste | maksud saya | 999999 |
-| 4387 | thai | thai | thai | 3779 |
-| 4388 | thailand | thailand | tailan | 3112 |
-| 4389 | thomas | thomas | jantan | 6304 |
-| 4390 | ti | ti | te | 4625 |
-| 4391 | tibay | tibay | bahan | 6188 |
-| 4392 | tibok | tibok | nadi | 5577 |
-| 4393 | tigas | tigas | keras | 2546 |
-| 4394 | tigdas | tigdas | campak | 8671 |
-| 4395 | tigil | tigil | berhenti | 2961 |
-| 4396 | tigilan | tigilan | berhenti | 5087 |
-| 4397 | tignan | tignan | melihat | 408 |
-| 4398 | tigre | tigre | harimau | 10747 |
-| 4399 | tiisin | tiisin | menerima | 8123 |
-| 4400 | tiket | tiket | karcis | 4296 |
-| 4401 | tila | tila | kayak | 986 |
-| 4402 | tim | tim | team | 5974 |
-| 4403 | timba | timba | ember | 14478 |
-| 4404 | timbang | timbang | weight | 1570 |
-| 4405 | timog | timog | selatan | 945 |
-| 4406 | timoteo | timoteo | timotius | 5397 |
-| 4407 | timpla | timpla | siap | 7954 |
-| 4408 | tin | tin | bahasa china | 6189 |
-| 4409 | tina | tina | dye | 4364 |
-| 4410 | tinamaan | tinamaan | complete aspect of tamaan | 3927 |
-| 4411 | tinapay | tinapay | roti | 2002 |
-| 4412 | tindahan | tindahan | toko | 1526 |
-| 4413 | tindera | tindera | betina | 8672 |
-| 4414 | tindi | tindi | intensitas | 3564 |
-| 4415 | tinggil | tinggil | kelentit | 5880 |
-| 4416 | tingin | tingin | pandangan | 353 |
-| 4417 | tingnan | tingnan | lihat | 420 |
-| 4418 | tinidor | tinidor | garpu | 14479 |
-| 4419 | tinig | tinig | suara | 1527 |
-| 4420 | tinik | tinik | duri | 7433 |
-| 4421 | tinta | tinta | tinta | 7572 |
-| 4422 | tipan | tipan | perjanjian | 1350 |
-| 4423 | tipo | tipo | alkali | 1785 |
-| 4424 | tipon | tipon | perbuatan | 7694 |
-| 4425 | tira | tira | kiri | 7955 |
-| 4426 | tirahan | tirahan | rumah | 1905 |
-| 4427 | tisyu | tisyu | tissue paper | 8673 |
-| 4428 | tita | tita | tante | 1528 |
-| 4429 | titi | titi | burung | 1786 |
-| 4430 | titig | titig | tataplah | 4627 |
-| 4431 | titik | titik | huruf | 2190 |
-| 4432 | tito | tito | paman | 1351 |
-| 4433 | titulo | titulo | hak kebendaan | 3117 |
-| 4434 | tiwala | tiwala | percaya | 1241 |
-| 4435 | tiya | tiya | bibi | 7026 |
-| 4436 | tiyaga | tiyaga | konstan | 8975 |
-| 4437 | tiyahin | tiyahin | bibi | 8384 |
-| 4438 | tiyak | tiyak | pasti | 637 |
-| 4439 | tiyan | tiyan | perut | 668 |
-| 4440 | tiyera | tiyera | bumi | 999999 |
-| 4441 | tiyuhin | tiyuhin | paman | 7298 |
-| 4442 | tnandiyan | tnandiyan | di situ | 999999 |
-| 4443 | todo | todo | sama | 2377 |
-| 4444 | tok | tok | sound of knocking: knock! | 15897 |
-| 4445 | tokwa | tokwa | tahu | 13394 |
-| 4446 | tokyo | tokyo | tokyo | 5680 |
-| 4447 | tol | tol | bung | 6535 |
-| 4448 | tolentino | tolentino | marga | 5681 |
-| 4449 | tomas | tomas | Tom | 3323 |
-| 4450 | tomboy | tomboy | tomboi | 7844 |
-| 4451 | tonelada | tonelada | ton | 7695 |
-| 4452 | tong | tong | bribe | 2430 |
-| 4453 | tono | tono | nada | 3471 |
-| 4454 | toro | toro | sapi | 5883 |
-| 4455 | torres | torres | marga | 5580 |
-| 4456 | total | total | berjumlah | 4366 |
-| 4457 | totoo | totoo | benar | 246 |
-| 4458 | totoy | totoy | saudara | 8976 |
-| 4459 | toyo | toyo | kecap | 7845 |
-| 4460 | trabahador | trabahador | buruh | 7696 |
-| 4461 | trabaho | trabaho | kerja | 452 |
-| 4462 | tradisyon | tradisyon | tradisi | 2280 |
-| 4463 | tradisyonal | tradisyonal | tradisional | 913 |
-| 4464 | trahedya | trahedya | tragedi | 5194 |
-| 4465 | trak | trak | truck | 6426 |
-| 4466 | trangkaso | trangkaso | influenza | 8258 |
-| 4467 | transistor | transistor | transistor | 999999 |
-| 4468 | transpormasyon | transpormasyon | transformation | 17539 |
-| 4469 | transportasyon | transportasyon | perhubungan | 1673 |
-| 4470 | trapiko | trapiko | lalu lintas | 2600 |
-| 4471 | tren | tren | kereta | 2101 |
-| 4472 | tres | tres | tiga | 4721 |
-| 4473 | trese | trese | thirteen | 27275 |
-| 4474 | tribo | tribo | suku | 6645 |
-| 4475 | tribu | tribu | suku | 8544 |
-| 4476 | tributo | tributo | tribut | 999999 |
-| 4477 | trigo | trigo | gandum | 4722 |
-| 4478 | trimestre | trimestre | trimester | 999999 |
-| 4479 | trinidad | trinidad | tritunggal | 5794 |
-| 4480 | trip | trip | berencana | 1950 |
-| 4481 | trono | trono | throne | 3641 |
-| 4482 | tropa | tropa | troop | 3043 |
-| 4483 | tropikal | tropikal | tropical | 10935 |
-| 4484 | troy | troy | jantan | 9443 |
-| 4485 | truhel | truhel | mati | 999999 |
-| 4486 | trumpeta | trumpeta | trumpet | 13608 |
-| 4487 | trust | trust | trust | 5298 |
-| 4488 | tsa | tsa | teh | 26565 |
-| 4489 | tsaa | tsaa | teh | 3869 |
-| 4490 | tsansa | tsansa | chance | 7436 |
-| 4491 | tsart | tsart | tangga lagu | 8546 |
-| 4492 | tsina | tsina | Cina | 704 |
-| 4493 | tsinelas | tsinelas | middle class | 6428 |
-| 4494 | tsino | tsino | tionghoa | 2431 |
-| 4495 | Tsinoy | Tsinoy | orang cina filipina | 21934 |
-| 4496 | tsismis | tsismis | gosip | 7180 |
-| 4497 | tsokolate | tsokolate | cokelat | 4723 |
-| 4498 | tsotso | tsotso | anjing | 999999 |
-| 4499 | tubig | tubig | air | 212 |
-| 4500 | tubo | tubo | bunga | 2549 |
-| 4501 | tubuhan | tubuhan | sugarcane plantation | 25080 |
-| 4502 | tugma | tugma | keselarasan | 6924 |
-| 4503 | tugon | tugon | jawab | 1265 |
-| 4504 | tugtog | tugtog | perbuatan | 9269 |
-| 4505 | tuhod | tuhod | lutut | 2846 |
-| 4506 | tukoy | tukoy | kepakaran | 9445 |
-| 4507 | tukso | tukso | godaan | 5581 |
-| 4508 | tuktok | tuktok | gombak | 2379 |
-| 4509 | tula | tula | syair | 791 |
-| 4510 | tulad | tulad | seperti | 95 |
-| 4511 | tulak | tulak | dorong | 6100 |
-| 4512 | tularan | tularan | model | 6429 |
-| 4513 | tulay | tulay | jembatan | 2550 |
-| 4514 | tuldok | tuldok | titik | 3642 |
-| 4515 | tuli | tuli | circumcision | 18674 |
-| 4516 | tulisan | tulisan | jalan raya | 9270 |
-| 4517 | tulo | tulo | lambat | 9588 |
-| 4518 | tulog | tulog | tidur | 1442 |
-| 4519 | tulong | tulong | tolong | 619 |
-| 4520 | tuloy | tuloy | perbuatan | 366 |
-| 4521 | tulugan | tulugan | kawasan | 8828 |
-| 4522 | tulungan | tulungan | membantu | 1381 |
-| 4523 | tuluyan | tuluyan | kontinu | 1214 |
-| 4524 | tumaba | tumaba | menggemukkan | 6537 |
-| 4525 | tumahimik | tumahimik | diam | 6646 |
-| 4526 | tumakas | tumakas | gurun | 2601 |
-| 4527 | tumakbo | tumakbo | berlari | 1714 |
-| 4528 | tumalon | tumalon | melompat | 4367 |
-| 4529 | tumama | tumama | memukul | 4217 |
-| 4530 | tumanda | tumanda | lama | 8675 |
-| 4531 | tumanggap | tumanggap | menerima | 1571 |
-| 4532 | tumanggi | tumanggi | kejatuhan | 3044 |
-| 4533 | tumawa | tumawa | tertawa | 4541 |
-| 4534 | tumawag | tumawag | menelepon | 1674 |
-| 4535 | tumayo | tumayo | berdiri | 3390 |
-| 4536 | tumigas | tumigas | membeku | 15901 |
-| 4537 | tumingin | tumingin | pandangi | 1150 |
-| 4538 | tumira | tumira | hidup | 3928 |
-| 4539 | tumor | tumor | boil | 4628 |
-| 4540 | tumpak | tumpak | tepat | 2967 |
-| 4541 | tumugtog | tumugtog | bermain | 7302 |
-| 4542 | tumulak | tumulak | mendorong | 14319 |
-| 4543 | tumulong | tumulong | bantu | 1529 |
-| 4544 | tunay | tunay | benar | 144 |
-| 4545 | tunggalian | tunggalian | konflik | 7698 |
-| 4546 | tungkod | tungkod | tongkat jalan | 8549 |
-| 4547 | tungkol | tungkol | tentang | 159 |
-| 4548 | tungkulin | tungkulin | tanggung jawab | 732 |
-| 4549 | tungo | tungo | perbuatan | 914 |
-| 4550 | tunog | tunog | bunyi | 809 |
-| 4551 | tuntunin | tuntunin | alur | 3174 |
-| 4552 | tupa | tupa | domba | 2906 |
-| 4553 | turing | turing | menamai | 4899 |
-| 4554 | turismo | turismo | pariwisata | 4218 |
-| 4555 | turista | turista | turis | 2103 |
-| 4556 | Turko | Turko | bahasa turki | 24544 |
-| 4557 | turo | turo | ajar | 3714 |
-| 4558 | tuta | tuta | anak anjing | 8127 |
-| 4559 | tutok | tutok | perbuatan | 8386 |
-| 4560 | tuwa | tuwa | tua | 1599 |
-| 4561 | tuwang | tuwang | akting | 2661 |
-| 4562 | tuwid | tuwid | lurus | 3999 |
-| 4563 | tuwing | tuwing | setiap kali | 396 |
-| 4564 | tuwiran | tuwiran | lurus | 8129 |
-| 4565 | tuyo | tuyo | kering | 4821 |
-| 4566 | tuyong | tuyong | tambah air | 3473 |
-| 4567 | uang | uang | kumbang | 999999 |
-| 4568 | uban | uban | gray hair | 20057 |
-| 4569 | ubas | ubas | anggur | 6309 |
-| 4570 | ube | ube | ungu | 8387 |
-| 4571 | ubo | ubo | batuk | 2104 |
-| 4572 | ubod | ubod | inti | 5685 |
-| 4573 | udyok | udyok | provokasi | 6431 |
-| 4574 | ugali | ugali | adat | 1382 |
-| 4575 | ugat | ugat | akar | 705 |
-| 4576 | ugnay | ugnay | koma | 2003 |
-| 4577 | ugnayan | ugnayan | hubungan | 772 |
-| 4578 | uhaw | uhaw | haus | 4629 |
-| 4579 | ukit | ukit | bekerja | 9271 |
-| 4580 | ukol | ukol | mengenai | 542 |
-| 4581 | ulam | ulam | ikan | 3391 |
-| 4582 | ulama | ulama | ulama | 999999 |
-| 4583 | ulan | ulan | hujan | 822 |
-| 4584 | ulap | ulap | awan | 3565 |
-| 4585 | ulat | ulat | pernyataan | 733 |
-| 4586 | uli | uli | lagi | 823 |
-| 4587 | ulila | ulila | yatim | 9447 |
-| 4588 | uling | uling | arang | 5196 |
-| 4589 | ulit | ulit | lagi | 262 |
-| 4590 | ulitin | ulitin | mengulang | 4448 |
-| 4591 | ulo | ulo | kepala | 171 |
-| 4592 | ulol | ulol | gila | 9590 |
-| 4593 | umaga | umaga | pagi | 373 |
-| 4594 | umagos | umagos | alir | 144 |
-| 4595 | umakyat | umakyat | lantai atas | 3392 |
-| 4596 | umali | umali | marga | 7573 |
-| 4597 | umalis | umalis | pergi | 524 |
-| 4598 | umamin | umamin | komplit | 4725 |
-| 4599 | umamoy | umamoy | bau | 105 |
-| 4600 | umano | umano | apa pun | 4449 |
-| 4601 | umasa | umasa | harap | 3118 |
-| 4602 | umawit | umawit | menyanyi | 8830 |
-| 4603 | umayos | umayos | sumur | 9914 |
-| 4604 | umibig | umibig | bercinta | 5583 |
-| 4605 | umido | umido | kelembapan | 999999 |
-| 4606 | umihi | umihi | kencing | 9096 |
-| 4607 | umihip | umihip | tiup | 98 |
-| 4608 | umiiyak | umiiyak | menangis | 2105 |
-| 4609 | umikot | umikot | berbelok | 9591 |
-| 4610 | uminom | uminom | minum | 916 |
-| 4611 | umiwas | umiwas | mencicipi | 4155 |
-| 4612 | umiyak | umiyak | menangis | 2323 |
-| 4613 | umpisa | umpisa | asal-usul | 1572 |
-| 4614 | umpisahan | umpisahan | mulai | 8261 |
-| 4615 | umubo | umubo | batuk | 29390 |
-| 4616 | umulan | umulan | hujan | 8979 |
-| 4617 | umunlad | umunlad | menjadi | 4000 |
-| 4618 | umupo | umupo | duduk | 3781 |
-| 4619 | umusbong | umusbong | anakan | 7182 |
-| 4620 | umuwi | umuwi | pulang | 917 |
-| 4621 | una | una | pertama | 251 |
-| 4622 | unahan | unahan | depan | 3175 |
-| 4623 | unahin | unahin | matang | 5687 |
-| 4624 | unan | unan | bantal | 4822 |
-| 4625 | unang | unang | pertama | 113 |
-| 4626 | unawa | unawa | pengertian | 2727 |
-| 4627 | unggoy | unggoy | monyet | 3324 |
-| 4628 | ungol | ungol | mengaum | 6103 |
-| 4629 | unibersidad | unibersidad | universitas | 1243 |
-| 4630 | uniberso | uniberso | alam semesta | 8262 |
-| 4631 | uniporme | uniporme | uniform (distinctive outfit of a group) | 7028 |
-| 4632 | unlad | unlad | kemajuan | 669 |
-| 4633 | uno | uno | satu | 5488 |
-| 4634 | unyon | unyon | persatuan | 5400 |
-| 4635 | uod | uod | cacing | 5197 |
-| 4636 | upa | upa | sewa | 8681 |
-| 4637 | upang | upang | untuk | 32 |
-| 4638 | upo | upo | duduklah | 3782 |
-| 4639 | upuan | upuan | kursi | 1600 |
-| 4640 | uri | uri | jenis | 137 |
-| 4641 | urong | urong | gerakan | 8682 |
-| 4642 | usa | usa | rusa | 1951 |
-| 4643 | usad | usad | lambat | 7961 |
-| 4644 | usap | usap | percakapan | 638 |
-| 4645 | usapan | usapan | perjanjian | 496 |
-| 4646 | usbong | usbong | anakan | 5001 |
-| 4647 | uso | uso | fesyen | 2552 |
-| 4648 | usog | usog | menepi | 25949 |
-| 4649 | usok | usok | asap | 5489 |
-| 4650 | utak | utak | otak | 639 |
-| 4651 | utang | utang | utang | 918 |
-| 4652 | utong | utong | pentil | 7440 |
-| 4653 | utos | utos | aba-aba | 1152 |
-| 4654 | utusan | utusan | servant | 6926 |
-| 4655 | uwak | uwak | burung gagak | 9273 |
-| 4656 | uwi | uwi | perbuatan | 1742 |
-| 4657 | uy | uy | kupu | 5585 |
-| 4658 | valdez | valdez | marga | 8265 |
-| 4659 | valenzuela | valenzuela | marga | 5976 |
-| 4660 | vargas | vargas | marga | 9097 |
-| 4661 | velasquez | velasquez | marga | 7700 |
-| 4662 | venus | venus | venus | 8684 |
-| 4663 | vera | vera | marga | 4157 |
-| 4664 | vi | vi | ve | 4002 |
-| 4665 | vicente | vicente | jantan | 8556 |
-| 4666 | video | video | video | 288 |
-| 4667 | villa | villa | vila | 6772 |
-| 4668 | villanueva | villanueva | marga | 8836 |
-| 4669 | villar | villar | marga | 6651 |
-| 4670 | vilma | vilma | betina | 4003 |
-| 4671 | vincent | vincent | jantan | 2663 |
-| 4672 | virus | virus | virus | 1952 |
-| 4673 | volleyball | volleyball | bola voli | 4004 |
-| 4674 | wa | wa | menamai | 2433 |
-| 4675 | wag | wag | jangan | 397 |
-| 4676 | wagas | wagas | baku | 5092 |
-| 4677 | wakas | wakas | penghabisan | 887 |
-| 4678 | wala | wala | tidak ada | 54 |
-| 4679 | walang | walang | tanpa | 37 |
-| 4680 | waling | waling | beralih | 999999 |
-| 4681 | walo | walo | delapan | 6313 |
-| 4682 | wang | wang | bahasa china | 5977 |
-| 4683 | was | was | kosong | 1573 |
-| 4684 | wasak | wasak | perbuatan | 8984 |
-| 4685 | washington | washington | kata padanan | 6314 |
-| 4686 | wasto | wasto | benar | 9450 |
-| 4687 | wat | wat | watt | 13404 |
-| 4688 | watak | watak | terpisah | 8685 |
-| 4689 | watawat | watawat | bendera | 4901 |
-| 4690 | wawa | wawa | estuari | 5490 |
-| 4691 | way | way | menamai | 1634 |
-| 4692 | wika | wika | bahasa | 182 |
-| 4693 | william | william | jantan | 5301 |
-| 4694 | willie | willie | jantan | 5198 |
-| 4695 | winter | winter | uniseks | 9451 |
-| 4696 | wood | wood | danau | 8390 |
-| 4697 | wudu | wudu | wudu | 999999 |
-| 4698 | ya | ya | menamai | 919 |
-| 4699 | yabang | yabang | berbaring | 7578 |
-| 4700 | yakap | yakap | memeluk | 3566 |
-| 4701 | yakapin | yakapin | memeluk | 6773 |
-| 4702 | yaman | yaman | sumber daya | 1574 |
-| 4703 | yan | yan | itu | 149 |
-| 4704 | yang | yang | bahasa china | 888 |
-| 4705 | yangkaw | yangkaw | besar | 999999 |
-| 4706 | yaon | yaon | balik halaman | 4905 |
-| 4707 | yaong | yaong | cangkir porselen | 4729 |
-| 4708 | yap | yap | bahasa china | 6105 |
-| 4709 | yari | yari | kejadian | 3252 |
-| 4710 | yata | yata | mungkin | 793 |
-| 4711 | yatab | yatab | kecil | 999999 |
-| 4712 | yaya | yaya | pengasuh | 4221 |
-| 4713 | yehey | yehey | hore | 17542 |
-| 4714 | yelo | yelo | es | 3475 |
-| 4715 | yoga | yoga | yoga | 9277 |
-| 4716 | yolanda | yolanda | betina | 4222 |
-| 4717 | yosi | yosi | rokok | 8134 |
-| 4718 | young | young | bahasa china | 1308 |
-| 4719 | yu | yu | menamai | 6930 |
-| 4720 | yugal | yugal | ikatan pernikahan | 999999 |
-| 4721 | yugto | yugto | fase | 590 |
-| 4722 | yumaman | yumaman | menjadi | 6541 |
-| 4723 | yumao | yumao | a deceased person or animal | 7854 |
-| 4724 | yun | yun | itu | 141 |
-| 4725 | yung | yung | yang | 62 |
-| 4726 | yungib | yungib | gua | 8686 |
-| 4727 | yunit | yunit | satuan | 3047 |
-| 4728 | zamboanga | zamboanga | kota | 2553 |
+| 1818 | kantutan | kantutan | sexual intercourse | 8893 |
+| 1819 | kanya | kanya | miliknya | 105 |
+| 1820 | kanyang | kanyang | punya dia | 25190 |
+| 1821 | kanyon | kanyon | meriam | 9972 |
+| 1822 | kapag | kapag | ketika | 60 |
+| 1823 | kapal | kapal | saraf | 3279 |
+| 1824 | kapalaran | kapalaran | keberuntungan | 2871 |
+| 1825 | kapalit | kapalit | substitute | 1098 |
+| 1826 | kapamilya | kapamilya | anggota | 928 |
+| 1827 | kapanahunan | kapanahunan | zaman | 975 |
+| 1828 | kapanganakan | kapanganakan | kelahiran | 1763 |
+| 1829 | kapangyarihan | kapangyarihan | kendali | 316 |
+| 1830 | kapansanan | kapansanan | injury | 3820 |
+| 1831 | kaparangan | kaparangan | wide, open space or field | 18015 |
+| 1832 | kapasidad | kapasidad | kapasitas | 4042 |
+| 1833 | kapatagan | kapatagan | dataran | 5828 |
+| 1834 | kapatid | kapatid | saudara | 206 |
+| 1835 | kapayapaan | kapayapaan | damai | 1099 |
+| 1836 | kape | kape | kopi | 951 |
+| 1837 | kapinsalaan | kapinsalaan | luka | 9973 |
+| 1838 | kapisanan | kapisanan | persatuan | 3593 |
+| 1839 | kapit | kapit | influence | 3821 |
+| 1840 | kapital | kapital | modal | 5040 |
+| 1841 | kapitalismo | kapitalismo | capitalism | 7359 |
+| 1842 | kapitalista | kapitalista | capitalist | 12691 |
+| 1843 | kapitan | kapitan | kapten | 1802 |
+| 1844 | kapitbahay | kapitbahay | tetangga | 1651 |
+| 1845 | kapitulo | kapitulo | chapter of a book | 9824 |
+| 1846 | kapulisan | kapulisan | polisi | 5128 |
+| 1847 | kapuluan | kapuluan | kepulauan | 3822 |
+| 1848 | kapulungan | kapulungan | pertemuan | 3281 |
+| 1849 | kapuso | kapuso | seseorang | 1280 |
+| 1850 | kapuwa | kapuwa | ada | 5041 |
+| 1851 | karagatan | karagatan | samudra | 2395 |
+| 1852 | karahasan | karahasan | kekerasan | 2514 |
+| 1853 | karakter | karakter | ciri-ciri | 1281 |
+| 1854 | karamihan | karamihan | mayoritas | 279 |
+| 1855 | karanasan | karanasan | pengalaman | 1161 |
+| 1856 | karangalan | karangalan | kehormatan | 1974 |
+| 1857 | karaniwan | karaniwan | kebiasaan | 1226 |
+| 1858 | karaoke | karaoke | karaoke | 9975 |
+| 1859 | karapatan | karapatan | hak | 612 |
+| 1860 | karayom | karayom | jarum | 6966 |
+| 1861 | karbon | karbon | charcoal | 5925 |
+| 1862 | karera | karera | karier | 2396 |
+| 1863 | karibal | karibal | rival | 6693 |
+| 1864 | karisma | karisma | charisma | 17439 |
+| 1865 | karne | karne | daging | 998 |
+| 1866 | karpet | karpet | carpet | 27934 |
+| 1867 | kartada | kartada | tangan | 999999 |
+| 1868 | karunungan | karunungan | kebijaksanaan | 2298 |
+| 1869 | kasabihan | kasabihan | pepatah | 5235 |
+| 1870 | kasaganaan | kasaganaan | limpah-ruah | 5532 |
+| 1871 | kasal | kasal | pernikahan | 871 |
+| 1872 | kasalanan | kasalanan | kesalahan | 280 |
+| 1873 | kasali | kasali | contestant | 3594 |
+| 1874 | kasalukuyan | kasalukuyan | kontemporer | 565 |
+| 1875 | kasama | kasama | dengan | 91 |
+| 1876 | kasamaan | kasamaan | jahat | 3748 |
+| 1877 | kasamahan | kasamahan | kolega | 3500 |
+| 1878 | kasambahay | kasambahay | asisten rumah tangga | 4112 |
+| 1879 | kasangkapan | kasangkapan | komposisi | 1395 |
+| 1880 | kasapi | kasapi | pemegang saham | 1330 |
+| 1881 | kasarian | kasarian | jenis kelamin | 2993 |
+| 1882 | kasarinlan | kasarinlan | kemerdekaan | 6137 |
+| 1883 | kasaysayan | kasaysayan | sejarah | 415 |
+| 1884 | kasi | kasi | karena | 69 |
+| 1885 | kasikatan | kasikatan | popularitas | 5722 |
+| 1886 | kasintahan | kasintahan | pacar | 2458 |
+| 1887 | kasinungalingan | kasinungalingan | bohong | 2345 |
+| 1888 | kasiyahan | kasiyahan | kebahagiaan | 1695 |
+| 1889 | kaso | kaso | tetapi | 252 |
+| 1890 | kasosyo | kasosyo | bisnis | 5723 |
+| 1891 | kastila | kastila | spanyol | 1075 |
+| 1892 | kasulatan | kasulatan | kitab suci | 1396 |
+| 1893 | kasunduan | kasunduan | perjanjian | 1507 |
+| 1894 | kasuotan | kasuotan | pakaian | 2756 |
+| 1895 | katabi | katabi | di samping | 2346 |
+| 1896 | katahimikan | katahimikan | ketenteraman | 3823 |
+| 1897 | katal | katal | menggigil | 999999 |
+| 1898 | katalinuhan | katalinuhan | kecerdasan | 5436 |
+| 1899 | katalogo | katalogo | catalogue | 29003 |
+| 1900 | katamaran | katamaran | kemalasan | 9507 |
+| 1901 | katangian | katangian | atribut | 550 |
+| 1902 | katanungan | katanungan | pertanyaan | 4398 |
+| 1903 | katao | katao | singel | 1696 |
+| 1904 | katapangan | katapangan | keberanian | 7505 |
+| 1905 | katapat | katapat | equivalent | 3282 |
+| 1906 | katapatan | katapatan | honesty | 3145 |
+| 1907 | katapusan | katapusan | akhir | 1227 |
+| 1908 | katarungan | katarungan | keadilan | 2254 |
+| 1909 | katas | katas | jus | 2874 |
+| 1910 | katatagan | katatagan | organisasi | 4662 |
+| 1911 | katauhan | katauhan | personhood | 2689 |
+| 1912 | katawagan | katawagan | terminologi | 8030 |
+| 1913 | katawan | katawan | tubuh | 190 |
+| 1914 | katayuan | katayuan | social status | 2515 |
+| 1915 | kate | kate | betina | 6833 |
+| 1916 | kategorya | kategorya | kelas | 2875 |
+| 1917 | katesismo | katesismo | catechism | 26213 |
+| 1918 | katha | katha | literary composition | 6040 |
+| 1919 | kati | kati | nafsu | 5724 |
+| 1920 | katibayan | katibayan | bukti | 3146 |
+| 1921 | katihan | katihan | dry land | 25816 |
+| 1922 | katinig | katinig | huruf mati | 8741 |
+| 1923 | katipunan | katipunan | kompilasi | 3750 |
+| 1924 | katiwalian | katiwalian | korupsi | 5829 |
+| 1925 | katiyakan | katiyakan | spesifisitas | 3751 |
+| 1926 | Katolika | Katolika | katolik | 6835 |
+| 1927 | katoliko | katoliko | katolik | 1508 |
+| 1928 | katorse | katorse | fourteen | 23129 |
+| 1929 | katotohanan | katotohanan | kebenaran | 613 |
+| 1930 | katrabaho | katrabaho | kolega | 9828 |
+| 1931 | katulad | katulad | serupa | 271 |
+| 1932 | katulong | katulong | dalam negeri | 2690 |
+| 1933 | katumbas | katumbas | sederajat | 1546 |
+| 1934 | katunayan | katunayan | kebenaran | 1547 |
+| 1935 | katunggali | katunggali | lawan | 9344 |
+| 1936 | katungkulan | katungkulan | tanggung jawab | 4399 |
+| 1937 | katuparan | katuparan | realisasi | 5830 |
+| 1938 | katuruan | katuruan | pendidikan | 2757 |
+| 1939 | katutubo | katutubo | inlander | 2255 |
+| 1940 | katuwang | katuwang | mitra | 3595 |
+| 1941 | katuwiran | katuwiran | alasan | 9508 |
+| 1942 | katwiran | katwiran | alasan | 3596 |
+| 1943 | kaugalian | kaugalian | tradisi | 2398 |
+| 1944 | kaugnayan | kaugnayan | hubungan | 896 |
+| 1945 | kaunlaran | kaunlaran | perkembangan | 3353 |
+| 1946 | kaunti | kaunti | sedikit | 1697 |
+| 1947 | kausap | kausap | second person | 1764 |
+| 1948 | kausapin | kausapin | berbicara dengan | 2927 |
+| 1949 | kautusan | kautusan | aba-aba | 1548 |
+| 1950 | kawal | kawal | prajurit | 2758 |
+| 1951 | kawalan | kawalan | kekurangan | 725 |
+| 1952 | kawali | kawali | wajan | 9663 |
+| 1953 | kawan | kawan | kawanan | 6967 |
+| 1954 | kawani | kawani | pegawai | 3425 |
+| 1955 | kawawa | kawawa | buruk | 2928 |
+| 1956 | kawayan | kawayan | buluh | 4331 |
+| 1957 | kawikaan | kawikaan | idiom | 8743 |
+| 1958 | kay | kay | kepada | 47 |
+| 1959 | kaya | kaya | kemampuan | 33 |
+| 1960 | kayabangan | kayabangan | angkuh | 9173 |
+| 1961 | kayamanan | kayamanan | harta | 1837 |
+| 1962 | kayarian | kayarian | struktur | 9829 |
+| 1963 | kaye | kaye | uniseks | 8608 |
+| 1964 | kayo | kayo | kalian | 106 |
+| 1965 | kaysa | kaysa | daripada | 324 |
+| 1966 | kayumanggi | kayumanggi | cokelat | 7360 |
+| 1967 | ke | ke | bahkan | 5237 |
+| 1968 | kelan | kelan | cara baca | 3284 |
+| 1969 | kemikal | kemikal | zat kimia | 2629 |
+| 1970 | kemist | kemist | kimiawan | 999999 |
+| 1971 | kendi | kendi | permen | 9345 |
+| 1972 | kenji | kenji | jantan | 7763 |
+| 1973 | kesa | kesa | cara baca | 1045 |
+| 1974 | keso | keso | keju | 4332 |
+| 1975 | key | key | ka | 4485 |
+| 1976 | keyk | keyk | kue | 13684 |
+| 1977 | kidlat | kidlat | petir | 3958 |
+| 1978 | kiev | kiev | kiev | 8895 |
+| 1979 | kiko | kiko | jantan | 4768 |
+| 1980 | kilabot | kilabot | angsa | 7362 |
+| 1981 | kilala | kilala | mengenal | 272 |
+| 1982 | kilalanin | kilalanin | kenal | 4044 |
+| 1983 | kilay | kilay | alis | 2929 |
+| 1984 | kilig | kilig | merah merona | 5043 |
+| 1985 | kilikili | kilikili | ketiak | 7078 |
+| 1986 | kiliti | kiliti | geletik | 9511 |
+| 1987 | kilo | kilo | kilo | 8183 |
+| 1988 | kilometro | kilometro | kilometer | 2996 |
+| 1989 | kilos | kilos | aksi | 1283 |
+| 1990 | kilusan | kilusan | kinetika | 3752 |
+| 1991 | kina | kina | markus | 1618 |
+| 1992 | kinabukasan | kinabukasan | masa depan | 1585 |
+| 1993 | kinagabihan | kinagabihan | in the evening of that day | 17712 |
+| 1994 | kinahapunan | kinahapunan | in the afternoon of that day | 15706 |
+| 1995 | kinahinatnan | kinahinatnan | akibat | 9029 |
+| 1996 | kinain | kinain | complete aspect of kainin | 3825 |
+| 1997 | kinalabasan | kinalabasan | akibat | 5535 |
+| 1998 | kinalaman | kinalaman | hubungan | 1653 |
+| 1999 | kinaroroonan | kinaroroonan | tempat | 3826 |
+| 2000 | kinatawan | kinatawan | wakil | 1765 |
+| 2001 | kinaumagahan | kinaumagahan | in the morning of that day | 14169 |
+| 2002 | king | king | bahasa china | 1429 |
+| 2003 | kinilig | kinilig | complete aspect of kiligin | 10625 |
+| 2004 | kinopya | kinopya | complete aspect of kopyahin | 12901 |
+| 2005 | kinse | kinse | fifteen | 18986 |
+| 2006 | kirot | kirot | tajam | 6474 |
+| 2007 | kisame | kisame | langit-langit | 8031 |
+| 2008 | kita | kita | kita | 225 |
+| 2009 | kitakits | kitakits | see you! | 27364 |
+| 2010 | klase | klase | kelas | 513 |
+| 2011 | klerk | klerk | pegawai | 999999 |
+| 2012 | klik | klik | klik | 999999 |
+| 2013 | klima | klima | iklim | 2347 |
+| 2014 | klinika | klinika | clinic | 8452 |
+| 2015 | kliyente | kliyente | klien | 7894 |
+| 2016 | ko | ko | saya | 10 |
+| 2017 | kobra | kobra | ular kobra | 999999 |
+| 2018 | kodigo | kodigo | kitab undang-undang | 3960 |
+| 2019 | kolehiyo | kolehiyo | college | 952 |
+| 2020 | kolon | kolon | usus besar | 999999 |
+| 2021 | kolonya | kolonya | koloni | 9979 |
+| 2022 | kolonyalismo | kolonyalismo | colonialism | 13479 |
+| 2023 | kombinasyon | kombinasyon | kombinasi | 8897 |
+| 2024 | komedya | komedya | moro-moro play | 8453 |
+| 2025 | komedyante | komedyante | pelawak | 5632 |
+| 2026 | komento | komento | komentar | 6242 |
+| 2027 | komersiyal | komersiyal | commercial (of or pertaining to commerce) | 20149 |
+| 2028 | komiks | komiks | comic book | 4665 |
+| 2029 | komisyon | komisyon | komisi | 2256 |
+| 2030 | komite | komite | komite | 4256 |
+| 2031 | kompanya | kompanya | perusahaan | 1698 |
+| 2032 | kompensasyon | kompensasyon | compensation | 21049 |
+| 2033 | kompetisyon | kompetisyon | kompetisi | 5133 |
+| 2034 | komplikado | komplikado | complicated | 10830 |
+| 2035 | komplikasyon | komplikasyon | komplikasi | 6694 |
+| 2036 | komposisyon | komposisyon | essay | 2023 |
+| 2037 | kompyuter | kompyuter | komputer | 1925 |
+| 2038 | komunidad | komunidad | komunitas | 849 |
+| 2039 | komunikasyon | komunikasyon | komunikasi | 1369 |
+| 2040 | komunismo | komunismo | komunisme | 9175 |
+| 2041 | kondisyon | kondisyon | keadaan | 1046 |
+| 2042 | kong | kong | aku | 76 |
+| 2043 | kongkreto | kongkreto | beton | 7507 |
+| 2044 | kongregasyon | kongregasyon | congregation | 8033 |
+| 2045 | kongresista | kongresista | wakil | 6043 |
+| 2046 | kongreso | kongreso | kongres | 1463 |
+| 2047 | konotasyon | konotasyon | connotation | 26649 |
+| 2048 | konseho | konseho | advis | 4334 |
+| 2049 | konsentrasyon | konsentrasyon | konsentrasi | 8313 |
+| 2050 | konsepto | konsepto | konsep | 1228 |
+| 2051 | konstitusyon | konstitusyon | konstitusi | 3147 |
+| 2052 | konstruksiyon | konstruksiyon | konstruksi | 4666 |
+| 2053 | konstruksyon | konstruksyon | pembangunan | 8034 |
+| 2054 | konsul | konsul | konsul | 999999 |
+| 2055 | kontakin | kontakin | menghubungi | 999999 |
+| 2056 | konteksto | konteksto | konteks | 4577 |
+| 2057 | konti | konti | sedikit | 2024 |
+| 2058 | kontinente | kontinente | benua | 7363 |
+| 2059 | kontrabida | kontrabida | antagonis | 3827 |
+| 2060 | kontrata | kontrata | kontrak | 1370 |
+| 2061 | kontribusyon | kontribusyon | sumbangsih | 2691 |
+| 2062 | kontrobersiya | kontrobersiya | kontroversi | 5239 |
+| 2063 | kontrobersiyal | kontrobersiyal | controversial | 6839 |
+| 2064 | kooperasyon | kooperasyon | kerja sama | 8746 |
+| 2065 | kopas | kopas | hati | 999999 |
+| 2066 | koponan | koponan | tim | 1804 |
+| 2067 | kopya | kopya | salin | 2348 |
+| 2068 | kordero | kordero | anak domba | 7765 |
+| 2069 | korea | korea | korea | 1430 |
+| 2070 | korean | korean | korea | 2300 |
+| 2071 | koreano | koreano | orang Korea | 5836 |
+| 2072 | korona | korona | mahkota | 4114 |
+| 2073 | korporasyon | korporasyon | perseroan terbatas terbuka | 4667 |
+| 2074 | kort | kort | gelanggang | 999999 |
+| 2075 | korte | korte | court | 1196 |
+| 2076 | korupsiyon | korupsiyon | korupsi | 9176 |
+| 2077 | kostumer | kostumer | customer | 14173 |
+| 2078 | kotse | kotse | mobil | 1654 |
+| 2079 | kredibilidad | kredibilidad | credibility | 18992 |
+| 2080 | krema | krema | krim | 9177 |
+| 2081 | krimen | krimen | kejahatan | 1509 |
+| 2082 | kriminal | kriminal | kriminal | 2459 |
+| 2083 | krisis | krisis | krisis | 2460 |
+| 2084 | kristal | kristal | apa pun | 9349 |
+| 2085 | kristiyanismo | kristiyanismo | kristen | 3215 |
+| 2086 | Kristiyano | Kristiyano | Kristen | 658 |
+| 2087 | kristo | kristo | kristus | 1100 |
+| 2088 | kristyano | kristyano | kristen | 6971 |
+| 2089 | kritikal | kritikal | kritis | 3671 |
+| 2090 | kritiko | kritiko | kritik | 4045 |
+| 2091 | krokodilo | krokodilo | buaya | 999999 |
+| 2092 | krus | krus | cross | 953 |
+| 2093 | kubeta | kubeta | toilet | 23453 |
+| 2094 | kubo | kubo | mereka | 4116 |
+| 2095 | kuha | kuha | ambil | 1927 |
+| 2096 | kuko | kuko | kuku | 2692 |
+| 2097 | kukuha | kukuha | mengambil | 3597 |
+| 2098 | kulalaying | kulalaying | bulan | 999999 |
+| 2099 | kulang | kulang | kurang | 676 |
+| 2100 | kulay | kulay | warna | 289 |
+| 2101 | kulit | kulit | kegigihan | 9350 |
+| 2102 | kulog | kulog | guntur | 6695 |
+| 2103 | kulto | kulto | sekte | 8454 |
+| 2104 | kultura | kultura | budaya | 645 |
+| 2105 | kultural | kultural | budaya | 5536 |
+| 2106 | kulugo | kulugo | kutil | 9031 |
+| 2107 | kulungan | kulungan | sangkar | 5537 |
+| 2108 | kumagat | kumagat | menggigit | 12508 |
+| 2109 | kumain | kumain | makan | 273 |
+| 2110 | kumakain | kumakain | sedang makan | 1229 |
+| 2111 | kumalat | kumalat | sebar | 2164 |
+| 2112 | kumanta | kumanta | menyanyi | 3673 |
+| 2113 | kumapit | kumapit | memegang | 6045 |
+| 2114 | kumatawan | kumatawan | seseorang | 6138 |
+| 2115 | kumbaga | kumbaga | contoh | 6476 |
+| 2116 | kumbento | kumbento | pastoran | 6972 |
+| 2117 | kumita | kumita | berpenghasilan | 3894 |
+| 2118 | kumot | kumot | selimut | 4668 |
+| 2119 | kumpara | kumpara | daripada | 1549 |
+| 2120 | kumpol | kumpol | gugus | 9513 |
+| 2121 | kumuha | kumuha | ambil | 1397 |
+| 2122 | kumulang | kumulang | mengulang | 2570 |
+| 2123 | kumusta | kumusta | apa kabar | 4486 |
+| 2124 | kundi | kundi | ember | 318 |
+| 2125 | kuneho | kuneho | kelinci | 5926 |
+| 2126 | kung | kung | jika | 11 |
+| 2127 | kunin | kunin | ambil | 1464 |
+| 2128 | kuno | kuno | dia | 5727 |
+| 2129 | kunwari | kunwari | berpura-pura | 4578 |
+| 2130 | kura | kura | botram | 6973 |
+| 2131 | kurason | kurason | hati | 999999 |
+| 2132 | kuro | kuro | opinion | 5728 |
+| 2133 | kurso | kurso | kursus | 1465 |
+| 2134 | kusa | kusa | inisiatif | 4258 |
+| 2135 | kusina | kusina | dapur | 2461 |
+| 2136 | kuta | kuta | benteng | 4259 |
+| 2137 | kuting | kuting | anak kucing | 8036 |
+| 2138 | kutis | kutis | warna kulit muka | 6974 |
+| 2139 | kuto | kuto | kutu | 10834 |
+| 2140 | kutsara | kutsara | sendok | 11709 |
+| 2141 | kutsilyo | kutsilyo | pisau | 7767 |
+| 2142 | kuwait | kuwait | kuwait | 5729 |
+| 2143 | kuwalipikasyon | kuwalipikasyon | qualification | 27547 |
+| 2144 | kuwarto | kuwarto | kamar | 8455 |
+| 2145 | kuwatro | kuwatro | empat | 999999 |
+| 2146 | kuwenta | kuwenta | berguna | 14825 |
+| 2147 | kuwento | kuwento | kisah | 356 |
+| 2148 | kuwintas | kuwintas | kalung | 9831 |
+| 2149 | kuya | kuya | saudara | 566 |
+| 2150 | kwento | kwento | cerita | 424 |
+| 2151 | la | la | binatang | 659 |
+| 2152 | laang | laang | satu-satunya | 4858 |
+| 2153 | laban | laban | perjuangan | 167 |
+| 2154 | labanan | labanan | pertempuran | 595 |
+| 2155 | labas | labas | luar | 290 |
+| 2156 | labasan | labasan | jalan keluar | 3286 |
+| 2157 | labi | labi | bibir | 1024 |
+| 2158 | labing | labing | belas | 1838 |
+| 2159 | laboratoryo | laboratoryo | laboratorium | 7082 |
+| 2160 | lacson | lacson | marga | 5243 |
+| 2161 | laga | laga | merebus | 999999 |
+| 2162 | laganap | laganap | banyak | 4260 |
+| 2163 | lagay | lagay | suap | 1975 |
+| 2164 | lagi | lagi | selalu | 416 |
+| 2165 | lagim | lagim | kesedihan | 9832 |
+| 2166 | lagnat | lagnat | demam | 3072 |
+| 2167 | lagong | lagong | panjang | 999999 |
+| 2168 | lagpas | lagpas | melebihi | 5732 |
+| 2169 | lagundi | lagundi | chinese chaste tree (vitex negundo) | 25198 |
+| 2170 | lagusan | lagusan | lintas bawah | 3599 |
+| 2171 | lagutok | lagutok | pendek | 999999 |
+| 2172 | lagyan | lagyan | memperkenalkan | 2401 |
+| 2173 | lahar | lahar | lahar (volcanic mudflow) | 26951 |
+| 2174 | lahat | lahat | semua | 26 |
+| 2175 | lahi | lahi | ras | 929 |
+| 2176 | lakad | lakad | jalan | 1699 |
+| 2177 | lakas | lakas | kuat | 342 |
+| 2178 | laki | laki | ukuran | 310 |
+| 2179 | lala | lala | menenun | 6363 |
+| 2180 | lalagyan | lalagyan | kontainer | 3502 |
+| 2181 | lalake | lalake | laki-laki | 402 |
+| 2182 | lalaki | lalaki | laki-laki | 152 |
+| 2183 | lalamunan | lalamunan | tenggorok | 1431 |
+| 2184 | lalawigan | lalawigan | propinsi | 708 |
+| 2185 | lalim | lalim | kedalaman | 2632 |
+| 2186 | lalo | lalo | lebih | 134 |
+| 2187 | lam | lam | bahasa china | 5135 |
+| 2188 | laman | laman | daging | 596 |
+| 2189 | laman ng laman | laman ng laman | anak | 999999 |
+| 2190 | lamang | lamang | hanya | 6980 |
+| 2191 | lambak | lambak | lembah | 6842 |
+| 2192 | lambat | lambat | net | 6245 |
+| 2193 | lambot | lambot | lembut | 8456 |
+| 2194 | lamesa | lamesa | table | 7235 |
+| 2195 | lamig | lamig | dingin | 3149 |
+| 2196 | lamok | lamok | nyamuk | 4952 |
+| 2197 | lampas | lampas | kala lampau | 4953 |
+| 2198 | lana | lana | wol | 7896 |
+| 2199 | lanao | lanao | danau | 9664 |
+| 2200 | landa | landa | gagang kapak | 999999 |
+| 2201 | landas | landas | jalan | 1371 |
+| 2202 | lang | lang | hanya | 23 |
+| 2203 | langaw | langaw | lalat | 7625 |
+| 2204 | langgam | langgam | semut | 6975 |
+| 2205 | langis | langis | minyak | 1129 |
+| 2206 | langit | langit | langit | 726 |
+| 2207 | lansangan | lansangan | jalan | 2518 |
+| 2208 | lanubo | lanubo | panjang | 999999 |
+| 2209 | laos | laos | laos | 6697 |
+| 2210 | lapad | lapad | lebar | 4579 |
+| 2211 | lapis | lapis | pensil | 8314 |
+| 2212 | lapit | lapit | dekat | 5839 |
+| 2213 | lapitan | lapitan | mendekati | 6364 |
+| 2214 | laptop | laptop | komputer jinjing | 3216 |
+| 2215 | lara | lara | black pepper | 9351 |
+| 2216 | larangan | larangan | battlefield | 1000 |
+| 2217 | larawan | larawan | gambar | 435 |
+| 2218 | laro | laro | main | 196 |
+| 2219 | laruan | laruan | mainan | 3961 |
+| 2220 | lasa | lasa | liking | 2350 |
+| 2221 | lasak | lasak | merah | 999999 |
+| 2222 | lasing | lasing | mabuk | 2999 |
+| 2223 | lason | lason | racun | 5438 |
+| 2224 | lata | lata | kaleng | 4859 |
+| 2225 | lathalain | lathalain | artikel | 8186 |
+| 2226 | lato | lato | anggur laut | 999999 |
+| 2227 | laurel | laurel | marga | 6843 |
+| 2228 | lawa | lawa | danau | 2204 |
+| 2229 | lawak | lawak | besar | 3754 |
+| 2230 | lawas | lawas | teeth of a trident | 20662 |
+| 2231 | laway | laway | air ludah | 4402 |
+| 2232 | layo | layo | jauh | 1076 |
+| 2233 | layon | layon | object | 6976 |
+| 2234 | layunin | layunin | tujuan | 476 |
+| 2235 | lazaro | lazaro | lazarus | 7897 |
+| 2236 | lebadura | lebadura | ragi | 9516 |
+| 2237 | lee | lee | bahasa china | 3506 |
+| 2238 | leeg | leeg | leher | 2402 |
+| 2239 | legal | legal | sah | 1130 |
+| 2240 | legazpi | legazpi | marga | 6048 |
+| 2241 | leksiyon | leksiyon | lesson | 27959 |
+| 2242 | lengguwahe | lengguwahe | bahasa | 16216 |
+| 2243 | leo | leo | leo | 4861 |
+| 2244 | leon | leon | singa | 1976 |
+| 2245 | leopardo | leopardo | macan tutul | 999999 |
+| 2246 | leslie | leslie | lesbian | 18441 |
+| 2247 | letra | letra | huruf | 4862 |
+| 2248 | leyte | leyte | leyte | 5244 |
+| 2249 | li | li | bahasa china | 5930 |
+| 2250 | liberalisasyon | liberalisasyon | liberalization | 25207 |
+| 2251 | liberalismo | liberalismo | liberalism | 25208 |
+| 2252 | libing | libing | pemakaman | 6977 |
+| 2253 | libingan | libingan | kubur | 2521 |
+| 2254 | libis | libis | lereng | 7510 |
+| 2255 | liblib | liblib | hadapan | 9834 |
+| 2256 | libo | libo | seribu | 2634 |
+| 2257 | libog | libog | libido | 2876 |
+| 2258 | libre | libre | gratis | 897 |
+| 2259 | libro | libro | buku | 1101 |
+| 2260 | lider | lider | leader | 1929 |
+| 2261 | liderato | liderato | leadership | 23464 |
+| 2262 | liga | liga | liga | 4863 |
+| 2263 | ligaw | ligaw | perayu | 2522 |
+| 2264 | ligaya | ligaya | kebahagiaan | 3509 |
+| 2265 | ligtas | ligtas | brankas | 2302 |
+| 2266 | liham | liham | surat | 2074 |
+| 2267 | lihim | lihim | rahasia | 1331 |
+| 2268 | liit | liit | menjadi | 6978 |
+| 2269 | likas | likas | alamiah | 694 |
+| 2270 | likha | likha | ciptaan | 4118 |
+| 2271 | likido | likido | cairan | 2635 |
+| 2272 | likod | likod | punggung | 361 |
+| 2273 | likuran | likuran | belakang | 2930 |
+| 2274 | lilang | lilang | the act of being blind | 19486 |
+| 2275 | lily | lily | betina | 6246 |
+| 2276 | lim | lim | bahasa china | 3287 |
+| 2277 | lima | lima | lima | 1432 |
+| 2278 | limit | limit | frequency | 7771 |
+| 2279 | limitado | limitado | terbatas | 3151 |
+| 2280 | limitasyon | limitasyon | limitation | 3602 |
+| 2281 | lindol | lindol | gempa | 2817 |
+| 2282 | linggo | linggo | minggu | 403 |
+| 2283 | lingkod | lingkod | pelayan | 4580 |
+| 2284 | linib | linib | kecil | 999999 |
+| 2285 | linya | linya | baris | 748 |
+| 2286 | lipad | lipad | terbang | 7772 |
+| 2287 | lipat | lipat | endorsement | 5137 |
+| 2288 | lipi | lipi | race | 3896 |
+| 2289 | lipunan | lipunan | masyarakat | 514 |
+| 2290 | lisa | lisa | telur kutu | 7511 |
+| 2291 | lisensiya | lisensiya | license | 8037 |
+| 2292 | listahan | listahan | daftar | 597 |
+| 2293 | literal | literal | harfiah | 2133 |
+| 2294 | literatura | literatura | kesusasteraan | 4581 |
+| 2295 | litrato | litrato | foto | 2693 |
+| 2296 | litro | litro | liter | 8903 |
+| 2297 | liwanag | liwanag | cahaya | 709 |
+| 2298 | liwayway | liwayway | betina | 5439 |
+| 2299 | lo | lo | bahasa china | 6702 |
+| 2300 | lobo | lobo | serigala | 4183 |
+| 2301 | locsin | locsin | marga | 5046 |
+| 2302 | lodi | lodi | berhala | 6584 |
+| 2303 | logo | logo | logo | 4955 |
+| 2304 | lohika | lohika | logika | 7629 |
+| 2305 | lokasyon | lokasyon | menempatkan | 1619 |
+| 2306 | loko | loko | gila | 8748 |
+| 2307 | lola | lola | nenek | 605 |
+| 2308 | lolo | lolo | kakek | 1724 |
+| 2309 | londres | londres | London | 21572 |
+| 2310 | loob | loob | dalam | 101 |
+| 2311 | look | look | kapisa | 1766 |
+| 2312 | lopez | lopez | marga | 3355 |
+| 2313 | losa | losa | porselen | 999999 |
+| 2314 | lourdes | lourdes | betina | 9353 |
+| 2315 | love | love | betina | 266 |
+| 2316 | lubid | lubid | tali | 7899 |
+| 2317 | lubos | lubos | komplit | 1077 |
+| 2318 | lucas | lucas | lukas | 2462 |
+| 2319 | lucena | lucena | mantan | 8904 |
+| 2320 | lucy | lucy | betina | 7773 |
+| 2321 | lugar | lugar | tempat | 140 |
+| 2322 | lugaw | lugaw | bubur | 9984 |
+| 2323 | lugi | lugi | business failure | 9836 |
+| 2324 | luha | luha | air mata | 1165 |
+| 2325 | luhaan | luhaan | to have tears fallen on | 17455 |
+| 2326 | luhod | luhod | berlutut | 999999 |
+| 2327 | luis | luis | jantan | 2025 |
+| 2328 | luklukan | luklukan | kursi | 4404 |
+| 2329 | lulan | lulan | kargo | 7368 |
+| 2330 | luma | luma | lama | 4338 |
+| 2331 | lumabag | lumabag | mematahkan | 9985 |
+| 2332 | lumaban | lumaban | berkelahi | 2351 |
+| 2333 | lumabas | lumabas | keluar | 325 |
+| 2334 | lumaganap | lumaganap | farak | 6979 |
+| 2335 | lumago | lumago | menjadi | 2134 |
+| 2336 | lumakad | lumakad | berangkat | 9519 |
+| 2337 | lumakas | lumakas | menjadi | 4669 |
+| 2338 | lumaki | lumaki | sebar | 1102 |
+| 2339 | lumalakad | lumalakad | berjalan | 16222 |
+| 2340 | lumangoy | lumangoy | berenang | 6366 |
+| 2341 | lumapit | lumapit | datang | 2636 |
+| 2342 | lumawak | lumawak | menjadi | 9037 |
+| 2343 | lumayo | lumayo | jauh | 3510 |
+| 2344 | lumikha | lumikha | menciptakan | 930 |
+| 2345 | lumiko | lumiko | berputar | 16680 |
+| 2346 | lumipad | lumipad | terbang | 4120 |
+| 2347 | lumubog | lumubog | wastafel | 6705 |
+| 2348 | lumutang | lumutang | mengapung | 19007 |
+| 2349 | luna | luna | betina | 3604 |
+| 2350 | lunas | lunas | antidote | 2760 |
+| 2351 | lunes | lunes | Senin | 1702 |
+| 2352 | luneta | luneta | parkir | 8188 |
+| 2353 | lungkot | lungkot | kesedihan | 2571 |
+| 2354 | lungsod | lungsod | kota | 281 |
+| 2355 | lungti | lungti | hijau | 999999 |
+| 2356 | lungtian | lungtian | hijau | 999999 |
+| 2357 | lunsad | lunsad | meluncurkan | 999999 |
+| 2358 | lunti | lunti | hijau | 999999 |
+| 2359 | luntian | luntian | hijau | 15073 |
+| 2360 | lupa | lupa | tanah | 267 |
+| 2361 | lupain | lupain | wilayah | 515 |
+| 2362 | lupalop | lupalop | benua | 9838 |
+| 2363 | lupon | lupon | committee | 2026 |
+| 2364 | lutang | lutang | levitation | 8905 |
+| 2365 | luto | luto | cooking | 4582 |
+| 2366 | lutuin | lutuin | kuliner | 6706 |
+| 2367 | luya | luya | jahe | 8189 |
+| 2368 | luzon | luzon | luzon | 2027 |
+| 2369 | ma | ma | menamai | 242 |
+| 2370 | maaari | maaari | boleh | 253 |
+| 2371 | maaaring | maaaring | mungkin | 58 |
+| 2372 | maaga | maaga | awal | 1049 |
+| 2373 | maalat | maalat | asin | 9521 |
+| 2374 | maamong tupa | maamong tupa | baik | 999999 |
+| 2375 | maanghang | maanghang | pedas | 9522 |
+| 2376 | maari | maari | boleh | 1978 |
+| 2377 | maasim | maasim | asam | 8319 |
+| 2378 | maayos | maayos | oke | 326 |
+| 2379 | mababa | mababa | bermaksud | 742 |
+| 2380 | mababait | mababait | bentuk jamak | 7239 |
+| 2381 | mababaw | mababaw | dangkal | 4670 |
+| 2382 | mabagal | mabagal | lambat | 2572 |
+| 2383 | mabagsik | mabagsik | ganas | 17181 |
+| 2384 | mabaho | mabaho | berbau | 8190 |
+| 2385 | mabait | mabait | baik hati | 1372 |
+| 2386 | mabango | mabango | wangi | 8619 |
+| 2387 | mabantot | mabantot | berbau busuk | 999999 |
+| 2388 | mabasa | mabasa | baca | 2931 |
+| 2389 | mabibigat | mabibigat | bentuk jamak | 5349 |
+| 2390 | mabigat | mabigat | berat | 1806 |
+| 2391 | mabilis | mabilis | cepat | 498 |
+| 2392 | mabilog | mabilog | bulat | 16683 |
+| 2393 | mabini | mabini | beradab | 7775 |
+| 2394 | mabisa | mabisa | efektif | 5139 |
+| 2395 | mabubuhay | mabubuhay | hidup | 3356 |
+| 2396 | mabuhay | mabuhay | hidup | 710 |
+| 2397 | mabusisi | mabusisi | meticulous | 26248 |
+| 2398 | mabuti | mabuti | baik | 378 |
+| 2399 | macapagal | macapagal | marga | 5635 |
+| 2400 | madalang | madalang | kurus | 7371 |
+| 2401 | madalas | madalas | sering | 258 |
+| 2402 | madali | madali | mudah | 764 |
+| 2403 | madaling | madaling | mudah | 436 |
+| 2404 | madam | madam | nyonya | 6248 |
+| 2405 | madilim | madilim | gelap | 2463 |
+| 2406 | madla | madla | publik | 3290 |
+| 2407 | madrasa | madrasa | madrasah | 999999 |
+| 2408 | madrastra | madrastra | ibu tiri | 999999 |
+| 2409 | madre | madre | biarawati | 5441 |
+| 2410 | madumi | madumi | kotor | 12329 |
+| 2411 | mae | mae | betina | 4046 |
+| 2412 | maestro | maestro | guru | 5735 |
+| 2413 | mag-isip | mag-isip | pikir | 104 |
+| 2414 | maga | maga | penyerap | 5442 |
+| 2415 | magaan | magaan | ringan | 3964 |
+| 2416 | magaganap | magaganap | kala mendatang | 3829 |
+| 2417 | magaganda | magaganda | bentuk jamak | 4185 |
+| 2418 | magalang | magalang | sopan | 9360 |
+| 2419 | magaling | magaling | baik | 804 |
+| 2420 | magalit | magalit | marah | 3898 |
+| 2421 | magalona | magalona | marga | 9361 |
+| 2422 | maganap | maganap | boleh | 3965 |
+| 2423 | maganda | maganda | cantik | 231 |
+| 2424 | magasin | magasin | majalah | 6368 |
+| 2425 | magaspang | magaspang | kasar | 6849 |
+| 2426 | magat | magat | title given to particular nobility | 25839 |
+| 2427 | magawa | magawa | to be able to be done | 1104 |
+| 2428 | magbabasa | magbabasa | reader (person) | 12152 |
+| 2429 | magbago | magbago | berubah | 2695 |
+| 2430 | magbakasyon | magbakasyon | berlibur | 6587 |
+| 2431 | magbalik | magbalik | kembali | 5932 |
+| 2432 | magbasa | magbasa | membaca | 2075 |
+| 2433 | magbayad | magbayad | membayar | 4773 |
+| 2434 | magbenta | magbenta | menjual | 8192 |
+| 2435 | magbigay | magbigay | memberi | 1078 |
+| 2436 | magbihis | magbihis | berubah | 9988 |
+| 2437 | magbilang | magbilang | menghitung | 16228 |
+| 2438 | magdagdag | magdagdag | tambahkan | 6141 |
+| 2439 | magdala | magdala | membawa | 2206 |
+| 2440 | magdamag | magdamag | sepanjang malam | 3292 |
+| 2441 | magdasal | magdasal | berdoa | 5934 |
+| 2442 | magdiwang | magdiwang | to celebrate | 10291 |
+| 2443 | magduda | magduda | to doubt | 22176 |
+| 2444 | magdulot | magdulot | kausa | 3966 |
+| 2445 | maghanap | maghanap | mencari | 1550 |
+| 2446 | maghapon | maghapon | sehari penuh | 4865 |
+| 2447 | maghilamos | maghilamos | to wash one's face | 29053 |
+| 2448 | maghintay | maghintay | menunggu | 2573 |
+| 2449 | maghiwalay | maghiwalay | memisahkan | 7631 |
+| 2450 | maghugas | maghugas | mencuci | 6588 |
+| 2451 | maghuhugas | maghuhugas | mencuci | 29054 |
+| 2452 | maging | maging | menjadi | 98 |
+| 2453 | magiting | magiting | patriotik | 9666 |
+| 2454 | magkaintindihan | magkaintindihan | to understand each other | 19015 |
+| 2455 | magkaisa | magkaisa | kuk | 6982 |
+| 2456 | magkakakilala | magkakakilala | known or acquainted to each other | 21198 |
+| 2457 | magkakapatid | magkakapatid | anak | 2761 |
+| 2458 | magkakilala | magkakilala | terjadi | 8043 |
+| 2459 | magkamali | magkamali | punya | 6707 |
+| 2460 | magkano | magkano | berapa | 1131 |
+| 2461 | magkapatid | magkapatid | child and a sibling collectively | 2575 |
+| 2462 | magkaroon | magkaroon | punya | 516 |
+| 2463 | magkasakit | magkasakit | punya | 6983 |
+| 2464 | magkasundo | magkasundo | perjanjian | 7902 |
+| 2465 | magkausap | magkausap | talking to each other | 12330 |
+| 2466 | magkita | magkita | bertemu | 3899 |
+| 2467 | magkuskos | magkuskos | gosok | 131 |
+| 2468 | maglaba | maglaba | to wash (one's clothes) | 17458 |
+| 2469 | maglabas | maglabas | bawa | 5247 |
+| 2470 | maglagay | maglagay | menyuap | 4490 |
+| 2471 | maglaho | maglaho | to vanish | 14197 |
+| 2472 | maglakad | maglakad | berjalan | 3432 |
+| 2473 | maglakbay | maglakbay | perjalanan | 5350 |
+| 2474 | maglaro | maglaro | bermain | 2028 |
+| 2475 | maglingkod | maglingkod | dinas | 5351 |
+| 2476 | maglinis | maglinis | bersih | 9363 |
+| 2477 | magluto | magluto | masak | 3433 |
+| 2478 | magma | magma | magma | 23480 |
+| 2479 | magmahal | magmahal | bercinta | 3512 |
+| 2480 | magmakaawa | magmakaawa | to beg for mercy | 24123 |
+| 2481 | magmaneho | magmaneho | mengemudi | 27980 |
+| 2482 | magmula | magmula | mulai | 3830 |
+| 2483 | magmura | magmura | to become cheap | 18452 |
+| 2484 | magna | magna | magna cum laude | 17192 |
+| 2485 | magnakaw | magnakaw | mencuri | 9844 |
+| 2486 | magnanakaw | magnanakaw | pencuri | 3434 |
+| 2487 | magnet | magnet | magnet | 9845 |
+| 2488 | mago | mago | magician | 17459 |
+| 2489 | magpaalam | magpaalam | berkata | 7776 |
+| 2490 | magpagawa | magpagawa | to ask someone to do something | 14407 |
+| 2491 | magpahinga | magpahinga | beristirahat | 3967 |
+| 2492 | magpakamatay | magpakamatay | bunuh diri | 8193 |
+| 2493 | magpakasal | magpakasal | menikah | 6370 |
+| 2494 | magpakita | magpakita | tunjuk | 3294 |
+| 2495 | magpakumbaba | magpakumbaba | to show humility | 16443 |
+| 2496 | magpaliwanag | magpaliwanag | menjelaskan | 8622 |
+| 2497 | magpanggap | magpanggap | to pretend | 12155 |
+| 2498 | magpasikat | magpasikat | to show off | 21594 |
+| 2499 | magpatuloy | magpatuloy | pergi | 5142 |
+| 2500 | magpatupad | magpatupad | to implement | 17194 |
+| 2501 | magpinsan | magpinsan | sepupu | 22178 |
+| 2502 | magpunas | magpunas | hapus | 133 |
+| 2503 | magpunta | magpunta | datang | 4583 |
+| 2504 | magreklamo | magreklamo | to complain | 7778 |
+| 2505 | magsabi | magsabi | mengatakan | 4124 |
+| 2506 | magsagawa | magsagawa | perkakas | 2877 |
+| 2507 | magsalita | magsalita | berbicara | 1025 |
+| 2508 | magsama | magsama | kuk | 5143 |
+| 2509 | magsarili | magsarili | diri sendiri | 999999 |
+| 2510 | magsasaka | magsasaka | petani | 1807 |
+| 2511 | magsayaw | magsayaw | to dance | 22853 |
+| 2512 | magsaysay | magsaysay | marga | 7515 |
+| 2513 | magselos | magselos | to become jealous | 21200 |
+| 2514 | magsimula | magsimula | memulai | 2639 |
+| 2515 | magsisi | magsisi | menyesal | 5736 |
+| 2516 | magsiyasat | magsiyasat | to investigate | 26258 |
+| 2517 | magsuklay | magsuklay | to comb (one's hair) | 25537 |
+| 2518 | magsulat | magsulat | menulis | 3006 |
+| 2519 | magsunog | magsunog | membakar | 14847 |
+| 2520 | magsuot | magsuot | pakaian | 5636 |
+| 2521 | magtago | magtago | bersembunyi | 7374 |
+| 2522 | magtagumpay | magtagumpay | kemenangan | 6852 |
+| 2523 | magtahi | magtahi | jahit | 138 |
+| 2524 | magtali | magtali | ikat | 137 |
+| 2525 | magtanggol | magtanggol | jantan | 9183 |
+| 2526 | magtanong | magtanong | tanya | 2304 |
+| 2527 | magtapon | magtapon | melempar | 15298 |
+| 2528 | magtapos | magtapos | akhir | 6853 |
+| 2529 | magtataho | magtataho | ambulant taho or bean curd vendor | 27987 |
+| 2530 | magtiwala | magtiwala | kepercayaan | 3606 |
+| 2531 | magtrabaho | magtrabaho | bekerja | 2932 |
+| 2532 | magtulungan | magtulungan | to help each other | 13283 |
+| 2533 | magturo | magturo | ajar | 6250 |
+| 2534 | maguindanao | maguindanao | kesultanan | 6708 |
+| 2535 | magulang | magulang | orang tua | 425 |
+| 2536 | magulo | magulo | ribut | 4047 |
+| 2537 | magustuhan | magustuhan | suka | 7240 |
+| 2538 | mahaba | mahaba | panjang | 1373 |
+| 2539 | mahal | mahal | mahal | 221 |
+| 2540 | mahalaga | mahalaga | penting | 369 |
+| 2541 | mahalumigmig | mahalumigmig | moist, damp, humid | 29066 |
+| 2542 | maharlika | maharlika | kelas | 8911 |
+| 2543 | mahigit | mahigit | lebih dari | 567 |
+| 2544 | mahigpit | mahigpit | tight | 1703 |
+| 2545 | mahilig | mahilig | suka | 898 |
+| 2546 | mahina | mahina | lemah | 1704 |
+| 2547 | mahinahon | mahinahon | tenang | 12161 |
+| 2548 | mahirap | mahirap | sulit | 297 |
+| 2549 | mahirapan | mahirapan | punya | 8046 |
+| 2550 | mahistrado | mahistrado | magistrat | 6856 |
+| 2551 | mahiya | mahiya | berasa | 6590 |
+| 2552 | mahiyain | mahiyain | pecundang | 8912 |
+| 2553 | mahuli | mahuli | boleh | 4264 |
+| 2554 | mahulog | mahulog | jatuh | 1399 |
+| 2555 | mahusay | mahusay | terampil | 660 |
+| 2556 | mai | mai | word loaded with meaning | 3008 |
+| 2557 | maibalik | maibalik | boleh | 5540 |
+| 2558 | maibsan | maibsan | to be able to be relieved | 10455 |
+| 2559 | maigi | maigi | bagus | 6051 |
+| 2560 | maikli | maikli | pendek | 4491 |
+| 2561 | maiksi | maiksi | pendek | 12918 |
+| 2562 | mainam | mainam | denda | 2136 |
+| 2563 | maingat | maingat | hati-hati | 4584 |
+| 2564 | maingay | maingay | ribut | 4048 |
+| 2565 | mainit | mainit | panas | 661 |
+| 2566 | maintindihan | maintindihan | mengerti | 1198 |
+| 2567 | mais | mais | jagung | 4049 |
+| 2568 | maisip | maisip | boleh | 3358 |
+| 2569 | maitama | maitama | to be able to correct something | 21606 |
+| 2570 | maitim | maitim | gelap | 3900 |
+| 2571 | maka | maka | kali | 875 |
+| 2572 | makabago | makabago | modern | 11034 |
+| 2573 | makabayan | makabayan | patriotic | 4265 |
+| 2574 | makagawa | makagawa | boleh | 2354 |
+| 2575 | makaintindi | makaintindi | to be able to understand | 23143 |
+| 2576 | makakain | makakain | terjadi | 3514 |
+| 2577 | makakalimutin | makakalimutin | forgetful | 29072 |
+| 2578 | makakita | makakita | boleh | 2933 |
+| 2579 | makakuha | makakuha | boleh | 1981 |
+| 2580 | makalangit | makalangit | bagai langit | 9671 |
+| 2581 | makalimot | makalimot | to happen to forget | 10853 |
+| 2582 | makalimutan | makalimutan | lupa | 5144 |
+| 2583 | makapal | makapal | tebal | 2640 |
+| 2584 | makaramdam | makaramdam | merasakan | 6053 |
+| 2585 | makaranas | makaranas | boleh | 8047 |
+| 2586 | makarinig | makarinig | dengar | 7093 |
+| 2587 | makaroni | makaroni | makaroni | 999999 |
+| 2588 | makasarili | makasarili | egoistis | 7781 |
+| 2589 | makata | makata | penyair | 4406 |
+| 2590 | makatapos | makatapos | to be able to graduate | 9850 |
+| 2591 | makatulog | makatulog | ketiduran | 4125 |
+| 2592 | makausap | makausap | diajak bicara | 2697 |
+| 2593 | makilala | makilala | mengenal | 1933 |
+| 2594 | makina | makina | mesin | 2305 |
+| 2595 | makinang | makinang | berlian | 7908 |
+| 2596 | makinig | makinig | dengarkan | 1655 |
+| 2597 | makinis | makinis | licin | 6144 |
+| 2598 | makipot | makipot | narrow | 10297 |
+| 2599 | makita | makita | melihat | 207 |
+| 2600 | makitid | makitid | sempit | 6145 |
+| 2601 | makoto | makoto | tas | 999999 |
+| 2602 | makuha | makuha | boleh | 1002 |
+| 2603 | makulit | makulit | nakal | 5936 |
+| 2604 | malabo | malabo | keras | 3832 |
+| 2605 | malagkit | malagkit | beras ketan | 8469 |
+| 2606 | malakanyang | malakanyang | pemerintah | 6710 |
+| 2607 | malakas | malakas | kuat | 327 |
+| 2608 | malaki | malaki | besar | 598 |
+| 2609 | malakihan | malakihan | to find something big | 28467 |
+| 2610 | malala | malala | asam | 4867 |
+| 2611 | malalakas | malalakas | bentuk jamak | 5050 |
+| 2612 | malalaki | malalaki | bentuk jamak | 6373 |
+| 2613 | malaman | malaman | tahu | 303 |
+| 2614 | malamang | malamang | kemungkinan | 743 |
+| 2615 | malambot | malambot | lembut | 2698 |
+| 2616 | malamig | malamig | dingin | 1285 |
+| 2617 | malaon | malaon | panjang | 999999 |
+| 2618 | malapad | malapad | lebar | 8913 |
+| 2619 | malapit | malapit | dekat | 191 |
+| 2620 | malapitan | malapitan | marga | 7633 |
+| 2621 | malas | malas | kesialan | 5541 |
+| 2622 | malawak | malawak | luas | 695 |
+| 2623 | malay | malay | sadar | 1026 |
+| 2624 | malaya | malaya | bebas | 1511 |
+| 2625 | malayang | malayang | bebas | 1769 |
+| 2626 | malayo | malayo | jauh | 749 |
+| 2627 | Malaysia | Malaysia | malaysia | 3152 |
+| 2628 | mali | mali | salah | 554 |
+| 2629 | maliban | maliban | kecuali | 632 |
+| 2630 | malibog | malibog | sensual | 7244 |
+| 2631 | maligamgam | maligamgam | hangat | 17208 |
+| 2632 | maligaya | maligaya | senang | 6987 |
+| 2633 | maligo | maligo | mandi | 3969 |
+| 2634 | maliit | maliit | kecil | 218 |
+| 2635 | malikhain | malikhain | kreatif | 10649 |
+| 2636 | maliligaw | maliligaw | tersesat | 20686 |
+| 2637 | maliliit | maliliit | kecil | 568 |
+| 2638 | malinaw | malinaw | bening | 977 |
+| 2639 | malinis | malinis | bersih | 2699 |
+| 2640 | maliwanag | maliwanag | pintar | 1332 |
+| 2641 | mall | mall | barang belanjaan | 1552 |
+| 2642 | malubha | malubha | serius | 7909 |
+| 2643 | malungkot | malungkot | sedih | 1726 |
+| 2644 | malupit | malupit | kejam | 4407 |
+| 2645 | malusog | malusog | bunyi | 5937 |
+| 2646 | maluwag | maluwag | lebar | 4585 |
+| 2647 | mama | mama | om | 957 |
+| 2648 | mamad | mamad | melunak | 999999 |
+| 2649 | mamaga | mamaga | membengkak | 23149 |
+| 2650 | mamahalin | mamahalin | mahal | 3901 |
+| 2651 | mamamahayag | mamamahayag | jurnalis | 4340 |
+| 2652 | mamamayan | mamamayan | warga negara | 517 |
+| 2653 | mamasa | mamasa | to become damp | 12922 |
+| 2654 | mamatay | mamatay | mati | 832 |
+| 2655 | mamay | mamay | grandfather | 17766 |
+| 2656 | mamaya | mamaya | nanti | 2258 |
+| 2657 | mambabasa | mambabasa | pembaca | 3075 |
+| 2658 | mambabatas | mambabatas | legislator | 3217 |
+| 2659 | mamili | mamili | pembelian | 4494 |
+| 2660 | mamimili | mamimili | buyer | 2464 |
+| 2661 | mampat | mampat | tiga | 999999 |
+| 2662 | mamumuhunan | mamumuhunan | investor | 8050 |
+| 2663 | mamuno | mamuno | timbal | 7634 |
+| 2664 | man | man | bahkan | 99 |
+| 2665 | mana | mana | mana | 3678 |
+| 2666 | managinip | managinip | to dream | 19836 |
+| 2667 | manahimik | manahimik | membungkam | 6988 |
+| 2668 | manalo | manalo | marga | 1080 |
+| 2669 | mananakop | mananakop | conqueror | 6484 |
+| 2670 | mananaliksik | mananaliksik | peneliti | 1934 |
+| 2671 | mananalo | mananalo | pemenang | 4127 |
+| 2672 | manang | manang | ibu | 6485 |
+| 2673 | manatili | manatili | tetap | 3515 |
+| 2674 | mandato | mandato | mandate | 12923 |
+| 2675 | mandirigma | mandirigma | pendekar | 4408 |
+| 2676 | mang | mang | bung | 379 |
+| 2677 | manga | manga | manga | 5938 |
+| 2678 | mangabayo | mangabayo | kuda | 999999 |
+| 2679 | mangangalakal | mangangalakal | pedagang | 5051 |
+| 2680 | mangangaral | mangangaral | preacher | 9366 |
+| 2681 | mangarap | mangarap | bermimpi | 4186 |
+| 2682 | mangaso | mangaso | buru | 112 |
+| 2683 | mangga | mangga | pohon mangga | 5253 |
+| 2684 | manggagamot | manggagamot | dokter | 3076 |
+| 2685 | manggagawa | manggagawa | buruh | 958 |
+| 2686 | manggulo | manggulo | to cause trouble or disorder | 21624 |
+| 2687 | manghusga | manghusga | to judge | 21625 |
+| 2688 | mangingisda | mangingisda | nelayan | 4586 |
+| 2689 | mangkok | mangkok | mangkok | 8914 |
+| 2690 | manguna | manguna | to lead (to be ahead) | 14208 |
+| 2691 | mangyari | mangyari | terjadi | 662 |
+| 2692 | manhid | manhid | mati rasa | 6374 |
+| 2693 | mani | mani | kacang tanah | 5052 |
+| 2694 | manigarilyo | manigarilyo | merokok | 29092 |
+| 2695 | manika | manika | boneka | 7520 |
+| 2696 | manipis | manipis | nipis | 3516 |
+| 2697 | manipula | manipula | manipulasi | 999999 |
+| 2698 | manirahan | manirahan | tinggal | 4868 |
+| 2699 | maniwala | maniwala | percaya | 2137 |
+| 2700 | manlalaro | manlalaro | pemain | 1256 |
+| 2701 | manliligaw | manliligaw | perayu | 6255 |
+| 2702 | manloloko | manloloko | unfaithful spouse | 8051 |
+| 2703 | manny | manny | jantan | 3153 |
+| 2704 | mano | mano | marga | 6055 |
+| 2705 | manok | manok | ayam | 1133 |
+| 2706 | manong | manong | bung | 3154 |
+| 2707 | manonood | manonood | pemirsa | 1467 |
+| 2708 | manood | manood | menonton | 2763 |
+| 2709 | mansanas | mansanas | apel | 4779 |
+| 2710 | mantika | mantika | minyak | 6147 |
+| 2711 | manuel | manuel | jantan | 3435 |
+| 2712 | manukan | manukan | chicken coop | 16957 |
+| 2713 | manunulat | manunulat | penulis | 1081 |
+| 2714 | manwal | manwal | manual (booklet that instructs) | 18172 |
+| 2715 | manzano | manzano | marga | 9187 |
+| 2716 | mapa | mapa | peta | 1468 |
+| 2717 | mapagbigay | mapagbigay | dermawan | 11936 |
+| 2718 | mapagbigyan | mapagbigyan | to be able to accommodate someone/something | 15083 |
+| 2719 | mapagtanto | mapagtanto | to come to realize something | 19844 |
+| 2720 | mapahiya | mapahiya | hilang | 9527 |
+| 2721 | mapait | mapait | pahit | 8197 |
+| 2722 | mapalad | mapalad | marga | 8915 |
+| 2723 | mapanganib | mapanganib | berbahaya | 3077 |
+| 2724 | mapansin | mapansin | mewujudkan | 3297 |
+| 2725 | mapatay | mapatay | membungkam | 8470 |
+| 2726 | mapayapa | mapayapa | ramah tamah | 7247 |
+| 2727 | mapuno | mapuno | covered with trees | 8916 |
+| 2728 | mapurol | mapurol | tumpul | 23502 |
+| 2729 | maputi | maputi | lightskinned | 2356 |
+| 2730 | marahas | marahas | agresif | 3833 |
+| 2731 | marahil | marahil | kemungkinan | 1027 |
+| 2732 | maramdaman | maramdaman | merasa | 1842 |
+| 2733 | marami | marami | banyak | 192 |
+| 2734 | maraming | maraming | banyak | 92 |
+| 2735 | maranasan | maranasan | dialami | 4587 |
+| 2736 | marangal | marangal | jujur | 4588 |
+| 2737 | marco | marco | markus | 2466 |
+| 2738 | marcos | marcos | markus | 614 |
+| 2739 | mare | mare | dekat | 7635 |
+| 2740 | maria | maria | mariam | 778 |
+| 2741 | mariano | mariano | jantan | 8199 |
+| 2742 | marinduque | marinduque | propinsi | 5147 |
+| 2743 | marinig | marinig | mendengar | 1134 |
+| 2744 | mario | mario | jantan | 3834 |
+| 2745 | mark | mark | markus | 932 |
+| 2746 | marka | marka | markus | 2764 |
+| 2747 | marquez | marquez | marga | 5843 |
+| 2748 | marso | marso | maret | 1587 |
+| 2749 | martes | martes | Selasa | 4673 |
+| 2750 | martin | martin | jantan | 1620 |
+| 2751 | martinez | martinez | marga | 9675 |
+| 2752 | martir | martir | martyr | 7097 |
+| 2753 | marunong | marunong | bijaksana | 959 |
+| 2754 | mary | mary | Mary | 3436 |
+| 2755 | mas | mas | lebih | 39 |
+| 2756 | masa | masa | adonan | 1882 |
+| 2757 | masagana | masagana | makmur | 8052 |
+| 2758 | masagip | masagip | to be able to be rescued | 26667 |
+| 2759 | masahe | masahe | massage | 13091 |
+| 2760 | masakit | masakit | sakit | 713 |
+| 2761 | masaklap | masaklap | menyinggung | 6486 |
+| 2762 | masaklaw | masaklaw | comprehensive | 21640 |
+| 2763 | masaktan | masaktan | terluka | 4187 |
+| 2764 | masalimuot | masalimuot | rumit | 5352 |
+| 2765 | masama | masama | buruk | 437 |
+| 2766 | masangsang | masangsang | having a strong, disagreeable odor | 24828 |
+| 2767 | masarap | masarap | enak | 779 |
+| 2768 | masaya | masaya | senang | 291 |
+| 2769 | masigasig | masigasig | rajin | 4780 |
+| 2770 | masigla | masigla | antusias | 6713 |
+| 2771 | masikip | masikip | tight | 6990 |
+| 2772 | masilayan | masilayan | to take a glimpse of | 9189 |
+| 2773 | masining | masining | seniah | 7638 |
+| 2774 | masipag | masipag | rajin | 4341 |
+| 2775 | masira | masira | patah | 3902 |
+| 2776 | masjid | masjid | mosque | 27376 |
+| 2777 | maskara | maskara | topeng | 8471 |
+| 2778 | maski | maski | bahkan | 4674 |
+| 2779 | masugid | masugid | diligent | 8918 |
+| 2780 | masyado | masyado | terlalu | 1106 |
+| 2781 | mata | mata | mata | 148 |
+| 2782 | mataas | mataas | tinggi | 243 |
+| 2783 | mataba | mataba | gemuk | 2641 |
+| 2784 | matabang | matabang | lemah | 9043 |
+| 2785 | matagal | matagal | panjang | 298 |
+| 2786 | matagumpay | matagumpay | successful | 1028 |
+| 2787 | matakot | matakot | takut | 2408 |
+| 2788 | matalas | matalas | tajam | 9677 |
+| 2789 | matalik | matalik | akrab | 3759 |
+| 2790 | matalim | matalim | tajam | 12928 |
+| 2791 | matalino | matalino | pintar | 2138 |
+| 2792 | matalo | matalo | kalah | 3760 |
+| 2793 | matamis | matamis | manis | 3009 |
+| 2794 | matanda | matanda | tua | 1469 |
+| 2795 | matanggal | matanggal | boleh | 5053 |
+| 2796 | matanggap | matanggap | boleh | 1982 |
+| 2797 | matangkad | matangkad | tinggi | 5355 |
+| 2798 | matapang | matapang | berani | 2409 |
+| 2799 | matapat | matapat | jujur | 6260 |
+| 2800 | matapos | matapos | berakhirkan | 158 |
+| 2801 | matataas | matataas | bentuk jamak | 3519 |
+| 2802 | matatag | matatag | marga | 1286 |
+| 2803 | mate | mate | syahmat | 9855 |
+| 2804 | matematika | matematika | matematika | 4781 |
+| 2805 | matematiko | matematiko | mathematician | 26304 |
+| 2806 | mateo | mateo | matius | 1512 |
+| 2807 | materyal | materyal | bahan | 1621 |
+| 2808 | matibay | matibay | keuletan | 2306 |
+| 2809 | matigas | matigas | keras | 2358 |
+| 2810 | matindi | matindi | sangat | 2701 |
+| 2811 | matingkad | matingkad | pintar | 9190 |
+| 2812 | matino | matino | waras | 6714 |
+| 2813 | matres | matres | mattress | 22188 |
+| 2814 | matris | matris | rahim | 9191 |
+| 2815 | matsing | matsing | small monkey | 17783 |
+| 2816 | matulog | matulog | tidur | 1771 |
+| 2817 | matuto | matuto | belajar | 1588 |
+| 2818 | matuwid | matuwid | lurus | 5054 |
+| 2819 | mauna | mauna | kesatu | 8325 |
+| 2820 | maunawaan | maunawaan | tahu | 3360 |
+| 2821 | maunlad | maunlad | progressive | 4675 |
+| 2822 | mawala | mawala | menghilang | 329 |
+| 2823 | may | may | ada | 12 |
+| 2824 | maya | maya | sparrow | 851 |
+| 2825 | mayabang | mayabang | pongah | 6056 |
+| 2826 | mayaman | mayaman | kaya | 1168 |
+| 2827 | mayayaman | mayayaman | bentuk jamak | 6261 |
+| 2828 | maybahay | maybahay | ibu rumah tangga | 6864 |
+| 2829 | maykapal | maykapal | allah | 4869 |
+| 2830 | maynila | maynila | manila | 555 |
+| 2831 | mayo | mayo | mei | 1169 |
+| 2832 | mayon | mayon | tanda elipsis | 9371 |
+| 2833 | mayor | mayor | major | 1843 |
+| 2834 | mayora | mayora | mayoress of a city or municipality/town | 25230 |
+| 2835 | mayorya | mayorya | mayoritas | 8628 |
+| 2836 | mayroon | mayroon | beberapa | 174 |
+| 2837 | medalya | medalya | medali | 6597 |
+| 2838 | medina | medina | madinah | 9858 |
+| 2839 | medisina | medisina | obat | 4267 |
+| 2840 | medyas | medyas | kaus kaki | 11415 |
+| 2841 | medyo | medyo | sedikit | 343 |
+| 2842 | megan | megan | betina | 9532 |
+| 2843 | meme | meme | act of going to sleep | 7912 |
+| 2844 | memorya | memorya | ingatan | 6262 |
+| 2845 | mendiola | mendiola | marga | 8201 |
+| 2846 | mendoza | mendoza | marga | 2209 |
+| 2847 | menor | menor | anak | 4129 |
+| 2848 | mensahe | mensahe | komunikasi | 1844 |
+| 2849 | mental | mental | mental | 4677 |
+| 2850 | mercado | mercado | marga | 4268 |
+| 2851 | merkado | merkado | pasar | 1589 |
+| 2852 | meron | meron | ada | 330 |
+| 2853 | mes | mes | bulan | 999999 |
+| 2854 | mesa | mesa | meja | 2031 |
+| 2855 | mesiyas | mesiyas | mesias | 7103 |
+| 2856 | metal | metal | logam | 2766 |
+| 2857 | metapisika | metapisika | metaphysics | 28031 |
+| 2858 | metodolohiya | metodolohiya | methodology | 17220 |
+| 2859 | metro | metro | meter | 606 |
+| 2860 | migmig | migmig | petugas imigrasi | 999999 |
+| 2861 | miguel | miguel | jantan | 2307 |
+| 2862 | mika | mika | mika | 8473 |
+| 2863 | mikrobyo | mikrobyo | mikrob | 5847 |
+| 2864 | mikropono | mikropono | microphone | 13939 |
+| 2865 | mikroskopyo | mikroskopyo | mikroskop | 7913 |
+| 2866 | mil | mil | thousand | 19502 |
+| 2867 | milagro | milagro | mukjizat | 8921 |
+| 2868 | milan | milan | milan | 6150 |
+| 2869 | milenyo | milenyo | millennium | 16968 |
+| 2870 | militar | militar | tentara | 876 |
+| 2871 | milya | milya | mil | 4678 |
+| 2872 | milyon | milyon | sejuta | 960 |
+| 2873 | milyonaryo | milyonaryo | millionaire | 13521 |
+| 2874 | mima | mima | teman wanita | 999999 |
+| 2875 | mina | mina | tambang | 5148 |
+| 2876 | minahan | minahan | ranjau | 8326 |
+| 2877 | minamahal | minamahal | tercinta | 1470 |
+| 2878 | mindanao | mindanao | marga | 1029 |
+| 2879 | mineral | mineral | mineral | 2410 |
+| 2880 | minero | minero | miner | 15310 |
+| 2881 | ministeryo | ministeryo | kementerian | 5256 |
+| 2882 | ministro | ministro | menteri | 1883 |
+| 2883 | minsan | minsan | kadang | 208 |
+| 2884 | minutero | minutero | jarum menit | 999999 |
+| 2885 | minuto | minuto | menit | 1334 |
+| 2886 | mira | mira | betina | 9195 |
+| 2887 | mirasol | mirasol | bunga matahari | 6376 |
+| 2888 | misa | misa | misa | 3221 |
+| 2889 | misil | misil | misil | 999999 |
+| 2890 | misis | misis | ibu | 3682 |
+| 2891 | mismo | mismo | tepat | 607 |
+| 2892 | mister | mister | mister | 5150 |
+| 2893 | misteryo | misteryo | misteri | 5257 |
+| 2894 | misteryoso | misteryoso | mysterious | 21212 |
+| 2895 | misyon | misyon | tugas | 2467 |
+| 2896 | misyonaryo | misyonaryo | missionary | 15989 |
+| 2897 | mitolohiya | mitolohiya | mythology | 7915 |
+| 2898 | miyembro | miyembro | anggota | 385 |
+| 2899 | miyerkules | miyerkules | Rabu | 5258 |
+| 2900 | mo | mo | kamu | 20 |
+| 2901 | modelo | modelo | model | 1400 |
+| 2902 | moises | moises | musa | 2411 |
+| 2903 | monasteryo | monasteryo | biara | 3971 |
+| 2904 | mong | mong | kamu | 83 |
+| 2905 | mongol | mongol | pencil | 19860 |
+| 2906 | montano | montano | marga | 9535 |
+| 2907 | monte | monte | marga | 9536 |
+| 2908 | monumento | monumento | monument | 9196 |
+| 2909 | moral | moral | moral | 3299 |
+| 2910 | morales | morales | marga | 7642 |
+| 2911 | moralidad | moralidad | morality | 6264 |
+| 2912 | moro | moro | bahasa spanyol | 4130 |
+| 2913 | morpolohiya | morpolohiya | morphology | 21066 |
+| 2914 | motor | motor | enjin | 2703 |
+| 2915 | motorsiklo | motorsiklo | sepeda motor | 6058 |
+| 2916 | mudra | mudra | ibu | 23836 |
+| 2917 | muhammad | muhammad | muhammad | 5260 |
+| 2918 | mukha | mukha | wajah | 117 |
+| 2919 | mula | mula | bagal | 18 |
+| 2920 | mulat | mulat | perbuatan | 7388 |
+| 2921 | muli | muli | lagi | 304 |
+| 2922 | multo | multo | hantu | 3683 |
+| 2923 | muna | muna | sementara | 222 |
+| 2924 | mundo | mundo | dunia | 146 |
+| 2925 | mungkahi | mungkahi | mosi | 4343 |
+| 2926 | muni | muni | logika | 8476 |
+| 2927 | munisipyo | munisipyo | balai kota | 4679 |
+| 2928 | munti | munti | kecil | 32 |
+| 2929 | muntik | muntik | hampir | 3223 |
+| 2930 | mura | mura | murah | 1107 |
+| 2931 | museo | museo | museum | 8329 |
+| 2932 | musika | musika | musik | 1287 |
+| 2933 | Muslim | Muslim | Muslim | 1200 |
+| 2934 | muwebles | muwebles | furnitur | 21067 |
+| 2935 | Myanmar | Myanmar | myanmar | 8330 |
+| 2936 | na | na | yang | 3 |
+| 2937 | naapektuhan | naapektuhan | complete aspect of maapektuhan | 3524 |
+| 2938 | nabasa | nabasa | complete aspect of mabasa | 1335 |
+| 2939 | nabubulok | nabubulok | kemerosotan | 8333 |
+| 2940 | nabuhay | nabuhay | complete aspect of mabuhay | 2171 |
+| 2941 | nadine | nadine | betina | 3525 |
+| 2942 | naga | naga | dragon | 2882 |
+| 2943 | nagaganap | nagaganap | kala kini | 1727 |
+| 2944 | naganap | naganap | kala lampau | 934 |
+| 2945 | nagandahan | nagandahan | complete aspect of magandahan | 18181 |
+| 2946 | nagbilin | nagbilin | memerintah | 999999 |
+| 2947 | naghugas | naghugas | complete aspect of maghugas | 16450 |
+| 2948 | naging | naging | menjadi | 93 |
+| 2949 | nagkaroon | nagkaroon | memiliki | 274 |
+| 2950 | nagkuwento | nagkuwento | complete aspect of magkuwento | 26329 |
+| 2951 | nagnakaw | nagnakaw | complete aspect of magnakaw | 10157 |
+| 2952 | nagpaubaya | nagpaubaya | complete aspect of magpaubaya | 24187 |
+| 2953 | nagsasalita | nagsasalita | berbicara | 901 |
+| 2954 | nagustuhan | nagustuhan | complete aspect of magustuhan | 2038 |
+| 2955 | nahanap | nahanap | menemukan | 5751 |
+| 2956 | nais | nais | ingin | 679 |
+| 2957 | naisakatuparan | naisakatuparan | complete aspect of maisakatuparan | 11425 |
+| 2958 | nakagawa | nakagawa | marga | 3906 |
+| 2959 | nakain | nakain | complete aspect of makain | 11965 |
+| 2960 | nakainom | nakainom | drunk | 11057 |
+| 2961 | nakakaloka | nakakaloka | feminin | 9208 |
+| 2962 | nakakita | nakakita | gergaji | 1513 |
+| 2963 | nakalalasing | nakalalasing | alcoholic | 28076 |
+| 2964 | nakaraan | nakaraan | masa lalu | 978 |
+| 2965 | nakatayo | nakatayo | standing | 1514 |
+| 2966 | nakatulong | nakatulong | instrumental | 2940 |
+| 2967 | nakaw | nakaw | act of stealing | 10307 |
+| 2968 | nakawin | nakawin | to steal | 13957 |
+| 2969 | nakibahagi | nakibahagi | complete aspect of makibahagi | 16003 |
+| 2970 | nakita | nakita | gergaji | 169 |
+| 2971 | naku | naku | ampun | 1472 |
+| 2972 | naligaw | naligaw | complete aspect of maligaw | 8930 |
+| 2973 | naman | naman | saja | 24 |
+| 2974 | namatay | namatay | meninggal | 456 |
+| 2975 | nami | nami | india | 6067 |
+| 2976 | namin | namin | kami | 84 |
+| 2977 | nana | nana | nanah | 4685 |
+| 2978 | nanaginip | nanaginip | complete aspect of managinip | 8067 |
+| 2979 | nanaman | nanaman | lagi | 3841 |
+| 2980 | nanay | nanay | ibu | 469 |
+| 2981 | nandito | nandito | di sini | 1622 |
+| 2982 | nandiyan | nandiyan | cup cup | 3614 |
+| 2983 | nandoon | nandoon | di sana | 8068 |
+| 2984 | nang | nang | jika | 42 |
+| 2985 | nangailangan | nangailangan | complete aspect of mangailangan | 15335 |
+| 2986 | nangyari | nangyari | terjadi | 344 |
+| 2987 | naninigarilyo | naninigarilyo | merokok | 10164 |
+| 2988 | naniniwala | naniniwala | percaya | 478 |
+| 2989 | naniwala | naniwala | complete aspect of maniwala | 3227 |
+| 2990 | nanlaban | nanlaban | complete aspect of manlaban | 21708 |
+| 2991 | napapanahon | napapanahon | tepat waktu | 12731 |
+| 2992 | napoles | napoles | marga | 4686 |
+| 2993 | narito | narito | di sini | 2266 |
+| 2994 | nariyan | nariyan | cup cup | 8934 |
+| 2995 | naroon | naroon | cup cup | 4507 |
+| 2996 | nars | nars | perawat | 6273 |
+| 2997 | nasa | nasa | di | 77 |
+| 2998 | nasaan | nasaan | di mana | 1590 |
+| 2999 | nasama | nasama | complete aspect of masama | 14899 |
+| 3000 | nasyon | nasyon | negara | 6877 |
+| 3001 | nasyonalidad | nasyonalidad | nationality | 16453 |
+| 3002 | nasyonalismo | nasyonalismo | kebangsaan | 8774 |
+| 3003 | natauhan | natauhan | complete aspect of matauhan | 12534 |
+| 3004 | natin | natin | kita | 68 |
+| 3005 | natural | natural | alami | 698 |
+| 3006 | navarro | navarro | marga | 7652 |
+| 3007 | nawa | nawa | tersebut | 4058 |
+| 3008 | nay | nay | alamat | 6604 |
+| 3009 | nayon | nayon | desa | 2532 |
+| 3010 | ne | ne | pertanyaan | 6995 |
+| 3011 | nega | nega | pessimistic | 8491 |
+| 3012 | negatibo | negatibo | negative | 4688 |
+| 3013 | negosasyon | negosasyon | negotiation | 7397 |
+| 3014 | negosyante | negosyante | pengusaha | 1937 |
+| 3015 | negosyo | negosyo | perusahaan | 539 |
+| 3016 | nene | nene | saudari | 9873 |
+| 3017 | nepotismo | nepotismo | nepotisme | 999999 |
+| 3018 | nerbiyos | nerbiyos | saraf | 8775 |
+| 3019 | neutral | neutral | neutral | 12537 |
+| 3020 | nga | nga | memang | 50 |
+| 3021 | ngalan | ngalan | nama | 2267 |
+| 3022 | ngayon | ngayon | sekarang | 48 |
+| 3023 | ngima | ngima | kecil | 999999 |
+| 3024 | ngipin | ngipin | gigi | 1005 |
+| 3025 | ngiti | ngiti | senyum | 1258 |
+| 3026 | ngiyaw | ngiyaw | meong | 999999 |
+| 3027 | ngo | ngo | bahasa china | 8776 |
+| 3028 | ngumiti | ngumiti | tersenyum | 2647 |
+| 3029 | ngunit | ngunit | tetapi | 72 |
+| 3030 | ni | ni | milik | 13 |
+| 3031 | nicole | nicole | betina | 5755 |
+| 3032 | Nihongo | Nihongo | bahasa Jepang | 999999 |
+| 3033 | nila | nila | mereka | 36 |
+| 3034 | nilabasan | nilabasan | complete aspect of labasan | 8071 |
+| 3035 | nilalang | nilalang | makhluk | 1053 |
+| 3036 | nilamon | nilamon | makan | 9875 |
+| 3037 | nina | nina | oleh | 358 |
+| 3038 | ninakaw | ninakaw | complete aspect of nakawin | 5756 |
+| 3039 | ninang | ninang | ibu baptis | 6723 |
+| 3040 | ningning | ningning | perbuatan | 8778 |
+| 3041 | ninong | ninong | bapak baptis | 5456 |
+| 3042 | ninoy | ninoy | jantan | 4191 |
+| 3043 | ninuno | ninuno | leluhur | 1886 |
+| 3044 | ninyo | ninyo | kalian | 556 |
+| 3045 | nita | nita | complete aspect of mita | 27105 |
+| 3046 | nito | nito | ini | 14239 |
+| 3047 | nitso | nitso | niche (all senses) | 18188 |
+| 3048 | niya | niya | dia | 25 |
+| 3049 | niyebe | niyebe | salju | 13110 |
+| 3050 | niyo | niyo | kalian | 320 |
+| 3051 | niyog | niyog | kelapa | 4059 |
+| 3052 | niyon | niyon | balik halaman | 9054 |
+| 3053 | no | no | tidak | 197 |
+| 3054 | nobela | nobela | novel | 2177 |
+| 3055 | nobenta | nobenta | ninety | 23561 |
+| 3056 | noble | noble | mulia | 999999 |
+| 3057 | nobya | nobya | pacar | 9394 |
+| 3058 | nobyembre | nobyembre | november | 1337 |
+| 3059 | noe | noe | noah | 5649 |
+| 3060 | nones | nones | ganjil | 999999 |
+| 3061 | noo | noo | dahi | 2084 |
+| 3062 | nood | nood | act of watching or viewing something | 21229 |
+| 3063 | noon | noon | dahulu | 286 |
+| 3064 | noong | noong | ketika | 67 |
+| 3065 | nordeste | nordeste | timur laut | 999999 |
+| 3066 | normal | normal | normal | 805 |
+| 3067 | norte | norte | utara | 2770 |
+| 3068 | north | north | nusa | 2085 |
+| 3069 | nosi | nosi | siapa | 999999 |
+| 3070 | nu | nu | gnu | 4793 |
+| 3071 | nuklear | nuklear | nuclear | 23563 |
+| 3072 | numero | numero | angka | 879 |
+| 3073 | nutrisyon | nutrisyon | nutrisi | 5269 |
+| 3074 | nuwebe | nuwebe | sembilan | 19899 |
+| 3075 | o | o | atau | 29613 |
+| 3076 | oa | oa | overaktif | 8073 |
+| 3077 | obispo | obispo | uskup | 3444 |
+| 3078 | obligasyon | obligasyon | tanggung jawab | 6159 |
+| 3079 | oblo | oblo | penjara | 999999 |
+| 3080 | obra | obra | literary work | 5161 |
+| 3081 | obserbasyon | obserbasyon | observation | 5652 |
+| 3082 | ocampo | ocampo | marga | 9215 |
+| 3083 | oeste | oeste | barat | 999999 |
+| 3084 | ok | ok | oke | 854 |
+| 3085 | okasyon | okasyon | kejadian | 3532 |
+| 3086 | okey | okey | sama | 4595 |
+| 3087 | oktubre | oktubre | oktober | 1291 |
+| 3088 | olanda | olanda | Belanda | 26380 |
+| 3089 | olandes | olandes | belanda | 7542 |
+| 3090 | oliba | oliba | zaitun | 9695 |
+| 3091 | olibo | olibo | olive (tree) | 11577 |
+| 3092 | omelet | omelet | telur dadar | 999999 |
+| 3093 | on | on | in a relationship with someone | 176 |
+| 3094 | onesto | onesto | jujur | 999999 |
+| 3095 | ong | ong | bahasa china | 5855 |
+| 3096 | onse | onse | eleven | 26382 |
+| 3097 | oo | oo | ya | 362 |
+| 3098 | opera | opera | opera | 4794 |
+| 3099 | operasyon | operasyon | operasi | 729 |
+| 3100 | opinyon | opinyon | opini | 3087 |
+| 3101 | opisina | opisina | kantor | 1558 |
+| 3102 | opisyal | opisyal | pejabat | 371 |
+| 3103 | opo | opo | ya | 4419 |
+| 3104 | oportunidad | oportunidad | kesempatan | 5758 |
+| 3105 | oposisyon | oposisyon | oposisi | 5162 |
+| 3106 | opsiyon | opsiyon | option | 21088 |
+| 3107 | ora | ora | hour (only in certain expressions) | 19531 |
+| 3108 | oras | oras | waktu | 123 |
+| 3109 | orasan | orasan | jam | 7400 |
+| 3110 | order | order | pesanan | 880 |
+| 3111 | organisasyon | organisasyon | organisasi | 1259 |
+| 3112 | organisme | organisme | organisme | 999999 |
+| 3113 | organismo | organismo | organism | 2311 |
+| 3114 | organo | organo | organ | 7925 |
+| 3115 | orig | orig | original (not fake) | 18052 |
+| 3116 | orihinal | orihinal | orisinal | 1082 |
+| 3117 | oro | oro | gold | 6727 |
+| 3118 | oros | oros | berlian | 999999 |
+| 3119 | ospital | ospital | rumah sakit | 1231 |
+| 3120 | otel | otel | hotel | 25271 |
+| 3121 | otso | otso | delapan | 7122 |
+| 3122 | pa | pa | masih | 16 |
+| 3123 | paa | paa | kaki | 447 |
+| 3124 | paalala | paalala | pemakluman | 2708 |
+| 3125 | paalam | paalam | selamat tinggal | 5164 |
+| 3126 | paanan | paanan | jari kaki | 3619 |
+| 3127 | paano | paano | bagaimana | 126 |
+| 3128 | paaralan | paaralan | sekolah | 479 |
+| 3129 | pabagalin | pabagalin | to slow down | 22931 |
+| 3130 | pabahay | pabahay | proyek | 5363 |
+| 3131 | pabango | pabango | parfum | 6277 |
+| 3132 | pabayaan | pabayaan | mengabaikan | 6072 |
+| 3133 | pabigat | pabigat | burden | 7655 |
+| 3134 | pabilisin | pabilisin | to speed up | 29208 |
+| 3135 | pablo | pablo | paul | 855 |
+| 3136 | pabrika | pabrika | pabrik | 4596 |
+| 3137 | pacquiao | pacquiao | marga | 4420 |
+| 3138 | padala | padala | delivered item | 6391 |
+| 3139 | pader | pader | dinding | 1292 |
+| 3140 | padilla | padilla | marga | 1623 |
+| 3141 | padrastro | padrastro | ayah tiri | 999999 |
+| 3142 | padre | padre | ayah | 2365 |
+| 3143 | pagalingin | pagalingin | to be cured by someone | 17848 |
+| 3144 | pagamutan | pagamutan | rumah sakit | 9878 |
+| 3145 | pagawaan | pagawaan | pabrik | 5554 |
+| 3146 | pagbabago | pagbabago | perubahan | 321 |
+| 3147 | pagbabahagi | pagbabahagi | distribution | 5653 |
+| 3148 | pagbabalik | pagbabalik | balik | 1203 |
+| 3149 | pagbabalita | pagbabalita | act of reporting | 13978 |
+| 3150 | pagbabasa | pagbabasa | membaca | 1984 |
+| 3151 | pagbabawal | pagbabawal | cekal | 5857 |
+| 3152 | pagbalik | pagbalik | balik | 2891 |
+| 3153 | pagbati | pagbati | hormat | 6884 |
+| 3154 | pagbawas | pagbawas | penyederhanaan | 5555 |
+| 3155 | pagbigkas | pagbigkas | lafal | 2772 |
+| 3156 | pagbili | pagbili | penjualan | 3018 |
+| 3157 | pagbubuntis | pagbubuntis | kehamilan | 4194 |
+| 3158 | pagdaan | pagdaan | the act of passing | 5273 |
+| 3159 | pagdalaw | pagdalaw | kunjung | 6498 |
+| 3160 | pagdarasal | pagdarasal | doa | 7262 |
+| 3161 | pagdating | pagdating | kedatangan | 531 |
+| 3162 | pagdinig | pagdinig | mendengar | 9218 |
+| 3163 | pagdiriwang | pagdiriwang | pesta | 1138 |
+| 3164 | pagdurugo | pagdurugo | bleeding | 9056 |
+| 3165 | paggalang | paggalang | hormat | 3446 |
+| 3166 | paggawa | paggawa | pembangunan | 386 |
+| 3167 | paggising | paggising | act of waking up from sleep | 6608 |
+| 3168 | paghahambing | paghahambing | perbandingan | 4276 |
+| 3169 | paghahanda | paghahanda | persiapan | 1518 |
+| 3170 | paghihiganti | paghihiganti | balas dendam | 7927 |
+| 3171 | paghihintay | paghihintay | menunggu | 4879 |
+| 3172 | paghinga | paghinga | respirasi | 2830 |
+| 3173 | paghuhukom | paghuhukom | court trial | 7928 |
+| 3174 | pagitan | pagitan | spasi | 168 |
+| 3175 | pagkabalisa | pagkabalisa | kekhawatiran | 6392 |
+| 3176 | pagkabigo | pagkabigo | gagal | 5655 |
+| 3177 | pagkabuhay | pagkabuhay | penghidupan | 1985 |
+| 3178 | pagkain | pagkain | makanan | 181 |
+| 3179 | pagkakaiba | pagkakaiba | perbedaan | 806 |
+| 3180 | pagkakaibigan | pagkakaibigan | persahabatan | 3370 |
+| 3181 | pagkakaintindihan | pagkakaintindihan | mutual understanding | 13323 |
+| 3182 | pagkakaisa | pagkakaisa | konjugasi | 2086 |
+| 3183 | pagkakakilanlan | pagkakakilanlan | identifikasi | 2269 |
+| 3184 | pagkakasundo | pagkakasundo | rekonsiliasi | 6886 |
+| 3185 | pagkakataon | pagkakataon | kesempatan | 448 |
+| 3186 | pagkakaunawa | pagkakaunawa | one's understanding about something | 11446 |
+| 3187 | pagkakaunawaan | pagkakaunawaan | mutual understanding | 6609 |
+| 3188 | pagkalugi | pagkalugi | bangkrut | 8498 |
+| 3189 | pagkaraan | pagkaraan | setelah | 2312 |
+| 3190 | pagkatao | pagkatao | kepribadian | 1478 |
+| 3191 | pagkatapos | pagkatapos | setelah | 94 |
+| 3192 | pagkilala | pagkilala | recognition | 1403 |
+| 3193 | pagkukulang | pagkukulang | bawaan | 4978 |
+| 3194 | paglakad | paglakad | jalan | 9882 |
+| 3195 | paglalarawan | paglalarawan | deskripsi | 1109 |
+| 3196 | paglilikha | paglilikha | creation | 26403 |
+| 3197 | paglilitis | paglilitis | sidang | 6731 |
+| 3198 | paglipas | paglipas | expiration | 1707 |
+| 3199 | pagluluto | pagluluto | kuliner | 3021 |
+| 3200 | pagmamahal | pagmamahal | cinta | 492 |
+| 3201 | pagmimina | pagmimina | penambangan | 4692 |
+| 3202 | pagnanakaw | pagnanakaw | pencurian | 3981 |
+| 3203 | pagnanasa | pagnanasa | hasrat | 8078 |
+| 3204 | pagod | pagod | kelelahan | 1006 |
+| 3205 | pagong | pagong | kura-kura | 5365 |
+| 3206 | pagpapakamatay | pagpapakamatay | bunuh diri | 8080 |
+| 3207 | pagpapala | pagpapala | anugerah | 8944 |
+| 3208 | pagpaparami | pagpaparami | multiplication | 8783 |
+| 3209 | pagpapatuloy | pagpapatuloy | kontinuitas | 3372 |
+| 3210 | pagpapatupad | pagpapatupad | implementasi | 2473 |
+| 3211 | pagpapaunlad | pagpapaunlad | perkembangan | 2773 |
+| 3212 | pagpatay | pagpatay | pembunuhan | 1480 |
+| 3213 | pagpipinta | pagpipinta | painting (artistic application of paint) | 7268 |
+| 3214 | pagsabog | pagsabog | ledakan | 3447 |
+| 3215 | pagsagot | pagsagot | perbuatan | 5762 |
+| 3216 | pagsalakay | pagsalakay | penggerebekan | 5367 |
+| 3217 | pagsasaayos | pagsasaayos | konfigurasi | 3620 |
+| 3218 | pagsasabi | pagsasabi | perbuatan | 8642 |
+| 3219 | pagsasaka | pagsasaka | farming | 5459 |
+| 3220 | pagsasalin | pagsasalin | penerjemahan | 2474 |
+| 3221 | pagsasama | pagsasama | konjugasi | 1624 |
+| 3222 | pagsasanay | pagsasanay | latihan | 816 |
+| 3223 | pagsisisi | pagsisisi | menyesal | 3912 |
+| 3224 | pagsisisihan | pagsisisihan | blaming of each other | 17867 |
+| 3225 | pagsisiyasat | pagsisiyasat | wawas diri | 4351 |
+| 3226 | pagsulat | pagsulat | karangan | 1055 |
+| 3227 | pagsunod | pagsunod | kepatuhan | 2710 |
+| 3228 | pagsunog | pagsunog | luka bakar | 9222 |
+| 3229 | pagsusulat | pagsusulat | menulis | 2213 |
+| 3230 | pagsusulit | pagsusulit | tes | 3373 |
+| 3231 | pagsusuri | pagsusuri | analisis | 599 |
+| 3232 | pagsuway | pagsuway | violation | 9884 |
+| 3233 | pagtakas | pagtakas | kabur | 8087 |
+| 3234 | pagtanggap | pagtanggap | akseptasi | 1174 |
+| 3235 | pagtatae | pagtatae | diare | 7271 |
+| 3236 | pagtatalik | pagtatalik | kopulasi | 4196 |
+| 3237 | pagtatanghal | pagtatanghal | pertunjukan | 2419 |
+| 3238 | pagtatapos | pagtatapos | kelulusan | 1295 |
+| 3239 | pagtayo | pagtayo | pembangunan | 8500 |
+| 3240 | pagtingin | pagtingin | gebetan | 2534 |
+| 3241 | pagtutulungan | pagtutulungan | cooperation | 9402 |
+| 3242 | pagyakap | pagyakap | act of embracing another | 21763 |
+| 3243 | pahalagahan | pahalagahan | berterima kasih | 5660 |
+| 3244 | pahalang | pahalang | horisontal | 9700 |
+| 3245 | pahayag | pahayag | wahyu | 699 |
+| 3246 | pahayagan | pahayagan | koran | 3093 |
+| 3247 | pahina | pahina | halaman | 1056 |
+| 3248 | pahinga | pahinga | istirahat | 3233 |
+| 3249 | pahingi | pahingi | berikan | 24950 |
+| 3250 | pahintulot | pahintulot | izin | 2946 |
+| 3251 | pahiram | pahiram | lent | 15359 |
+| 3252 | pain | pain | umpan | 5767 |
+| 3253 | pak | pak | berisik | 8785 |
+| 3254 | pakahulugan | pakahulugan | interpretation (sense given by an interpreter) | 7003 |
+| 3255 | pakainin | pakainin | memberi makan | 8945 |
+| 3256 | pakana | pakana | determination | 9224 |
+| 3257 | paki | paki | kata padanan | 2711 |
+| 3258 | pakialam | pakialam | peduli | 1987 |
+| 3259 | pakikipagsapalaran | pakikipagsapalaran | petualangan | 3845 |
+| 3260 | pakikipagtalik | pakikipagtalik | engagement in sex | 5661 |
+| 3261 | pakinabang | pakinabang | bobot | 2214 |
+| 3262 | pakinggan | pakinggan | dengarkan | 2088 |
+| 3263 | pakiramdam | pakiramdam | perasaan | 418 |
+| 3264 | pakiusap | pakiusap | permisi | 5953 |
+| 3265 | pako | pako | paku | 1657 |
+| 3266 | pakpak | pakpak | sayap | 4066 |
+| 3267 | paksa | paksa | subject | 767 |
+| 3268 | paktor | paktor | factor | 18766 |
+| 3269 | pakwan | pakwan | semangka | 13331 |
+| 3270 | pala | pala | pengki | 187 |
+| 3271 | palaban | palaban | competitive | 8786 |
+| 3272 | palabas | palabas | keluar | 881 |
+| 3273 | palabasin | palabasin | datang | 8787 |
+| 3274 | palad | palad | telapak tangan | 2585 |
+| 3275 | palagay | palagay | opini | 1436 |
+| 3276 | palagi | palagi | selalu | 1007 |
+| 3277 | palaisipan | palaisipan | tebakan | 8501 |
+| 3278 | palaka | palaka | kodok | 7406 |
+| 3279 | palakasan | palakasan | olahraga | 8088 |
+| 3280 | palakpakan | palakpakan | tepuk tangan | 6612 |
+| 3281 | palang | palang | mengetik | 1083 |
+| 3282 | palapag | palapag | lantai | 3846 |
+| 3283 | palapit | palapit | konvergen | 5070 |
+| 3284 | palasyo | palasyo | istana | 2313 |
+| 3285 | palatandaan | palatandaan | markah tanah | 1481 |
+| 3286 | palatuntunan | palatuntunan | program (of activities) | 5860 |
+| 3287 | palay | palay | padi | 3917 |
+| 3288 | palayan | palayan | sawah | 7806 |
+| 3289 | palayaw | palayaw | panggilan | 8644 |
+| 3290 | palayok | palayok | clay pot used for cooking | 7664 |
+| 3291 | palda | palda | rok | 9062 |
+| 3292 | palengke | palengke | pasar | 4693 |
+| 3293 | palestino | palestino | Palestina | 23198 |
+| 3294 | palibhasa | palibhasa | untuk | 6613 |
+| 3295 | palibot | palibot | surat edaran | 2649 |
+| 3296 | paligsahan | paligsahan | kompetisi | 4603 |
+| 3297 | paliguan | paliguan | dus | 8356 |
+| 3298 | palihim | palihim | rahasia | 6398 |
+| 3299 | palikuran | palikuran | toilet | 14254 |
+| 3300 | paliparan | paliparan | bandar udara | 4278 |
+| 3301 | palit | palit | pertukaran | 7133 |
+| 3302 | palitan | palitan | pertukaran | 1008 |
+| 3303 | paliwanag | paliwanag | penjelasan | 2089 |
+| 3304 | palo | palo | gebuk | 7134 |
+| 3305 | palpak | palpak | failed | 7933 |
+| 3306 | palusot | palusot | alibi | 9064 |
+| 3307 | pamagat | pamagat | hak kebendaan | 1812 |
+| 3308 | pamahalaan | pamahalaan | pemerintah | 287 |
+| 3309 | pamamaga | pamamaga | peradangan | 1813 |
+| 3310 | pamamagitan | pamamagitan | melalui | 66 |
+| 3311 | pamamahala | pamamahala | kendali | 768 |
+| 3312 | pamamahayag | pamamahayag | journalism | 7135 |
+| 3313 | pamamaraan | pamamaraan | metode | 584 |
+| 3314 | pamamaril | pamamaril | pistol | 7136 |
+| 3315 | pamana | pamana | warisan | 3622 |
+| 3316 | pamangkin | pamangkin | keponakan | 2774 |
+| 3317 | pamantasan | pamantasan | universitas | 4197 |
+| 3318 | pamantayan | pamantayan | standar | 1437 |
+| 3319 | pamasahe | pamasahe | duit | 3918 |
+| 3320 | pamayanan | pamayanan | komunitas | 2271 |
+| 3321 | pambabae | pambabae | perempuan | 6399 |
+| 3322 | pambansa | pambansa | nasional | 1888 |
+| 3323 | pambungad | pambungad | kata pengantar | 9065 |
+| 3324 | pambura | pambura | penghapus | 999999 |
+| 3325 | pamilihan | pamilihan | memasarkan | 2775 |
+| 3326 | pamilya | pamilya | keluarga | 199 |
+| 3327 | pamilyar | pamilyar | familier | 4881 |
+| 3328 | pamimili | pamimili | belanja | 8503 |
+| 3329 | paminta | paminta | lada | 5369 |
+| 3330 | pampang | pampang | pantai | 6733 |
+| 3331 | pampubliko | pampubliko | public | 6734 |
+| 3332 | pamumuhay | pamumuhay | budaya | 1204 |
+| 3333 | pamumuhunan | pamumuhunan | investasi | 3623 |
+| 3334 | pamunuan | pamunuan | bestir | 3919 |
+| 3335 | pan | pan | bahasa china | 4513 |
+| 3336 | pana | pana | busur | 4979 |
+| 3337 | panaginip | panaginip | mimpi | 769 |
+| 3338 | panaguri | panaguri | predikat | 9558 |
+| 3339 | panahon | panahon | masa | 78 |
+| 3340 | panalangin | panalangin | doa | 2179 |
+| 3341 | panalo | panalo | pemenang | 1733 |
+| 3342 | pananagutan | pananagutan | tanggung jawab | 3770 |
+| 3343 | pananakit | pananakit | nyeri | 2947 |
+| 3344 | pananalapi | pananalapi | keuangan | 3625 |
+| 3345 | pananalita | pananalita | bahasa | 2215 |
+| 3346 | pananamit | pananamit | pakaian | 5662 |
+| 3347 | pananampalataya | pananampalataya | keyakinan | 1110 |
+| 3348 | pananaw | pananaw | pandangan | 573 |
+| 3349 | panandalian | panandalian | short-term | 6735 |
+| 3350 | pananghalian | pananghalian | food eaten at lunch | 20812 |
+| 3351 | pananim | pananim | seeds | 5370 |
+| 3352 | panatag | panatag | tenteram | 9559 |
+| 3353 | panatilihin | panatilihin | simpan | 3234 |
+| 3354 | panauhin | panauhin | pengunjung | 5663 |
+| 3355 | panay | panay | panay | 1561 |
+| 3356 | panayam | panayam | interview | 2586 |
+| 3357 | pandaigdig | pandaigdig | sedunia | 3309 |
+| 3358 | pandak | pandak | pendek | 19933 |
+| 3359 | pandaraya | pandaraya | penipuan | 5169 |
+| 3360 | panday | panday | swordmaker | 6073 |
+| 3361 | pandemya | pandemya | pandemi | 6616 |
+| 3362 | pandinig | pandinig | pendengaran | 6280 |
+| 3363 | pandiwa | pandiwa | kata kerja | 6074 |
+| 3364 | pang | pang | bahasa china | 52 |
+| 3365 | panga | panga | rahang | 4799 |
+| 3366 | pangako | pangako | janji | 1009 |
+| 3367 | pangalan | pangalan | nama | 154 |
+| 3368 | pangalanan | pangalanan | to be named | 9702 |
+| 3369 | pangalawa | pangalawa | kedua | 1775 |
+| 3370 | panganay | panganay | anak sulung | 3163 |
+| 3371 | pangangailangan | pangangailangan | keperluan | 817 |
+| 3372 | pangangalaga | pangangalaga | care | 1854 |
+| 3373 | pangangalakal | pangangalakal | perdagangan | 5371 |
+| 3374 | panganganak | panganganak | parturisi | 5556 |
+| 3375 | pangangasiwa | pangangasiwa | administrasi | 3449 |
+| 3376 | panganib | panganib | bahaya | 856 |
+| 3377 | panganiban | panganiban | marga | 6165 |
+| 3378 | pangaral | pangaral | pelajaran | 9225 |
+| 3379 | pangarap | pangarap | impian | 405 |
+| 3380 | pangasinan | pangasinan | bahasa | 3987 |
+| 3381 | pangasiwaan | pangasiwaan | administrasi | 6505 |
+| 3382 | panggagahasa | panggagahasa | pemerkosaan | 8091 |
+| 3383 | panghalip | panghalip | pronomina | 8645 |
+| 3384 | panghihinayang | panghihinayang | regret | 22951 |
+| 3385 | panghimpapawid | panghimpapawid | aerial | 6506 |
+| 3386 | pangilinan | pangilinan | marga | 6075 |
+| 3387 | panginoon | panginoon | tuhan | 1084 |
+| 3388 | pangit | pangit | jelek | 1988 |
+| 3389 | pangitain | pangitain | gejala | 4514 |
+| 3390 | pangkalahatan | pangkalahatan | menyeluruh | 2181 |
+| 3391 | pangkaraniwan | pangkaraniwan | dataran | 4605 |
+| 3392 | pangkasaysayan | pangkasaysayan | historis | 7810 |
+| 3393 | pangkat | pangkat | seksi | 835 |
+| 3394 | pangkultura | pangkultura | cultural | 9407 |
+| 3395 | pangngalan | pangngalan | kata benda | 8220 |
+| 3396 | pangulo | pangulo | presiden | 345 |
+| 3397 | pangunahan | pangunahan | matang | 8790 |
+| 3398 | pangunahin | pangunahin | primer | 5071 |
+| 3399 | pangunguna | pangunguna | precedence | 3536 |
+| 3400 | pangungusap | pangungusap | kalimat | 1482 |
+| 3401 | pangyayari | pangyayari | kejadian | 480 |
+| 3402 | panig | panig | sisi | 903 |
+| 3403 | paniki | paniki | kelelawar | 20363 |
+| 3404 | paninda | paninda | barang-barang | 7811 |
+| 3405 | panindigan | panindigan | berdiri | 8948 |
+| 3406 | paningin | paningin | penglihatan | 1233 |
+| 3407 | paninigarilyo | paninigarilyo | merokok | 4980 |
+| 3408 | paninindigan | paninindigan | berdiri | 7409 |
+| 3409 | paniniwala | paniniwala | kepercayaan | 681 |
+| 3410 | panipi | panipi | quotation marks | 27628 |
+| 3411 | panitik | panitik | writing style or ability | 16466 |
+| 3412 | panitikan | panitikan | kesusasteraan | 1140 |
+| 3413 | paniwala | paniwala | kepercayaan | 7547 |
+| 3414 | panlabas | panlabas | luar | 1406 |
+| 3415 | panlasa | panlasa | rasa | 7138 |
+| 3416 | panloob | panloob | dalam | 1658 |
+| 3417 | panrelihiyon | panrelihiyon | religious | 12977 |
+| 3418 | pansin | pansin | perhatian | 836 |
+| 3419 | pansinin | pansinin | siap | 3022 |
+| 3420 | pansit | pansit | mie | 9703 |
+| 3421 | pansol | pansol | spring of hot or cold water | 27151 |
+| 3422 | pantalon | pantalon | celana | 9704 |
+| 3423 | pantao | pantao | insan | 1296 |
+| 3424 | pantas | pantas | sarjana | 7272 |
+| 3425 | pantasya | pantasya | fantasi | 6890 |
+| 3426 | pantay | pantay | rata | 1206 |
+| 3427 | pantig | pantig | suku kata | 4067 |
+| 3428 | panukala | panukala | proposal | 2366 |
+| 3429 | panulat | panulat | writing instrument | 4695 |
+| 3430 | panulukan | panulukan | corner or two roads or streets | 19159 |
+| 3431 | panuntunan | panuntunan | kriteria | 4518 |
+| 3432 | panunuhol | panunuhol | bribery | 22953 |
+| 3433 | panyo | panyo | saputangan | 9706 |
+| 3434 | papa | papa | bapa | 332 |
+| 3435 | papag | papag | low bamboo bed or bench | 27154 |
+| 3436 | papan | papan | bebek Filipina | 999999 |
+| 3437 | papasukin | papasukin | dalam | 7139 |
+| 3438 | papawirin | papawirin | langit | 999999 |
+| 3439 | papel | papel | kertas | 439 |
+| 3440 | papunta | papunta | menuju | 882 |
+| 3441 | papuri | papuri | pujian | 3376 |
+| 3442 | paputok | paputok | air mancur api | 7273 |
+| 3443 | para | para | untuk | 17 |
+| 3444 | paraan | paraan | jalan | 228 |
+| 3445 | parabula | parabula | parable | 28170 |
+| 3446 | parada | parada | parade | 8791 |
+| 3447 | paraiso | paraiso | surga | 4606 |
+| 3448 | parang | parang | sepertinya | 127 |
+| 3449 | paraon | paraon | firaun | 9888 |
+| 3450 | paratang | paratang | tuduhan | 6166 |
+| 3451 | parati | parati | selalu | 3377 |
+| 3452 | pare | pare | sobat | 1407 |
+| 3453 | parehas | parehas | sama | 3628 |
+| 3454 | pareho | pareho | sama | 700 |
+| 3455 | pares | pares | pasang | 2948 |
+| 3456 | pari | pari | pendeta | 857 |
+| 3457 | parirala | parirala | ungkapan | 5664 |
+| 3458 | paris | paris | paris | 3847 |
+| 3459 | parisukat | parisukat | persegi | 9069 |
+| 3460 | park | park | memarkir | 1890 |
+| 3461 | parke | parke | taman | 6077 |
+| 3462 | parokya | parokya | paroki | 3629 |
+| 3463 | parte | parte | pecahan | 1177 |
+| 3464 | partido | partido | partai | 1340 |
+| 3465 | partisipasyon | partisipasyon | participation | 10508 |
+| 3466 | paruparo | paruparo | kupu-kupu | 16316 |
+| 3467 | parusa | parusa | vonis | 3450 |
+| 3468 | pasa | pasa | bonyok | 2712 |
+| 3469 | pasabog | pasabog | wahyu | 9707 |
+| 3470 | pasahero | pasahero | penumpang | 1563 |
+| 3471 | pasalubong | pasalubong | hadiah | 7411 |
+| 3472 | pasaporte | pasaporte | paspor | 8221 |
+| 3473 | pasaway | pasaway | naughty | 5665 |
+| 3474 | pasayahin | pasayahin | to be made happy | 14004 |
+| 3475 | pascual | pascual | jantan | 4426 |
+| 3476 | pasensiya | pasensiya | sabar | 8647 |
+| 3477 | pasensya | pasensya | kesabaran | 2949 |
+| 3478 | pasilidad | pasilidad | fasilitas | 2833 |
+| 3479 | pasilyo | pasilyo | koridor | 14635 |
+| 3480 | pasimula | pasimula | asal-usul | 5073 |
+| 3481 | pasipiko | pasipiko | lautan | 6618 |
+| 3482 | pasko | pasko | Natal | 1341 |
+| 3483 | paso | paso | luka bakar | 7006 |
+| 3484 | pasok | pasok | admission | 1261 |
+| 3485 | password | password | kata sandi | 4427 |
+| 3486 | pasta | pasta | pasta | 7276 |
+| 3487 | pastol | pastol | shepherd | 5862 |
+| 3488 | pastor | pastor | pendeta | 4353 |
+| 3489 | pastulan | pastulan | pasture | 13557 |
+| 3490 | pasukan | pasukan | jalan masuk | 2834 |
+| 3491 | pasyalan | pasyalan | promenade | 8360 |
+| 3492 | pasyente | pasyente | pasien | 1815 |
+| 3493 | pataasan | pataasan | a competition of height or amount | 27411 |
+| 3494 | patag | patag | datar | 9228 |
+| 3495 | patakaran | patakaran | kebijakan | 904 |
+| 3496 | patalastas | patalastas | iklan | 7812 |
+| 3497 | patapos | patapos | akan | 9891 |
+| 3498 | patas | patas | saham | 3921 |
+| 3499 | patatas | patatas | kentang | 4607 |
+| 3500 | patawad | patawad | maaf | 9562 |
+| 3501 | patay | patay | mati | 500 |
+| 3502 | patayin | patayin | membunuh | 1408 |
+| 3503 | pate | pate | saudara | 999999 |
+| 3504 | pati | pati | juga | 200 |
+| 3505 | patinig | patinig | huruf hidup | 8092 |
+| 3506 | patlang | patlang | lat | 9229 |
+| 3507 | patnubay | patnubay | pemandu | 4697 |
+| 3508 | patnugot | patnugot | editor | 9071 |
+| 3509 | pato | pato | duck | 13342 |
+| 3510 | patok | patok | melompat | 5954 |
+| 3511 | patong | patong | tingkat | 4428 |
+| 3512 | patpat | patpat | batang | 13558 |
+| 3513 | patron | patron | patron saint | 9892 |
+| 3514 | patubig | patubig | irrigation | 12979 |
+| 3515 | patuloy | patuloy | berlanjut | 393 |
+| 3516 | patunay | patunay | pengesahan | 3539 |
+| 3517 | patungkol | patungkol | bakti | 2092 |
+| 3518 | patungo | patungo | terhadap | 752 |
+| 3519 | paul | paul | jantan | 2420 |
+| 3520 | paulit | paulit | eksponen | 1141 |
+| 3521 | paumanhin | paumanhin | maaf | 10024 |
+| 3522 | pauwi | pauwi | cara | 2951 |
+| 3523 | pawa | pawa | semua | 999999 |
+| 3524 | pawis | pawis | keringat | 2041 |
+| 3525 | payag | payag | perjanjian | 7412 |
+| 3526 | payagan | payagan | mengizinkan | 4200 |
+| 3527 | payak | payak | sederhana | 3989 |
+| 3528 | payat | payat | kurus | 3164 |
+| 3529 | payo | payo | advis | 1989 |
+| 3530 | payola | payola | suapan | 999999 |
+| 3531 | payong | payong | payung | 6403 |
+| 3532 | payuhan | payuhan | to be given an advice | 20825 |
+| 3533 | pebrero | pebrero | februari | 1660 |
+| 3534 | pederal | pederal | federal | 7813 |
+| 3535 | pedro | pedro | petrus | 858 |
+| 3536 | peg | peg | cara | 7548 |
+| 3537 | peke | peke | gadungan | 7142 |
+| 3538 | peligro | peligro | danger | 9408 |
+| 3539 | pelikula | pelikula | film | 260 |
+| 3540 | peninsula | peninsula | peninsula | 8792 |
+| 3541 | penoy | penoy | hard-boiled duck egg | 26439 |
+| 3542 | pepe | pepe | vagina | 7008 |
+| 3543 | pera | pera | uang | 223 |
+| 3544 | perez | perez | marga | 5376 |
+| 3545 | perito | perito | ahli | 999999 |
+| 3546 | perlas | perlas | mutiara | 6167 |
+| 3547 | permanente | permanente | permanen | 5558 |
+| 3548 | pero | pero | tetapi | 40 |
+| 3549 | perpekto | perpekto | sempurna | 1438 |
+| 3550 | peru | peru | peru | 9711 |
+| 3551 | peryodiko | peryodiko | newspaper | 17881 |
+| 3552 | peryodista | peryodista | journalist | 22961 |
+| 3553 | pesante | pesante | petani | 999999 |
+| 3554 | pet | pet | pet (animal kept as a companion) | 8951 |
+| 3555 | petalo | petalo | kelopak bunga | 999999 |
+| 3556 | petisyon | petisyon | petisi | 6080 |
+| 3557 | petrolyo | petrolyo | minyak bumi | 5773 |
+| 3558 | petsa | petsa | tanggal | 1661 |
+| 3559 | pi | pi | menamai | 8361 |
+| 3560 | pigil | pigil | act of restraining, withholding, prevention | 7010 |
+| 3561 | piglas | piglas | perlawanan | 999999 |
+| 3562 | pikit | pikit | act of closing the eyes | 8223 |
+| 3563 | pila | pila | antre | 3849 |
+| 3564 | pilak | pilak | perak | 2538 |
+| 3565 | pilar | pilar | menamai | 6893 |
+| 3566 | Pilato | Pilato | pilatus | 7550 |
+| 3567 | pili | pili | memilih | 4203 |
+| 3568 | piliin | piliin | ambil | 2218 |
+| 3569 | piling | piling | side | 1564 |
+| 3570 | pilipina | pilipina | filipina | 7413 |
+| 3571 | pilipinas | pilipinas | filipina | 119 |
+| 3572 | pilipino | pilipino | filipina | 178 |
+| 3573 | pilipit | pilipit | act of twisting or wresting | 27640 |
+| 3574 | pilit | pilit | matang | 1142 |
+| 3575 | pilosopiya | pilosopiya | filsafat | 3630 |
+| 3576 | pilosopo | pilosopo | filsuf | 8652 |
+| 3577 | piloto | piloto | pilot | 9233 |
+| 3578 | pimentel | pimentel | marga | 7814 |
+| 3579 | pinabulaanan | pinabulaanan | complete aspect of pabulaanan | 12216 |
+| 3580 | pinaganda | pinaganda | complete aspect of pagandahin | 24261 |
+| 3581 | pinagmulan | pinagmulan | cause | 1297 |
+| 3582 | pinagtawanan | pinagtawanan | complete aspect of pagtawanan | 14941 |
+| 3583 | pinakamalaki | pinakamalaki | relative superlative degree of malaki | 8508 |
+| 3584 | pinakauna | pinakauna | relative superlative degree of una | 20838 |
+| 3585 | pinalayas | pinalayas | complete aspect of palayasin | 6898 |
+| 3586 | pinanatili | pinanatili | complete aspect of panatilihin | 13129 |
+| 3587 | pinanggalingan | pinanggalingan | narasumber | 4204 |
+| 3588 | pinansiyal | pinansiyal | finansial | 4072 |
+| 3589 | pinay | pinay | filipina | 6285 |
+| 3590 | pinggan | pinggan | piring | 7552 |
+| 3591 | pinirmahan | pinirmahan | complete aspect of pirmahan | 8098 |
+| 3592 | pino | pino | tusam | 6737 |
+| 3593 | pinoy | pinoy | filipina | 786 |
+| 3594 | pinsala | pinsala | kerusakan | 905 |
+| 3595 | pinsan | pinsan | sepupu | 1593 |
+| 3596 | pinta | pinta | act of painting | 22073 |
+| 3597 | pinto | pinto | pintu | 1776 |
+| 3598 | pintor | pintor | painter | 9714 |
+| 3599 | pintu | pintu | pintu | 999999 |
+| 3600 | pintuan | pintuan | pintu | 3541 |
+| 3601 | pintura | pintura | paint | 7144 |
+| 3602 | pinuno | pinuno | pemimpin | 635 |
+| 3603 | pinuntahan | pinuntahan | complete aspect of puntahan | 5379 |
+| 3604 | pinya | pinya | nanas | 10513 |
+| 3605 | piraso | piraso | potong | 1777 |
+| 3606 | pirma | pirma | paraf | 9076 |
+| 3607 | pisan | pisan | menempel | 999999 |
+| 3608 | pisaw | pisaw | panjang | 999999 |
+| 3609 | pisika | pisika | fisika | 8796 |
+| 3610 | pisikal | pisikal | fisik | 1178 |
+| 3611 | piskal | piskal | fiscal | 13131 |
+| 3612 | pisngi | pisngi | pipi | 2141 |
+| 3613 | piso | piso | peso | 1855 |
+| 3614 | pista | pista | pesta | 3166 |
+| 3615 | pistola | pistola | pistol | 999999 |
+| 3616 | pito | pito | tujuh | 5171 |
+| 3617 | piyano | piyano | piano | 999999 |
+| 3618 | piyesa | piyesa | bagian | 9077 |
+| 3619 | plaka | plaka | pelat | 7818 |
+| 3620 | planeta | planeta | planet | 2650 |
+| 3621 | plano | plano | rencana | 682 |
+| 3622 | planta | planta | pabrik | 4142 |
+| 3623 | plastik | plastik | plastik | 3542 |
+| 3624 | plat | plat | datar | 999999 |
+| 3625 | plato | plato | piring | 3454 |
+| 3626 | plaza | plaza | lapangan | 4523 |
+| 3627 | po | po | penanda hormat | 41 |
+| 3628 | pobre | pobre | poor | 24994 |
+| 3629 | pogi | pogi | tampan | 6170 |
+| 3630 | polen | polen | serbuk sari | 999999 |
+| 3631 | polisiya | polisiya | policy | 9897 |
+| 3632 | politeismo | politeismo | politeisme | 999999 |
+| 3633 | politika | politika | politik | 3378 |
+| 3634 | politiko | politiko | politikus | 3242 |
+| 3635 | polo | polo | kutub | 4804 |
+| 3636 | polusyon | polusyon | polusi | 5172 |
+| 3637 | pomelo | pomelo | jeruk bali | 999999 |
+| 3638 | pondo | pondo | dana | 1991 |
+| 3639 | pondohan | pondohan | to fund | 13564 |
+| 3640 | pong | pong | jika | 617 |
+| 3641 | pook | pook | tempat | 2481 |
+| 3642 | poot | poot | kebencian | 8099 |
+| 3643 | popular | popular | populer | 837 |
+| 3644 | popularidad | popularidad | popularitas | 9898 |
+| 3645 | populasyon | populasyon | populasi | 942 |
+| 3646 | por | por | masing-masing | 9715 |
+| 3647 | porke | porke | just because | 10904 |
+| 3648 | porket | porket | just because | 12004 |
+| 3649 | porma | porma | borang | 4356 |
+| 3650 | pormula | pormula | formula | 11591 |
+| 3651 | pormulasyon | pormulasyon | formulation | 26698 |
+| 3652 | porsiyento | porsiyento | persen | 1992 |
+| 3653 | port | port | pelabuhan | 4205 |
+| 3654 | portugal | portugal | portugal | 8953 |
+| 3655 | posibilidad | posibilidad | kemungkinan | 2368 |
+| 3656 | posible | posible | mungkin | 2540 |
+| 3657 | poste | poste | tiang utilitas | 6408 |
+| 3658 | poster | poster | poster | 6409 |
+| 3659 | potensiyal | potensiyal | potential | 10905 |
+| 3660 | praktikal | praktikal | praktis | 2588 |
+| 3661 | prangkisa | prangkisa | franchise | 11464 |
+| 3662 | pranses | pranses | Prancis | 3543 |
+| 3663 | pransiya | pransiya | perancis | 7145 |
+| 3664 | pre | pre | sobat | 1993 |
+| 3665 | premyo | premyo | ganjaran | 4986 |
+| 3666 | prend | prend | teman | 999999 |
+| 3667 | preparasyon | preparasyon | preparation | 12226 |
+| 3668 | presensiya | presensiya | presence | 7280 |
+| 3669 | presidente | presidente | presiden | 1892 |
+| 3670 | presyo | presyo | harga | 883 |
+| 3671 | presyon | presyon | tekanan | 2185 |
+| 3672 | presyur | presyur | pressure | 19392 |
+| 3673 | pribado | pribado | pribadi | 5078 |
+| 3674 | primera | primera | lowest gear in a motor vehicle | 23622 |
+| 3675 | prince | prince | jantan | 3457 |
+| 3676 | princess | princess | betina | 3634 |
+| 3677 | prinsesa | prinsesa | putri | 2142 |
+| 3678 | prinsipe | prinsipe | pangeran | 2838 |
+| 3679 | prinsipyo | prinsipyo | prinsip | 1778 |
+| 3680 | prisma | prisma | prisma | 999999 |
+| 3681 | priyoridad | priyoridad | priority | 22616 |
+| 3682 | probinsiya | probinsiya | propinsi | 2892 |
+| 3683 | probisyon | probisyon | provision | 7417 |
+| 3684 | problema | problema | masalah | 188 |
+| 3685 | produksiyon | produksiyon | produksi | 5174 |
+| 3686 | produkto | produkto | hasil kali | 501 |
+| 3687 | prodyuser | prodyuser | pembuat | 9419 |
+| 3688 | programa | programa | acara | 346 |
+| 3689 | proklamasyon | proklamasyon | proclamation | 10033 |
+| 3690 | propaganda | propaganda | propaganda | 6172 |
+| 3691 | propesiya | propesiya | nubuat | 5469 |
+| 3692 | propesyon | propesyon | profesi | 4987 |
+| 3693 | propeta | propeta | nabi | 1779 |
+| 3694 | proroga | proroga | perpanjangan waktu | 999999 |
+| 3695 | prosa | prosa | prose | 23216 |
+| 3696 | proseso | proseso | proses | 558 |
+| 3697 | prostitusyon | prostitusyon | prostitution | 14644 |
+| 3698 | proteksiyon | proteksiyon | perlindungan | 3991 |
+| 3699 | protestante | protestante | protestan | 9242 |
+| 3700 | protina | protina | protein | 2043 |
+| 3701 | proyekto | proyekto | proyek | 683 |
+| 3702 | prusisyon | prusisyon | ambalan | 7674 |
+| 3703 | prutas | prutas | buah | 1484 |
+| 3704 | pu | pu | sepuluh | 6173 |
+| 3705 | publikasyon | publikasyon | publication | 10331 |
+| 3706 | publiko | publiko | publik | 770 |
+| 3707 | pugad | pugad | sarang | 7283 |
+| 3708 | puhunan | puhunan | investment | 7675 |
+| 3709 | puka | puka | busuk | 999999 |
+| 3710 | puke | puke | tempik | 6410 |
+| 3711 | puki | puki | vagina | 6622 |
+| 3712 | pula | pula | merah | 982 |
+| 3713 | pulbos | pulbos | bubuk | 5668 |
+| 3714 | pulgada | pulgada | inch | 6623 |
+| 3715 | pulis | pulis | polisi | 1343 |
+| 3716 | pulisya | pulisya | polisi | 1941 |
+| 3717 | pulmonya | pulmonya | pneumonia | 14457 |
+| 3718 | pulo | pulo | pulau | 2044 |
+| 3719 | pulong | pulong | pertemuan | 1942 |
+| 3720 | pulot | pulot | perbuatan | 7148 |
+| 3721 | pulso | pulso | pulsa | 9421 |
+| 3722 | pulubi | pulubi | pengemis | 7822 |
+| 3723 | pulutong | pulutong | platoon | 6084 |
+| 3724 | pumanaw | pumanaw | meninggal | 3855 |
+| 3725 | pumasok | pumasok | masuk | 406 |
+| 3726 | pumatay | pumatay | membunuh | 2369 |
+| 3727 | pumayag | pumayag | berjanji | 2423 |
+| 3728 | pumili | pumili | memilih | 2186 |
+| 3729 | pumirma | pumirma | menandatangani | 5470 |
+| 3730 | pumisil | pumisil | peras | 130 |
+| 3731 | pumunta | pumunta | pergi | 347 |
+| 3732 | pumuti | pumuti | belok | 8956 |
+| 3733 | pumutok | pumutok | meletus | 7938 |
+| 3734 | pumutol | pumutol | memotong | 23628 |
+| 3735 | puna | puna | pengamatan | 5176 |
+| 3736 | pundasyon | pundasyon | dasar | 2716 |
+| 3737 | punga | punga | orang Tionghoa | 999999 |
+| 3738 | puno | puno | pohon | 457 |
+| 3739 | punongkahoy | punongkahoy | pohon | 16821 |
+| 3740 | punta | punta | tujuan | 3313 |
+| 3741 | puntahan | puntahan | datang | 2778 |
+| 3742 | puntir | puntir | memutar | 999999 |
+| 3743 | punto | punto | koma | 1085 |
+| 3744 | puntod | puntod | te | 7014 |
+| 3745 | puntos | puntos | poin | 2274 |
+| 3746 | punyeta | punyeta | said in anger | 23631 |
+| 3747 | puri | puri | pujian | 5560 |
+| 3748 | puro | puro | murni | 716 |
+| 3749 | purok | purok | distrik | 9423 |
+| 3750 | pusa | pusa | kucing | 1112 |
+| 3751 | puso | puso | hati | 155 |
+| 3752 | pusod | pusod | pusat | 4886 |
+| 3753 | puson | puson | perut | 4208 |
+| 3754 | pusong | pusong | badut | 2315 |
+| 3755 | puti | puti | putih | 1485 |
+| 3756 | putik | putik | lumpur | 3635 |
+| 3757 | putok | putok | meletus | 5669 |
+| 3758 | putol | putol | perbuatan | 6514 |
+| 3759 | putot | putot | pendek | 999999 |
+| 3760 | putulin | putulin | to be cut | 8655 |
+| 3761 | puwang | puwang | spasi | 3099 |
+| 3762 | puwede | puwede | boleh | 5670 |
+| 3763 | puwego | puwego | api | 999999 |
+| 3764 | puwersa | puwersa | gaya | 2316 |
+| 3765 | puwesto | puwesto | memasarkan | 1708 |
+| 3766 | puwit | puwit | bokong | 4076 |
+| 3767 | pwet | pwet | bokong | 2717 |
+| 3768 | qatar | qatar | qatar | 7151 |
+| 3769 | que | que | bahasa china | 7825 |
+| 3770 | quezon | quezon | marga | 684 |
+| 3771 | quirino | quirino | marga | 7418 |
+| 3772 | qur'an | qur'an | al-qur'an | 5671 |
+| 3773 | ra | ra | menamai | 3696 |
+| 3774 | radikal | radikal | radical | 8232 |
+| 3775 | radyo | radyo | radio | 2143 |
+| 3776 | rafael | rafael | jantan | 4704 |
+| 3777 | ramon | ramon | jantan | 3167 |
+| 3778 | ramos | ramos | marga | 2956 |
+| 3779 | ranggo | ranggo | kelas | 5561 |
+| 3780 | raso | raso | satin | 999999 |
+| 3781 | rason | rason | alasan | 2893 |
+| 3782 | rasyon | rasyon | ration | 27194 |
+| 3783 | raw | raw | mereka | 717 |
+| 3784 | reaksiyon | reaksiyon | reaction | 2780 |
+| 3785 | reaksyon | reaksyon | reaksi | 2718 |
+| 3786 | real | real | benar | 963 |
+| 3787 | realidad | realidad | kenyataan | 4612 |
+| 3788 | rebelde | rebelde | defaulter | 4434 |
+| 3789 | rebelyon | rebelyon | pemberontakan | 8800 |
+| 3790 | rebolusyon | rebolusyon | revolusi | 3697 |
+| 3791 | rebulto | rebulto | statue | 9080 |
+| 3792 | recto | recto | marga | 6175 |
+| 3793 | ref | ref | kulkas | 7826 |
+| 3794 | regalo | regalo | hadiah | 1522 |
+| 3795 | regular | regular | beraturan | 906 |
+| 3796 | regulasyon | regulasyon | peraturan | 4078 |
+| 3797 | rehabilitasyon | rehabilitasyon | rehabilitasi | 7153 |
+| 3798 | rehimen | rehimen | rezim | 6085 |
+| 3799 | rehiyon | rehiyon | wilayah | 788 |
+| 3800 | reklamo | reklamo | berkeberatan | 2317 |
+| 3801 | rekomendasyon | rekomendasyon | rekomendasi | 7154 |
+| 3802 | rekord | rekord | phonograph record | 6626 |
+| 3803 | rektor | rektor | rektor | 999999 |
+| 3804 | relasyon | relasyon | hubungan | 364 |
+| 3805 | relihiyon | relihiyon | agama | 754 |
+| 3806 | relihiyoso | relihiyoso | religious | 6742 |
+| 3807 | relo | relo | jam | 5562 |
+| 3808 | rentas | rentas | pendapatan pemerintah | 999999 |
+| 3809 | representasyon | representasyon | representative | 7941 |
+| 3810 | republika | republika | republik | 2093 |
+| 3811 | republikano | republikano | republican | 20231 |
+| 3812 | reputasyon | reputasyon | reputation | 4888 |
+| 3813 | resibo | resibo | kuitansi | 5178 |
+| 3814 | residente | residente | penduduk | 1857 |
+| 3815 | resolusyon | resolusyon | resolusi | 4359 |
+| 3816 | respeto | respeto | penghormatan | 2187 |
+| 3817 | respondente | respondente | responden | 999999 |
+| 3818 | responsable | responsable | bertanggung jawab | 3244 |
+| 3819 | responsibilidad | responsibilidad | tanggung jawab | 2894 |
+| 3820 | restawran | restawran | restoran | 6743 |
+| 3821 | restoran | restoran | restaurant | 18605 |
+| 3822 | resulta | resulta | hasil | 427 |
+| 3823 | retorika | retorika | rhetoric | 8524 |
+| 3824 | reyes | reyes | marga | 1858 |
+| 3825 | reyna | reyna | ratu | 1058 |
+| 3826 | ricardo | ricardo | jantan | 4527 |
+| 3827 | ricky | ricky | jantan | 5388 |
+| 3828 | riles | riles | jalan rel | 5781 |
+| 3829 | rin | rin | juga | 28 |
+| 3830 | ringgit | ringgit | ringgit | 999999 |
+| 3831 | rini | rini | di sini | 999999 |
+| 3832 | ritmo | ritmo | ritme | 8959 |
+| 3833 | rito | rito | sini | 365 |
+| 3834 | ritwal | ritwal | ritual | 4988 |
+| 3835 | rizal | rizal | marga | 585 |
+| 3836 | roberto | roberto | jantan | 9901 |
+| 3837 | robot | robot | robot | 5389 |
+| 3838 | rodrigo | rodrigo | jantan | 2221 |
+| 3839 | rodriguez | rodriguez | marga | 5285 |
+| 3840 | rogelio | rogelio | jantan | 5782 |
+| 3841 | roma | roma | roma | 1237 |
+| 3842 | Romano | Romano | romawi | 2781 |
+| 3843 | rombo | rombo | belah ketupat | 999999 |
+| 3844 | romero | romero | rosemary | 8526 |
+| 3845 | roon | roon | di sana | 2651 |
+| 3846 | ropero | ropero | keranjang cucian | 999999 |
+| 3847 | rosa | rosa | betina | 3102 |
+| 3848 | rosales | rosales | marga | 8237 |
+| 3849 | rosas | rosas | merah muda | 3992 |
+| 3850 | rose | rose | betina | 3460 |
+| 3851 | roxas | roxas | marga | 3103 |
+| 3852 | ruler | ruler | ruler (tool) | 16340 |
+| 3853 | rumor | rumor | rumor | 28573 |
+| 3854 | rurok | rurok | koma | 9425 |
+| 3855 | ruso | ruso | rusia | 7560 |
+| 3856 | rusya | rusya | Rusia | 5564 |
+| 3857 | ruta | ruta | relasi | 2589 |
+| 3858 | ruth | ruth | rut | 9720 |
+| 3859 | sa | sa | di | 1 |
+| 3860 | saan | saan | mana | 61 |
+| 3861 | sabado | sabado | Sabtu | 1302 |
+| 3862 | sabaw | sabaw | sup | 2896 |
+| 3863 | sabay | sabay | bersamaan | 380 |
+| 3864 | sabi | sabi | pepatah | 120 |
+| 3865 | sabihan | sabihan | memberitahu | 6413 |
+| 3866 | sabihin | sabihin | katakan | 128 |
+| 3867 | sabik | sabik | panjang | 5180 |
+| 3868 | sabikin | sabikin | bersemangat | 999999 |
+| 3869 | sabog | sabog | ledakan | 12993 |
+| 3870 | sabon | sabon | sabun | 5565 |
+| 3871 | sadya | sadya | sengaja | 6414 |
+| 3872 | sagad | sagad | lewat | 5783 |
+| 3873 | sagana | sagana | kaya | 6744 |
+| 3874 | saging | saging | pisang | 2898 |
+| 3875 | sagisag | sagisag | lambang | 5474 |
+| 3876 | saglit | saglit | saat | 2095 |
+| 3877 | sagot | sagot | jawaban | 300 |
+| 3878 | sagubang | sagubang | kecil | 999999 |
+| 3879 | sagutin | sagutin | liabilities | 1893 |
+| 3880 | sahig | sahig | lantai | 3035 |
+| 3881 | sahod | sahod | gaji | 2047 |
+| 3882 | said | said | segala sesuatu | 4990 |
+| 3883 | saka | saka | dan | 532 |
+| 3884 | sakahan | sakahan | ladang | 6521 |
+| 3885 | sakali | sakali | kesempatan | 3036 |
+| 3886 | sakay | sakay | pasasir | 4437 |
+| 3887 | sakit | sakit | sakit | 135 |
+| 3888 | saklaw | saklaw | ranah | 1894 |
+| 3889 | saklolo | saklolo | tolong | 13360 |
+| 3890 | sako | sako | karung | 6087 |
+| 3891 | sakon | sakon | tokek | 999999 |
+| 3892 | sakong | sakong | tumit | 8106 |
+| 3893 | sakop | sakop | pekerjaan | 1595 |
+| 3894 | sakripisyo | sakripisyo | pengorbanan | 7680 |
+| 3895 | saksak | saksak | tikam | 9721 |
+| 3896 | saksi | saksi | saksi yehuwa | 2590 |
+| 3897 | saktan | saktan | melukai | 3548 |
+| 3898 | sakto | sakto | exact | 4528 |
+| 3899 | sakuna | sakuna | kecelakaan | 3315 |
+| 3900 | sala | sala | patahan | 1710 |
+| 3901 | salabat | salabat | ginger tea | 28223 |
+| 3902 | salagubang | salagubang | june beetle | 19997 |
+| 3903 | salamat | salamat | terima kasih | 348 |
+| 3904 | salamin | salamin | cermin | 1895 |
+| 3905 | salang | salang | ada | 9722 |
+| 3906 | salapi | salapi | uang | 1896 |
+| 3907 | salara | salara | salad | 999999 |
+| 3908 | salarin | salarin | kriminal | 9426 |
+| 3909 | salat | salat | buruk | 9723 |
+| 3910 | salawal | salawal | celana | 11799 |
+| 3911 | salawikain | salawikain | peribahasa | 6906 |
+| 3912 | salaysay | salaysay | cerita | 2483 |
+| 3913 | salazar | salazar | marga | 9903 |
+| 3914 | sales | sales | marga | 5475 |
+| 3915 | saligan | saligan | barang | 6415 |
+| 3916 | salik | salik | faktor | 3698 |
+| 3917 | salin | salin | terjemahan | 2839 |
+| 3918 | saling | saling | cahaya | 8527 |
+| 3919 | salinlahi | salinlahi | generasi | 8370 |
+| 3920 | salita | salita | kata | 255 |
+| 3921 | sally | sally | betina | 8808 |
+| 3922 | salmo | salmo | mazmur | 7562 |
+| 3923 | salo | salo | bantalan | 9252 |
+| 3924 | saloobin | saloobin | mental | 5081 |
+| 3925 | salot | salot | wabah | 4438 |
+| 3926 | saludo | saludo | hormat | 7285 |
+| 3927 | salungat | salungat | bukan | 4707 |
+| 3928 | salvador | salvador | jantan | 4145 |
+| 3929 | sam | sam | jantan | 2048 |
+| 3930 | sama | sama | bersama | 586 |
+| 3931 | samahan | samahan | perkumpulan | 984 |
+| 3932 | samantala | samantala | sementara | 1179 |
+| 3933 | samat | samat | daun sirih | 999999 |
+| 3934 | sambayanan | sambayanan | masyarakat | 9575 |
+| 3935 | sampal | sampal | tamparan | 9428 |
+| 3936 | sampalin | sampalin | to slap | 22232 |
+| 3937 | sampol | sampol | sample | 18616 |
+| 3938 | sampu | sampu | sepuluh | 4809 |
+| 3939 | samson | samson | marga | 6522 |
+| 3940 | samuel | samuel | samuel | 4360 |
+| 3941 | sana | sana | di sana | 147 |
+| 3942 | sanay | sanay | teradaptasi | 1817 |
+| 3943 | sanaysay | sanaysay | esai | 2542 |
+| 3944 | sanchez | sanchez | marga | 5871 |
+| 3945 | sandali | sandali | sandal | 1180 |
+| 3946 | sandalo | sandalo | cendana | 999999 |
+| 3947 | sandata | sandata | senjata | 2592 |
+| 3948 | sando | sando | singlet | 7945 |
+| 3949 | sanga | sanga | dahan | 3462 |
+| 3950 | sangay | sangay | fakultas | 2719 |
+| 3951 | sanggol | sanggol | bayi | 1145 |
+| 3952 | sanggunian | sanggunian | dewan | 3105 |
+| 3953 | sangkap | sangkap | kimia | 964 |
+| 3954 | sangkatauhan | sangkatauhan | sama | 2096 |
+| 3955 | sangkla | sangkla | menimbang | 999999 |
+| 3956 | sangkot | sangkot | implikasi | 4210 |
+| 3957 | sanglaan | sanglaan | pasar | 999999 |
+| 3958 | sanhi | sanhi | sebab | 334 |
+| 3959 | sanlibutan | sanlibutan | galaksi | 5963 |
+| 3960 | sansinukob | sansinukob | alam semesta | 4286 |
+| 3961 | santa | santa | hak kebendaan | 2144 |
+| 3962 | santiago | santiago | yakobus | 2485 |
+| 3963 | santo | santo | santo | 1059 |
+| 3964 | santos | santos | kristen | 1208 |
+| 3965 | sapa | sapa | anak sungai | 7421 |
+| 3966 | sapagkat | sapagkat | untuk | 481 |
+| 3967 | sapang | sapang | sapan (biancaea sappan) | 29310 |
+| 3968 | sapat | sapat | cukup | 521 |
+| 3969 | sapatos | sapatos | sepatu | 1737 |
+| 3970 | sapilitan | sapilitan | forsa | 9085 |
+| 3971 | sapin | sapin | paking | 9576 |
+| 3972 | sara | sara | tutup | 5477 |
+| 3973 | sarado | sarado | tertutup | 4287 |
+| 3974 | sarah | sarah | betina | 1897 |
+| 3975 | sarap | sarap | lezat | 407 |
+| 3976 | sarhento | sarhento | sergeant | 24285 |
+| 3977 | sari | sari | spesies | 2222 |
+| 3978 | sarili | sarili | sendiri | 110 |
+| 3979 | sariwa | sariwa | hijau | 8371 |
+| 3980 | sasakyan | sasakyan | kendaraan | 1146 |
+| 3981 | sasama | sasama | sesama | 5566 |
+| 3982 | saserdote | saserdote | imam | 2958 |
+| 3983 | sashimi | sashimi | sashimi | 999999 |
+| 3984 | Satanas | Satanas | Iblis | 5478 |
+| 3985 | satin | satin | satin | 8529 |
+| 3986 | saudi | saudi | tanda elipsis | 2783 |
+| 3987 | sawa | sawa | piton | 5391 |
+| 3988 | sawang | sawang | perspektif | 6747 |
+| 3989 | sawing | sawing | kecil | 28578 |
+| 3990 | saya | saya | kebahagiaan | 1209 |
+| 3991 | sayang | sayang | payah | 1664 |
+| 3992 | sayaw | sayaw | tari | 1412 |
+| 3993 | sayo | sayo | saya | 686 |
+| 3994 | saysay | saysay | bobot | 6629 |
+| 3995 | sean | sean | jantan | 9725 |
+| 3996 | see | see | bahasa china | 1945 |
+| 3997 | segundo | segundo | saat | 3038 |
+| 3998 | seguridad | seguridad | keamanan | 1946 |
+| 3999 | seguro | seguro | insurance | 8811 |
+| 4000 | seis | seis | enam | 999999 |
+| 4001 | sekreto | sekreto | secret | 12562 |
+| 4002 | seksiyon | seksiyon | section | 8963 |
+| 4003 | seksuwal | seksuwal | sexual | 8660 |
+| 4004 | sekta | sekta | sekte | 8964 |
+| 4005 | sekular | sekular | secular | 14034 |
+| 4006 | selena | selena | betina | 7288 |
+| 4007 | selos | selos | cemburu | 8661 |
+| 4008 | selula | selula | sel | 4147 |
+| 4009 | sementeryo | sementeryo | pusara | 5567 |
+| 4010 | semento | semento | semen | 7946 |
+| 4011 | seminaryo | seminaryo | seminary | 8813 |
+| 4012 | senado | senado | senat | 1238 |
+| 4013 | senador | senador | senator | 965 |
+| 4014 | sensitibo | sensitibo | easily affected | 7424 |
+| 4015 | sentimo | sentimo | sen | 16349 |
+| 4016 | sentral | sentral | sentral | 4710 |
+| 4017 | sentro | sentro | pusat | 1596 |
+| 4018 | serbesa | serbesa | bir | 7289 |
+| 4019 | serbi | serbi | servis | 999999 |
+| 4020 | serbisyo | serbisyo | layanan | 428 |
+| 4021 | seremonya | seremonya | upacara | 4890 |
+| 4022 | sermon | sermon | moral lecture | 4810 |
+| 4023 | sertipikasyon | sertipikasyon | certification | 12997 |
+| 4024 | serye | serye | cerbung | 907 |
+| 4025 | seryoso | seryoso | serius | 2223 |
+| 4026 | sesyon | sesyon | session | 5082 |
+| 4027 | setenta | setenta | tujuh puluh | 999999 |
+| 4028 | setyembre | setyembre | september | 1666 |
+| 4029 | shabu | shabu | metamfetamin | 5181 |
+| 4030 | shahada | shahada | syahadat | 999999 |
+| 4031 | sharon | sharon | bungkus makanan | 4439 |
+| 4032 | si | si | penanda nama | 14 |
+| 4033 | sia | sia | bahasa china | 9254 |
+| 4034 | sibat | sibat | harpoon | 7833 |
+| 4035 | sibil | sibil | beradab | 3701 |
+| 4036 | sibilisasyon | sibilisasyon | civilization | 7947 |
+| 4037 | sibilyan | sibilyan | madani | 5676 |
+| 4038 | sibuyas | sibuyas | bawang | 4712 |
+| 4039 | sigarilyo | sigarilyo | rokok | 8662 |
+| 4040 | sigaro | sigaro | cerutu | 999999 |
+| 4041 | sigaw | sigaw | berteriak | 1998 |
+| 4042 | sige | sige | baiklah | 966 |
+| 4043 | siglo | siglo | abad | 1305 |
+| 4044 | sigurado | sigurado | yakin | 1344 |
+| 4045 | siguro | siguro | mungkin | 245 |
+| 4046 | siid | siid | kecil | 999999 |
+| 4047 | siit | siit | kecil | 999999 |
+| 4048 | sikap | sikap | upaya | 9907 |
+| 4049 | sikat | sikat | bangkit | 601 |
+| 4050 | sikip | sikip | antariksa | 9255 |
+| 4051 | sikmura | sikmura | lambung | 8111 |
+| 4052 | siko | siko | saudara | 6750 |
+| 4053 | sikologo | sikologo | psychologist | 28582 |
+| 4054 | sikolohiya | sikolohiya | psikologi | 8112 |
+| 4055 | sikreto | sikreto | rahasia | 5569 |
+| 4056 | sila | sila | mereka | 38 |
+| 4057 | silang | silang | silang | 276 |
+| 4058 | silangan | silangan | timur | 1264 |
+| 4059 | silbi | silbi | berguna | 4081 |
+| 4060 | sili | sili | cabai | 5289 |
+| 4061 | silid | silid | kamar | 1061 |
+| 4062 | silya | silya | kursi | 12234 |
+| 4063 | silyo | silyo | kursi | 999999 |
+| 4064 | sim | sim | sim card | 6295 |
+| 4065 | simbahan | simbahan | gereja | 349 |
+| 4066 | simon | simon | simon | 3702 |
+| 4067 | simple | simple | mudah | 908 |
+| 4068 | simula | simula | mulai | 311 |
+| 4069 | simulain | simulain | prinsip | 8816 |
+| 4070 | simulan | simulan | mulai | 1900 |
+| 4071 | sin | sin | marga | 6180 |
+| 4072 | sina | sina | bentuk jamak | 292 |
+| 4073 | sinabunutan | sinabunutan | complete aspect of sabunutan | 27224 |
+| 4074 | sinag | sinag | balok | 2720 |
+| 4075 | sinagoga | sinagoga | sinagoge | 8663 |
+| 4076 | sinakyan | sinakyan | complete aspect of sakyan | 12235 |
+| 4077 | sinamay | sinamay | kain abaka | 999999 |
+| 4078 | sinapupunan | sinapupunan | rahim | 6090 |
+| 4079 | sine | sine | film | 4441 |
+| 4080 | sinehan | sinehan | bioskop | 2721 |
+| 4081 | singaw | singaw | asap | 2789 |
+| 4082 | singil | singil | koleksi | 7290 |
+| 4083 | singit | singit | groin | 6091 |
+| 4084 | singko | singko | lima | 11274 |
+| 4085 | singsing | singsing | cincin | 4531 |
+| 4086 | sining | sining | seni | 1181 |
+| 4087 | sink | sink | seng | 9086 |
+| 4088 | sino | sino | siapa | 162 |
+| 4089 | sintomas | sintomas | gejala | 789 |
+| 4090 | sinturon | sinturon | sabuk | 8666 |
+| 4091 | sinuman | sinuman | siapa pun | 3861 |
+| 4092 | sinungaling | sinungaling | pembohong | 5083 |
+| 4093 | sipag | sipag | bekerja | 6525 |
+| 4094 | sipi | sipi | eksemplar | 5967 |
+| 4095 | sipon | sipon | flu | 4715 |
+| 4096 | sira | sira | rusak | 2318 |
+| 4097 | siraan | siraan | punya | 9088 |
+| 4098 | sirain | sirain | patah | 4083 |
+| 4099 | sirena | sirena | putri duyung | 8533 |
+| 4100 | sirkulasyon | sirkulasyon | peredaran | 6417 |
+| 4101 | sisi | sisi | hardik | 9258 |
+| 4102 | sisidlan | sisidlan | tertutup | 7291 |
+| 4103 | sisihin | sisihin | menyalahkan | 5480 |
+| 4104 | sisiw | sisiw | anak ayam | 8244 |
+| 4105 | sison | sison | marga | 7683 |
+| 4106 | sistema | sistema | sistem | 458 |
+| 4107 | sistematiko | sistematiko | systematic | 25329 |
+| 4108 | sitwasyon | sitwasyon | situasi | 909 |
+| 4109 | siya | siya | dia | 19 |
+| 4110 | siyam | siyam | sembilan | 1819 |
+| 4111 | siyempre | siyempre | tentu saja | 2428 |
+| 4112 | siyensiya | siyensiya | sains | 9580 |
+| 4113 | siyentipiko | siyentipiko | ilmuwan | 3862 |
+| 4114 | siyentista | siyentista | scientist | 25046 |
+| 4115 | siyete | siyete | tujuh | 21882 |
+| 4116 | siyudad | siyudad | kota | 2373 |
+| 4117 | smith | smith | marga | 6754 |
+| 4118 | so | so | jadi | 277 |
+| 4119 | soberano | soberano | sovereign | 10918 |
+| 4120 | soberanya | soberanya | kedaulatan | 9260 |
+| 4121 | sobra | sobra | terlalu | 702 |
+| 4122 | sobrang | sobrang | sangat | 250 |
+| 4123 | software | software | perangkat lunak | 1211 |
+| 4124 | solo | solo | alone | 1629 |
+| 4125 | solusyon | solusyon | solusi | 1598 |
+| 4126 | sombrero | sombrero | topi | 18641 |
+| 4127 | son | son | marga | 5395 |
+| 4128 | sona | sona | kawasan | 3994 |
+| 4129 | soon | soon | bahasa china | 7684 |
+| 4130 | sori | sori | expresses regret, remorse, or sorrow: sorry | 16850 |
+| 4131 | soriano | soriano | marga | 4085 |
+| 4132 | sorpresa | sorpresa | surprise (something unexpected) | 7427 |
+| 4133 | sorsogon | sorsogon | sorsogon | 5969 |
+| 4134 | sosyal | sosyal | ramah | 5085 |
+| 4135 | sosyedad | sosyedad | society | 28249 |
+| 4136 | sotto | sotto | marga | 3551 |
+| 4137 | stella | stella | betina | 6635 |
+| 4138 | stroke | stroke | strok | 5184 |
+| 4139 | subalit | subalit | namun | 336 |
+| 4140 | subasta | subasta | lelang | 999999 |
+| 4141 | subo | subo | jumlah | 7019 |
+| 4142 | subok | subok | ujian | 7567 |
+| 4143 | subukan | subukan | mencoba | 1378 |
+| 4144 | sugat | sugat | luka | 2320 |
+| 4145 | sugnay | sugnay | clause | 9261 |
+| 4146 | sugo | sugo | duta | 4717 |
+| 4147 | sugod | sugod | serang | 15880 |
+| 4148 | suhulan | suhulan | to bribe | 29344 |
+| 4149 | suka | suka | cuka | 4533 |
+| 4150 | sukat | sukat | ukuran | 820 |
+| 4151 | sukdulan | sukdulan | orgasme | 8537 |
+| 4152 | suki | suki | beraturan | 9262 |
+| 4153 | sulat | sulat | surat | 1012 |
+| 4154 | sulatin | sulatin | catat | 5787 |
+| 4155 | suliranin | suliranin | problem | 1569 |
+| 4156 | sulit | sulit | bobot | 4292 |
+| 4157 | sulok | sulok | sudut | 2903 |
+| 4158 | sultan | sultan | sultan | 5572 |
+| 4159 | sulu | sulu | kepulauan | 6638 |
+| 4160 | sulyap | sulyap | sideglance | 7835 |
+| 4161 | sumabay | sumabay | mulai | 7166 |
+| 4162 | sumabog | sumabog | meletus | 4535 |
+| 4163 | sumagot | sumagot | menjawab | 967 |
+| 4164 | sumailalim | sumailalim | bawah | 3386 |
+| 4165 | sumakay | sumakay | panel | 3387 |
+| 4166 | sumakit | sumakit | menjadi | 7020 |
+| 4167 | sumaksak | sumaksak | tusuk | 116 |
+| 4168 | sumama | sumama | ikut | 1670 |
+| 4169 | sumangguni | sumangguni | mencari | 6757 |
+| 4170 | sumayaw | sumayaw | menari | 6299 |
+| 4171 | sumigaw | sumigaw | berteriak | 2959 |
+| 4172 | sumikat | sumikat | bangkit | 3705 |
+| 4173 | sumipsip | sumipsip | menghisap | 17352 |
+| 4174 | summer | summer | betina | 1212 |
+| 4175 | sumobra | sumobra | to exceed | 14297 |
+| 4176 | sumpa | sumpa | kutuk | 3706 |
+| 4177 | sumuka | sumuka | muntah | 13380 |
+| 4178 | sumuko | sumuko | menyerah | 2544 |
+| 4179 | sumulat | sumulat | menulis | 1671 |
+| 4180 | sumulong | sumulong | marga | 8539 |
+| 4181 | sumunod | sumunod | mengikuti | 533 |
+| 4182 | sun | sun | bahasa china | 3707 |
+| 4183 | sundalo | sundalo | tentara | 1115 |
+| 4184 | sundan | sundan | mengejar | 5189 |
+| 4185 | sundang | sundang | pendek | 25057 |
+| 4186 | sundin | sundin | apa | 2145 |
+| 4187 | sungay | sungay | tanduk | 5573 |
+| 4188 | sunod | sunod | berikutnya | 494 |
+| 4189 | sunog | sunog | kebakaran | 2001 |
+| 4190 | suntok | suntok | pukulan | 7168 |
+| 4191 | sunugin | sunugin | luka bakar | 8118 |
+| 4192 | suot | suot | pakaian | 862 |
+| 4193 | superintendente | superintendente | pengawas | 999999 |
+| 4194 | suplay | suplay | pasokan | 3864 |
+| 4195 | supling | supling | anakan | 7021 |
+| 4196 | suporta | suporta | penyangga | 910 |
+| 4197 | suportado | suportado | supported financially | 4362 |
+| 4198 | suportahan | suportahan | mendukung | 2429 |
+| 4199 | supot | supot | tas | 6915 |
+| 4200 | sur | sur | selatan | 2596 |
+| 4201 | sura | sura | sura (chapter of the qur'an) | 15882 |
+| 4202 | surigao | surigao | kota | 8249 |
+| 4203 | susi | susi | kunci | 3467 |
+| 4204 | suso | suso | payudara | 1948 |
+| 4205 | suspende | suspende | penangguhan | 999999 |
+| 4206 | susunod | susunod | berikutnya | 337 |
+| 4207 | suweldo | suweldo | gaji | 8968 |
+| 4208 | suwero | suwero | panjang | 21902 |
+| 4209 | swak | swak | adjustar | 6530 |
+| 4210 | swastika | swastika | swastika | 999999 |
+| 4211 | sy | sy | bahasa china | 7838 |
+| 4212 | syota | syota | pacar | 9436 |
+| 4213 | ta | ta | menamai | 3170 |
+| 4214 | taas | taas | tinggi | 636 |
+| 4215 | taasan | taasan | tinggi | 8969 |
+| 4216 | taba | taba | lemak | 718 |
+| 4217 | tabak | tabak | pedang | 6302 |
+| 4218 | tabako | tabako | tembakau | 8540 |
+| 4219 | tabi | tabi | sebelah | 731 |
+| 4220 | tabing | tabing | menayangkan | 3865 |
+| 4221 | tadhana | tadhana | nasib | 3711 |
+| 4222 | tae | tae | tahi | 4813 |
+| 4223 | taga | taga | tebasan | 307 |
+| 4224 | tagahanga | tagahanga | penyuka | 2321 |
+| 4225 | tagal | tagal | panjang | 1032 |
+| 4226 | tagalog | tagalog | uji darah | 372 |
+| 4227 | tagapagligtas | tagapagligtas | juruselamat | 4996 |
+| 4228 | tagapagmana | tagapagmana | pewaris | 8251 |
+| 4229 | tagapagsalita | tagapagsalita | spokesperson | 4086 |
+| 4230 | tagapagturo | tagapagturo | guru | 7952 |
+| 4231 | tagapakinig | tagapakinig | pendengar | 8378 |
+| 4232 | tagapamahala | tagapamahala | komisaris | 4537 |
+| 4233 | tagapangasiwa | tagapangasiwa | administrator | 5878 |
+| 4234 | tagapangulo | tagapangulo | ketua | 7172 |
+| 4235 | tagapayo | tagapayo | konselor | 6762 |
+| 4236 | tagasuporta | tagasuporta | supporter | 6917 |
+| 4237 | tagaytay | tagaytay | pegunungan | 7293 |
+| 4238 | tagiliran | tagiliran | badan | 8252 |
+| 4239 | taglamig | taglamig | musim dingin | 3556 |
+| 4240 | taglay | taglay | kerasukan | 3557 |
+| 4241 | tago | tago | rahasia | 9735 |
+| 4242 | tagpo | tagpo | pertemuan | 5190 |
+| 4243 | tagpuan | tagpuan | pertemuan | 6092 |
+| 4244 | tagsibol | tagsibol | musim semi | 6423 |
+| 4245 | taguan | taguan | bersurukan | 9437 |
+| 4246 | tagubilin | tagubilin | advis | 5879 |
+| 4247 | tagumpay | tagumpay | kemenangan | 771 |
+| 4248 | tahan | tahan | tahan | 21907 |
+| 4249 | tahanan | tahanan | rumah | 502 |
+| 4250 | tahas | tahas | menempa | 999999 |
+| 4251 | tahimik | tahimik | diam | 1013 |
+| 4252 | tainga | tainga | telinga | 3866 |
+| 4253 | taiwan | taiwan | taiwan | 2843 |
+| 4254 | taka | taka | perasaan | 7688 |
+| 4255 | takap | takap | panjang | 999999 |
+| 4256 | takas | takas | kabur | 7173 |
+| 4257 | takbir | takbir | takbir | 999999 |
+| 4258 | takbo | takbo | lari | 1738 |
+| 4259 | takbuhan | takbuhan | running competition | 9911 |
+| 4260 | takdang | takdang | bukan | 4214 |
+| 4261 | takilya | takilya | kotak | 7174 |
+| 4262 | taking | taking | boy | 15888 |
+| 4263 | takip | takip | tutup | 2488 |
+| 4264 | takong | takong | heel (of a shoe, boot, etc.) | 16363 |
+| 4265 | takot | takot | takut | 419 |
+| 4266 | takpan | takpan | menutup | 7431 |
+| 4267 | taktika | taktika | tactics | 9736 |
+| 4268 | tala | tala | bintang | 2277 |
+| 4269 | talaan | talaan | list | 2228 |
+| 4270 | talaga | talaga | sungguh | 104 |
+| 4271 | talagang | talagang | sangat | 216 |
+| 4272 | talahanayan | talahanayan | tabel | 3867 |
+| 4273 | talahib | talahib | kans grass (saccharum spontaneum) | 22665 |
+| 4274 | talakayan | talakayan | diskusi | 4294 |
+| 4275 | talakdan | talakdan | menggoda | 999999 |
+| 4276 | talamak | talamak | serius | 8971 |
+| 4277 | talambuhay | talambuhay | biografi | 4893 |
+| 4278 | talampakan | talampakan | kaki | 3558 |
+| 4279 | talata | talata | paragraph | 2278 |
+| 4280 | talbos | talbos | hijau | 999999 |
+| 4281 | talento | talento | bakat | 2844 |
+| 4282 | tali | tali | tali | 6531 |
+| 4283 | talikuran | talikuran | belakang | 7294 |
+| 4284 | talim | talim | bilah | 8824 |
+| 4285 | taling | taling | mole | 24540 |
+| 4286 | talinghaga | talinghaga | alegori | 9438 |
+| 4287 | talino | talino | kecerdasan | 3639 |
+| 4288 | taliwas | taliwas | pola | 4622 |
+| 4289 | talo | talo | tersesat | 3926 |
+| 4290 | talon | talon | meloncat | 5678 |
+| 4291 | talong | talong | terung | 9092 |
+| 4292 | taludtod | taludtod | baris | 4623 |
+| 4293 | talumpati | talumpati | pidato | 3247 |
+| 4294 | talunin | talunin | mengalahkan | 4814 |
+| 4295 | tama | tama | betul | 261 |
+| 4296 | tamaan | tamaan | tembak | 8379 |
+| 4297 | tamad | tamad | malas | 3248 |
+| 4298 | tambakan | tambakan | dumping place (as of garbage, etc.) | 15429 |
+| 4299 | tambakol | tambakol | besar | 999999 |
+| 4300 | tambalan | tambalan | kata majemuk | 5483 |
+| 4301 | tambay | tambay | orang | 4815 |
+| 4302 | tambayan | tambayan | tongkrongan | 8380 |
+| 4303 | Tamil | Tamil | bahasa tamil | 24311 |
+| 4304 | tamis | tamis | manis | 6093 |
+| 4305 | tamod | tamod | sperma | 1739 |
+| 4306 | tampok | tampok | kata dasar | 1240 |
+| 4307 | tan | tan | bahasa china | 3318 |
+| 4308 | tanaw | tanaw | jarak | 4444 |
+| 4309 | tanawin | tanawin | visual | 2598 |
+| 4310 | tanda | tanda | giliran | 1524 |
+| 4311 | tandaan | tandaan | ingat | 863 |
+| 4312 | tandang | tandang | jago | 4718 |
+| 4313 | tanga | tanga | bodoh | 2545 |
+| 4314 | tanggapan | tanggapan | kantor | 1379 |
+| 4315 | tanggapin | tanggapin | menerima | 821 |
+| 4316 | tanghalan | tanghalan | pameran | 3319 |
+| 4317 | tanghali | tanghali | siang | 3559 |
+| 4318 | tanghalian | tanghalian | makan siang | 5294 |
+| 4319 | tangi | tangi | sol | 3560 |
+| 4320 | tangkad | tangkad | tinggi | 6763 |
+| 4321 | tangke | tangke | tangki | 5484 |
+| 4322 | taniman | taniman | tanam | 8255 |
+| 4323 | tanod | tanod | garda | 7295 |
+| 4324 | tanong | tanong | pertanyaan | 238 |
+| 4325 | tanso | tanso | tembaga | 3249 |
+| 4326 | tanungin | tanungin | minta | 1672 |
+| 4327 | tanyag | tanyag | populer | 2655 |
+| 4328 | tao | tao | orang | 35 |
+| 4329 | taon | taon | tahun | 73 |
+| 4330 | taong | taong | orang | 23716 |
+| 4331 | taos | taos | bawah | 5971 |
+| 4332 | tapang | tapang | berani | 3388 |
+| 4333 | tapat | tapat | setia | 911 |
+| 4334 | tapeta | tapeta | tafeta | 999999 |
+| 4335 | taping | taping | pes | 2724 |
+| 4336 | tapos | tapos | selesai | 211 |
+| 4337 | tapusin | tapusin | selesaikan | 2375 |
+| 4338 | tara | tara | ayo | 6095 |
+| 4339 | tarp | tarp | terpal | 999999 |
+| 4340 | tasa | tasa | cangkir | 6918 |
+| 4341 | tatag | tatag | organ | 5679 |
+| 4342 | tatak | tatak | jenama | 2229 |
+| 4343 | tatawagan | tatawagan | menelepon | 12412 |
+| 4344 | tatay | tatay | ayah | 687 |
+| 4345 | tatlo | tatlo | tiga | 944 |
+| 4346 | tauhan | tauhan | ciri-ciri | 649 |
+| 4347 | tawa | tawa | tawa | 1861 |
+| 4348 | tawad | tawad | diskon | 5972 |
+| 4349 | tawag | tawag | telepon | 495 |
+| 4350 | tawagan | tawagan | telepon | 2147 |
+| 4351 | tawanan | tawanan | menertawakan | 5790 |
+| 4352 | taxi | taxi | taksi | 6424 |
+| 4353 | tay | tay | bapa | 9738 |
+| 4354 | taya | taya | itu | 6921 |
+| 4355 | taylandiya | taylandiya | Thailand | 7571 |
+| 4356 | tayo | tayo | kita | 102 |
+| 4357 | tayong | tayong | kita | 293 |
+| 4358 | te | te | menamai | 3469 |
+| 4359 | teatro | teatro | teater | 6534 |
+| 4360 | teka | teka | jati | 3171 |
+| 4361 | teknolohiya | teknolohiya | teknologi | 703 |
+| 4362 | teksto | teksto | teks | 1489 |
+| 4363 | tela | tela | kain | 3562 |
+| 4364 | telebisyon | telebisyon | televisi | 1148 |
+| 4365 | telegrama | telegrama | telegram | 27260 |
+| 4366 | telekomunikasyon | telekomunikasyon | telecommunication | 19412 |
+| 4367 | telepono | telepono | telepon | 2960 |
+| 4368 | tema | tema | tema | 1347 |
+| 4369 | temperatura | temperatura | suhu | 1348 |
+| 4370 | templo | templo | kuil | 1631 |
+| 4371 | teng | teng | bahasa china | 8120 |
+| 4372 | tenga | tenga | cara baca | 2231 |
+| 4373 | tenyente | tenyente | lieutenant | 19243 |
+| 4374 | teorya | teorya | theory | 2099 |
+| 4375 | terasa | terasa | teras | 999999 |
+| 4376 | teritoryal | teritoryal | territorial | 27262 |
+| 4377 | teritoryo | teritoryo | wilayah | 2904 |
+| 4378 | terminal | terminal | terminal | 2657 |
+| 4379 | termino | termino | keadaan | 2725 |
+| 4380 | terorismo | terorismo | terorisme | 4895 |
+| 4381 | terorista | terorista | teroris | 3996 |
+| 4382 | tesis | tesis | thesis | 7690 |
+| 4383 | teste | teste | maksud saya | 999999 |
+| 4384 | thai | thai | thai | 3779 |
+| 4385 | thailand | thailand | tailan | 3112 |
+| 4386 | thomas | thomas | jantan | 6304 |
+| 4387 | ti | ti | te | 4625 |
+| 4388 | tibay | tibay | bahan | 6188 |
+| 4389 | tibok | tibok | nadi | 5577 |
+| 4390 | tigas | tigas | keras | 2546 |
+| 4391 | tigdas | tigdas | campak | 8671 |
+| 4392 | tigil | tigil | berhenti | 2961 |
+| 4393 | tigilan | tigilan | berhenti | 5087 |
+| 4394 | tignan | tignan | melihat | 408 |
+| 4395 | tigre | tigre | harimau | 10747 |
+| 4396 | tiisin | tiisin | menerima | 8123 |
+| 4397 | tiket | tiket | karcis | 4296 |
+| 4398 | tila | tila | kayak | 986 |
+| 4399 | tim | tim | team | 5974 |
+| 4400 | timba | timba | ember | 14478 |
+| 4401 | timbang | timbang | weight | 1570 |
+| 4402 | timog | timog | selatan | 945 |
+| 4403 | timoteo | timoteo | timotius | 5397 |
+| 4404 | timpla | timpla | siap | 7954 |
+| 4405 | tin | tin | bahasa china | 6189 |
+| 4406 | tina | tina | dye | 4364 |
+| 4407 | tinamaan | tinamaan | complete aspect of tamaan | 3927 |
+| 4408 | tinapay | tinapay | roti | 2002 |
+| 4409 | tindahan | tindahan | toko | 1526 |
+| 4410 | tindera | tindera | betina | 8672 |
+| 4411 | tindi | tindi | intensitas | 3564 |
+| 4412 | tinggil | tinggil | kelentit | 5880 |
+| 4413 | tingin | tingin | pandangan | 353 |
+| 4414 | tingnan | tingnan | lihat | 420 |
+| 4415 | tinidor | tinidor | garpu | 14479 |
+| 4416 | tinig | tinig | suara | 1527 |
+| 4417 | tinik | tinik | duri | 7433 |
+| 4418 | tinta | tinta | tinta | 7572 |
+| 4419 | tipan | tipan | perjanjian | 1350 |
+| 4420 | tipo | tipo | alkali | 1785 |
+| 4421 | tipon | tipon | perbuatan | 7694 |
+| 4422 | tira | tira | kiri | 7955 |
+| 4423 | tirahan | tirahan | rumah | 1905 |
+| 4424 | tisyu | tisyu | tissue paper | 8673 |
+| 4425 | tita | tita | tante | 1528 |
+| 4426 | titi | titi | burung | 1786 |
+| 4427 | titig | titig | tataplah | 4627 |
+| 4428 | titik | titik | huruf | 2190 |
+| 4429 | tito | tito | paman | 1351 |
+| 4430 | titulo | titulo | hak kebendaan | 3117 |
+| 4431 | tiwala | tiwala | percaya | 1241 |
+| 4432 | tiya | tiya | bibi | 7026 |
+| 4433 | tiyaga | tiyaga | konstan | 8975 |
+| 4434 | tiyahin | tiyahin | bibi | 8384 |
+| 4435 | tiyak | tiyak | pasti | 637 |
+| 4436 | tiyan | tiyan | perut | 668 |
+| 4437 | tiyera | tiyera | bumi | 999999 |
+| 4438 | tiyuhin | tiyuhin | paman | 7298 |
+| 4439 | tnandiyan | tnandiyan | di situ | 999999 |
+| 4440 | todo | todo | sama | 2377 |
+| 4441 | tok | tok | sound of knocking: knock! | 15897 |
+| 4442 | tokwa | tokwa | tahu | 13394 |
+| 4443 | tokyo | tokyo | tokyo | 5680 |
+| 4444 | tol | tol | bung | 6535 |
+| 4445 | tolentino | tolentino | marga | 5681 |
+| 4446 | tomas | tomas | Tom | 3323 |
+| 4447 | tomboy | tomboy | tomboi | 7844 |
+| 4448 | tonelada | tonelada | ton | 7695 |
+| 4449 | tong | tong | bribe | 2430 |
+| 4450 | tono | tono | nada | 3471 |
+| 4451 | toro | toro | sapi | 5883 |
+| 4452 | torres | torres | marga | 5580 |
+| 4453 | total | total | berjumlah | 4366 |
+| 4454 | totoo | totoo | benar | 246 |
+| 4455 | totoy | totoy | saudara | 8976 |
+| 4456 | toyo | toyo | kecap | 7845 |
+| 4457 | trabahador | trabahador | buruh | 7696 |
+| 4458 | trabaho | trabaho | kerja | 452 |
+| 4459 | tradisyon | tradisyon | tradisi | 2280 |
+| 4460 | tradisyonal | tradisyonal | tradisional | 913 |
+| 4461 | trahedya | trahedya | tragedi | 5194 |
+| 4462 | trak | trak | truck | 6426 |
+| 4463 | trangkaso | trangkaso | influenza | 8258 |
+| 4464 | transistor | transistor | transistor | 999999 |
+| 4465 | transpormasyon | transpormasyon | transformation | 17539 |
+| 4466 | transportasyon | transportasyon | perhubungan | 1673 |
+| 4467 | trapiko | trapiko | lalu lintas | 2600 |
+| 4468 | tren | tren | kereta | 2101 |
+| 4469 | tres | tres | tiga | 4721 |
+| 4470 | trese | trese | thirteen | 27275 |
+| 4471 | tribo | tribo | suku | 6645 |
+| 4472 | tribu | tribu | suku | 8544 |
+| 4473 | tributo | tributo | tribut | 999999 |
+| 4474 | trigo | trigo | gandum | 4722 |
+| 4475 | trimestre | trimestre | trimester | 999999 |
+| 4476 | trinidad | trinidad | tritunggal | 5794 |
+| 4477 | trip | trip | berencana | 1950 |
+| 4478 | trono | trono | throne | 3641 |
+| 4479 | tropa | tropa | troop | 3043 |
+| 4480 | tropikal | tropikal | tropical | 10935 |
+| 4481 | troy | troy | jantan | 9443 |
+| 4482 | truhel | truhel | mati | 999999 |
+| 4483 | trumpeta | trumpeta | trumpet | 13608 |
+| 4484 | trust | trust | trust | 5298 |
+| 4485 | tsa | tsa | teh | 26565 |
+| 4486 | tsaa | tsaa | teh | 3869 |
+| 4487 | tsansa | tsansa | chance | 7436 |
+| 4488 | tsart | tsart | tangga lagu | 8546 |
+| 4489 | tsina | tsina | Cina | 704 |
+| 4490 | tsinelas | tsinelas | middle class | 6428 |
+| 4491 | tsino | tsino | tionghoa | 2431 |
+| 4492 | Tsinoy | Tsinoy | orang cina filipina | 21934 |
+| 4493 | tsismis | tsismis | gosip | 7180 |
+| 4494 | tsokolate | tsokolate | cokelat | 4723 |
+| 4495 | tsotso | tsotso | anjing | 999999 |
+| 4496 | tubig | tubig | air | 212 |
+| 4497 | tubo | tubo | bunga | 2549 |
+| 4498 | tubuhan | tubuhan | sugarcane plantation | 25080 |
+| 4499 | tugma | tugma | keselarasan | 6924 |
+| 4500 | tugon | tugon | jawab | 1265 |
+| 4501 | tugtog | tugtog | perbuatan | 9269 |
+| 4502 | tuhod | tuhod | lutut | 2846 |
+| 4503 | tukoy | tukoy | kepakaran | 9445 |
+| 4504 | tukso | tukso | godaan | 5581 |
+| 4505 | tuktok | tuktok | gombak | 2379 |
+| 4506 | tula | tula | syair | 791 |
+| 4507 | tulad | tulad | seperti | 95 |
+| 4508 | tulak | tulak | dorong | 6100 |
+| 4509 | tularan | tularan | model | 6429 |
+| 4510 | tulay | tulay | jembatan | 2550 |
+| 4511 | tuldok | tuldok | titik | 3642 |
+| 4512 | tuli | tuli | circumcision | 18674 |
+| 4513 | tulisan | tulisan | jalan raya | 9270 |
+| 4514 | tulo | tulo | lambat | 9588 |
+| 4515 | tulog | tulog | tidur | 1442 |
+| 4516 | tulong | tulong | tolong | 619 |
+| 4517 | tuloy | tuloy | perbuatan | 366 |
+| 4518 | tulugan | tulugan | kawasan | 8828 |
+| 4519 | tulungan | tulungan | membantu | 1381 |
+| 4520 | tuluyan | tuluyan | kontinu | 1214 |
+| 4521 | tumaba | tumaba | menggemukkan | 6537 |
+| 4522 | tumahimik | tumahimik | diam | 6646 |
+| 4523 | tumakas | tumakas | gurun | 2601 |
+| 4524 | tumakbo | tumakbo | berlari | 1714 |
+| 4525 | tumalon | tumalon | melompat | 4367 |
+| 4526 | tumama | tumama | memukul | 4217 |
+| 4527 | tumanda | tumanda | lama | 8675 |
+| 4528 | tumanggap | tumanggap | menerima | 1571 |
+| 4529 | tumanggi | tumanggi | kejatuhan | 3044 |
+| 4530 | tumawa | tumawa | tertawa | 4541 |
+| 4531 | tumawag | tumawag | menelepon | 1674 |
+| 4532 | tumayo | tumayo | berdiri | 3390 |
+| 4533 | tumigas | tumigas | membeku | 15901 |
+| 4534 | tumingin | tumingin | pandangi | 1150 |
+| 4535 | tumira | tumira | hidup | 3928 |
+| 4536 | tumor | tumor | boil | 4628 |
+| 4537 | tumpak | tumpak | tepat | 2967 |
+| 4538 | tumugtog | tumugtog | bermain | 7302 |
+| 4539 | tumulak | tumulak | mendorong | 14319 |
+| 4540 | tumulong | tumulong | bantu | 1529 |
+| 4541 | tunay | tunay | benar | 144 |
+| 4542 | tunggalian | tunggalian | konflik | 7698 |
+| 4543 | tungkod | tungkod | tongkat jalan | 8549 |
+| 4544 | tungkol | tungkol | tentang | 159 |
+| 4545 | tungkulin | tungkulin | tanggung jawab | 732 |
+| 4546 | tungo | tungo | perbuatan | 914 |
+| 4547 | tunog | tunog | bunyi | 809 |
+| 4548 | tuntunin | tuntunin | alur | 3174 |
+| 4549 | tupa | tupa | domba | 2906 |
+| 4550 | turing | turing | menamai | 4899 |
+| 4551 | turismo | turismo | pariwisata | 4218 |
+| 4552 | turista | turista | turis | 2103 |
+| 4553 | Turko | Turko | bahasa turki | 24544 |
+| 4554 | turo | turo | ajar | 3714 |
+| 4555 | tuta | tuta | anak anjing | 8127 |
+| 4556 | tutok | tutok | perbuatan | 8386 |
+| 4557 | tuwa | tuwa | tua | 1599 |
+| 4558 | tuwang | tuwang | akting | 2661 |
+| 4559 | tuwid | tuwid | lurus | 3999 |
+| 4560 | tuwing | tuwing | setiap kali | 396 |
+| 4561 | tuwiran | tuwiran | lurus | 8129 |
+| 4562 | tuyo | tuyo | kering | 4821 |
+| 4563 | tuyong | tuyong | tambah air | 3473 |
+| 4564 | uang | uang | kumbang | 999999 |
+| 4565 | uban | uban | gray hair | 20057 |
+| 4566 | ubas | ubas | anggur | 6309 |
+| 4567 | ube | ube | ungu | 8387 |
+| 4568 | ubo | ubo | batuk | 2104 |
+| 4569 | ubod | ubod | inti | 5685 |
+| 4570 | udyok | udyok | provokasi | 6431 |
+| 4571 | ugali | ugali | adat | 1382 |
+| 4572 | ugat | ugat | akar | 705 |
+| 4573 | ugnay | ugnay | koma | 2003 |
+| 4574 | ugnayan | ugnayan | hubungan | 772 |
+| 4575 | uhaw | uhaw | haus | 4629 |
+| 4576 | ukit | ukit | bekerja | 9271 |
+| 4577 | ukol | ukol | mengenai | 542 |
+| 4578 | ulam | ulam | ikan | 3391 |
+| 4579 | ulama | ulama | ulama | 999999 |
+| 4580 | ulan | ulan | hujan | 822 |
+| 4581 | ulap | ulap | awan | 3565 |
+| 4582 | ulat | ulat | pernyataan | 733 |
+| 4583 | uli | uli | lagi | 823 |
+| 4584 | ulila | ulila | yatim | 9447 |
+| 4585 | uling | uling | arang | 5196 |
+| 4586 | ulit | ulit | lagi | 262 |
+| 4587 | ulitin | ulitin | mengulang | 4448 |
+| 4588 | ulo | ulo | kepala | 171 |
+| 4589 | ulol | ulol | gila | 9590 |
+| 4590 | umaga | umaga | pagi | 373 |
+| 4591 | umagos | umagos | alir | 144 |
+| 4592 | umakyat | umakyat | lantai atas | 3392 |
+| 4593 | umali | umali | marga | 7573 |
+| 4594 | umalis | umalis | pergi | 524 |
+| 4595 | umamin | umamin | komplit | 4725 |
+| 4596 | umamoy | umamoy | bau | 105 |
+| 4597 | umano | umano | apa pun | 4449 |
+| 4598 | umasa | umasa | harap | 3118 |
+| 4599 | umawit | umawit | menyanyi | 8830 |
+| 4600 | umayos | umayos | sumur | 9914 |
+| 4601 | umibig | umibig | bercinta | 5583 |
+| 4602 | umido | umido | kelembapan | 999999 |
+| 4603 | umihi | umihi | kencing | 9096 |
+| 4604 | umihip | umihip | tiup | 98 |
+| 4605 | umiiyak | umiiyak | menangis | 2105 |
+| 4606 | umikot | umikot | berbelok | 9591 |
+| 4607 | uminom | uminom | minum | 916 |
+| 4608 | umiwas | umiwas | mencicipi | 4155 |
+| 4609 | umiyak | umiyak | menangis | 2323 |
+| 4610 | umpisa | umpisa | asal-usul | 1572 |
+| 4611 | umpisahan | umpisahan | mulai | 8261 |
+| 4612 | umubo | umubo | batuk | 29390 |
+| 4613 | umulan | umulan | hujan | 8979 |
+| 4614 | umunlad | umunlad | menjadi | 4000 |
+| 4615 | umupo | umupo | duduk | 3781 |
+| 4616 | umusbong | umusbong | anakan | 7182 |
+| 4617 | umuwi | umuwi | pulang | 917 |
+| 4618 | una | una | pertama | 251 |
+| 4619 | unahan | unahan | depan | 3175 |
+| 4620 | unahin | unahin | matang | 5687 |
+| 4621 | unan | unan | bantal | 4822 |
+| 4622 | unang | unang | pertama | 113 |
+| 4623 | unawa | unawa | pengertian | 2727 |
+| 4624 | unggoy | unggoy | monyet | 3324 |
+| 4625 | ungol | ungol | mengaum | 6103 |
+| 4626 | unibersidad | unibersidad | universitas | 1243 |
+| 4627 | uniberso | uniberso | alam semesta | 8262 |
+| 4628 | uniporme | uniporme | uniform (distinctive outfit of a group) | 7028 |
+| 4629 | unlad | unlad | kemajuan | 669 |
+| 4630 | uno | uno | satu | 5488 |
+| 4631 | unyon | unyon | persatuan | 5400 |
+| 4632 | uod | uod | cacing | 5197 |
+| 4633 | upa | upa | sewa | 8681 |
+| 4634 | upang | upang | untuk | 32 |
+| 4635 | upo | upo | duduklah | 3782 |
+| 4636 | upuan | upuan | kursi | 1600 |
+| 4637 | uri | uri | jenis | 137 |
+| 4638 | urong | urong | gerakan | 8682 |
+| 4639 | usa | usa | rusa | 1951 |
+| 4640 | usad | usad | lambat | 7961 |
+| 4641 | usap | usap | percakapan | 638 |
+| 4642 | usapan | usapan | perjanjian | 496 |
+| 4643 | usbong | usbong | anakan | 5001 |
+| 4644 | uso | uso | fesyen | 2552 |
+| 4645 | usog | usog | menepi | 25949 |
+| 4646 | usok | usok | asap | 5489 |
+| 4647 | utak | utak | otak | 639 |
+| 4648 | utang | utang | utang | 918 |
+| 4649 | utong | utong | pentil | 7440 |
+| 4650 | utos | utos | aba-aba | 1152 |
+| 4651 | utusan | utusan | servant | 6926 |
+| 4652 | uwak | uwak | burung gagak | 9273 |
+| 4653 | uwi | uwi | perbuatan | 1742 |
+| 4654 | uy | uy | kupu | 5585 |
+| 4655 | valdez | valdez | marga | 8265 |
+| 4656 | valenzuela | valenzuela | marga | 5976 |
+| 4657 | vargas | vargas | marga | 9097 |
+| 4658 | velasquez | velasquez | marga | 7700 |
+| 4659 | venus | venus | venus | 8684 |
+| 4660 | vera | vera | marga | 4157 |
+| 4661 | vi | vi | ve | 4002 |
+| 4662 | vicente | vicente | jantan | 8556 |
+| 4663 | video | video | video | 288 |
+| 4664 | villa | villa | vila | 6772 |
+| 4665 | villanueva | villanueva | marga | 8836 |
+| 4666 | villar | villar | marga | 6651 |
+| 4667 | vilma | vilma | betina | 4003 |
+| 4668 | vincent | vincent | jantan | 2663 |
+| 4669 | virus | virus | virus | 1952 |
+| 4670 | volleyball | volleyball | bola voli | 4004 |
+| 4671 | wa | wa | menamai | 2433 |
+| 4672 | wag | wag | jangan | 397 |
+| 4673 | wagas | wagas | baku | 5092 |
+| 4674 | wakas | wakas | penghabisan | 887 |
+| 4675 | wala | wala | tidak ada | 54 |
+| 4676 | walang | walang | tanpa | 37 |
+| 4677 | waling | waling | beralih | 999999 |
+| 4678 | walo | walo | delapan | 6313 |
+| 4679 | wang | wang | bahasa china | 5977 |
+| 4680 | was | was | kosong | 1573 |
+| 4681 | wasak | wasak | perbuatan | 8984 |
+| 4682 | washington | washington | kata padanan | 6314 |
+| 4683 | wasto | wasto | benar | 9450 |
+| 4684 | wat | wat | watt | 13404 |
+| 4685 | watak | watak | terpisah | 8685 |
+| 4686 | watawat | watawat | bendera | 4901 |
+| 4687 | wawa | wawa | estuari | 5490 |
+| 4688 | way | way | menamai | 1634 |
+| 4689 | wika | wika | bahasa | 182 |
+| 4690 | william | william | jantan | 5301 |
+| 4691 | willie | willie | jantan | 5198 |
+| 4692 | winter | winter | uniseks | 9451 |
+| 4693 | wood | wood | danau | 8390 |
+| 4694 | wudu | wudu | wudu | 999999 |
+| 4695 | ya | ya | menamai | 919 |
+| 4696 | yabang | yabang | berbaring | 7578 |
+| 4697 | yakap | yakap | memeluk | 3566 |
+| 4698 | yakapin | yakapin | memeluk | 6773 |
+| 4699 | yaman | yaman | sumber daya | 1574 |
+| 4700 | yan | yan | itu | 149 |
+| 4701 | yang | yang | bahasa china | 888 |
+| 4702 | yangkaw | yangkaw | besar | 999999 |
+| 4703 | yaon | yaon | balik halaman | 4905 |
+| 4704 | yaong | yaong | cangkir porselen | 4729 |
+| 4705 | yap | yap | bahasa china | 6105 |
+| 4706 | yari | yari | kejadian | 3252 |
+| 4707 | yata | yata | mungkin | 793 |
+| 4708 | yatab | yatab | kecil | 999999 |
+| 4709 | yaya | yaya | pengasuh | 4221 |
+| 4710 | yehey | yehey | hore | 17542 |
+| 4711 | yelo | yelo | es | 3475 |
+| 4712 | yoga | yoga | yoga | 9277 |
+| 4713 | yolanda | yolanda | betina | 4222 |
+| 4714 | yosi | yosi | rokok | 8134 |
+| 4715 | young | young | bahasa china | 1308 |
+| 4716 | yu | yu | menamai | 6930 |
+| 4717 | yugal | yugal | ikatan pernikahan | 999999 |
+| 4718 | yugto | yugto | fase | 590 |
+| 4719 | yumaman | yumaman | menjadi | 6541 |
+| 4720 | yumao | yumao | a deceased person or animal | 7854 |
+| 4721 | yun | yun | itu | 141 |
+| 4722 | yung | yung | yang | 62 |
+| 4723 | yungib | yungib | gua | 8686 |
+| 4724 | yunit | yunit | satuan | 3047 |
+| 4725 | zamboanga | zamboanga | kota | 2553 |

@@ -864,11 +864,14 @@ _POS_ID_CACHE = None
 
 
 def _pos_id_indonesia():
-    """{kata_indonesia: {gol}} dari 04-tata-bahasa/mesin [cached]."""
+    """{kata_indonesia: {gol}} dari 04-tata-bahasa/mesin [cached].
+    [2026-12-18] koreksi drift indeks muat(): peta gol Indonesia ada di [4],
+    bukan [5] — [5] selalu kosong sehingga SEMUA gol jatuh ke default
+    'kata keterangan' [merusak P1 & hukum 8 pola reorder]."""
     global _POS_ID_CACHE
     if _POS_ID_CACHE is None:
         try:
-            _POS_ID_CACHE = muat("id")[5] or {}
+            _POS_ID_CACHE = muat("id")[4] or {}
         except Exception:
             _POS_ID_CACHE = {}
     return _POS_ID_CACHE
@@ -892,7 +895,9 @@ def _gol_frasa(padanan):
     # [BUG3] gol VERBA dari leksikon POS Indonesia — bukan daftar 35 kata
     # manual yg salah label [predikat tak dikenal dilempar ke belakang].
     _g_awal = _pos_id_indonesia().get(norm(awal), set())
-    if "kata kerja" in _g_awal and "kata benda" not in _g_awal:
+    # [2026-12-18] homograf benda+kerja ['makan'] = verba saat jadi predikat —
+    # verba MENANG bila ada di gol; tolak hanya bila gol murni non-verba.
+    if "kata kerja" in _g_awal:
         return "kata kerja"
     return "kata keterangan"
 

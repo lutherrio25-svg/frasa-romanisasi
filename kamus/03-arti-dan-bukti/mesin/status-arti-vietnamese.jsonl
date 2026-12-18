@@ -374,7 +374,7 @@
 {"kata": "kích", "frek": 505, "status": "TERVERIFIKASI"}
 {"kata": "nghiên", "frek": 506, "status": "TERVERIFIKASI"}
 {"kata": "nhiệt", "frek": 511, "status": "TERVERIFIKASI"}
-{"kata": "sức", "frek": 513, "status": "TERVERIFIKASI"}
+{"kata": "sức", "frek": 513, "status": "ada-kandidat"}
 {"kata": "trái", "frek": 514, "status": "TERVERIFIKASI"}
 {"kata": "trời", "frek": 515, "status": "TERVERIFIKASI"}
 {"kata": "trực", "frek": 516, "status": "TERVERIFIKASI"}
@@ -1319,7 +1319,7 @@
 {"kata": "china", "frek": 2908, "status": "kosong"}
 {"kata": "choáng", "frek": 2909, "status": "TERVERIFIKASI"}
 {"kata": "chênh", "frek": 2911, "status": "ada-kandidat"}
-{"kata": "chích", "frek": 2912, "status": "TERVERIFIKASI"}
+{"kata": "chích", "frek": 2912, "status": "ada-kandidat"}
 {"kata": "cia", "frek": 2913, "status": "kosong"}
 {"kata": "croatia", "frek": 2914, "status": "kosong"}
 {"kata": "gold", "frek": 2919, "status": "kosong"}
@@ -18815,7 +18815,7 @@
 {"kata": "chó chê cứt nát", "frek": 999999, "status": "kosong"}
 {"kata": "chó chê mèo lắm lông", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "chó chê mèo mửa", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "chó chết", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "chó chết", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "chó chết hết cắn", "frek": 999999, "status": "kosong"}
 {"kata": "chó chết hết chuyện", "frek": 999999, "status": "kosong"}
 {"kata": "chò chỉ", "frek": 999999, "status": "kosong"}
@@ -32512,7 +32512,7 @@
 {"kata": "kẻ nể người vì", "frek": 999999, "status": "kosong"}
 {"kata": "kẽ ngạch", "frek": 999999, "status": "kosong"}
 {"kata": "kế nghiệp", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "kẻ ngốc", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "kẻ ngốc", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "kẻ ngược người xuôi", "frek": 999999, "status": "kosong"}
 {"kata": "kể nhặt kể khoan", "frek": 999999, "status": "kosong"}
 {"kata": "kẻ nhát nát người bạo", "frek": 999999, "status": "kosong"}
@@ -40111,7 +40111,7 @@
 {"kata": "mê hồn", "frek": 999999, "status": "kosong"}
 {"kata": "mê hồn trận", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mẹ kế", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "mẹ kiếp", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "mẹ kiếp", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "mê kông", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "mê li", "frek": 999999, "status": "kosong"}
 {"kata": "mê linh", "frek": 999999, "status": "ada-kandidat"}
@@ -65023,7 +65023,7 @@
 {"kata": "trở đi", "frek": 999999, "status": "kosong"}
 {"kata": "trò đời", "frek": 999999, "status": "kosong"}
 {"kata": "trợ động từ", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "trò đùa", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "trò đùa", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "trô-lây-buýt", "frek": 999999, "status": "kosong"}
 {"kata": "trô-pi-can", "frek": 999999, "status": "kosong"}
 {"kata": "trốc gối", "frek": 999999, "status": "ada-kandidat"}
@@ -75008,7 +75008,7 @@
 {"kata": "địt mẹ mày", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "đít đoi", "frek": 999999, "status": "kosong"}
 {"kata": "đít-cua", "frek": 999999, "status": "kosong"}
-{"kata": "địt/đếch/đệch/đệt mẹ", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "địt/đếch/đệch/đệt mẹ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "địu", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "đìu hiu", "frek": 999999, "status": "kosong"}
 {"kata": "đìu ríu", "frek": 999999, "status": "kosong"}
@@ -76258,7 +76258,7 @@
 {"kata": "đu càng", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "đù cha", "frek": 999999, "status": "kosong"}
 {"kata": "đủ lông đủ cánh", "frek": 999999, "status": "kosong"}
-{"kata": "đụ má", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "đụ má", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "đụ má mày", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "đủ mặt", "frek": 999999, "status": "kosong"}
 {"kata": "đụ mẹ", "frek": 999999, "status": "ada-kandidat"}

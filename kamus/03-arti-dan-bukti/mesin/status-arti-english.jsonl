@@ -11700,7 +11700,7 @@
 {"kata": "crest", "frek": 11696, "status": "ada-kandidat"}
 {"kata": "crowned", "frek": 11697, "status": "ada-kandidat"}
 {"kata": "cynthia", "frek": 11698, "status": "ada-kandidat"}
-{"kata": "dang", "frek": 11699, "status": "TERVERIFIKASI"}
+{"kata": "dang", "frek": 11699, "status": "ada-kandidat"}
 {"kata": "deception", "frek": 11700, "status": "ada-kandidat"}
 {"kata": "decor", "frek": 11701, "status": "ada-kandidat"}
 {"kata": "defeating", "frek": 11702, "status": "ada-kandidat"}
@@ -12395,7 +12395,7 @@
 {"kata": "courthouse", "frek": 12392, "status": "ada-kandidat"}
 {"kata": "crank", "frek": 12393, "status": "ada-kandidat"}
 {"kata": "dante", "frek": 12394, "status": "ada-kandidat"}
-{"kata": "darn", "frek": 12395, "status": "TERVERIFIKASI"}
+{"kata": "darn", "frek": 12395, "status": "ada-kandidat"}
 {"kata": "deborah", "frek": 12396, "status": "ada-kandidat"}
 {"kata": "decks", "frek": 12397, "status": "ada-kandidat"}
 {"kata": "diaries", "frek": 12398, "status": "ada-kandidat"}
@@ -52419,7 +52419,7 @@
 {"kata": "fiu", "frek": 52503, "status": "kosong"}
 {"kata": "flexibly", "frek": 52504, "status": "kosong"}
 {"kata": "flightless", "frek": 52505, "status": "ada-kandidat"}
-{"kata": "fook", "frek": 52506, "status": "TERVERIFIKASI"}
+{"kata": "fook", "frek": 52506, "status": "ada-kandidat"}
 {"kata": "forethought", "frek": 52507, "status": "ada-kandidat"}
 {"kata": "formalize", "frek": 52508, "status": "ada-kandidat"}
 {"kata": "frag", "frek": 52509, "status": "ada-kandidat"}
@@ -96415,7 +96415,7 @@
 {"kata": "melwood", "frek": 96803, "status": "ada-kandidat"}
 {"kata": "mendis", "frek": 96804, "status": "kosong"}
 {"kata": "mendoza's", "frek": 96805, "status": "kosong"}
-{"kata": "merde", "frek": 96806, "status": "TERVERIFIKASI"}
+{"kata": "merde", "frek": 96806, "status": "ada-kandidat"}
 {"kata": "merleau", "frek": 96807, "status": "kosong"}
 {"kata": "metabolisms", "frek": 96808, "status": "ada-kandidat"}
 {"kata": "metellus", "frek": 96809, "status": "kosong"}
@@ -96651,7 +96651,7 @@
 {"kata": "shelly's", "frek": 97039, "status": "kosong"}
 {"kata": "shemesh", "frek": 97040, "status": "kosong"}
 {"kata": "shinra", "frek": 97041, "status": "kosong"}
-{"kata": "shizzle", "frek": 97042, "status": "TERVERIFIKASI"}
+{"kata": "shizzle", "frek": 97042, "status": "ada-kandidat"}
 {"kata": "shuja", "frek": 97043, "status": "kosong"}
 {"kata": "shushed", "frek": 97044, "status": "ada-kandidat"}
 {"kata": "si's", "frek": 97045, "status": "kosong"}
@@ -124723,7 +124723,7 @@
 {"kata": "microdata", "frek": 125351, "status": "ada-kandidat"}
 {"kata": "microelectrode", "frek": 125352, "status": "ada-kandidat"}
 {"kata": "midnights", "frek": 125353, "status": "ada-kandidat"}
-{"kata": "mierda", "frek": 125354, "status": "TERVERIFIKASI"}
+{"kata": "mierda", "frek": 125354, "status": "ada-kandidat"}
 {"kata": "mifid", "frek": 125355, "status": "kosong"}
 {"kata": "mijn", "frek": 125356, "status": "kosong"}
 {"kata": "milah", "frek": 125357, "status": "ada-kandidat"}
@@ -127330,7 +127330,7 @@
 {"kata": "fortas", "frek": 127985, "status": "kosong"}
 {"kata": "forthrightness", "frek": 127986, "status": "ada-kandidat"}
 {"kata": "frackers", "frek": 127987, "status": "ada-kandidat"}
-{"kata": "frak", "frek": 127988, "status": "TERVERIFIKASI"}
+{"kata": "frak", "frek": 127988, "status": "ada-kandidat"}
 {"kata": "frays", "frek": 127989, "status": "ada-kandidat"}
 {"kata": "frederiksen", "frek": 127990, "status": "kosong"}
 {"kata": "freiherr", "frek": 127991, "status": "kosong"}
@@ -227260,7 +227260,7 @@
 {"kata": "zaky", "frek": 229068, "status": "kosong"}
 {"kata": "zamia", "frek": 229069, "status": "ada-kandidat"}
 {"kata": "zango", "frek": 229070, "status": "ada-kandidat"}
-{"kata": "zark", "frek": 229071, "status": "TERVERIFIKASI"}
+{"kata": "zark", "frek": 229071, "status": "ada-kandidat"}
 {"kata": "zaroff", "frek": 229072, "status": "kosong"}
 {"kata": "zdzislaw", "frek": 229073, "status": "kosong"}
 {"kata": "zelin", "frek": 229074, "status": "kosong"}

@@ -104,6 +104,9 @@ PETA_NAMA_SUMBER = [
 # header berkas / README lapis / MAPPING.md / sumber-arti.md. Urutan = paling
 # spesifik dulu. Yang TIDAK cocok satu pun tetap 'perlu-verifikasi'.
 PETA_TURUNAN = [
+    # Audit internal repo: angka dihitung dari disk oleh skrip sendiri ->
+    # penyusunan orisinal (bukan kutipan sumber luar).
+    (re.compile(r"^kamus/celah-lapisan\.md$"), "audit cakupan lapisan 01-07 — keluaran perawatan/sinkron_audit_lapisan.py (penyusunan orisinal repo)", "apache-2.0"),
     (re.compile(r"README\.md$"), "dokumentasi orisinal repo (penyusunan orisinal = Apache-2.0, sumber-kalimat.md)", "apache-2.0"),
     (re.compile(r"^kamus/04-tata-bahasa/normalisasi-"), "pemakaian umum penutur (header berkas) — penyusunan orisinal", "apache-2.0"),
     (re.compile(r"^kamus/05-perluasan-frekuensi/kandidat-perluasan\.md$"), "keluaran penilai_cakupan + kurasi sendiri (header berkas)", "apache-2.0"),

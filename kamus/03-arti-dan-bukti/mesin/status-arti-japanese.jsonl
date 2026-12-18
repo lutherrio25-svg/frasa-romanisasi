@@ -165,7 +165,7 @@
 {"kata": "いう", "frek": 152, "status": "TERVERIFIKASI"}
 {"kata": "いく", "frek": 153, "status": "TERVERIFIKASI"}
 {"kata": "しれ", "frek": 154, "status": "kosong"}
-{"kata": "やる", "frek": 155, "status": "TERVERIFIKASI"}
+{"kata": "やる", "frek": 155, "status": "ada-kandidat"}
 {"kata": "行く", "frek": 156, "status": "TERVERIFIKASI"}
 {"kata": "しまっ", "frek": 157, "status": "kosong"}
 {"kata": "ほど", "frek": 158, "status": "TERVERIFIKASI"}
@@ -204,7 +204,7 @@
 {"kata": "聞い", "frek": 191, "status": "kosong"}
 {"kata": "お願い", "frek": 192, "status": "TERVERIFIKASI"}
 {"kata": "だって", "frek": 193, "status": "TERVERIFIKASI"}
-{"kata": "やつ", "frek": 194, "status": "TERVERIFIKASI"}
+{"kata": "やつ", "frek": 194, "status": "ada-kandidat"}
 {"kata": "会社", "frek": 195, "status": "TERVERIFIKASI"}
 {"kata": "声", "frek": 196, "status": "TERVERIFIKASI"}
 {"kata": "最近", "frek": 197, "status": "TERVERIFIKASI"}
@@ -1512,7 +1512,7 @@
 {"kata": "道路", "frek": 1509, "status": "TERVERIFIKASI"}
 {"kata": "達成", "frek": 1510, "status": "TERVERIFIKASI"}
 {"kata": "関西", "frek": 1511, "status": "TERVERIFIKASI"}
-{"kata": "あいつ", "frek": 1512, "status": "TERVERIFIKASI"}
+{"kata": "あいつ", "frek": 1512, "status": "ada-kandidat"}
 {"kata": "おいしい", "frek": 1513, "status": "TERVERIFIKASI"}
 {"kata": "おすすめ", "frek": 1514, "status": "TERVERIFIKASI"}
 {"kata": "そもそも", "frek": 1515, "status": "TERVERIFIKASI"}
@@ -2011,7 +2011,7 @@
 {"kata": "衝撃", "frek": 2013, "status": "TERVERIFIKASI"}
 {"kata": "課題", "frek": 2014, "status": "TERVERIFIKASI"}
 {"kata": "避難", "frek": 2015, "status": "TERVERIFIKASI"}
-{"kata": "野郎", "frek": 2016, "status": "TERVERIFIKASI"}
+{"kata": "野郎", "frek": 2016, "status": "ada-kandidat"}
 {"kata": "面白", "frek": 2017, "status": "TERVERIFIKASI"}
 {"kata": "革命", "frek": 2018, "status": "TERVERIFIKASI"}
 {"kata": "あらゆる", "frek": 2019, "status": "TERVERIFIKASI"}
@@ -2062,7 +2062,7 @@
 {"kata": "驚き", "frek": 2065, "status": "TERVERIFIKASI"}
 {"kata": "高校生", "frek": 2066, "status": "TERVERIFIKASI"}
 {"kata": "ありがと", "frek": 2067, "status": "TERVERIFIKASI"}
-{"kata": "アホ", "frek": 2068, "status": "TERVERIFIKASI"}
+{"kata": "アホ", "frek": 2068, "status": "ada-kandidat"}
 {"kata": "スペシャル", "frek": 2069, "status": "TERVERIFIKASI"}
 {"kata": "スペース", "frek": 2070, "status": "TERVERIFIKASI"}
 {"kata": "ダメージ", "frek": 2071, "status": "TERVERIFIKASI"}
@@ -19561,7 +19561,7 @@
 {"kata": "微塵", "frek": 20002, "status": "ada-kandidat"}
 {"kata": "思い浮かべる", "frek": 20003, "status": "ada-kandidat"}
 {"kata": "惜しみ", "frek": 20004, "status": "kosong"}
-{"kata": "愚か者", "frek": 20005, "status": "TERVERIFIKASI"}
+{"kata": "愚か者", "frek": 20005, "status": "ada-kandidat"}
 {"kata": "愛美", "frek": 20006, "status": "ada-kandidat"}
 {"kata": "慶應義塾", "frek": 20007, "status": "kosong"}
 {"kata": "成り行き", "frek": 20008, "status": "ada-kandidat"}
@@ -26078,7 +26078,7 @@
 {"kata": "思いの外", "frek": 26744, "status": "TERVERIFIKASI"}
 {"kata": "悶える", "frek": 26745, "status": "ada-kandidat"}
 {"kata": "惜しむ", "frek": 26746, "status": "ada-kandidat"}
-{"kata": "愚者", "frek": 26747, "status": "TERVERIFIKASI"}
+{"kata": "愚者", "frek": 26747, "status": "ada-kandidat"}
 {"kata": "感じ取っ", "frek": 26748, "status": "kosong"}
 {"kata": "折原", "frek": 26749, "status": "kosong"}
 {"kata": "抱きつい", "frek": 26750, "status": "kosong"}
@@ -28950,7 +28950,7 @@
 {"kata": "受精卵", "frek": 29696, "status": "ada-kandidat"}
 {"kata": "古式", "frek": 29697, "status": "ada-kandidat"}
 {"kata": "同志社", "frek": 29698, "status": "kosong"}
-{"kata": "吸盤", "frek": 29699, "status": "TERVERIFIKASI"}
+{"kata": "吸盤", "frek": 29699, "status": "ada-kandidat"}
 {"kata": "呪っ", "frek": 29700, "status": "kosong"}
 {"kata": "和気", "frek": 29701, "status": "ada-kandidat"}
 {"kata": "四畳半", "frek": 29702, "status": "ada-kandidat"}
@@ -49618,7 +49618,7 @@
 {"kata": "導こ", "frek": 51048, "status": "kosong"}
 {"kata": "山並み", "frek": 51049, "status": "ada-kandidat"}
 {"kata": "島中", "frek": 51050, "status": "kosong"}
-{"kata": "嵌める", "frek": 51051, "status": "TERVERIFIKASI"}
+{"kata": "嵌める", "frek": 51051, "status": "ada-kandidat"}
 {"kata": "川根", "frek": 51052, "status": "kosong"}
 {"kata": "左寄り", "frek": 51053, "status": "kosong"}
 {"kata": "巨塔", "frek": 51054, "status": "kosong"}
@@ -63198,7 +63198,7 @@
 {"kata": "恭兵", "frek": 65164, "status": "ada-kandidat"}
 {"kata": "息づい", "frek": 65165, "status": "kosong"}
 {"kata": "悠子", "frek": 65166, "status": "ada-kandidat"}
-{"kata": "惚け", "frek": 65167, "status": "TERVERIFIKASI"}
+{"kata": "惚け", "frek": 65167, "status": "ada-kandidat"}
 {"kata": "愚息", "frek": 65168, "status": "ada-kandidat"}
 {"kata": "愛田", "frek": 65169, "status": "kosong"}
 {"kata": "感じとっ", "frek": 65170, "status": "kosong"}
@@ -85129,7 +85129,7 @@
 {"kata": "思いたっ", "frek": 88100, "status": "kosong"}
 {"kata": "思い切る", "frek": 88101, "status": "kosong"}
 {"kata": "戦端", "frek": 88102, "status": "kosong"}
-{"kata": "戯け", "frek": 88103, "status": "TERVERIFIKASI"}
+{"kata": "戯け", "frek": 88103, "status": "ada-kandidat"}
 {"kata": "打ち掛け", "frek": 88104, "status": "ada-kandidat"}
 {"kata": "扱く", "frek": 88105, "status": "TERVERIFIKASI"}
 {"kata": "抗える", "frek": 88106, "status": "kosong"}
@@ -170033,7 +170033,7 @@
 {"kata": "糞喰らえ", "frek": 999999, "status": "kosong"}
 {"kata": "糞嚢", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "糞垂", "frek": 999999, "status": "kosong"}
-{"kata": "糞垂れ", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "糞垂れ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "糞塊", "frek": 999999, "status": "kosong"}
 {"kata": "糞壺", "frek": 999999, "status": "kosong"}
 {"kata": "糞女", "frek": 999999, "status": "kosong"}
@@ -303746,7 +303746,7 @@
 {"kata": "くそたわけ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "くそぢから", "frek": 999999, "status": "kosong"}
 {"kata": "くそっ", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "くそっ!", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "くそっ!", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "くそったれ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "くそつぼ", "frek": 999999, "status": "kosong"}
 {"kata": "くそどきょう", "frek": 999999, "status": "kosong"}
@@ -373559,9 +373559,9 @@
 {"kata": "にゃけ", "frek": 999999, "status": "kosong"}
 {"kata": "にゃにゃ", "frek": 999999, "status": "kosong"}
 {"kata": "にゃん", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "にゃんこ", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "にゃんこ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "にゃんにゃ", "frek": 999999, "status": "kosong"}
-{"kata": "にゃんにゃん", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "にゃんにゃん", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "にゃー", "frek": 999999, "status": "kosong"}
 {"kata": "にゃーにゃー", "frek": 999999, "status": "kosong"}
 {"kata": "にゃーん", "frek": 999999, "status": "kosong"}
@@ -375038,7 +375038,7 @@
 {"kata": "ねこぞく", "frek": 999999, "status": "kosong"}
 {"kata": "ねこだまし", "frek": 999999, "status": "kosong"}
 {"kata": "ねこちぐら", "frek": 999999, "status": "kosong"}
-{"kata": "ねこちゃん", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "ねこちゃん", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ねこっかぶり", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ねこっかわいがり", "frek": 999999, "status": "kosong"}
 {"kata": "ねこっけ", "frek": 999999, "status": "kosong"}
@@ -377955,7 +377955,7 @@
 {"kata": "ばかなまね", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "はかなむ", "frek": 999999, "status": "kosong"}
 {"kata": "ばかに", "frek": 999999, "status": "kosong"}
-{"kata": "ばかにする", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "ばかにする", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ばかにつけるくすりはない", "frek": 999999, "status": "kosong"}
 {"kata": "ばかにつける薬はない", "frek": 999999, "status": "kosong"}
 {"kata": "ばかにできない", "frek": 999999, "status": "kosong"}
@@ -398635,7 +398635,7 @@
 {"kata": "まんこう", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "まんごうまつだい", "frek": 999999, "status": "kosong"}
 {"kata": "まんごすちん", "frek": 999999, "status": "kosong"}
-{"kata": "まんこする", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "まんこする", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "まんざ", "frek": 999999, "status": "kosong"}
 {"kata": "まんさい", "frek": 999999, "status": "kosong"}
 {"kata": "まんさいきっすい", "frek": 999999, "status": "kosong"}
@@ -428543,7 +428543,7 @@
 {"kata": "エッセンシャル・ワーカー", "frek": 999999, "status": "kosong"}
 {"kata": "エッチい", "frek": 999999, "status": "kosong"}
 {"kata": "エッチがたこう", "frek": 999999, "status": "kosong"}
-{"kata": "エッチする", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "エッチする", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "エッチな", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "エッチぼん", "frek": 999999, "status": "kosong"}
 {"kata": "エッチアイディー", "frek": 999999, "status": "kosong"}
@@ -441225,7 +441225,7 @@
 {"kata": "ケツァルクアトル", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ケツァルコアトルス", "frek": 999999, "status": "kosong"}
 {"kata": "ケツギョ", "frek": 999999, "status": "kosong"}
-{"kata": "ケツマンする", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "ケツマンする", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ケツメド", "frek": 999999, "status": "kosong"}
 {"kata": "ケツルアズキ", "frek": 999999, "status": "kosong"}
 {"kata": "ケツ持ち", "frek": 999999, "status": "kosong"}
@@ -470067,7 +470067,7 @@
 {"kata": "パケ死", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ハゲ茶瓶", "frek": 999999, "status": "kosong"}
 {"kata": "パケ買い", "frek": 999999, "status": "kosong"}
-{"kata": "パコる", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "パコる", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ハコエビ", "frek": 999999, "status": "kosong"}
 {"kata": "ハコクラゲ", "frek": 999999, "status": "kosong"}
 {"kata": "パコジェット", "frek": 999999, "status": "kosong"}
@@ -477274,9 +477274,9 @@
 {"kata": "ファスナー隠し", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ファセット", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ファタ・モルガーナ", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ファック!", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "ファック!", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ファック+する", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ファックする", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "ファックする", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ファックサイン", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ファックスき", "frek": 999999, "status": "kosong"}
 {"kata": "ファックスつきでんわ", "frek": 999999, "status": "kosong"}
@@ -564396,7 +564396,7 @@
 {"kata": "小狐", "frek": 999999, "status": "kosong"}
 {"kata": "小狐座", "frek": 999999, "status": "kosong"}
 {"kata": "小狡い", "frek": 999999, "status": "kosong"}
-{"kata": "小猫", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "小猫", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "小猿", "frek": 999999, "status": "kosong"}
 {"kata": "小獅子", "frek": 999999, "status": "kosong"}
 {"kata": "小獅子座", "frek": 999999, "status": "kosong"}
@@ -631416,7 +631416,7 @@
 {"kata": "畜殺+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "畜殺場", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "畜牛", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "畜生!", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "畜生!", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "畜生目", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "畜産副産物", "frek": 999999, "status": "kosong"}
 {"kata": "畜産品", "frek": 999999, "status": "kosong"}

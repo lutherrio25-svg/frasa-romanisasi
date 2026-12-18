@@ -69,6 +69,8 @@ he she i you we me him us my your his her its their our who which while about
 BOLEH = re.compile(r"^[A-Za-zÀ-ÖØ-öø-ÿ\u00C0-\u024F\u1E00-\u1EFF\s\-',]+$")
 
 
+SAMP = {"entot","memek","kontol","anjg","ajg","bngst","kntl","bangsat","goblok","tolol","bego"}
+
 def nkey(w):
     w = w.replace("\u200b", "").strip().lower()
     w = unicodedata.normalize("NFKD", w)

@@ -5392,7 +5392,7 @@
 {"kata": "pinangalanan", "frek": 5377, "status": "kosong"}
 {"kata": "pinapakita", "frek": 5378, "status": "kosong"}
 {"kata": "pinuntahan", "frek": 5379, "status": "TERVERIFIKASI"}
-{"kata": "puta", "frek": 5380, "status": "TERVERIFIKASI"}
+{"kata": "puta", "frek": 5380, "status": "ada-kandidat"}
 {"kata": "quiapo", "frek": 5381, "status": "ada-kandidat"}
 {"kata": "rally", "frek": 5382, "status": "kosong"}
 {"kata": "react", "frek": 5383, "status": "kosong"}
@@ -6148,7 +6148,7 @@
 {"kata": "ginaganap", "frek": 6133, "status": "kosong"}
 {"kata": "ginusto", "frek": 6134, "status": "kosong"}
 {"kata": "intelligence", "frek": 6135, "status": "kosong"}
-{"kata": "kantot", "frek": 6136, "status": "TERVERIFIKASI"}
+{"kata": "kantot", "frek": 6136, "status": "ada-kandidat"}
 {"kata": "kasarinlan", "frek": 6137, "status": "TERVERIFIKASI"}
 {"kata": "kumatawan", "frek": 6138, "status": "TERVERIFIKASI"}
 {"kata": "lalapit", "frek": 6139, "status": "kosong"}
@@ -12404,7 +12404,7 @@
 {"kata": "semana", "frek": 12399, "status": "ada-kandidat"}
 {"kata": "senaryo", "frek": 12400, "status": "kosong"}
 {"kata": "sheryl", "frek": 12401, "status": "kosong"}
-{"kata": "shet", "frek": 12402, "status": "TERVERIFIKASI"}
+{"kata": "shet", "frek": 12402, "status": "ada-kandidat"}
 {"kata": "sinamba", "frek": 12403, "status": "kosong"}
 {"kata": "sleeping", "frek": 12404, "status": "kosong"}
 {"kata": "slow", "frek": 12405, "status": "kosong"}
