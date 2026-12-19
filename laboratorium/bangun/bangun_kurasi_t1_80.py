@@ -174,6 +174,33 @@ def muat_glosa(nama):
     return out
 
 
+def muat_sastra(nama):
+    """{kunci: (w, frek, [glosa])} dari mesin/padanan-sastra-<lang>-*.jsonl
+    [panen kosakata sastra/lirik ja 2026-12-19] — gap DI LUAR T1 utk kata
+    puitis; glosa diambil dari baris itu sendiri [sudah tersaring ketat
+    penulis panen: makna tunggal, <=4 kata, sumber+lisensi per entri]."""
+    out = {}
+    d = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
+    for p in sorted(glob.glob(os.path.join(d, "padanan-sastra-%s-*.jsonl" % nama))):
+        for ln in io.open(p, encoding="utf-8", errors="ignore"):
+            ln = ln.strip()
+            if not ln:
+                continue
+            try:
+                d2 = json.loads(ln)
+            except Exception:
+                continue
+            kunci = nkey(d2.get("kata", ""))
+            if not kunci:
+                continue
+            fr = d2.get("frek", 999999)
+            fr = fr if isinstance(fr, int) and 0 < fr < 999999 else 999999
+            gl = [x for x in (d2.get("glosa") or []) if isinstance(x, str)]
+            if gl:
+                out[kunci] = (d2.get("kata", ""), fr, gl)
+    return out
+
+
 per_bahasa, tanpa_glosa, contoh = {}, {}, {}
 for nama in BAHASA:
     kode = NAMA2KODE[nama]
@@ -181,12 +208,18 @@ for nama in BAHASA:
     ada, no_max, bagian = muat_07(nama)
     glosa = muat_glosa(nama)
     gap = [(w, fr) for w, fr in t1 if nkey(w) not in ada or not ada.get(nkey(w), ("", 0))[0]]
+    sastra = muat_sastra(nama)          # gap puitis di luar T1 [frek = frek korpus panen]
+    sudah = {nkey(w) for w, _ in gap}
+    for k, (w_sa, fr_sa, _gl) in sorted(sastra.items()):
+        if k not in sudah and (k not in ada or not ada.get(k, ("", 0))[0]):
+            gap.append((w_sa, fr_sa))
+            sudah.add(k)
     n_baru = n_lewati = n_tanpa = 0
     contoh[nama] = []
     for w, fr in gap:
         k = nkey(w)
         pilih, alasan = None, "tanpa-glosa"
-        for g in glosa.get(k, []):
+        for g in (sastra.get(k, (w, fr, []))[2] + glosa.get(k, [])):
             ok, res = glosa_ok(g)
             if ok:
                 pilih = res

@@ -4,7 +4,7 @@
 
 | Aspek | Nilai |
 |---|---|
-| Arti terverifikasi | **217.156** (km 6.452 · lo 3.980 · my 3.970 · tet 6.053 · ms 11.935) |
+| Arti terverifikasi | **217.177** (km 6.452 · lo 3.980 · my 3.970 · tet 6.053 · ms 11.935) |
 | Sifat | **makna tunggal** (kata ganda 0 — gerbang P3) |
 | Invarian | **07 ⊆ 01** (07-di-luar-01 = 0 — gerbang P1) |
 

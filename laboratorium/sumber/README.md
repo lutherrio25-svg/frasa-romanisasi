@@ -34,6 +34,27 @@ Semua file di folder ini adalah data mentah sumber — bukan turunan mesin. Turu
 - Unduhan zip & `db.sqlite` mentah tidak di-commit [bisa diunduh ulang]; ekstrak
   turunan TSV di-commit sebagai bahan panen.
 
+## Sumber panen sastra/literer Jepang (2026-12-19)
+- **Aozora Bunko [青空文庫]** — https://www.aozora.gr.jp/ [indeks
+  `/index_pages/index_all.html`, teks `/cards/<persona>/files/<karya>_txt_<versi>.zip`].
+  **Domain publik** (karya sastra hak cipta kedaluwarsa; situs meminta atribusi
+  '出典: 青空文庫' + nomor kartu). Unduhan: **1.233 karya · 21.796.242 karakter**
+  ke `aozora-bunko/teks/` [mentah, tidak di-commit — bisa diunduh ulang;
+  `aozora-bunko/index.jsonl` + `cards.json` = manifest turunan].
+  Dipakai utk frek kosakata puitis ja [lihat `kamus/03-arti-dan-bukti/kandidat-sastra-ja.md`].
+- **Wiktionary (en) — entri ber-tag sastra/puitis** [CC BY-SA 4.0]:
+  kategori `Category:Japanese poetic terms` (112 entri) +
+  `Category:Japanese literary terms` (500 entri) via API kategori MediaWiki
+  [`wiktionary-sastra-ja/kategori-sastra.json`]. Turunan dump **kaikki.org**
+  [CC BY-SA 4.0] `https://kaikki.org/dictionary/Japanese/kaikki.org-dictionary-Japanese.jsonl`
+  [387 MB] URL dicatat; ekstraksi entri ber-tag memakai API Wiktionary hulu
+  [data sama] karena dump mentah tak disimpan [ikuti pola raw-dihapus].
+- **Tatoeba (ja)** [CC BY 2.0 FR] — pencarian tag 'literary' via API
+  (2026-12-19) TIDAK mengembalikan entri ja; dicatat: tidak tersedia.
+  Bukti kalimat ja tetap memakai `tatoeba/` + `kamus/02-kalimat/japanese.md`.
+- **OMW 1.4 × Wordnet Bahasa** [MIT] — glosa id berbukti sinset utk kata
+  puitis [しじま, 黎明, 明星, 啜り泣き, 朝ぼらけ, 影法師, 幻, 灯火].
+
 ## Sumber gelombang T1-80 tahap-5 (2026-12-19) — glosa BARU ko/zh/th
 - **kaikki.org / Wiktextract** [CC BY-SA 4.0 — turunan Wiktionary] — dump JSONL
   edisi Korean/Chinese/Thai/Indonesian:

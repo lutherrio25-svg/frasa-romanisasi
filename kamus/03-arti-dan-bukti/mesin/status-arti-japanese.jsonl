@@ -1,20 +1,29 @@
 {"kata": "ない", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "おまえ", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "から", "frek": 2, "status": "TERVERIFIKASI"}
+{"kata": "寝込む", "frek": 2, "status": "TERVERIFIKASI"}
+{"kata": "残照", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "です", "frek": 3, "status": "TERVERIFIKASI"}
+{"kata": "朝ぼらけ", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "する", "frek": 4, "status": "TERVERIFIKASI"}
+{"kata": "初雪", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "我等", "frek": 4, "status": "TERVERIFIKASI"}
+{"kata": "星屑", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "きみたち", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "ます", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "こと", "frek": 6, "status": "TERVERIFIKASI"}
 {"kata": "いる", "frek": 7, "status": "TERVERIFIKASI"}
 {"kata": "てる", "frek": 8, "status": "kosong"}
+{"kata": "啜り泣き", "frek": 8, "status": "TERVERIFIKASI"}
 {"kata": "ある", "frek": 9, "status": "TERVERIFIKASI"}
 {"kata": "人", "frek": 10, "status": "TERVERIFIKASI"}
+{"kata": "こなごな", "frek": 11, "status": "TERVERIFIKASI"}
 {"kata": "日", "frek": 11, "status": "TERVERIFIKASI"}
 {"kata": "いい", "frek": 12, "status": "TERVERIFIKASI"}
+{"kata": "しじま", "frek": 12, "status": "TERVERIFIKASI"}
 {"kata": "なっ", "frek": 13, "status": "kosong"}
 {"kata": "まし", "frek": 14, "status": "TERVERIFIKASI"}
+{"kata": "月影", "frek": 14, "status": "TERVERIFIKASI"}
 {"kata": "この", "frek": 15, "status": "TERVERIFIKASI"}
 {"kata": "そう", "frek": 16, "status": "TERVERIFIKASI"}
 {"kata": "って", "frek": 17, "status": "TERVERIFIKASI"}
@@ -31,16 +40,22 @@
 {"kata": "まで", "frek": 27, "status": "TERVERIFIKASI"}
 {"kata": "なる", "frek": 28, "status": "TERVERIFIKASI"}
 {"kata": "なら", "frek": 29, "status": "TERVERIFIKASI"}
+{"kata": "影法師", "frek": 30, "status": "TERVERIFIKASI"}
 {"kata": "月", "frek": 30, "status": "TERVERIFIKASI"}
 {"kata": "だっ", "frek": 31, "status": "kosong"}
+{"kata": "灯火", "frek": 31, "status": "TERVERIFIKASI"}
 {"kata": "という", "frek": 32, "status": "TERVERIFIKASI"}
 {"kata": "中", "frek": 33, "status": "TERVERIFIKASI"}
 {"kata": "それ", "frek": 34, "status": "TERVERIFIKASI"}
 {"kata": "でも", "frek": 35, "status": "TERVERIFIKASI"}
 {"kata": "れる", "frek": 36, "status": "TERVERIFIKASI"}
 {"kata": "だろ", "frek": 37, "status": "ada-kandidat"}
+{"kata": "夜空", "frek": 37, "status": "TERVERIFIKASI"}
+{"kata": "明星", "frek": 37, "status": "TERVERIFIKASI"}
 {"kata": "なく", "frek": 38, "status": "TERVERIFIKASI"}
+{"kata": "旅路", "frek": 38, "status": "TERVERIFIKASI"}
 {"kata": "ため", "frek": 39, "status": "TERVERIFIKASI"}
+{"kata": "黎明", "frek": 39, "status": "TERVERIFIKASI"}
 {"kata": "あり", "frek": 40, "status": "kosong"}
 {"kata": "もの", "frek": 41, "status": "TERVERIFIKASI"}
 {"kata": "あっ", "frek": 42, "status": "kosong"}
@@ -82,6 +97,7 @@
 {"kata": "家", "frek": 71, "status": "TERVERIFIKASI"}
 {"kata": "たり", "frek": 72, "status": "TERVERIFIKASI"}
 {"kata": "円", "frek": 73, "status": "TERVERIFIKASI"}
+{"kata": "慟哭", "frek": 73, "status": "TERVERIFIKASI"}
 {"kata": "後", "frek": 74, "status": "TERVERIFIKASI"}
 {"kata": "のに", "frek": 75, "status": "TERVERIFIKASI"}
 {"kata": "みたい", "frek": 76, "status": "TERVERIFIKASI"}
@@ -124,6 +140,7 @@
 {"kata": "ゲーム", "frek": 114, "status": "TERVERIFIKASI"}
 {"kata": "そして", "frek": 115, "status": "TERVERIFIKASI"}
 {"kata": "思い", "frek": 116, "status": "TERVERIFIKASI"}
+{"kata": "宵", "frek": 117, "status": "TERVERIFIKASI"}
 {"kata": "情報", "frek": 117, "status": "TERVERIFIKASI"}
 {"kata": "くらい", "frek": 118, "status": "TERVERIFIKASI"}
 {"kata": "しよ", "frek": 119, "status": "kosong"}
@@ -176,6 +193,7 @@
 {"kata": "ただ", "frek": 163, "status": "TERVERIFIKASI"}
 {"kata": "ましょ", "frek": 164, "status": "kosong"}
 {"kata": "わけ", "frek": 165, "status": "TERVERIFIKASI"}
+{"kata": "落葉", "frek": 165, "status": "TERVERIFIKASI"}
 {"kata": "入っ", "frek": 166, "status": "kosong"}
 {"kata": "女性", "frek": 167, "status": "TERVERIFIKASI"}
 {"kata": "東京", "frek": 168, "status": "TERVERIFIKASI"}
@@ -282,6 +300,7 @@
 {"kata": "女子", "frek": 270, "status": "TERVERIFIKASI"}
 {"kata": "学校", "frek": 271, "status": "TERVERIFIKASI"}
 {"kata": "最高", "frek": 272, "status": "TERVERIFIKASI"}
+{"kata": "幻", "frek": 273, "status": "TERVERIFIKASI"}
 {"kata": "状態", "frek": 273, "status": "TERVERIFIKASI"}
 {"kata": "画像", "frek": 274, "status": "TERVERIFIKASI"}
 {"kata": "発売", "frek": 275, "status": "TERVERIFIKASI"}
@@ -9629,7 +9648,7 @@
 {"kata": "提起", "frek": 9810, "status": "kosong"}
 {"kata": "撒き", "frek": 9811, "status": "kosong"}
 {"kata": "日系", "frek": 9812, "status": "TERVERIFIKASI"}
-{"kata": "星空", "frek": 9813, "status": "kosong"}
+{"kata": "星空", "frek": 9813, "status": "TERVERIFIKASI"}
 {"kata": "暗闇", "frek": 9814, "status": "TERVERIFIKASI"}
 {"kata": "書こ", "frek": 9815, "status": "kosong"}
 {"kata": "最善", "frek": 9816, "status": "TERVERIFIKASI"}
@@ -13238,7 +13257,6 @@
 {"kata": "囲い", "frek": 13519, "status": "TERVERIFIKASI"}
 {"kata": "増量", "frek": 13520, "status": "ada-kandidat"}
 {"kata": "夕日", "frek": 13521, "status": "ada-kandidat"}
-{"kata": "夜空", "frek": 13522, "status": "ada-kandidat"}
 {"kata": "失神", "frek": 13523, "status": "TERVERIFIKASI"}
 {"kata": "奉納", "frek": 13524, "status": "kosong"}
 {"kata": "始まら", "frek": 13525, "status": "kosong"}
@@ -14768,7 +14786,6 @@
 {"kata": "駆け引き", "frek": 15088, "status": "ada-kandidat"}
 {"kata": "高円寺", "frek": 15089, "status": "kosong"}
 {"kata": "麗子", "frek": 15090, "status": "ada-kandidat"}
-{"kata": "黎明", "frek": 15091, "status": "ada-kandidat"}
 {"kata": "えら", "frek": 15093, "status": "TERVERIFIKASI"}
 {"kata": "えらく", "frek": 15094, "status": "kosong"}
 {"kata": "おさえ", "frek": 15095, "status": "kosong"}
@@ -22209,7 +22226,6 @@
 {"kata": "散財", "frek": 22748, "status": "ada-kandidat"}
 {"kata": "日暮里", "frek": 22749, "status": "ada-kandidat"}
 {"kata": "旧約", "frek": 22750, "status": "kosong"}
-{"kata": "明星", "frek": 22751, "status": "ada-kandidat"}
 {"kata": "春夏秋冬", "frek": 22752, "status": "ada-kandidat"}
 {"kata": "昼前", "frek": 22753, "status": "ada-kandidat"}
 {"kata": "智也", "frek": 22754, "status": "ada-kandidat"}
@@ -25443,7 +25459,6 @@
 {"kata": "断ち", "frek": 26089, "status": "kosong"}
 {"kata": "新町", "frek": 26090, "status": "kosong"}
 {"kata": "新都", "frek": 26091, "status": "ada-kandidat"}
-{"kata": "旅路", "frek": 26092, "status": "ada-kandidat"}
 {"kata": "旗本", "frek": 26093, "status": "ada-kandidat"}
 {"kata": "既出", "frek": 26094, "status": "ada-kandidat"}
 {"kata": "日経新聞", "frek": 26095, "status": "kosong"}
@@ -27686,7 +27701,6 @@
 {"kata": "温床", "frek": 28398, "status": "ada-kandidat"}
 {"kata": "漂着", "frek": 28399, "status": "kosong"}
 {"kata": "漸く", "frek": 28400, "status": "ada-kandidat"}
-{"kata": "灯火", "frek": 28401, "status": "ada-kandidat"}
 {"kata": "無臭", "frek": 28402, "status": "ada-kandidat"}
 {"kata": "片手間", "frek": 28403, "status": "kosong"}
 {"kata": "物足りなく", "frek": 28404, "status": "kosong"}
@@ -28760,7 +28774,6 @@
 {"kata": "花札", "frek": 29498, "status": "ada-kandidat"}
 {"kata": "芳賀", "frek": 29499, "status": "ada-kandidat"}
 {"kata": "落ち葉", "frek": 29500, "status": "kosong"}
-{"kata": "落葉", "frek": 29501, "status": "kosong"}
 {"kata": "葬り", "frek": 29502, "status": "ada-kandidat"}
 {"kata": "藤浪", "frek": 29503, "status": "kosong"}
 {"kata": "血族", "frek": 29504, "status": "TERVERIFIKASI"}
@@ -31106,7 +31119,6 @@
 {"kata": "日持ち", "frek": 31920, "status": "ada-kandidat"}
 {"kata": "早慶", "frek": 31921, "status": "ada-kandidat"}
 {"kata": "明治天皇", "frek": 31922, "status": "ada-kandidat"}
-{"kata": "星屑", "frek": 31923, "status": "ada-kandidat"}
 {"kata": "春野", "frek": 31924, "status": "kosong"}
 {"kata": "智彦", "frek": 31925, "status": "ada-kandidat"}
 {"kata": "曇り空", "frek": 31926, "status": "ada-kandidat"}
@@ -31882,7 +31894,6 @@
 {"kata": "暗転", "frek": 32719, "status": "kosong"}
 {"kata": "曜子", "frek": 32720, "status": "kosong"}
 {"kata": "書留", "frek": 32721, "status": "ada-kandidat"}
-{"kata": "月影", "frek": 32722, "status": "ada-kandidat"}
 {"kata": "月食", "frek": 32723, "status": "TERVERIFIKASI"}
 {"kata": "有り様", "frek": 32724, "status": "ada-kandidat"}
 {"kata": "朝日放送", "frek": 32725, "status": "kosong"}
@@ -32185,7 +32196,6 @@
 {"kata": "冷え込み", "frek": 33034, "status": "kosong"}
 {"kata": "出回り", "frek": 33035, "status": "kosong"}
 {"kata": "刑部", "frek": 33036, "status": "kosong"}
-{"kata": "初雪", "frek": 33037, "status": "ada-kandidat"}
 {"kata": "割り切れる", "frek": 33038, "status": "ada-kandidat"}
 {"kata": "創成", "frek": 33039, "status": "ada-kandidat"}
 {"kata": "劇団四季", "frek": 33040, "status": "kosong"}
@@ -36093,7 +36103,6 @@
 {"kata": "くすぐっ", "frek": 37046, "status": "kosong"}
 {"kata": "これ程", "frek": 37047, "status": "kosong"}
 {"kata": "ざけんな", "frek": 37048, "status": "kosong"}
-{"kata": "しじま", "frek": 37049, "status": "ada-kandidat"}
 {"kata": "そし", "frek": 37052, "status": "ada-kandidat"}
 {"kata": "そろえる", "frek": 37053, "status": "ada-kandidat"}
 {"kata": "ちりばめ", "frek": 37054, "status": "kosong"}
@@ -44215,7 +44224,6 @@
 {"kata": "恒心", "frek": 45460, "status": "ada-kandidat"}
 {"kata": "感づい", "frek": 45461, "status": "kosong"}
 {"kata": "感光", "frek": 45462, "status": "ada-kandidat"}
-{"kata": "慟哭", "frek": 45463, "status": "kosong"}
 {"kata": "所収", "frek": 45464, "status": "kosong"}
 {"kata": "抜け出せる", "frek": 45465, "status": "kosong"}
 {"kata": "抜糸", "frek": 45466, "status": "ada-kandidat"}
@@ -44630,7 +44638,6 @@
 {"kata": "学府", "frek": 45887, "status": "ada-kandidat"}
 {"kata": "安宿", "frek": 45888, "status": "ada-kandidat"}
 {"kata": "寄せ書き", "frek": 45889, "status": "kosong"}
-{"kata": "寝込む", "frek": 45890, "status": "ada-kandidat"}
 {"kata": "寝間着", "frek": 45891, "status": "TERVERIFIKASI"}
 {"kata": "小布施", "frek": 45892, "status": "kosong"}
 {"kata": "山河", "frek": 45893, "status": "kosong"}
@@ -51002,7 +51009,6 @@
 {"kata": "幕切れ", "frek": 52486, "status": "ada-kandidat"}
 {"kata": "干せ", "frek": 52487, "status": "kosong"}
 {"kata": "弾痕", "frek": 52488, "status": "ada-kandidat"}
-{"kata": "影法師", "frek": 52489, "status": "ada-kandidat"}
 {"kata": "忌む", "frek": 52490, "status": "TERVERIFIKASI"}
 {"kata": "思いつめ", "frek": 52491, "status": "kosong"}
 {"kata": "思惟", "frek": 52492, "status": "ada-kandidat"}
@@ -53969,7 +53975,6 @@
 {"kata": "歳上", "frek": 55562, "status": "kosong"}
 {"kata": "歴訪", "frek": 55563, "status": "ada-kandidat"}
 {"kata": "死に絶える", "frek": 55564, "status": "ada-kandidat"}
-{"kata": "残照", "frek": 55565, "status": "ada-kandidat"}
 {"kata": "毛ガニ", "frek": 55566, "status": "kosong"}
 {"kata": "水っぽい", "frek": 55567, "status": "TERVERIFIKASI"}
 {"kata": "水臭い", "frek": 55568, "status": "ada-kandidat"}
@@ -81954,7 +81959,6 @@
 {"kata": "くいこみ", "frek": 84752, "status": "kosong"}
 {"kata": "くみ上げる", "frek": 84753, "status": "kosong"}
 {"kata": "けん銃", "frek": 84754, "status": "ada-kandidat"}
-{"kata": "こなごな", "frek": 84755, "status": "kosong"}
 {"kata": "しげみ", "frek": 84757, "status": "kosong"}
 {"kata": "しみこん", "frek": 84758, "status": "kosong"}
 {"kata": "じょせい", "frek": 84760, "status": "kosong"}
@@ -138911,7 +138915,6 @@
 {"kata": "有明山", "frek": 144638, "status": "kosong"}
 {"kata": "有泉", "frek": 144639, "status": "kosong"}
 {"kata": "有高", "frek": 144640, "status": "kosong"}
-{"kata": "朝ぼらけ", "frek": 144641, "status": "ada-kandidat"}
 {"kata": "木いちご", "frek": 144642, "status": "kosong"}
 {"kata": "木脇", "frek": 144643, "status": "kosong"}
 {"kata": "本住", "frek": 144644, "status": "kosong"}
@@ -155678,13 +155681,11 @@
 {"kata": "abc", "frek": 999999, "status": "kosong"}
 {"kata": "ＡＢＣＤライン", "frek": 999999, "status": "kosong"}
 {"kata": "ＡＢＣＤ包囲網", "frek": 999999, "status": "kosong"}
-{"kata": "ＡＢＣＤ包囲陣", "frek": 999999, "status": "kosong"}
-{"kata": "ＡＢＣ兵器", "frek": 999999, "status": "kosong"}
-{"kata": "abc順", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "abe", "frek": 999999, "status": "kosong"}
-{"kata": "abegā", "frek": 999999, "status": "kosong"}
-{"kata": "abekku", "frek": 999999, "status": "kosong"}
-{"kata": "abekku hōmuran", "frek": 999999, "status": "kosong"}
+{"kata": "発掘地", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "発掘現場", "frek": 999999, "status": "kosong"}
+{"kata": "発掘調査", "frek": 999999, "status": "kosong"}
+{"kata": "発掘隊", "frek": 999999, "status": "kosong"}
+{"kata": "発揚+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "発揮+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "発散+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "発散型境界", "frek": 999999, "status": "kosong"}
@@ -232943,6 +232944,13 @@
 {"kata": "𲀋", "frek": 999999, "status": "kosong"}
 {"kata": "𲅅", "frek": 999999, "status": "kosong"}
 {"kata": "𲈰", "frek": 999999, "status": "kosong"}
+{"kata": "ＡＢＣＤ包囲陣", "frek": 999999, "status": "kosong"}
+{"kata": "ＡＢＣ兵器", "frek": 999999, "status": "kosong"}
+{"kata": "abc順", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "abe", "frek": 999999, "status": "kosong"}
+{"kata": "abegā", "frek": 999999, "status": "kosong"}
+{"kata": "abekku", "frek": 999999, "status": "kosong"}
+{"kata": "abekku hōmuran", "frek": 999999, "status": "kosong"}
 {"kata": "abekkuhōmuran", "frek": 999999, "status": "kosong"}
 {"kata": "abekobe", "frek": 999999, "status": "kosong"}
 {"kata": "abenomikusu", "frek": 999999, "status": "kosong"}
@@ -286902,6 +286910,7 @@
 {"kata": "かいてんとう", "frek": 999999, "status": "kosong"}
 {"kata": "かいてんとびら", "frek": 999999, "status": "kosong"}
 {"kata": "かいてんのぞきえ", "frek": 999999, "status": "kosong"}
+{"kata": "かいでんぱ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "かいてんばいばい", "frek": 999999, "status": "kosong"}
 {"kata": "かいてんばな", "frek": 999999, "status": "kosong"}
 {"kata": "かいてんはんけい", "frek": 999999, "status": "kosong"}
@@ -544419,7 +544428,6 @@
 {"kata": "啜りなき+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "啜りなく", "frek": 999999, "status": "kosong"}
 {"kata": "啜り上げる", "frek": 999999, "status": "kosong"}
-{"kata": "啜り泣き", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "啜り泣き+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "啜り込む", "frek": 999999, "status": "kosong"}
 {"kata": "啜上げる", "frek": 999999, "status": "kosong"}
@@ -561632,7 +561640,6 @@
 {"kata": "宴会政治", "frek": 999999, "status": "kosong"}
 {"kata": "宴楽", "frek": 999999, "status": "kosong"}
 {"kata": "宴遊", "frek": 999999, "status": "kosong"}
-{"kata": "宵", "frek": 999999, "status": "kosong"}
 {"kata": "宵っぱり", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "宵の明星", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "宵寝", "frek": 999999, "status": "kosong"}
@@ -570160,7 +570167,6 @@
 {"kata": "幹音", "frek": 999999, "status": "kosong"}
 {"kata": "幺", "frek": 999999, "status": "kosong"}
 {"kata": "幺九牌", "frek": 999999, "status": "kosong"}
-{"kata": "幻", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "幻を追う", "frek": 999999, "status": "kosong"}
 {"kata": "幻人", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "幻味", "frek": 999999, "status": "kosong"}
@@ -632930,8 +632936,3 @@
 {"kata": "発振機", "frek": 999999, "status": "kosong"}
 {"kata": "発掘+する", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "発掘作業", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "発掘地", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "発掘現場", "frek": 999999, "status": "kosong"}
-{"kata": "発掘調査", "frek": 999999, "status": "kosong"}
-{"kata": "発掘隊", "frek": 999999, "status": "kosong"}
-{"kata": "発揚+する", "frek": 999999, "status": "ada-kandidat"}

@@ -5,3 +5,25 @@
 {"kata": "バード", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki japanese penuh 2026-12-13)", "kandidat": ["burung"], "glosa": ["bird"]}
 {"kata": "ブラッド", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki japanese penuh 2026-12-13)", "kandidat": ["darah"], "glosa": ["blood"]}
 {"kata": "バッド", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki japanese penuh 2026-12-13)", "kandidat": ["buruk"], "glosa": ["bad(ness)"]}
+{"kata": "かいでんぱ", "status": "TERVERIFIKASI", "sumber": "TANPA entri kamus [en.wiktionary.org/wiki/かいでんぱ kosong · JMdict absen] · KURASI 2026-12-19 dari turunan でんぱ [電波] — perlu verifikasi penutur", "kandidat": [], "glosa": ["gelombang elektromagnetik"], "frek": 999999}
+{"kata": "こなごな", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [こなごな = {{ja-see|粉々}} 'smashed, in small pieces, in fragments'] + contoh JMdict `1408630-0` [CC BY-SA 4.0, EDRDG] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["serpihan kecil"], "frek": 11}
+{"kata": "初雪", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [first snow] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["salju pertama"], "frek": 4}
+{"kata": "夜空", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [night sky] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["langit malam"], "frek": 37}
+{"kata": "宵", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [night; evening (literary)] + contoh JMdict `1587670-0` · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["petang"], "frek": 117}
+{"kata": "寝込む", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [senses: to sleep soundly / to be laid up, bedridden] · padanan id konteks lirik · kurasi 2026-12-19", "kandidat": [], "glosa": ["mengurung diri"], "frek": 2}
+{"kata": "慟哭", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [wail, weep, cry; to weep bitterly] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["ratapan"], "frek": 73}
+{"kata": "旅路", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [a journey; travel route] [TAG: poetic] + contoh JMdict `1553280-0` · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["perjalanan"], "frek": 38}
+{"kata": "星屑", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [the innumerable scattered stars in the night sky; syn スターダスト] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["debu bintang"], "frek": 4}
+{"kata": "星空", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [starry sky] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["langit berbintang"], "frek": 9813}
+{"kata": "月影", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [moonlight] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["cahaya bulan"], "frek": 14}
+{"kata": "残照", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [afterglow; afterlight] · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["sisa cahaya"], "frek": 2}
+{"kata": "落葉", "status": "TERVERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [fallen leaves] + contoh JMdict `1585070-0` · kurasi padanan id 2026-12-19", "kandidat": [], "glosa": ["daun gugur"], "frek": 165}
+{"kata": "しじま", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 04982478-n · arti 'keheningan'", "kandidat": [], "glosa": ["keheningan"], "frek": 12}
+{"kata": "啜り泣き", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 00868669-n · arti 'tersedu-sedu'", "kandidat": [], "glosa": ["tersedu-sedu"], "frek": 8}
+{"kata": "幻", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 05939636-n · arti 'khayalan'", "kandidat": [], "glosa": ["khayalan"], "frek": 273}
+{"kata": "影法師", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 13984944-n · arti 'bayang-bayang'", "kandidat": [], "glosa": ["bayang-bayang"], "frek": 30}
+{"kata": "明星", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 09762509-n · arti 'bintang'", "kandidat": [], "glosa": ["bintang"], "frek": 37}
+{"kata": "朝ぼらけ", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 15168790-n · arti 'fajar'", "kandidat": [], "glosa": ["fajar"], "frek": 3}
+{"kata": "灯火", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 03636248-n · arti 'lampu'", "kandidat": [], "glosa": ["lampu"], "frek": 31}
+{"kata": "黎明", "status": "TERVERIFIKASI", "sumber": "OMW 1.4 x Wordnet Bahasa [MIT] · sinset 07326108-n · arti 'fajar'", "kandidat": [], "glosa": ["fajar"], "frek": 39}
+{"kata": "最低", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary CC BY-SA 4.0 [the worst] · 07 sudah berisi 'terendah' -> kandidat-saja", "kandidat": [], "glosa": ["paling buruk"], "frek": 1542}

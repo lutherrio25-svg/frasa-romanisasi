@@ -1,20 +1,29 @@
 {"kata": "ない", "frek": 1, "pos": true, "label": true}
 {"kata": "おまえ", "frek": 2, "pos": true, "label": false}
 {"kata": "から", "frek": 2, "pos": true, "label": true}
+{"kata": "寝込む", "frek": 2, "pos": true, "label": false}
+{"kata": "残照", "frek": 2, "pos": true, "label": true}
 {"kata": "です", "frek": 3, "pos": true, "label": false}
+{"kata": "朝ぼらけ", "frek": 3, "pos": true, "label": false}
 {"kata": "する", "frek": 4, "pos": true, "label": false}
+{"kata": "初雪", "frek": 4, "pos": true, "label": true}
 {"kata": "我等", "frek": 4, "pos": true, "label": false}
+{"kata": "星屑", "frek": 4, "pos": true, "label": true}
 {"kata": "きみたち", "frek": 5, "pos": true, "label": false}
 {"kata": "ます", "frek": 5, "pos": true, "label": true}
 {"kata": "こと", "frek": 6, "pos": true, "label": true}
 {"kata": "いる", "frek": 7, "pos": true, "label": false}
 {"kata": "てる", "frek": 8, "pos": true, "label": true}
+{"kata": "啜り泣き", "frek": 8, "pos": true, "label": false}
 {"kata": "ある", "frek": 9, "pos": true, "label": false}
 {"kata": "人", "frek": 10, "pos": true, "label": true}
+{"kata": "こなごな", "frek": 11, "pos": true, "label": false}
 {"kata": "日", "frek": 11, "pos": true, "label": true}
 {"kata": "いい", "frek": 12, "pos": true, "label": false}
+{"kata": "しじま", "frek": 12, "pos": true, "label": true}
 {"kata": "なっ", "frek": 13, "pos": true, "label": false}
 {"kata": "まし", "frek": 14, "pos": true, "label": false}
+{"kata": "月影", "frek": 14, "pos": true, "label": true}
 {"kata": "この", "frek": 15, "pos": true, "label": true}
 {"kata": "そう", "frek": 16, "pos": true, "label": true}
 {"kata": "って", "frek": 17, "pos": true, "label": false}
@@ -31,16 +40,22 @@
 {"kata": "まで", "frek": 27, "pos": true, "label": false}
 {"kata": "なる", "frek": 28, "pos": true, "label": true}
 {"kata": "なら", "frek": 29, "pos": true, "label": false}
+{"kata": "影法師", "frek": 30, "pos": true, "label": false}
 {"kata": "月", "frek": 30, "pos": true, "label": true}
 {"kata": "だっ", "frek": 31, "pos": true, "label": false}
+{"kata": "灯火", "frek": 31, "pos": true, "label": true}
 {"kata": "という", "frek": 32, "pos": true, "label": false}
 {"kata": "中", "frek": 33, "pos": true, "label": true}
 {"kata": "それ", "frek": 34, "pos": true, "label": false}
 {"kata": "でも", "frek": 35, "pos": true, "label": false}
 {"kata": "れる", "frek": 36, "pos": true, "label": false}
 {"kata": "だろ", "frek": 37, "pos": true, "label": false}
+{"kata": "夜空", "frek": 37, "pos": true, "label": true}
+{"kata": "明星", "frek": 37, "pos": true, "label": true}
 {"kata": "なく", "frek": 38, "pos": true, "label": false}
+{"kata": "旅路", "frek": 38, "pos": true, "label": false}
 {"kata": "ため", "frek": 39, "pos": true, "label": true}
+{"kata": "黎明", "frek": 39, "pos": true, "label": true}
 {"kata": "あり", "frek": 40, "pos": true, "label": true}
 {"kata": "もの", "frek": 41, "pos": true, "label": false}
 {"kata": "あっ", "frek": 42, "pos": true, "label": false}
@@ -82,6 +97,7 @@
 {"kata": "家", "frek": 71, "pos": true, "label": true}
 {"kata": "たり", "frek": 72, "pos": true, "label": false}
 {"kata": "円", "frek": 73, "pos": true, "label": true}
+{"kata": "慟哭", "frek": 73, "pos": true, "label": false}
 {"kata": "後", "frek": 74, "pos": true, "label": true}
 {"kata": "のに", "frek": 75, "pos": true, "label": false}
 {"kata": "みたい", "frek": 76, "pos": true, "label": false}
@@ -124,6 +140,7 @@
 {"kata": "ゲーム", "frek": 114, "pos": true, "label": false}
 {"kata": "そして", "frek": 115, "pos": true, "label": false}
 {"kata": "思い", "frek": 116, "pos": true, "label": false}
+{"kata": "宵", "frek": 117, "pos": true, "label": true}
 {"kata": "情報", "frek": 117, "pos": true, "label": false}
 {"kata": "くらい", "frek": 118, "pos": true, "label": false}
 {"kata": "しよ", "frek": 119, "pos": true, "label": false}
@@ -176,6 +193,7 @@
 {"kata": "ただ", "frek": 163, "pos": true, "label": false}
 {"kata": "ましょ", "frek": 164, "pos": true, "label": false}
 {"kata": "わけ", "frek": 165, "pos": true, "label": false}
+{"kata": "落葉", "frek": 165, "pos": true, "label": true}
 {"kata": "入っ", "frek": 166, "pos": true, "label": false}
 {"kata": "女性", "frek": 167, "pos": true, "label": false}
 {"kata": "東京", "frek": 168, "pos": true, "label": true}
@@ -282,6 +300,7 @@
 {"kata": "女子", "frek": 270, "pos": true, "label": true}
 {"kata": "学校", "frek": 271, "pos": true, "label": false}
 {"kata": "最高", "frek": 272, "pos": true, "label": false}
+{"kata": "幻", "frek": 273, "pos": true, "label": true}
 {"kata": "状態", "frek": 273, "pos": true, "label": false}
 {"kata": "画像", "frek": 274, "pos": true, "label": false}
 {"kata": "発売", "frek": 275, "pos": true, "label": false}
@@ -13238,7 +13257,6 @@
 {"kata": "囲い", "frek": 13519, "pos": true, "label": false}
 {"kata": "増量", "frek": 13520, "pos": true, "label": false}
 {"kata": "夕日", "frek": 13521, "pos": true, "label": true}
-{"kata": "夜空", "frek": 13522, "pos": true, "label": true}
 {"kata": "失神", "frek": 13523, "pos": true, "label": false}
 {"kata": "奉納", "frek": 13524, "pos": true, "label": true}
 {"kata": "始まら", "frek": 13525, "pos": true, "label": false}
@@ -14768,7 +14786,6 @@
 {"kata": "駆け引き", "frek": 15088, "pos": true, "label": false}
 {"kata": "高円寺", "frek": 15089, "pos": true, "label": true}
 {"kata": "麗子", "frek": 15090, "pos": true, "label": true}
-{"kata": "黎明", "frek": 15091, "pos": true, "label": true}
 {"kata": "えら", "frek": 15093, "pos": true, "label": false}
 {"kata": "えらく", "frek": 15094, "pos": true, "label": false}
 {"kata": "おさえ", "frek": 15095, "pos": true, "label": false}
@@ -22209,7 +22226,6 @@
 {"kata": "散財", "frek": 22748, "pos": true, "label": false}
 {"kata": "日暮里", "frek": 22749, "pos": true, "label": true}
 {"kata": "旧約", "frek": 22750, "pos": true, "label": true}
-{"kata": "明星", "frek": 22751, "pos": true, "label": true}
 {"kata": "春夏秋冬", "frek": 22752, "pos": true, "label": true}
 {"kata": "昼前", "frek": 22753, "pos": true, "label": false}
 {"kata": "智也", "frek": 22754, "pos": true, "label": true}
@@ -25443,7 +25459,6 @@
 {"kata": "断ち", "frek": 26089, "pos": true, "label": false}
 {"kata": "新町", "frek": 26090, "pos": true, "label": true}
 {"kata": "新都", "frek": 26091, "pos": true, "label": true}
-{"kata": "旅路", "frek": 26092, "pos": true, "label": false}
 {"kata": "旗本", "frek": 26093, "pos": true, "label": true}
 {"kata": "既出", "frek": 26094, "pos": true, "label": false}
 {"kata": "日経新聞", "frek": 26095, "pos": true, "label": true}
@@ -27686,7 +27701,6 @@
 {"kata": "温床", "frek": 28398, "pos": true, "label": false}
 {"kata": "漂着", "frek": 28399, "pos": true, "label": false}
 {"kata": "漸く", "frek": 28400, "pos": true, "label": false}
-{"kata": "灯火", "frek": 28401, "pos": true, "label": true}
 {"kata": "無臭", "frek": 28402, "pos": true, "label": false}
 {"kata": "片手間", "frek": 28403, "pos": true, "label": false}
 {"kata": "物足りなく", "frek": 28404, "pos": true, "label": false}
@@ -28760,7 +28774,6 @@
 {"kata": "花札", "frek": 29498, "pos": true, "label": false}
 {"kata": "芳賀", "frek": 29499, "pos": true, "label": true}
 {"kata": "落ち葉", "frek": 29500, "pos": true, "label": false}
-{"kata": "落葉", "frek": 29501, "pos": true, "label": true}
 {"kata": "葬り", "frek": 29502, "pos": true, "label": false}
 {"kata": "藤浪", "frek": 29503, "pos": true, "label": true}
 {"kata": "血族", "frek": 29504, "pos": true, "label": false}
@@ -31106,7 +31119,6 @@
 {"kata": "日持ち", "frek": 31920, "pos": true, "label": false}
 {"kata": "早慶", "frek": 31921, "pos": true, "label": true}
 {"kata": "明治天皇", "frek": 31922, "pos": true, "label": true}
-{"kata": "星屑", "frek": 31923, "pos": true, "label": true}
 {"kata": "春野", "frek": 31924, "pos": true, "label": true}
 {"kata": "智彦", "frek": 31925, "pos": true, "label": true}
 {"kata": "曇り空", "frek": 31926, "pos": true, "label": false}
@@ -31882,7 +31894,6 @@
 {"kata": "暗転", "frek": 32719, "pos": true, "label": false}
 {"kata": "曜子", "frek": 32720, "pos": true, "label": true}
 {"kata": "書留", "frek": 32721, "pos": true, "label": false}
-{"kata": "月影", "frek": 32722, "pos": true, "label": true}
 {"kata": "月食", "frek": 32723, "pos": true, "label": false}
 {"kata": "有り様", "frek": 32724, "pos": true, "label": false}
 {"kata": "朝日放送", "frek": 32725, "pos": true, "label": true}
@@ -32185,7 +32196,6 @@
 {"kata": "冷え込み", "frek": 33034, "pos": true, "label": false}
 {"kata": "出回り", "frek": 33035, "pos": true, "label": false}
 {"kata": "刑部", "frek": 33036, "pos": true, "label": true}
-{"kata": "初雪", "frek": 33037, "pos": true, "label": true}
 {"kata": "割り切れる", "frek": 33038, "pos": true, "label": false}
 {"kata": "創成", "frek": 33039, "pos": true, "label": true}
 {"kata": "劇団四季", "frek": 33040, "pos": true, "label": true}
@@ -36093,7 +36103,6 @@
 {"kata": "くすぐっ", "frek": 37046, "pos": true, "label": false}
 {"kata": "これ程", "frek": 37047, "pos": true, "label": false}
 {"kata": "ざけんな", "frek": 37048, "pos": true, "label": false}
-{"kata": "しじま", "frek": 37049, "pos": true, "label": true}
 {"kata": "そし", "frek": 37052, "pos": true, "label": false}
 {"kata": "そろえる", "frek": 37053, "pos": true, "label": false}
 {"kata": "ちりばめ", "frek": 37054, "pos": true, "label": false}
@@ -44215,7 +44224,6 @@
 {"kata": "恒心", "frek": 45460, "pos": true, "label": true}
 {"kata": "感づい", "frek": 45461, "pos": true, "label": false}
 {"kata": "感光", "frek": 45462, "pos": true, "label": false}
-{"kata": "慟哭", "frek": 45463, "pos": true, "label": false}
 {"kata": "所収", "frek": 45464, "pos": true, "label": false}
 {"kata": "抜け出せる", "frek": 45465, "pos": true, "label": false}
 {"kata": "抜糸", "frek": 45466, "pos": true, "label": false}
@@ -44630,7 +44638,6 @@
 {"kata": "学府", "frek": 45887, "pos": true, "label": false}
 {"kata": "安宿", "frek": 45888, "pos": true, "label": true}
 {"kata": "寄せ書き", "frek": 45889, "pos": true, "label": false}
-{"kata": "寝込む", "frek": 45890, "pos": true, "label": false}
 {"kata": "寝間着", "frek": 45891, "pos": true, "label": false}
 {"kata": "小布施", "frek": 45892, "pos": true, "label": true}
 {"kata": "山河", "frek": 45893, "pos": true, "label": true}
@@ -51002,7 +51009,6 @@
 {"kata": "幕切れ", "frek": 52486, "pos": true, "label": false}
 {"kata": "干せ", "frek": 52487, "pos": true, "label": false}
 {"kata": "弾痕", "frek": 52488, "pos": true, "label": false}
-{"kata": "影法師", "frek": 52489, "pos": true, "label": false}
 {"kata": "忌む", "frek": 52490, "pos": true, "label": false}
 {"kata": "思いつめ", "frek": 52491, "pos": true, "label": false}
 {"kata": "思惟", "frek": 52492, "pos": true, "label": true}
@@ -53969,7 +53975,6 @@
 {"kata": "歳上", "frek": 55562, "pos": true, "label": false}
 {"kata": "歴訪", "frek": 55563, "pos": true, "label": false}
 {"kata": "死に絶える", "frek": 55564, "pos": true, "label": false}
-{"kata": "残照", "frek": 55565, "pos": true, "label": true}
 {"kata": "毛ガニ", "frek": 55566, "pos": true, "label": false}
 {"kata": "水っぽい", "frek": 55567, "pos": true, "label": false}
 {"kata": "水臭い", "frek": 55568, "pos": true, "label": false}
@@ -81954,7 +81959,6 @@
 {"kata": "くいこみ", "frek": 84752, "pos": true, "label": false}
 {"kata": "くみ上げる", "frek": 84753, "pos": true, "label": false}
 {"kata": "けん銃", "frek": 84754, "pos": true, "label": false}
-{"kata": "こなごな", "frek": 84755, "pos": true, "label": false}
 {"kata": "しげみ", "frek": 84757, "pos": true, "label": true}
 {"kata": "しみこん", "frek": 84758, "pos": true, "label": false}
 {"kata": "じょせい", "frek": 84760, "pos": true, "label": false}
@@ -138911,7 +138915,6 @@
 {"kata": "有明山", "frek": 144638, "pos": true, "label": true}
 {"kata": "有泉", "frek": 144639, "pos": true, "label": true}
 {"kata": "有高", "frek": 144640, "pos": true, "label": true}
-{"kata": "朝ぼらけ", "frek": 144641, "pos": true, "label": false}
 {"kata": "木いちご", "frek": 144642, "pos": true, "label": false}
 {"kata": "木脇", "frek": 144643, "pos": true, "label": true}
 {"kata": "本住", "frek": 144644, "pos": true, "label": true}
@@ -155678,13 +155681,11 @@
 {"kata": "abc", "frek": 999999, "pos": true, "label": true}
 {"kata": "ＡＢＣＤライン", "frek": 999999, "pos": false, "label": false}
 {"kata": "ＡＢＣＤ包囲網", "frek": 999999, "pos": false, "label": false}
-{"kata": "ＡＢＣＤ包囲陣", "frek": 999999, "pos": false, "label": false}
-{"kata": "ＡＢＣ兵器", "frek": 999999, "pos": false, "label": false}
-{"kata": "abc順", "frek": 999999, "pos": true, "label": false}
-{"kata": "abe", "frek": 999999, "pos": false, "label": false}
-{"kata": "abegā", "frek": 999999, "pos": false, "label": false}
-{"kata": "abekku", "frek": 999999, "pos": false, "label": false}
-{"kata": "abekku hōmuran", "frek": 999999, "pos": false, "label": false}
+{"kata": "発掘地", "frek": 999999, "pos": true, "label": false}
+{"kata": "発掘現場", "frek": 999999, "pos": false, "label": false}
+{"kata": "発掘調査", "frek": 999999, "pos": false, "label": false}
+{"kata": "発掘隊", "frek": 999999, "pos": false, "label": false}
+{"kata": "発揚+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "発揮+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "発散+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "発散型境界", "frek": 999999, "pos": false, "label": false}
@@ -232943,6 +232944,13 @@
 {"kata": "𲀋", "frek": 999999, "pos": false, "label": false}
 {"kata": "𲅅", "frek": 999999, "pos": false, "label": false}
 {"kata": "𲈰", "frek": 999999, "pos": false, "label": false}
+{"kata": "ＡＢＣＤ包囲陣", "frek": 999999, "pos": false, "label": false}
+{"kata": "ＡＢＣ兵器", "frek": 999999, "pos": false, "label": false}
+{"kata": "abc順", "frek": 999999, "pos": true, "label": false}
+{"kata": "abe", "frek": 999999, "pos": false, "label": false}
+{"kata": "abegā", "frek": 999999, "pos": false, "label": false}
+{"kata": "abekku", "frek": 999999, "pos": false, "label": false}
+{"kata": "abekku hōmuran", "frek": 999999, "pos": false, "label": false}
 {"kata": "abekkuhōmuran", "frek": 999999, "pos": false, "label": false}
 {"kata": "abekobe", "frek": 999999, "pos": false, "label": false}
 {"kata": "abenomikusu", "frek": 999999, "pos": false, "label": false}
@@ -286902,6 +286910,7 @@
 {"kata": "かいてんとう", "frek": 999999, "pos": false, "label": false}
 {"kata": "かいてんとびら", "frek": 999999, "pos": false, "label": false}
 {"kata": "かいてんのぞきえ", "frek": 999999, "pos": false, "label": false}
+{"kata": "かいでんぱ", "frek": 999999, "pos": false, "label": false}
 {"kata": "かいてんばいばい", "frek": 999999, "pos": false, "label": false}
 {"kata": "かいてんばな", "frek": 999999, "pos": false, "label": false}
 {"kata": "かいてんはんけい", "frek": 999999, "pos": false, "label": false}
@@ -544419,7 +544428,6 @@
 {"kata": "啜りなき+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "啜りなく", "frek": 999999, "pos": false, "label": false}
 {"kata": "啜り上げる", "frek": 999999, "pos": false, "label": false}
-{"kata": "啜り泣き", "frek": 999999, "pos": true, "label": false}
 {"kata": "啜り泣き+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "啜り込む", "frek": 999999, "pos": false, "label": false}
 {"kata": "啜上げる", "frek": 999999, "pos": false, "label": false}
@@ -561632,7 +561640,6 @@
 {"kata": "宴会政治", "frek": 999999, "pos": false, "label": false}
 {"kata": "宴楽", "frek": 999999, "pos": false, "label": false}
 {"kata": "宴遊", "frek": 999999, "pos": false, "label": false}
-{"kata": "宵", "frek": 999999, "pos": true, "label": true}
 {"kata": "宵っぱり", "frek": 999999, "pos": true, "label": false}
 {"kata": "宵の明星", "frek": 999999, "pos": true, "label": false}
 {"kata": "宵寝", "frek": 999999, "pos": false, "label": false}
@@ -570160,7 +570167,6 @@
 {"kata": "幹音", "frek": 999999, "pos": false, "label": true}
 {"kata": "幺", "frek": 999999, "pos": false, "label": true}
 {"kata": "幺九牌", "frek": 999999, "pos": false, "label": false}
-{"kata": "幻", "frek": 999999, "pos": true, "label": true}
 {"kata": "幻を追う", "frek": 999999, "pos": false, "label": false}
 {"kata": "幻人", "frek": 999999, "pos": true, "label": false}
 {"kata": "幻味", "frek": 999999, "pos": false, "label": false}
@@ -632930,8 +632936,3 @@
 {"kata": "発振機", "frek": 999999, "pos": false, "label": false}
 {"kata": "発掘+する", "frek": 999999, "pos": true, "label": false}
 {"kata": "発掘作業", "frek": 999999, "pos": true, "label": false}
-{"kata": "発掘地", "frek": 999999, "pos": true, "label": false}
-{"kata": "発掘現場", "frek": 999999, "pos": false, "label": false}
-{"kata": "発掘調査", "frek": 999999, "pos": false, "label": false}
-{"kata": "発掘隊", "frek": 999999, "pos": false, "label": false}
-{"kata": "発揚+する", "frek": 999999, "pos": true, "label": false}
