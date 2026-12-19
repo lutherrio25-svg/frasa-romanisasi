@@ -21,7 +21,8 @@ classifiers = [
 # oleh konsumen (song-id / APK) — lihat README.
 # anyascii = fallback transliterasi TERAKHIR semua aksara [km · huruf
 # tak terpetakan · dst] — tanpanya keluaran jatuh mentah [bug 2026-12-14]
-dependencies = [ "iuliia", "anyascii",]
+dependencies = [ "iuliia", "anyascii", "fugashi[unidic-lite]", "pykakasi",
+    "kiwipiepy", "korean-romanizer", "pypinyin", "pythainlp", "transliterate",]
 
 [project.urls]
 Homepage = "https://github.com/lutherrio25-svg/kataid"
