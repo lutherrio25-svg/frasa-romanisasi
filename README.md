@@ -12,7 +12,7 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.660.913** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
+| Kata (`01-kata`) | **4.660.913** (terurut T1 **140.000** > T2 **322.506** > T3 **4.198.407**) |
 | Arti terverifikasi (`07`) | **217.177** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **96.233** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
@@ -29,7 +29,7 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | Lapisan | Peran | Isi kunci |
 |---|---|---|
 | `00-karakter` | Normalisasi & inventaris karakter dunia (UCD 18.0.0 + CLDR) | tabel karakter 14 bahasa |
-| `01-kata` | **Induk leksikon** — sumber kebenaran "kata apa yang ada" + frekuensi | 4,53 juta kata, dedupe nkey global |
+| `01-kata` | **Induk leksikon** — sumber kebenaran "kata apa yang ada" + frekuensi | 4,66 juta kata, dedupe nkey global |
 | `02-kalimat` | Pola sintaksis + contoh kalimat nyata (JMdict, ALT, Tatoeba) | 96.233 kalimat |
 | `03-arti-dan-bukti` | Kandidat glosa, bukti padanan, frasa 2–4 gram, WSD kolokasi | 7,5 juta baris kandidat |
 | `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1,6 jt POS · 1 jt label |
@@ -56,17 +56,17 @@ Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan
 | Path | Isi |
 |---|---|
 | `kamus/` | 8 lapisan data (00-karakter … 07-terverifikasi) |
-| `mesin/` | inti mesin: `romanisasi.py` · `terjemahan.py` · `gaya_santai.py` · `common.py` |
+| `mesin/` | inti mesin: `romanisasi.py` · `terjemahan.py` · `rephrase.py` · `gaya_santai.py` · `common.py` |
 | `runner/` | 11 runner bahasa (ja ko zh ru th vi tl km lo my tet) |
 | `alat/` | gerbang uji & bench: `uji_tahap1-7.py` · `uji_e2e.py` · `uji_terjemahan.py` |
 | `laboratorium/` | panen sumber, builder lapisan, audit, korpus |
 | `perawatan/` | perawatan repo: `kompilasi_cepat.py` · `kemas_rilis.py` · `bangun_manifest.py` · `sinkron_audit_lapisan.py` |
-| `run_all.py` | entry utama (12 bahasa) |
+| `run_all.py` | entry utama (12 bahasa sumber; 2 lainnya = pivot id & en) |
 
 ## Cara pakai
 
 ```bash
-cd Documents\frasa
+cd Documents\kataid
 python run_all.py              # semua bahasa -> hasil/
 python run_all.py ja zh        # sebagian
 python run_all.py ja           # satu bahasa

@@ -49,3 +49,23 @@ mesin/cepat/
 laboratorium/sumber/kaikki-*/
 laboratorium/sumber/aozora-bunko/teks/
 laboratorium/korpus/unduhan-korpus/
+
+# Artefak build & distribusi lokal
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Bundle baca-cepat lokal
+*.pkl
+*.pickle
+
+# Catatan commit & draf pesan sementara
+commit_*.txt
+frasa_commit_msg.txt
+msg_rilis.txt
+pesan-*.txt
+
+# Cadangan & log sementara
+*.bak
+*.tmp
