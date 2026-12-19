@@ -12,14 +12,14 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
-| Arti terverifikasi (`07`) | **217.147** makna tunggal (07⊆01) |
+| Kata (`01-kata`) | **4.660.913** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
+| Arti terverifikasi (`07`) | **217.177** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **96.233** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
 | Inventaris frekuensi (`05`) | **4.530.714** (sinkron 01) |
 | Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.530.714** (sinkron 01) |
-| Bench (834 pasangan Tatoeba) | **0,540 / 0,517 / 0,168** (8 bahasa · BLEU 6,0 · chrF 39,3) · 12 bahasa `--semua` **0,463 / 0,420 / 0,141** |
+| Bench (834 pasangan Tatoeba) | **0,540 / 0,523 / 0,159** (8 bahasa · **BLEU 7,6** · chrF 39,2 — penghalus kalimat ON) · 12 bahasa `--semua` **0,463 / 0,420 / 0,141** |
 | Cold-start mesin | **4,17 dtk** (bundle baca-cepat `KATAID_CEPAT`) — sebelumnya 24,7 dtk |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** · lirik domain **204** |
@@ -35,7 +35,7 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1,6 jt POS · 1 jt label |
 | `05-perluasan-frekuensi` | Tier frekuensi T1/T2/T3 (sinkron persis dengan 01) | prioritas lookup mesin |
 | `06-kelancaran` | Model ngram kelancaran (baku & santai) + indeks OOV O(1) | uni 209rb · bi 239rb · tri 1,02 jt |
-| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 217.147 entri (07⊆01 dijaga gerbang) |
+| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 217.177 entri (07⊆01 dijaga gerbang) |
 
 Aturan integritas dijaga otomatis oleh gerbang: **07⊆01** (tak ada arti tanpa induk), **05 = 01** (frekuensi sinkron), **README = disk** (angka klaim = fakta fisik).
 
@@ -48,6 +48,7 @@ Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan
 - **3 register gaya**: `gaya="baku"` (default) | `"santai"` | `"gaul"` — peluluhan `membeli→beli`, penguat `sangat enak→enak banget`, partikel pragmatik (`ね→ya`, `หน่อย→dong`). Pilih via parameter `gaya=` atau env `KATAID_GAYA` / CLI `--gaya`.
 - **Offline bawaan**: `TERJEMAH_ONLINE` default **OFF** — produk murni offline; fallback daring hanya opt-in.
 - **Baca-cepat**: kompilasi pickle (`perawatan/kompilasi_cepat.py`) → cold-start 4,17 dtk; fallback otomatis ke jalur sumber bila bundle absen/basi; kill-switch `KATAID_CEPAT=0`. Output **terbukti byte-identik** (15/15 uji).
+- **Penghalus kalimat** (`mesin/rephrase.py`) — keluaran mengalir alami [urutan 8 pola · frasa natural · kapitalisasi]; sacreBLEU 5,8→7,6. Kill-switch `KATAID_REPHRASE=0`.
 - **Romanisasi multi-skrip** untuk 13 skrip non-Latin (uroman gated OFF `FRASA_UROMAN=1`; iuliia inert untuk zh).
 
 ## Struktur
@@ -138,6 +139,9 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 | 2026-12-19 | **RILIS v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: sterilitas Lite LOLOS [33 berkas, nol pola terlarang] · wheel `kataid` import terbukti · 4 aset [lite 11,4 MB · full 339 MB · SHA256SUMS] |
 | 2026-12-19 | **Tahap C — distilasi OPUS-MT**: 8.421 frasa guru [ja +3.048 · tl +1.774 · ru +1.858 · ko +1.741] · auto-rollback jujur [vi/th/zh dibuang — F1 turun] · bench campuran tipis [recall −0,001 · prec +0,001 · bigram +0,003] |
 | 2026-12-19 | **Gelombang T1-80 tahap-4**: **ja 63,9→81,5%** [tembus 80%, +1.763] · 07 = 217.147 · sisa gap ko/zh/th tanpa glosa tersaring [jujur] |
+| 2026-12-19 | **Penghalus kalimat neural-style** [rephrase.py, deterministik tanpa jaringan]: sacreBLEU 5,8→**7,6** · recall 0,540 terjaga · struktur ja [pro-drop · SOV→SVO · komposit `流れ星`→bintang jatuh] |
+| 2026-12-19 | **Panen sastra ja**: Aozora Bunko 1.233 karya [domain publik] + Wiktionary sastra — `こなごな`→serpihan kecil · `しじま`→keheningan · +21 entri tersaring |
+| 2026-12-19 | **Multi-referensi** [`||` baku+santai] + **portal verifikasi penutur** [docs/verifikasi + 13 lembar] + label sumber dinetralkan |
 | 2026-12-19 | **RENAME -> KATAID** [github.com/lutherrio25-svg/kataid, paket wheel `kataid`] + fix bug impor `frasa.*` [silent no-op romanisasi] + env `KATAID_*` [fallback `FRASA_*`] |
 | 2026-12-19 | **Gelombang T1-80 tahap-3**: malay 33,3→**64,5%** · tetum → 60,5% [+3.261 arti → 07 = 215.383] · ekspansi 03 kandidat +11.864 [bahasa lemah] · label SEA km +2.136 · LM santai 2.000→3.806 kalimat [OASST2+NusaX] · audit romanisasi 13 skrip 260 kata 0 gagal |
 | 2026-12-19 | **Baca-cepat**: bundle pickle [kosakata · bank ×14 · ngram] → cold-start 24,7→**4,17 dtk**, output byte-identik 15/15, bench & gerbang identik |

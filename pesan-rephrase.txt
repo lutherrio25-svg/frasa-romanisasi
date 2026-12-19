@@ -1,0 +1,33 @@
+feat(rephrase): penghalus kalimat deterministik [mesin/rephrase.py] — 8 pola urutan, frasa alami, kapitalisasi, token hantu
+
+Output mesin berupa tumpukan kata ['kereta api bintang jatuh siang hari
+mengejar di'] padahal artinya benar. mesin/rephrase.py [baru] merangkai ulang
+kalimat Indonesia secara deterministik — aturan + statistik frekuensi korpus,
+tanpa jaringan — dan dipasang sebagai hook akhir terjemahkan() [target id,
+default ON via KATAID_REPHRASE=1, kill-switch KATAID_REPHRASE=0].
+
+Lapisan: (a) normalisasi urutan 8 pola -> S-P-O-Pel-KT-KW [K-waktu ke akhir,
+K-tempat sebelum K-waktu]; (b) penyambung frasa pola verba+objek + peleburan
+'ke/di' berlebih ['mengejar di' + 'kereta api' -> 'di kereta api'];
+(c) kapitalisasi + tanda baca akhir ['.' / '?' sesuai penanda tanya];
+(d) pembuangan token hantu [partikel kosong, duplikat kata fungsi];
+(e) pilihan kata alami frek-lisan^2.0 * frek-ind^0.3.
+
+Contoh sebelum -> sesudah [uji A/B 20 kalimat ja, KATAID_REPHRASE=0 vs =1,
+laboratorium/uji/uji_ab_rephrase.py -> uji_ab_rephrase.hasil.json]:
+1. kereta api bintang jatuh siang hari mengejar di
+   -> Mengejar bintang jatuh di kereta api siang hari.
+2. terbiasa melihat ada ini pemandangan.
+   -> Terbiasa melihat pemandangan ini.
+3. terbiasa melihat berjanji di sudut jalan
+   -> Terbiasa melihat berjanji di sudut jalan.
+
+Bench TERJEMAH_ONLINE=0 [8 bahasa, n=709, alat/uji_terjemahan.py]:
+  sesudah : recall 0,540 · prec 0,523 · bigram 0,159 · sacreBLEU 7,6 · chrF 39,2
+  sebelum : recall 0,540 · prec 0,520 · bigram 0,156 · sacreBLEU 5,8 · chrF 39,4
+  [gerbang recall 0,540 terpenuhi; sacreBLEU +1,6; chrF -0,2; recall per-bhs
+   naik di th/vi/zh/ms/tl/ja/ko/ru — kemenangan ada di struktur kalimat]
+
+Gerbang: uji_tahap7 SEMUA HIJAU · uji_e2e SEMUA HIJAU [uji ko smoke kini
+banding huruf kecil — kapitalisasi awal = perilaku produk sejak penghalus;
+uji ms memang sudah .lower()].
