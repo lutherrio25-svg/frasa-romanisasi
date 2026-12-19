@@ -1,0 +1,38 @@
+# Rilis otomatis: tag v* -> kemas_rilis.py -> GitHub Release + aset dist/.
+# Uji dijalankan terpisah (CI lain / lokal), maka --skip-uji di sini.
+name: rilis
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pasang alat build
+        run: python -m pip install build
+
+      - name: Kemas rilis [wheel + sdist + zip data + SHA256SUMS + RELEASE_NOTES]
+        run: python perawatan/kemas_rilis.py --skip-uji
+
+      - name: Terbitkan GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.whl
+            dist/*.tar.gz
+            dist/*.zip
+            dist/SHA256SUMS.txt
+            dist/RELEASE_NOTES.md
+          body_path: dist/RELEASE_NOTES.md
+          fail_on_unmatched_files: true

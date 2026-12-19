@@ -43,7 +43,6 @@ laboratorium/sumber/kbbi/
 *.log
 hasil/bench-kamus/_gtx-cache.json
 hasil/bench-kamus/lt_*.html
-.github/workflows/
 
 # artefak build kompilasi baca-cepat [perawatan/kompilasi_cepat.py]
 mesin/cepat/
