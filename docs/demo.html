@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KATAID — Demo Interaktif (statik)</title>
+<style>
+  :root { --bg:#0f1117; --panel:#171a23; --ink:#e8eaf2; --dim:#9aa3b5; --acc:#4da3ff; --ok:#7ee08a; --line:#262b38; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--acc); }
+  .sub { color:var(--dim); margin:0 0 20px; }
+  .badge { display:inline-block; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:.75rem; color:var(--dim); margin:0 6px 6px 0; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  label { display:block; font-size:.85rem; color:var(--dim); margin:12px 0 4px; }
+  textarea, select { width:100%; background:#0c0e14; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px; font-size:.95rem; font-family:inherit; }
+  textarea { min-height:88px; resize:vertical; }
+  .row { display:flex; gap:12px; }
+  .row > div { flex:1; }
+  button { margin-top:16px; background:var(--acc); color:#04122a; border:0; border-radius:8px; padding:11px 22px; font-size:1rem; font-weight:600; cursor:pointer; }
+  button:hover { filter:brightness(1.1); }
+  #keluaran { margin-top:18px; border-top:1px dashed var(--line); padding-top:14px; }
+  #hasil { background:#0c0e14; border:1px solid var(--line); border-radius:8px; padding:14px; font-size:1.05rem; min-height:52px; white-space:pre-wrap; }
+  .note { color:var(--dim); font-size:.85rem; }
+  .warn { border-left:3px solid #e8b34d; padding:10px 14px; background:#1c1a12; border-radius:6px; color:#f0dfae; font-size:.9rem; }
+  code, pre { font-family:Consolas,"Courier New",monospace; }
+  pre { background:#0c0e14; border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; }
+  a { color:var(--acc); }
+  table { border-collapse:collapse; width:100%; font-size:.9rem; }
+  th, td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
+  th { color:var(--dim); font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>KATAID — Demo Interaktif</h1>
+  <p class="sub">Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa</p>
+  <div>
+    <span class="badge">lisensi Apache-2.0</span>
+    <span class="badge">rilis v1.0.0</span>
+    <span class="badge">bahasa 14</span>
+    <span class="badge">python 3.11+</span>
+    <span class="badge">data lite</span>
+    <span class="badge">offline tanpa LLM</span>
+  </div>
+
+  <div class="warn" style="margin:18px 0">
+    Halaman ini <strong>statik</strong>: tombol <em>Terjemah</em> menampilkan <strong>contoh output yang sudah dihasilkan lebih dahulu</strong> oleh mesin KATAID untuk 6 pasangan bahasa populer di bawah. Tidak ada API online yang dipanggil, tidak ada kuis ke server mana pun. Untuk menerjemahkan kalimat Anda sendiri, jalankan mesin secara lokal (lihat <a href="#coba-lokal">Coba lokal</a>).
+  </div>
+
+  <div class="card">
+    <label for="masukan">Teks sumber</label>
+    <textarea id="masukan" placeholder="Ketik kalimat di sini…"></textarea>
+
+    <div class="row">
+      <div>
+        <label for="dari">Dari bahasa</label>
+        <select id="dari"></select>
+      </div>
+      <div>
+        <label for="ke">Ke bahasa</label>
+        <select id="ke"></select>
+      </div>
+    </div>
+
+    <button id="tombol">Terjemah</button>
+
+    <div id="keluaran">
+      <label>Hasil (contoh statis mesin KATAID)</label>
+      <div id="hasil">—</div>
+      <p class="note" id="catatan"></p>
+    </div>
+  </div>
+
+  <h2>Contoh output statis per pasangan</h2>
+  <p class="note">Dihasilkan mesin KATAID v1.0.0 (deterministik, tanpa LLM) — dipakai sebagai keluaran halaman ini.</p>
+  <table>
+    <thead><tr><th>Pasangan</th><th>Sumber</th><th>Output KATAID</th></tr></thead>
+    <tbody id="tabel-contoh"></tbody>
+  </table>
+
+  <h2 id="coba-lokal">Coba lokal (teks Anda sendiri)</h2>
+  <pre>cd Documents\frasa
+python run_all.py              # semua bahasa -> hasil/
+python run_all.py ja           # satu bahasa</pre>
+  <pre># atau sebagai modul Python
+from mesin import romanize, translate
+translate('saya makan nasi', 'id', 'ms')
+translate('ここって、いつも寒いね。', 'ja', 'id', gaya='santai')</pre>
+  <p class="note">Butuh Python 3.11+; semua proses berjalan offline. Lihat <a href="../README.md">README</a> untuk detail, atau <a href="../README-EN.md">README (English)</a>.</p>
+</div>
+
+<script>
+const BAHASA = {
+  id:"Indonesia (id)", en:"English (en)", ja:"日本語 (ja)", zh:"中文 (zh)", ko:"한국어 (ko)",
+  ru:"Русский (ru)", th:"ไทย (th)", vi:"Tiếng Việt (vi)", tl:"Tagalog (tl)", ms:"Bahasa Melayu (ms)",
+  km:"ខ្មែរ (km)", lo:"ລາວ (lo)", my:"မြန်မာ (my)", tet:"Tetum (tet)"
+};
+// Contoh output statis — dihasilkan mesin KATAID v1.0.0, bukan API online.
+const CONTOH = {
+  "id-en": { src: "saya makan nasi", dst: "I eat rice" },
+  "id-ms": { src: "saya makan nasi", dst: "saya makan nasi" },
+  "id-ja": { src: "saya makan nasi", dst: "私 ごはん 食べ" },
+  "id-zh": { src: "saya makan nasi", dst: "我 吃 饭" },
+  "ja-id": { src: "ここって、いつも寒いね。", dst: "sini dingin selalu." },
+  "en-id": { src: "I eat rice today", dst: "aku makan nasi hari ini" }
+};
+
+const dari = document.getElementById('dari');
+const ke = document.getElementById('ke');
+for (const [kode, nama] of Object.entries(BAHASA)) {
+  dari.add(new Option(nama, kode));
+  ke.add(new Option(nama, kode));
+}
+dari.value = 'id'; ke.value = 'en';
+
+const tbody = document.getElementById('tabel-contoh');
+for (const [k, v] of Object.entries(CONTOH)) {
+  const [a, b] = k.split('-');
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td>${BAHASA[a]} → ${BAHASA[b]}</td><td>${v.src}</td><td>${v.dst}</td>`;
+  tbody.appendChild(tr);
+}
+
+document.getElementById('tombol').addEventListener('click', () => {
+  const kunci = dari.value + '-' + ke.value;
+  const hasil = document.getElementById('hasil');
+  const catatan = document.getElementById('catatan');
+  const masukan = document.getElementById('masukan').value.trim();
+  const c = CONTOH[kunci];
+  if (c) {
+    hasil.textContent = c.dst;
+    catatan.textContent = 'Contoh statis pasangan ' + kunci.toUpperCase() +
+      ' · sumber contoh: “' + c.src + '”. Kalimat Anda tidak dikirim ke mana pun; halaman ini statis.' +
+      (masukan && masukan !== c.src ? ' Untuk kalimat Anda sendiri, jalankan mesin lokal (lihat “Coba lokal”).' : '');
+  } else {
+    hasil.textContent = '—';
+    catatan.textContent = 'Contoh statis baru tersedia untuk 6 pasangan populer: id→en, id→ms, id→ja, id→zh, ja→id, en→id. ' +
+      'Pasangan lain tersedia penuh lewat mesin lokal: python run_all.py';
+  }
+});
+</script>
+</body>
+</html>

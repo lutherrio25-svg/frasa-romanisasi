@@ -1,5 +1,9 @@
 # KATAID — Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa
 
+![Lisensi](https://img.shields.io/badge/lisensi-Apache--2.0-blue) ![Rilis](https://img.shields.io/badge/rilis-v1.0.0-brightgreen) ![Bahasa](https://img.shields.io/badge/bahasa-14-orange) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Ukuran data](https://img.shields.io/badge/ukuran%20data-lite-lightgrey)
+
+[English README](README-EN.md) · [Demo interaktif (halaman statis)](docs/demo.html)
+
 Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · th · vi · tl · ms · km · lo · my · tet**) yang berjalan **sepenuhnya offline tanpa LLM dan tanpa jaringan** — kaskade lookup kamus berlapis, aturan tata bahasa, dan model ngram kelancaran. Satu-satunya "otak" adalah data yang dikurasi di 8 lapisan kamus, bukan model statistik raksasa.
 
 > Target produk: *"akurasi terjemahan mesin kita harus lebih tinggi dari standar LLM biasa, minimal kita 1 tingkat lebih baik terjemahannya daripada Google Translate"* — patokan paritas Google = **0,641** (bench Tatoeba 8 bahasa).
