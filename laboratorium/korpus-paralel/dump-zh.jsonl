@@ -1,0 +1,594 @@
+{"s": "我們試試看！", "sid": "1", "r": "Mari kita mencobanya.", "rid": "4713431", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我們試試看！", "sid": "1", "r": "Mari kita coba.", "rid": "4713436", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干什麼啊？", "sid": "3", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干什麼啊？", "sid": "3", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "今天是６月１８号，也是Muiriel的生日！", "sid": "5", "r": "Hari ini tanggal 18 Juni dan merupakan ulang tahunnya Muiriel!", "rid": "3805573", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很想你。", "sid": "29", "r": "Aku merindukanmu.", "rid": "3493985", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很想你。", "sid": "29", "r": "Aku rindu kamu.", "rid": "3807609", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要走了。", "sid": "33", "r": "Aku akan pergi.", "rid": "3807613", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "可惜这是真的。", "sid": "38", "r": "Sayang, benar.", "rid": "3807638", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你肯定吗？", "sid": "43", "r": "Apakah kamu yakin?", "rid": "3804902", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你肯定吗？", "sid": "43", "r": "Apakah Anda yakin?", "rid": "3804976", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你肯定吗？", "sid": "43", "r": "Masa?", "rid": "4556847", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你肯定吗？", "sid": "43", "r": "Serius?", "rid": "4556850", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "聖誕節快樂！", "sid": "73", "r": "Selamat hari Natal!", "rid": "11210365", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "密碼是「Muiriel」。", "sid": "3739033", "r": "Kata sandinya adalah \"Muiriel\".", "rid": "3806686", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我好想念你。", "sid": "409073", "r": "Aku kangen kamu.", "rid": "902834", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我好想念你。", "sid": "409073", "r": "Aku merindukanmu.", "rid": "3493985", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我好想念你。", "sid": "409073", "r": "Aku rindu kamu.", "rid": "3807609", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想你。", "sid": "813490", "r": "Aku kangen kamu.", "rid": "902834", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想你。", "sid": "813490", "r": "Aku merindukanmu.", "rid": "3493985", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想你。", "sid": "813490", "r": "Aku rindu kamu.", "rid": "3807609", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想念你。", "sid": "2180625", "r": "Aku kangen kamu.", "rid": "902834", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想念你。", "sid": "2180625", "r": "Aku merindukanmu.", "rid": "3493985", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想念你。", "sid": "2180625", "r": "Aku rindu kamu.", "rid": "3807609", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你确定吗？", "sid": "343645", "r": "Apakah kamu yakin?", "rid": "3804902", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你确定吗？", "sid": "343645", "r": "Apakah Anda yakin?", "rid": "3804976", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你确定？", "sid": "4208543", "r": "Apakah kamu yakin?", "rid": "3804902", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你确定？", "sid": "4208543", "r": "Apakah Anda yakin?", "rid": "3804976", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我爱你。", "sid": "139673", "r": "Saya cinta kamu.", "rid": "367205", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我爱您。", "sid": "380195", "r": "Saya cinta kamu.", "rid": "367205", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要什么？", "sid": "333098", "r": "Apa maumu?", "rid": "3805562", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要什么？", "sid": "333098", "r": "Apa yang kamu inginkan?", "rid": "3805564", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要什麼?", "sid": "874392", "r": "Apa maumu?", "rid": "3805562", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要什麼?", "sid": "874392", "r": "Apa yang kamu inginkan?", "rid": "3805564", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要什麼？", "sid": "13185562", "r": "Apa maumu?", "rid": "3805562", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要什麼？", "sid": "13185562", "r": "Apa yang kamu inginkan?", "rid": "3805564", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想待一夜。", "sid": "501544", "r": "Aku ingin menginap semalam.", "rid": "3805567", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很累。", "sid": "397734", "r": "Saya lelah.", "rid": "11427324", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我累了。", "sid": "517695", "r": "Saya lelah.", "rid": "11427324", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "圣诞节快乐！", "sid": "686597", "r": "Selamat hari Natal!", "rid": "11210365", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "聖誕快樂。", "sid": "779499", "r": "Selamat hari Natal!", "rid": "11210365", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "有志者事竟成。", "sid": "334632", "r": "Dimana ada kemauan, disitu ada jalan.", "rid": "1032097", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "有志者事竟成。", "sid": "334632", "r": "Dimana ada keinginan, disitu ada jalan.", "rid": "1061751", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "洗手间在哪里？", "sid": "346667", "r": "Kamar mandinya di mana?", "rid": "10647725", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "洗手間在哪裡？", "sid": "6284507", "r": "Kamar mandinya di mana?", "rid": "10647725", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不可能！", "sid": "503298", "r": "Tak bisa!", "rid": "1032099", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "没门！", "sid": "2052721", "r": "Tak bisa!", "rid": "1032099", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "别忘了我们！", "sid": "337720", "r": "Jangan lupakan kami.", "rid": "10002402", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我无所谓。", "sid": "431470", "r": "Aku tidak peduli.", "rid": "11578838", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不关我的事。", "sid": "4297298", "r": "Aku tidak peduli.", "rid": "11578838", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你愿意来吗？", "sid": "1776642", "r": "Apakah Anda akan datang?", "rid": "4327395", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你愿意来吗？", "sid": "1776642", "r": "Akankah kamu datang?", "rid": "8864741", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你一直在哪里？", "sid": "1778319", "r": "Dari mana kamu?", "rid": "3806633", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你一直在哪里？", "sid": "1778319", "r": "Ke mana saja kamu?", "rid": "4622888", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他出生於1888年7月28日。", "sid": "881870", "r": "Dia lahir pada tanggal 28 Juli 1888.", "rid": "11259806", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你住這裡嗎?", "sid": "738478", "r": "Apakah kamu tinggal di sini?", "rid": "3804824", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你快樂嗎？", "sid": "819454", "r": "Apa kamu senang?", "rid": "5245018", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你幸福吗？", "sid": "1877958", "r": "Apa kamu senang?", "rid": "5245018", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你开心吗？", "sid": "8924804", "r": "Apa kamu senang?", "rid": "5245018", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们在找什么？", "sid": "1188965", "r": "Apa yang sedang kamu cari?", "rid": "3806655", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在看什麼？", "sid": "846000", "r": "Apa yang sedang kamu lihat?", "rid": "3508127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在看什麽？", "sid": "1401780", "r": "Apa yang sedang kamu lihat?", "rid": "3508127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在看什麼啊？", "sid": "1667242", "r": "Apa yang sedang kamu lihat?", "rid": "3508127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在看什么？", "sid": "7768300", "r": "Apa yang sedang kamu lihat?", "rid": "3508127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你看過飛碟嗎？", "sid": "844643", "r": "Apakah kamu pernah melihat UFO?", "rid": "3806656", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您已经吃过药了吗？", "sid": "476603", "r": "Apakah kamu sudah minum obat?", "rid": "3806659", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你一点都没变。", "sid": "471357", "r": "Kamu belum berubah sama sekali.", "rid": "11626622", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你真的一点没变。", "sid": "1323775", "r": "Kamu belum berubah sama sekali.", "rid": "11626622", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你多高？", "sid": "335417", "r": "Seberapa tinggi kamu?", "rid": "751524", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有多高？", "sid": "393593", "r": "Seberapa tinggi kamu?", "rid": "751524", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你喜欢去哪儿就可以去哪儿。", "sid": "471298", "r": "Kamu boleh pergi ke mana pun yang kamu suka.", "rid": "3864791", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "之前你在哪里？", "sid": "1778322", "r": "Tadi kamu di mana?", "rid": "3806661", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你现在在做什么？", "sid": "420046", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你现在在做什么？", "sid": "420046", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你现在在做什么？", "sid": "420046", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干什么？", "sid": "659301", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干什么？", "sid": "659301", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干什么？", "sid": "659301", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做什麼？", "sid": "826252", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做什麼？", "sid": "826252", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在幹什麼？", "sid": "1667331", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在幹什麼？", "sid": "1667331", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在幹什麼？", "sid": "1667331", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什么？", "sid": "2912848", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什么？", "sid": "2912848", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什么？", "sid": "2912848", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干嘛？", "sid": "5581099", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干嘛？", "sid": "5581099", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在干嘛？", "sid": "5581099", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在做什么？", "sid": "5581100", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在做什么？", "sid": "5581100", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在做什么？", "sid": "5581100", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在干什么？", "sid": "5581101", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在干什么？", "sid": "5581101", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "在干什么？", "sid": "5581101", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什麼？", "sid": "6057717", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什麼？", "sid": "6057717", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你在做什麼？", "sid": "6057717", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "搞什么啊？", "sid": "8591235", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "搞什么啊？", "sid": "8591235", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "搞什么啊？", "sid": "8591235", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "弄什麼呀？", "sid": "12278496", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "弄什麼呀？", "sid": "12278496", "r": "Kamu sedang apa?", "rid": "3804718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "弄什麼呀？", "sid": "12278496", "r": "kamu sedang apa?", "rid": "6363315", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您有很多书。", "sid": "471242", "r": "Kalian punya banyak buku.", "rid": "12775404", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您有很多书。", "sid": "471242", "r": "Anda memiliki banyak buku.", "rid": "12775405", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有许多书。", "sid": "471243", "r": "Kalian punya banyak buku.", "rid": "12775404", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有许多书。", "sid": "471243", "r": "Anda memiliki banyak buku.", "rid": "12775405", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们有很多书。", "sid": "710167", "r": "Anda memiliki banyak buku.", "rid": "12775405", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你到底在談什麼?", "sid": "775844", "r": "Apa yang kau bicarakan?", "rid": "4607146", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去過美國嗎？", "sid": "840647", "r": "Pernah ke Amerika?", "rid": "3806666", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去過美國嗎？", "sid": "840647", "r": "Apakah Anda pernah ke Amerika?", "rid": "3806667", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "可以借你的電話用用嗎？", "sid": "373284", "r": "Boleh pinjam ponselmu?", "rid": "3806673", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我能用你的电话吗？", "sid": "733154", "r": "Boleh pinjam ponselmu?", "rid": "3806673", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "少管闲事!", "sid": "348252", "r": "Jangan buat kerbau tanduk panjang.", "rid": "11160263", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "管好你自己的事吧。", "sid": "803834", "r": "Jangan buat kerbau tanduk panjang.", "rid": "11160263", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的職業是什麼?", "sid": "908379", "r": "Apa pekerjaanmu?", "rid": "1503883", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的職業是什麼?", "sid": "908379", "r": "Apa yang sedang kamu lakukan?", "rid": "3753188", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候離開？", "sid": "825876", "r": "Kamu berangkat jam berapa?", "rid": "5032926", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什么时候离开？", "sid": "7772334", "r": "Kamu berangkat jam berapa?", "rid": "5032926", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "天空是蓝色的。", "sid": "342111", "r": "Langit berwarna biru.", "rid": "4555924", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "天空是藍色的。", "sid": "1240131", "r": "Langit berwarna biru.", "rid": "4555924", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "祸不单行。", "sid": "408926", "r": "Sudah jatuh ditimpa tangga.", "rid": "12808565", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "祸不单行。", "sid": "408926", "r": "Sudah basah kehujanan.", "rid": "12808569", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "快點兒，不然你就要遲到了。", "sid": "686614", "r": "Cepat, nanti terlambat.", "rid": "3810060", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "快点儿，不然你就要迟到了。", "sid": "686615", "r": "Cepat, nanti terlambat.", "rid": "3810060", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "快一点，否则就要迟到了。", "sid": "3060497", "r": "Cepat, nanti terlambat.", "rid": "3810060", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "起来吧！", "sid": "797554", "r": "Bangun!", "rid": "4345428", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有一个电话。", "sid": "8932005", "r": "Kamu punya telepon.", "rid": "11124530", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有一个电话。", "sid": "8932005", "r": "Kamu mempunyai sebuah telepon.", "rid": "11124531", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "小心。路上有一個洞。", "sid": "897286", "r": "Awas, Ada lubang di jalanan.", "rid": "1033006", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "火是非常危險的。", "sid": "893016", "r": "Api selalu berbahaya.", "rid": "8872681", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "火總是危險的。", "sid": "893017", "r": "Api selalu berbahaya.", "rid": "8872681", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "數千人死於飢餓。", "sid": "869952", "r": "Ribuan orang mati kelaparan.", "rid": "11174707", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有幾個小孩?", "sid": "848641", "r": "Anakmu berapa?", "rid": "12096682", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问可以在哪里买到票呢？", "sid": "3365831", "r": "Di mana saya bisa beli tiket?", "rid": "3810201", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請問票在哪兒買呀？", "sid": "12282209", "r": "Di mana saya bisa beli tiket?", "rid": "3810201", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什么时候回家？", "sid": "378958", "r": "Kapan kamu pulang ke rumah?", "rid": "3764494", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你買了什麼？", "sid": "832944", "r": "Apa yang kamu beli?", "rid": "7061791", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "还在等什么呢！", "sid": "10083987", "r": "Kamu sedang menunggu apa?", "rid": "3810224", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我该带些什么？", "sid": "745824", "r": "Saya harus bawa apa?", "rid": "4555923", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做了什么？", "sid": "333012", "r": "Apa yang kau buat?", "rid": "3864808", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是什麼意思？", "sid": "346861", "r": "Apa maksudmu?", "rid": "8873578", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是什麼意思？", "sid": "346861", "r": "Apa yang kamu maksud?", "rid": "8873579", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想表达什么？", "sid": "9958205", "r": "Apa maksudmu?", "rid": "8873578", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想表达什么？", "sid": "9958205", "r": "Apa yang kamu maksud?", "rid": "8873579", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝點甚麼？", "sid": "436025", "r": "Kamu mau minum apa?", "rid": "3864815", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝點甚麼？", "sid": "436025", "r": "Kau mau minum apa?", "rid": "4626358", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝什么？", "sid": "419678", "r": "Kamu mau minum apa?", "rid": "3864815", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝什么？", "sid": "419678", "r": "Kau mau minum apa?", "rid": "4626358", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝什么？", "sid": "419678", "r": "Mau minum apa?", "rid": "4626359", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想喝什么？", "sid": "419678", "r": "Apa yang ingin kau minum?", "rid": "4626373", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您想喝什么？", "sid": "419679", "r": "Kamu mau minum apa?", "rid": "3864815", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您想喝什么？", "sid": "419679", "r": "Kau mau minum apa?", "rid": "4626358", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您想喝什么？", "sid": "419679", "r": "Mau minum apa?", "rid": "4626359", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您想喝什么？", "sid": "419679", "r": "Apa yang ingin kau minum?", "rid": "4626373", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们想喝什么？", "sid": "419680", "r": "Kamu mau minum apa?", "rid": "3864815", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们想喝什么？", "sid": "419680", "r": "Kau mau minum apa?", "rid": "4626358", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们想喝什么？", "sid": "419680", "r": "Mau minum apa?", "rid": "4626359", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们想喝什么？", "sid": "419680", "r": "Apa yang ingin kau minum?", "rid": "4626373", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不要在你受傷之前哭。", "sid": "806761", "r": "Janganlah menangis sebelum engkau terluka.", "rid": "1021770", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請給我點東西吃。", "sid": "864260", "r": "Tolong berikan saya sesuatu untuk dimakan.", "rid": "11978191", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想吃什么东西吗?", "sid": "1801130", "r": "Apa kau mau makan?", "rid": "4701271", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您想吃点什么吗？", "sid": "7773212", "r": "Apa kau mau makan?", "rid": "4701271", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "开始！", "sid": "5094852", "r": "Beraksi!", "rid": "10714324", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "英語很難學。", "sid": "811877", "r": "Bahasa Inggris sulit dipelajari.", "rid": "11475019", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "一石二鸟。", "sid": "401900", "r": "Membunuh dua burung dengan satu kerikil.", "rid": "10970879", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "一石二鸟。", "sid": "401900", "r": "Sekali dayung, dua tiga pulau terlampaui.", "rid": "10970880", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不想独自前往。", "sid": "528026", "r": "Aku tidak mau pergi sendirian.", "rid": "4413147", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我們以前見過嗎？", "sid": "6292454", "r": "Apakah kita pernah bertemu sebelumnya?", "rid": "4321270", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想和你一起去。", "sid": "397152", "r": "Saya ingin pergi dengan anda.", "rid": "3390171", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想要和你一起去", "sid": "3389724", "r": "Saya ingin pergi dengan anda.", "rid": "3390171", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想和你一起走。", "sid": "7774771", "r": "Saya ingin pergi dengan anda.", "rid": "3390171", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去過巴黎嗎？", "sid": "845962", "r": "Apa kamu pernah pergi ke Paris?", "rid": "4446019", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "蜡烛自然熄灭。", "sid": "349269", "r": "Lilinnya padam dengan sendirinya.", "rid": "4669361", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "蜡烛自己灭了。", "sid": "349941", "r": "Lilinnya padam dengan sendirinya.", "rid": "4669361", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "苹果是成打卖的。", "sid": "2220966", "r": "Apel-apel dijual per lusin.", "rid": "8873701", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "可以把收音機的音量調低一點嗎？", "sid": "395683", "r": "Bisakah kau kecilkan volume radionya?", "rid": "4446251", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您能把收音机开小声一点吗？", "sid": "444715", "r": "Bisakah kau kecilkan volume radionya?", "rid": "4446251", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "少來了！", "sid": "13201792", "r": "Hentikan!", "rid": "4611894", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "嗨，你怎么样？", "sid": "574522", "r": "Hai! Bagaimana kabarmu?", "rid": "4717210", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "嗨！你好嗎？", "sid": "873404", "r": "Hai! Bagaimana kabarmu?", "rid": "4717210", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要吃多點含膳食纖維的食物。", "sid": "373196", "r": "Kamu perlu lebih banyak makan serat.", "rid": "14147925", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "当然是的。", "sid": "421347", "r": "Ya, tentu saja.", "rid": "11259938", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "是的，當然。", "sid": "712982", "r": "Ya, tentu saja.", "rid": "11259938", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你吃過午飯了嗎？", "sid": "838601", "r": "Apakah kamu sudah makan?", "rid": "3871997", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我受不了了。", "sid": "10600450", "r": "Aku tidak tahan lagi.", "rid": "3864873", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我受不了了。", "sid": "10600450", "r": "Aku sudah tidak tahan lagi.", "rid": "4691771", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我再也受不了了！", "sid": "476011", "r": "Aku tidak tahan lagi.", "rid": "3864873", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "现在已经七点。", "sid": "646549", "r": "Ini sudah jam tujuh.", "rid": "3864878", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去过墨西哥吗？", "sid": "784871", "r": "Apakah Anda pernah ke Meksiko?", "rid": "3864881", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去过墨西哥吗？", "sid": "784871", "r": "Apakah kamu pernah ke Meksiko?", "rid": "3864882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去过墨西哥吗？", "sid": "784871", "r": "Apakah kalian pernah ke Meksiko?", "rid": "3864884", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我還沒有完成我的作業。", "sid": "846387", "r": "Aku belum menyelesaikan pekerjaan rumah saya.", "rid": "11227103", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我還沒有完成我的作業。", "sid": "846387", "r": "Aku belum menyelesaikan PR-ku.", "rid": "11735514", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我还没做完作业。", "sid": "7768219", "r": "Aku belum menyelesaikan PR-ku.", "rid": "11735514", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你还不够经验。", "sid": "432905", "r": "Kamu itu masih bau kencur.", "rid": "4579940", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你还年轻。", "sid": "609964", "r": "Kamu itu masih bau kencur.", "rid": "4579940", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "起床!", "sid": "771485", "r": "Turun dari kasur!", "rid": "3864895", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "Bill 昨晚打了電話給我。", "sid": "346936", "r": "Bill memanggilku semalam.", "rid": "4449956", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "比薩是我最喜歡的食物。", "sid": "844527", "r": "Piza adalah makanan favoritku.", "rid": "4449987", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你已经去过夏威夷了吗？", "sid": "334581", "r": "Pernahkah kau ke Hawaii?", "rid": "4449998", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有去過巴黎嗎？", "sid": "4635636", "r": "Kamu pernah ke Paris?", "rid": "4446011", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我正在找一份兼職的工作。", "sid": "861478", "r": "Saya sedang mencari pekerjaan paruh waktu.", "rid": "1019928", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "紐約的天氣如何？", "sid": "348872", "r": "Bagaimana cuacanya di New York?", "rid": "4453144", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "紐約的天氣怎麼樣？", "sid": "348873", "r": "Bagaimana cuacanya di New York?", "rid": "4453144", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "紐約的天氣如何?", "sid": "848799", "r": "Bagaimana cuacanya di New York?", "rid": "4453144", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "纽约的天气怎么样？", "sid": "1265259", "r": "Bagaimana cuacanya di New York?", "rid": "4453144", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "告诉我他为什么缺席了。", "sid": "816441", "r": "Beritahu aku kenapa dia tidak hadir.", "rid": "4453171", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "任何人都可以做到。", "sid": "825765", "r": "Siapapun bisa melakukan itu.", "rid": "4454863", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做什么工作?", "sid": "333602", "r": "Pekerjaan Anda apa?", "rid": "11244524", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做什麼工作？", "sid": "5343868", "r": "Apa pekerjaanmu?", "rid": "1503883", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你做什麼工作？", "sid": "5343868", "r": "Pekerjaan Anda apa?", "rid": "11244524", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆跑得不如比爾快。", "sid": "907261", "r": "Lari Tom tidak secepat Bill.", "rid": "4607089", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆昨天提早回來了。", "sid": "842462", "r": "Tom pulang ke rumah lebih awal kemarin.", "rid": "4549875", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆是我朋友中的其中一位。", "sid": "772384", "r": "Tom adalah seorang kawanku.", "rid": "4579963", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你以前住的是哪一座房子？", "sid": "421982", "r": "Rumah mana yang kamu tinggali?", "rid": "4549944", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你可以選擇任何你喜歡的書。", "sid": "793888", "r": "Kamu boleh pilih buku mana saja yang kamu suka.", "rid": "3804883", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要去哪裡？", "sid": "781106", "r": "Kau ingin pergi ke mana?", "rid": "4622882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想去哪裡?", "sid": "874214", "r": "Kau ingin pergi ke mana?", "rid": "4622882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想去哪儿？", "sid": "1186923", "r": "Kau ingin pergi ke mana?", "rid": "4622882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想去哪儿?", "sid": "4563232", "r": "Kau ingin pergi ke mana?", "rid": "4622882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你們要去哪裡？", "sid": "6284500", "r": "Kau ingin pergi ke mana?", "rid": "4622882", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "麻煩開燈一下。", "sid": "793267", "r": "Tolong nyalakan lampu.", "rid": "3253717", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請開燈。", "sid": "798427", "r": "Tolong nyalakan lampu.", "rid": "3253717", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "厕所在哪里？", "sid": "493902", "r": "Di manakah toilet?", "rid": "3897696", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請你把門關上好嗎?", "sid": "868424", "r": "Bisa tolong Anda tutup pintunya?", "rid": "5868251", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請你把門關上好嗎?", "sid": "868424", "r": "Apakah Anda keberatan menutup pintu?", "rid": "8872745", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我看电视。", "sid": "493892", "r": "Aku menonton televisi.", "rid": "11224438", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不抽烟。", "sid": "398950", "r": "Aku tidak merokok.", "rid": "11276292", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这不可能。", "sid": "482716", "r": "Itu mustahil.", "rid": "11898656", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这好比大海捞针。", "sid": "5091981", "r": "Ini bagai mencari kutu dalam ijuk.", "rid": "12808556", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "那个名字很普通吗？", "sid": "416932", "r": "Apakah itu nama yang umum?", "rid": "10313543", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "火车准时到了。", "sid": "510665", "r": "Kereta itu tiba sesuai jadwal.", "rid": "4733158", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "昨天晚上喬跟你在一起嗎？", "sid": "870168", "r": "Apa Joe bersamamu kemarin sore?", "rid": "4609927", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这辆自行车是谁的？", "sid": "334531", "r": "Sepeda siapa ini?", "rid": "3897749", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这辆自行车是谁的？", "sid": "334531", "r": "Ini sepeda siapa?", "rid": "11732780", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他就是這樣說的。", "sid": "373282", "r": "Inilah yang dia katakan.", "rid": "8864709", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這是你第一次出國嗎？", "sid": "851515", "r": "Apakah ini pertama kalinya kamu ke luar negeri?", "rid": "3963657", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這個房間有空調。", "sid": "781158", "r": "Ruangan ini ada AC nya.", "rid": "1257110", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "博物館入場費是三十美元。", "sid": "798065", "r": "Harga tiket masuk ke museum tiga puluh dollar.", "rid": "3963680", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這本字典是我妹妹的。", "sid": "844490", "r": "Kamus ini milik kakak perempuanku.", "rid": "13711884", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這個程式無法在DOS模式下執行。", "sid": "11110227", "r": "Program ini tidak bisa dijalankan dalam mode DOS.", "rid": "10868530", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這班有三十五個學生。", "sid": "361733", "r": "Kelas ini terdiri dari tiga puluh lima siswa.", "rid": "8864735", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "Ken昨天在家吗？", "sid": "333940", "r": "Apa Ken di rumah kemarin?", "rid": "4626337", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪裡人，凱倫？", "sid": "839508", "r": "Kamu dari mana, Karen?", "rid": "4607099", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我胃痛。", "sid": "332916", "r": "Saya sakit perut.", "rid": "11488346", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我胃疼。", "sid": "333026", "r": "Saya sakit perut.", "rid": "11488346", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我肚子疼。", "sid": "396056", "r": "Saya sakit perut.", "rid": "11488346", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "是。我也是这么想的。", "sid": "404424", "r": "Ya, aku pikir juga begitu.", "rid": "9972373", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候離開？", "sid": "825876", "r": "Kapan kamu akan pergi?", "rid": "4346893", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候離開？", "sid": "825876", "r": "Kamu kapan akan pergi?", "rid": "4476998", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什么时候离开？", "sid": "7772334", "r": "Kapan kamu akan pergi?", "rid": "4346893", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什么时候离开？", "sid": "7772334", "r": "Kamu kapan akan pergi?", "rid": "4476998", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "愛麗絲十點睡覺。", "sid": "840786", "r": "Alice pergi tidur pukul sepuluh.", "rid": "10690565", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有车吗？", "sid": "472404", "r": "Apakah Anda punya mobil?", "rid": "2696560", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您有车吗？", "sid": "710299", "r": "Apakah Anda punya mobil?", "rid": "2696560", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你很笨。", "sid": "995295", "r": "Kamu bodoh.", "rid": "3478697", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您有什么？", "sid": "335327", "r": "Kalian punya apa?", "rid": "5253122", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要吃任何東西嗎?", "sid": "842281", "r": "Apa kau mau makan?", "rid": "4701271", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想吃點東西嗎？", "sid": "870306", "r": "Apa kau mau makan?", "rid": "4701271", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你应该更明智一点。", "sid": "335311", "r": "Seharusnya kau lebih rasional.", "rid": "4579734", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要小心一點。", "sid": "700963", "r": "Kau perlu lebih berhati-hati lagi.", "rid": "4579750", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你吃完早飯了嗎？", "sid": "833063", "r": "Sudahkah kau menghabiskan sarapanmu?", "rid": "4579797", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你吃完你的午飯了嗎？", "sid": "836139", "r": "Sudahkan kau menghabiskan makan siangmu?", "rid": "4579802", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你仍然很年輕。", "sid": "771631", "r": "Kamu itu masih muda.", "rid": "4579930", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您還年輕。", "sid": "10329791", "r": "Kamu itu masih muda.", "rid": "4579930", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你跟Paula說了什麼?", "sid": "874412", "r": "Apa yang kau katakan pada Paula?", "rid": "4582403", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你認識布朗先生嗎？", "sid": "834346", "r": "Apa kau kenal dengan tuan Brown?", "rid": "4582545", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你不應該一個人去。", "sid": "845989", "r": "Kau seharusnya tidak pergi seorang diri.", "rid": "4582574", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的袋子裡有什麼？", "sid": "895591", "r": "Apa yang kau simpan di dalam tasmu?", "rid": "4579956", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你会拉小提琴吗？", "sid": "1517747", "r": "Kamu bisa main biola?", "rid": "12147014", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你会拉小提琴吗？", "sid": "1517747", "r": "Bisakah kamu bermain biola?", "rid": "12147015", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的發音差不多對了。", "sid": "346189", "r": "Pengucapanmu kurang lebih sudah benar.", "rid": "10649183", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你答對了。", "sid": "346165", "r": "Jawaban kalian benar.", "rid": "12078890", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的回答是正确的。", "sid": "475324", "r": "Jawaban kalian benar.", "rid": "12078890", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您的答案是正確的。", "sid": "5672786", "r": "Jawaban kalian benar.", "rid": "12078890", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的答案是正確的。", "sid": "5672789", "r": "Jawaban kalian benar.", "rid": "12078890", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什么名字？", "sid": "346883", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您叫什么名字？", "sid": "444659", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您叫什么名字？", "sid": "444659", "r": "Siapa namamu?", "rid": "3371508", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的名字叫什么？", "sid": "1212007", "r": "Siapa nama Anda?", "rid": "365994", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你的名字叫什么？", "sid": "1212007", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问您贵姓", "sid": "4563003", "r": "Siapa nama Anda?", "rid": "365994", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问您贵姓", "sid": "4563003", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问您贵姓", "sid": "4563003", "r": "Siapa namamu?", "rid": "3371508", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什麼名字？", "sid": "6142025", "r": "Siapa nama Anda?", "rid": "365994", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什麼名字？", "sid": "6142025", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什麼名字？", "sid": "6142025", "r": "Siapa namamu?", "rid": "3371508", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什么？", "sid": "10966808", "r": "Siapakah nama anda?", "rid": "1065532", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你叫什么？", "sid": "10966808", "r": "Siapa namamu?", "rid": "3371508", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "只有你才可以幫我。", "sid": "810107", "r": "Kamulah satu-satunya yang dapat membantuku.", "rid": "9973416", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是唯一一個能夠幫我的人。", "sid": "1455148", "r": "Kamulah satu-satunya yang dapat membantuku.", "rid": "9973416", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你英语说得很流利。", "sid": "517568", "r": "Kamu berbicara bahasa Inggris dengan lancar.", "rid": "8864716", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "沒有你我活不下去。", "sid": "803739", "r": "Aku tidak dapat hidup tanpa kamu.", "rid": "366323", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "血濃於水。", "sid": "590099", "r": "Condong puar ke uratnya, condong manusia kepada bangsanya.", "rid": "11160279", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "祝你好运。", "sid": "812490", "r": "Semoga sukses!", "rid": "11345257", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "說的比做的簡單。", "sid": "1221259", "r": "Apa payahnya menawakkan (menaupkan) bibir atas bawah?.", "rid": "11160205", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我放弃。", "sid": "5102250", "r": "Aku menyerah.", "rid": "11211337", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你這個星期一直在做什麼？", "sid": "900735", "r": "Apa saja yang sudah kamu lakukan minggu ini?", "rid": "4607214", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他是我兄弟。", "sid": "805886", "r": "Dia adalah adikku.", "rid": "4629637", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他是我兄弟。", "sid": "805886", "r": "Dia adalah kakakku.", "rid": "4629639", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他是我兄弟。", "sid": "805886", "r": "Dia kakakku.", "rid": "4629642", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我爸爸很忙。", "sid": "332500", "r": "Ayahku sibuk.", "rid": "10984114", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我花30美元買了一台照相機。", "sid": "881239", "r": "Aku membeli kamera seharga 30 dolar.", "rid": "11482544", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我兩年前戒菸了。", "sid": "802023", "r": "Saya berhenti merokok dua tahun yang lalu.", "rid": "12245352", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我打游戏。", "sid": "763740", "r": "Saya bermain permainan video.", "rid": "10502796", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很快樂。", "sid": "825970", "r": "Saya sangat senang.", "rid": "11581298", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我好高興。", "sid": "826258", "r": "Saya sangat senang.", "rid": "11581298", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很快乐。", "sid": "1361961", "r": "Saya sangat senang.", "rid": "11581298", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很幸福。", "sid": "7767739", "r": "Saya sangat senang.", "rid": "11581298", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我再也不相信他了。", "sid": "478819", "r": "Aku sudah tidak lagi mempercayai dia.", "rid": "4788288", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我現在正在踢足球。", "sid": "917794", "r": "Aku sedang bermain sepak bola sekarang.", "rid": "10003163", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我正在寫一封信。", "sid": "763858", "r": "Saya sedang menulis surat.", "rid": "1019398", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我沒有汽車。", "sid": "765266", "r": "Saya tidak memiliki mobil.", "rid": "1032404", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我笑了。", "sid": "335165", "r": "Aku tertawa.", "rid": "11231206", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不是學生。", "sid": "819315", "r": "Aku bukan siswa.", "rid": "4582629", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我把票弄丟了。", "sid": "819428", "r": "Aku kehilangan tiketku.", "rid": "4587388", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我跑。", "sid": "885365", "r": "Saya berlari", "rid": "4897813", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我跑。", "sid": "885365", "r": "Aku berlari.", "rid": "11306624", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我跑。", "sid": "885365", "r": "Saya berlari.", "rid": "11791509", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "熟能生巧。", "sid": "358986", "r": "Alah bisa tegal biasa.", "rid": "10502750", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "谋事在人，成事在天。", "sid": "1185709", "r": "Manusia mengikhtiarkan, Allah menakdirkan.", "rid": "11160157", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是一个大学生。", "sid": "380861", "r": "Aku adalah mahasiswa.", "rid": "7061793", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是大学生。", "sid": "567558", "r": "Aku adalah mahasiswa.", "rid": "7061793", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是个大学生。", "sid": "2031433", "r": "Aku adalah mahasiswa.", "rid": "7061793", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是一名大学生。", "sid": "2031435", "r": "Aku adalah mahasiswa.", "rid": "7061793", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "五十步笑百步。", "sid": "628347", "r": "Kuali mengatakan belanga hitam.", "rid": "12808619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "五十步笑百步。", "sid": "628347", "r": "Periuk mengumpat belanga.", "rid": "12808620", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我记得见过他。", "sid": "1415766", "r": "Saya ingat melihat dia.", "rid": "6002786", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他弟弟是个有名的足球选手。", "sid": "332970", "r": "Saudaranya adalah seorang pemain sepak bola terkenal.", "rid": "12046066", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他哥哥是個有名的足球員。", "sid": "339232", "r": "Saudaranya adalah seorang pemain sepak bola terkenal.", "rid": "12046066", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不觉得他很诚实。", "sid": "8780273", "r": "Aku pikir dia tidak jujur.", "rid": "8819512", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我需要他的帮助。", "sid": "343475", "r": "Aku butuh bantuannya.", "rid": "10970095", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他的女儿是护士。", "sid": "2779130", "r": "Anak perempuannya adalah seorang perawat.", "rid": "8872662", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他無論甚麼時候都是開開心心的。", "sid": "722488", "r": "Dia selalu gembira.", "rid": "11794563", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他是医生来的。", "sid": "8593079", "r": "Dia adalah seorang dokter.", "rid": "7061854", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他在一家工廠工作。", "sid": "1278566", "r": "Dia bekerja di pabrik.", "rid": "366497", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "當她回來的時後，我就離開。", "sid": "860554", "r": "Aku akan pergi ketika dia kembali.", "rid": "13711863", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她说话相当快。", "sid": "9956362", "r": "Dia bicara lumayan cepat.", "rid": "12059125", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她是我的女朋友。", "sid": "397209", "r": "Dia pacarku.", "rid": "11466497", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她回家了。", "sid": "359017", "r": "Dia pulang.", "rid": "3942785", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她在行走。", "sid": "5092290", "r": "Dia berjalan kaki.", "rid": "11466264", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我出生前，我父亲就死了。", "sid": "784390", "r": "Ayahku meninggal sebelum aku lahir.", "rid": "11235111", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我知道。", "sid": "3378015", "r": "Aku tahu.", "rid": "11306625", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想做醫生。", "sid": "342696", "r": "Aku ingin menjadi dokter.", "rid": "9666028", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想当医生。", "sid": "10227809", "r": "Aku ingin menjadi dokter.", "rid": "9666028", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不知道明天天气会怎么样呢？", "sid": "8591241", "r": "Aku bertanya-tanya bagaimana cuaca hari esok.", "rid": "8891782", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "醒醒！", "sid": "5102191", "r": "Bangun!", "rid": "4345428", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不要閉上眼睛。", "sid": "1387312", "r": "Jangan pejamkan matamu.", "rid": "10716231", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "由美是我的一個朋友。", "sid": "873288", "r": "Yumi adalah salah satu temanku.", "rid": "4629601", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "由美一個人去了那裏。", "sid": "342854", "r": "Yumi pergi ke sana seorang diri.", "rid": "4629590", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "當我們在做愛的時候，她看起來很厭煩。", "sid": "803829", "r": "Dia terlihat bosan saat kita bercinta.", "rid": "11809607", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我怀孕了。", "sid": "333464", "r": "Saya sedang hamil.", "rid": "11324925", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "怎么了？", "sid": "334413", "r": "Ada masalah apa?", "rid": "5177560", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我忘了。", "sid": "335875", "r": "Aku lupa.", "rid": "12295923", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "入乡随俗。", "sid": "339720", "r": "Di mana bumi dipijak, di situ langit dijunjung", "rid": "10502755", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "入乡随俗。", "sid": "339720", "r": "Masuk kandang kambing mengembik, masuk kandang kerbau menguak.", "rid": "11160141", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "祝你好運！", "sid": "344229", "r": "semoga sukses", "rid": "4224606", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我的牙很痛。", "sid": "344244", "r": "Gigiku sakit.", "rid": "14147896", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我的牙很痛。", "sid": "344244", "r": "Gigi saya sakit.", "rid": "14147906", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我的答案對不對？", "sid": "346164", "r": "Apakah jawaban saya tepat?", "rid": "1051113", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你就把她忘了吧。", "sid": "347200", "r": "Lupakan dia.", "rid": "11994060", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我现在住在叔叔家.", "sid": "352944", "r": "Aku tinggal di rumah pamanku sekarang.", "rid": "11756308", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "那人是谁？", "sid": "354121", "r": "Siapa orang itu?", "rid": "741127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我喜歡貓咪。", "sid": "13511695", "r": "Aku suka kucing.", "rid": "4289088", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "没有完美的人。", "sid": "611103", "r": "Jika baik ada cacatnya.", "rid": "11160167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "死！", "sid": "12278366", "r": "Mati!", "rid": "4556774", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "感谢上帝。", "sid": "472799", "r": "Alhamdulillah.", "rid": "11613964", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "謝天謝地。", "sid": "10645538", "r": "Alhamdulillah.", "rid": "11613964", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪里人？", "sid": "374862", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪里人？", "sid": "374862", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们是哪里人？", "sid": "5581096", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们是哪里人？", "sid": "5581096", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您是哪里人？", "sid": "5581097", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您是哪里人？", "sid": "5581097", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪里人呢？", "sid": "6404917", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪里人呢？", "sid": "6404917", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪裡的人？", "sid": "6559024", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你是哪裡的人？", "sid": "6559024", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你從哪裡來？", "sid": "9209961", "r": "Dari mana Anda berasal?", "rid": "11244575", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你從哪裡來？", "sid": "9209961", "r": "Dari manakah asalmu?", "rid": "11244576", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要去哪裡？", "sid": "781106", "r": "Anda akan pergi ke mana?", "rid": "4604227", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们去哪儿?", "sid": "4563235", "r": "Anda akan pergi ke mana?", "rid": "4604227", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "真的嗎？", "sid": "806810", "r": "Benarkah?", "rid": "3804719", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你确定？", "sid": "4208543", "r": "Benarkah?", "rid": "3804719", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您准备好了吗？", "sid": "799300", "r": "Kamu siap?", "rid": "10271619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们准备好了吗？", "sid": "799301", "r": "Kamu siap?", "rid": "10271619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你准备好了吗？", "sid": "799302", "r": "Kamu siap?", "rid": "10271619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你準備好了嗎？", "sid": "13319042", "r": "Kamu siap?", "rid": "10271619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "準備好了嗎？", "sid": "13319043", "r": "Kamu siap?", "rid": "10271619", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我饿了！", "sid": "378886", "r": "Saya lapar.", "rid": "1022580", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什么时候回家？", "sid": "378958", "r": "Kapan kamu kembali ke rumah?", "rid": "5032894", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问，现在什么时候？", "sid": "382996", "r": "Permisi, sekarang jam berapa ya?", "rid": "11070102", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请问，现在什么时候？", "sid": "382996", "r": "Permisi, sekarang pukul berapa?", "rid": "11070104", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去哪儿？", "sid": "389803", "r": "Kau mau pergi ke mana?", "rid": "4604211", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去哪儿？", "sid": "389803", "r": "Anda akan pergi ke mana?", "rid": "4604227", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去哪儿？", "sid": "389803", "r": "Kamu mau ke mana?", "rid": "4607167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "怎麼了？", "sid": "1059238", "r": "Ada apa?", "rid": "5177558", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "怎麼了？", "sid": "1059238", "r": "Ada masalah apa?", "rid": "5177560", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我开玩笑。", "sid": "398518", "r": "Aku cuma bercanda.", "rid": "7061852", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候要回家?", "sid": "809998", "r": "Kapan kamu pulang ke rumah?", "rid": "3764494", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候要回家?", "sid": "809998", "r": "Kapan kamu akan pulang?", "rid": "4284077", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候回家？", "sid": "842398", "r": "Kapan kamu pulang ke rumah?", "rid": "3764494", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你什麼時候回家？", "sid": "842398", "r": "Kapan kamu akan pulang?", "rid": "4284077", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "想喝什么？", "sid": "677480", "r": "Kamu mau minum apa?", "rid": "3864815", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "想喝什么？", "sid": "677480", "r": "Kau mau minum apa?", "rid": "4626358", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "想喝什么？", "sid": "677480", "r": "Apa yang ingin kau minum?", "rid": "4626373", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我今晨看见一位天使。", "sid": "400307", "r": "Pagi ini, aku melihat seorang malaikat.", "rid": "1032334", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不客气。", "sid": "700670", "r": "Sama-sama.", "rid": "11244558", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不用客气。", "sid": "700676", "r": "Sama-sama.", "rid": "11244558", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不用客氣。", "sid": "884488", "r": "Sama-sama.", "rid": "11244558", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您不必感谢我。", "sid": "7767730", "r": "Sama-sama.", "rid": "11244558", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我饥饿！", "sid": "878345", "r": "Aku lapar!", "rid": "4568442", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你應該去看醫生。", "sid": "836382", "r": "Kau harus pergi ke dokter.", "rid": "4413189", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你应该去看病。", "sid": "3699941", "r": "Kau harus pergi ke dokter.", "rid": "4413189", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆擅長烹飪。", "sid": "838551", "r": "Tom pandai dalam hal memasak.", "rid": "4454906", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆很會做飯。", "sid": "12088483", "r": "Tom pandai dalam hal memasak.", "rid": "4454906", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "Tom是一個好人。", "sid": "1545326", "r": "Tom adalah orang yang baik.", "rid": "4549892", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "汤姆是好人。", "sid": "6449458", "r": "Tom adalah orang yang baik.", "rid": "4549892", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "叫什麼名字?", "sid": "781511", "r": "Siapa namamu?", "rid": "3371508", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您做什麼工作為生？", "sid": "908376", "r": "Apa pekerjaanmu?", "rid": "1503883", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您的職業是什麼？", "sid": "832460", "r": "Apa pekerjaanmu?", "rid": "1503883", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "它跟你說的完全一樣。", "sid": "891732", "r": "Tepat seperti apa yang Anda katakan.", "rid": "4579853", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我看到丹。", "sid": "730701", "r": "Saya melihat Dan.", "rid": "11584348", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "晚上好，你好吗？", "sid": "545888", "r": "Selamat malam, apa kabar?", "rid": "11133057", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们去哪里?", "sid": "6850318", "r": "Kau mau pergi ke mana?", "rid": "4604211", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们去哪里?", "sid": "6850318", "r": "Anda akan pergi ke mana?", "rid": "4604227", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们去哪里?", "sid": "6850318", "r": "Kamu mau ke mana?", "rid": "4607167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去哪裏呀？", "sid": "12278128", "r": "Kau mau pergi ke mana?", "rid": "4604211", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你去哪裏呀？", "sid": "12278128", "r": "Anda akan pergi ke mana?", "rid": "4604227", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "「你幾歲？」「我十六歲。」", "sid": "1233907", "r": "\"Berapa umurmu?\" \"Aku enam belas tahun.\"", "rid": "2763969", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "当然是的。", "sid": "421347", "r": "Tentu saja", "rid": "3960167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我明天能来。", "sid": "421382", "r": "Saya bisa datang besok.", "rid": "10013599", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "天氣很熱。", "sid": "13252715", "r": "Cuacanya panas.", "rid": "11475156", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "天很熱。", "sid": "13252716", "r": "Cuacanya panas.", "rid": "11475156", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "很熱。", "sid": "13252734", "r": "Cuacanya panas.", "rid": "11475156", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "晚安！", "sid": "465913", "r": "Selamat tidur!", "rid": "11231215", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我覺得很無聊。", "sid": "3668663", "r": "Saya bosan.", "rid": "3669330", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "無聊。", "sid": "13521821", "r": "Saya bosan.", "rid": "3669330", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這是不可能的。", "sid": "824702", "r": "Itu tidak mungkin.", "rid": "6034980", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明白。", "sid": "12278487", "r": "Saya mengerti.", "rid": "11254718", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "當然。", "sid": "825987", "r": "Tentu saja", "rid": "3960167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "当然。", "sid": "3952424", "r": "Tentu saja", "rid": "3960167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "当然了。", "sid": "4970077", "r": "Tentu saja", "rid": "3960167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "當然了。", "sid": "13111562", "r": "Tentu saja", "rid": "3960167", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你同意吗?", "sid": "1067453", "r": "Apakah kamu setuju?", "rid": "3091659", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我喜欢数学。", "sid": "708143", "r": "Aku suka matematika.", "rid": "11243261", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我喜歡數學。", "sid": "780286", "r": "Aku suka matematika.", "rid": "11243261", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这面旗子很漂亮。", "sid": "442119", "r": "Bendera ini sangat indah.", "rid": "1372420", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "没有人住在这栋楼里。", "sid": "444814", "r": "Tidak ada yang tinggal di gedung ini.", "rid": "12112247", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "那人谁啊？", "sid": "2442276", "r": "Siapa orang itu?", "rid": "741127", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我牙疼。", "sid": "470984", "r": "Gigiku sakit.", "rid": "14147896", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我牙疼。", "sid": "470984", "r": "Gigi saya sakit.", "rid": "14147906", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我們的友情會長久留存。", "sid": "6114391", "r": "Pertemanan kita akan bertahan lama.", "rid": "10736823", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她讲中文。", "sid": "528398", "r": "Dia berbicara bahasa Cina.", "rid": "11166907", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她说中文。", "sid": "2223020", "r": "Dia berbicara bahasa Cina.", "rid": "11166907", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "閉嘴！", "sid": "3718928", "r": "Diam!", "rid": "1541678", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "閉嘴！", "sid": "3718928", "r": "diamlah!", "rid": "11132535", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "非常好！", "sid": "2706315", "r": "Kerja yang bagus!", "rid": "4345389", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她是我的姊妹。", "sid": "825891", "r": "Dia kakakku.", "rid": "4629642", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不是。", "sid": "3189864", "r": "Tidak.", "rid": "516325", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "不。", "sid": "5094867", "r": "Bukan.", "rid": "9988195", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想念他。", "sid": "482707", "r": "Aku merindukannya.", "rid": "11224426", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我想念他。", "sid": "482707", "r": "Aku rindu dia.", "rid": "11236911", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明天见。", "sid": "4879134", "r": "Sampai jumpa besok.", "rid": "11908488", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明天见！", "sid": "10966735", "r": "Sampai jumpa besok.", "rid": "11908488", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "活到老，学到老。", "sid": "503082", "r": "Tidak ada kata terlambat untuk belajar.", "rid": "11233535", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "大家都喜欢他。", "sid": "683635", "r": "Semua orang mencintainya.", "rid": "11418754", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他是我弟弟。", "sid": "771449", "r": "Dia adikku.", "rid": "4629643", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "最近的電話亭在哪裡？", "sid": "838546", "r": "Di mana wartel terdekat?", "rid": "10319744", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他爬上了富士山。", "sid": "910219", "r": "Ia mendaki Gunung Fuji.", "rid": "11644485", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不开玩笑。", "sid": "3656925", "r": "Aku tidak bercanda.", "rid": "4710817", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "跟我一起来唱吧。", "sid": "628538", "r": "Ikutlah menyanyi denganku.", "rid": "9979898", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我需要帮助。", "sid": "7768354", "r": "Saya perlu bantuan.", "rid": "11475105", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你今天要做什麼？", "sid": "1647223", "r": "Apa yang ingin kalian lakukan hari ini?", "rid": "13701002", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她比我高得多。", "sid": "1218190", "r": "Dia jauh lebih tinggi daripada aku.", "rid": "10325040", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "廁所在哪裡？", "sid": "6158451", "r": "Kamar mandinya di mana?", "rid": "10647725", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "欢迎来到 Tatoeba。", "sid": "638027", "r": "Selamat datang di Tatoeba!", "rid": "5031229", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你要去哪裡？", "sid": "781106", "r": "Kamu mau menuju ke mana?", "rid": "4604212", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你们去哪儿?", "sid": "4563235", "r": "Kamu mau menuju ke mana?", "rid": "4604212", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "您要去哪兒？", "sid": "10305949", "r": "Kamu mau menuju ke mana?", "rid": "4604212", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这是真的吗？", "sid": "684383", "r": "Apa ini benar?", "rid": "4708599", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "都是我的错。", "sid": "707263", "r": "Ini semua salahku.", "rid": "5127495", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "让我看看。", "sid": "715821", "r": "Perlihatkan padaku.", "rid": "4715437", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "胡說。", "sid": "734938", "r": "Tai kerbau.", "rid": "4556862", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你認為如何?", "sid": "735175", "r": "Bagaimana menurutmu?", "rid": "3945463", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我学习。", "sid": "750344", "r": "Aku belajar.", "rid": "11231207", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "快一點！", "sid": "4754629", "r": "Cepatlah!", "rid": "1121100", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請相信我的話。", "sid": "798264", "r": "Tolong percaya pada yang kukatakan.", "rid": "13987454", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請相信我的話。", "sid": "798264", "r": "Percayalah pada perkataanku.", "rid": "13987455", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請相信我的話。", "sid": "798264", "r": "Ayolah percaya pada yang kukatakan.", "rid": "13987456", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請相信我的話。", "sid": "798264", "r": "Aku mohon percaya apa kataku.", "rid": "13987457", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "請相信我的話。", "sid": "798264", "r": "Percayalah dengan apa yang kukatakan.", "rid": "13987458", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我爱游戏。", "sid": "8928635", "r": "Saya suka permainan video.", "rid": "10502799", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "蘋果掉落的地方不會離樹幹很遠。", "sid": "816706", "r": "Tak jauh rebung dari rumpunnya", "rid": "12808477", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "蘋果掉落的地方不會離樹幹很遠。", "sid": "816706", "r": "Rebung tidak jauh dari rumpun", "rid": "12808480", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不再相信他了。", "sid": "818148", "r": "Aku sudah tidak lagi mempercayai dia.", "rid": "4788288", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "其他人的期望會影響我們的行為。", "sid": "828692", "r": "Harapan orang lain memengaruhi tingkah laku kita.", "rid": "8891832", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "“没门儿！”“有。”", "sid": "846719", "r": "\"Tidak mungkin!\" \"Mungkin saja.\"", "rid": "10069262", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "“没门儿！”“有。”", "sid": "846719", "r": "\"Ga mungkin!\" \"Mungkin kok.\"", "rid": "10069263", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我吃了三块蛋糕。", "sid": "841833", "r": "Saya memakan tiga potong kue.", "rid": "10069282", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我吃了三块蛋糕。", "sid": "841833", "r": "Aku makan tiga potong kue.", "rid": "10069283", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "她有一只狗和六只猫。", "sid": "4764518", "r": "Dia memiliki seekor anjing dan enam ekor kucing.", "rid": "11227115", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆年紀比我大。", "sid": "872127", "r": "Tom lebih tua ketimbang aku.", "rid": "4454941", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你甚麼看法呢？", "sid": "12346825", "r": "Bagaimana menurutmu?", "rid": "3945463", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是韩国人。", "sid": "4147182", "r": "Aku orang Korea.", "rid": "11781684", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是韓國人。", "sid": "6285076", "r": "Aku orang Korea.", "rid": "11781684", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是朝鮮人。", "sid": "6285077", "r": "Aku orang Korea.", "rid": "11781684", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明天见！", "sid": "10966735", "r": "Sampai ketemu besok!", "rid": "1109562", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我是个女人。", "sid": "7774367", "r": "Saya perempuan.", "rid": "10717847", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我在吃饭。", "sid": "1189717", "r": "Saya sedang makan.", "rid": "10715970", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我正在吃东西。", "sid": "1790133", "r": "Saya sedang makan.", "rid": "10715970", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "欢迎访问 Tatoeba!", "sid": "1790205", "r": "Selamat datang di Tatoeba!", "rid": "5031229", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "辛苦啦！", "sid": "1216142", "r": "Kerja yang bagus!", "rid": "4345389", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "真的？", "sid": "1397360", "r": "Masa?", "rid": "4556847", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "真的？", "sid": "1397360", "r": "Serius?", "rid": "4556850", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "认真的？", "sid": "10983988", "r": "Masa?", "rid": "4556847", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "认真的？", "sid": "10983988", "r": "Serius?", "rid": "4556850", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我在读书。", "sid": "5640765", "r": "Aku sedang membaca.", "rid": "11684115", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我在讀書。", "sid": "13524061", "r": "Aku sedang membaca.", "rid": "11684115", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "给我看下它吧。", "sid": "7771674", "r": "Perlihatkan itu padaku.", "rid": "4715429", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "现在五点钟。", "sid": "9007280", "r": "Sekarang pukul lima.", "rid": "11840811", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "哈里發塔是現時世界上最高的摩天大樓。", "sid": "1530737", "r": "Burj Khalifa saat ini gedung pencakar langit tertinggi di dunia.", "rid": "1496063", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "哈里发塔是现时世界上最高的摩天大楼。", "sid": "1531559", "r": "Burj Khalifa saat ini gedung pencakar langit tertinggi di dunia.", "rid": "1496063", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "目前哈里發塔是世界上最高的摩天大樓。", "sid": "6146390", "r": "Burj Khalifa saat ini gedung pencakar langit tertinggi di dunia.", "rid": "1496063", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要上厕所。", "sid": "3626651", "r": "Aku harus pergi ke toilet.", "rid": "3626628", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要去上廁所。", "sid": "9096137", "r": "Aku harus pergi ke toilet.", "rid": "3626628", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要去廁所。", "sid": "9096139", "r": "Aku harus pergi ke toilet.", "rid": "3626628", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我现在正在吃米饭。", "sid": "2777839", "r": "Aku sedang makan nasi sekarang.", "rid": "10069268", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我现在正在吃米饭。", "sid": "2777839", "r": "Sekarang aku sedang memakan nasi.", "rid": "10069270", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我现在正在吃米饭。", "sid": "2777839", "r": "Sekarang aku lagi makan nasi.", "rid": "10069271", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "腾一下地方。", "sid": "5102267", "r": "Meminggirlah.", "rid": "8864698", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我很期待哦。", "sid": "3610746", "r": "Aku menantikannya.", "rid": "3610761", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他知道怎么刷牙。", "sid": "5650541", "r": "Ia tahu cara menggosok gigi.", "rid": "13508222", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "着火了！", "sid": "1958702", "r": "Kebakaran!", "rid": "7024310", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "火！", "sid": "5094886", "r": "Kebakaran!", "rid": "7024310", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "開火!", "sid": "13220315", "r": "Kebakaran!", "rid": "7024310", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "火啊！", "sid": "13519736", "r": "Kebakaran!", "rid": "7024310", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "好无聊。", "sid": "3697870", "r": "Saya bosan.", "rid": "3669330", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我們在聽音樂。", "sid": "1959761", "r": "Kita sedang mendengarkan musik.", "rid": "13580484", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這是場夢嗎？", "sid": "10325726", "r": "Apa ini mimpi?", "rid": "10020088", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "世事如棋局。", "sid": "2086711", "r": "Hidup itu seperti permainan catur.", "rid": "11606563", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "沒人能理解。", "sid": "13138832", "r": "Tidak ada yang mengerti.", "rid": "10102972", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原来如此。", "sid": "2350399", "r": "Aku melihat.", "rid": "11254846", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原来如此。", "sid": "2350399", "r": "Oh, begitu.", "rid": "11578827", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原来如此。", "sid": "2350399", "r": "Saya melihat.", "rid": "11791507", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原來如此。", "sid": "6539139", "r": "Aku melihat.", "rid": "11254846", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原來如此。", "sid": "6539139", "r": "Oh, begitu.", "rid": "11578827", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "原來如此。", "sid": "6539139", "r": "Saya melihat.", "rid": "11791507", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我踢足球。", "sid": "9953360", "r": "Aku bermain sepak bola.", "rid": "11166929", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我不是在開玩笑。", "sid": "13205094", "r": "Aku tidak bercanda.", "rid": "4710817", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他说中文。", "sid": "2223019", "r": "Dia berbicara bahasa Cina.", "rid": "11166907", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "汤姆有自闭症吗？", "sid": "8832691", "r": "Apakah Tom autis?", "rid": "11450357", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我喜歡藝術。", "sid": "10371714", "r": "Aku suka seni.", "rid": "11171864", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "打開箱子。", "sid": "6293087", "r": "Bukalah kotak itu.", "rid": "8990272", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "打開箱子。", "sid": "6293087", "r": "Buka kotak itu.", "rid": "8990273", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明白了。", "sid": "2296399", "r": "Mengerti.", "rid": "4556904", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "这是我的电脑。", "sid": "2346872", "r": "Ini komputer saya.", "rid": "2346899", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我还没开始做任何事。", "sid": "4845041", "r": "Aku belum memulai apa pun.", "rid": "11543176", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "下一个是谁？", "sid": "7768204", "r": "Siapakah selanjutnya.", "rid": "5105581", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "這是一條魚。", "sid": "2629586", "r": "Ini ikan.", "rid": "13815343", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你想要些茶嗎？", "sid": "10301349", "r": "Kalian mau teh?", "rid": "13578860", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有屋子吗？", "sid": "9453433", "r": "Apakah kamu punya rumah?", "rid": "12392744", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你有字典嗎？", "sid": "2705437", "r": "Apakah kamu punya kamus?", "rid": "9665404", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要去方便一下。", "sid": "9096138", "r": "Aku harus pergi ke toilet.", "rid": "3626628", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我努力忍住哭。", "sid": "8696271", "r": "Aku berusaha tidak menangis.", "rid": "10670738", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明白。", "sid": "12278487", "r": "Mengerti.", "rid": "4556904", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我知道我错了。", "sid": "3698971", "r": "Aku tahu aku salah.", "rid": "10690592", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你也要去嗎？", "sid": "3739008", "r": "Apakah kamu ingin ikut juga?", "rid": "9988133", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我知道怎么设陷阱。", "sid": "5576829", "r": "Aku tahu cara menyiapkan perangkap.", "rid": "10006559", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他很倔。", "sid": "4440129", "r": "Dia bandel.", "rid": "11475035", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "按下按钮。", "sid": "10733635", "r": "Tekan tombolnya.", "rid": "10973298", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请把真实的情况说出来。", "sid": "8729930", "r": "Tolong katakan yang sebenarnya.", "rid": "7248470", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请把事实说出来。", "sid": "8729933", "r": "Tolong katakan yang sebenarnya.", "rid": "7248470", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "请把事实说出来。", "sid": "8729933", "r": "Tolong katakan kebenarannya.", "rid": "7248472", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "明白。", "sid": "12278487", "r": "Oke.", "rid": "4706161", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我从来没吃过中国菜。", "sid": "9453444", "r": "Saya belum pernah makan makanan Cina.", "rid": "11751365", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "早日康复。", "sid": "9432358", "r": "Semoga lekas sembuh.", "rid": "11924825", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我要吃饭了。", "sid": "5581065", "r": "Aku akan makan.", "rid": "14147854", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "八点多了。", "sid": "11077429", "r": "Sekarang jam delapan lebih.", "rid": "10744622", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "他的兒子在學開車。", "sid": "6056629", "r": "Anaknya belajar mengemudi.", "rid": "12396834", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "湯姆怕啥呀？", "sid": "10314045", "r": "Tom takut apa?", "rid": "12059131", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "將蘋果削皮。", "sid": "13166875", "r": "Kupas apel itu!", "rid": "10064193", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你已經死了！", "sid": "6441210", "r": "Kamu sudah mati.", "rid": "11444647", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "汤姆今年在澳洲。", "sid": "9432389", "r": "Tom berada di Australia tahun ini.", "rid": "8872704", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "我喜歡這塊手錶。", "sid": "10852438", "r": "Aku suka jam tangan ini.", "rid": "11023696", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你喜欢阅读吗？", "sid": "10073076", "r": "Apakah kamu suka membaca?", "rid": "10701021", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你喜欢阅读吗？", "sid": "10073076", "r": "Apakah Anda suka membaca?", "rid": "10701022", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "你给他买了什么？", "sid": "11521704", "r": "Apa yang kamu belikan untuknya?", "rid": "12406646", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "嗯 。", "sid": "13205161", "r": "Iya.", "rid": "11479327", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "國王住在城堡裡。", "sid": "10854501", "r": "Raja tinggal di istana.", "rid": "10854525", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "國王住在城堡裡。", "sid": "10854501", "r": "Raja itu tinggal di istana.", "rid": "10854526", "jarak": 2, "sumber": "dump-tatoeba"}
+{"s": "現在十點半。", "sid": "13513731", "r": "Sekarang sudah pukul setengah sebelas.", "rid": "12027484", "jarak": 2, "sumber": "dump-tatoeba"}

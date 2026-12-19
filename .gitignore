@@ -32,7 +32,6 @@ laboratorium/sumber/omw/
 *.zip
 laboratorium/sumber/panlex/db.sqlite
 laboratorium/sumber/tatoeba/
-laboratorium/korpus-paralel/
 laboratorium/sumber/tatoeba-export/
 hasil/bench-kamus/domain-lirik/
 hasil/bench-kamus/lt_*.html
