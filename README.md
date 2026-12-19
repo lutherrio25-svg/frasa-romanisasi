@@ -152,7 +152,7 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 
 ## Lisensi
 
-Lihat `LICENSE`. Kebijakan: **kode = Apache-2.0 murni**; **data = dual-tier** — tier **Lite 100% permissive** (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT) dan tier **Full** yang menyertakan **CC BY-SA** (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi. Label lisensi per berkas + profil paket lite/full ada di `manifest_data.json` (dibuat oleh `perawatan/bangun_manifest.py`).
+Lihat `LICENSE`. Kebijakan: **kode = Apache-2.0 murni**; **data = dual-tier** — tier **Lite = permissive + Swadesh CC BY-SA** (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT · 29 berkas 07/label dari Wiktionary Swadesh [CC BY-SA 4.0 — atribusi & ShareAlike]) dan tier **Full** yang menyertakan **CC BY-SA** (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi. Label lisensi per berkas + profil paket lite/full ada di `manifest_data.json` (dibuat oleh `perawatan/bangun_manifest.py`).
 
 **Peta sumber → lisensi** (jejak nama berkas · `kamus/MAPPING.md` · `kamus/03-arti-dan-bukti/sumber-arti.md` · `kamus/02-kalimat/sumber-kalimat.md`), dicatat di `manifest_data.json` sebagai `sumber_lisensi`:
 
