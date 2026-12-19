@@ -25,6 +25,12 @@ jobs:
       - name: Kemas rilis [wheel + sdist + zip data + SHA256SUMS + RELEASE_NOTES]
         run: python perawatan/kemas_rilis.py --skip-uji
 
+      - name: Unggah artefak dist [untuk job pypi]
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
       - name: Terbitkan GitHub Release
         uses: softprops/action-gh-release@v2
         with:
@@ -36,3 +42,19 @@ jobs:
             dist/RELEASE_NOTES.md
           body_path: dist/RELEASE_NOTES.md
           fail_on_unmatched_files: true
+
+  pypi:
+    needs: rilis
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write   # trusted publishing PyPI [tanpa token]
+    steps:
+      - name: Ambil artefak dist
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+
+      - name: Terbitkan ke PyPI [trusted publishing]
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/
