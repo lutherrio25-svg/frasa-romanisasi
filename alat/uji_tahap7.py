@@ -13,7 +13,7 @@ invarian turunan TIDAK BOLEH LARI dari induk:
 Keluar: laporan hijau/merah per properti. Dipakai: python alat/uji_tahap7.py"""
 import io, os, re, json, glob, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def nkey(w):
     w = unicodedata.normalize("NFKD", w.strip().lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")

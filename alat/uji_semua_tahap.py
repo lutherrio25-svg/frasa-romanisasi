@@ -11,7 +11,7 @@ Arsitektur yang dijaga: 01 [induk leksikon] -> turunan 02-07 · 07 = kunci
 jawaban · mesin = mesin/. Lihat uji_tahap7 utk invarian turunan."""
 import os, subprocess, sys
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATERAI = [("tahap1", "alat/uji_tahap1.py"), ("tahap2", "alat/uji_tahap2.py"),
            ("tahap3", "alat/uji_tahap3.py"), ("tahap4", "alat/uji_tahap4.py"),
            ("tahap5", "alat/uji_tahap5.py"), ("tahap6", "alat/uji_tahap6.py"),

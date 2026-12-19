@@ -8,7 +8,7 @@ Pakai: python laboratorium/bangun/ab_register.py [kode ...]
 import io, os, re, sys, json
 from collections import Counter
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 os.environ["TERJEMAH_ONLINE"] = "0"
 os.environ["FRASA_CEPAT"] = "0"

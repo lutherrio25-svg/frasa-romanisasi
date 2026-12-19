@@ -26,7 +26,7 @@ import re
 import glob
 import unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ROW01 = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
 NAMA = ["burmese", "chinese", "english", "indonesian", "japanese", "khmer",
         "korean", "lao", "malay", "russian", "tagalog", "tetum", "thai",
