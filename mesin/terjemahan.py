@@ -1119,12 +1119,14 @@ def _rank_kand(kand, prev):
     prev2 = _KONTEKS[-2].lower() if len(_KONTEKS) >= 2 else ""
     def s(c):
         c = c.lower()
+        _f = (_FREK_IND or {})
         if prev2:
             t = tri.get("%s %s %s" % (prev2, prev.lower(), c), 0)
             if t:
-                return (1, t)
-        return (0, bi.get("%s %s" % (prev.lower(), c), 0))
+                return (1, t, _f.get(c, 0))
+        return (0, bi.get("%s %s" % (prev.lower(), c), 0), _f.get(c, 0))
     terbaik = max(kand, key=s)
+    # [hukum 2026-12-19] bias kata umum: bukti LM sama -> frek-ind menang
     return terbaik if s(terbaik)[1] > 0 else _paling_lazim(kand)
 
 
@@ -1682,7 +1684,7 @@ def _rapikan_tumpang_tindih(kata, titik=None):
 
 def _demo_swap(kata):
     """Tukar demonstratif ke posisi pasca-nomina ['ini buku' -> 'buku ini']."""
-    DEMO = {"ini", "itu", "tersebut"}
+    DEMO = {"ini", "itu", "tersebut", "ni"}   # + 'ni' lisan ['ni buku' -> 'buku ini']
     kata = [list(x) for x in kata]
     for _i in range(len(kata)):
         if norm(kata[_i][1]) not in DEMO:
@@ -2119,9 +2121,22 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
     # Indonesia mengikuti nomina; Inggris/Jepang 'this book'/'この本' ->
     # 'buku ini'] — tukar dgn nomina di sebelahnya bila salah urutan.
     kata = [list(x) for x in kata]
-    DEMO = {"ini", "itu", "tersebut"}
+    DEMO = {"ini", "itu", "tersebut", "ni"}   # + 'ni' lisan ['ni buku' -> 'buku ini']
+    # [hukum target 2026-12-19] penunjuk MILIK TARGET [02-kalimat
+    # pola-kalimat-dunia.md M-D]: id/ms/vi/tl/th = PASCA-nomina ['buku ini'];
+    # ru/ja/ko/zh = PRA-nomina ['Эта книга'/'この本'/'这本书'].
+    DEMO_DEPAN = {"ja", "ko", "zh", "ru"}
     for _i in range(len(kata)):
         if norm(kata[_i][1]) not in DEMO:
+            continue
+        if target in DEMO_DEPAN:
+            if _i > 0 and kata[_i - 1][0] in ("kata benda", "lain", "kata sifat"):
+                kata[_i], kata[_i - 1] = kata[_i - 1], kata[_i]   # 'buku ini' -> 'ini buku'
+                _j = _i - 1
+            else:
+                _j = _i
+            if _j + 1 < len(kata) and kata[_j + 1][0] in ("kata benda", "lain", "kata sifat"):
+                kata[_j] = ["lain", kata[_j][1]]   # penunjuk menyatu dgn nomina [M-D]
             continue
         if _i > 0 and kata[_i - 1][0] in ("kata benda", "lain", "kata sifat"):
             continue                      # sudah pasca-nomina [buku ini] ✓
@@ -2198,22 +2213,42 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
     kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": [], "N": [], "Kw": []}
     for r, blok in peran:
         kelompok.setdefault(r, []).append(blok)
+    # [hukum target 2026-12-19] partikel kasus akhir-nomina target
+    # [02-kalimat pola-kalimat-dunia.md §3: ja は/が/を · ko 은/는 이/가 을/를]
+    # — hanya utk target ja/ko; target id/en tak tersentuh [X->id tetap].
+    PARTIKEL_KASUS = {"ja": {"S": "は", "O": "を"},
+                      "ko": {"S": ("은", "는"), "O": ("을", "를")}}
+    def _kasus(tgt, peran, w):
+        p = PARTIKEL_KASUS.get(tgt, {}).get(peran)
+        if not p:
+            return ""
+        if isinstance(p, tuple):   # ko: allomorf bunyi akhir [은/는 · 을/를]
+            ak = (w or "")[-1:]
+            vokal = bool(ak) and "가" <= ak <= "힣" and (ord(ak) - 0xAC00) % 28 == 0
+            return p[1] if vokal else p[0]
+        return p
     keluar = []
     for blok in kelompok.get("Kw", []):   # K-Waktu id baku SELALU di depan
         keluar.extend(blok)
     # rakit menurut POLA BAHASA TARGET (hukum: pola milik target)
     for k in POLA_TARGET.get(target, POLA_TARGET["id"]):
         if k == "S":
-            for blok in kelompok["S"] + kelompok["S+"]:   # subjek (+majemuk) dulu
+            _bs = kelompok["S"] + kelompok["S+"]   # subjek (+majemuk) dulu
+            for blok in _bs:
                 keluar.extend(blok)
+            if _bs and keluar:
+                keluar[-1] = [keluar[-1][0], keluar[-1][1] + _kasus(target, "S", keluar[-1][1])]
         elif k == "P":
             for blok in kelompok.get("N", []):   # negasi tepat sebelum predikat
                 keluar.extend(blok)
             for blok in kelompok.get(k, []):
                 keluar.extend(blok)
         else:
-            for blok in kelompok.get(k, []):
+            _bl = kelompok.get(k, [])
+            for blok in _bl:
                 keluar.extend(blok)
+            if k == "O" and _bl and keluar:
+                keluar[-1] = [keluar[-1][0], keluar[-1][1] + _kasus(target, "O", keluar[-1][1])]
     kata = keluar
     # 4) fronting kata tanya — Indonesia mendahulukan kata tanya
     # [audit-2B] JANGAN tarik kata tanya dari anak klausa setelah konjungsi
@@ -2452,8 +2487,11 @@ def _dari_id(teks, target):
     toks = [_d["norm"].get(w.lower(), w) for w in toks if w.lower() not in _d["buang"]]
     bank, _l, _k, _p, pos_id, _pi = muat("id")
     kata = []
+    pos_demo = []
     for w in toks:
         kw = norm(w)
+        if kw in ("ini", "itu", "tersebut"):
+            pos_demo.append(len(kata))   # jejak penunjuk sisi Indonesia
         # gol prioritas TETAP [hukum windows-script-authoring #5: next(iter(set))
         # nondeterministik — hash randomization mengacak pilihan gol!]
         _POS = pos_id.get(kw, ())
@@ -2473,10 +2511,27 @@ def _dari_id(teks, target):
             kata.append(("negasi", balik.get(kw, kw)))
         else:
             kata.append((gol or "lainnya", w))    # nama = utuh
+    # [hukum target 2026-12-19] penunjuk id 'buku ini' -> PRA-nomina utk
+    # ru/ja/ko/zh ['Эта книга'/'この本'/'这本书', pola-kalimat-dunia.md M-D];
+    # gol 'lain' supaya menyatu dgn nomina dalam satu blok NP.
+    if target in ("ja", "ko", "zh", "ru"):
+        for _i in sorted(pos_demo, reverse=True):
+            if _i > 0 and kata[_i - 1][0] in ("kata benda", "lain", "kata sifat", "lainnya"):
+                kata[_i], kata[_i - 1] = kata[_i - 1], ("lain", kata[_i][1])
+            elif _i + 1 < len(kata) and kata[_i + 1][0] in ("kata benda", "lain", "kata sifat", "lainnya"):
+                kata[_i] = ("lain", kata[_i][1])
+    # [hukum target 2026-12-19] negasi target dari tabel NEG ditegakkan jadi
+    # gol 'negasi' [frasa 'tidak akan'->'ไม่' bisa tergolong keterangan] supaya
+    # ditempatkan TEPAT sebelum predikat target.
+    if target in NEG:
+        kata = [(("negasi", w) if (w in NEG[target] and g != "negasi") else (g, w))
+                for g, w in kata]
     hasil = _reorder("id", kata, target, apakah_tanya=teks.strip().endswith(("?", "？")))
     if target == "en":
         hasil = _rapikan_en(hasil)          # MPT + to-be [hukum 2026-12-15]
-    keluar = " ".join(x[1] for x in hasil if x[1])
+    # [hukum target] aksara berkelanjutan [zh/ja/th] disambung TANPA spasi
+    keluar = ("".join if target in ("zh", "ja", "th") else " ".join)(
+        x[1] for x in hasil if x[1])
     if target == "en":
         keluar = _poles_en(keluar)
     return keluar
@@ -2689,6 +2744,23 @@ def _bobot_skor():
     return v if v > 0 else 1.0
 
 
+def _penalti_sokong(c, titik, base):
+    """PENALTI token rendah-bukti [hukum operator 2026-12-19]: varian yang
+    MENAMBAH kata melebihi padanan slot asal = tanpa padanan sumber ->
+    jangan ditambahkan. 2.2 per kata tambahan [di atas bonus +1.8/kata di
+    _skor_seq supaya tambahan kata PASTI kalah dari varian berbukti]."""
+    ekstra = 0
+    for pos, _ in titik:
+        awal = str(base[pos][1] or "")
+        baru_ = str(c[pos][1] or "")
+        ekstra += max(0, len(baru_.split()) - len(awal.split()))
+    return 2.2 * ekstra
+
+
+def _skor_sokong(c, titik, base):
+    return _skor_seq(c) - _penalti_sokong(c, titik, base)
+
+
 def _nbest(kata, titik, beam=24, atas=5):
     """Beam search: titik = [(pos, opsi_kata)] -> TOP-M sekuens paling lancar."""
     if not titik:
@@ -2702,7 +2774,10 @@ def _nbest(kata, titik, beam=24, atas=5):
                 c = [x[:] for x in b]
                 c[pos][1] = o
                 baru.append(c)
-        baru.sort(key=_skor_seq, reverse=True)
+        baru.sort(key=lambda c: (_skor_sokong(c, titik, base),
+                                 sum((_FREK_IND or {}).get(str(x[1]).lower(), 0)
+                                     for x in c)),
+                reverse=True)
         kandidat = baru[:beam]
     return [[tuple(x) for x in c] for c in kandidat[:atas]]
 

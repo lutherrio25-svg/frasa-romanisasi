@@ -1,0 +1,185 @@
+# Tahanan 60 kalimat ja/ko [30+30] — uji penalti token rendah-bukti
+
+[ja] sumber : この仕事はたいへんだ。
+        mesin   : pekerjaan ini sangat.
+        manusia : Pekerjaan itu sangat sulit.   (recall 0.50 prec 0.67 · liar 1)
+[ja] sumber : 笑いが止まらない。
+        mesin   : tawa berhenti.
+        manusia : Aku tidak bisa berhenti tertawa.   (recall 0.20 prec 0.50 · liar 1)
+[ja] sumber : 財布を失くしました。
+        mesin   : saya sudah kehilangan dompet.
+        manusia : Saya kehilangan dompet saya.   (recall 0.75 prec 0.75 · liar 1)
+[ja] sumber : 私はユダヤ人です。
+        mesin   : saya yahudi.
+        manusia : Saya beragama Yahudi.   (recall 0.67 prec 1.00 · liar 0)
+[ja] sumber : 甘い飲み物は飲まない方が良いでしょう。
+        mesin   : minuman manis tidak minum orang baik.
+        manusia : Sebaiknya hindari minum minuman manis.   (recall 0.60 prec 0.50 · liar 3)
+[ja] sumber : 本を読む時間なんてないよ。
+        mesin   : saya membaca buku waktu untuk.
+        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.57 prec 0.80 · liar 1)
+[ja] sumber : チケットは無料です。
+        mesin   : karcis gratis.
+        manusia : Tiketnya gratis.   (recall 0.50 prec 0.50 · liar 1)
+[ja] sumber : りんごが好き。
+        mesin   : apel suka.
+        manusia : Kamu suka apel.   (recall 0.67 prec 1.00 · liar 0)
+[ja] sumber : 果物は売らない。
+        mesin   : buah tidak menjual.
+        manusia : Mereka tidak menjual buah.   (recall 0.75 prec 1.00 · liar 0)
+[ja] sumber : 月にはうさぎがいますか。
+        mesin   : bulan kelinci saya ada berapa.
+        manusia : Apakah di bulan ada kelinci?   (recall 0.60 prec 0.60 · liar 2)
+[ja] sumber : この本は買わないよ。
+        mesin   : buku ini membeli.
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 1.00 · liar 0)
+[ja] sumber : ドイツ語の単語がなぜあんなに長いのか、知りたいですか？
+        mesin   : mengapa kata bahasa jerman mengetahui ingin panjang derajat?
+        manusia : Ingin tahu kenapa kosakata bahasa Jerman sepanjang itu?   (recall 0.38 prec 0.38 · liar 5)
+[ja] sumber : 大学には教室も寮もあります。
+        mesin   : saya ada universitas ruang kelas losmen.
+        manusia : Universitas memiliki ruang kelas dan juga asrama.   (recall 0.43 prec 0.50 · liar 3)
+[ja] sumber : 会議室で死んだゴキブリを見つけた。
+        mesin   : saya mati kecoak di pertemuan.
+        manusia : Saya menemukan seekor kecoa mati di dalam ruang rapat.   (recall 0.33 prec 0.60 · liar 2)
+[ja] sumber : 何歳ですか？
+        mesin   : apa?
+        manusia : Kamu umur berapa?   (recall 0.00 prec 0.00 · liar 1)
+[ja] sumber : この本はすごい。
+        mesin   : buku ini keren.
+        manusia : Buku ini bagus.   (recall 0.67 prec 0.67 · liar 1)
+[ja] sumber : ホテルに行きたい。
+        mesin   : saya pergi ingin ke hotel.
+        manusia : Aku ingin pergi ke sebuah hotel.   (recall 0.67 prec 0.80 · liar 1)
+[ja] sumber : トムは何も聞かなかった。
+        mesin   : Tom tidak mendengar sama sekali.
+        manusia : Tom tidak mendengar apapun.   (recall 0.75 prec 0.60 · liar 2)
+[ja] sumber : 私たちは過去に戻ることはできない。
+        mesin   : hal balik bisa saya ke masa lalu.
+        manusia : Kita tidak bisa kembali ke masa lalu.   (recall 0.57 prec 0.57 · liar 3)
+[ja] sumber : くたばれ、畜生野郎！
+        mesin   : persetan chikushou anak haram!
+        manusia : Mati sana, bangsat!   (recall 0.00 prec 0.00 · liar 4)
+[ja] sumber : 今朝は寒いじゃないですか。
+        mesin   : pagi hari ini bukan.
+        manusia : Pagi hari ini dingin atau tidak?   (recall 0.50 prec 0.75 · liar 1)
+[ja] sumber : なにその顔？
+        mesin   : ada apa dengan mukamu muka?
+        manusia : Kenapa mukamu gitu?   (recall 0.33 prec 0.20 · liar 4)
+[ja] sumber : 私の趣味はスキーをすることです。
+        mesin   : saya melakukan ski hal hobiku adalah.
+        manusia : Hobi saya bermain ski.   (recall 0.50 prec 0.33 · liar 4)
+[ja] sumber : 友達で誰もラテン語が話せません。
+        mesin   : siapa bahasa berbicara di teman.
+        manusia : Di antara teman-temanku, tidak ada yang bisa berbahasa Latin.   (recall 0.20 prec 0.40 · liar 3)
+[ja] sumber : 私は歌手じゃありません。
+        mesin   : saya penyanyi bukan.
+        manusia : Aku bukan penyanyi.   (recall 0.67 prec 0.67 · liar 1)
+[ja] sumber : 彼女と市場に行きたいです。
+        mesin   : pergi ingin dia dengan ke pasar.
+        manusia : Saya mau ke pasar bersama pacar saya.   (recall 0.29 prec 0.33 · liar 4)
+[ja] sumber : 彼女の名前はルシフェラ。
+        mesin   : nama dia lucifera.
+        manusia : Namanya Lucifera.   (recall 0.50 prec 0.33 · liar 2)
+[ja] sumber : 昨日は全然勉強しなかった。
+        mesin   : kemarin tidak belajar sama sekali.
+        manusia : Aku sama sekali tidak belajar kemarin.   (recall 0.83 prec 1.00 · liar 0)
+[ja] sumber : 私たちはオーストラリアで出会いました。
+        mesin   : saya sudah pertemuan saya di australia.
+        manusia : Kami bertemu di Australia.   (recall 0.50 prec 0.33 · liar 4)
+[ja] sumber : 今日はその本を買う。
+        mesin   : saya membeli buku itu hari ini.
+        manusia : Kamu akan membeli buku itu hari ini.   (recall 0.71 prec 0.83 · liar 1)
+== ja n=30 · recall 0.504 · prec 0.587 · bigram 0.182 · token-liar 56 (1.87/kalimat)
+[ko] sumber : 저는 유대인입니다.
+        mesin   : saya orang ibrani.
+        manusia : Saya beragama Yahudi.   (recall 0.33 prec 0.33 · liar 2)
+[ko] sumber : 타마젝은 조상들의 언어이다.
+        mesin   : tamazight bahasa bidang leluhur.
+        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.40 prec 0.50 · liar 2)
+[ko] sumber : 너는 사과를 좋아합니다.
+        mesin   : kamu suka apel.
+        manusia : Kamu suka apel.   (recall 1.00 prec 1.00 · liar 0)
+[ko] sumber : 이 책을 안 살 거예요.
+        mesin   : di sana tidak tinggal buku.
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.33 prec 0.40 · liar 3)
+[ko] sumber : 우리는 매년 올리브 오일을 산다.
+        mesin   : kami zaitun minyak setiap tahun.
+        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.83 prec 1.00 · liar 0)
+[ko] sumber : 이 요리 맛있네요.
+        mesin   : masakan enak.
+        manusia : Masakan ini enak.   (recall 0.67 prec 1.00 · liar 0)
+[ko] sumber : 커피가 너무 진해요.
+        mesin   : kopi terlalu jinha.
+        manusia : Kopi ini terlalu kuat.   (recall 0.50 prec 0.67 · liar 1)
+[ko] sumber : 에스페란토의 날은 1887년 7월 26일 에스페란토에 관한 첫 번째 책이 출판된 것을 기념하여 매년 전 세계에서 기념됩니다.
+        mesin   : hari eseuperanto buku penerbitan menjadi benda peringatan menjadi setiap tahun pertama ke 1887 juli 26 hari eseuperanto di di yang setiap tahun di.
+        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.37 prec 0.33 · liar 14)
+[ko] sumber : 이 집은 말레이시아와 인도네시아 국경 근처에 있습니다.
+        mesin   : rumah dengan malaysia ke Indonesia padan lingkungan.
+        manusia : Rumah ini berada dekat perbatasan Malaysia–Indonesia.   (recall 0.43 prec 0.43 · liar 4)
+[ko] sumber : 거실은 인도네시아에 있고, 부엌은 말레이시아에 있습니다.
+        mesin   : ruang keluarga dapur ke Indonesia ke malaysia.
+        manusia : Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia.   (recall 0.40 prec 0.57 · liar 3)
+[ko] sumber : 네, 괜찮아요.
+        mesin   : ya tidak apa-apa.
+        manusia : Ya, tidak apa-apa.   (recall 1.00 prec 1.00 · liar 0)
+[ko] sumber : 10분 전에 일어났습니다.
+        mesin   : saya sudah bangun 10 menit sebelum.
+        manusia : Saya bangun sepuluh menit yang lalu.   (recall 0.50 prec 0.60 · liar 2)
+[ko] sumber : 참을 수가 없어.
+        mesin   : angka sangat tidak ada.
+        manusia : Saya tidak tahan.   (recall 0.33 prec 0.25 · liar 3)
+[ko] sumber : 어머! 그 사람에게 무슨 일이 있었어요? 절뚝거리며 걷고 있어요.
+        mesin   : apa ada sambil pincang dia aduh berjalan dan kepada manusia yang kamu.
+        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.44 prec 0.33 · liar 8)
+[ko] sumber : 그 사람이 하는 말을 통역해 주세요.
+        mesin   : dia rendah kata menerjemahkan rendah orang.
+        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.17 · liar 5)
+[ko] sumber : 그 말은 무슨 뜻이에요?
+        mesin   : apa kata dia artinya?
+        manusia : Apa maksudmu berkata begitu?   (recall 0.25 prec 0.25 · liar 3)
+[ko] sumber : 그 아이는 카다잔어를 정말 잘해요.
+        mesin   : anak dia kerja bagus bahasa kadazan benar-benar.
+        manusia : Anak itu lancar ngomong bahasa Kadazan.   (recall 0.50 prec 0.38 · liar 5)
+[ko] sumber : 그 아이는 말을 빨리 했다.
+        mesin   : anak dia sudah rendah kata dengan cepat.
+        manusia : Anak itu cepat bisa ngomong.   (recall 0.40 prec 0.29 · liar 5)
+[ko] sumber : 그 아이는 말을 빨리 배우기 시작했다.
+        mesin   : anak dia sudah aktor mulai rendah kata dengan cepat.
+        manusia : Anak itu cepat bisa ngomong.   (recall 0.40 prec 0.22 · liar 7)
+[ko] sumber : 그는 방금 떠났다.
+        mesin   : dia sudah mengabaikan baru saja.
+        manusia : Dia barusan pergi.   (recall 0.33 prec 0.20 · liar 4)
+[ko] sumber : 그 사람 방금 갔어.
+        mesin   : manusia dia sudah baru saja.
+        manusia : Dia barusan pergi.   (recall 0.33 prec 0.20 · liar 4)
+[ko] sumber : 그는 일이 일정하지 않아서 자주 이사를 다닌다.
+        mesin   : dia tidak berpergian hari jadwal haji relokasi sering.
+        manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.20 prec 0.25 · liar 6)
+[ko] sumber : 이 신발은 진짜 가죽으로 만들어져서 튼튼하다.
+        mesin   : sepatu anggota membuat kuat dengan kulit jinjja.
+        manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.22 prec 0.29 · liar 5)
+[ko] sumber : 내 앞에서 그 칼을 휘두르지 마세요.
+        mesin   : kata mengayunkan dia pisau daripada saya.
+        manusia : Jangan mainin pisau itu di depan gue.   (recall 0.14 prec 0.17 · liar 5)
+[ko] sumber : 나무를 다듬는 것은 쉽지 않다.
+        mesin   : benda tidak rapikan tidak mudah pohon.
+        manusia : Nggak mudah ngebentuk kayu.   (recall 0.25 prec 0.17 · liar 5)
+[ko] sumber : 그 소녀들은 카다잔 전통 의상을 입고 있다.
+        mesin   : bidang anak perempuan dia mulut ada kadazan tradisional pakaian.
+        manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.29 prec 0.22 · liar 7)
+[ko] sumber : 로날드는 아직 미혼이다.
+        mesin   : ronald belum menikah masih.
+        manusia : Ronald masih jomblo.   (recall 0.67 prec 0.50 · liar 2)
+[ko] sumber : 부종이 있으면 반드시 치료를 받아야 한다.
+        mesin   : pembengkakan jika ada pengobatan terima pasti harus.
+        manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.12 prec 0.14 · liar 6)
+[ko] sumber : 우리가 정직하다면 분명히 많은 친구를 가질 것이다.
+        mesin   : kami dahan teman banyak rendah jujur aku akan jelas.
+        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.43 prec 0.33 · liar 6)
+[ko] sumber : 그들은 결혼식 날짜를 정하고 있다.
+        mesin   : mereka petik ada pernikahan tanggal.
+        manusia : Mereka lagi nentuin tanggal nikahan mereka.   (recall 0.33 prec 0.40 · liar 3)
+== ko n=30 · recall 0.418 · prec 0.419 · bigram 0.083 · token-liar 120 (4.00/kalimat)
+TOTAL n=60 · recall 0.461 · prec 0.503 · bigram 0.133 · token-liar 176 (2.93/kalimat)

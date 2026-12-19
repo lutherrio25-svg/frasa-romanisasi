@@ -36,14 +36,24 @@ def _ambil_opsi_gaya(argv):
 
 
 sys.argv[1:], GAYA_AKTIF = _ambil_opsi_gaya(sys.argv[1:])
-TARGET = "en" if "--en" in sys.argv else "id"
+# --arah id-x : mode balik — sisi Indonesia 834 pasangan Tatoeba diterjemahkan
+# ke masing-masing bahasa target; recall/prec/bigram vs referensi bahasa target.
+ARAH = "x-id"
+for _i, _a in enumerate(sys.argv):
+    if _a == "--arah" and _i + 1 < len(sys.argv):
+        ARAH = sys.argv[_i + 1].strip().lower()
+if ARAH not in ("x-id", "id-x"):
+    ARAH = "x-id"
+BALIK = ARAH == "id-x"
+TARGET = "X" if BALIK else ("en" if "--en" in sys.argv else "id")
 TANDA = "(eng)" if TARGET == "en" else "(ind)"
 SEMUA = "--semua" in sys.argv
 
 _ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 F = os.path.join(_ROOT, "kamus", "03-arti-dan-bukti", "padanan-kalimat-tatoeba.md")
 LOG = os.path.join(_ROOT, "hasil", "bench-kamus", "uji-terjemahan%s%s.log"
-                   % ("" if TARGET == "id" else "-en", "-semua" if SEMUA else ""))
+                   % ("-id-x" if BALIK else ("" if TARGET == "id" else "-en"),
+                      "-semua" if SEMUA else ""))
 KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Vietnamese": "vi", "Tagalog": "tl",
         "Malay": "ms", "Russian": "ru",
         "Khmer": "km", "Lao": "lo", "Burmese": "my", "Tetum": "tet"}
@@ -54,6 +64,19 @@ tok = lambda s: Counter(w.lower() for w in re.findall(r"[^\W\d_]+", s, flags=re.
 def bigram(s):
     w = [x.lower() for x in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE)]
     return set(zip(w, w[1:]))
+
+# [mode balik] aksara tanpa spasi: token = huruf, bukan blok satu kalimat
+# utuh — supaya recall/prec/bigram vs referensi target bermakna.
+RUMPUN = {"zh", "ja", "th", "my", "km", "lo"}
+def tok_x(s, kode):
+    if kode in RUMPUN:
+        return Counter(c.lower() for c in re.findall(r"[^\W\d_]", s, flags=re.UNICODE))
+    return tok(s)
+def bigram_x(s, kode):
+    if kode in RUMPUN:
+        w = [c.lower() for c in re.findall(r"[^\W\d_]", s, flags=re.UNICODE)]
+        return set(zip(w, w[1:]))
+    return bigram(s)
 
 baris = io.open(F, encoding="utf-8").read().splitlines()
 kode = None
@@ -75,6 +98,11 @@ for ln in baris:
     if TANDA in ln and len(sel) >= 5 and sel[0].isdigit():
         if kode in (None, "id", "en") or kode not in BOLEH:
             continue
+        if BALIK:
+            # mode balik: sumber = sisi Indonesia, referensi = sisi bahasa
+            # target — semua 834 pasangan [tanpa dedupe sisi sumber]
+            uji.append((kode, sel[3], sel[1]))
+            continue
         kunci_uji = (kode, sel[1])
         if kunci_uji in seen:
             continue
@@ -88,22 +116,33 @@ for ln in baris:
             continue
         seen.add(kunci_uji)
         uji.append((k2, sel[1], sel[3]))
-print("pasangan (%s) terbaca: %d [%s]" % (TANDA, len(uji), "12 bhs --semua" if SEMUA else "8 bhs"), flush=True)
+print("pasangan (%s) terbaca: %d [%s%s]" % (TANDA, len(uji),
+      "arah id->X · " if BALIK else "", "12 bhs --semua" if SEMUA else "8 bhs"), flush=True)
 
 keluaran = ["# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia",
-            "# kunci jawaban: padanan-kalimat-tatoeba.md baris %s · %d pasangan · target=%s · mode=%s"
-            % (TANDA, len(uji), TARGET, "semua-12" if SEMUA else "default-8"), ""]
+            "# kunci jawaban: padanan-kalimat-tatoeba.md baris %s · %d pasangan · target=%s · mode=%s%s"
+            % (TANDA, len(uji), "per-bahasa" if BALIK else TARGET,
+               "semua-12" if SEMUA else "default-8", " · arah id->X" if BALIK else ""), ""]
 per = {}
 per_kal = {}
 tot_r = tot_p = tot_sama = tot_n = tot_bi = 0
 for kode, src, ref in uji:
-    out = terjemahkan(src, kode, target=TARGET)
-    a, b = tok(out), tok(ref)
+    if BALIK:
+        out = terjemahkan(src, "id", target=kode)     # id -> bahasa target
+    else:
+        out = terjemahkan(src, kode, target=TARGET)
+    if BALIK:
+        a, b = tok_x(out, kode), tok_x(ref, kode)
+    else:
+        a, b = tok(out), tok(ref)
     irs = sum((a & b).values())
     r = irs / max(sum(b.values()), 1)
     p = irs / max(sum(a.values()), 1)
     sama = int(out.strip().lower() == ref.strip().lower())
-    bo, br = bigram(out), bigram(ref)
+    if BALIK:
+        bo, br = bigram_x(out, kode), bigram_x(ref, kode)
+    else:
+        bo, br = bigram(out), bigram(ref)
     fbi = (2 * len(bo & br) / (len(bo) + len(br))) if (bo or br) else 0.0
     n, sr, sp, ss, sb = per.get(kode, (0, 0.0, 0.0, 0, 0.0))
     per[kode] = (n + 1, sr + r, sp + p, ss + sama, sb + fbi)
