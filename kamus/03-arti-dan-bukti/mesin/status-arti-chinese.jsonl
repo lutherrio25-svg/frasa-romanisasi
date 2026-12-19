@@ -1,7 +1,7 @@
-{"kata": "的", "frek": 1, "status": "ada-kandidat"}
+{"kata": "的", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "是", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "在", "frek": 3, "status": "TERVERIFIKASI"}
-{"kata": "了", "frek": 4, "status": "ada-kandidat"}
+{"kata": "了", "frek": 4, "status": "TERVERIFIKASI"}
 {"kata": "我", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "和", "frek": 6, "status": "TERVERIFIKASI"}
 {"kata": "有", "frek": 7, "status": "TERVERIFIKASI"}
@@ -131,7 +131,7 @@
 {"kata": "啊", "frek": 123, "status": "ada-kandidat"}
 {"kata": "已", "frek": 124, "status": "ada-kandidat"}
 {"kata": "心", "frek": 124, "status": "TERVERIFIKASI"}
-{"kata": "再", "frek": 125, "status": "ada-kandidat"}
+{"kata": "再", "frek": 125, "status": "TERVERIFIKASI"}
 {"kata": "国际", "frek": 126, "status": "kosong"}
 {"kata": "地区", "frek": 127, "status": "TERVERIFIKASI"}
 {"kata": "什么时候", "frek": 128, "status": "kosong"}
@@ -3071,7 +3071,7 @@
 {"kata": "摸", "frek": 3051, "status": "TERVERIFIKASI"}
 {"kata": "效率", "frek": 3052, "status": "TERVERIFIKASI"}
 {"kata": "文物", "frek": 3053, "status": "TERVERIFIKASI"}
-{"kata": "无数", "frek": 3054, "status": "kosong"}
+{"kata": "无数", "frek": 3054, "status": "TERVERIFIKASI"}
 {"kata": "显", "frek": 3055, "status": "kosong"}
 {"kata": "曰", "frek": 3056, "status": "ada-kandidat"}
 {"kata": "杀害", "frek": 3057, "status": "TERVERIFIKASI"}
@@ -3564,13 +3564,13 @@
 {"kata": "靠近", "frek": 3544, "status": "TERVERIFIKASI"}
 {"kata": "领先", "frek": 3545, "status": "TERVERIFIKASI"}
 {"kata": "题材", "frek": 3546, "status": "kosong"}
-{"kata": "香", "frek": 3547, "status": "ada-kandidat"}
+{"kata": "香", "frek": 3547, "status": "TERVERIFIKASI"}
 {"kata": "骑士", "frek": 3548, "status": "TERVERIFIKASI"}
 {"kata": "一方面", "frek": 3549, "status": "TERVERIFIKASI"}
 {"kata": "之内", "frek": 3550, "status": "kosong"}
 {"kata": "习近平", "frek": 3551, "status": "kosong"}
 {"kata": "事儿", "frek": 3552, "status": "kosong"}
-{"kata": "京", "frek": 3553, "status": "ada-kandidat"}
+{"kata": "京", "frek": 3553, "status": "TERVERIFIKASI"}
 {"kata": "伊斯兰", "frek": 3554, "status": "kosong"}
 {"kata": "住房", "frek": 3555, "status": "TERVERIFIKASI"}
 {"kata": "其次", "frek": 3556, "status": "TERVERIFIKASI"}
@@ -3898,7 +3898,7 @@
 {"kata": "罪犯", "frek": 3880, "status": "TERVERIFIKASI"}
 {"kata": "聚会", "frek": 3881, "status": "TERVERIFIKASI"}
 {"kata": "艰难", "frek": 3882, "status": "kosong"}
-{"kata": "艾", "frek": 3883, "status": "kosong"}
+{"kata": "艾", "frek": 3883, "status": "TERVERIFIKASI"}
 {"kata": "萨", "frek": 3884, "status": "kosong"}
 {"kata": "补偿", "frek": 3885, "status": "TERVERIFIKASI"}
 {"kata": "要说", "frek": 3886, "status": "kosong"}
@@ -6207,7 +6207,7 @@
 {"kata": "研讨会", "frek": 6189, "status": "TERVERIFIKASI"}
 {"kata": "第一天", "frek": 6190, "status": "kosong"}
 {"kata": "累积", "frek": 6191, "status": "TERVERIFIKASI"}
-{"kata": "美的", "frek": 6192, "status": "kosong"}
+{"kata": "美的", "frek": 6192, "status": "TERVERIFIKASI"}
 {"kata": "美金", "frek": 6193, "status": "TERVERIFIKASI"}
 {"kata": "船上", "frek": 6194, "status": "kosong"}
 {"kata": "虫", "frek": 6195, "status": "TERVERIFIKASI"}
@@ -7843,7 +7843,7 @@
 {"kata": "祖父", "frek": 7826, "status": "TERVERIFIKASI"}
 {"kata": "祷告", "frek": 7827, "status": "TERVERIFIKASI"}
 {"kata": "租金", "frek": 7828, "status": "TERVERIFIKASI"}
-{"kata": "秦", "frek": 7829, "status": "ada-kandidat"}
+{"kata": "秦", "frek": 7829, "status": "TERVERIFIKASI"}
 {"kata": "答复", "frek": 7830, "status": "TERVERIFIKASI"}
 {"kata": "美学", "frek": 7831, "status": "TERVERIFIKASI"}
 {"kata": "老妈", "frek": 7832, "status": "kosong"}
