@@ -84,6 +84,13 @@ def _angka(v, parsial: bool) -> str:
 
 def main() -> int:
     sys.argv[1:], GAYA_AKTIF = _ambil_opsi_gaya(sys.argv[1:])
+    if "--uji" in sys.argv:
+        # pintu tunggal 8 gerbang [tahap 1-7 + e2e] — delegasi ke alat/uji_semua_tahap.py
+        import subprocess
+        r = subprocess.run([sys.executable,
+                            str(Path(__file__).resolve().parent / "alat" / "uji_semua_tahap.py")],
+                           check=False)
+        return r.returncode
     pilih, refresh = baca_arg(sys.argv[1:])
     common.set_refresh(refresh)
     semua = []
