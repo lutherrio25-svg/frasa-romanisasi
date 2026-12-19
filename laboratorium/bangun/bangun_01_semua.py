@@ -20,19 +20,19 @@ KODE = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese
         "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
         "tetum":"tet","thai":"th","vietnamese":"vi"}
 SPASI = {"english","indonesian","malay","tagalog","vietnamese","tetum","russian"}
-DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt", "kata-thai-kamus-luar.txt"],
-        "malay": ["kata-malay-inventaris.txt"],
-        "tagalog": ["kata-tagalog-inventaris.txt", "kata-tagalog-kamus-luar.txt"],
-        "khmer": ["kata-khmer-sealang.txt", "kata-khmer-kamus-luar.txt"],
-        "lao": ["kata-lao-sealang.txt", "kata-lao-kamus-luar.txt"],
-        "tetum": ["kata-tetum-gnu.txt"],
-        "burmese": ["kata-burmese-sealang.txt", "kata-burmese-kamus-luar.txt"],
+DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt", "kata-thai-kamus-luar.txt", "kata-thai-korpusbesar.txt"],
+        "malay": ["kata-malay-inventaris.txt", "kata-malay-korpusbesar.txt"],
+        "tagalog": ["kata-tagalog-inventaris.txt", "kata-tagalog-kamus-luar.txt", "kata-tagalog-korpusbesar.txt"],
+        "khmer": ["kata-khmer-sealang.txt", "kata-khmer-kamus-luar.txt", "kata-khmer-korpusbesar.txt"],
+        "lao": ["kata-lao-sealang.txt", "kata-lao-kamus-luar.txt", "kata-lao-korpusbesar.txt"],
+        "tetum": ["kata-tetum-gnu.txt", "kata-tetum-korpusbesar.txt"],
+        "burmese": ["kata-burmese-sealang.txt", "kata-burmese-kamus-luar.txt", "kata-burmese-korpusbesar.txt"],
         "vietnamese": ["kata-vietnamese-sealang.txt"],
         "japanese": ["kata-japanese-jmdict.txt"],  # [2026-12-16] Kotobank TIDAK PERNAH bisa diakses — file lama bernama kotobank = isi JMdict [467.066 baris identik, salah nama] -> dihapus, JMdict [CC BY-SA EDRDG] = sumber ja resmi
-        "korean": ["kata-korean-nikl.txt"],
+        "korean": ["kata-korean-nikl.txt", "kata-korean-korpusbesar.txt"],
         "russian": ["kata-russian-inventaris.txt", "kata-russian-wiktionary.txt"],
         "english": ["kata-english-standard.txt"],
-        "chinese": ["kata-chinese-zdic.txt"],
+        "chinese": ["kata-chinese-zdic.txt", "kata-chinese-korpusbesar.txt"],
         "indonesian": ["kata-indonesian-inventaris.txt", "kata-indonesian-leipzig.txt"]}
 # [sinkron-lisensi 2026-12-15] 4 sumber restriktif Dibuang dari repo + DICT,
 # digantikan padanan terbuka DK: orst->inventaris+pythainlp [CC0] · prpm->inventaris

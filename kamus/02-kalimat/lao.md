@@ -20184,3 +20184,1503 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 20138 | "ຂ້ອຍຄິດວ່າຄວາມຕ້ອງການລາວພຽງແຕ່ໄດ້ຮັບສິ່ງທີ່ດີກວ່າຂອງລາວ." | "khgnkhidvakhvamtngkanlavphyngetaidhabsingthidikvakhnglav." | `ALT:SNT.8388.19998` |
 | 20139 | ການອະທິບາຍການນຸ່ງເສື້ອ jacket ຄ້າຍຄືກັນກັບເຄື່ອງແບບລົດລາງYarraຢ່າງເປັນທາງການ ເດັກຜູ້ຊາຍໄດ້ຖືກຈັບໄດ້ໃນຄືນວັນອາທິດໂດຍຕໍາຫຼວດໃນພາກຕາເວັນອອກ ເຂດຊານເມື່ອງ Kew 15km ຈາກບ່ອນທີ່ລົດລາງໄດ້ຖືກລັກ ໃນເວລາທີ່ໄຟຟ້າດັບໃນເສັ້ນທາງ. | kanathibagnkannoungesu jacket khagnkhukankabekhungebblodlangYarrayangepanthangkan edakphouxagnaidthukchabaidainkhunvanathidodgntoahlvdainphaktaevank ekhdxanemung Kew 15km chakbnthilodlangaidthuklak ainevlathiaiffadabainesanthang. | `ALT:SNT.8388.19999` |
 | 20140 | ລາວໄດ້ຖືກກ່າວຫາການລັກລົດລາງໃນຕອນກາງຄືນວັນສຸກ ໃນພາກໃຕ້ຂອງສະຖານີ Melbourne. | laodaithuekkawahakanlakalotlangnaitonkangkhuenwansuk naiphaktaikhongsathani Melbourne. | `ALT:SNT.8388.20000` |
+| 20141 | css&quot; /&gt; | css&quot; /&gt; | korpus-besar |
+| 20142 | &lt;hr&gt; | &lt;hr&gt; | korpus-besar |
+| 20143 | &lt;/div&gt; | &lt;/div&gt; | korpus-besar |
+| 20144 | ວັນທີ ເວລາ (UTC)&lt;br&gt; | wanthi wela (UTC)&lt;br&gt; | korpus-besar |
+| 20145 | ວິກິພີເດຍແມ່ນສາລານຸກົມເສລີທາງອິນເຕີເນັດ ຊຶ່ງເປັນຜົນຈາກການອາສາສະໝັກຂອງບຸກຄົນ ທີ່ຢາກພັດທະນາມັນໃຫ້ເປັນແຫຼ່ງຄວາມຮູ້ທົ່ວໄປຂອງມະນຸດ ທຸກ ໆ ຄົນສາມາດດັດແກ້ເນື້ອໃນຂອງວິກິພີເດຍໄດ້ | vikiphiedgnemnsalanoukomeslithanginetienad xungepanphonchakkanasasahmakkhngboukkhon thiyakphadthanamanaihepanehlngkhvamhouthovaipkhngmanoud thouk - khonsamaddadekenuainkhngvikiphiedgnaid | korpus-besar |
+| 20146 | ສະນັ້ນກະລຸນາຮັບຊາບວ່າເນື້ອໃນໃດ ໆ ກໍ່ຕາມໃນວິກິພີເດຍແຫ່ງນີ້ ອາດຈະບໍ່ໄດ້ຮັບການກວດກາໂດຍນັກວິຊາການຫຼືບຸກຄົນທີ່ມີຄວາມຮູ້ກ່ຽວກັບເລື່ອງດັ່ງກ່າວ ເພື່ອຮັບປະກັນຄວາມຊັດເຈນແລະຖືກຕ້ອງທຸກປະການ | sanankalounahabxabvaenuainaid - kotamainvikiphiedgnehngni adchaboaidhabkankvdkaodgnnakvixakanhluboukkhonthimikhvamhoukyvkabelungdangkav ephuhabpakankhvamxadechnelathuktngthoukpakan | korpus-besar |
+| 20147 | ແຕ່ອັນນີ້ກໍ່ບໍ່ໄດ້ໝາຍຄວາມວ່າ ຜູ້ໃຊ້ຈະບໍ່ສາມາດພົບຫາເນື້ອໃນທີ່ມີຄຸນຄ່າແລະຊັດເຈນຢູ່ວິກິພີເດຍໄດ້ | taeannikabadaimaikwamwa phusaichabsamataphophanueanaithimikhunkhalaesatchenyuwikiphideyadai | korpus-besar |
+| 20148 | ຈະບໍ່ຮັບຜິດຊອບຕໍ່ເນື້ອໃນທີ່ບໍ່ຖຶກຕ້ອງແລະຊັດເຈນໃດ ໆ ໃນວິກິພີເດຍ ແລະຈະບໍ່ຮັບຜິດຊອບຜົນຈາກການທີ່ຜູ້ອ່ານນຳເນື້ອໃນດັ່ງກ່າວໄປໃຊ້ໃນທາງໃດ ໆ ທັງນັ້ນ&lt;/span&gt;&lt;/b&gt;&lt;/center&gt; | chabohabphidxbtoenuainthibothuktngelaxadechnaid - ainvikiphiedgn elachabohabphidxbphonchakkanthiphouannoaenuaindangkavaipaixainthangaid - thangnan&lt;/span&gt;&lt;/b&gt;&lt;/center&gt; | korpus-besar |
+| 20149 | ວິກິພີເດຍມີຂໍ້ມູນທີ່ບໍ່ຊັດເຈນເຊິ່ງຈະບໍ່ພົບຢູ່ໃນສານຸກົມທຳມະດາ ຂອບເຂດຂອງເນື້ອໃນຂອງວິກິພີເດຍແມ່ນຂຶ້ນກັບຜົນປະໂຫຍດຂອງອາສາສະໝັກທີ່ປະກອບສ່ວນ | vikiphiedgnmikhomounthiboxadechnexingchabophobyouainsanoukomthoamada khbekhdkhngenuainkhngvikiphiedgnemnkhunkabphonpaohgndkhngasasahmakthipakbsvn | korpus-besar |
+| 20150 | ຜູ້ອ່ານບໍ່ຄວນຕັດສິນຄວາມສໍາຄັນຂອງຫົວຂໍ້ໂດຍຜູ້ຂຽນຂອງມັນຢູ່ໃນວິກິພີເດຍ ຫຼືສົມມຸດວ່າຫົວຂໍ້ແມ່ນສໍາຄັນ ພຽງແຕ່ເນື່ອງຈາກຖືກຂຽນກ່ຽວກັບວິກິພີເດຍ | phouanbokhvntadsinkhvamsoakhankhnghovkhoodgnphoukhynkhngmanyouainvikiphiedgn hlusommoudvahovkhoemnsoakhan phyngetenungchakthukkhynkyvkabvikiphiedgn | korpus-besar |
+| 20151 | ຂໍ້ມູນທາງການແພດໃນບົດຄວາມຂອງວິກິພີເດຍ ເປັນພຽງຂໍ້ມູນຊ່ວຍສຳຫຼັບການສຶກສາເທົ່ານັ້ນ ແລະຈະບໍ່ສາມາດທຽບກັບຄຳແນະນຳຂອງແພດ ພະຍາບານ ຫຼືຜູ້ຊ່ຽວຊານໄດ້ ດັ່ງນັ້ນກະລຸນາຢ່າອ້າງອີງເນື້ອໃນຈາກວິກິພີເດຍໃນການປົວພະຍາດ | khomounthangkanephdainbodkhvamkhngvikiphiedgn epanphyngkhomounxvgnsoahlabkansuksaethoanan elachabosamadthybkabkhoaenanoakhngephd phagnaban hluphouxyvxanaid dangnankalounayaangingenuainchakvikiphiedgnainkanpovphagnad | korpus-besar |
+| 20152 | ຂໍ້ມູນທາງກົດໝາຍໃນບົດຄວາມຂອງວິກິພີເດຍ ເປັນພຽງຂໍ້ມູນຊ່ວຍເຫຼືອທາງການສຶກສາເທົ່ານັ້ນ ບໍ່ແມ່ນຂໍ້ມູນທາງກົດໝາຍທີ່ສາມາດໃຊ້ອ້າງອີງໄດ້ໃນສານ ແລະວິກິພີເດຍກໍ່ບໍ່ແມ່ນທະນາຍທີ່ຈະໃຫ້ທ່ານເອົາເນື້້ອໃນໄປອ້າງອີງໃນທາງຕຸລາການໄດ້ | khomounthangkodhmagnainbodkhvamkhngvikiphiedgn epanphyngkhomounxvgnehluthangkansuksaethoanan boemnkhomounthangkodhmagnthisamadaixangingaidainsan elavikiphiedgnkoboemnthanagnthichaaihthaneoaenuainaipangingainthangtoulakanaid | korpus-besar |
+| 20153 | ຈົ່ງຈື່ໄວ້ວ່າຂໍ້ມູນໃດ ໆ ທີ່ທ່ານອາດພົບເຫັນຢູ່ໃນວິກິພີເດຍອາດຈະບໍ່ຖືກຕ້ອງ ເຮັດໃຫ້ເຂົ້າໃຈຜິດ ເປັນອັນຕະລາຍ ຜິດສິນລະທຳ ຫຼືຜິດກົດໝາຍ | chongchuaivvakhomounaid - thithanadphobehanyouainvikiphiedgnadchabothuktng ehadaihekhoaaichphid epanantalagn phidsinlathoa hluphidkodhmagn | korpus-besar |
+| 20154 | ຂໍ້ມູນບາງຢ່າງໃນວິກິພີເດຍອາດຈະສ້າງຄວາມສ່ຽງທີ່ບໍ່ສົມເຫດສົມຜົນຕໍ່ຜູ້ອ່ານທີ່ເລືອກທີ່ຈະອີງໃສ່ຫຼືນໍາໃຊ້ຂໍ້ມູນໃນກິດຈະກໍາຂອງເຂົາເຈົ້າ ຫຼືປະກອບສ່ວນເຂົ້າໃນການນໍາໃຊ້ຂໍ້ມູນດັ່ງກ່າວໂດຍບຸກຄົນທີ່ສາມ | khomounbangyangainvikiphiedgnadchasangkhvamsyngthibosomehdsomphontophouanthielukthichaingaishlunoaaixkhomounainkidchakoakhngekhoaechoa hlupakbsvnekhoaainkannoaaixkhomoundangkavodgnboukkhonthisam | korpus-besar |
+| 20155 | ໝວດ:ວິກິພີເດຍ | muat:wikiphidey | korpus-besar |
+| 20156 | &lt;/td&gt;&lt;td&gt; | &lt;/td&gt;&lt;td&gt; | korpus-besar |
+| 20157 | '''Default text''' | '''Default text''' | korpus-besar |
+| 20158 | '''Current text''' | '''Current text''' | korpus-besar |
+| 20159 | &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt; | &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt; | korpus-besar |
+| 20160 | about&lt;br&gt; | about&lt;br&gt; | korpus-besar |
+| 20161 | aboutpage&lt;br&gt; | aboutpage&lt;br&gt; | korpus-besar |
+| 20162 | Wikipedia:About | Wikipedia:About | korpus-besar |
+| 20163 | aboutwikipedia&lt;br&gt; | aboutwikipedia&lt;br&gt; | korpus-besar |
+| 20164 | About Wikipedia | About Wikipedia | korpus-besar |
+| 20165 | accesskey-addsection&lt;br&gt; | accesskey-addsection&lt;br&gt; | korpus-besar |
+| 20166 | accesskey-anontalk&lt;br&gt; | accesskey-anontalk&lt;br&gt; | korpus-besar |
+| 20167 | accesskey-anonuserpage&lt;br&gt; | accesskey-anonuserpage&lt;br&gt; | korpus-besar |
+| 20168 | accesskey-article&lt;br&gt; | accesskey-article&lt;br&gt; | korpus-besar |
+| 20169 | accesskey-compareselectedversions&lt;br&gt; | accesskey-compareselectedversions&lt;br&gt; | korpus-besar |
+| 20170 | accesskey-contributions&lt;br&gt; | accesskey-contributions&lt;br&gt; | korpus-besar |
+| 20171 | &amp;amp;lt;accesskey-contributions&amp;amp;gt; | &amp;amp;lt;accesskey-contributions&amp;amp;gt; | korpus-besar |
+| 20172 | accesskey-currentevents&lt;br&gt; | accesskey-currentevents&lt;br&gt; | korpus-besar |
+| 20173 | &amp;amp;lt;accesskey-currentevents&amp;amp;gt; | &amp;amp;lt;accesskey-currentevents&amp;amp;gt; | korpus-besar |
+| 20174 | accesskey-delete&lt;br&gt; | accesskey-delete&lt;br&gt; | korpus-besar |
+| 20175 | accesskey-edit&lt;br&gt; | accesskey-edit&lt;br&gt; | korpus-besar |
+| 20176 | accesskey-emailuser&lt;br&gt; | accesskey-emailuser&lt;br&gt; | korpus-besar |
+| 20177 | &amp;amp;lt;accesskey-emailuser&amp;amp;gt; | &amp;amp;lt;accesskey-emailuser&amp;amp;gt; | korpus-besar |
+| 20178 | accesskey-help&lt;br&gt; | accesskey-help&lt;br&gt; | korpus-besar |
+| 20179 | &amp;amp;lt;accesskey-help&amp;amp;gt; | &amp;amp;lt;accesskey-help&amp;amp;gt; | korpus-besar |
+| 20180 | accesskey-history&lt;br&gt; | accesskey-history&lt;br&gt; | korpus-besar |
+| 20181 | accesskey-login&lt;br&gt; | accesskey-login&lt;br&gt; | korpus-besar |
+| 20182 | accesskey-logout&lt;br&gt; | accesskey-logout&lt;br&gt; | korpus-besar |
+| 20183 | accesskey-mainpage&lt;br&gt; | accesskey-mainpage&lt;br&gt; | korpus-besar |
+| 20184 | accesskey-minoredit&lt;br&gt; | accesskey-minoredit&lt;br&gt; | korpus-besar |
+| 20185 | accesskey-move&lt;br&gt; | accesskey-move&lt;br&gt; | korpus-besar |
+| 20186 | accesskey-mycontris&lt;br&gt; | accesskey-mycontris&lt;br&gt; | korpus-besar |
+| 20187 | accesskey-mytalk&lt;br&gt; | accesskey-mytalk&lt;br&gt; | korpus-besar |
+| 20188 | accesskey-portal&lt;br&gt; | accesskey-portal&lt;br&gt; | korpus-besar |
+| 20189 | &amp;amp;lt;accesskey-portal&amp;amp;gt; | &amp;amp;lt;accesskey-portal&amp;amp;gt; | korpus-besar |
+| 20190 | accesskey-preferences&lt;br&gt; | accesskey-preferences&lt;br&gt; | korpus-besar |
+| 20191 | &amp;amp;lt;accesskey-preferences&amp;amp;gt; | &amp;amp;lt;accesskey-preferences&amp;amp;gt; | korpus-besar |
+| 20192 | accesskey-preview&lt;br&gt; | accesskey-preview&lt;br&gt; | korpus-besar |
+| 20193 | accesskey-protect&lt;br&gt; | accesskey-protect&lt;br&gt; | korpus-besar |
+| 20194 | accesskey-randompage&lt;br&gt; | accesskey-randompage&lt;br&gt; | korpus-besar |
+| 20195 | accesskey-recentchanges&lt;br&gt; | accesskey-recentchanges&lt;br&gt; | korpus-besar |
+| 20196 | accesskey-recentchangeslinked&lt;br&gt; | accesskey-recentchangeslinked&lt;br&gt; | korpus-besar |
+| 20197 | accesskey-save&lt;br&gt; | accesskey-save&lt;br&gt; | korpus-besar |
+| 20198 | accesskey-search&lt;br&gt; | accesskey-search&lt;br&gt; | korpus-besar |
+| 20199 | accesskey-sitesupport&lt;br&gt; | accesskey-sitesupport&lt;br&gt; | korpus-besar |
+| 20200 | &amp;amp;lt;accesskey-sitesupport&amp;amp;gt; | &amp;amp;lt;accesskey-sitesupport&amp;amp;gt; | korpus-besar |
+| 20201 | accesskey-specialpage&lt;br&gt; | accesskey-specialpage&lt;br&gt; | korpus-besar |
+| 20202 | &amp;amp;lt;accesskey-specialpage&amp;amp;gt; | &amp;amp;lt;accesskey-specialpage&amp;amp;gt; | korpus-besar |
+| 20203 | accesskey-specialpages&lt;br&gt; | accesskey-specialpages&lt;br&gt; | korpus-besar |
+| 20204 | accesskey-talk&lt;br&gt; | accesskey-talk&lt;br&gt; | korpus-besar |
+| 20205 | accesskey-undelete&lt;br&gt; | accesskey-undelete&lt;br&gt; | korpus-besar |
+| 20206 | accesskey-unwatch&lt;br&gt; | accesskey-unwatch&lt;br&gt; | korpus-besar |
+| 20207 | accesskey-upload&lt;br&gt; | accesskey-upload&lt;br&gt; | korpus-besar |
+| 20208 | accesskey-userpage&lt;br&gt; | accesskey-userpage&lt;br&gt; | korpus-besar |
+| 20209 | accesskey-viewsource&lt;br&gt; | accesskey-viewsource&lt;br&gt; | korpus-besar |
+| 20210 | accesskey-watch&lt;br&gt; | accesskey-watch&lt;br&gt; | korpus-besar |
+| 20211 | accesskey-watchlist&lt;br&gt; | accesskey-watchlist&lt;br&gt; | korpus-besar |
+| 20212 | accesskey-whatlinkshere&lt;br&gt; | accesskey-whatlinkshere&lt;br&gt; | korpus-besar |
+| 20213 | accmailtext&lt;br&gt; | accmailtext&lt;br&gt; | korpus-besar |
+| 20214 | accmailtitle&lt;br&gt; | accmailtitle&lt;br&gt; | korpus-besar |
+| 20215 | Password sent. | Password sent. | korpus-besar |
+| 20216 | actioncomplete&lt;br&gt; | actioncomplete&lt;br&gt; | korpus-besar |
+| 20217 | Action complete | Action complete | korpus-besar |
+| 20218 | addedwatch&lt;br&gt; | addedwatch&lt;br&gt; | korpus-besar |
+| 20219 | Added to watchlist | Added to watchlist | korpus-besar |
+| 20220 | addedwatchtext&lt;br&gt; | addedwatchtext&lt;br&gt; | korpus-besar |
+| 20221 | Future changes to this page and its associated Talk page will be listed there, | Future changes to this page and its associated Talk page will be listed there, | korpus-besar |
+| 20222 | make it easier to pick out. | make it easier to pick out. | korpus-besar |
+| 20223 | &amp;lt;p&amp;gt;If you want to remove the page from your watchlist later, click &amp;quot;Stop watching&amp;quot; in the sidebar. | &amp;lt;p&amp;gt;If you want to remove the page from your watchlist later, click &amp;quot;Stop watching&amp;quot; in the sidebar. | korpus-besar |
+| 20224 | addsection&lt;br&gt; | addsection&lt;br&gt; | korpus-besar |
+| 20225 | administrators&lt;br&gt; | administrators&lt;br&gt; | korpus-besar |
+| 20226 | Wikipedia:Administrators | Wikipedia:Administrators | korpus-besar |
+| 20227 | affirmation&lt;br&gt; | affirmation&lt;br&gt; | korpus-besar |
+| 20228 | I affirm that the copyright holder of this file | I affirm that the copyright holder of this file | korpus-besar |
+| 20229 | all&lt;br&gt; | all&lt;br&gt; | korpus-besar |
+| 20230 | allmessages&lt;br&gt; | allmessages&lt;br&gt; | korpus-besar |
+| 20231 | All system messages | All system messages | korpus-besar |
+| 20232 | allmessagestext&lt;br&gt; | allmessagestext&lt;br&gt; | korpus-besar |
+| 20233 | This is a list of all system messages available in the MediaWiki: namespace. | This is a list of all system messages available in the MediaWiki: namespace. | korpus-besar |
+| 20234 | allpages&lt;br&gt; | allpages&lt;br&gt; | korpus-besar |
+| 20235 | All pages | All pages | korpus-besar |
+| 20236 | alphaindexline&lt;br&gt; | alphaindexline&lt;br&gt; | korpus-besar |
+| 20237 | alreadyloggedin&lt;br&gt; | alreadyloggedin&lt;br&gt; | korpus-besar |
+| 20238 | &amp;lt;/b&amp;gt;&amp;lt;/font&amp;gt;&amp;lt;br /&amp;gt; | &amp;lt;/b&amp;gt;&amp;lt;/font&amp;gt;&amp;lt;br /&amp;gt; | korpus-besar |
+| 20239 | alreadyrolled&lt;br&gt; | alreadyrolled&lt;br&gt; | korpus-besar |
+| 20240 | ancientpages&lt;br&gt; | ancientpages&lt;br&gt; | korpus-besar |
+| 20241 | Oldest pages | Oldest pages | korpus-besar |
+| 20242 | and&lt;br&gt; | and&lt;br&gt; | korpus-besar |
+| 20243 | anontalk&lt;br&gt; | anontalk&lt;br&gt; | korpus-besar |
+| 20244 | Talk for this IP | Talk for this IP | korpus-besar |
+| 20245 | anontalkpagetext&lt;br&gt; | anontalkpagetext&lt;br&gt; | korpus-besar |
+| 20246 | anonymous&lt;br&gt; | anonymous&lt;br&gt; | korpus-besar |
+| 20247 | Anonymous user(s) of Wikipedia | Anonymous user(s) of Wikipedia | korpus-besar |
+| 20248 | article&lt;br&gt; | article&lt;br&gt; | korpus-besar |
+| 20249 | Content page | Content page | korpus-besar |
+| 20250 | articleexists&lt;br&gt; | articleexists&lt;br&gt; | korpus-besar |
+| 20251 | A page of that name already exists, or the | A page of that name already exists, or the | korpus-besar |
+| 20252 | name you have chosen is not valid. | name you have chosen is not valid. | korpus-besar |
+| 20253 | Please choose another name. | Please choose another name. | korpus-besar |
+| 20254 | articlepage&lt;br&gt; | articlepage&lt;br&gt; | korpus-besar |
+| 20255 | View content page | View content page | korpus-besar |
+| 20256 | asksql&lt;br&gt; | asksql&lt;br&gt; | korpus-besar |
+| 20257 | asksqltext&lt;br&gt; | asksqltext&lt;br&gt; | korpus-besar |
+| 20258 | Use the form below to make a direct query of the | Use the form below to make a direct query of the | korpus-besar |
+| 20259 | database. | database. | korpus-besar |
+| 20260 | This can often add considerable load to the server, so please use | This can often add considerable load to the server, so please use | korpus-besar |
+| 20261 | this function sparingly. | this function sparingly. | korpus-besar |
+| 20262 | autoblocker&lt;br&gt; | autoblocker&lt;br&gt; | korpus-besar |
+| 20263 | badarticleerror&lt;br&gt; | badarticleerror&lt;br&gt; | korpus-besar |
+| 20264 | This action cannot be performed on this page. | This action cannot be performed on this page. | korpus-besar |
+| 20265 | badfilename&lt;br&gt; | badfilename&lt;br&gt; | korpus-besar |
+| 20266 | badfiletype&lt;br&gt; | badfiletype&lt;br&gt; | korpus-besar |
+| 20267 | &amp;quot;. | &amp;quot;. | korpus-besar |
+| 20268 | badipaddress&lt;br&gt; | badipaddress&lt;br&gt; | korpus-besar |
+| 20269 | Invalid IP address | Invalid IP address | korpus-besar |
+| 20270 | badquery&lt;br&gt; | badquery&lt;br&gt; | korpus-besar |
+| 20271 | Badly formed search query | Badly formed search query | korpus-besar |
+| 20272 | badquerytext&lt;br&gt; | badquerytext&lt;br&gt; | korpus-besar |
+| 20273 | We could not process your query. | We could not process your query. | korpus-besar |
+| 20274 | This is probably because you have attempted to search for a | This is probably because you have attempted to search for a | korpus-besar |
+| 20275 | word fewer than three letters long, which is not yet supported. | word fewer than three letters long, which is not yet supported. | korpus-besar |
+| 20276 | It could also be that you have mistyped the expression, for | It could also be that you have mistyped the expression, for | korpus-besar |
+| 20277 | example &amp;quot;fish and and scales&amp;quot;. | example &amp;quot;fish and and scales&amp;quot;. | korpus-besar |
+| 20278 | Please try another query. | Please try another query. | korpus-besar |
+| 20279 | badretype&lt;br&gt; | badretype&lt;br&gt; | korpus-besar |
+| 20280 | The passwords you entered do not match. | The passwords you entered do not match. | korpus-besar |
+| 20281 | badtitle&lt;br&gt; | badtitle&lt;br&gt; | korpus-besar |
+| 20282 | Bad title | Bad title | korpus-besar |
+| 20283 | badtitletext&lt;br&gt; | badtitletext&lt;br&gt; | korpus-besar |
+| 20284 | The requested page title was invalid, empty, or | The requested page title was invalid, empty, or | korpus-besar |
+| 20285 | an incorrectly linked inter-language or inter-wiki title. | an incorrectly linked inter-language or inter-wiki title. | korpus-besar |
+| 20286 | blanknamespace&lt;br&gt; | blanknamespace&lt;br&gt; | korpus-besar |
+| 20287 | blockedtext&lt;br&gt; | blockedtext&lt;br&gt; | korpus-besar |
+| 20288 | Please include this address in any queries you make. | Please include this address in any queries you make. | korpus-besar |
+| 20289 | blockedtitle&lt;br&gt; | blockedtitle&lt;br&gt; | korpus-besar |
+| 20290 | User is blocked | User is blocked | korpus-besar |
+| 20291 | blockip&lt;br&gt; | blockip&lt;br&gt; | korpus-besar |
+| 20292 | Block user | Block user | korpus-besar |
+| 20293 | blockipsuccesssub&lt;br&gt; | blockipsuccesssub&lt;br&gt; | korpus-besar |
+| 20294 | Block succeeded | Block succeeded | korpus-besar |
+| 20295 | blockipsuccesstext&lt;br&gt; | blockipsuccesstext&lt;br&gt; | korpus-besar |
+| 20296 | blockiptext&lt;br&gt; | blockiptext&lt;br&gt; | korpus-besar |
+| 20297 | Use the form below to block write access | Use the form below to block write access | korpus-besar |
+| 20298 | from a specific IP address or username. | from a specific IP address or username. | korpus-besar |
+| 20299 | This should be done only only to prevent vandalism, and in | This should be done only only to prevent vandalism, and in | korpus-besar |
+| 20300 | Fill in a specific reason below (for example, citing particular | Fill in a specific reason below (for example, citing particular | korpus-besar |
+| 20301 | pages that were vandalized). | pages that were vandalized). | korpus-besar |
+| 20302 | blocklink&lt;br&gt; | blocklink&lt;br&gt; | korpus-besar |
+| 20303 | blocklistline&lt;br&gt; | blocklistline&lt;br&gt; | korpus-besar |
+| 20304 | blocklogentry&lt;br&gt; | blocklogentry&lt;br&gt; | korpus-besar |
+| 20305 | blocklogpage&lt;br&gt; | blocklogpage&lt;br&gt; | korpus-besar |
+| 20306 | Block_log | Block_log | korpus-besar |
+| 20307 | blocklogtext&lt;br&gt; | blocklogtext&lt;br&gt; | korpus-besar |
+| 20308 | This is a log of user blocking and unblocking actions. | This is a log of user blocking and unblocking actions. | korpus-besar |
+| 20309 | Automatically | Automatically | korpus-besar |
+| 20310 | blocked IP addresses are not be listed. | blocked IP addresses are not be listed. | korpus-besar |
+| 20311 | the list of currently operational bans and blocks. | the list of currently operational bans and blocks. | korpus-besar |
+| 20312 | bold_sample&lt;br&gt; | bold_sample&lt;br&gt; | korpus-besar |
+| 20313 | Bold text | Bold text | korpus-besar |
+| 20314 | bold_tip&lt;br&gt; | bold_tip&lt;br&gt; | korpus-besar |
+| 20315 | booksources&lt;br&gt; | booksources&lt;br&gt; | korpus-besar |
+| 20316 | Book sources | Book sources | korpus-besar |
+| 20317 | booksourcetext&lt;br&gt; | booksourcetext&lt;br&gt; | korpus-besar |
+| 20318 | Below is a list of links to other sites that | Below is a list of links to other sites that | korpus-besar |
+| 20319 | sell new and used books, and may also have further information | sell new and used books, and may also have further information | korpus-besar |
+| 20320 | about books you are looking for. | about books you are looking for. | korpus-besar |
+| 20321 | Wikipedia is not affiliated with any of these businesses, and | Wikipedia is not affiliated with any of these businesses, and | korpus-besar |
+| 20322 | this list should not be construed as an endorsement. | this list should not be construed as an endorsement. | korpus-besar |
+| 20323 | brokenredirects&lt;br&gt; | brokenredirects&lt;br&gt; | korpus-besar |
+| 20324 | Broken Redirects | Broken Redirects | korpus-besar |
+| 20325 | brokenredirectstext&lt;br&gt; | brokenredirectstext&lt;br&gt; | korpus-besar |
+| 20326 | The following redirects link to a non-existing pages. | The following redirects link to a non-existing pages. | korpus-besar |
+| 20327 | bugreports&lt;br&gt; | bugreports&lt;br&gt; | korpus-besar |
+| 20328 | Bug reports | Bug reports | korpus-besar |
+| 20329 | bugreportspage&lt;br&gt; | bugreportspage&lt;br&gt; | korpus-besar |
+| 20330 | Wikipedia:Bug_reports | Wikipedia:Bug_reports | korpus-besar |
+| 20331 | bureaucratlog&lt;br&gt; | bureaucratlog&lt;br&gt; | korpus-besar |
+| 20332 | Bureaucrat_log | Bureaucrat_log | korpus-besar |
+| 20333 | bureaucratlogentry&lt;br&gt; | bureaucratlogentry&lt;br&gt; | korpus-besar |
+| 20334 | bureaucrattext&lt;br&gt; | bureaucrattext&lt;br&gt; | korpus-besar |
+| 20335 | The action you have requested can only be | The action you have requested can only be | korpus-besar |
+| 20336 | performed by sysops with &amp;quot;bureaucrat&amp;quot; status. | performed by sysops with &amp;quot;bureaucrat&amp;quot; status. | korpus-besar |
+| 20337 | bureaucrattitle&lt;br&gt; | bureaucrattitle&lt;br&gt; | korpus-besar |
+| 20338 | Bureaucrat access required | Bureaucrat access required | korpus-besar |
+| 20339 | bydate&lt;br&gt; | bydate&lt;br&gt; | korpus-besar |
+| 20340 | byname&lt;br&gt; | byname&lt;br&gt; | korpus-besar |
+| 20341 | bysize&lt;br&gt; | bysize&lt;br&gt; | korpus-besar |
+| 20342 | cachederror&lt;br&gt; | cachederror&lt;br&gt; | korpus-besar |
+| 20343 | The following is a cached copy of the requested page, and may not be up to date. | The following is a cached copy of the requested page, and may not be up to date. | korpus-besar |
+| 20344 | cancel&lt;br&gt; | cancel&lt;br&gt; | korpus-besar |
+| 20345 | cannotdelete&lt;br&gt; | cannotdelete&lt;br&gt; | korpus-besar |
+| 20346 | Could not delete the page or image specified. | Could not delete the page or image specified. | korpus-besar |
+| 20347 | (It may have already been deleted by someone else. | (It may have already been deleted by someone else. | korpus-besar |
+| 20348 | cantrollback&lt;br&gt; | cantrollback&lt;br&gt; | korpus-besar |
+| 20349 | Cannot revert edit; last contributor is only author of this page. | Cannot revert edit; last contributor is only author of this page. | korpus-besar |
+| 20350 | categories&lt;br&gt; | categories&lt;br&gt; | korpus-besar |
+| 20351 | Categories | Categories | korpus-besar |
+| 20352 | category&lt;br&gt; | category&lt;br&gt; | korpus-besar |
+| 20353 | category | category | korpus-besar |
+| 20354 | category_header&lt;br&gt; | category_header&lt;br&gt; | korpus-besar |
+| 20355 | changepassword&lt;br&gt; | changepassword&lt;br&gt; | korpus-besar |
+| 20356 | Change password | Change password | korpus-besar |
+| 20357 | changes&lt;br&gt; | changes&lt;br&gt; | korpus-besar |
+| 20358 | columns&lt;br&gt; | columns&lt;br&gt; | korpus-besar |
+| 20359 | commentedit&lt;br&gt; | commentedit&lt;br&gt; | korpus-besar |
+| 20360 | (comment) | (comment) | korpus-besar |
+| 20361 | compareselectedversions&lt;br&gt; | compareselectedversions&lt;br&gt; | korpus-besar |
+| 20362 | Compare selected versions | Compare selected versions | korpus-besar |
+| 20363 | confirm&lt;br&gt; | confirm&lt;br&gt; | korpus-besar |
+| 20364 | confirmcheck&lt;br&gt; | confirmcheck&lt;br&gt; | korpus-besar |
+| 20365 | Yes, I really want to delete this. | Yes, I really want to delete this. | korpus-besar |
+| 20366 | confirmdelete&lt;br&gt; | confirmdelete&lt;br&gt; | korpus-besar |
+| 20367 | Confirm delete | Confirm delete | korpus-besar |
+| 20368 | confirmdeletetext&lt;br&gt; | confirmdeletetext&lt;br&gt; | korpus-besar |
+| 20369 | You are about to permanently delete a page | You are about to permanently delete a page | korpus-besar |
+| 20370 | or image along with all of its history from the database. | or image along with all of its history from the database. | korpus-besar |
+| 20371 | Please confirm that you intend to do this, that you understand the | Please confirm that you intend to do this, that you understand the | korpus-besar |
+| 20372 | consequences, and that you are doing this in accordance with | consequences, and that you are doing this in accordance with | korpus-besar |
+| 20373 | confirmprotect&lt;br&gt; | confirmprotect&lt;br&gt; | korpus-besar |
+| 20374 | Confirm protection | Confirm protection | korpus-besar |
+| 20375 | confirmprotecttext&lt;br&gt; | confirmprotecttext&lt;br&gt; | korpus-besar |
+| 20376 | Do you really want to protect this page? | Do you really want to protect this page? | korpus-besar |
+| 20377 | confirmunprotect&lt;br&gt; | confirmunprotect&lt;br&gt; | korpus-besar |
+| 20378 | Confirm unprotection | Confirm unprotection | korpus-besar |
+| 20379 | confirmunprotecttext&lt;br&gt; | confirmunprotecttext&lt;br&gt; | korpus-besar |
+| 20380 | Do you really want to unprotect this page? | Do you really want to unprotect this page? | korpus-besar |
+| 20381 | contextchars&lt;br&gt; | contextchars&lt;br&gt; | korpus-besar |
+| 20382 | Characters of context per line | Characters of context per line | korpus-besar |
+| 20383 | contextlines&lt;br&gt; | contextlines&lt;br&gt; | korpus-besar |
+| 20384 | Lines to show per hit | Lines to show per hit | korpus-besar |
+| 20385 | contribslink&lt;br&gt; | contribslink&lt;br&gt; | korpus-besar |
+| 20386 | contribs | contribs | korpus-besar |
+| 20387 | contribsub&lt;br&gt; | contribsub&lt;br&gt; | korpus-besar |
+| 20388 | contributions&lt;br&gt; | contributions&lt;br&gt; | korpus-besar |
+| 20389 | User contributions | User contributions | korpus-besar |
+| 20390 | copyright&lt;br&gt; | copyright&lt;br&gt; | korpus-besar |
+| 20391 | copyrightpage&lt;br&gt; | copyrightpage&lt;br&gt; | korpus-besar |
+| 20392 | Wikipedia:Copyrights | Wikipedia:Copyrights | korpus-besar |
+| 20393 | copyrightpagename&lt;br&gt; | copyrightpagename&lt;br&gt; | korpus-besar |
+| 20394 | Wikipedia copyright | Wikipedia copyright | korpus-besar |
+| 20395 | copyrightwarning&lt;br&gt; | copyrightwarning&lt;br&gt; | korpus-besar |
+| 20396 | Please note that all contributions to Wikipedia are | Please note that all contributions to Wikipedia are | korpus-besar |
+| 20397 | considered to be released under the GNU Free Documentation License | considered to be released under the GNU Free Documentation License | korpus-besar |
+| 20398 | &amp;lt;br /&amp;gt; | &amp;lt;br /&amp;gt; | korpus-besar |
+| 20399 | You are also promising us that you wrote this yourself, or copied it from a | You are also promising us that you wrote this yourself, or copied it from a | korpus-besar |
+| 20400 | public domain or similar free resource. | public domain or similar free resource. | korpus-besar |
+| 20401 | &amp;lt;/strong&amp;gt; | &amp;lt;/strong&amp;gt; | korpus-besar |
+| 20402 | couldntremove&lt;br&gt; | couldntremove&lt;br&gt; | korpus-besar |
+| 20403 | createaccount&lt;br&gt; | createaccount&lt;br&gt; | korpus-besar |
+| 20404 | Create new account | Create new account | korpus-besar |
+| 20405 | createaccountmail&lt;br&gt; | createaccountmail&lt;br&gt; | korpus-besar |
+| 20406 | by email | by email | korpus-besar |
+| 20407 | cur&lt;br&gt; | cur&lt;br&gt; | korpus-besar |
+| 20408 | currentevents&lt;br&gt; | currentevents&lt;br&gt; | korpus-besar |
+| 20409 | Current events | Current events | korpus-besar |
+| 20410 | currentrev&lt;br&gt; | currentrev&lt;br&gt; | korpus-besar |
+| 20411 | Current revision | Current revision | korpus-besar |
+| 20412 | databaseerror&lt;br&gt; | databaseerror&lt;br&gt; | korpus-besar |
+| 20413 | Database error | Database error | korpus-besar |
+| 20414 | dateformat&lt;br&gt; | dateformat&lt;br&gt; | korpus-besar |
+| 20415 | Date format | Date format | korpus-besar |
+| 20416 | dberrortext&lt;br&gt; | dberrortext&lt;br&gt; | korpus-besar |
+| 20417 | A database query syntax error has occurred. | A database query syntax error has occurred. | korpus-besar |
+| 20418 | or it may indicate a bug in the software. | or it may indicate a bug in the software. | korpus-besar |
+| 20419 | The last attempted database query was: | The last attempted database query was: | korpus-besar |
+| 20420 | dberrortextcl&lt;br&gt; | dberrortextcl&lt;br&gt; | korpus-besar |
+| 20421 | deadendpages&lt;br&gt; | deadendpages&lt;br&gt; | korpus-besar |
+| 20422 | Dead-end pages | Dead-end pages | korpus-besar |
+| 20423 | debug&lt;br&gt; | debug&lt;br&gt; | korpus-besar |
+| 20424 | defaultns&lt;br&gt; | defaultns&lt;br&gt; | korpus-besar |
+| 20425 | Search in these namespaces by default: | Search in these namespaces by default: | korpus-besar |
+| 20426 | defemailsubject&lt;br&gt; | defemailsubject&lt;br&gt; | korpus-besar |
+| 20427 | Wikipedia e-mail | Wikipedia e-mail | korpus-besar |
+| 20428 | delete&lt;br&gt; | delete&lt;br&gt; | korpus-besar |
+| 20429 | deletecomment&lt;br&gt; | deletecomment&lt;br&gt; | korpus-besar |
+| 20430 | Reason for deletion | Reason for deletion | korpus-besar |
+| 20431 | deletedarticle&lt;br&gt; | deletedarticle&lt;br&gt; | korpus-besar |
+| 20432 | deletedtext&lt;br&gt; | deletedtext&lt;br&gt; | korpus-besar |
+| 20433 | deleteimg&lt;br&gt; | deleteimg&lt;br&gt; | korpus-besar |
+| 20434 | deletepage&lt;br&gt; | deletepage&lt;br&gt; | korpus-besar |
+| 20435 | Delete page | Delete page | korpus-besar |
+| 20436 | deletesub&lt;br&gt; | deletesub&lt;br&gt; | korpus-besar |
+| 20437 | deletethispage&lt;br&gt; | deletethispage&lt;br&gt; | korpus-besar |
+| 20438 | Delete this page | Delete this page | korpus-besar |
+| 20439 | deletionlog&lt;br&gt; | deletionlog&lt;br&gt; | korpus-besar |
+| 20440 | deletion log | deletion log | korpus-besar |
+| 20441 | dellogpage&lt;br&gt; | dellogpage&lt;br&gt; | korpus-besar |
+| 20442 | Deletion_log | Deletion_log | korpus-besar |
+| 20443 | dellogpagetext&lt;br&gt; | dellogpagetext&lt;br&gt; | korpus-besar |
+| 20444 | Below is a list of the most recent deletions. | Below is a list of the most recent deletions. | korpus-besar |
+| 20445 | All times shown are server time (UTC). | All times shown are server time (UTC). | korpus-besar |
+| 20446 | &amp;lt;ul&amp;gt; | &amp;lt;ul&amp;gt; | korpus-besar |
+| 20447 | &amp;lt;/ul&amp;gt; | &amp;lt;/ul&amp;gt; | korpus-besar |
+| 20448 | developerspheading&lt;br&gt; | developerspheading&lt;br&gt; | korpus-besar |
+| 20449 | For developer use only | For developer use only | korpus-besar |
+| 20450 | developertext&lt;br&gt; | developertext&lt;br&gt; | korpus-besar |
+| 20451 | performed by users with &amp;quot;developer&amp;quot; status. | performed by users with &amp;quot;developer&amp;quot; status. | korpus-besar |
+| 20452 | developertitle&lt;br&gt; | developertitle&lt;br&gt; | korpus-besar |
+| 20453 | Developer access required | Developer access required | korpus-besar |
+| 20454 | diff&lt;br&gt; | diff&lt;br&gt; | korpus-besar |
+| 20455 | difference&lt;br&gt; | difference&lt;br&gt; | korpus-besar |
+| 20456 | (Difference between revisions) | (Difference between revisions) | korpus-besar |
+| 20457 | disambiguations&lt;br&gt; | disambiguations&lt;br&gt; | korpus-besar |
+| 20458 | Disambiguation pages | Disambiguation pages | korpus-besar |
+| 20459 | disambiguationspage&lt;br&gt; | disambiguationspage&lt;br&gt; | korpus-besar |
+| 20460 | Wikipedia:Links_to_disambiguating_pages | Wikipedia:Links_to_disambiguating_pages | korpus-besar |
+| 20461 | disambiguationstext&lt;br&gt; | disambiguationstext&lt;br&gt; | korpus-besar |
+| 20462 | The following pages link to a &amp;lt;i&amp;gt;disambiguation page&amp;lt;/i&amp;gt;. | The following pages link to a &amp;lt;i&amp;gt;disambiguation page&amp;lt;/i&amp;gt;. | korpus-besar |
+| 20463 | They should link to the appropriate topic instead. | They should link to the appropriate topic instead. | korpus-besar |
+| 20464 | &amp;lt;br /&amp;gt;Links from other namespaces are &amp;lt;i&amp;gt;not&amp;lt;/i&amp;gt; listed here. | &amp;lt;br /&amp;gt;Links from other namespaces are &amp;lt;i&amp;gt;not&amp;lt;/i&amp;gt; listed here. | korpus-besar |
+| 20465 | disclaimerpage&lt;br&gt; | disclaimerpage&lt;br&gt; | korpus-besar |
+| 20466 | Wikipedia:General_disclaimer | Wikipedia:General_disclaimer | korpus-besar |
+| 20467 | disclaimers&lt;br&gt; | disclaimers&lt;br&gt; | korpus-besar |
+| 20468 | Disclaimers | Disclaimers | korpus-besar |
+| 20469 | doubleredirects&lt;br&gt; | doubleredirects&lt;br&gt; | korpus-besar |
+| 20470 | Double Redirects | Double Redirects | korpus-besar |
+| 20471 | doubleredirectstext&lt;br&gt; | doubleredirectstext&lt;br&gt; | korpus-besar |
+| 20472 | &amp;lt;b&amp;gt;Attention:&amp;lt;/b&amp;gt; This list may contain false positives. | &amp;lt;b&amp;gt;Attention:&amp;lt;/b&amp;gt; This list may contain false positives. | korpus-besar |
+| 20473 | Each row contains links to the first and second redirect, as well as the first line of the second redirect text, usually giving the &amp;quot;real&amp;quot; target page, which the first redirect should point to. | Each row contains links to the first and second redirect, as well as the first line of the second redirect text, usually giving the &amp;quot;real&amp;quot; target page, which the first redirect should point to. | korpus-besar |
+| 20474 | edit&lt;br&gt; | edit&lt;br&gt; | korpus-besar |
+| 20475 | editcomment&lt;br&gt; | editcomment&lt;br&gt; | korpus-besar |
+| 20476 | editconflict&lt;br&gt; | editconflict&lt;br&gt; | korpus-besar |
+| 20477 | editcurrent&lt;br&gt; | editcurrent&lt;br&gt; | korpus-besar |
+| 20478 | Edit the current version of this page | Edit the current version of this page | korpus-besar |
+| 20479 | edithelp&lt;br&gt; | edithelp&lt;br&gt; | korpus-besar |
+| 20480 | Editing help | Editing help | korpus-besar |
+| 20481 | edithelppage&lt;br&gt; | edithelppage&lt;br&gt; | korpus-besar |
+| 20482 | Help:Editing | Help:Editing | korpus-besar |
+| 20483 | editing&lt;br&gt; | editing&lt;br&gt; | korpus-besar |
+| 20484 | editingold&lt;br&gt; | editingold&lt;br&gt; | korpus-besar |
+| 20485 | &amp;lt;strong&amp;gt;WARNING: You are editing an out-of-date | &amp;lt;strong&amp;gt;WARNING: You are editing an out-of-date | korpus-besar |
+| 20486 | revision of this page. | revision of this page. | korpus-besar |
+| 20487 | If you save it, any changes made since this revision will be lost. | If you save it, any changes made since this revision will be lost. | korpus-besar |
+| 20488 | editsection&lt;br&gt; | editsection&lt;br&gt; | korpus-besar |
+| 20489 | editthispage&lt;br&gt; | editthispage&lt;br&gt; | korpus-besar |
+| 20490 | Edit this page | Edit this page | korpus-besar |
+| 20491 | emailflag&lt;br&gt; | emailflag&lt;br&gt; | korpus-besar |
+| 20492 | Disable e-mail from other users | Disable e-mail from other users | korpus-besar |
+| 20493 | emailforlost&lt;br&gt; | emailforlost&lt;br&gt; | korpus-besar |
+| 20494 | Storing an email address enables people to contact you through the website without you having to reveal your | Storing an email address enables people to contact you through the website without you having to reveal your | korpus-besar |
+| 20495 | email address to them, and it can be used to send you a new password if you forget it. | email address to them, and it can be used to send you a new password if you forget it. | korpus-besar |
+| 20496 | &amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;Your real name, if you choose to provide it, will be used for giving you attribution for your work. | &amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;Your real name, if you choose to provide it, will be used for giving you attribution for your work. | korpus-besar |
+| 20497 | emailfrom&lt;br&gt; | emailfrom&lt;br&gt; | korpus-besar |
+| 20498 | emailmessage&lt;br&gt; | emailmessage&lt;br&gt; | korpus-besar |
+| 20499 | emailpage&lt;br&gt; | emailpage&lt;br&gt; | korpus-besar |
+| 20500 | E-mail user | E-mail user | korpus-besar |
+| 20501 | emailpagetext&lt;br&gt; | emailpagetext&lt;br&gt; | korpus-besar |
+| 20502 | If this user has entered a valid e-mail address in | If this user has entered a valid e-mail address in | korpus-besar |
+| 20503 | his or her user preferences, the form below will send a single message. | his or her user preferences, the form below will send a single message. | korpus-besar |
+| 20504 | The e-mail address you entered in your user preferences will appear | The e-mail address you entered in your user preferences will appear | korpus-besar |
+| 20505 | as the &amp;quot;From&amp;quot; address of the mail, so the recipient will be able | as the &amp;quot;From&amp;quot; address of the mail, so the recipient will be able | korpus-besar |
+| 20506 | to reply. | to reply. | korpus-besar |
+| 20507 | emailsend&lt;br&gt; | emailsend&lt;br&gt; | korpus-besar |
+| 20508 | emailsent&lt;br&gt; | emailsent&lt;br&gt; | korpus-besar |
+| 20509 | E-mail sent | E-mail sent | korpus-besar |
+| 20510 | emailsenttext&lt;br&gt; | emailsenttext&lt;br&gt; | korpus-besar |
+| 20511 | Your e-mail message has been sent. | Your e-mail message has been sent. | korpus-besar |
+| 20512 | emailsubject&lt;br&gt; | emailsubject&lt;br&gt; | korpus-besar |
+| 20513 | emailto&lt;br&gt; | emailto&lt;br&gt; | korpus-besar |
+| 20514 | emailuser&lt;br&gt; | emailuser&lt;br&gt; | korpus-besar |
+| 20515 | E-mail this user | E-mail this user | korpus-besar |
+| 20516 | enterlockreason&lt;br&gt; | enterlockreason&lt;br&gt; | korpus-besar |
+| 20517 | Enter a reason for the lock, including an estimate | Enter a reason for the lock, including an estimate | korpus-besar |
+| 20518 | of when the lock will be released | of when the lock will be released | korpus-besar |
+| 20519 | error&lt;br&gt; | error&lt;br&gt; | korpus-besar |
+| 20520 | errorpagetitle&lt;br&gt; | errorpagetitle&lt;br&gt; | korpus-besar |
+| 20521 | exbeforeblank&lt;br&gt; | exbeforeblank&lt;br&gt; | korpus-besar |
+| 20522 | content before blanking was: | content before blanking was: | korpus-besar |
+| 20523 | exblank&lt;br&gt; | exblank&lt;br&gt; | korpus-besar |
+| 20524 | page was empty | page was empty | korpus-besar |
+| 20525 | excontent&lt;br&gt; | excontent&lt;br&gt; | korpus-besar |
+| 20526 | content was: | content was: | korpus-besar |
+| 20527 | explainconflict&lt;br&gt; | explainconflict&lt;br&gt; | korpus-besar |
+| 20528 | Someone else has changed this page since you | Someone else has changed this page since you | korpus-besar |
+| 20529 | started editing it. | started editing it. | korpus-besar |
+| 20530 | The upper text area contains the page text as it currently exists. | The upper text area contains the page text as it currently exists. | korpus-besar |
+| 20531 | Your changes are shown in the lower text area. | Your changes are shown in the lower text area. | korpus-besar |
+| 20532 | You will have to merge your changes into the existing text. | You will have to merge your changes into the existing text. | korpus-besar |
+| 20533 | &amp;lt;b&amp;gt;Only&amp;lt;/b&amp;gt; the text in the upper text area will be saved when you | &amp;lt;b&amp;gt;Only&amp;lt;/b&amp;gt; the text in the upper text area will be saved when you | korpus-besar |
+| 20534 | press &amp;quot;Save page&amp;quot;. | press &amp;quot;Save page&amp;quot;. | korpus-besar |
+| 20535 | &amp;lt;p&amp;gt; | &amp;lt;p&amp;gt; | korpus-besar |
+| 20536 | export&lt;br&gt; | export&lt;br&gt; | korpus-besar |
+| 20537 | Export pages | Export pages | korpus-besar |
+| 20538 | exportcuronly&lt;br&gt; | exportcuronly&lt;br&gt; | korpus-besar |
+| 20539 | Include only the current revision, not the full history | Include only the current revision, not the full history | korpus-besar |
+| 20540 | exporttext&lt;br&gt; | exporttext&lt;br&gt; | korpus-besar |
+| 20541 | You can export the text and editing history of a particular | You can export the text and editing history of a particular | korpus-besar |
+| 20542 | page or set of pages wrapped in some XML; this can then be imported into another | page or set of pages wrapped in some XML; this can then be imported into another | korpus-besar |
+| 20543 | wiki running MediaWiki software, transformed, or just kept for your private | wiki running MediaWiki software, transformed, or just kept for your private | korpus-besar |
+| 20544 | amusement. | amusement. | korpus-besar |
+| 20545 | extlink_sample&lt;br&gt; | extlink_sample&lt;br&gt; | korpus-besar |
+| 20546 | example. | example. | korpus-besar |
+| 20547 | com link title | com link title | korpus-besar |
+| 20548 | extlink_tip&lt;br&gt; | extlink_tip&lt;br&gt; | korpus-besar |
+| 20549 | faq&lt;br&gt; | faq&lt;br&gt; | korpus-besar |
+| 20550 | faqpage&lt;br&gt; | faqpage&lt;br&gt; | korpus-besar |
+| 20551 | Wikipedia:FAQ | Wikipedia:FAQ | korpus-besar |
+| 20552 | feedlinks&lt;br&gt; | feedlinks&lt;br&gt; | korpus-besar |
+| 20553 | filecopyerror&lt;br&gt; | filecopyerror&lt;br&gt; | korpus-besar |
+| 20554 | filedeleteerror&lt;br&gt; | filedeleteerror&lt;br&gt; | korpus-besar |
+| 20555 | filedesc&lt;br&gt; | filedesc&lt;br&gt; | korpus-besar |
+| 20556 | filename&lt;br&gt; | filename&lt;br&gt; | korpus-besar |
+| 20557 | Filename | Filename | korpus-besar |
+| 20558 | filenotfound&lt;br&gt; | filenotfound&lt;br&gt; | korpus-besar |
+| 20559 | filerenameerror&lt;br&gt; | filerenameerror&lt;br&gt; | korpus-besar |
+| 20560 | filesource&lt;br&gt; | filesource&lt;br&gt; | korpus-besar |
+| 20561 | filestatus&lt;br&gt; | filestatus&lt;br&gt; | korpus-besar |
+| 20562 | Copyright status | Copyright status | korpus-besar |
+| 20563 | fileuploaded&lt;br&gt; | fileuploaded&lt;br&gt; | korpus-besar |
+| 20564 | in information about the file, such as where it came from, when it was | in information about the file, such as where it came from, when it was | korpus-besar |
+| 20565 | created and by whom, and anything else you may know about it. | created and by whom, and anything else you may know about it. | korpus-besar |
+| 20566 | formerror&lt;br&gt; | formerror&lt;br&gt; | korpus-besar |
+| 20567 | Error: could not submit form | Error: could not submit form | korpus-besar |
+| 20568 | fromwikipedia&lt;br&gt; | fromwikipedia&lt;br&gt; | korpus-besar |
+| 20569 | From Wikipedia | From Wikipedia | korpus-besar |
+| 20570 | getimagelist&lt;br&gt; | getimagelist&lt;br&gt; | korpus-besar |
+| 20571 | fetching image list | fetching image list | korpus-besar |
+| 20572 | go&lt;br&gt; | go&lt;br&gt; | korpus-besar |
+| 20573 | googlesearch&lt;br&gt; | googlesearch&lt;br&gt; | korpus-besar |
+| 20574 | -- SiteSearch Google --&amp;gt; | -- SiteSearch Google --&amp;gt; | korpus-besar |
+| 20575 | com/search&amp;quot;&amp;gt; | com/search&amp;quot;&amp;gt; | korpus-besar |
+| 20576 | com/&amp;quot;&amp;gt; | com/&amp;quot;&amp;gt; | korpus-besar |
+| 20577 | gif&amp;quot; | gif&amp;quot; | korpus-besar |
+| 20578 | &amp;lt;/td&amp;gt; | &amp;lt;/td&amp;gt; | korpus-besar |
+| 20579 | &amp;lt;td&amp;gt; | &amp;lt;td&amp;gt; | korpus-besar |
+| 20580 | &amp;lt;/font&amp;gt; | &amp;lt;/font&amp;gt; | korpus-besar |
+| 20581 | &amp;lt;/td&amp;gt;&amp;lt;/tr&amp;gt;&amp;lt;/TABLE&amp;gt; | &amp;lt;/td&amp;gt;&amp;lt;/tr&amp;gt;&amp;lt;/TABLE&amp;gt; | korpus-besar |
+| 20582 | &amp;lt;/FORM&amp;gt; | &amp;lt;/FORM&amp;gt; | korpus-besar |
+| 20583 | guesstimezone&lt;br&gt; | guesstimezone&lt;br&gt; | korpus-besar |
+| 20584 | Fill in from browser | Fill in from browser | korpus-besar |
+| 20585 | headline_sample&lt;br&gt; | headline_sample&lt;br&gt; | korpus-besar |
+| 20586 | Headline text | Headline text | korpus-besar |
+| 20587 | headline_tip&lt;br&gt; | headline_tip&lt;br&gt; | korpus-besar |
+| 20588 | help&lt;br&gt; | help&lt;br&gt; | korpus-besar |
+| 20589 | helppage&lt;br&gt; | helppage&lt;br&gt; | korpus-besar |
+| 20590 | Help:Contents | Help:Contents | korpus-besar |
+| 20591 | hide&lt;br&gt; | hide&lt;br&gt; | korpus-besar |
+| 20592 | hidetoc&lt;br&gt; | hidetoc&lt;br&gt; | korpus-besar |
+| 20593 | hist&lt;br&gt; | hist&lt;br&gt; | korpus-besar |
+| 20594 | histlegend&lt;br&gt; | histlegend&lt;br&gt; | korpus-besar |
+| 20595 | Diff selection: mark the radio boxes of the versions to compare and hit enter or the button at the bottom. | Diff selection: mark the radio boxes of the versions to compare and hit enter or the button at the bottom. | korpus-besar |
+| 20596 | &amp;lt;br/&amp;gt; | &amp;lt;br/&amp;gt; | korpus-besar |
+| 20597 | history&lt;br&gt; | history&lt;br&gt; | korpus-besar |
+| 20598 | Page history | Page history | korpus-besar |
+| 20599 | history_short&lt;br&gt; | history_short&lt;br&gt; | korpus-besar |
+| 20600 | historywarning&lt;br&gt; | historywarning&lt;br&gt; | korpus-besar |
+| 20601 | Warning: The page you are about to delete has a history: | Warning: The page you are about to delete has a history: | korpus-besar |
+| 20602 | hr_tip&lt;br&gt; | hr_tip&lt;br&gt; | korpus-besar |
+| 20603 | Horizontal line (use sparingly) | Horizontal line (use sparingly) | korpus-besar |
+| 20604 | ignorewarning&lt;br&gt; | ignorewarning&lt;br&gt; | korpus-besar |
+| 20605 | Ignore warning and save file anyway. | Ignore warning and save file anyway. | korpus-besar |
+| 20606 | ilshowmatch&lt;br&gt; | ilshowmatch&lt;br&gt; | korpus-besar |
+| 20607 | Show all images with names matching | Show all images with names matching | korpus-besar |
+| 20608 | ilsubmit&lt;br&gt; | ilsubmit&lt;br&gt; | korpus-besar |
+| 20609 | image_sample&lt;br&gt; | image_sample&lt;br&gt; | korpus-besar |
+| 20610 | image_tip&lt;br&gt; | image_tip&lt;br&gt; | korpus-besar |
+| 20611 | Embedded image | Embedded image | korpus-besar |
+| 20612 | imagelinks&lt;br&gt; | imagelinks&lt;br&gt; | korpus-besar |
+| 20613 | Image links | Image links | korpus-besar |
+| 20614 | imagelist&lt;br&gt; | imagelist&lt;br&gt; | korpus-besar |
+| 20615 | Image list | Image list | korpus-besar |
+| 20616 | imagelisttext&lt;br&gt; | imagelisttext&lt;br&gt; | korpus-besar |
+| 20617 | imagepage&lt;br&gt; | imagepage&lt;br&gt; | korpus-besar |
+| 20618 | View image page | View image page | korpus-besar |
+| 20619 | imagereverted&lt;br&gt; | imagereverted&lt;br&gt; | korpus-besar |
+| 20620 | Revert to earlier version was successful. | Revert to earlier version was successful. | korpus-besar |
+| 20621 | imgdelete&lt;br&gt; | imgdelete&lt;br&gt; | korpus-besar |
+| 20622 | imgdesc&lt;br&gt; | imgdesc&lt;br&gt; | korpus-besar |
+| 20623 | imghistlegend&lt;br&gt; | imghistlegend&lt;br&gt; | korpus-besar |
+| 20624 | &amp;lt;br /&amp;gt;&amp;lt;i&amp;gt;Click on date to see image uploaded on that date&amp;lt;/i&amp;gt;. | &amp;lt;br /&amp;gt;&amp;lt;i&amp;gt;Click on date to see image uploaded on that date&amp;lt;/i&amp;gt;. | korpus-besar |
+| 20625 | imghistory&lt;br&gt; | imghistory&lt;br&gt; | korpus-besar |
+| 20626 | Image history | Image history | korpus-besar |
+| 20627 | imglegend&lt;br&gt; | imglegend&lt;br&gt; | korpus-besar |
+| 20628 | import&lt;br&gt; | import&lt;br&gt; | korpus-besar |
+| 20629 | Import pages | Import pages | korpus-besar |
+| 20630 | importfailed&lt;br&gt; | importfailed&lt;br&gt; | korpus-besar |
+| 20631 | importhistoryconflict&lt;br&gt; | importhistoryconflict&lt;br&gt; | korpus-besar |
+| 20632 | Conflicting history revision exists (may have imported this page before) | Conflicting history revision exists (may have imported this page before) | korpus-besar |
+| 20633 | importnotext&lt;br&gt; | importnotext&lt;br&gt; | korpus-besar |
+| 20634 | Empty or no text | Empty or no text | korpus-besar |
+| 20635 | importsuccess&lt;br&gt; | importsuccess&lt;br&gt; | korpus-besar |
+| 20636 | Import succeeded! | Import succeeded! | korpus-besar |
+| 20637 | importtext&lt;br&gt; | importtext&lt;br&gt; | korpus-besar |
+| 20638 | Please export the file from the source wiki using the Special:Export utility, save it to your disk and upload it here. | Please export the file from the source wiki using the Special:Export utility, save it to your disk and upload it here. | korpus-besar |
+| 20639 | infobox&lt;br&gt; | infobox&lt;br&gt; | korpus-besar |
+| 20640 | Click a button to get an example text | Click a button to get an example text | korpus-besar |
+| 20641 | infobox_alert&lt;br&gt; | infobox_alert&lt;br&gt; | korpus-besar |
+| 20642 | Please enter the text you want to be formatted. | Please enter the text you want to be formatted. | korpus-besar |
+| 20643 | internalerror&lt;br&gt; | internalerror&lt;br&gt; | korpus-besar |
+| 20644 | Internal error | Internal error | korpus-besar |
+| 20645 | intl&lt;br&gt; | intl&lt;br&gt; | korpus-besar |
+| 20646 | Interlanguage links | Interlanguage links | korpus-besar |
+| 20647 | ip_range_invalid&lt;br&gt; | ip_range_invalid&lt;br&gt; | korpus-besar |
+| 20648 | Invalid IP range. | Invalid IP range. | korpus-besar |
+| 20649 | ipaddress&lt;br&gt; | ipaddress&lt;br&gt; | korpus-besar |
+| 20650 | IP Address/username | IP Address/username | korpus-besar |
+| 20651 | ipb_expiry_invalid&lt;br&gt; | ipb_expiry_invalid&lt;br&gt; | korpus-besar |
+| 20652 | Expiry time invalid. | Expiry time invalid. | korpus-besar |
+| 20653 | ipbexpiry&lt;br&gt; | ipbexpiry&lt;br&gt; | korpus-besar |
+| 20654 | ipblocklist&lt;br&gt; | ipblocklist&lt;br&gt; | korpus-besar |
+| 20655 | List of blocked IP addresses and usernames | List of blocked IP addresses and usernames | korpus-besar |
+| 20656 | ipbreason&lt;br&gt; | ipbreason&lt;br&gt; | korpus-besar |
+| 20657 | ipbsubmit&lt;br&gt; | ipbsubmit&lt;br&gt; | korpus-besar |
+| 20658 | Block this user | Block this user | korpus-besar |
+| 20659 | ipusubmit&lt;br&gt; | ipusubmit&lt;br&gt; | korpus-besar |
+| 20660 | Unblock this address | Unblock this address | korpus-besar |
+| 20661 | ipusuccess&lt;br&gt; | ipusuccess&lt;br&gt; | korpus-besar |
+| 20662 | isbn&lt;br&gt; | isbn&lt;br&gt; | korpus-besar |
+| 20663 | isredirect&lt;br&gt; | isredirect&lt;br&gt; | korpus-besar |
+| 20664 | redirect page | redirect page | korpus-besar |
+| 20665 | italic_sample&lt;br&gt; | italic_sample&lt;br&gt; | korpus-besar |
+| 20666 | Italic text | Italic text | korpus-besar |
+| 20667 | italic_tip&lt;br&gt; | italic_tip&lt;br&gt; | korpus-besar |
+| 20668 | iteminvalidname&lt;br&gt; | iteminvalidname&lt;br&gt; | korpus-besar |
+| 20669 | largefile&lt;br&gt; | largefile&lt;br&gt; | korpus-besar |
+| 20670 | last&lt;br&gt; | last&lt;br&gt; | korpus-besar |
+| 20671 | lastmodified&lt;br&gt; | lastmodified&lt;br&gt; | korpus-besar |
+| 20672 | lastmodifiedby&lt;br&gt; | lastmodifiedby&lt;br&gt; | korpus-besar |
+| 20673 | lineno&lt;br&gt; | lineno&lt;br&gt; | korpus-besar |
+| 20674 | link_sample&lt;br&gt; | link_sample&lt;br&gt; | korpus-besar |
+| 20675 | Link title | Link title | korpus-besar |
+| 20676 | link_tip&lt;br&gt; | link_tip&lt;br&gt; | korpus-besar |
+| 20677 | Internal link | Internal link | korpus-besar |
+| 20678 | linklistsub&lt;br&gt; | linklistsub&lt;br&gt; | korpus-besar |
+| 20679 | (List of links) | (List of links) | korpus-besar |
+| 20680 | linkshere&lt;br&gt; | linkshere&lt;br&gt; | korpus-besar |
+| 20681 | The following pages link to here: | The following pages link to here: | korpus-besar |
+| 20682 | linkstoimage&lt;br&gt; | linkstoimage&lt;br&gt; | korpus-besar |
+| 20683 | The following pages link to this image: | The following pages link to this image: | korpus-besar |
+| 20684 | linktrail&lt;br&gt; | linktrail&lt;br&gt; | korpus-besar |
+| 20685 | listform&lt;br&gt; | listform&lt;br&gt; | korpus-besar |
+| 20686 | listusers&lt;br&gt; | listusers&lt;br&gt; | korpus-besar |
+| 20687 | User list | User list | korpus-besar |
+| 20688 | loadhist&lt;br&gt; | loadhist&lt;br&gt; | korpus-besar |
+| 20689 | Loading page history | Loading page history | korpus-besar |
+| 20690 | loadingrev&lt;br&gt; | loadingrev&lt;br&gt; | korpus-besar |
+| 20691 | loading revision for diff | loading revision for diff | korpus-besar |
+| 20692 | localtime&lt;br&gt; | localtime&lt;br&gt; | korpus-besar |
+| 20693 | Local time display | Local time display | korpus-besar |
+| 20694 | lockbtn&lt;br&gt; | lockbtn&lt;br&gt; | korpus-besar |
+| 20695 | Lock database | Lock database | korpus-besar |
+| 20696 | lockconfirm&lt;br&gt; | lockconfirm&lt;br&gt; | korpus-besar |
+| 20697 | Yes, I really want to lock the database. | Yes, I really want to lock the database. | korpus-besar |
+| 20698 | lockdb&lt;br&gt; | lockdb&lt;br&gt; | korpus-besar |
+| 20699 | lockdbsuccesssub&lt;br&gt; | lockdbsuccesssub&lt;br&gt; | korpus-besar |
+| 20700 | Database lock succeeded | Database lock succeeded | korpus-besar |
+| 20701 | lockdbsuccesstext&lt;br&gt; | lockdbsuccesstext&lt;br&gt; | korpus-besar |
+| 20702 | The database has been locked. | The database has been locked. | korpus-besar |
+| 20703 | &amp;lt;br /&amp;gt;Remember to remove the lock after your maintenance is complete. | &amp;lt;br /&amp;gt;Remember to remove the lock after your maintenance is complete. | korpus-besar |
+| 20704 | lockdbtext&lt;br&gt; | lockdbtext&lt;br&gt; | korpus-besar |
+| 20705 | Locking the database will suspend the ability of all | Locking the database will suspend the ability of all | korpus-besar |
+| 20706 | users to edit pages, change their preferences, edit their watchlists, and | users to edit pages, change their preferences, edit their watchlists, and | korpus-besar |
+| 20707 | other things requiring changes in the database. | other things requiring changes in the database. | korpus-besar |
+| 20708 | Please confirm that this is what you intend to do, and that you will | Please confirm that this is what you intend to do, and that you will | korpus-besar |
+| 20709 | unlock the database when your maintenance is done. | unlock the database when your maintenance is done. | korpus-besar |
+| 20710 | locknoconfirm&lt;br&gt; | locknoconfirm&lt;br&gt; | korpus-besar |
+| 20711 | You did not check the confirmation box. | You did not check the confirmation box. | korpus-besar |
+| 20712 | login&lt;br&gt; | login&lt;br&gt; | korpus-besar |
+| 20713 | loginend&lt;br&gt; | loginend&lt;br&gt; | korpus-besar |
+| 20714 | &amp;amp;nbsp; | &amp;amp;nbsp; | korpus-besar |
+| 20715 | loginerror&lt;br&gt; | loginerror&lt;br&gt; | korpus-besar |
+| 20716 | Login error | Login error | korpus-besar |
+| 20717 | loginpagetitle&lt;br&gt; | loginpagetitle&lt;br&gt; | korpus-besar |
+| 20718 | User login | User login | korpus-besar |
+| 20719 | loginproblem&lt;br&gt; | loginproblem&lt;br&gt; | korpus-besar |
+| 20720 | &amp;lt;b&amp;gt;There has been a problem with your login. | &amp;lt;b&amp;gt;There has been a problem with your login. | korpus-besar |
+| 20721 | &amp;lt;/b&amp;gt;&amp;lt;br /&amp;gt;Try again! | &amp;lt;/b&amp;gt;&amp;lt;br /&amp;gt;Try again! | korpus-besar |
+| 20722 | loginprompt&lt;br&gt; | loginprompt&lt;br&gt; | korpus-besar |
+| 20723 | You must have cookies enabled to log in to Wikipedia. | You must have cookies enabled to log in to Wikipedia. | korpus-besar |
+| 20724 | loginreqtext&lt;br&gt; | loginreqtext&lt;br&gt; | korpus-besar |
+| 20725 | loginreqtitle&lt;br&gt; | loginreqtitle&lt;br&gt; | korpus-besar |
+| 20726 | Login Required | Login Required | korpus-besar |
+| 20727 | loginsuccess&lt;br&gt; | loginsuccess&lt;br&gt; | korpus-besar |
+| 20728 | loginsuccesstitle&lt;br&gt; | loginsuccesstitle&lt;br&gt; | korpus-besar |
+| 20729 | Login successful | Login successful | korpus-besar |
+| 20730 | logout&lt;br&gt; | logout&lt;br&gt; | korpus-besar |
+| 20731 | logouttext&lt;br&gt; | logouttext&lt;br&gt; | korpus-besar |
+| 20732 | You are now logged out. | You are now logged out. | korpus-besar |
+| 20733 | You can continue to use Wikipedia anonymously, or you can log in | You can continue to use Wikipedia anonymously, or you can log in | korpus-besar |
+| 20734 | again as the same or as a different user. | again as the same or as a different user. | korpus-besar |
+| 20735 | Note that some pages may | Note that some pages may | korpus-besar |
+| 20736 | continue to be displayed as if you were still logged in, until you clear | continue to be displayed as if you were still logged in, until you clear | korpus-besar |
+| 20737 | your browser cache | your browser cache | korpus-besar |
+| 20738 | logouttitle&lt;br&gt; | logouttitle&lt;br&gt; | korpus-besar |
+| 20739 | User logout | User logout | korpus-besar |
+| 20740 | lonelypages&lt;br&gt; | lonelypages&lt;br&gt; | korpus-besar |
+| 20741 | Orphaned pages | Orphaned pages | korpus-besar |
+| 20742 | longpages&lt;br&gt; | longpages&lt;br&gt; | korpus-besar |
+| 20743 | Long pages | Long pages | korpus-besar |
+| 20744 | longpagewarning&lt;br&gt; | longpagewarning&lt;br&gt; | korpus-besar |
+| 20745 | Please consider breaking the page into smaller sections. | Please consider breaking the page into smaller sections. | korpus-besar |
+| 20746 | mailerror&lt;br&gt; | mailerror&lt;br&gt; | korpus-besar |
+| 20747 | mailmypassword&lt;br&gt; | mailmypassword&lt;br&gt; | korpus-besar |
+| 20748 | Mail me a new password | Mail me a new password | korpus-besar |
+| 20749 | mailnologin&lt;br&gt; | mailnologin&lt;br&gt; | korpus-besar |
+| 20750 | No send address | No send address | korpus-besar |
+| 20751 | mailnologintext&lt;br&gt; | mailnologintext&lt;br&gt; | korpus-besar |
+| 20752 | to send e-mail to other users. | to send e-mail to other users. | korpus-besar |
+| 20753 | mainpage&lt;br&gt; | mainpage&lt;br&gt; | korpus-besar |
+| 20754 | Main Page | Main Page | korpus-besar |
+| 20755 | mainpagedocfooter&lt;br&gt; | mainpagedocfooter&lt;br&gt; | korpus-besar |
+| 20756 | wikipedia. | wikipedia. | korpus-besar |
+| 20757 | mainpagetext&lt;br&gt; | mainpagetext&lt;br&gt; | korpus-besar |
+| 20758 | Wiki software successfully installed. | Wiki software successfully installed. | korpus-besar |
+| 20759 | maintenance&lt;br&gt; | maintenance&lt;br&gt; | korpus-besar |
+| 20760 | Maintenance page | Maintenance page | korpus-besar |
+| 20761 | maintenancebacklink&lt;br&gt; | maintenancebacklink&lt;br&gt; | korpus-besar |
+| 20762 | Back to Maintenance Page | Back to Maintenance Page | korpus-besar |
+| 20763 | maintnancepagetext&lt;br&gt; | maintnancepagetext&lt;br&gt; | korpus-besar |
+| 20764 | This page includes several handy tools for everyday maintenance. | This page includes several handy tools for everyday maintenance. | korpus-besar |
+| 20765 | Some of these functions tend to stress the database, so please do not hit reload after every item you fixed ;-) | Some of these functions tend to stress the database, so please do not hit reload after every item you fixed ;-) | korpus-besar |
+| 20766 | makesysop&lt;br&gt; | makesysop&lt;br&gt; | korpus-besar |
+| 20767 | Make a user into a sysop | Make a user into a sysop | korpus-besar |
+| 20768 | makesysopfail&lt;br&gt; | makesysopfail&lt;br&gt; | korpus-besar |
+| 20769 | (Did you enter the name correctly? | (Did you enter the name correctly? | korpus-besar |
+| 20770 | )&amp;lt;/b&amp;gt; | )&amp;lt;/b&amp;gt; | korpus-besar |
+| 20771 | makesysopname&lt;br&gt; | makesysopname&lt;br&gt; | korpus-besar |
+| 20772 | Name of the user: | Name of the user: | korpus-besar |
+| 20773 | makesysopok&lt;br&gt; | makesysopok&lt;br&gt; | korpus-besar |
+| 20774 | makesysopsubmit&lt;br&gt; | makesysopsubmit&lt;br&gt; | korpus-besar |
+| 20775 | Make this user into a sysop | Make this user into a sysop | korpus-besar |
+| 20776 | makesysoptext&lt;br&gt; | makesysoptext&lt;br&gt; | korpus-besar |
+| 20777 | This form is used by bureaucrats to turn ordinary users into administrators. | This form is used by bureaucrats to turn ordinary users into administrators. | korpus-besar |
+| 20778 | Type the name of the user in the box and press the button to make the user an administrator | Type the name of the user in the box and press the button to make the user an administrator | korpus-besar |
+| 20779 | makesysoptitle&lt;br&gt; | makesysoptitle&lt;br&gt; | korpus-besar |
+| 20780 | matchtotals&lt;br&gt; | matchtotals&lt;br&gt; | korpus-besar |
+| 20781 | math&lt;br&gt; | math&lt;br&gt; | korpus-besar |
+| 20782 | Rendering math | Rendering math | korpus-besar |
+| 20783 | math_bad_output&lt;br&gt; | math_bad_output&lt;br&gt; | korpus-besar |
+| 20784 | math_bad_tmpdir&lt;br&gt; | math_bad_tmpdir&lt;br&gt; | korpus-besar |
+| 20785 | math_failure&lt;br&gt; | math_failure&lt;br&gt; | korpus-besar |
+| 20786 | Failed to parse | Failed to parse | korpus-besar |
+| 20787 | math_image_error&lt;br&gt; | math_image_error&lt;br&gt; | korpus-besar |
+| 20788 | PNG conversion failed; check for correct installation of latex, dvips, gs, and convert | PNG conversion failed; check for correct installation of latex, dvips, gs, and convert | korpus-besar |
+| 20789 | math_lexing_error&lt;br&gt; | math_lexing_error&lt;br&gt; | korpus-besar |
+| 20790 | lexing error | lexing error | korpus-besar |
+| 20791 | math_notexvc&lt;br&gt; | math_notexvc&lt;br&gt; | korpus-besar |
+| 20792 | Missing texvc executable; please see math/README to configure. | Missing texvc executable; please see math/README to configure. | korpus-besar |
+| 20793 | math_sample&lt;br&gt; | math_sample&lt;br&gt; | korpus-besar |
+| 20794 | Insert formula here | Insert formula here | korpus-besar |
+| 20795 | math_syntax_error&lt;br&gt; | math_syntax_error&lt;br&gt; | korpus-besar |
+| 20796 | syntax error | syntax error | korpus-besar |
+| 20797 | math_tip&lt;br&gt; | math_tip&lt;br&gt; | korpus-besar |
+| 20798 | Mathematical formula (LaTeX) | Mathematical formula (LaTeX) | korpus-besar |
+| 20799 | math_unknown_error&lt;br&gt; | math_unknown_error&lt;br&gt; | korpus-besar |
+| 20800 | unknown error | unknown error | korpus-besar |
+| 20801 | math_unknown_function&lt;br&gt; | math_unknown_function&lt;br&gt; | korpus-besar |
+| 20802 | unknown function | unknown function | korpus-besar |
+| 20803 | media_sample&lt;br&gt; | media_sample&lt;br&gt; | korpus-besar |
+| 20804 | media_tip&lt;br&gt; | media_tip&lt;br&gt; | korpus-besar |
+| 20805 | Media file link | Media file link | korpus-besar |
+| 20806 | minlength&lt;br&gt; | minlength&lt;br&gt; | korpus-besar |
+| 20807 | Image names must be at least three letters. | Image names must be at least three letters. | korpus-besar |
+| 20808 | minoredit&lt;br&gt; | minoredit&lt;br&gt; | korpus-besar |
+| 20809 | This is a minor edit | This is a minor edit | korpus-besar |
+| 20810 | minoreditletter&lt;br&gt; | minoreditletter&lt;br&gt; | korpus-besar |
+| 20811 | mispeelings&lt;br&gt; | mispeelings&lt;br&gt; | korpus-besar |
+| 20812 | Pages with misspellings | Pages with misspellings | korpus-besar |
+| 20813 | mispeelingspage&lt;br&gt; | mispeelingspage&lt;br&gt; | korpus-besar |
+| 20814 | List of common misspellings | List of common misspellings | korpus-besar |
+| 20815 | mispeelingstext&lt;br&gt; | mispeelingstext&lt;br&gt; | korpus-besar |
+| 20816 | The correct spelling might be given (like this). | The correct spelling might be given (like this). | korpus-besar |
+| 20817 | missingarticle&lt;br&gt; | missingarticle&lt;br&gt; | korpus-besar |
+| 20818 | The database did not find the text of a page | The database did not find the text of a page | korpus-besar |
+| 20819 | &amp;lt;p&amp;gt;This is usually caused by following an outdated diff or history link to a | &amp;lt;p&amp;gt;This is usually caused by following an outdated diff or history link to a | korpus-besar |
+| 20820 | page that has been deleted. | page that has been deleted. | korpus-besar |
+| 20821 | &amp;lt;p&amp;gt;If this is not the case, you may have found a bug in the software. | &amp;lt;p&amp;gt;If this is not the case, you may have found a bug in the software. | korpus-besar |
+| 20822 | Please report this to an administrator, making note of the URL. | Please report this to an administrator, making note of the URL. | korpus-besar |
+| 20823 | missingimage&lt;br&gt; | missingimage&lt;br&gt; | korpus-besar |
+| 20824 | missinglanguagelinks&lt;br&gt; | missinglanguagelinks&lt;br&gt; | korpus-besar |
+| 20825 | Missing Language Links | Missing Language Links | korpus-besar |
+| 20826 | missinglanguagelinksbutton&lt;br&gt; | missinglanguagelinksbutton&lt;br&gt; | korpus-besar |
+| 20827 | Find missing language links for | Find missing language links for | korpus-besar |
+| 20828 | missinglanguagelinkstext&lt;br&gt; | missinglanguagelinkstext&lt;br&gt; | korpus-besar |
+| 20829 | Redirects and subpages are &amp;lt;i&amp;gt;not&amp;lt;/i&amp;gt; shown. | Redirects and subpages are &amp;lt;i&amp;gt;not&amp;lt;/i&amp;gt; shown. | korpus-besar |
+| 20830 | moredotdotdot&lt;br&gt; | moredotdotdot&lt;br&gt; | korpus-besar |
+| 20831 | move&lt;br&gt; | move&lt;br&gt; | korpus-besar |
+| 20832 | movearticle&lt;br&gt; | movearticle&lt;br&gt; | korpus-besar |
+| 20833 | Move page | Move page | korpus-besar |
+| 20834 | movedto&lt;br&gt; | movedto&lt;br&gt; | korpus-besar |
+| 20835 | moved to | moved to | korpus-besar |
+| 20836 | movenologin&lt;br&gt; | movenologin&lt;br&gt; | korpus-besar |
+| 20837 | Not logged in | Not logged in | korpus-besar |
+| 20838 | movenologintext&lt;br&gt; | movenologintext&lt;br&gt; | korpus-besar |
+| 20839 | to move a page. | to move a page. | korpus-besar |
+| 20840 | movepage&lt;br&gt; | movepage&lt;br&gt; | korpus-besar |
+| 20841 | movepagebtn&lt;br&gt; | movepagebtn&lt;br&gt; | korpus-besar |
+| 20842 | movepagetalktext&lt;br&gt; | movepagetalktext&lt;br&gt; | korpus-besar |
+| 20843 | In those cases, you will have to move or merge the page manually if desired. | In those cases, you will have to move or merge the page manually if desired. | korpus-besar |
+| 20844 | movepagetext&lt;br&gt; | movepagetext&lt;br&gt; | korpus-besar |
+| 20845 | Using the form below will rename a page, moving all | Using the form below will rename a page, moving all | korpus-besar |
+| 20846 | of its history to the new name. | of its history to the new name. | korpus-besar |
+| 20847 | The old title will become a redirect page to the new title. | The old title will become a redirect page to the new title. | korpus-besar |
+| 20848 | Links to the old page title will not be changed; be sure to | Links to the old page title will not be changed; be sure to | korpus-besar |
+| 20849 | You are responsible for making sure that links continue to | You are responsible for making sure that links continue to | korpus-besar |
+| 20850 | point where they are supposed to go. | point where they are supposed to go. | korpus-besar |
+| 20851 | a page at the new title, unless it is empty or a redirect and has no | a page at the new title, unless it is empty or a redirect and has no | korpus-besar |
+| 20852 | past edit history. | past edit history. | korpus-besar |
+| 20853 | This means that you can rename a page back to where | This means that you can rename a page back to where | korpus-besar |
+| 20854 | it was just renamed from if you make a mistake, and you cannot overwrite | it was just renamed from if you make a mistake, and you cannot overwrite | korpus-besar |
+| 20855 | an existing page. | an existing page. | korpus-besar |
+| 20856 | &amp;lt;/b&amp;gt; | &amp;lt;/b&amp;gt; | korpus-besar |
+| 20857 | This can be a drastic and unexpected change for a popular page; | This can be a drastic and unexpected change for a popular page; | korpus-besar |
+| 20858 | please be sure you understand the consequences of this before | please be sure you understand the consequences of this before | korpus-besar |
+| 20859 | proceeding. | proceeding. | korpus-besar |
+| 20860 | movetalk&lt;br&gt; | movetalk&lt;br&gt; | korpus-besar |
+| 20861 | Move &amp;quot;talk&amp;quot; page as well, if applicable. | Move &amp;quot;talk&amp;quot; page as well, if applicable. | korpus-besar |
+| 20862 | movethispage&lt;br&gt; | movethispage&lt;br&gt; | korpus-besar |
+| 20863 | Move this page | Move this page | korpus-besar |
+| 20864 | mycontris&lt;br&gt; | mycontris&lt;br&gt; | korpus-besar |
+| 20865 | My contributions | My contributions | korpus-besar |
+| 20866 | mypage&lt;br&gt; | mypage&lt;br&gt; | korpus-besar |
+| 20867 | mytalk&lt;br&gt; | mytalk&lt;br&gt; | korpus-besar |
+| 20868 | navigation&lt;br&gt; | navigation&lt;br&gt; | korpus-besar |
+| 20869 | Navigation | Navigation | korpus-besar |
+| 20870 | nbytes&lt;br&gt; | nbytes&lt;br&gt; | korpus-besar |
+| 20871 | nchanges&lt;br&gt; | nchanges&lt;br&gt; | korpus-besar |
+| 20872 | newarticle&lt;br&gt; | newarticle&lt;br&gt; | korpus-besar |
+| 20873 | newarticletext&lt;br&gt; | newarticletext&lt;br&gt; | korpus-besar |
+| 20874 | To create the page, start typing in the box below | To create the page, start typing in the box below | korpus-besar |
+| 20875 | newmessages&lt;br&gt; | newmessages&lt;br&gt; | korpus-besar |
+| 20876 | newmessageslink&lt;br&gt; | newmessageslink&lt;br&gt; | korpus-besar |
+| 20877 | new messages | new messages | korpus-besar |
+| 20878 | newpage&lt;br&gt; | newpage&lt;br&gt; | korpus-besar |
+| 20879 | New page | New page | korpus-besar |
+| 20880 | newpageletter&lt;br&gt; | newpageletter&lt;br&gt; | korpus-besar |
+| 20881 | newpages&lt;br&gt; | newpages&lt;br&gt; | korpus-besar |
+| 20882 | New pages | New pages | korpus-besar |
+| 20883 | newpassword&lt;br&gt; | newpassword&lt;br&gt; | korpus-besar |
+| 20884 | New password | New password | korpus-besar |
+| 20885 | newtitle&lt;br&gt; | newtitle&lt;br&gt; | korpus-besar |
+| 20886 | To new title | To new title | korpus-besar |
+| 20887 | newusersonly&lt;br&gt; | newusersonly&lt;br&gt; | korpus-besar |
+| 20888 | (new users only) | (new users only) | korpus-besar |
+| 20889 | next&lt;br&gt; | next&lt;br&gt; | korpus-besar |
+| 20890 | nextn&lt;br&gt; | nextn&lt;br&gt; | korpus-besar |
+| 20891 | nlinks&lt;br&gt; | nlinks&lt;br&gt; | korpus-besar |
+| 20892 | noaffirmation&lt;br&gt; | noaffirmation&lt;br&gt; | korpus-besar |
+| 20893 | You must affirm that your upload does not violate | You must affirm that your upload does not violate | korpus-besar |
+| 20894 | any copyrights. | any copyrights. | korpus-besar |
+| 20895 | noarticletext&lt;br&gt; | noarticletext&lt;br&gt; | korpus-besar |
+| 20896 | (There is currently no text in this page) | (There is currently no text in this page) | korpus-besar |
+| 20897 | noblockreason&lt;br&gt; | noblockreason&lt;br&gt; | korpus-besar |
+| 20898 | You must supply a reason for the block. | You must supply a reason for the block. | korpus-besar |
+| 20899 | noconnect&lt;br&gt; | noconnect&lt;br&gt; | korpus-besar |
+| 20900 | The wiki is experiencing some technical difficulties, and cannot contact the database server. | The wiki is experiencing some technical difficulties, and cannot contact the database server. | korpus-besar |
+| 20901 | nocontribs&lt;br&gt; | nocontribs&lt;br&gt; | korpus-besar |
+| 20902 | No changes were found matching these criteria. | No changes were found matching these criteria. | korpus-besar |
+| 20903 | nocookieslogin&lt;br&gt; | nocookieslogin&lt;br&gt; | korpus-besar |
+| 20904 | Wikipedia uses cookies to log in users. | Wikipedia uses cookies to log in users. | korpus-besar |
+| 20905 | You have cookies disabled. | You have cookies disabled. | korpus-besar |
+| 20906 | Please enable them and try again. | Please enable them and try again. | korpus-besar |
+| 20907 | nocookiesnew&lt;br&gt; | nocookiesnew&lt;br&gt; | korpus-besar |
+| 20908 | The user account was created, but you are not logged in. | The user account was created, but you are not logged in. | korpus-besar |
+| 20909 | Please enable them, then log in with your new username and password. | Please enable them, then log in with your new username and password. | korpus-besar |
+| 20910 | nocreativecommons&lt;br&gt; | nocreativecommons&lt;br&gt; | korpus-besar |
+| 20911 | Creative Commons RDF metadata disabled for this server. | Creative Commons RDF metadata disabled for this server. | korpus-besar |
+| 20912 | nodb&lt;br&gt; | nodb&lt;br&gt; | korpus-besar |
+| 20913 | nodublincore&lt;br&gt; | nodublincore&lt;br&gt; | korpus-besar |
+| 20914 | Dublin Core RDF metadata disabled for this server. | Dublin Core RDF metadata disabled for this server. | korpus-besar |
+| 20915 | noemail&lt;br&gt; | noemail&lt;br&gt; | korpus-besar |
+| 20916 | noemailtext&lt;br&gt; | noemailtext&lt;br&gt; | korpus-besar |
+| 20917 | This user has not specified a valid e-mail address, | This user has not specified a valid e-mail address, | korpus-besar |
+| 20918 | or has chosen not to receive e-mail from other users. | or has chosen not to receive e-mail from other users. | korpus-besar |
+| 20919 | noemailtitle&lt;br&gt; | noemailtitle&lt;br&gt; | korpus-besar |
+| 20920 | No e-mail address | No e-mail address | korpus-besar |
+| 20921 | nogomatch&lt;br&gt; | nogomatch&lt;br&gt; | korpus-besar |
+| 20922 | No page with this exact title exists, trying full text search. | No page with this exact title exists, trying full text search. | korpus-besar |
+| 20923 | nohistory&lt;br&gt; | nohistory&lt;br&gt; | korpus-besar |
+| 20924 | There is no edit history for this page. | There is no edit history for this page. | korpus-besar |
+| 20925 | nolinkshere&lt;br&gt; | nolinkshere&lt;br&gt; | korpus-besar |
+| 20926 | No pages link to here. | No pages link to here. | korpus-besar |
+| 20927 | nolinkstoimage&lt;br&gt; | nolinkstoimage&lt;br&gt; | korpus-besar |
+| 20928 | There are no pages that link to this image. | There are no pages that link to this image. | korpus-besar |
+| 20929 | noname&lt;br&gt; | noname&lt;br&gt; | korpus-besar |
+| 20930 | You have not specified a valid user name. | You have not specified a valid user name. | korpus-besar |
+| 20931 | nonefound&lt;br&gt; | nonefound&lt;br&gt; | korpus-besar |
+| 20932 | &amp;lt;strong&amp;gt;Note&amp;lt;/strong&amp;gt;: unsuccessful searches are | &amp;lt;strong&amp;gt;Note&amp;lt;/strong&amp;gt;: unsuccessful searches are | korpus-besar |
+| 20933 | often caused by searching for common words like &amp;quot;have&amp;quot; and &amp;quot;from&amp;quot;, | often caused by searching for common words like &amp;quot;have&amp;quot; and &amp;quot;from&amp;quot;, | korpus-besar |
+| 20934 | which are not indexed, or by specifying more than one search term (only pages | which are not indexed, or by specifying more than one search term (only pages | korpus-besar |
+| 20935 | containing all of the search terms will appear in the result). | containing all of the search terms will appear in the result). | korpus-besar |
+| 20936 | nospecialpagetext&lt;br&gt; | nospecialpagetext&lt;br&gt; | korpus-besar |
+| 20937 | You have requested a special page that is not | You have requested a special page that is not | korpus-besar |
+| 20938 | recognized by the wiki. | recognized by the wiki. | korpus-besar |
+| 20939 | nosuchaction&lt;br&gt; | nosuchaction&lt;br&gt; | korpus-besar |
+| 20940 | No such action | No such action | korpus-besar |
+| 20941 | nosuchactiontext&lt;br&gt; | nosuchactiontext&lt;br&gt; | korpus-besar |
+| 20942 | The action specified by the URL is not | The action specified by the URL is not | korpus-besar |
+| 20943 | recognized by the wiki | recognized by the wiki | korpus-besar |
+| 20944 | nosuchspecialpage&lt;br&gt; | nosuchspecialpage&lt;br&gt; | korpus-besar |
+| 20945 | No such special page | No such special page | korpus-besar |
+| 20946 | nosuchuser&lt;br&gt; | nosuchuser&lt;br&gt; | korpus-besar |
+| 20947 | Check your spelling, or use the form below to create a new user account. | Check your spelling, or use the form below to create a new user account. | korpus-besar |
+| 20948 | notacceptable&lt;br&gt; | notacceptable&lt;br&gt; | korpus-besar |
+| 20949 | notanarticle&lt;br&gt; | notanarticle&lt;br&gt; | korpus-besar |
+| 20950 | Not a content page | Not a content page | korpus-besar |
+| 20951 | notargettext&lt;br&gt; | notargettext&lt;br&gt; | korpus-besar |
+| 20952 | You have not specified a target page or user | You have not specified a target page or user | korpus-besar |
+| 20953 | to perform this function on. | to perform this function on. | korpus-besar |
+| 20954 | notargettitle&lt;br&gt; | notargettitle&lt;br&gt; | korpus-besar |
+| 20955 | No target | No target | korpus-besar |
+| 20956 | note&lt;br&gt; | note&lt;br&gt; | korpus-besar |
+| 20957 | &amp;lt;strong&amp;gt;Note:&amp;lt;/strong&amp;gt; | &amp;lt;strong&amp;gt;Note:&amp;lt;/strong&amp;gt; | korpus-besar |
+| 20958 | notextmatches&lt;br&gt; | notextmatches&lt;br&gt; | korpus-besar |
+| 20959 | No page text matches | No page text matches | korpus-besar |
+| 20960 | notitlematches&lt;br&gt; | notitlematches&lt;br&gt; | korpus-besar |
+| 20961 | No page title matches | No page title matches | korpus-besar |
+| 20962 | notloggedin&lt;br&gt; | notloggedin&lt;br&gt; | korpus-besar |
+| 20963 | nowatchlist&lt;br&gt; | nowatchlist&lt;br&gt; | korpus-besar |
+| 20964 | You have no items on your watchlist. | You have no items on your watchlist. | korpus-besar |
+| 20965 | nowiki_sample&lt;br&gt; | nowiki_sample&lt;br&gt; | korpus-besar |
+| 20966 | Insert non-formatted text here | Insert non-formatted text here | korpus-besar |
+| 20967 | nowiki_tip&lt;br&gt; | nowiki_tip&lt;br&gt; | korpus-besar |
+| 20968 | Ignore wiki formatting | Ignore wiki formatting | korpus-besar |
+| 20969 | nstab-category&lt;br&gt; | nstab-category&lt;br&gt; | korpus-besar |
+| 20970 | nstab-help&lt;br&gt; | nstab-help&lt;br&gt; | korpus-besar |
+| 20971 | nstab-image&lt;br&gt; | nstab-image&lt;br&gt; | korpus-besar |
+| 20972 | nstab-main&lt;br&gt; | nstab-main&lt;br&gt; | korpus-besar |
+| 20973 | nstab-media&lt;br&gt; | nstab-media&lt;br&gt; | korpus-besar |
+| 20974 | nstab-mediawiki&lt;br&gt; | nstab-mediawiki&lt;br&gt; | korpus-besar |
+| 20975 | nstab-special&lt;br&gt; | nstab-special&lt;br&gt; | korpus-besar |
+| 20976 | nstab-template&lt;br&gt; | nstab-template&lt;br&gt; | korpus-besar |
+| 20977 | Template | Template | korpus-besar |
+| 20978 | nstab-user&lt;br&gt; | nstab-user&lt;br&gt; | korpus-besar |
+| 20979 | User page | User page | korpus-besar |
+| 20980 | nstab-wp&lt;br&gt; | nstab-wp&lt;br&gt; | korpus-besar |
+| 20981 | nviews&lt;br&gt; | nviews&lt;br&gt; | korpus-besar |
+| 20982 | ok&lt;br&gt; | ok&lt;br&gt; | korpus-besar |
+| 20983 | oldpassword&lt;br&gt; | oldpassword&lt;br&gt; | korpus-besar |
+| 20984 | Old password | Old password | korpus-besar |
+| 20985 | orig&lt;br&gt; | orig&lt;br&gt; | korpus-besar |
+| 20986 | orphans&lt;br&gt; | orphans&lt;br&gt; | korpus-besar |
+| 20987 | othercontribs&lt;br&gt; | othercontribs&lt;br&gt; | korpus-besar |
+| 20988 | otherlanguages&lt;br&gt; | otherlanguages&lt;br&gt; | korpus-besar |
+| 20989 | Other languages | Other languages | korpus-besar |
+| 20990 | pagemovedsub&lt;br&gt; | pagemovedsub&lt;br&gt; | korpus-besar |
+| 20991 | Move succeeded | Move succeeded | korpus-besar |
+| 20992 | pagemovedtext&lt;br&gt; | pagemovedtext&lt;br&gt; | korpus-besar |
+| 20993 | pagetitle&lt;br&gt; | pagetitle&lt;br&gt; | korpus-besar |
+| 20994 | passwordremindertext&lt;br&gt; | passwordremindertext&lt;br&gt; | korpus-besar |
+| 20995 | requested that we send you a new Wikipedia login password. | requested that we send you a new Wikipedia login password. | korpus-besar |
+| 20996 | You should log in and change your password now. | You should log in and change your password now. | korpus-besar |
+| 20997 | passwordremindertitle&lt;br&gt; | passwordremindertitle&lt;br&gt; | korpus-besar |
+| 20998 | Password reminder from Wikipedia | Password reminder from Wikipedia | korpus-besar |
+| 20999 | passwordsent&lt;br&gt; | passwordsent&lt;br&gt; | korpus-besar |
+| 21000 | A new password has been sent to the e-mail address | A new password has been sent to the e-mail address | korpus-besar |
+| 21001 | Please log in again after you receive it. | Please log in again after you receive it. | korpus-besar |
+| 21002 | perfcached&lt;br&gt; | perfcached&lt;br&gt; | korpus-besar |
+| 21003 | The following data is cached and may not be completely up to date: | The following data is cached and may not be completely up to date: | korpus-besar |
+| 21004 | perfdisabled&lt;br&gt; | perfdisabled&lt;br&gt; | korpus-besar |
+| 21005 | This feature has been temporarily disabled | This feature has been temporarily disabled | korpus-besar |
+| 21006 | because it slows the database down to the point that no one can use | because it slows the database down to the point that no one can use | korpus-besar |
+| 21007 | the wiki. | the wiki. | korpus-besar |
+| 21008 | perfdisabledsub&lt;br&gt; | perfdisabledsub&lt;br&gt; | korpus-besar |
+| 21009 | personaltools&lt;br&gt; | personaltools&lt;br&gt; | korpus-besar |
+| 21010 | Personal tools | Personal tools | korpus-besar |
+| 21011 | popularpages&lt;br&gt; | popularpages&lt;br&gt; | korpus-besar |
+| 21012 | Popular pages | Popular pages | korpus-besar |
+| 21013 | portal&lt;br&gt; | portal&lt;br&gt; | korpus-besar |
+| 21014 | Community portal | Community portal | korpus-besar |
+| 21015 | portal-url&lt;br&gt; | portal-url&lt;br&gt; | korpus-besar |
+| 21016 | Wikipedia:Community Portal | Wikipedia:Community Portal | korpus-besar |
+| 21017 | postcomment&lt;br&gt; | postcomment&lt;br&gt; | korpus-besar |
+| 21018 | Post a comment | Post a comment | korpus-besar |
+| 21019 | poweredby&lt;br&gt; | poweredby&lt;br&gt; | korpus-besar |
+| 21020 | mediawiki. | mediawiki. | korpus-besar |
+| 21021 | powersearch&lt;br&gt; | powersearch&lt;br&gt; | korpus-besar |
+| 21022 | powersearchtext&lt;br&gt; | powersearchtext&lt;br&gt; | korpus-besar |
+| 21023 | Search in namespaces :&amp;lt;br /&amp;gt; | Search in namespaces :&amp;lt;br /&amp;gt; | korpus-besar |
+| 21024 | preferences&lt;br&gt; | preferences&lt;br&gt; | korpus-besar |
+| 21025 | Preferences | Preferences | korpus-besar |
+| 21026 | prefs-help-userdata&lt;br&gt; | prefs-help-userdata&lt;br&gt; | korpus-besar |
+| 21027 | prefs-misc&lt;br&gt; | prefs-misc&lt;br&gt; | korpus-besar |
+| 21028 | Misc settings | Misc settings | korpus-besar |
+| 21029 | prefs-personal&lt;br&gt; | prefs-personal&lt;br&gt; | korpus-besar |
+| 21030 | User data | User data | korpus-besar |
+| 21031 | prefs-rc&lt;br&gt; | prefs-rc&lt;br&gt; | korpus-besar |
+| 21032 | Recent changes and stub display | Recent changes and stub display | korpus-besar |
+| 21033 | prefslogintext&lt;br&gt; | prefslogintext&lt;br&gt; | korpus-besar |
+| 21034 | prefsnologin&lt;br&gt; | prefsnologin&lt;br&gt; | korpus-besar |
+| 21035 | prefsnologintext&lt;br&gt; | prefsnologintext&lt;br&gt; | korpus-besar |
+| 21036 | to set user preferences. | to set user preferences. | korpus-besar |
+| 21037 | prefsreset&lt;br&gt; | prefsreset&lt;br&gt; | korpus-besar |
+| 21038 | Preferences have been reset from storage. | Preferences have been reset from storage. | korpus-besar |
+| 21039 | preview&lt;br&gt; | preview&lt;br&gt; | korpus-besar |
+| 21040 | previewconflict&lt;br&gt; | previewconflict&lt;br&gt; | korpus-besar |
+| 21041 | This preview reflects the text in the upper | This preview reflects the text in the upper | korpus-besar |
+| 21042 | text editing area as it will appear if you choose to save. | text editing area as it will appear if you choose to save. | korpus-besar |
+| 21043 | previewnote&lt;br&gt; | previewnote&lt;br&gt; | korpus-besar |
+| 21044 | Remember that this is only a preview, and has not yet been saved! | Remember that this is only a preview, and has not yet been saved! | korpus-besar |
+| 21045 | prevn&lt;br&gt; | prevn&lt;br&gt; | korpus-besar |
+| 21046 | printableversion&lt;br&gt; | printableversion&lt;br&gt; | korpus-besar |
+| 21047 | Printable version | Printable version | korpus-besar |
+| 21048 | printsubtitle&lt;br&gt; | printsubtitle&lt;br&gt; | korpus-besar |
+| 21049 | protect&lt;br&gt; | protect&lt;br&gt; | korpus-besar |
+| 21050 | protectcomment&lt;br&gt; | protectcomment&lt;br&gt; | korpus-besar |
+| 21051 | Reason for protecting | Reason for protecting | korpus-besar |
+| 21052 | protectedarticle&lt;br&gt; | protectedarticle&lt;br&gt; | korpus-besar |
+| 21053 | protectedpage&lt;br&gt; | protectedpage&lt;br&gt; | korpus-besar |
+| 21054 | Protected page | Protected page | korpus-besar |
+| 21055 | protectedpagewarning&lt;br&gt; | protectedpagewarning&lt;br&gt; | korpus-besar |
+| 21056 | WARNING: This page has been locked so that only | WARNING: This page has been locked so that only | korpus-besar |
+| 21057 | users with sysop privileges can edit it. | users with sysop privileges can edit it. | korpus-besar |
+| 21058 | Be sure you are following the | Be sure you are following the | korpus-besar |
+| 21059 | guidelines&amp;lt;/a&amp;gt;. | guidelines&amp;lt;/a&amp;gt;. | korpus-besar |
+| 21060 | protectedtext&lt;br&gt; | protectedtext&lt;br&gt; | korpus-besar |
+| 21061 | This page has been locked to prevent editing; there are | This page has been locked to prevent editing; there are | korpus-besar |
+| 21062 | a number of reasons why this may be so, please see | a number of reasons why this may be so, please see | korpus-besar |
+| 21063 | You can view and copy the source of this page: | You can view and copy the source of this page: | korpus-besar |
+| 21064 | protectlogpage&lt;br&gt; | protectlogpage&lt;br&gt; | korpus-besar |
+| 21065 | Protection_log | Protection_log | korpus-besar |
+| 21066 | protectlogtext&lt;br&gt; | protectlogtext&lt;br&gt; | korpus-besar |
+| 21067 | Below is a list of page locks/unlocks. | Below is a list of page locks/unlocks. | korpus-besar |
+| 21068 | protectpage&lt;br&gt; | protectpage&lt;br&gt; | korpus-besar |
+| 21069 | Protect page | Protect page | korpus-besar |
+| 21070 | protectreason&lt;br&gt; | protectreason&lt;br&gt; | korpus-besar |
+| 21071 | (give a reason) | (give a reason) | korpus-besar |
+| 21072 | protectsub&lt;br&gt; | protectsub&lt;br&gt; | korpus-besar |
+| 21073 | protectthispage&lt;br&gt; | protectthispage&lt;br&gt; | korpus-besar |
+| 21074 | Protect this page | Protect this page | korpus-besar |
+| 21075 | proxyblocker&lt;br&gt; | proxyblocker&lt;br&gt; | korpus-besar |
+| 21076 | Proxy blocker | Proxy blocker | korpus-besar |
+| 21077 | proxyblockreason&lt;br&gt; | proxyblockreason&lt;br&gt; | korpus-besar |
+| 21078 | Your IP address has been blocked because it is an open proxy. | Your IP address has been blocked because it is an open proxy. | korpus-besar |
+| 21079 | Please contact your Internet service provider or tech support and inform them of this serious security problem. | Please contact your Internet service provider or tech support and inform them of this serious security problem. | korpus-besar |
+| 21080 | proxyblocksuccess&lt;br&gt; | proxyblocksuccess&lt;br&gt; | korpus-besar |
+| 21081 | qbbrowse&lt;br&gt; | qbbrowse&lt;br&gt; | korpus-besar |
+| 21082 | qbedit&lt;br&gt; | qbedit&lt;br&gt; | korpus-besar |
+| 21083 | qbfind&lt;br&gt; | qbfind&lt;br&gt; | korpus-besar |
+| 21084 | qbmyoptions&lt;br&gt; | qbmyoptions&lt;br&gt; | korpus-besar |
+| 21085 | My pages | My pages | korpus-besar |
+| 21086 | qbpageinfo&lt;br&gt; | qbpageinfo&lt;br&gt; | korpus-besar |
+| 21087 | qbpageoptions&lt;br&gt; | qbpageoptions&lt;br&gt; | korpus-besar |
+| 21088 | This page | This page | korpus-besar |
+| 21089 | qbsettings&lt;br&gt; | qbsettings&lt;br&gt; | korpus-besar |
+| 21090 | Quickbar settings | Quickbar settings | korpus-besar |
+| 21091 | qbspecialpages&lt;br&gt; | qbspecialpages&lt;br&gt; | korpus-besar |
+| 21092 | Special pages | Special pages | korpus-besar |
+| 21093 | querybtn&lt;br&gt; | querybtn&lt;br&gt; | korpus-besar |
+| 21094 | Submit query | Submit query | korpus-besar |
+| 21095 | querysuccessful&lt;br&gt; | querysuccessful&lt;br&gt; | korpus-besar |
+| 21096 | Query successful | Query successful | korpus-besar |
+| 21097 | randompage&lt;br&gt; | randompage&lt;br&gt; | korpus-besar |
+| 21098 | Random page | Random page | korpus-besar |
+| 21099 | range_block_disabled&lt;br&gt; | range_block_disabled&lt;br&gt; | korpus-besar |
+| 21100 | The sysop ability to create range blocks is disabled. | The sysop ability to create range blocks is disabled. | korpus-besar |
+| 21101 | rchide&lt;br&gt; | rchide&lt;br&gt; | korpus-besar |
+| 21102 | rclinks&lt;br&gt; | rclinks&lt;br&gt; | korpus-besar |
+| 21103 | rclistfrom&lt;br&gt; | rclistfrom&lt;br&gt; | korpus-besar |
+| 21104 | rcliu&lt;br&gt; | rcliu&lt;br&gt; | korpus-besar |
+| 21105 | rcloaderr&lt;br&gt; | rcloaderr&lt;br&gt; | korpus-besar |
+| 21106 | Loading recent changes | Loading recent changes | korpus-besar |
+| 21107 | rclsub&lt;br&gt; | rclsub&lt;br&gt; | korpus-besar |
+| 21108 | rcnote&lt;br&gt; | rcnote&lt;br&gt; | korpus-besar |
+| 21109 | rcnotefrom&lt;br&gt; | rcnotefrom&lt;br&gt; | korpus-besar |
+| 21110 | readonly&lt;br&gt; | readonly&lt;br&gt; | korpus-besar |
+| 21111 | Database locked | Database locked | korpus-besar |
+| 21112 | readonlytext&lt;br&gt; | readonlytext&lt;br&gt; | korpus-besar |
+| 21113 | The database is currently locked to new | The database is currently locked to new | korpus-besar |
+| 21114 | entries and other modifications, probably for routine database maintenance, | entries and other modifications, probably for routine database maintenance, | korpus-besar |
+| 21115 | after which it will be back to normal. | after which it will be back to normal. | korpus-besar |
+| 21116 | The administrator who locked it offered this explanation: | The administrator who locked it offered this explanation: | korpus-besar |
+| 21117 | readonlywarning&lt;br&gt; | readonlywarning&lt;br&gt; | korpus-besar |
+| 21118 | WARNING: The database has been locked for maintenance, | WARNING: The database has been locked for maintenance, | korpus-besar |
+| 21119 | so you will not be able to save your edits right now. | so you will not be able to save your edits right now. | korpus-besar |
+| 21120 | You may wish to cut-n-paste | You may wish to cut-n-paste | korpus-besar |
+| 21121 | the text into a text file and save it for later. | the text into a text file and save it for later. | korpus-besar |
+| 21122 | recentchanges&lt;br&gt; | recentchanges&lt;br&gt; | korpus-besar |
+| 21123 | Recent changes | Recent changes | korpus-besar |
+| 21124 | recentchangescount&lt;br&gt; | recentchangescount&lt;br&gt; | korpus-besar |
+| 21125 | Number of titles in recent changes | Number of titles in recent changes | korpus-besar |
+| 21126 | recentchangeslinked&lt;br&gt; | recentchangeslinked&lt;br&gt; | korpus-besar |
+| 21127 | Related changes | Related changes | korpus-besar |
+| 21128 | recentchangestext&lt;br&gt; | recentchangestext&lt;br&gt; | korpus-besar |
+| 21129 | Track the most recent changes to the wiki on this page. | Track the most recent changes to the wiki on this page. | korpus-besar |
+| 21130 | redirectedfrom&lt;br&gt; | redirectedfrom&lt;br&gt; | korpus-besar |
+| 21131 | remembermypassword&lt;br&gt; | remembermypassword&lt;br&gt; | korpus-besar |
+| 21132 | Remember my password across sessions. | Remember my password across sessions. | korpus-besar |
+| 21133 | removechecked&lt;br&gt; | removechecked&lt;br&gt; | korpus-besar |
+| 21134 | Remove checked items from watchlist | Remove checked items from watchlist | korpus-besar |
+| 21135 | removedwatch&lt;br&gt; | removedwatch&lt;br&gt; | korpus-besar |
+| 21136 | Removed from watchlist | Removed from watchlist | korpus-besar |
+| 21137 | removedwatchtext&lt;br&gt; | removedwatchtext&lt;br&gt; | korpus-besar |
+| 21138 | removingchecked&lt;br&gt; | removingchecked&lt;br&gt; | korpus-besar |
+| 21139 | Removing requested items from watchlist. | Removing requested items from watchlist. | korpus-besar |
+| 21140 | resetprefs&lt;br&gt; | resetprefs&lt;br&gt; | korpus-besar |
+| 21141 | Reset preferences | Reset preferences | korpus-besar |
+| 21142 | restorelink&lt;br&gt; | restorelink&lt;br&gt; | korpus-besar |
+| 21143 | resultsperpage&lt;br&gt; | resultsperpage&lt;br&gt; | korpus-besar |
+| 21144 | Hits to show per page | Hits to show per page | korpus-besar |
+| 21145 | retrievedfrom&lt;br&gt; | retrievedfrom&lt;br&gt; | korpus-besar |
+| 21146 | returnto&lt;br&gt; | returnto&lt;br&gt; | korpus-besar |
+| 21147 | retypenew&lt;br&gt; | retypenew&lt;br&gt; | korpus-besar |
+| 21148 | Retype new password | Retype new password | korpus-besar |
+| 21149 | reupload&lt;br&gt; | reupload&lt;br&gt; | korpus-besar |
+| 21150 | Re-upload | Re-upload | korpus-besar |
+| 21151 | reuploaddesc&lt;br&gt; | reuploaddesc&lt;br&gt; | korpus-besar |
+| 21152 | Return to the upload form. | Return to the upload form. | korpus-besar |
+| 21153 | reverted&lt;br&gt; | reverted&lt;br&gt; | korpus-besar |
+| 21154 | Reverted to earlier revision | Reverted to earlier revision | korpus-besar |
+| 21155 | revertimg&lt;br&gt; | revertimg&lt;br&gt; | korpus-besar |
+| 21156 | revertpage&lt;br&gt; | revertpage&lt;br&gt; | korpus-besar |
+| 21157 | revhistory&lt;br&gt; | revhistory&lt;br&gt; | korpus-besar |
+| 21158 | Revision history | Revision history | korpus-besar |
+| 21159 | revisionasof&lt;br&gt; | revisionasof&lt;br&gt; | korpus-besar |
+| 21160 | revnotfound&lt;br&gt; | revnotfound&lt;br&gt; | korpus-besar |
+| 21161 | Revision not found | Revision not found | korpus-besar |
+| 21162 | revnotfoundtext&lt;br&gt; | revnotfoundtext&lt;br&gt; | korpus-besar |
+| 21163 | The old revision of the page you asked for could not be found. | The old revision of the page you asked for could not be found. | korpus-besar |
+| 21164 | Please check the URL you used to access this page. | Please check the URL you used to access this page. | korpus-besar |
+| 21165 | rfcurl&lt;br&gt; | rfcurl&lt;br&gt; | korpus-besar |
+| 21166 | rights&lt;br&gt; | rights&lt;br&gt; | korpus-besar |
+| 21167 | rollback&lt;br&gt; | rollback&lt;br&gt; | korpus-besar |
+| 21168 | Roll back edits | Roll back edits | korpus-besar |
+| 21169 | rollback_short&lt;br&gt; | rollback_short&lt;br&gt; | korpus-besar |
+| 21170 | Rollback | Rollback | korpus-besar |
+| 21171 | rollbackfailed&lt;br&gt; | rollbackfailed&lt;br&gt; | korpus-besar |
+| 21172 | Rollback failed | Rollback failed | korpus-besar |
+| 21173 | rollbacklink&lt;br&gt; | rollbacklink&lt;br&gt; | korpus-besar |
+| 21174 | rows&lt;br&gt; | rows&lt;br&gt; | korpus-besar |
+| 21175 | savearticle&lt;br&gt; | savearticle&lt;br&gt; | korpus-besar |
+| 21176 | Save page | Save page | korpus-besar |
+| 21177 | savedprefs&lt;br&gt; | savedprefs&lt;br&gt; | korpus-besar |
+| 21178 | Your preferences have been saved. | Your preferences have been saved. | korpus-besar |
+| 21179 | savefile&lt;br&gt; | savefile&lt;br&gt; | korpus-besar |
+| 21180 | Save file | Save file | korpus-besar |
+| 21181 | saveprefs&lt;br&gt; | saveprefs&lt;br&gt; | korpus-besar |
+| 21182 | Save preferences | Save preferences | korpus-besar |
+| 21183 | search&lt;br&gt; | search&lt;br&gt; | korpus-besar |
+| 21184 | searchdisabled&lt;br&gt; | searchdisabled&lt;br&gt; | korpus-besar |
+| 21185 | &amp;lt;p&amp;gt;Sorry! | &amp;lt;p&amp;gt;Sorry! | korpus-besar |
+| 21186 | Full text search has been disabled temporarily, for performance reasons. | Full text search has been disabled temporarily, for performance reasons. | korpus-besar |
+| 21187 | In the meantime, you can use the Google search below, which may be out of date. | In the meantime, you can use the Google search below, which may be out of date. | korpus-besar |
+| 21188 | &amp;lt;/p&amp;gt; | &amp;lt;/p&amp;gt; | korpus-besar |
+| 21189 | searchhelppage&lt;br&gt; | searchhelppage&lt;br&gt; | korpus-besar |
+| 21190 | Wikipedia:Searching | Wikipedia:Searching | korpus-besar |
+| 21191 | searchingwikipedia&lt;br&gt; | searchingwikipedia&lt;br&gt; | korpus-besar |
+| 21192 | Searching Wikipedia | Searching Wikipedia | korpus-besar |
+| 21193 | searchquery&lt;br&gt; | searchquery&lt;br&gt; | korpus-besar |
+| 21194 | searchresults&lt;br&gt; | searchresults&lt;br&gt; | korpus-besar |
+| 21195 | Search results | Search results | korpus-besar |
+| 21196 | searchresultshead&lt;br&gt; | searchresultshead&lt;br&gt; | korpus-besar |
+| 21197 | Search result settings | Search result settings | korpus-besar |
+| 21198 | searchresulttext&lt;br&gt; | searchresulttext&lt;br&gt; | korpus-besar |
+| 21199 | sectionedit&lt;br&gt; | sectionedit&lt;br&gt; | korpus-besar |
+| 21200 | (section) | (section) | korpus-besar |
+| 21201 | selectnewerversionfordiff&lt;br&gt; | selectnewerversionfordiff&lt;br&gt; | korpus-besar |
+| 21202 | Select a newer version for comparison | Select a newer version for comparison | korpus-besar |
+| 21203 | selectolderversionfordiff&lt;br&gt; | selectolderversionfordiff&lt;br&gt; | korpus-besar |
+| 21204 | Select an older version for comparison | Select an older version for comparison | korpus-besar |
+| 21205 | selectonly&lt;br&gt; | selectonly&lt;br&gt; | korpus-besar |
+| 21206 | Only read-only queries are allowed. | Only read-only queries are allowed. | korpus-besar |
+| 21207 | selflinks&lt;br&gt; | selflinks&lt;br&gt; | korpus-besar |
+| 21208 | Pages with Self Links | Pages with Self Links | korpus-besar |
+| 21209 | selflinkstext&lt;br&gt; | selflinkstext&lt;br&gt; | korpus-besar |
+| 21210 | The following pages contain a link to themselves, which they should not. | The following pages contain a link to themselves, which they should not. | korpus-besar |
+| 21211 | seriousxhtmlerrors&lt;br&gt; | seriousxhtmlerrors&lt;br&gt; | korpus-besar |
+| 21212 | There were serious xhtml markup errors detected by tidy. | There were serious xhtml markup errors detected by tidy. | korpus-besar |
+| 21213 | servertime&lt;br&gt; | servertime&lt;br&gt; | korpus-besar |
+| 21214 | Server time is now | Server time is now | korpus-besar |
+| 21215 | set_rights_fail&lt;br&gt; | set_rights_fail&lt;br&gt; | korpus-besar |
+| 21216 | set_user_rights&lt;br&gt; | set_user_rights&lt;br&gt; | korpus-besar |
+| 21217 | Set user rights | Set user rights | korpus-besar |
+| 21218 | setbureaucratflag&lt;br&gt; | setbureaucratflag&lt;br&gt; | korpus-besar |
+| 21219 | Set bureaucrat flag | Set bureaucrat flag | korpus-besar |
+| 21220 | shortpages&lt;br&gt; | shortpages&lt;br&gt; | korpus-besar |
+| 21221 | Short pages | Short pages | korpus-besar |
+| 21222 | show&lt;br&gt; | show&lt;br&gt; | korpus-besar |
+| 21223 | showhideminor&lt;br&gt; | showhideminor&lt;br&gt; | korpus-besar |
+| 21224 | showingresults&lt;br&gt; | showingresults&lt;br&gt; | korpus-besar |
+| 21225 | showingresultsnum&lt;br&gt; | showingresultsnum&lt;br&gt; | korpus-besar |
+| 21226 | showlast&lt;br&gt; | showlast&lt;br&gt; | korpus-besar |
+| 21227 | showpreview&lt;br&gt; | showpreview&lt;br&gt; | korpus-besar |
+| 21228 | Show preview | Show preview | korpus-besar |
+| 21229 | showtoc&lt;br&gt; | showtoc&lt;br&gt; | korpus-besar |
+| 21230 | sig_tip&lt;br&gt; | sig_tip&lt;br&gt; | korpus-besar |
+| 21231 | Your signature with timestamp | Your signature with timestamp | korpus-besar |
+| 21232 | sitestats&lt;br&gt; | sitestats&lt;br&gt; | korpus-besar |
+| 21233 | Site statistics | Site statistics | korpus-besar |
+| 21234 | sitestatstext&lt;br&gt; | sitestatstext&lt;br&gt; | korpus-besar |
+| 21235 | This includes &amp;quot;talk&amp;quot; pages, pages about Wikipedia, minimal &amp;quot;stub&amp;quot; | This includes &amp;quot;talk&amp;quot; pages, pages about Wikipedia, minimal &amp;quot;stub&amp;quot; | korpus-besar |
+| 21236 | content pages. | content pages. | korpus-besar |
+| 21237 | since the wiki was setup. | since the wiki was setup. | korpus-besar |
+| 21238 | sitesubtitle&lt;br&gt; | sitesubtitle&lt;br&gt; | korpus-besar |
+| 21239 | The Free Encyclopedia | The Free Encyclopedia | korpus-besar |
+| 21240 | sitesupport&lt;br&gt; | sitesupport&lt;br&gt; | korpus-besar |
+| 21241 | Donations | Donations | korpus-besar |
+| 21242 | sitetitle&lt;br&gt; | sitetitle&lt;br&gt; | korpus-besar |
+| 21243 | Wikipedia | Wikipedia | korpus-besar |
+| 21244 | siteuser&lt;br&gt; | siteuser&lt;br&gt; | korpus-besar |
+| 21245 | siteusers&lt;br&gt; | siteusers&lt;br&gt; | korpus-besar |
+| 21246 | skin&lt;br&gt; | skin&lt;br&gt; | korpus-besar |
+| 21247 | spamprotectiontext&lt;br&gt; | spamprotectiontext&lt;br&gt; | korpus-besar |
+| 21248 | The page you wanted to save was blocked by the spam filter. | The page you wanted to save was blocked by the spam filter. | korpus-besar |
+| 21249 | This is probably caused by a link to an external site. | This is probably caused by a link to an external site. | korpus-besar |
+| 21250 | You might want to check the following regular expression for patterns that are currently blocked: | You might want to check the following regular expression for patterns that are currently blocked: | korpus-besar |
+| 21251 | spamprotectiontitle&lt;br&gt; | spamprotectiontitle&lt;br&gt; | korpus-besar |
+| 21252 | Spam protection filter | Spam protection filter | korpus-besar |
+| 21253 | specialpage&lt;br&gt; | specialpage&lt;br&gt; | korpus-besar |
+| 21254 | Special Page | Special Page | korpus-besar |
+| 21255 | specialpages&lt;br&gt; | specialpages&lt;br&gt; | korpus-besar |
+| 21256 | spheading&lt;br&gt; | spheading&lt;br&gt; | korpus-besar |
+| 21257 | Special pages for all users | Special pages for all users | korpus-besar |
+| 21258 | sqlislogged&lt;br&gt; | sqlislogged&lt;br&gt; | korpus-besar |
+| 21259 | Please note that all queries are logged. | Please note that all queries are logged. | korpus-besar |
+| 21260 | sqlquery&lt;br&gt; | sqlquery&lt;br&gt; | korpus-besar |
+| 21261 | Enter query | Enter query | korpus-besar |
+| 21262 | statistics&lt;br&gt; | statistics&lt;br&gt; | korpus-besar |
+| 21263 | Statistics | Statistics | korpus-besar |
+| 21264 | storedversion&lt;br&gt; | storedversion&lt;br&gt; | korpus-besar |
+| 21265 | Stored version | Stored version | korpus-besar |
+| 21266 | stubthreshold&lt;br&gt; | stubthreshold&lt;br&gt; | korpus-besar |
+| 21267 | Threshold for stub display | Threshold for stub display | korpus-besar |
+| 21268 | subcategories&lt;br&gt; | subcategories&lt;br&gt; | korpus-besar |
+| 21269 | Subcategories | Subcategories | korpus-besar |
+| 21270 | subject&lt;br&gt; | subject&lt;br&gt; | korpus-besar |
+| 21271 | Subject/headline | Subject/headline | korpus-besar |
+| 21272 | subjectpage&lt;br&gt; | subjectpage&lt;br&gt; | korpus-besar |
+| 21273 | View subject | View subject | korpus-besar |
+| 21274 | successfulupload&lt;br&gt; | successfulupload&lt;br&gt; | korpus-besar |
+| 21275 | Successful upload | Successful upload | korpus-besar |
+| 21276 | summary&lt;br&gt; | summary&lt;br&gt; | korpus-besar |
+| 21277 | sysopspheading&lt;br&gt; | sysopspheading&lt;br&gt; | korpus-besar |
+| 21278 | For sysop use only | For sysop use only | korpus-besar |
+| 21279 | sysoptext&lt;br&gt; | sysoptext&lt;br&gt; | korpus-besar |
+| 21280 | performed by users with &amp;quot;sysop&amp;quot; status. | performed by users with &amp;quot;sysop&amp;quot; status. | korpus-besar |
+| 21281 | sysoptitle&lt;br&gt; | sysoptitle&lt;br&gt; | korpus-besar |
+| 21282 | Sysop access required | Sysop access required | korpus-besar |
+| 21283 | tableform&lt;br&gt; | tableform&lt;br&gt; | korpus-besar |
+| 21284 | talk&lt;br&gt; | talk&lt;br&gt; | korpus-besar |
+| 21285 | Discussion | Discussion | korpus-besar |
+| 21286 | talkexists&lt;br&gt; | talkexists&lt;br&gt; | korpus-besar |
+| 21287 | The page itself was moved successfully, but the | The page itself was moved successfully, but the | korpus-besar |
+| 21288 | talk page could not be moved because one already exists at the new | talk page could not be moved because one already exists at the new | korpus-besar |
+| 21289 | Please merge them manually. | Please merge them manually. | korpus-besar |
+| 21290 | talkpage&lt;br&gt; | talkpage&lt;br&gt; | korpus-besar |
+| 21291 | Discuss this page | Discuss this page | korpus-besar |
+| 21292 | talkpagemoved&lt;br&gt; | talkpagemoved&lt;br&gt; | korpus-besar |
+| 21293 | The corresponding talk page was also moved. | The corresponding talk page was also moved. | korpus-besar |
+| 21294 | talkpagenotmoved&lt;br&gt; | talkpagenotmoved&lt;br&gt; | korpus-besar |
+| 21295 | The corresponding talk page was &amp;lt;strong&amp;gt;not&amp;lt;/strong&amp;gt; moved. | The corresponding talk page was &amp;lt;strong&amp;gt;not&amp;lt;/strong&amp;gt; moved. | korpus-besar |
+| 21296 | talkpagetext&lt;br&gt; | talkpagetext&lt;br&gt; | korpus-besar |
+| 21297 | -- MediaWiki:talkpagetext --&amp;gt; | -- MediaWiki:talkpagetext --&amp;gt; | korpus-besar |
+| 21298 | textboxsize&lt;br&gt; | textboxsize&lt;br&gt; | korpus-besar |
+| 21299 | Textbox dimensions | Textbox dimensions | korpus-besar |
+| 21300 | textmatches&lt;br&gt; | textmatches&lt;br&gt; | korpus-besar |
+| 21301 | Page text matches | Page text matches | korpus-besar |
+| 21302 | thisisdeleted&lt;br&gt; | thisisdeleted&lt;br&gt; | korpus-besar |
+| 21303 | thumbnail-more&lt;br&gt; | thumbnail-more&lt;br&gt; | korpus-besar |
+| 21304 | timezoneoffset&lt;br&gt; | timezoneoffset&lt;br&gt; | korpus-besar |
+| 21305 | timezonetext&lt;br&gt; | timezonetext&lt;br&gt; | korpus-besar |
+| 21306 | Enter number of hours your local time differs | Enter number of hours your local time differs | korpus-besar |
+| 21307 | from server time (UTC). | from server time (UTC). | korpus-besar |
+| 21308 | titlematches&lt;br&gt; | titlematches&lt;br&gt; | korpus-besar |
+| 21309 | Article title matches | Article title matches | korpus-besar |
+| 21310 | toc&lt;br&gt; | toc&lt;br&gt; | korpus-besar |
+| 21311 | Table of contents | Table of contents | korpus-besar |
+| 21312 | toolbox&lt;br&gt; | toolbox&lt;br&gt; | korpus-besar |
+| 21313 | tooltip-addsection&lt;br&gt; | tooltip-addsection&lt;br&gt; | korpus-besar |
+| 21314 | Add a comment to this page. | Add a comment to this page. | korpus-besar |
+| 21315 | tooltip-anontalk&lt;br&gt; | tooltip-anontalk&lt;br&gt; | korpus-besar |
+| 21316 | tooltip-anonuserpage&lt;br&gt; | tooltip-anonuserpage&lt;br&gt; | korpus-besar |
+| 21317 | tooltip-article&lt;br&gt; | tooltip-article&lt;br&gt; | korpus-besar |
+| 21318 | tooltip-atom&lt;br&gt; | tooltip-atom&lt;br&gt; | korpus-besar |
+| 21319 | Atom feed for this page | Atom feed for this page | korpus-besar |
+| 21320 | tooltip-compareselectedversions&lt;br&gt; | tooltip-compareselectedversions&lt;br&gt; | korpus-besar |
+| 21321 | See the differences between the two selected versions of this page. | See the differences between the two selected versions of this page. | korpus-besar |
+| 21322 | tooltip-contributions&lt;br&gt; | tooltip-contributions&lt;br&gt; | korpus-besar |
+| 21323 | View the list of contributions of this user | View the list of contributions of this user | korpus-besar |
+| 21324 | tooltip-currentevents&lt;br&gt; | tooltip-currentevents&lt;br&gt; | korpus-besar |
+| 21325 | Find background information on current events | Find background information on current events | korpus-besar |
+| 21326 | tooltip-delete&lt;br&gt; | tooltip-delete&lt;br&gt; | korpus-besar |
+| 21327 | tooltip-edit&lt;br&gt; | tooltip-edit&lt;br&gt; | korpus-besar |
+| 21328 | You can edit this page. | You can edit this page. | korpus-besar |
+| 21329 | Please use the preview button before saving. | Please use the preview button before saving. | korpus-besar |
+| 21330 | tooltip-emailuser&lt;br&gt; | tooltip-emailuser&lt;br&gt; | korpus-besar |
+| 21331 | Send a mail to this user | Send a mail to this user | korpus-besar |
+| 21332 | tooltip-help&lt;br&gt; | tooltip-help&lt;br&gt; | korpus-besar |
+| 21333 | The place to find out. | The place to find out. | korpus-besar |
+| 21334 | tooltip-history&lt;br&gt; | tooltip-history&lt;br&gt; | korpus-besar |
+| 21335 | tooltip-login&lt;br&gt; | tooltip-login&lt;br&gt; | korpus-besar |
+| 21336 | You are encouraged to log in, it is not mandatory however. | You are encouraged to log in, it is not mandatory however. | korpus-besar |
+| 21337 | tooltip-logout&lt;br&gt; | tooltip-logout&lt;br&gt; | korpus-besar |
+| 21338 | tooltip-mainpage&lt;br&gt; | tooltip-mainpage&lt;br&gt; | korpus-besar |
+| 21339 | tooltip-minoredit&lt;br&gt; | tooltip-minoredit&lt;br&gt; | korpus-besar |
+| 21340 | tooltip-move&lt;br&gt; | tooltip-move&lt;br&gt; | korpus-besar |
+| 21341 | tooltip-mycontris&lt;br&gt; | tooltip-mycontris&lt;br&gt; | korpus-besar |
+| 21342 | tooltip-mytalk&lt;br&gt; | tooltip-mytalk&lt;br&gt; | korpus-besar |
+| 21343 | tooltip-nomove&lt;br&gt; | tooltip-nomove&lt;br&gt; | korpus-besar |
+| 21344 | tooltip-portal&lt;br&gt; | tooltip-portal&lt;br&gt; | korpus-besar |
+| 21345 | About the project, what you can do, where to find things | About the project, what you can do, where to find things | korpus-besar |
+| 21346 | tooltip-preferences&lt;br&gt; | tooltip-preferences&lt;br&gt; | korpus-besar |
+| 21347 | My preferences | My preferences | korpus-besar |
+| 21348 | tooltip-preview&lt;br&gt; | tooltip-preview&lt;br&gt; | korpus-besar |
+| 21349 | Preview your changes, please use this before saving! | Preview your changes, please use this before saving! | korpus-besar |
+| 21350 | tooltip-protect&lt;br&gt; | tooltip-protect&lt;br&gt; | korpus-besar |
+| 21351 | tooltip-randompage&lt;br&gt; | tooltip-randompage&lt;br&gt; | korpus-besar |
+| 21352 | tooltip-recentchanges&lt;br&gt; | tooltip-recentchanges&lt;br&gt; | korpus-besar |
+| 21353 | The list of recent changes in the wiki. | The list of recent changes in the wiki. | korpus-besar |
+| 21354 | tooltip-recentchangeslinked&lt;br&gt; | tooltip-recentchangeslinked&lt;br&gt; | korpus-besar |
+| 21355 | tooltip-rss&lt;br&gt; | tooltip-rss&lt;br&gt; | korpus-besar |
+| 21356 | RSS feed for this page | RSS feed for this page | korpus-besar |
+| 21357 | tooltip-save&lt;br&gt; | tooltip-save&lt;br&gt; | korpus-besar |
+| 21358 | tooltip-search&lt;br&gt; | tooltip-search&lt;br&gt; | korpus-besar |
+| 21359 | tooltip-sitesupport&lt;br&gt; | tooltip-sitesupport&lt;br&gt; | korpus-besar |
+| 21360 | Support Wikipedia | Support Wikipedia | korpus-besar |
+| 21361 | tooltip-specialpage&lt;br&gt; | tooltip-specialpage&lt;br&gt; | korpus-besar |
+| 21362 | tooltip-specialpages&lt;br&gt; | tooltip-specialpages&lt;br&gt; | korpus-besar |
+| 21363 | tooltip-talk&lt;br&gt; | tooltip-talk&lt;br&gt; | korpus-besar |
+| 21364 | tooltip-undelete&lt;br&gt; | tooltip-undelete&lt;br&gt; | korpus-besar |
+| 21365 | tooltip-unwatch&lt;br&gt; | tooltip-unwatch&lt;br&gt; | korpus-besar |
+| 21366 | tooltip-upload&lt;br&gt; | tooltip-upload&lt;br&gt; | korpus-besar |
+| 21367 | tooltip-userpage&lt;br&gt; | tooltip-userpage&lt;br&gt; | korpus-besar |
+| 21368 | tooltip-viewsource&lt;br&gt; | tooltip-viewsource&lt;br&gt; | korpus-besar |
+| 21369 | This page is protected. | This page is protected. | korpus-besar |
+| 21370 | tooltip-watch&lt;br&gt; | tooltip-watch&lt;br&gt; | korpus-besar |
+| 21371 | tooltip-watchlist&lt;br&gt; | tooltip-watchlist&lt;br&gt; | korpus-besar |
+| 21372 | tooltip-whatlinkshere&lt;br&gt; | tooltip-whatlinkshere&lt;br&gt; | korpus-besar |
+| 21373 | uclinks&lt;br&gt; | uclinks&lt;br&gt; | korpus-besar |
+| 21374 | ucnote&lt;br&gt; | ucnote&lt;br&gt; | korpus-besar |
+| 21375 | uctop&lt;br&gt; | uctop&lt;br&gt; | korpus-besar |
+| 21376 | unblockip&lt;br&gt; | unblockip&lt;br&gt; | korpus-besar |
+| 21377 | Unblock user | Unblock user | korpus-besar |
+| 21378 | unblockiptext&lt;br&gt; | unblockiptext&lt;br&gt; | korpus-besar |
+| 21379 | Use the form below to restore write access | Use the form below to restore write access | korpus-besar |
+| 21380 | to a previously blocked IP address or username. | to a previously blocked IP address or username. | korpus-besar |
+| 21381 | unblocklink&lt;br&gt; | unblocklink&lt;br&gt; | korpus-besar |
+| 21382 | unblocklogentry&lt;br&gt; | unblocklogentry&lt;br&gt; | korpus-besar |
+| 21383 | undelete&lt;br&gt; | undelete&lt;br&gt; | korpus-besar |
+| 21384 | Restore deleted page | Restore deleted page | korpus-besar |
+| 21385 | undelete_short&lt;br&gt; | undelete_short&lt;br&gt; | korpus-besar |
+| 21386 | Undelete | Undelete | korpus-besar |
+| 21387 | undeletearticle&lt;br&gt; | undeletearticle&lt;br&gt; | korpus-besar |
+| 21388 | undeletebtn&lt;br&gt; | undeletebtn&lt;br&gt; | korpus-besar |
+| 21389 | Restore! | Restore! | korpus-besar |
+| 21390 | undeletedarticle&lt;br&gt; | undeletedarticle&lt;br&gt; | korpus-besar |
+| 21391 | undeletedtext&lt;br&gt; | undeletedtext&lt;br&gt; | korpus-besar |
+| 21392 | undeletehistory&lt;br&gt; | undeletehistory&lt;br&gt; | korpus-besar |
+| 21393 | If you restore the page, all revisions will be restored to the history. | If you restore the page, all revisions will be restored to the history. | korpus-besar |
+| 21394 | If a new page with the same name has been created since the deletion, the restored | If a new page with the same name has been created since the deletion, the restored | korpus-besar |
+| 21395 | revisions will appear in the prior history, and the current revision of the live page | revisions will appear in the prior history, and the current revision of the live page | korpus-besar |
+| 21396 | will not be automatically replaced. | will not be automatically replaced. | korpus-besar |
+| 21397 | undeletepage&lt;br&gt; | undeletepage&lt;br&gt; | korpus-besar |
+| 21398 | View and restore deleted pages | View and restore deleted pages | korpus-besar |
+| 21399 | undeletepagetext&lt;br&gt; | undeletepagetext&lt;br&gt; | korpus-besar |
+| 21400 | The following pages have been deleted but are still in the archive and | The following pages have been deleted but are still in the archive and | korpus-besar |
+| 21401 | can be restored. | can be restored. | korpus-besar |
+| 21402 | The archive may be periodically cleaned out. | The archive may be periodically cleaned out. | korpus-besar |
+| 21403 | undeleterevision&lt;br&gt; | undeleterevision&lt;br&gt; | korpus-besar |
+| 21404 | undeleterevisions&lt;br&gt; | undeleterevisions&lt;br&gt; | korpus-besar |
+| 21405 | unexpected&lt;br&gt; | unexpected&lt;br&gt; | korpus-besar |
+| 21406 | unlockbtn&lt;br&gt; | unlockbtn&lt;br&gt; | korpus-besar |
+| 21407 | Unlock database | Unlock database | korpus-besar |
+| 21408 | unlockconfirm&lt;br&gt; | unlockconfirm&lt;br&gt; | korpus-besar |
+| 21409 | Yes, I really want to unlock the database. | Yes, I really want to unlock the database. | korpus-besar |
+| 21410 | unlockdb&lt;br&gt; | unlockdb&lt;br&gt; | korpus-besar |
+| 21411 | unlockdbsuccesssub&lt;br&gt; | unlockdbsuccesssub&lt;br&gt; | korpus-besar |
+| 21412 | Database lock removed | Database lock removed | korpus-besar |
+| 21413 | unlockdbsuccesstext&lt;br&gt; | unlockdbsuccesstext&lt;br&gt; | korpus-besar |
+| 21414 | The database has been unlocked. | The database has been unlocked. | korpus-besar |
+| 21415 | unlockdbtext&lt;br&gt; | unlockdbtext&lt;br&gt; | korpus-besar |
+| 21416 | Unlocking the database will restore the ability of all | Unlocking the database will restore the ability of all | korpus-besar |
+| 21417 | Please confirm that this is what you intend to do. | Please confirm that this is what you intend to do. | korpus-besar |
+| 21418 | unprotect&lt;br&gt; | unprotect&lt;br&gt; | korpus-besar |
+| 21419 | Unprotect | Unprotect | korpus-besar |
+| 21420 | unprotectcomment&lt;br&gt; | unprotectcomment&lt;br&gt; | korpus-besar |
+| 21421 | Reason for unprotecting | Reason for unprotecting | korpus-besar |
+| 21422 | unprotectedarticle&lt;br&gt; | unprotectedarticle&lt;br&gt; | korpus-besar |
+| 21423 | unprotectsub&lt;br&gt; | unprotectsub&lt;br&gt; | korpus-besar |
+| 21424 | unprotectthispage&lt;br&gt; | unprotectthispage&lt;br&gt; | korpus-besar |
+| 21425 | Unprotect this page | Unprotect this page | korpus-besar |
+| 21426 | unusedimages&lt;br&gt; | unusedimages&lt;br&gt; | korpus-besar |
+| 21427 | Unused images | Unused images | korpus-besar |
+| 21428 | unusedimagestext&lt;br&gt; | unusedimagestext&lt;br&gt; | korpus-besar |
+| 21429 | &amp;lt;p&amp;gt;Please note that other web sites may link to an image with | &amp;lt;p&amp;gt;Please note that other web sites may link to an image with | korpus-besar |
+| 21430 | a direct URL, and so may still be listed here despite being | a direct URL, and so may still be listed here despite being | korpus-besar |
+| 21431 | in active use. | in active use. | korpus-besar |
+| 21432 | unwatch&lt;br&gt; | unwatch&lt;br&gt; | korpus-besar |
+| 21433 | unwatchthispage&lt;br&gt; | unwatchthispage&lt;br&gt; | korpus-besar |
+| 21434 | Stop watching | Stop watching | korpus-besar |
+| 21435 | updated&lt;br&gt; | updated&lt;br&gt; | korpus-besar |
+| 21436 | (Updated) | (Updated) | korpus-besar |
+| 21437 | upload&lt;br&gt; | upload&lt;br&gt; | korpus-besar |
+| 21438 | Upload file | Upload file | korpus-besar |
+| 21439 | uploadbtn&lt;br&gt; | uploadbtn&lt;br&gt; | korpus-besar |
+| 21440 | uploaddisabled&lt;br&gt; | uploaddisabled&lt;br&gt; | korpus-besar |
+| 21441 | Sorry, uploading is disabled. | Sorry, uploading is disabled. | korpus-besar |
+| 21442 | uploadedfiles&lt;br&gt; | uploadedfiles&lt;br&gt; | korpus-besar |
+| 21443 | Uploaded files | Uploaded files | korpus-besar |
+| 21444 | uploadedimage&lt;br&gt; | uploadedimage&lt;br&gt; | korpus-besar |
+| 21445 | uploaderror&lt;br&gt; | uploaderror&lt;br&gt; | korpus-besar |
+| 21446 | Upload error | Upload error | korpus-besar |
+| 21447 | uploadfile&lt;br&gt; | uploadfile&lt;br&gt; | korpus-besar |
+| 21448 | Upload images, sounds, documents etc. | Upload images, sounds, documents etc. | korpus-besar |
+| 21449 | uploadlink&lt;br&gt; | uploadlink&lt;br&gt; | korpus-besar |
+| 21450 | Upload images | Upload images | korpus-besar |
+| 21451 | uploadlog&lt;br&gt; | uploadlog&lt;br&gt; | korpus-besar |
+| 21452 | upload log | upload log | korpus-besar |
+| 21453 | uploadlogpage&lt;br&gt; | uploadlogpage&lt;br&gt; | korpus-besar |
+| 21454 | Upload_log | Upload_log | korpus-besar |
+| 21455 | uploadlogpagetext&lt;br&gt; | uploadlogpagetext&lt;br&gt; | korpus-besar |
+| 21456 | Below is a list of the most recent file uploads. | Below is a list of the most recent file uploads. | korpus-besar |
+| 21457 | uploadnologin&lt;br&gt; | uploadnologin&lt;br&gt; | korpus-besar |
+| 21458 | uploadnologintext&lt;br&gt; | uploadnologintext&lt;br&gt; | korpus-besar |
+| 21459 | to upload files. | to upload files. | korpus-besar |
+| 21460 | uploadtext&lt;br&gt; | uploadtext&lt;br&gt; | korpus-besar |
+| 21461 | &amp;lt;strong&amp;gt;STOP! | &amp;lt;strong&amp;gt;STOP! | korpus-besar |
+| 21462 | &amp;lt;/strong&amp;gt; Before you upload here, | &amp;lt;/strong&amp;gt; Before you upload here, | korpus-besar |
+| 21463 | &amp;lt;p&amp;gt;If a file with the name you are specifying already | &amp;lt;p&amp;gt;If a file with the name you are specifying already | korpus-besar |
+| 21464 | to first check if such a file exists. | to first check if such a file exists. | korpus-besar |
+| 21465 | &amp;lt;p&amp;gt;To view or search previously uploaded images, | &amp;lt;p&amp;gt;To view or search previously uploaded images, | korpus-besar |
+| 21466 | &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Use the form below to upload new image files for use in | &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Use the form below to upload new image files for use in | korpus-besar |
+| 21467 | illustrating your pages. | illustrating your pages. | korpus-besar |
+| 21468 | On most browsers, you will see a &amp;quot;Browse. | On most browsers, you will see a &amp;quot;Browse. | korpus-besar |
+| 21469 | &amp;quot; button, which will | &amp;quot; button, which will | korpus-besar |
+| 21470 | Choosing a file will fill the name of that file into the text | Choosing a file will fill the name of that file into the text | korpus-besar |
+| 21471 | field next to the button. | field next to the button. | korpus-besar |
+| 21472 | You must also check the box affirming that you are not | You must also check the box affirming that you are not | korpus-besar |
+| 21473 | violating any copyrights by uploading the file. | violating any copyrights by uploading the file. | korpus-besar |
+| 21474 | Press the &amp;quot;Upload&amp;quot; button to finish the upload. | Press the &amp;quot;Upload&amp;quot; button to finish the upload. | korpus-besar |
+| 21475 | This may take some time if you have a slow internet connection. | This may take some time if you have a slow internet connection. | korpus-besar |
+| 21476 | &amp;lt;p&amp;gt;The preferred formats are JPEG for photographic images, PNG | &amp;lt;p&amp;gt;The preferred formats are JPEG for photographic images, PNG | korpus-besar |
+| 21477 | for drawings and other iconic images, and OGG for sounds. | for drawings and other iconic images, and OGG for sounds. | korpus-besar |
+| 21478 | Please name your files descriptively to avoid confusion. | Please name your files descriptively to avoid confusion. | korpus-besar |
+| 21479 | To include the image in a page, use a link in the form | To include the image in a page, use a link in the form | korpus-besar |
+| 21480 | &amp;lt;p&amp;gt;Please note that as with wiki pages, others may edit or | &amp;lt;p&amp;gt;Please note that as with wiki pages, others may edit or | korpus-besar |
+| 21481 | delete your uploads if they think it serves the project, and | delete your uploads if they think it serves the project, and | korpus-besar |
+| 21482 | you may be blocked from uploading if you abuse the system. | you may be blocked from uploading if you abuse the system. | korpus-besar |
+| 21483 | uploadwarning&lt;br&gt; | uploadwarning&lt;br&gt; | korpus-besar |
+| 21484 | Upload warning | Upload warning | korpus-besar |
+| 21485 | user_rights_set&lt;br&gt; | user_rights_set&lt;br&gt; | korpus-besar |
+| 21486 | usercssjs&lt;br&gt; | usercssjs&lt;br&gt; | korpus-besar |
+| 21487 | usercssjsyoucanpreview&lt;br&gt; | usercssjsyoucanpreview&lt;br&gt; | korpus-besar |
+| 21488 | usercsspreview&lt;br&gt; | usercsspreview&lt;br&gt; | korpus-besar |
+| 21489 | userexists&lt;br&gt; | userexists&lt;br&gt; | korpus-besar |
+| 21490 | The user name you entered is already in use. | The user name you entered is already in use. | korpus-besar |
+| 21491 | Please choose a different name. | Please choose a different name. | korpus-besar |
+| 21492 | userjspreview&lt;br&gt; | userjspreview&lt;br&gt; | korpus-besar |
+| 21493 | userlogin&lt;br&gt; | userlogin&lt;br&gt; | korpus-besar |
+| 21494 | userlogout&lt;br&gt; | userlogout&lt;br&gt; | korpus-besar |
+| 21495 | usermailererror&lt;br&gt; | usermailererror&lt;br&gt; | korpus-besar |
+| 21496 | Mail object returned error: | Mail object returned error: | korpus-besar |
+| 21497 | userpage&lt;br&gt; | userpage&lt;br&gt; | korpus-besar |
+| 21498 | View user page | View user page | korpus-besar |
+| 21499 | userstats&lt;br&gt; | userstats&lt;br&gt; | korpus-besar |
+| 21500 | User statistics | User statistics | korpus-besar |
+| 21501 | userstatstext&lt;br&gt; | userstatstext&lt;br&gt; | korpus-besar |
+| 21502 | version&lt;br&gt; | version&lt;br&gt; | korpus-besar |
+| 21503 | viewcount&lt;br&gt; | viewcount&lt;br&gt; | korpus-besar |
+| 21504 | viewprevnext&lt;br&gt; | viewprevnext&lt;br&gt; | korpus-besar |
+| 21505 | viewsource&lt;br&gt; | viewsource&lt;br&gt; | korpus-besar |
+| 21506 | View source | View source | korpus-besar |
+| 21507 | viewtalkpage&lt;br&gt; | viewtalkpage&lt;br&gt; | korpus-besar |
+| 21508 | View discussion | View discussion | korpus-besar |
+| 21509 | wantedpages&lt;br&gt; | wantedpages&lt;br&gt; | korpus-besar |
+| 21510 | Wanted pages | Wanted pages | korpus-besar |
+| 21511 | watch&lt;br&gt; | watch&lt;br&gt; | korpus-besar |
+| 21512 | watchdetails&lt;br&gt; | watchdetails&lt;br&gt; | korpus-besar |
+| 21513 | watcheditlist&lt;br&gt; | watcheditlist&lt;br&gt; | korpus-besar |
+| 21514 | watched pages. | watched pages. | korpus-besar |
+| 21515 | Check the boxes of pages you want to remove | Check the boxes of pages you want to remove | korpus-besar |
+| 21516 | at the bottom of the screen. | at the bottom of the screen. | korpus-besar |
+| 21517 | watchlist&lt;br&gt; | watchlist&lt;br&gt; | korpus-besar |
+| 21518 | My watchlist | My watchlist | korpus-besar |
+| 21519 | watchlistcontains&lt;br&gt; | watchlistcontains&lt;br&gt; | korpus-besar |
+| 21520 | watchlistsub&lt;br&gt; | watchlistsub&lt;br&gt; | korpus-besar |
+| 21521 | watchmethod-list&lt;br&gt; | watchmethod-list&lt;br&gt; | korpus-besar |
+| 21522 | checking watched pages for recent edits | checking watched pages for recent edits | korpus-besar |
+| 21523 | watchmethod-recent&lt;br&gt; | watchmethod-recent&lt;br&gt; | korpus-besar |
+| 21524 | checking recent edits for watched pages | checking recent edits for watched pages | korpus-besar |
+| 21525 | watchnochange&lt;br&gt; | watchnochange&lt;br&gt; | korpus-besar |
+| 21526 | None of your watched items were edited in the time period displayed. | None of your watched items were edited in the time period displayed. | korpus-besar |
+| 21527 | watchnologin&lt;br&gt; | watchnologin&lt;br&gt; | korpus-besar |
+| 21528 | watchnologintext&lt;br&gt; | watchnologintext&lt;br&gt; | korpus-besar |
+| 21529 | to modify your watchlist. | to modify your watchlist. | korpus-besar |
+| 21530 | watchthis&lt;br&gt; | watchthis&lt;br&gt; | korpus-besar |
+| 21531 | Watch this page | Watch this page | korpus-besar |
+| 21532 | watchthispage&lt;br&gt; | watchthispage&lt;br&gt; | korpus-besar |
+| 21533 | welcomecreation&lt;br&gt; | welcomecreation&lt;br&gt; | korpus-besar |
+| 21534 | whatlinkshere&lt;br&gt; | whatlinkshere&lt;br&gt; | korpus-besar |
+| 21535 | What links here | What links here | korpus-besar |
+| 21536 | whitelistacctext&lt;br&gt; | whitelistacctext&lt;br&gt; | korpus-besar |
+| 21537 | whitelistacctitle&lt;br&gt; | whitelistacctitle&lt;br&gt; | korpus-besar |
+| 21538 | You are not allowed to create an account | You are not allowed to create an account | korpus-besar |
+| 21539 | whitelistedittext&lt;br&gt; | whitelistedittext&lt;br&gt; | korpus-besar |
+| 21540 | whitelistedittitle&lt;br&gt; | whitelistedittitle&lt;br&gt; | korpus-besar |
+| 21541 | Login required to edit | Login required to edit | korpus-besar |
+| 21542 | whitelistreadtext&lt;br&gt; | whitelistreadtext&lt;br&gt; | korpus-besar |
+| 21543 | whitelistreadtitle&lt;br&gt; | whitelistreadtitle&lt;br&gt; | korpus-besar |
+| 21544 | Login required to read | Login required to read | korpus-besar |
+| 21545 | wikipediapage&lt;br&gt; | wikipediapage&lt;br&gt; | korpus-besar |
+| 21546 | View project page | View project page | korpus-besar |
+| 21547 | wikititlesuffix&lt;br&gt; | wikititlesuffix&lt;br&gt; | korpus-besar |
+| 21548 | wlnote&lt;br&gt; | wlnote&lt;br&gt; | korpus-besar |
+| 21549 | wlsaved&lt;br&gt; | wlsaved&lt;br&gt; | korpus-besar |
+| 21550 | This is a saved version of your watchlist. | This is a saved version of your watchlist. | korpus-besar |
+| 21551 | wlshowlast&lt;br&gt; | wlshowlast&lt;br&gt; | korpus-besar |
+| 21552 | wrong_wfQuery_params&lt;br&gt; | wrong_wfQuery_params&lt;br&gt; | korpus-besar |
+| 21553 | Incorrect parameters to wfQuery()&amp;lt;br /&amp;gt; | Incorrect parameters to wfQuery()&amp;lt;br /&amp;gt; | korpus-besar |
+| 21554 | wrongpassword&lt;br&gt; | wrongpassword&lt;br&gt; | korpus-besar |
+| 21555 | The password you entered is incorrect. | The password you entered is incorrect. | korpus-besar |
+| 21556 | Please try again. | Please try again. | korpus-besar |
+| 21557 | yourdiff&lt;br&gt; | yourdiff&lt;br&gt; | korpus-besar |
+| 21558 | Differences | Differences | korpus-besar |
+| 21559 | youremail&lt;br&gt; | youremail&lt;br&gt; | korpus-besar |
+| 21560 | yourname&lt;br&gt; | yourname&lt;br&gt; | korpus-besar |
+| 21561 | Your user name | Your user name | korpus-besar |
+| 21562 | yournick&lt;br&gt; | yournick&lt;br&gt; | korpus-besar |
+| 21563 | Your nickname (for signatures) | Your nickname (for signatures) | korpus-besar |
+| 21564 | yourpassword&lt;br&gt; | yourpassword&lt;br&gt; | korpus-besar |
+| 21565 | Your password | Your password | korpus-besar |
+| 21566 | yourpasswordagain&lt;br&gt; | yourpasswordagain&lt;br&gt; | korpus-besar |
+| 21567 | Retype password | Retype password | korpus-besar |
+| 21568 | yourrealname&lt;br&gt; | yourrealname&lt;br&gt; | korpus-besar |
+| 21569 | yourtext&lt;br&gt; | yourtext&lt;br&gt; | korpus-besar |
+| 21570 | Your text | Your text | korpus-besar |
+| 21571 | &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;noinclude&gt; | &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;noinclude&gt; | korpus-besar |
+| 21572 | &lt;/noinclude&gt; | &lt;/noinclude&gt; | korpus-besar |
+| 21573 | Monobook. | Monobook. | korpus-besar |
+| 21574 | css&lt;br&gt; | css&lt;br&gt; | korpus-besar |
+| 21575 | js&lt;br&gt; | js&lt;br&gt; | korpus-besar |
+| 21576 | You can view its source. | You can view its source. | korpus-besar |
+| 21577 | acct_creation_throttle_hit&lt;br&gt; | acct_creation_throttle_hit&lt;br&gt; | korpus-besar |
+| 21578 | categoryarticlecount&lt;br&gt; | categoryarticlecount&lt;br&gt; | korpus-besar |
+| 21579 | clearyourcache&lt;br&gt; | clearyourcache&lt;br&gt; | korpus-besar |
+| 21580 | creditspage&lt;br&gt; | creditspage&lt;br&gt; | korpus-besar |
+| 21581 | Page credits | Page credits | korpus-besar |
+| 21582 | fileexists&lt;br&gt; | fileexists&lt;br&gt; | korpus-besar |
+| 21583 | org &amp;lt;br /&amp;gt; | org &amp;lt;br /&amp;gt; | korpus-besar |
+| 21584 | history_copyright&lt;br&gt; | history_copyright&lt;br&gt; | korpus-besar |
+| 21585 | listadmins&lt;br&gt; | listadmins&lt;br&gt; | korpus-besar |
+| 21586 | Admins list | Admins list | korpus-besar |
+| 21587 | newwindow&lt;br&gt; | newwindow&lt;br&gt; | korpus-besar |
+| 21588 | (opens in new window) | (opens in new window) | korpus-besar |
+| 21589 | You must affirm that your upload does not violate any copyrights. | You must affirm that your upload does not violate any copyrights. | korpus-besar |
+| 21590 | nocredits&lt;br&gt; | nocredits&lt;br&gt; | korpus-besar |
+| 21591 | There is no credits info available for this page. | There is no credits info available for this page. | korpus-besar |
+| 21592 | others&lt;br&gt; | others&lt;br&gt; | korpus-besar |
+| 21593 | qbsettingsnote&lt;br&gt; | qbsettingsnote&lt;br&gt; | korpus-besar |
+| 21594 | subcategorycount&lt;br&gt; | subcategorycount&lt;br&gt; | korpus-besar |
+| 21595 | timezonelegend&lt;br&gt; | timezonelegend&lt;br&gt; | korpus-besar |
+| 21596 | Time zone | Time zone | korpus-besar |
+| 21597 | usenewcategorypage&lt;br&gt; | usenewcategorypage&lt;br&gt; | korpus-besar |
+| 21598 | &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; | &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; | korpus-besar |
+| 21599 | ''' ທັມະຊາດແລະຄະນິສາດ '''&lt;br /&gt; | ''' thamasatlaekhanisat '''&lt;br /&gt; | korpus-besar |
+| 21600 | ດາຣາສາດ - Botany - ເຄມີ - Ecology - Entomology - ຄະນິສາດ - ວິທະຍາສາດທัມມະຊະດ - Earth science - Biology - ສະຕິດິ | ດາຣາສາດ - Botany - ເຄມີ - Ecology - Entomology - ຄະນິສາດ - ວິທະຍາສາດທ  ມມະຊະດ - Earth science - Biology - ສະຕິດິ | korpus-besar |
+| 21601 | ''' Social sciences '''&lt;br /&gt; | ''' Social sciences '''&lt;br /&gt; | korpus-besar |
+| 21602 | Anthropology - Archaeology - ການສຶກສາ - ພູມີສາດ - ປະວັດສາດ - ພາສາແລະພາສາຣາສາດ - Musicology - Pedagogy - ປຣຊັຍາ - ຈິຕວິທະຍາ - Cognitive science - Library and information science - Sociology | Anthropology - Archaeology - kansuksa - phoumisad - pavadsad - phasaelaphasarasad - Musicology - Pedagogy - prxagna - chitvithagna - Cognitive science - Library and information science - Sociology | korpus-besar |
+| 21603 | ''' ການເມືອງ,ກົດມາຍແລະສັງກົມ '''&lt;br /&gt; | ''' kanmueang,akotmailaesangakom '''&lt;br /&gt; | korpus-besar |
+| 21604 | ການຄັາຂາຍ - ການປັອງກັນ - ກົດມາຍ - ເສດຖາກິດ - ການຄ້າ - ຄອບຄົວ - ສີ່ງແວດລ້ອມ - Professions - ການເມືອງ - Urbanism | kankhaakhagn - kanpangkan - kodmagn - esdthakid - kankha - khbkhov - singevdlm - Professions - kanemung - Urbanism | korpus-besar |
+| 21605 | ''' Religion and mythology '''&lt;br /&gt; | ''' Religion and mythology '''&lt;br /&gt; | korpus-besar |
+| 21606 | Animism - Atheism - Buddhism - Christianity - Esotericism - Hinduism - Islam - Jainism - Judaism - Mythology - Mysticism - Religion - Sect - Sikhism - Spirituality - Theology | Animism - Atheism - Buddhism - Christianity - Esotericism - Hinduism - Islam - Jainism - Judaism - Mythology - Mysticism - Religion - Sect - Sikhism - Spirituality - Theology | korpus-besar |
+| 21607 | ''' Arts and culture '''&lt;br /&gt; | ''' Arts and culture '''&lt;br /&gt; | korpus-besar |
+| 21608 | Art - Visual arts - Fine arts - Applied arts - Cinema - Popular culture - Dance - Literature - Media - Music - Photography | Art - Visual arts - Fine arts - Applied arts - Cinema - Popular culture - Dance - Literature - Media - Music - Photography | korpus-besar |
+| 21609 | ''' Applied sciences and industry '''&lt;br /&gt; | ''' Applied sciences and industry '''&lt;br /&gt; | korpus-besar |
+| 21610 | Aerospace - Agriculture - Architecture - Astronomy - Communication - Electricity - Electronics - Industry - Informatics - Internet - Engineering - Management - Medicine - Technology - Telecommunications - Transport | Aerospace - Agriculture - Architecture - Astronomy - Communication - Electricity - Electronics - Industry - Informatics - Internet - Engineering - Management - Medicine - Technology - Telecommunications - Transport | korpus-besar |
+| 21611 | ''' Daily life and leisure '''&lt;br /&gt; | ''' Daily life and leisure '''&lt;br /&gt; | korpus-besar |
+| 21612 | Do it yourself - Cuisine - Entertainment - Gardening - Games - Nutrition - Health - Sexuality - Sport - Tourism | Do it yourself - Cuisine - Entertainment - Gardening - Games - Nutrition - Health - Sexuality - Sport - Tourism | korpus-besar |
+| 21613 | ''' Other '''&lt;br /&gt; | ''' Other '''&lt;br /&gt; | korpus-besar |
+| 21614 | Index - List of lists - List of places - List of portals - Biographies - Recettes du mois | Index - List of lists - List of places - List of portals - Biographies - Recettes du mois | korpus-besar |
+| 21615 | ''' Wikipedia by categories'''&lt;br /&gt; | ''' Wikipedia by categories'''&lt;br /&gt; | korpus-besar |
+| 21616 | General - All categories - Featured articles | General - All categories - Featured articles | korpus-besar |
+| 21617 | '''ອິນເຕີເນັດ''' ຫມາຍເຖິງ ເຄືອຂ່າຍຄອມພີວເຕີນານາຊາດ ທີ່ມີການເຊື່ອມຕໍ່ໄປຍັງສະຖາບັນຫຼືຫນ່ວຍງານຕ່າງ ໆ ທົ່ວໂລກ ໂດຍໃຊ້ພາສາມາດຕະຖານທີ່ເອີ້ນວ່າ &quot;TCP/IP&quot; ໃນການເຊື່ອມຕໍ່ | '''inetienad''' hmagnething ekhukhagnkhmphivetinanaxad thimikanexumtoaipgnangsathabanhluhnvgnngantang - thovolk odgnaixphasamadtathanthieinva &quot;TCP/IP&quot; ainkanexumto | korpus-besar |
+| 21618 | ເພື່ອອຳນວຍຄວາມສະດວກໃຫ້ແກ່ຜູ້ໃຊ້ທົ່ວໂລກ ໃນການຄົ້ນຫາຂໍ້ມູນແລະດາວໂຫຼດໂປຼແກຼມຕ່າງ ໆ ມາໃຊ້ໄດ້ ແລະບໍລິການອື່ນ ໆ ເຊັ່ນ ຈົດຫມາຍອີເລັກໂຕຼນິກ ຫຼືທີ່ເອີ້ນກັນທົ່ວໄປວ່າອີເມລ໌ (e-mail) | ephuoanvgnkhvamsadvkaihekphouaixthovolk ainkankhonhakhomouneladavohldopleklmtang - maaixaid elabolikanun - exan chodhmagnielakotlnik hluthieinkanthovaipvaieml (e-mail) | korpus-besar |
+| 21619 | ການສົນທະນາອອນລາຍນ໌ ເປັນຕົ້ນ | kansonthananlagnn epanton | korpus-besar |
+| 21620 | ''ຖ້າເພິ່ມເຕິມຂໍ້ມູນ'' | ''thaphoemtoemkhmun'' | korpus-besar |
+| 21621 | ໝວດ:ຄອມພິວເຕີ | muat:khomphiote | korpus-besar |
+| 21622 | '''ປະເທດລາວ''' ຫຼື ຊື່ຢ່າງເປັນທາງການຄື '''ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ''' (ຫຍໍ້ວ່າ: ສ. | '''paethdlav''' hlu xuyangepanthangkankhu '''sathalanalad paxathipaait paxaxonlav''' (hgnova: s. | korpus-besar |
+| 21623 | ທິດໃຕ້ຕິດກັບປະເທດກຳປູເຈຍ ທິດຕາເວັນອອກຕິດກັບປະເທດຫວຽດນາມ ທິດຕາເວັນຕົກຕິດກັບປະເທດໄທ ແລະ ທິດຕາເວັນຕົກສຽງເໜືອຕິດກັບປະເທດມຽນມາ&lt;ref&gt; &lt;/ref&gt; | thidaittidkabpaethdkoapouechgn thidtaevanktidkabpaethdhvydnam thidtaevantoktidkabpaethdaith ela thidtaevantoksyngehnutidkabpaethdmynma&lt;ref&gt; &lt;/ref&gt; | korpus-besar |
+| 21624 | ຫຼັງຈາກຊ່ວງເວລາແຫ່ງຄວາມຂັດແຍ້ງພາຍໃນອານາຈັກລ້ານຊ້າງ ດິນແດນລາວຈຶ່ງໄດ້ແຕກແຍກອອກແມ່ນສາມສ່ວນຄື ຫຼວງພະບາງ, ວຽງຈັນ ແລະຈຳປາສັກ&lt;ref&gt; &lt;/ref&gt; ກ່ອນຈະຕົກແມ່ນເມືອງໃນແອກປົກຄອງຂອງສະຫຍາມໃນປີ ຄ. | hlangchakxvngevlaehngkhvamkhadegnngphagnainanachaklanxang dinednlavchungaidetkegnkkemnsamsvnkhu hlvngphabang, vyngchan elachoapasak&lt;ref&gt; &lt;/ref&gt; knchatokemnemungainekpokkhngkhngsahgnamainpi kh. | korpus-besar |
+| 21625 | &lt;ref&gt; &lt;/ref&gt; ພາຍຫຼັງສົງຄາມຫວຽດນາມຈົບລົງໃນປີ ຄ. | &lt;ref&gt; &lt;/ref&gt; phagnhlangsongkhamhvydnamchoblongainpi kh. | korpus-besar |
+| 21626 | ປະກອບກັບກະແສຮຽກຮ້ອງຂອງປະຊາຊົນ ແລະ ນັກສຶກສາໄດ້ມີການລົງມະຕິລົ້ມລ້າງກະສັດຢ່າງສົມບູນ ຕໍ່ມາພຣະບາດສົມເດັດພຣະເຈົ້າມະຫາຊີວິດສີສວ່າງວັທະນາຖືກເຊີນເຂົ້າຄ່າຍກັກກັນໃນວຽງໄຊແລະເສຍຊີວິດຢ່າງລຶກລັບ | pakbkabkaeshykhngkhngpaxaxon ela naksuksaaidmikanlongmatilomlangkasadyangsomboun tomaphrabadsomedadphraechoamahaxividsisvangvathanathukexinekhoakhagnkakkanainvyngaixelaesgnxividyangluklab | korpus-besar |
+| 21627 | ມີການປ່ຽນແປງການປົກຄອງມາເປັນລະບອບສັງຄົມນິຍົມກອມມູນິດແລະສ້າງຕັ້ງປະເທດເປັນ &quot;ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ&quot; ຊຶ່ງໃນຊ່ວງທຳອິດ | mikanpynepngkanpokkhngmaepanlabbsangkhomnignomkmmounidelasangtangpaethdepan &quot;sathalanalad paxathipaait paxaxonlav&quot; xungainxvngthoaid | korpus-besar |
+| 21628 | ລາວຕ້ອງພຶ່ງພາຄວາມຊ່ວຍເຫຼືອທາງເສດຖະກິດຈາກສະຫະພາບໂຊວຽດຈົນກະທັ່ງລົ່ມສະຫຼາຍໃນປີ ຄ. | lavtngphungphakhvamxvgnehluthangesdthakidchaksahaphaboxvydchonkathanglomsahlagnainpi kh. | korpus-besar |
+| 21629 | &lt;ref&gt; &lt;/ref&gt; | &lt;ref&gt; &lt;/ref&gt; | korpus-besar |
+| 21630 | ປະເທດລາວມີສ່ວນຮ່ວມໃນຂໍ້ຕົກລົງການຄ້າອາຊີປາຊີຟິກ, ການປະຊຸມສຸດຍອດອາຊຽນ, ການປະຊຸມອາຊີຕາເວັນອອກ ແລະ ໄດ້ເຂົ້າຮ່ວມແມ່ນສະມາຊິກອົງການການຄ້າໂລກຕັ້ງແຕ່ ຄ. | paethdlavmisvnhvmainkhotoklongkankhaaxipaxifik, kanpaxoumsoudgndaxyn, kanpaxoumaxitaevank ela aidekhoahvmemnsamaxikongkankankhaolktanget kh. | korpus-besar |
+| 21631 | ໂດຍລາວເປັນປະເທດທີ່ສາມາດຜະລິດໄຟຟ້າໄດ້ດ້ວຍຕົນເອງ&lt;ref&gt; &lt;/ref&gt; ຊຶ່ງການສ້າງເຂື່ອນເພື່ອຜະລິດພະລັງງານໄຟຟ້າຈາກພະລັງງານນ້ຳແລະສົ່ງຂາຍໄປຍັງປະເທດເພື່ອນບ້ານຢ່າງໄທ ຈີນ ແລະຫວຽດນາມ. | odgnlavepanpaethdthisamadphalidaiffaaiddvgntoneng&lt;ref&gt; &lt;/ref&gt; xungkansangekhunephuphalidphalangnganaiffachakphalangngannoaelasongkhagnaipgnangpaethdephunbanyangaith chin elahvydnam. | korpus-besar |
+| 21632 | ) ควรรู้อะไรบ้าง? | ) khuan ru arai bang ? | korpus-besar |
+| 21633 | ก่อนตกขบวน&lt;/ref&gt; | kon tok khabuan &lt;/ref&gt; | korpus-besar |
+| 21634 | ຄຳວ່າ &quot;ລາວ&quot; ທີ່ໝາຍເຖິງປະເທດລາວນັ້ນ ແມ່ນມີມູນເຫດດັ່ງນີ້: | khoava &quot;lav&quot; thihmagnethingpaethdlavnan emnmimounehddangni: | korpus-besar |
+| 21635 | ຕໍ່ມາໄດ້ຍ້າຍມາເລື້ອຍລົງມາທາງພາກໃຕ້ເລື້ອຍໆ ແລະ ຖືກເອີ້ນສັ່ນໆວ່າ ຫຼວງ ແລະ ສຸດທ້າຍກໍກາຍມາເປັນ ລາວ | tomaaidgnagnmaelugnlongmathangphakaitelugn- ela thukeinsan-va hlvng ela soudthagnkokagnmaepan lav | korpus-besar |
+| 21636 | ສ່ວນໃນພາສາອັງກິດ ຄຳວ່າລາວ ທີ່ໝາຍເຖິງປະເທດລາວ ສະກົດວ່າ &quot;Laos&quot; ແລະ ລາວທີ່ໝາຍເຖິງຄົນລາວ ໃຊ້ &quot;Lao&quot; ແລະ ບາງເທື່ອຈະມີການໃຊ້ຄຳວ່າ &quot;Laotian&quot; ເພື່ອໃຊ້ກ່າວເຖິງຊາວລາວທ້ອງຖິ່ນທີ່ອາໄສຢູ່ໃນລາວ. | svnainphasaangkid khoavalav thihmagnethingpaethdlav sakodva &quot;Laos&quot; ela lavthihmagnethingkhonlav aix &quot;Lao&quot; ela bangethuchamikanaixkhoava &quot;Laotian&quot; ephuaixkavethingxavlavthngthinthiaaisyouainlav. | korpus-besar |
+| 21637 | org/wiki/File:Koppen-Geiger_Map_LAO_present. | org/wiki/File:Koppen-Geiger_Map_LAO_present. | korpus-besar |
+| 21638 | ແມ່ນໍ້າຂອງເປັນສ່ວນໜຶ່ງໃນການແຍກຊາຍແດນທາງທິດຕາເວັນຕົກທີ່ຕິດກັບປະເທດໄທ, ສາຍພູຫຼວງເປັນທີ່ກັ້ນຊາຍແດນທາງທິດຕາເວັນອອກຕິດກັບຫວຽດນາມ ແລະ ພູເຂົາຫຼວງພຣະບາງເປັນທີ່ກັ້ນຊາຍແດນທາງທິດຕາເວັນຕົກສ່ຽງເໜືອຕິດກັບເຂດເນີນສູງຂອງໄທ. | emnoakhngepansvnhnungainkanegnkxagnednthangthidtaevantokthitidkabpaethdaith, sagnphouhlvngepanthikanxagnednthangthidtaevanktidkabhvydnam ela phouekhoahlvngphrabangepanthikanxagnednthangthidtaevantoksyngehnutidkabekhdeninsoungkhngaith. | korpus-besar |
+| 21639 | ພູມອາກາດສ່ວນຫຼາຍແມ່ນມີຄວາມຮ້ອນຊຸ່ມ, ມີລົມມໍລະສຸມ ແຕ່ບໍ່ມີພາຍຸ, ມີລະດູຝົນແຕ່ເດືອນພຶດສະພາຫາເດືອນຕຸລາ, ຕໍ່ໄປແມ່ນມີລະດູແລ້ງແຕ່ເດືອນພະຈິກຫາເດືອນເມສາ. | phoumakadsvnhlagnemnmikhvamhnxoum, milommolasoum etbomiphagnou, miladoufonetedunphudsaphahaeduntoula, toaipemnmiladouelngetedunphachikhaedunemsa. | korpus-besar |
+| 21640 | ດ້ວຍພູມີປະເທດ ແລະ ພູມອາກາດທີ່ເປັນເຂດຮ້ອນຊຸ່ມ ມັນໄດ້ສ້າງເງື່ອນໄຂໃຫ້ ສປປ ລາວ ອຸດົມສົມບູນໄປດ້ວຍຊັບພະຍາກອນທຳມະຊາດນາໆຊະນິດ&lt;ref&gt; &lt;/ref&gt;&lt;ref&gt; &lt;/ref&gt;, | dvgnphoumipaethd ela phoumakadthiepanekhdhnxoum manaidsangengunaikhaih spp lav oudomsombounaipdvgnxabphagnaknthoamaxadna-xanid&lt;ref&gt; &lt;/ref&gt;&lt;ref&gt; &lt;/ref&gt;, | korpus-besar |

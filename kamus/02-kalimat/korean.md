@@ -1039,3 +1039,1503 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 998 | 들어. | deureo . | `8355900` |
 | 999 | 공격! | gonggyeok ! | `8355901` |
 | 1000 | 공격해! | gonggyeokhae ! | `8355903` |
+| 1001 | 알카트라즈 탈출 | alkateurajeu talchul | korpus-besar |
+| 1002 | 이제 배로 돌아가자 | ije baero doragaja | korpus-besar |
+| 1003 | Come through here. | Come through here. | korpus-besar |
+| 1004 | 옷 벗어 Strip down. | ot beoseo Strip down. | korpus-besar |
+| 1005 | Welcome to Alcatraz. | Welcome to Alcatraz. | korpus-besar |
+| 1006 | B열, C열 정렬 Break out! | B yeol, C yeol jeongryeol Break out! | korpus-besar |
+| 1007 | Inside B and C. | Inside B and C. | korpus-besar |
+| 1008 | Hey, no forks. | Hey, no forks. | korpus-besar |
+| 1009 | Fresh fish, you want your pasta? | Fresh fish, you want your pasta? | korpus-besar |
+| 1010 | 파스타 안 먹냐고? | paseuta an meoknyago? | korpus-besar |
+| 1011 | Do you see any? | Do you see any? | korpus-besar |
+| 1012 | 리트머스 시험지처럼 | riteumeoseu siheomjicheoreom | korpus-besar |
+| 1013 | Like litmus paper. | Like litmus paper. | korpus-besar |
+| 1014 | When it's hot, my face gets red. | When it's hot, my face gets red. | korpus-besar |
+| 1015 | Warden wants to see you. | Warden wants to see you. | korpus-besar |
+| 1016 | That's funny. | That's funny. | korpus-besar |
+| 1017 | 사회 규범을 어기면 감옥에 보내고 | sahoe gyubeomeul eogimyeon gamoge bonaego | korpus-besar |
+| 1018 | If you disobey the rules of society, they send you to prison. | If you disobey the rules of society, they send you to prison. | korpus-besar |
+| 1019 | 알카트라스는 다른 감옥하고 달라 | alkateuraseuneun dareun gamokhago dalra | korpus-besar |
+| 1020 | Alcatraz is not like any other prison in the United States. | Alcatraz is not like any other prison in the United States. | korpus-besar |
+| 1021 | 독방을 쓴다 to an individual cell. | dokbangeul sseunda to an individual cell. | korpus-besar |
+| 1022 | l don't have good conduct programs. | l don't have good conduct programs. | korpus-besar |
+| 1023 | I do not have inmate councils. | I do not have inmate councils. | korpus-besar |
+| 1024 | Inmates have no say in what they do. | Inmates have no say in what they do. | korpus-besar |
+| 1025 | They do as they're told. | They do as they're told. | korpus-besar |
+| 1026 | to have newspapers or magazines carrying news. | to have newspapers or magazines carrying news. | korpus-besar |
+| 1027 | 오늘부터 From this day on, | oneulbuteo From this day on, | korpus-besar |
+| 1028 | your world will be everything that happens in this building. | your world will be everything that happens in this building. | korpus-besar |
+| 1029 | You will shower twice a week. | You will shower twice a week. | korpus-besar |
+| 1030 | You will cut your hair once a month. | You will cut your hair once a month. | korpus-besar |
+| 1031 | 특권도 있어 말할 수 있고 일할 수 있다 You can talk. | teukgwondo isseo malhal su itgo ilhal su itda You can talk. | korpus-besar |
+| 1032 | You can work. | You can work. | korpus-besar |
+| 1033 | Other institutions hand out work, | Other institutions hand out work, | korpus-besar |
+| 1034 | I promise you it's a privilege that you'll want. | I promise you it's a privilege that you'll want. | korpus-besar |
+| 1035 | Visitors - you're allowed two a month. | Visitors - you're allowed two a month. | korpus-besar |
+| 1036 | 여기나 연방 감옥에 있었던 전과자는 면회 금지다 All names that you submit will be carefully checked by the FBI. | yeogina yeonbang gamoge isseotdeon jeongwajaneun myeonhoe geumji da All names that you submit will be carefully checked by the FBI. | korpus-besar |
+| 1037 | What names do you have in mind? | What names do you have in mind? | korpus-besar |
+| 1038 | Family members? | Family members? | korpus-besar |
+| 1039 | Alcatraz is a maximum security prison | Alcatraz is a maximum security prison | korpus-besar |
+| 1040 | with very few privileges. | with very few privileges. | korpus-besar |
+| 1041 | but we make good prisoners. | but we make good prisoners. | korpus-besar |
+| 1042 | Burglary, armed robbery, | Burglary, armed robbery, | korpus-besar |
+| 1043 | You've escaped from quite a few prisons, haven't you? | You've escaped from quite a few prisons, haven't you? | korpus-besar |
+| 1044 | 그래서 여기로 보내진 거야 That's why you're here. | geuraeseo yeogiro bonaejin geo ya That' s why you' re here. | korpus-besar |
+| 1045 | Alcatraz was built to keep all the rotten eggs in one basket. | Alcatraz was built to keep all the rotten eggs in one basket. | korpus-besar |
+| 1046 | I was specially chosen | I was specially chosen | korpus-besar |
+| 1047 | to ensure that the stink from the basket does not escape. | to ensure that the stink from the basket does not escape. | korpus-besar |
+| 1048 | Since l've been warden some have tried to escape. | Since l've been warden some have tried to escape. | korpus-besar |
+| 1049 | Most have been recaptured. | Most have been recaptured. | korpus-besar |
+| 1050 | or drowned in the bay. | or drowned in the bay. | korpus-besar |
+| 1051 | 앞으로도 없을 거고 And no one ever will. | apeurodo eopseul geo go And no one ever will. | korpus-besar |
+| 1052 | Even to bed together. | Even to bed together. | korpus-besar |
+| 1053 | That way we sleep nice-nice together. | That way we sleep nice-nice together. | korpus-besar |
+| 1054 | 좋은 곳이지, 애틀랜타 | joeun gosiji, aeteulraenta | korpus-besar |
+| 1055 | 난 새 파트너를 찾고 있어 | nan sae pateuneoreul chatgo isseo | korpus-besar |
+| 1056 | You don't understand. | You don't understand. | korpus-besar |
+| 1057 | Why don't you show her what you can do? | Why don't you show her what you can do? | korpus-besar |
+| 1058 | What you want, boy? | What you want, boy? | korpus-besar |
+| 1059 | The bull sent me down here to work. | The bull sent me down here to work. | korpus-besar |
+| 1060 | 영어로 쓴 거라면. | yeongeoro sseun geo ramyeon. | korpus-besar |
+| 1061 | 딴 사람들도 울프처럼 대할 건가? | ttan saramdeuldo ulpeucheoreom daehal geonga? | korpus-besar |
+| 1062 | You treat them all like Wolf? | You treat them all like Wolf? | korpus-besar |
+| 1063 | You'll take that caft to the cells. | You'll take that caft to the cells. | korpus-besar |
+| 1064 | 죄수들은 여기 못 들어오나? | joesudeureun yeogi mot deureoona? | korpus-besar |
+| 1065 | You see any chairs? | You see any chairs? | korpus-besar |
+| 1066 | How come? | How come? | korpus-besar |
+| 1067 | 여긴 바위니까, 친구 뭐든 할 수 있어. | yeogin bawi nikka, chingu mwo deun hal su isseo. | korpus-besar |
+| 1068 | They don't want you doing anything here, but time. | They don't want you doing anything here, but time. | korpus-besar |
+| 1069 | 여기 오면 사람에 따라 달라져 It either brings out your strength, | yeogi omyeon sarame ttara dalrajyeo It either brings out your strength, | korpus-besar |
+| 1070 | when two dudes started hassling me. | when two dudes started hassling me. | korpus-besar |
+| 1071 | That was their first mistake. | That was their first mistake. | korpus-besar |
+| 1072 | That was their second mistake. | That was their second mistake. | korpus-besar |
+| 1073 | That was the last mistake they ever made. | That was the last mistake they ever made. | korpus-besar |
+| 1074 | 정당방위로 항소했어야지 Seems like you could have pleaded self-defence. | jeongdangbangwiro hangsohaesseoyaji Seems like you could have pleaded self- defence. | korpus-besar |
+| 1075 | The dudes were white, man, | The dudes were white, man, | korpus-besar |
+| 1076 | When I arrived they put me in one of those dark cells in D-block. | When I arrived they put me in one of those dark cells in D-block. | korpus-besar |
+| 1077 | 난 미쳐버렸고 암실에서 나오려고 아킬레스건을 잘라버렸어 After a while, I went stir crazy. | nan michyeobeoryeotgo am sireseo naoryeogo akilreseugeoneul jalrabeoryeosseo After a while, I went stir crazy. | korpus-besar |
+| 1078 | Sliced my Achilles' tendon to get out. | Sliced my Achilles' tendon to get out. | korpus-besar |
+| 1079 | Tell me something, you through killing white guys? | Tell me something, you through killing white guys? | korpus-besar |
+| 1080 | What's your name, man? | What's your name, man? | korpus-besar |
+| 1081 | See you later. | See you later. | korpus-besar |
+| 1082 | Magazine? | Magazine? | korpus-besar |
+| 1083 | I'm Bugsy. | I'm Bugsy. | korpus-besar |
+| 1084 | I haven't seen a new guy in six months. | I haven't seen a new guy in six months. | korpus-besar |
+| 1085 | How are the Brooklyn Dodgers doing? | How are the Brooklyn Dodgers doing? | korpus-besar |
+| 1086 | Warden don't allow books in these cells. | Warden don't allow books in these cells. | korpus-besar |
+| 1087 | Because there's no light in them. | Because there's no light in them. | korpus-besar |
+| 1088 | 책을 읽을 수 있는 놈들한테나 가 | chaegeul ilgeul su itneun nomdeulhantena ga | korpus-besar |
+| 1089 | What's the flower? | What's the flower? | korpus-besar |
+| 1090 | That's something inside me | That's something inside me | korpus-besar |
+| 1091 | 울프를 때렸잖아 가만있지 않을 거야 | ulpeureul ttaeryeotjana gamanitji aneul geo ya | korpus-besar |
+| 1092 | 어딜 가나, 흰둥이? | eodil gana, huindungi? | korpus-besar |
+| 1093 | Where you going, cracker? | Where you going, cracker? | korpus-besar |
+| 1094 | 이 계단에 특별한 의미라도 있나? | i gyedane teukbyeolhan uimi rado itna? | korpus-besar |
+| 1095 | Something special about those steps? | Something special about those steps? | korpus-besar |
+| 1096 | The higher you sit, the more status you got. | The higher you sit, the more status you got. | korpus-besar |
+| 1097 | 왕 놀이 게임이야 재미로 하는 게 아니지 | wang nori geimiya jaemiro haneun ge aniji | korpus-besar |
+| 1098 | except here we don't play for fun, man. | except here we don't play for fun, man. | korpus-besar |
+| 1099 | And you're king? | And you're king? | korpus-besar |
+| 1100 | Now, I figure there's two reasons | Now, I figure there's two reasons | korpus-besar |
+| 1101 | 겁쟁이거나 검둥이를 싫어하거나 Either you're too scared, | geopjaengi geona geomdungireul sireohageona Either you' re too scared, | korpus-besar |
+| 1102 | or you just hate niggers. | or you just hate niggers. | korpus-besar |
+| 1103 | Now, which is it, boy? | Now, which is it, boy? | korpus-besar |
+| 1104 | 난 그냥 검둥이를 싫어해 I just hate niggers. | nan geunyang geomdungireul sireohae I just hate niggers. | korpus-besar |
+| 1105 | 성공한 사람은 없어 No one's ever made it. | seonggonghan sarameun eopseo No one' s ever made it. | korpus-besar |
+| 1106 | Everyone has looked for a way, but there ain't any. | Everyone has looked for a way, but there ain't any. | korpus-besar |
+| 1107 | See those hacks? | See those hacks? | korpus-besar |
+| 1108 | Most joints have one hack for every seven cons. | Most joints have one hack for every seven cons. | korpus-besar |
+| 1109 | You start shitting at night instead of in the morning, | You start shitting at night instead of in the morning, | korpus-besar |
+| 1110 | 그래도 어쨌든 시도해 보겠다면 Let's say you're going to try it anyway. | geuraedo eojjaetdeun sidohae bogetdamyeon Let' s say you' re going to try it anyway. | korpus-besar |
+| 1111 | First, you've got to get out of the cell. | First, you've got to get out of the cell. | korpus-besar |
+| 1112 | set in a steel tube with extra steel poured in. | set in a steel tube with extra steel poured in. | korpus-besar |
+| 1113 | 젠장 Shit. | jenjang Shit. | korpus-besar |
+| 1114 | See that water? | See that water? | korpus-besar |
+| 1115 | It's over a mile swim to land. | It's over a mile swim to land. | korpus-besar |
+| 1116 | And the water's so cold it will numb your arms in minutes. | And the water's so cold it will numb your arms in minutes. | korpus-besar |
+| 1117 | Even if you are a good swimmer, you won't have time to make it. | Even if you are a good swimmer, you won't have time to make it. | korpus-besar |
+| 1118 | 하나의 거대한 점호라고 | hanaui geodaehan jeomho rago | korpus-besar |
+| 1119 | one long count. | one long count. | korpus-besar |
+| 1120 | the bulls count us, and the king bulls count the counts. | the bulls count us, and the king bulls count the counts. | korpus-besar |
+| 1121 | Everybody in! | Everybody in! | korpus-besar |
+| 1122 | I'm assigning you a permanent job. | I'm assigning you a permanent job. | korpus-besar |
+| 1123 | It's a paying job. | It's a paying job. | korpus-besar |
+| 1124 | Well, I always knew crime would pay. | Well, I always knew crime would pay. | korpus-besar |
+| 1125 | It passes the nights. | It passes the nights. | korpus-besar |
+| 1126 | Aren't you afraid they'll shake down your cell? | Aren't you afraid they'll shake down your cell? | korpus-besar |
+| 1127 | 그렇게 절실한 거라면 모험할 가치가 있지 I guess anything you want bad enough is worth the chance. | geureoke jeolsilhan geo ramyeon moheomhal gachiga itji I guess anything you want bad enough is worth the chance. | korpus-besar |
+| 1128 | Including busting out? | Including busting out? | korpus-besar |
+| 1129 | 어쩌면 길이 있을지도 몰라 머리 위에 Hey, maybe there's a way out. | eojjeomyeon giri isseuljido molra meori wie Hey, maybe there' s a way out. | korpus-besar |
+| 1130 | It's on top of your head. | It's on top of your head. | korpus-besar |
+| 1131 | The ventilator shafts on top of our block. | The ventilator shafts on top of our block. | korpus-besar |
+| 1132 | Summer's coming on. | Summer's coming on. | korpus-besar |
+| 1133 | Weather here is as crazy as The Rock. | Weather here is as crazy as The Rock. | korpus-besar |
+| 1134 | Mark Twain wrote that the coldest winter he ever spent | Mark Twain wrote that the coldest winter he ever spent | korpus-besar |
+| 1135 | was a summer in San Francisco. | was a summer in San Francisco. | korpus-besar |
+| 1136 | Wolf's coming at you. | Wolf's coming at you. | korpus-besar |
+| 1137 | 그만 해 Break off! | geuman hae Break off! | korpus-besar |
+| 1138 | Drop it, Wolf! | Drop it, Wolf! | korpus-besar |
+| 1139 | You like D-block, Wolf? | You like D-block, Wolf? | korpus-besar |
+| 1140 | 좋아해야 할 거야 You better, because you're gonna rot there for a long time. | joahaeya hal geo ya You better, because you' re gonna rot there for a long time. | korpus-besar |
+| 1141 | Look, he came at me. | Look, he came at me. | korpus-besar |
+| 1142 | When I get out, you're dead. | When I get out, you're dead. | korpus-besar |
+| 1143 | 소장님은 죄수가 싸우는 걸 싫어하신다 | sojangnimeun joesuga ssauneun geol sireohasinda | korpus-besar |
+| 1144 | Don't like 'em stinking up their cells, either. | Don't like 'em stinking up their cells, either. | korpus-besar |
+| 1145 | 네 방으로 돌아가 Go on back to your cell. | ne bangeuro doraga Go on back to your cell. | korpus-besar |
+| 1146 | 알카트라스에 온 걸 환영한다 Welcome to Alcatraz. | alkateuraseue on geol hwanyeonghanda Welcome to Alcatraz. | korpus-besar |
+| 1147 | Come out in front and say hello. | Come out in front and say hello. | korpus-besar |
+| 1148 | 걱정 마, 손 씻었어 Don't worry. | geokjeong ma, son ssiseosseo Don' t worry. | korpus-besar |
+| 1149 | How you doing, neighbour? | How you doing, neighbour? | korpus-besar |
+| 1150 | 난 찰리 버츠야 I'm Charley Butts. | nan chalri beocheuya I' m Charley Butts. | korpus-besar |
+| 1151 | Smallest cell I ever been in. | Smallest cell I ever been in. | korpus-besar |
+| 1152 | 아니, 난 독방은 질색이야 I don't like living alone here. | ani, nan dokbangeun jilsaegiya I don' t like living alone here. | korpus-besar |
+| 1153 | You'll get used to that, too. | You'll get used to that, too. | korpus-besar |
+| 1154 | Yard time! | Yard time! | korpus-besar |
+| 1155 | I got him next to me. | I got him next to me. | korpus-besar |
+| 1156 | Charley's butt? | Charley's butt? | korpus-besar |
+| 1157 | Charley Butts. | Charley Butts. | korpus-besar |
+| 1158 | Al Capone. | Al Capone. | korpus-besar |
+| 1159 | Thought you were dead. | Thought you were dead. | korpus-besar |
+| 1160 | I'll never die. | I'll never die. | korpus-besar |
+| 1161 | 나도 혼자 배웠어 내일 한판 하자고. | nado honja baewosseo naeil hanpan hajago. | korpus-besar |
+| 1162 | I just learned myself. | I just learned myself. | korpus-besar |
+| 1163 | We'll play tomorrow. | We'll play tomorrow. | korpus-besar |
+| 1164 | See you later, kid. | See you later, kid. | korpus-besar |
+| 1165 | I don't believe l just met Al Capone. | I don't believe l just met Al Capone. | korpus-besar |
+| 1166 | 난 박사야 - I'm Doc. | nan baksa ya - I' m Doc. | korpus-besar |
+| 1167 | 모두 들어가 Inside. | modu deureoga Inside. | korpus-besar |
+| 1168 | Everybody in. | Everybody in. | korpus-besar |
+| 1169 | Yes, sir? | Yes, sir? | korpus-besar |
+| 1170 | What's the reason? | What's the reason? | korpus-besar |
+| 1171 | You're deputy warden. | You're deputy warden. | korpus-besar |
+| 1172 | When do you want the suspension to begin? | When do you want the suspension to begin? | korpus-besar |
+| 1173 | It's not a suspension. | It's not a suspension. | korpus-besar |
+| 1174 | Painting privileges have been removed. | Painting privileges have been removed. | korpus-besar |
+| 1175 | 나에겐 그림뿐인데! | naegen geurimppuninde! | korpus-besar |
+| 1176 | 미안합니다, 박사 I'm sorry, Doc. | mianhapnida, baksa I' m sorry, Doc. | korpus-besar |
+| 1177 | I think there's something wrong with him. | I think there's something wrong with him. | korpus-besar |
+| 1178 | I'd keep my eye on Doc. | I'd keep my eye on Doc. | korpus-besar |
+| 1179 | He seems pretty upset. | He seems pretty upset. | korpus-besar |
+| 1180 | 새 테이블을 만들려면 도끼가 필요해요 I need a hatchet. | sae teibeureul mandeulryeomyeon dokkiga piryohaeyo I need a hatchet. | korpus-besar |
+| 1181 | Mr Zimmerman! | Mr Zimmerman! | korpus-besar |
+| 1182 | 이 녀석을 데리고 나가! | i nyeoseogeul derigo naga! | korpus-besar |
+| 1183 | 당장 끌고 나가! | dangjang kkeulgo naga! | korpus-besar |
+| 1184 | 자리로 돌아가 Get back to work. | jariro doraga Get back to work. | korpus-besar |
+| 1185 | 자, 보고서에 이걸 첨부하시오 Here. | ja, bogoseoe igeol cheombuhasio Here. | korpus-besar |
+| 1186 | Put that in your report. | Put that in your report. | korpus-besar |
+| 1187 | What were you doing back there, boy? | What were you doing back there, boy? | korpus-besar |
+| 1188 | '보이스 라이프' 있어 쭉쭉빵빵한 여왕들이 나오지 | ' boiseu raipeu' isseo jjukjjukppangppanghan yeowangdeuri naoji | korpus-besar |
+| 1189 | I know some queens who fight over it every month. | I know some queens who fight over it every month. | korpus-besar |
+| 1190 | 박사 얘기 들었어 | baksa yaegi deureosseo | korpus-besar |
+| 1191 | Somebody took away his painting privileges. | Somebody took away his painting privileges. | korpus-besar |
+| 1192 | 모리스 Morris. | moriseu Morris. | korpus-besar |
+| 1193 | I hear there was an accident in one of the shops. | I hear there was an accident in one of the shops. | korpus-besar |
+| 1194 | Accident? | Accident? | korpus-besar |
+| 1195 | Yeah, someone didn't like what he was painting, | Yeah, someone didn't like what he was painting, | korpus-besar |
+| 1196 | so someone won't let him paint. | so someone won't let him paint. | korpus-besar |
+| 1197 | Someone should have warned Doc to be careful what he paints. | Someone should have warned Doc to be careful what he paints. | korpus-besar |
+| 1198 | I think you're absolutely right, sir. | I think you're absolutely right, sir. | korpus-besar |
+| 1199 | 어떤 좀팽이가 열 받을지도 모르니까요 | eotteon jom paengiga yeol badeuljido moreunikkayo | korpus-besar |
+| 1200 | that some asshole will be offended, isn't there? | that some asshole will be offended, isn't there? | korpus-besar |
+| 1201 | Back in line. | Back in line. | korpus-besar |
+| 1202 | 이게 누구야, 앵글린 형제 Well, well. | ige nugu ya, aenggeulrin hyeongje Well, well. | korpus-besar |
+| 1203 | If it isn't the Anglins. | If it isn't the Anglins. | korpus-besar |
+| 1204 | What are you guys doing, just dropping by? | What are you guys doing, just dropping by? | korpus-besar |
+| 1205 | Not long. | Not long. | korpus-besar |
+| 1206 | Why The Rock? | Why The Rock? | korpus-besar |
+| 1207 | 애틀랜타 감옥 벽을 뛰어넘다 문제가 생겼어 | aeteulraenta gamok byeogeul ttwieoneomda munjega saenggyeosseo | korpus-besar |
+| 1208 | Yeah, that do present problems. | Yeah, that do present problems. | korpus-besar |
+| 1209 | They shipped us to Leavenworth. | They shipped us to Leavenworth. | korpus-besar |
+| 1210 | But we didn't like their accommodations, either. | But we didn't like their accommodations, either. | korpus-besar |
+| 1211 | Warden said he knew just the place for us. | Warden said he knew just the place for us. | korpus-besar |
+| 1212 | Is it true no one's ever bust out of here? | Is it true no one's ever bust out of here? | korpus-besar |
+| 1213 | It's opening up all kinds of new doors. | It's opening up all kinds of new doors. | korpus-besar |
+| 1214 | Some birthday. | Some birthday. | korpus-besar |
+| 1215 | 꿈에 그리던 샌프란시스코를 이렇게 보게 될 줄이야 I always wanted to see San Francisco. | kkume geurideon saenpeuransiseukoreul ireoke boge doel juriya I always wanted to see San Francisco. | korpus-besar |
+| 1216 | Never thought it'd be like this. | Never thought it'd be like this. | korpus-besar |
+| 1217 | What'd you get sent to the rock for? | What'd you get sent to the rock for? | korpus-besar |
+| 1218 | 차를 분해해서 부품을 팔다가 주립 감옥에 갔어 I'd sell the parts. | chareul bunhaehaeseo bupumeul paldaga jurip gamoge gasseo I' d sell the parts. | korpus-besar |
+| 1219 | Got sent to the state pen. | Got sent to the state pen. | korpus-besar |
+| 1220 | Not exactly. | Not exactly. | korpus-besar |
+| 1221 | So when I got out, l went back, and stole his car. | So when I got out, l went back, and stole his car. | korpus-besar |
+| 1222 | Unfortunately, l drove it across the state line, | Unfortunately, l drove it across the state line, | korpus-besar |
+| 1223 | Butts, you got a visitor. | Butts, you got a visitor. | korpus-besar |
+| 1224 | 안녕하세요, 아버지 Hello, father. | annyeonghaseyo, abeoji Hello, father. | korpus-besar |
+| 1225 | I was afraid you wouldn't let me. | I was afraid you wouldn't let me. | korpus-besar |
+| 1226 | Your mama's going to die. | Your mama's going to die. | korpus-besar |
+| 1227 | Charley? | Charley? | korpus-besar |
+| 1228 | You cannot discuss institution rules. | You cannot discuss institution rules. | korpus-besar |
+| 1229 | This is my personal life! | This is my personal life! | korpus-besar |
+| 1230 | You getting a kick out of it? | You getting a kick out of it? | korpus-besar |
+| 1231 | 사랑해요, 찰리 | saranghaeyo, chalri | korpus-besar |
+| 1232 | Hey, Frank. | Hey, Frank. | korpus-besar |
+| 1233 | If you try to get out, I want in. | If you try to get out, I want in. | korpus-besar |
+| 1234 | Mystery mounds. | Mystery mounds. | korpus-besar |
+| 1235 | We always have mystery mounds on Wednesday. | We always have mystery mounds on Wednesday. | korpus-besar |
+| 1236 | I can't taste it. | I can't taste it. | korpus-besar |
+| 1237 | 감옥 벽이 아주 낡았어 This cell block's really getting old. | gamok byeogi aju nalgasseo This cell block' s really getting old. | korpus-besar |
+| 1238 | The moist air corrodes the concrete. | The moist air corrodes the concrete. | korpus-besar |
+| 1239 | I took a nail clipper, and dug around the grille at the back of the cell. | I took a nail clipper, and dug around the grille at the back of the cell. | korpus-besar |
+| 1240 | to the top of the cell block and maybe onto the roof. | to the top of the cell block and maybe onto the roof. | korpus-besar |
+| 1241 | How will we hide the hole? | How will we hide the hole? | korpus-besar |
+| 1242 | We tear the ads from magazines. | We tear the ads from magazines. | korpus-besar |
+| 1243 | make cardboard, paint grilles on that, and put it in the hole, | make cardboard, paint grilles on that, and put it in the hole, | korpus-besar |
+| 1244 | 수건이나 가운 같은 걸 걸어 두면 잘 안 보일 거야 | sugeonina gaun gateun geol georeo dumyeon jal an boil geo ya | korpus-besar |
+| 1245 | maybe partially obscure it with a towel or whatever. | maybe partially obscure it with a towel or whatever. | korpus-besar |
+| 1246 | I've ordered an accordion to put in front of my hole. | I've ordered an accordion to put in front of my hole. | korpus-besar |
+| 1247 | They'll know we're gone at the next count. | They'll know we're gone at the next count. | korpus-besar |
+| 1248 | We'll leave at night, so they won't know till the morning. | We'll leave at night, so they won't know till the morning. | korpus-besar |
+| 1249 | make them out of plaster or cardboard or whatever. | make them out of plaster or cardboard or whatever. | korpus-besar |
+| 1250 | Put them in the bunks, the guards won't know. | Put them in the bunks, the guards won't know. | korpus-besar |
+| 1251 | You work in the barbershop. | You work in the barbershop. | korpus-besar |
+| 1252 | How do we cross the bay? | How do we cross the bay? | korpus-besar |
+| 1253 | You work in the clothing shop. | You work in the clothing shop. | korpus-besar |
+| 1254 | You're gonna steal some raincoats and some contact cement. | You're gonna steal some raincoats and some contact cement. | korpus-besar |
+| 1255 | I read how to do it in Popular Mechanics. | I read how to do it in Popular Mechanics. | korpus-besar |
+| 1256 | They'll think we're going to Frisco. | They'll think we're going to Frisco. | korpus-besar |
+| 1257 | 벽을 팔 동안 서로 보초를 서야지 | byeogeul pal dongan seoro bochoreul seoyaji | korpus-besar |
+| 1258 | I'll stand guard while you dig. | I'll stand guard while you dig. | korpus-besar |
+| 1259 | What are our chances? | What are our chances? | korpus-besar |
+| 1260 | Keep an eye out. | Keep an eye out. | korpus-besar |
+| 1261 | 누가 지었는지 바위라고 이름 한번 잘 지었어 | nuga jieotneunji bawi rago ireum hanbeon jal jieosseo | korpus-besar |
+| 1262 | Whoever named this place The Rock wasn't kidding. | Whoever named this place The Rock wasn't kidding. | korpus-besar |
+| 1263 | Hey, guard. | Hey, guard. | korpus-besar |
+| 1264 | And I want to work in the kitchen. | And I want to work in the kitchen. | korpus-besar |
+| 1265 | I'd like to join the kitchen detail. | I'd like to join the kitchen detail. | korpus-besar |
+| 1266 | Can I swap this spoon for another? | Can I swap this spoon for another? | korpus-besar |
+| 1267 | Damn right I can cook. | Damn right I can cook. | korpus-besar |
+| 1268 | Everybody loved my meatballs. | Everybody loved my meatballs. | korpus-besar |
+| 1269 | Did you quit or get fired? | Did you quit or get fired? | korpus-besar |
+| 1270 | 남자가 백인이래, 너처럼 He's white. | namjaga baeginirae, neocheoreom He' s white. | korpus-besar |
+| 1271 | just like you. | just like you. | korpus-besar |
+| 1272 | 감방 안에서 금속 두 개를 용접하는 거 가능한가? | gambang aneseo geumsok du gaereul yongjeophaneun geo ganeunghanga? | korpus-besar |
+| 1273 | 파는 도구, 찌르는 도구? | paneun dogu, jjireuneun dogu? | korpus-besar |
+| 1274 | Digging. | Digging. | korpus-besar |
+| 1275 | It ain't easy, but I could show you. | It ain't easy, but I could show you. | korpus-besar |
+| 1276 | There hasn't been a day that l've been on this rock | There hasn't been a day that l've been on this rock | korpus-besar |
+| 1277 | If l'd known, l'd have slashed my throat instead of my tendon. | If l'd known, l'd have slashed my throat instead of my tendon. | korpus-besar |
+| 1278 | Hey, Litmus, can you get me a dime? | Hey, Litmus, can you get me a dime? | korpus-besar |
+| 1279 | No problem. | No problem. | korpus-besar |
+| 1280 | Cost you an extra five. | Cost you an extra five. | korpus-besar |
+| 1281 | Hey, Frank, what's burning? | Hey, Frank, what's burning? | korpus-besar |
+| 1282 | Hey, Spoof, what's for breakfast? | Hey, Spoof, what's for breakfast? | korpus-besar |
+| 1283 | I smell something burning. | I smell something burning. | korpus-besar |
+| 1284 | I don't smell anything. | I don't smell anything. | korpus-besar |
+| 1285 | 기분 탓이겠지 철야 근무하면 몸이 축난다니까 | gibun tasigetji cheorya geunmuhamyeon momi chuknandanikka | korpus-besar |
+| 1286 | 그럼 제 처지가 되어 보시죠 Try it from my side. | geureom je cheojiga doeeo bosijyo Try it from my side. | korpus-besar |
+| 1287 | 철망이 철재 두 개에 용접이 되어 있다고? | cheolmangi cheoljae du gaee yongjeobi doeeo itdago? | korpus-besar |
+| 1288 | The grille's welded on two-hook anchors? | The grille's welded on two-hook anchors? | korpus-besar |
+| 1289 | If I get a wedge I may be able to knock those anchors loose. | If I get a wedge I may be able to knock those anchors loose. | korpus-besar |
+| 1290 | This might just be what l'm looking for. | This might just be what l'm looking for. | korpus-besar |
+| 1291 | But it won't get through the metal detector. | But it won't get through the metal detector. | korpus-besar |
+| 1292 | Morris, hold it. | Morris, hold it. | korpus-besar |
+| 1293 | 숨길 거라면 왜 그냥 갖고 탐지기를 지나가겠습니까? | sumgil geo ramyeon wae geunyang gatgo tamjigireul jinagagetseupnikka? | korpus-besar |
+| 1294 | Why would l try to take metal through a detector? | Why would l try to take metal through a detector? | korpus-besar |
+| 1295 | Move it. | Move it. | korpus-besar |
+| 1296 | Why did you order this stuff? | Why did you order this stuff? | korpus-besar |
+| 1297 | 화가 타입이 아닌데 You wouldn't know talent if it looked you in the face. | hwaga taibi aninde You wouldn' t know talent if it looked you in the face. | korpus-besar |
+| 1298 | 네 얼굴은 아무리 살펴봐도 싹수가 노래 | ne eolgureun amuri salpyeobwado ssaksuga norae | korpus-besar |
+| 1299 | 프랭크 Frank. | peuraengkeu Frank. | korpus-besar |
+| 1300 | What are you painting? | What are you painting? | korpus-besar |
+| 1301 | If you're using flesh-coloured paint, you better paint a portrait. | If you're using flesh-coloured paint, you better paint a portrait. | korpus-besar |
+| 1302 | Morris go to sleep early tonight? | Morris go to sleep early tonight? | korpus-besar |
+| 1303 | 깊이 잠들었나? | gipi jamdeureotna? | korpus-besar |
+| 1304 | Yeah, what's up? | Yeah, what's up? | korpus-besar |
+| 1305 | I saw the ventilator shart to the roof, but I can't reach it. | I saw the ventilator shart to the roof, but I can't reach it. | korpus-besar |
+| 1306 | How are you all coming? | How are you all coming? | korpus-besar |
+| 1307 | The hole's done, but l'm just starting the dummy. | The hole's done, but l'm just starting the dummy. | korpus-besar |
+| 1308 | I ain't doing too good. | I ain't doing too good. | korpus-besar |
+| 1309 | Tonight, John and I will go up. | Tonight, John and I will go up. | korpus-besar |
+| 1310 | You get those raincoats, might as well start hauling them up. | You get those raincoats, might as well start hauling them up. | korpus-besar |
+| 1311 | I'll wear one back from the shop each day. | I'll wear one back from the shop each day. | korpus-besar |
+| 1312 | There's a different hack there in the afternoon. | There's a different hack there in the afternoon. | korpus-besar |
+| 1313 | 올려 줘 Give me a boost. | olryeo jwo Give me a boost. | korpus-besar |
+| 1314 | The bars feel pretty solid. | The bars feel pretty solid. | korpus-besar |
+| 1315 | There seems to be a metal hood riveted onto higher uprights. | There seems to be a metal hood riveted onto higher uprights. | korpus-besar |
+| 1316 | There's an electrical outlet here. | There's an electrical outlet here. | korpus-besar |
+| 1317 | 모터와 드릴과 손전등만 있다면 만사 해결인데 | moteowa deurilgwa sonjeondeungman itdamyeon mansa haegyeorinde | korpus-besar |
+| 1318 | 전기 코드와 드릴을 빼 줄 수 있어? | jeongi kodeuwa deurireul ppae jul su isseo? | korpus-besar |
+| 1319 | Can you get me an extension cord and a drill bit from the shop? | Can you get me an extension cord and a drill bit from the shop? | korpus-besar |
+| 1320 | 시간 됐다, 감방으로 돌아가 | sigan dwaetda, gambangeuro doraga | korpus-besar |
+| 1321 | Back to the cells. | Back to the cells. | korpus-besar |
+| 1322 | Are you crazy? | Are you crazy? | korpus-besar |
+| 1323 | Hold it, Morris. | Hold it, Morris. | korpus-besar |
+| 1324 | Want to look at one of those cases. | Want to look at one of those cases. | korpus-besar |
+| 1325 | Try this one. | Try this one. | korpus-besar |
+| 1326 | Let's open it up. | Let's open it up. | korpus-besar |
+| 1327 | Give me a boost. | Give me a boost. | korpus-besar |
+| 1328 | My cardboard grille keeps slipping out. | My cardboard grille keeps slipping out. | korpus-besar |
+| 1329 | Put some contact cement around the edges. | Put some contact cement around the edges. | korpus-besar |
+| 1330 | 뗏목하고 구명조끼는? | ttetmokhago gumyeongjokkineun? | korpus-besar |
+| 1331 | 화요일 밤에 결행한다 Tuesday night, we go. | hwayoil bame gyeolhaenghanda Tuesday night, we go. | korpus-besar |
+| 1332 | What's that for? | What's that for? | korpus-besar |
+| 1333 | Just thinking about Doc. | Just thinking about Doc. | korpus-besar |
+| 1334 | They meant a lot to Doc. | They meant a lot to Doc. | korpus-besar |
+| 1335 | To me, too. | To me, too. | korpus-besar |
+| 1336 | 이건 규칙 위반이다, 모리스 알고 있지? | igeon gyuchik wibanida, moriseu algo itji? | korpus-besar |
+| 1337 | Get the medic. | Get the medic. | korpus-besar |
+| 1338 | Goodbye. | Goodbye. | korpus-besar |
+| 1339 | 감방 수색이다 Shakedown. | gambang susaegida Shakedown. | korpus-besar |
+| 1340 | Take a seat. | Take a seat. | korpus-besar |
+| 1341 | You'll get better. | You'll get better. | korpus-besar |
+| 1342 | 실례 Excuse me. | silrye Excuse me. | korpus-besar |
+| 1343 | That's one of the benefits of Alcatraz. | That's one of the benefits of Alcatraz. | korpus-besar |
+| 1344 | Has Morris been doing anything unusual? | Has Morris been doing anything unusual? | korpus-besar |
+| 1345 | 가끔 밤 늦게까지 버츠와 속닥거립니다 Split them up. | gakkeum bam neutgekkaji beocheuwa sokdak georipnida Split them up. | korpus-besar |
+| 1346 | Move Morris. | Move Morris. | korpus-besar |
+| 1347 | I missed you, Morris. | I missed you, Morris. | korpus-besar |
+| 1348 | I missed you so much, l got a present for you. | I missed you so much, l got a present for you. | korpus-besar |
+| 1349 | 당장 제자리로 돌아가! | dangjang jejariro doraga! | korpus-besar |
+| 1350 | Get your ass back there. | Get your ass back there. | korpus-besar |
+| 1351 | Well, l'm not going to give him the chance. | Well, l'm not going to give him the chance. | korpus-besar |
+| 1352 | We'll meet on top as soon as the lights are out. | We'll meet on top as soon as the lights are out. | korpus-besar |
+| 1353 | Where you going, Wolfie? | Where you going, Wolfie? | korpus-besar |
+| 1354 | I'm just going for a walk. | I'm just going for a walk. | korpus-besar |
+| 1355 | After six months in the hole, | After six months in the hole, | korpus-besar |
+| 1356 | Let's go. | Let's go. | korpus-besar |
+| 1357 | Butts, God damn it. | Butts, God damn it. | korpus-besar |
+| 1358 | Can't risk tearing this gear, what's left of it. | Can't risk tearing this gear, what's left of it. | korpus-besar |
+| 1359 | Watch the barbed wire. | Watch the barbed wire. | korpus-besar |
+| 1360 | It's moving day. | It's moving day. | korpus-besar |
+| 1361 | I said, get up, Morris. | I said, get up, Morris. | korpus-besar |
+| 1362 | I said get. | I said get. | korpus-besar |
+| 1363 | 경사, 뭘 찾았나? | gyeongsa, mwol chajatna? | korpus-besar |
+| 1364 | What have you got? | What have you got? | korpus-besar |
+| 1365 | Photos and a notebook of Clarence Anglin's. | Photos and a notebook of Clarence Anglin's. | korpus-besar |
+| 1366 | If that was important they wouldn't have lost it. | If that was important they wouldn't have lost it. | korpus-besar |
+| 1367 | Warden, I just got a message from the Director. | Warden, I just got a message from the Director. | korpus-besar |
+| 1368 | He wants you in Washington. | He wants you in Washington. | korpus-besar |
+| 1369 | Do chrysanthemums grow on this island? | Do chrysanthemums grow on this island? | korpus-besar |
+| 1370 | 그냥 궁금해서 The tides were mild and the fog light last night. | geunyang gunggeumhaeseo The tides were mild and the fog light last night. | korpus-besar |
+| 1371 | I wonder if they made it. | I wonder if they made it. | korpus-besar |
+| 1372 | 알겠습니다 Yes, sir. | algetseupnida Yes, sir. | korpus-besar |
+| 1373 | 수사관들은 시신을 찾을 거라고 장담했으나 찾지 못했다 | susagwandeureun sisineul chajeul geo rago jangdamhaesseuna chatji mothaetda | korpus-besar |
+| 1374 | 우리말을 하는 줄은 몰랐소 존스 박사 | urimareul haneun jureun molratso jonseu baksa | korpus-besar |
+| 1375 | 특별한 경우라서 | teukbyeolhan gyeongu raseo | korpus-besar |
+| 1376 | 그래, 사실이오? | geurae, sasirio? | korpus-besar |
+| 1377 | '누르하치'를 찾았다는 게? | ' nureuhachi'reul chajatdaneun ge? | korpus-besar |
+| 1378 | 어젯밤 아들까지 보낼 정도였으면 말이오 | eojetbam adeulkkaji bonael jeongdoyeosseumyeon mario | korpus-besar |
+| 1379 | 죽일 수도 있었소 | jugil sudo isseotso | korpus-besar |
+| 1380 | 소개 안 시켜줘요? | sogae an sikyeojwoyo? | korpus-besar |
+| 1381 | 여긴 윌리 스콧 저쪽은 인디아나 존스 | yeogin wilri seukot jeojjogeun indiana jonseu | korpus-besar |
+| 1382 | 고고학자는 마라나 찾는 괴상한 사람인 줄 알았는데요 | gogohakjaneun marana chatneun goesanghan saramin jul aratneundeyo | korpus-besar |
+| 1383 | 존스 박사가 찾아준 누르하치를 막 넘겨받으려던 참이었지 | jonseu baksaga chajajun nureuhachireul mak neomgyeo badeuryeodeon chamieotji | korpus-besar |
+| 1384 | 누르하치가 누구? | nureuhachiga nugu? | korpus-besar |
+| 1385 | 먼저 약속한 것부터 넘기시지 안 그러면. | meonjeo yaksokhan geotbuteo neomgisiji an geureomyeon. | korpus-besar |
+| 1386 | 이게 아니지, 라오 다이아몬드였을 텐데? | ige aniji, ra o daiamondeuyeosseul tende? | korpus-besar |
+| 1387 | 파리에서 산 건데 구멍을 두 개나 냈어요 | parieseo san geonde gumeongeul du gaena naesseoyo | korpus-besar |
+| 1388 | 자, 누르하치를 넘겨 주시지 | ja, nureuhachireul neomgyeo jusiji | korpus-besar |
+| 1389 | 이 작은 남자가 누르하치예요? | i jageun namjaga nureuhachi yeyo? | korpus-besar |
+| 1390 | 이 안에 청나라의 초대 황제인 누르하치의 유골이 있다 | i ane cheongnaraui chodae hwangjein nureuhachiui yugori itda | korpus-besar |
+| 1391 | 자, 다이아몬드를 다시 넘겨주시지 | ja, daiamondeureul dasi neomgyeojusiji | korpus-besar |
+| 1392 | 농담이오, 아님 내가 잘못 들은 거요? | nongdamio, anim naega jalmot deureun geo yo? | korpus-besar |
+| 1393 | 방금 독약을 마시지 않았소? | banggeum dogyageul masiji anatso? | korpus-besar |
+| 1394 | 아주 약효가 좋은 거지 | aju yakhyoga joeun geo ji | korpus-besar |
+| 1395 | 맘대로 하시오, 여자는 많으니까 | mamdaero hasio, yeojaneun maneunikka | korpus-besar |
+| 1396 | 서비스 만점이로군 | seobiseu manjeomirogun | korpus-besar |
+| 1397 | 웨이터가 아니었잖아? | weiteoga anieotjana? | korpus-besar |
+| 1398 | 우한은 내 오랜 친구지 게임 안 끝났어, 이리 줘 | uhaneun nae oraen chingu ji geim an kkeutnasseo, iri jwo | korpus-besar |
+| 1399 | 괜찮네, 살 수 있어 | gwaenchanne, sal su isseo | korpus-besar |
+| 1400 | 함께 많은 여행을 다녔지만 이 궁극적인 여행은 | hamkke maneun yeohaengeul danyeotjiman i gunggeukjeogin yeohaengeun | korpus-besar |
+| 1401 | 슬퍼 마시오, 존스 박사 곧 뒤를 따를 테니 | seulpeo masio, jonseu baksa got dwireul ttareul teni | korpus-besar |
+| 1402 | 과음하셨군요, 박사님 | gwaeumhasyeotgunyo, baksanim | korpus-besar |
+| 1403 | 나 죽기 싫어요 | na jukgi sireoyo | korpus-besar |
+| 1404 | 정체가 뭐예요? | jeongchega mwo yeyo? | korpus-besar |
+| 1405 | 와, 굉장해요 불시착했어요 | wa, goengjanghaeyo bulsichakhaesseoyo | korpus-besar |
+| 1406 | 쇼티 라운드, 달려 | syo ti raundeu, dalryeo | korpus-besar |
+| 1407 | 알았어요 단단히 잡으세요 | arasseoyo dandanhi jabeuseyo | korpus-besar |
+| 1408 | 아이한테 차를 몰게 해요? | aihante chareul molge haeyo? | korpus-besar |
+| 1409 | 사랑은 나중에 하세요 누가 쫓아와요 | sarangeun najunge haseyo nuga jjochawayo | korpus-besar |
+| 1410 | 목에 콱 걸려라 | moge kwak geolryeora | korpus-besar |
+| 1411 | 좋아, 정 원한다면 | joa, jeong wonhandamyeon | korpus-besar |
+| 1412 | 자, 들고 있어요 | ja, deulgo isseoyo | korpus-besar |
+| 1413 | 화상에, 손톱까지 부러졌어요! | hwasange, sontopkkaji bureojyeosseoyo! | korpus-besar |
+| 1414 | 존스 박사님, 난 웨버라고 부탁한 대로 좌석을 확보했지만 | jonseu baksanim, nan webeo rago butakhan daero jwaseogeul hwakbohaetjiman | korpus-besar |
+| 1415 | 닭들과 함께 타게 돼서 좀 불편하실 겁니다 | dakdeulgwa hamkke tage dwaeseo jom bulpyeonhasil geopnida | korpus-besar |
+| 1416 | 워낙 급히 구하다 보니 | wonak geuphi guhada boni | korpus-besar |
+| 1417 | 혹시 미국에서 온 가수 윌리 양 아닌가요? | hoksi migugeseo on gasu wilri yang aningayo? | korpus-besar |
+| 1418 | 잘 있으시오, 라오 | jal isseusio, rao | korpus-besar |
+| 1419 | 잘 가시오, 박사 | jal gasio, baksa | korpus-besar |
+| 1420 | 사자 조련사라도 되는 줄 알아요? | saja joryeonsa rado doeneun jul arayo? | korpus-besar |
+| 1421 | 따라오는 건 좋지만 그만 입 좀 다물겠소, 아가씨? | ttaraoneun geon jochiman geuman ip jom damulgetso, agassi? | korpus-besar |
+| 1422 | 내게서 줄곧 눈을 떼지 못한 게 누군데요? | naegeseo julgot nuneul tteji mothan ge nugundeyo? | korpus-besar |
+| 1423 | 이봐요, 일어나요, 어서요 | i bwayo, ireonayo, eoseoyo | korpus-besar |
+| 1424 | 존스 박사님이라고 해요 | jonseu baksanimirago haeyo | korpus-besar |
+| 1425 | 존스 박사님, 어서 일어나요 | jonseu baksanim, eoseo ireonayo | korpus-besar |
+| 1426 | 벌써 도착한 거요? | beolsseo dochakhan geo yo? | korpus-besar |
+| 1427 | 조종사가 없어요 모두 사라졌어요 | jojongsaga eopseoyo modu sarajyeosseoyo | korpus-besar |
+| 1428 | 조종할 줄 알죠? | jojonghal jul aljyo? | korpus-besar |
+| 1429 | 아뇨, 당신은요? | anyo, dangsineunyo? | korpus-besar |
+| 1430 | 연료계, 연료, 연료 | yeonryogye, yeonryo, yeonryo | korpus-besar |
+| 1431 | 쇼티, 나 좀 도와줘 | syoti, na jom dowajwo | korpus-besar |
+| 1432 | 여긴 바다가 아니고 하늘이에요! | yeogin badaga anigo haneurieyo! | korpus-besar |
+| 1433 | 그런대로 탈만하지? | geureondaero talmanhaji? | korpus-besar |
+| 1434 | 브레이크 밟아요! | beureikeu balbayo! | korpus-besar |
+| 1435 | 물은 싫어, 젖는 것도 싫고 - 당신은 정말 싫어 | mureun sireo, jeotneun geotdo silko - dangsineun jeongmal sireo | korpus-besar |
+| 1436 | 그래, 쇼티, 괜찮니? | geurae, syo ti, gwaenchanni? | korpus-besar |
+| 1437 | 여긴 대체 어디지? | yeogin daeche eodi ji? | korpus-besar |
+| 1438 | 굶주리는 주민들에겐 일주일치 음식이에요 | gumjurineun jumindeuregen iljuilchi eumsigieyo | korpus-besar |
+| 1439 | 이들을 모욕하는 거니까 난처하게 하지 말고 먹어요 | ideureul moyokhaneun geo nikka nancheohage haji malgo meogeoyo | korpus-besar |
+| 1440 | 델리까지 안내를 부탁드릴까요? | delrikkaji annaereul butak deurilkkayo? | korpus-besar |
+| 1441 | 대학으로 돌아가야 해서요 | daehageuro doragaya haeseoyo | korpus-besar |
+| 1442 | 사즈누가 안내할 거요 | sajeu nuga annaehal geoyo | korpus-besar |
+| 1443 | 가는 도중 판콧에 들러요 | ganeun dojung pankose deulreoyo | korpus-besar |
+| 1444 | 판콧은 그쪽 길이 아닌데요? | pankoseun geujjok giri anindeyo? | korpus-besar |
+| 1445 | 판콧 성으로 가야 돼요 | pankot seongeuro gaya dwaeyo | korpus-besar |
+| 1446 | 그 성은 오래 전에. | geu seongeun orae jeone. | korpus-besar |
+| 1447 | 새 국왕이 즉위했는데 어둠의 힘을 회복했어요 | sae gugwangi jeugwihaetneunde eodumui himeul hoebokhaesseoyo | korpus-besar |
+| 1448 | 우리 주민들을 죽였지요 | uri jumindeureul jugyeotjiyo | korpus-besar |
+| 1449 | 어떻게 말입니까? | eotteoke maripnikka? | korpus-besar |
+| 1450 | 판콧에서 악의 힘이 나와 마치 우기 때처럼 | pankoseseo agui himi nawa machi ugi ttaecheoreom | korpus-besar |
+| 1451 | 전 지역에 어둠을 몰고 왔습니다, 어둠을요 | jeon jiyeoge eodumeul molgo watseupnida, eodumeuryo | korpus-besar |
+| 1452 | 불길하댔잖아요 오래 살려면 내 말 들어요 | bulgilhadaetjanayo orae salryeomyeon nae mal deureoyo | korpus-besar |
+| 1453 | 그들이 우리 마을에서 시바링가를 훔쳐갔습니다 | geudeuri uri maeureseo sibaringgareul humchyeogatseupnida | korpus-besar |
+| 1454 | 마을을 지켜주는 신성한 돌이오 | maeureul jikyeojuneun sinseonghan dorio | korpus-besar |
+| 1455 | 시바께서 당신들을 보낸 거요 | sibakkeseo dangsindeureul bonaen geoyo | korpus-besar |
+| 1456 | 아니오, 우린 시바께 돌을 찾아달라고 기도했소 | anio, urin sibakke doreul chajadalrago gidohaetso | korpus-besar |
+| 1457 | 시바께서 당신들을 하늘에서 떨어지게 한 거요 | sibakkeseo dangsindeureul haneureseo tteoreojige han geoyo | korpus-besar |
+| 1458 | 그러니 판콧 성으로 가서 | geureoni pankot seongeuro gaseo | korpus-besar |
+| 1459 | 돌을 찾아 가져오시오 부탁이오 | doreul chaja gajyeo osio butagio | korpus-besar |
+| 1460 | 정말 그래서 우리가 떨어졌나요? | jeongmal geuraeseo uriga tteoreojyeotnayo? | korpus-besar |
+| 1461 | 저 사람들이 그렇게 믿는다는 거지 | jeo saramdeuri geureoke mitneundaneun geo ji | korpus-besar |
+| 1462 | 여기서 돌을 가져갔지요 | yeogiseo doreul gajyeogatjiyo | korpus-besar |
+| 1463 | 신성한 강의 돌처럼 매끄러웠죠? | sinseonghan gangui dolcheoreom maekkeureowotjyo? | korpus-besar |
+| 1464 | 본 적 있어요, 그런데 왜 국왕이 그걸 훔쳐갔을까요? | bon jeok isseoyo, geureonde wae gugwangi geugeol humchyeogasseulkkayo? | korpus-besar |
+| 1465 | 그들의 사악한 신을 섬기라는 거지만, 우린 못 해요 | geudeurui saakhan sineul seomgiraneun geo jiman, urin mot haeyo | korpus-besar |
+| 1466 | 그까짓 돌 하나로 왜 이러죠? | geukkajit dol hanaro wae ireojyo? | korpus-besar |
+| 1467 | 돌이 없으면 우물이 마르고 강물이 모래가 된대요 | dori eopseumyeon umuri mareugo gangmuri moraega doendaeyo | korpus-besar |
+| 1468 | 농작물이 안 자라고 가축도 모두 죽고 | nongjakmuri an jarago gachukdo modu jukgo | korpus-besar |
+| 1469 | 어느날 밤 벌판의 불을 끄고 돌아오니 여자들이 울면서. | eoneu nal bam beolpanui bureul kkeugo doraoni yeojadeuri ulmyeonseo. | korpus-besar |
+| 1470 | 그들이 아이들까지 잡아갔다고 하오 | geudeuri aideulkkaji jabagatdago hao | korpus-besar |
+| 1471 | 그 아이는 악마의 성에서 탈출했는데요 | geu aineun akmaui seongeseo talchulhaetneundeyo | korpus-besar |
+| 1472 | 거기엔 아직 애들이 많대요 어떻게 할거죠, 박사님? | geogien ajik aedeuri mantaeyo eotteoke halgeo jyo, baksanim? | korpus-besar |
+| 1473 | 아마 이 마을의 수호석을 샹카라 돌로 생각했나 보다 | ama i maeurui suhoseogeul syangka ra dolro saenggakhaetna boda | korpus-besar |
+| 1474 | 샹카라가 뭐죠? | syangkaraga mwo jyo? | korpus-besar |
+| 1475 | 부귀 영화란다 부귀와 영화. | bugwi yeonghwaranda bugwiwa yeonghwa. | korpus-besar |
+| 1476 | 윌리, 꾸물거릴 시간 없소 | wilri, kkumulgeoril sigan eopso | korpus-besar |
+| 1477 | 잠깐만요, 인디 델리까진 이렇게 못 가요 | jamkkanmanyo, indi delrikkajin ireoke mot gayo | korpus-besar |
+| 1478 | 우린 델리가 아니라 판콧 성에 가는 거요 | urin delriga anira pankot seonge ganeun geo yo | korpus-besar |
+| 1479 | 난 안 가요 난 가수예요, 누구 전화 없어요? | nan an gayo nan gasu yeyo, nugu jeonhwa eopseoyo? | korpus-besar |
+| 1480 | 호강하는 줄 알아 비싼 거야 | hoganghaneun jul ara bissan geo ya | korpus-besar |
+| 1481 | 미국에 가서 서커스를 할까? | miguge gaseo seokeoseureul halkka? | korpus-besar |
+| 1482 | 미국 좋아하니? | miguk joahani? | korpus-besar |
+| 1483 | 저 새들 정말 크네요 | jeo saedeul jeongmal keuneyo | korpus-besar |
+| 1484 | 저건 새가 아니고 대형 흡혈박쥐요 | jeogeon saega anigo daehyeong heuphyeol bakjwiyo | korpus-besar |
+| 1485 | 가만 있어, 다 좋은 거야 넌 말이지, 목욕 좀 해야겠다 | gaman isseo, da joeun geo ya neon mariji, mogyok jom haeyagetda | korpus-besar |
+| 1486 | 정말 재미있어요 | jeongmal jaemiisseoyo | korpus-besar |
+| 1487 | 나 상하이로 돌아갈래 그리운 내 집과 정원. | na sanghairo doragalrae geuriun nae jipgwa jeongwon. | korpus-besar |
+| 1488 | 돈 많은 친구와 리무진으로 파티에도 갔는데. | don maneun chinguwa rimujineuro patiedo gatneunde. | korpus-besar |
+| 1489 | 난 가수예요 이러다 목소리 버려요 | nan gasu yeyo ireoda moksori beoryeoyo | korpus-besar |
+| 1490 | 오늘은 여기서 묵어야겠다 | oneureun yeogiseo mugeoyagetda | korpus-besar |
+| 1491 | 에이스 쓰리 페어예요, 이겼어요 두 번만 더하면 다 따겠어요 | eiseu sseuri peeo yeyo, igyeosseoyo du beonman deo hamyeon da ttagesseoyo | korpus-besar |
+| 1492 | 포커에서 장담은 금물이야 | pokeoeseo jangdameun geummuriya | korpus-besar |
+| 1493 | 저 '경호원'은 어디서 알았죠? | jeo ' gyeonghowon'eun eodiseo aratjyo? | korpus-besar |
+| 1494 | 거리에서 잡았소 | georieseo jabatso | korpus-besar |
+| 1495 | 네 살 때 일본군의 공습으로 부모를 잃고 고아로 떠돌던 중 | ne sal ttae ilbongunui gongseubeuro bumoreul ilko goaro tteodoldeon jung | korpus-besar |
+| 1496 | 내 지갑을 털다가 잡혔소 맞지? | nae jigabeul teoldaga japhyeotso matji? | korpus-besar |
+| 1497 | 정말 시끄러운 여자라니까 | jeongmal sikkeureoun yeoja ranikka | korpus-besar |
+| 1498 | 이건 사기예요, 박사님 카드 넉장을 뺐어요 | i geon sagi yeyo, baksanim kadeu neokjangeul ppaesseoyo | korpus-besar |
+| 1499 | 잠깐, 이건 뭐지? | jamkkan, igeon mwo ji? | korpus-besar |
+| 1500 | 속이려고만 해요 박사님하고는 재미없어요 | sogiryeogoman haeyo baksanimhagoneun jaemieopseoyo | korpus-besar |
+| 1501 | 우리 주변으로 온갖 동물들이 득실거려요 | uri jubyeoneuro ongat dongmuldeuri deuksilgeoryeoyo | korpus-besar |
+| 1502 | 윌리는 일종의 애칭 같은 거요? | wilrineun iljongui aeching gateun geoyo? | korpus-besar |
+| 1503 | 예명이에요, 인디아나 | yemyeongieyo, indiana | korpus-besar |
+| 1504 | 왜 이런 곳에 끌고 왔죠? | wae ireon gose kkeulgo watjyo? | korpus-besar |
+| 1505 | 부귀 영화 때문에요? | bugwi yeonghwa ttaemuneyo? | korpus-besar |
+| 1506 | 이 오래된 그림의 인물은 사제인 샹카라를 의미해요 | i oraedoen geurimui inmureun sajein syangkarareul uimihaeyo | korpus-besar |
+| 1507 | 샹카라는 카일라사 산에서 힌두교의 신 시바를 만났죠 | syangka raneun kailrasa saneseo hindugyoui sin sibareul mannatjyo | korpus-besar |
+| 1508 | 그게 시바예요? | geuge siba yeyo? | korpus-besar |
+| 1509 | 뭘 주고 있는 거죠? | mwol jugo itneun geo jyo? | korpus-besar |
+| 1510 | 악에 맞서도록 신비한 마법의 돌 다섯 개를 주는 거요 | age matseodorok sinbihan mabeobui dol daseot gaereul juneun geo yo | korpus-besar |
+| 1511 | 우리 할아버진 마술사였어요 | uri harabeojin masulsayeosseoyo | korpus-besar |
+| 1512 | 마술로 애들을 행복하게 해줬지만 죽을 땐 가난했죠 | masulro aedeureul haengbokhage haejwotjiman jugeul ttaen gananhaetjyo | korpus-besar |
+| 1513 | 마법의 돌, 부귀와 영화라. | mabeobui dol, bugwiwa yeonghwa ra. | korpus-besar |
+| 1514 | 나 같으면 여기서 자겠는데, 안전을 위해서요 | na gateumyeon yeogiseo jagetneunde, anjeoneul wihaeseoyo | korpus-besar |
+| 1515 | 거기서 자느니 차라리 뱀과 자겠어요 | geogiseo janeuni charari baemgwa jagesseoyo | korpus-besar |
+| 1516 | 코끼린 정말 싫어 | kokkirin jeongmal sireo | korpus-besar |
+| 1517 | 그래, 쇼티 바로 저기가 판콧 성이다 | geurae, syoti baro jeogiga pankot seongida | korpus-besar |
+| 1518 | 박사님, 그게 뭐예요? | baksanim, geuge mwo yeyo? | korpus-besar |
+| 1519 | 코끼리를 다 데려갔어요 | kokkirireul da deryeogasseoyo | korpus-besar |
+| 1520 | 여기부턴 걸읍시다 | yeogibuteon georeupsida | korpus-besar |
+| 1521 | 그렇다고 세 분이 집을 찾는다고 보기도 그렇고 | geureotago se buni jibeul chatneundago bogido geureoko | korpus-besar |
+| 1522 | 우린 델리로 가는 길이죠 이쪽은 스콧 양, 여긴 라운드 군 | urin delriro ganeun girijyo ijjogeun seukot yang, yeogin raundeu gun | korpus-besar |
+| 1523 | 옥스포드에 있을 때 처음 당신 이름을 들었죠 | okseupodeue isseul ttae cheoeum dangsin ireumeul deureotjyo | korpus-besar |
+| 1524 | 난 판콧 성의 국왕 폐하를 모시는 차타 랄 수상입니다 | nan pankot seongui gugwang pyehareul mosineun cha ta ral su sangipnida | korpus-besar |
+| 1525 | 판콧에 온 걸 환영한다 | pankose on geol hwanyeonghanda | korpus-besar |
+| 1526 | 매혹적인 분 먼저. | maehokjeogin bun meonjeo. | korpus-besar |
+| 1527 | 쇼티, 내 면도기 못 봤니? | syoti, nae myeondogi mot bwatni? | korpus-besar |
+| 1528 | 오늘은 예기치 않은 손님이 많죠 저쪽은. | oneureun yegichi aneun sonnimi manchyo jeojjogeun. | korpus-besar |
+| 1529 | 블럼버트 대위입니다 존스 박사님이시죠? | beulreombeoteu daewiipnida jonseu baksanimisijyo? | korpus-besar |
+| 1530 | 부대를 이끌고 정기 순찰을 나오셨죠 | budaereul ikkeulgo jeonggi sunchareul naosyeotjyo | korpus-besar |
+| 1531 | 종종 영국의 이런 배려가 도를 지나치기도 합니다 | jongjong yeonggugui ireon baeryeoga doreul jinachigido hapnida | korpus-besar |
+| 1532 | 정말 아름답군요 | jeongmal areumdapgunyo | korpus-besar |
+| 1533 | 왕이 돈이 많은가 봐요. | wangi doni maneunga bwayo. | korpus-besar |
+| 1534 | 고생한 보람이 있을 것 같아요 | gosaenghan borami isseul geot gatayo | korpus-besar |
+| 1535 | 공주처럼 예뻐요 | gongjucheoreom yeppeoyo | korpus-besar |
+| 1536 | 아직 좋은 신부감이 없었나 보죠? | ajik joeun sinbugami eopseotna bojyo? | korpus-besar |
+| 1537 | 가장 고결하신 분이자 판콧 영토의 수호자인 | gajang gogyeolhasin bunija pankot yeongtoui suhojain | korpus-besar |
+| 1538 | 잘림 싱 폐하가. | jalrim sing pyehaga. | korpus-besar |
+| 1539 | 연상을 좋아할지도 몰라요 | yeonsangeul joahaljido molrayo | korpus-besar |
+| 1540 | 대위님으로부터 이곳의 역사와 반란 때의 역할에 대해 들었습니다 | daewinimeurobuteo i gosui yeoksawa banran ttaeui yeokhare daehae deureotseupnida | korpus-besar |
+| 1541 | 하지만 그 전의 다른 사건들도 흥미로웠죠 그 백년 전 '클라이브'가 통치하던 시절 말입니다 | hajiman geu jeonui dareun sageondeuldo heungmirowotjyo geu baeknyeon jeon ' keulraibeu'ga tongchihadeon sijeol maripnida | korpus-besar |
+| 1542 | 어떤 사건들 말이죠? | eotteon sageondeul marijyo? | korpus-besar |
+| 1543 | 제가 알기론 이 지역이 암살단의 본거지였다고 들었습니다만 | jega algiron i jiyeogi amsaldanui bongeojiyeotdago deureotseupnidaman | korpus-besar |
+| 1544 | 이 뱀 요리는 놀랍죠 | i baem yorineun nolrapjyo | korpus-besar |
+| 1545 | 박사님, 암살단의 활동은 이미 백년 전에 끝났습니다 | baksanim, amsal danui hwaldongeun imi baeknyeon jeone kkeutnatseupnida | korpus-besar |
+| 1546 | 그 단원들은 산 사람을 제물로 바치며 칼리 신을 숭배했지요 | geu danwondeureun san sarameul jemulro bachimyeo kalri sineul sungbaehaetjiyo | korpus-besar |
+| 1547 | 영국군이 뿌리를 뽑았죠 | yeonggukguni ppurireul ppobatjyo | korpus-besar |
+| 1548 | 우리가 들른 한 마을에선 | uriga deulreun han maeureseon | korpus-besar |
+| 1549 | 판콧 성이 악의 힘을 빌어 강성해진다는 말이 떠돌던데요 | pankot seongi agui himeul bireo gangseonghaejindaneun mari tteodoldeondeyo | korpus-besar |
+| 1550 | 헛소문에 불과합니다 그런 민담은 어디에나 있죠 | heot somune bulgwahapnida geureon mindameun eodiena itjyo | korpus-besar |
+| 1551 | 불안한 모양이군요, 대위님 | buranhan moyangigunyo, daewinim | korpus-besar |
+| 1552 | 불안한 게 아니라 흥미로워서 이러는 겁니다 | buranhan ge anira heungmirowoseo ireoneun geopnida | korpus-besar |
+| 1553 | 왜, 안 드시겠소? | wae, an deusigetso? | korpus-besar |
+| 1554 | 점심 때 먹었거든요 | jeomsim ttae meogeotgeodeunyo | korpus-besar |
+| 1555 | 판콧 성에서 뭔가를 훔쳐갔다고 들었습니다 | pankot seongeseo mwongareul humchyeogatdago deureotseupnida | korpus-besar |
+| 1556 | 이 나라에선 손님이 주인을 모욕하는 일은 별로 없소 | i naraeseon sonnimi juineul moyokhaneun ireun byeolro eopso | korpus-besar |
+| 1557 | 죄송합니다만 민담이라고 안 하셨나요? | joesonghapnidaman mindamirago an hasyeotnayo? | korpus-besar |
+| 1558 | 실례지만 다른. | silrye jiman dareun. | korpus-besar |
+| 1559 | 수프 같은 건 없나요? | supeu gateun geon eopnayo? | korpus-besar |
+| 1560 | 도둑 맞은 게 어떤 거라고 합니까? | doduk majeun ge eotteon geo rago hapnikka? | korpus-besar |
+| 1561 | 신성한 돌입니다 | sinseonghan doripnida | korpus-besar |
+| 1562 | 그 마을의 돌은 샹카라의 전설과 관련돼 있습니다 | geu maeurui doreun syangkaraui jeonseolgwa gwanryeondwae itseupnida | korpus-besar |
+| 1563 | 박사, 악의적인 소문은 다 그런 식이오 | baksa, aguijeogin somuneun da geureon sigio | korpus-besar |
+| 1564 | 온두라스에선 고고학자가 아니라 무덤 도굴범이 된 적이 있었다죠? | onduraseue seon gogohakjaga anira mudeom dogul beomi doen jeogi isseotdajyo? | korpus-besar |
+| 1565 | 신문에서 과장한 겁니다 | sinmuneseo gwajanghan geopnida | korpus-besar |
+| 1566 | 마다가스카르에선 당신 목을 베려고 벼른다던데 다시 가봤나요? | madagaseukareueseon dangsin mogeul beryeogo byeoreundadeonde dasi gabwatnayo? | korpus-besar |
+| 1567 | 그건 손도 아니고. | geugeon sondo anigo. | korpus-besar |
+| 1568 | 그건 오해였습니다 | geugeon ohaeyeotseupnida | korpus-besar |
+| 1569 | 우리도 그와 같은 경우죠 | urido geuwa gateun gyeongu jyo | korpus-besar |
+| 1570 | 나도 암살단 얘긴 들었습니다 처음엔 지어낸 건 줄 알았지만 | nado amsaldan yaegin deureotseupnida cheoeumen jieonaen geon jul aratjiman | korpus-besar |
+| 1571 | 그런 게 존재했고 그들은 나쁜 짓을 많이 했습니다 | geureon ge jonjaehaetgo geudeureun nappeun jiseul mani haetseupnida | korpus-besar |
+| 1572 | 왕으로서 부끄러운 일이지만 이젠 그런 일은 없을 것입니다 | wangeuroseo bukkeureoun irijiman ijen geureon ireun eopseul geosipnida | korpus-besar |
+| 1573 | 무례를 범했다면. | muryereul beomhaetdamyeon. | korpus-besar |
+| 1574 | 디저트 시간이오 | dijeoteu siganio | korpus-besar |
+| 1575 | 원숭이 골 냉채요 | wonsungi gol naengchaeyo | korpus-besar |
+| 1576 | 뭘 주든 내가 필요로 하는 건 아닐걸요 | mwol judeun naega piryoro haneun geon anilgeoryo | korpus-besar |
+| 1577 | 당신 정말 멋져요 시종으로 제격이에요 | dangsin jeongmal meotjyeoyo sijongeuro jegyeogieyo | korpus-besar |
+| 1578 | 목걸이를 하고 잘 거요? | mokgeorireul hago jal geo yo? | korpus-besar |
+| 1579 | 이것만 걸친 채로 | igeotman geolchin chaero | korpus-besar |
+| 1580 | 학자라면 많은 걸 탐구하죠? | hakja ramyeon maneun geol tamguhajyo? | korpus-besar |
+| 1581 | 나한테선 뭘 탐구할 거죠? | nahanteseon mwol tamguhal geo jyo? | korpus-besar |
+| 1582 | 밤에 어떤 화장을 하고 어떤 자세로 자는지를요? | bame eotteon hwajangeul hago eotteon jasero janeunjireuryo? | korpus-besar |
+| 1583 | 경험이라면 풍부하오 | gyeongheomiramyeon pungbuhao | korpus-besar |
+| 1584 | 나 때문에 많이 피곤했죠? | na ttaemune mani pigonhaetjyo? | korpus-besar |
+| 1585 | 내가 성질이 있어서요 | naega seongjiri isseoseoyo | korpus-besar |
+| 1586 | 악질은 아니었소 | akjireun anieotso | korpus-besar |
+| 1587 | 아마 최고라고 생각할걸요 | ama choego rago saenggakhalgeoryo | korpus-besar |
+| 1588 | 글쎄, 실험에서 선입견은 금물이니 결과는 내일 알려주겠소 | geulsse, silheomeseo seonipgyeoneun geummurini gyeolgwaneun naeil alryeojugetso | korpus-besar |
+| 1589 | 우쭐대는 꼴이라니 날 너무 쉽게 봤어요 | ujjuldaeneun kkorirani nal neomu swipge bwasseoyo | korpus-besar |
+| 1590 | 누가 할 소리, 당신은 자기 멋대로인 게 문제요 | nuga hal sori, dangsineun jagi meotdaeroin ge munje yo | korpus-besar |
+| 1591 | 그 잘난 자존심 때문에 인정 안 하는 거 다 알아요 | geu jalnan jajonsim ttaemune injeong an haneun geo da arayo | korpus-besar |
+| 1592 | 야간 습성이라고? | yagan seupseongirago? | korpus-besar |
+| 1593 | 내일 알려준다고? | naeil alryeojundago? | korpus-besar |
+| 1594 | 내가 가야 하나. | naega gaya hana. | korpus-besar |
+| 1595 | 인디아나 존스, 평생 후회할걸요 다 잡은 고기 놓친 거라구요! | indiana jonseu, pyeongsaeng huhoehalgeoryo da jabeun gogi nochin geo raguyo! | korpus-besar |
+| 1596 | 어디, 푹 자면서 개꿈이나 꿔요! | eodi, puk jamyeonseo gae kkumina kkwoyo! | korpus-besar |
+| 1597 | 일생일대의 모험은 물 건너 갔어요 | ilsaengildaeui moheomeun mul geonneo gasseoyo | korpus-besar |
+| 1598 | 박사님, 채찍이요 | baksanim, chaejjigiyo | korpus-besar |
+| 1599 | 쇼티, 스위치 꺼 | syoti, seuwichi kkeo | korpus-besar |
+| 1600 | 너무 거친 건 싫어요 | neomu geochin geon sireoyo | korpus-besar |
+| 1601 | 왜 그러는 거예요? | wae geureoneun geo yeyo? | korpus-besar |
+| 1602 | 진짜는 여기 있다니까요 | jinjjaneun yeogi itdanikkayo | korpus-besar |
+| 1603 | 발자국을 따르라' | baljagugeul ttareura' | korpus-besar |
+| 1604 | '진리를 거역하지 말라' | ' jinrireul geoyeokhaji malra' | korpus-besar |
+| 1605 | 쇼티, 내 뒤에 붙어서 따라와 아무것도 건드리면 안돼 | syoti, nae dwie buteoseo ttarawa amugeotdo geondeurimyeon an dwae | korpus-besar |
+| 1606 | 알았어요, 이젠 아무것도 안 건드릴게요 | arasseoyo, ijen amugeotdo an geondeurilgeyo | korpus-besar |
+| 1607 | 과자가 아니야 어디 보자 | gwajaga aniya eodi boja | korpus-besar |
+| 1608 | 안돼, 벽에 기대고 서있어 | an dwae, byeoge gidaego seoisseo | korpus-besar |
+| 1609 | 벽에 기대고 서랬잖아요 이건 내 잘못 아니에요 | byeoge gidaego seoraetjanayo igeon nae jalmot anieyo | korpus-besar |
+| 1610 | 또 더러워지겠군 | tto deoreowojigetgun | korpus-besar |
+| 1611 | 심각하단 말이오 | simgakhadan mario | korpus-besar |
+| 1612 | 여기에 시체가 있다구요 | yeogie sichega itdaguyo | korpus-besar |
+| 1613 | 빨리 안 오면 우리도 시체가 돼요 | ppalri an omyeon urido sichega dwaeyo | korpus-besar |
+| 1614 | 정말 못 말린다니까 | jeongmal mot malrindanikka | korpus-besar |
+| 1615 | 얘기가 기니까 나중에 해주겠소 | yaegiga ginikka najunge haejugetso | korpus-besar |
+| 1616 | 맙소사, 이게 또 뭐람 | mapsosa, ige tto mworam | korpus-besar |
+| 1617 | 아무것도 안 보여요 | amugeotdo an boyeoyo | korpus-besar |
+| 1618 | 손톱이 부러졌어 | sontobi bureojyeosseo | korpus-besar |
+| 1619 | 당신 오른쪽 말이오 당신 오른쪽 | dangsin oreunjjok mario dangsin oreunjjok | korpus-besar |
+| 1620 | 뭔가 끈적거려요 못하겠어요 | mwonga kkeunjeokgeoryeoyo mot hagesseoyo | korpus-besar |
+| 1621 | 윌리, 죽는단 말이오! | wilri, jukneundan mario! | korpus-besar |
+| 1622 | 어서 떼어줘요, 어서 온몸에 다 붙었어요 | eoseo tteeojwoyo, eoseo on mome da buteosseoyo | korpus-besar |
+| 1623 | 내가 아니라 아줌마였어요 | naega anira ajummayeosseoyo | korpus-besar |
+| 1624 | 암살단의 의식이지 칼리의 숭배자들 | amsal danui uisigiji kalriui sungbaejadeul | korpus-besar |
+| 1625 | 아직 살아 있어 | ajik sara isseo | korpus-besar |
+| 1626 | 마을에서 훔쳐온 게 저거야 샹카라의 돌 중 하나지 | maeureseo humchyeoon ge jeogeoya syangkaraui dol jung hana ji | korpus-besar |
+| 1627 | 저 돌들은 함께 모이면 안의 다이아몬드가 빛난대 | jeo doldeureun hamkke moimyeon anui daiamondeuga bitnandae | korpus-besar |
+| 1628 | 두 사람은 여기 가만 있어 쇼티, 너만 믿는다 | du sarameun yeogi gaman isseo syoti, neoman mitneunda | korpus-besar |
+| 1629 | 돌 때문에 여길 온 거요 | dol ttaemune yeogil on geoyo | korpus-besar |
+| 1630 | 부귀 영화 때문에 죽고 말 거예요 | bugwi yeonghwa ttaemune jukgo mal geo yeyo | korpus-besar |
+| 1631 | 하지만 오늘은 아니지 | hajiman oneureun aniji | korpus-besar |
+| 1632 | 어딜 가는 거지? | eodil ganeun geo ji? | korpus-besar |
+| 1633 | 빨리 도망가요, 빨리요! | ppalri domanggayo, ppalriyo! | korpus-besar |
+| 1634 | 그것 봐요, 오래 살려면 내 말대로 했어야죠 | geugeot bwayo, orae salryeomyeon nae maldaero haesseoyajyo | korpus-besar |
+| 1635 | 시바께 죽음을 빌었지만 소용 없어요 | sibakke jugeumeul bireotjiman soyong eopseoyo | korpus-besar |
+| 1636 | 칼리가 날 차지할 거예요 | kalriga nal chajihal geo yeyo | korpus-besar |
+| 1637 | 칼리 마의 깊은 잠에 빠져요 | kalri maui gipeun jame ppajyeoyo | korpus-besar |
+| 1638 | 살아 있지만 악몽에 빠져요 피를 마시면 악몽에서 못 깨요 | sara itjiman akmonge ppajyeoyo pireul masimyeon akmongeseo mot kkaeyo | korpus-besar |
+| 1639 | 너는 샹카라의 돌을 훔치려다 잡혔다 | neoneun syangkaraui doreul humchiryeoda japhyeotda | korpus-besar |
+| 1640 | 다섯 개의 돌은 전쟁 중에 너 같은 도둑들에 의해 사라졌지 | daseot gaeui doreun jeonjaeng junge neo gateun dodukdeure uihae sarajyeotji | korpus-besar |
+| 1641 | 내가 도둑이라고? | naega dodugirago? | korpus-besar |
+| 1642 | 두 개는 못 찾은 모양이로군 | du gaeneun mot chajeun moyangirogun | korpus-besar |
+| 1643 | 백년 전 영국군이 이 사원을 공격했을 때 한 사제가 그 두 개를 여기 지하묘지에 묻었다 | baeknyeon jeon yeongguk guni i sawoneul gonggyeokhaesseul ttae han sajega geu du gaereul yeogi jiha myojie mudeotda | korpus-besar |
+| 1644 | 그래서 파는 거로군 아이들을 노예처럼 부리면서 | geuraeseo paneun geo rogun aideureul noyecheoreom burimyeonseo | korpus-besar |
+| 1645 | 채굴되는 보석으로 자금도 마련하면서 | chaeguldoeneun boseogeuro jageumdo maryeonhamyeonseo | korpus-besar |
+| 1646 | 두 개의 돌도 찾는 거지 | du gaeui doldo chatneun geo ji | korpus-besar |
+| 1647 | 다섯 개의 돌이 다 모이면 아무도 우릴 막을 수 없다 | daseot gaeui dori da moimyeon amudo uril mageul su eopda | korpus-besar |
+| 1648 | 꿈 한번 야무지군 | kkum hanbeon yamujigun | korpus-besar |
+| 1649 | 거짓말인 줄 아나? | geojitmarin jul ana? | korpus-besar |
+| 1650 | 믿게 될걸, 존스 박사 | mitge doelgeol, jonseu baksa | korpus-besar |
+| 1651 | 독실한 신도가 될 테니 | doksilhan sindoga doel teni | korpus-besar |
+| 1652 | 박사님, 마시면 안 돼요 나빠요, 안 돼요! | baksanim, masimyeon an dwaeyo nappayo, an dwaeyo! | korpus-besar |
+| 1653 | 함부로 날뛰지 못하게 해주마 | hamburo nalttwiji mothage haejuma | korpus-besar |
+| 1654 | 그 애한텐 손대지 마 | geu aehanten sondaeji ma | korpus-besar |
+| 1655 | 영국군은 말살되고 이슬람교도 사라진다 | yeonggukguneun malsaldoego iseulramgyodo sarajinda | korpus-besar |
+| 1656 | 유대의 신이 죽고 예수까지 잊혀지게 되면. | yudaeui sini jukgo yesukkaji ithyeojige doemyeon. | korpus-besar |
+| 1657 | 칼리 마가 세상을 지배할 것이다 | kalri maga sesangeul jibaehal geosida | korpus-besar |
+| 1658 | 칼리 마는 우리의 수호신 우리는 그 자녀들이다 | kalri maneun uriui suhosin urineun geu janyeodeurida | korpus-besar |
+| 1659 | 영원한 섬김을 맹세하며 인간의 살과. | yeongwonhan seomgimeul maengsehamyeo inganui salgwa. | korpus-besar |
+| 1660 | 저 여자는 모든 걸 보고 들었으니 입을 막아야 한다 | jeo yeojaneun modeun geol bogo deureosseuni ibeul magaya handa | korpus-besar |
+| 1661 | 나가면 정말 형편 없는 곳이라고 소문 내겠어 | nagamyeon jeongmal hyeongpyeon eopneun gosirago somun naegesseo | korpus-besar |
+| 1662 | 인디, 제발 도와줘요 대체 왜 그래요? | indi, jebal dowajwoyo daeche wae geuraeyo? | korpus-besar |
+| 1663 | 인디아나 제발. | indiana jebal. | korpus-besar |
+| 1664 | 제발, 정신 차려요 | jebal, jeongsin charyeoyo | korpus-besar |
+| 1665 | 당신은 저들과 달라요 저들과는 다르다구요 | dangsineun jeodeulgwa dalrayo jeodeulgwaneun dareudaguyo | korpus-besar |
+| 1666 | 정신 차려요, 제발 날 구해줘요 | jeongsin charyeoyo, jebal nal guhaejwoyo | korpus-besar |
+| 1667 | 대체 왜 이래요? | daeche wae iraeyo? | korpus-besar |
+| 1668 | 이건 꿈이야, 그래 깨어나기만 하면 돼 | igeon kkumiya, geurae kkaeeonagiman hamyeon dwae | korpus-besar |
+| 1669 | 정신차려요, 박사님, 어서 | jeongsin charyeoyo, baksanim, eoseo | korpus-besar |
+| 1670 | 인디, 미안해요 | indi, mianhaeyo | korpus-besar |
+| 1671 | 정신 차려요 어서요 | jeongsin charyeoyo eoseoyo | korpus-besar |
+| 1672 | 우린 친구잖아요? | urin chingu janayo? | korpus-besar |
+| 1673 | 윌리, 정신 차려요 | wilri, jeongsin charyeoyo | korpus-besar |
+| 1674 | 윌리, 예전의 나란 말이오 | wilri, yejeonui na ran mario | korpus-besar |
+| 1675 | 어서 여길 나가요 | eoseo yeogil nagayo | korpus-besar |
+| 1676 | 그래, 모두 함께 | geurae, modu hamkke | korpus-besar |
+| 1677 | 그래, 안 되겠다 | geurae, an doegetda | korpus-besar |
+| 1678 | 내려 놔 죽이겠어, 내려 놔 | naeryeo nwa jugigesseo, naeryeo nwa | korpus-besar |
+| 1679 | 모두 악마의 꿈이었어 | modu akmaui kkumieosseo | korpus-besar |
+| 1680 | 쇼티, 거기서 장난 말고 어서 내려와, 어서! | syoti, geogiseo jangnan malgo eoseo naeryeowa, eoseo! | korpus-besar |
+| 1681 | 명심해, 왼쪽 터널로 나가 | myeongsimhae, oenjjok teoneolro naga | korpus-besar |
+| 1682 | 왼쪽 터널이에요, 왼쪽 인디, 왼쪽으로 가야 돼요! | oenjjok teoneorieyo, oenjjok indi, oenjjogeuro gaya dwaeyo! | korpus-besar |
+| 1683 | 따돌리려면 그 방법 밖에 없어 | ttadolriryeomyeon geu bangbeop bakke eopseo | korpus-besar |
+| 1684 | 쇼티, 와서 브레이크 잡아 | syoti, waseo beureikeu jaba | korpus-besar |
+| 1685 | 탈선 안 하게 커브에서 조심하고 | talseon an hage keobeueseo josimhago | korpus-besar |
+| 1686 | 인디, 살려줘요 | indi, salryeojwoyo | korpus-besar |
+| 1687 | 인디, 잡아당겨요, 어서요! | indi, jabadanggyeoyo, eoseoyo! | korpus-besar |
+| 1688 | 브레이크, 속도 줄여도 돼 | beureikeu, sokdo juryeodo dwae | korpus-besar |
+| 1689 | 너무 빨라요, 살려줘 이러다 충돌하겠어요 | neomu ppalrayo, salryeojwo ireoda chungdolhagesseoyo | korpus-besar |
+| 1690 | 물, 물, 물 어디 있어? | mul, mul, mul eodi isseo? | korpus-besar |
+| 1691 | 저런, 연기가 나요! | jeoreon, yeongiga nayo! | korpus-besar |
+| 1692 | 물이다, 물 어서 피해 | murida, mul eoseo pihae | korpus-besar |
+| 1693 | 다리로 가, 어서 | dariro ga, eoseo | korpus-besar |
+| 1694 | 가요, 이쪽이에요 | gayo, ijjogieyo | korpus-besar |
+| 1695 | 괜찮아요, 튼튼해요 가요, 튼튼하다구요 | gwaenchanayo, teunteunhaeyo gayo, teunteunhadaguyo | korpus-besar |
+| 1696 | 봐요, 튼튼하다니까요, 어서요 | bwayo, teunteunhadanikkayo, eoseoyo | korpus-besar |
+| 1697 | 살려줘요, 떨어지겠어요 | salryeojwoyo, tteoreojigesseoyo | korpus-besar |
+| 1698 | 이건 재미없어요 | igeon jaemieopseoyo | korpus-besar |
+| 1699 | 네가 명령할 처지가 아닐 텐데? | nega myeongryeonghal cheojiga anil tende? | korpus-besar |
+| 1700 | 안 풀어주면 떨어뜨리겠다 | an pureojumyeon tteoreotteurigetda | korpus-besar |
+| 1701 | 맘대로 해, 찾으면 되니까 너도 시체로 발견될 테지 | mamdaero hae, chajeumyeon doenikka neodo sichero balgyeondoel teji | korpus-besar |
+| 1702 | 꽉 잡아요, 그네 탈 거래요 | kkwak jabayo, geune tal geo raeyo | korpus-besar |
+| 1703 | 제정신으론 저렇게 못 하죠 | je jeongsineuron jeoreoke mot hajyo | korpus-besar |
+| 1704 | 몰라 람, 지옥에서 칼리를 만날 준비나 해라 | molra ram, jiogeseo kalrireul mannal junbina haera | korpus-besar |
+| 1705 | 인디, 심장 조심해요, 심장이요! | indi, simjang josimhaeyo, simjangiyo! | korpus-besar |
+| 1706 | 돌은 내 것이다 | doreun nae geosida | korpus-besar |
+| 1707 | 넌 시바를 거역했다 | neon sibareul geoyeokhaetda | korpus-besar |
+| 1708 | 오는 줄 알고 있었소 마을에 생명이 돌아왔소 | oneun jul algo isseotso maeure saengmyeongi dorawatso | korpus-besar |
+| 1709 | 당신이 찾아온 돌의 신비를 알겠지요? | dangsini chaja on dorui sinbireul algetjiyo? | korpus-besar |
+| 1710 | 네, 그 힘을 알 것 같습니다 | ne, geu himeul al geot gatseupnida | korpus-besar |
+| 1711 | 가지지 그랬어요? | gajiji geuraesseoyo? | korpus-besar |
+| 1712 | 박물관에 진열돼서 먼지나 뒤집어 쓸 텐데? | bakmulgwane jinyeoldwae seo meonjina dwijibeo sseul tende? | korpus-besar |
+| 1713 | 부귀 영화를 잃어버렸네요? | bugwi yeonghwareul ireobeoryeotneyo? | korpus-besar |
+| 1714 | 델리로 가는 중에 생길지도 모르지 | delriro ganeun junge saenggiljido moreuji | korpus-besar |
+| 1715 | 천만에요 모험은 이제 안 해요, 박사님 | cheonmane yo moheomeun ije an haeyo, baksanim | korpus-besar |
+| 1716 | 하지만 재미있었잖소? | hajiman jaemiisseotjansso? | korpus-besar |
+| 1717 | 내가 누구 때문에 그렇게 고생했는데 그래요? | naega nugu ttaemune geureoke gosaenghaetneunde geuraeyo? | korpus-besar |
+| 1718 | 뱀을 먹거나 심장을 뽑아내지도 않는 내 좋은 고향으로 가겠어요 | baemeul meokgeona simjangeul ppobanaejido anneun nae joeun gohyangeuro gagesseoyo | korpus-besar |
+| 1719 | 그쪽이나 재미 많이 봐요 실례지만 델리까지 안내. | geujjogina jaemi mani bwayo silrye jiman delrikkaji an nae. | korpus-besar |
+| 1720 | 이보다 더 좋은 가격과 더 좋은 서비스는 힐 밸리에선 찾을수 없죠 | iboda deo joeun gagyeokgwa deo joeun seobiseuneun hil baelrieseon chajeulsu eopjyo | korpus-besar |
+| 1721 | 세일은 이 달 말까지만 합니다 이 이슈를 오늘 의원들이 투표를 할 예정입니다 | seireun i dal malkkajiman hapnida i isyureul oneul uiwondeuri tupyoreul hal yejeongipnida | korpus-besar |
+| 1722 | 부정했습니다 리비아 테러단체가 도난을 했다고 주장을 했습니다만 | bujeonghaetseupnida ribia tereo danchega donaneul haetdago jujangeul haetseupnidaman | korpus-besar |
+| 1723 | 관계자들은 원인이 간단한 서류상의 문제라고 수정발표를 했습니다 | gwangyejadeureun wonini gandanhan seoryusangui munje rago sujeong balpyoreul haetseupnida | korpus-besar |
+| 1724 | 아직도 도난 사건을 수사중인 FBI는 | ajikdo donan sageoneul susajungin FBIneun | korpus-besar |
+| 1725 | 집에 안계세요? | jibe an gye seyo? | korpus-besar |
+| 1726 | 아인슈타인, 어디 있니? | ainsyutain, eodi itni? | korpus-besar |
+| 1727 | 도대체 무슨 일이지? | dodaeche museun iriji? | korpus-besar |
+| 1728 | 엄청난 발명을 했고 네 도움이 필요해 | eomcheongnan balmyeongeul haetgo ne doumi piryohae | korpus-besar |
+| 1729 | 박사님, 무슨 일이에요? | baksanim, museun irieyo? | korpus-besar |
+| 1730 | 일주일 내내 어디 계셨어요? | iljuil naenae eodi gyesyeosseoyo? | korpus-besar |
+| 1731 | 기억을 되살려 주는구나 | gieogeul doesalryeo juneunguna | korpus-besar |
+| 1732 | 앰프에 기타 연결하지 마라 | aempeue gita yeongyeolhaji mara | korpus-besar |
+| 1733 | 폭발할 위험이 약간 있단다 | pokbalhal wiheomi yakgan itdanda | korpus-besar |
+| 1734 | 네, 명심할게요 | ne, myeongsimhalgeyo | korpus-besar |
+| 1735 | 그래, 이따가 새벽에 보자 잊어먹지 마 | geurae, ittaga saebyeoge boja ijeomeokji ma | korpus-besar |
+| 1736 | 내 실험이 성공했어! | nae silheomi seonggonghaesseo! | korpus-besar |
+| 1737 | 젠장, 학교 지각이네 | jenjang, hakgyo jigagine | korpus-besar |
+| 1738 | 됐어, 여긴 안전한것 같아 | dwaesseo, yeogin anjeonhangeot gata | korpus-besar |
+| 1739 | 이번엔 내 잘못이 아니야 | ibeonen nae jalmosi aniya | korpus-besar |
+| 1740 | 아직도 브라운 박사랑 어울린다는 건가, 맥플라이 군? | ajikdo beuraun baksarang eoulrindaneun geonga, maekpeulrai gun? | korpus-besar |
+| 1741 | 파커 양, 지각이군 | pakeo yang, jigagigun | korpus-besar |
+| 1742 | 내가 한마디 충고해 주지 | naega han madi chunggohae juji | korpus-besar |
+| 1743 | 브라운 박사라 불리는 자는 위험하고 정말 미친 사람이야 | beuraun baksa ra bulrineun janeun wiheomhago jeongmal michin saramiya | korpus-besar |
+| 1744 | 같이 어울려 다니면 큰일날 거야 | gati eoulryeo danimyeon keunil nal geo ya | korpus-besar |
+| 1745 | 태도에 정말 문제가 있군 태만한 자식! | taedoe jeongmal munjega itgun taemanhan jasik! | korpus-besar |
+| 1746 | 네 아버지 학생시절을 기억나게 하는군 | ne abeoji haksaeng sijeoreul gieoknage haneungun | korpus-besar |
+| 1747 | 네 아버지도 태만했지 | ne abeojido taemanhaetji | korpus-besar |
+| 1748 | 이제 가도 될까요? | ije gado doelkkayo? | korpus-besar |
+| 1749 | 자네 밴드가 오늘 방과후 학교 오디션에 등록돼 있더군 | jane baendeuga oneul banggwa hu hakgyo odisyeone deungrokdwae itdeogun | korpus-besar |
+| 1750 | 시간 낭비할 필요 없잖아 자넨 기회도 없을거야 | sigan nangbihal piryo eopjana janen gihoedo eopseulgeo ya | korpus-besar |
+| 1751 | 네 아버지랑 꼭 닮았어 | ne abeojirang kkok dalmasseo | korpus-besar |
+| 1752 | 맥플라이 집안 사람은 힐 밸리 역사상 결국 아무것도 못했어 | maekpeulrai jiban sarameun hil baelri yeoksasang gyeolguk amugeotdo mot haesseo | korpus-besar |
+| 1753 | 네, 하지만 역사가 바뀔 겁니다 | ne, hajiman yeoksaga bakkwil geopnida | korpus-besar |
+| 1754 | 밴드 오디션 좋아요 | baendeu odisyeon joayo | korpus-besar |
+| 1755 | 저흰 핀헤드라고 합니다 | jeo huin pin hedeu rago hapnida | korpus-besar |
+| 1756 | 좋아, 고마워요 고마워요 | joa, gomawoyo gomawoyo | korpus-besar |
+| 1757 | 너무 시끄러운 것 같군요 | neomu sikkeureoun geot gatgunyo | korpus-besar |
+| 1758 | 다음 팀 누구죠? | daeum tim nugu jyo? | korpus-besar |
+| 1759 | 정직, 친절, 성실 골디 윌슨 시장을 재당선 시킵시다 | jeongjik, chinjeol, seongsil goldi wilseun sijangeul jae dangseon sikipsida | korpus-besar |
+| 1760 | 윌슨 시장은 반드시 공약을 실천 합니다 | wilseun sijangeun bandeusi gongyageul silcheon hapnida | korpus-besar |
+| 1761 | 말도 안돼 앞에 나서서 연주할 기회도 없을거야 | maldo an dwae ape naseoseo yeonjuhal gihoedo eopseulgeo ya | korpus-besar |
+| 1762 | 마티, 한번 떨어졌다고 해서 그게 끝은 아니잖아 | mati, hanbeon tteoreojyeotdago haeseo geuge kkeuteun anijana | korpus-besar |
+| 1763 | 난 음악엔 재능이 없나봐 | nan eumagen jaeneungi eopnabwa | korpus-besar |
+| 1764 | 너 실력 좋아 정말로 재능 있어 | neo silryeok joa jeongmalro jaeneung isseo | korpus-besar |
+| 1765 | 네 오디션 테이프 멋져 음반사에 보내봐 | ne odisyeon teipeu meotjyeo eumban sae bonaebwa | korpus-besar |
+| 1766 | 만약 테이프를 보냈는데 맘에 들어하지 않으면? | manyak teipeureul bonaetneunde mame deureohaji aneumyeon? | korpus-besar |
+| 1767 | 만약 난 재능 없다고 하면? | manyak nan jaeneung eopdago hamyeon? | korpus-besar |
+| 1768 | 만약 미래가 보이지 않으니 저리 꺼져하면? | manyak miraega boiji aneuni jeori kkeojyeo hamyeon? | korpus-besar |
+| 1769 | 그런 거절은 내가 못견딜것 같아 | geureon geojeoreun naega mot gyeondilgeot gata | korpus-besar |
+| 1770 | 세상에, 내가 꼭 우리 아버지처럼 얘기하잖아 | sesange, naega kkok uri abeojicheoreom yaegihajana | korpus-besar |
+| 1771 | 아버지가 그렇게 심하진 않잖아 | abeojiga geureoke simhajin anchana | korpus-besar |
+| 1772 | 최소한 내일 밤을 위해 너한테 차를 쓰라고 하셨잖아 | choesohan naeil bameul wihae neohante chareul sseurago hasyeotjana | korpus-besar |
+| 1773 | 저 트럭을 몰고 호수가로 가면 멋지지 않겠냐? | jeo teureogeul molgo hosu garo gamyeon meotjiji anketnya? | korpus-besar |
+| 1774 | 슬리핑 백을 뒤에 펴고. | seulriping baegeul dwie pyeogo. | korpus-besar |
+| 1775 | 하늘의 별을 바라보는 거야 | haneurui byeoreul baraboneun geo ya | korpus-besar |
+| 1776 | 내일 밤에 대해서 엄마가 아셔? | naeil bame daehaeseo eommaga asyeo? | korpus-besar |
+| 1777 | 울 엄마는 내가 친구들하고 캠핑 가는 걸로 아셔 | ul eommaneun naega chingudeulhago kaemping ganeun geolro asyeo | korpus-besar |
+| 1778 | 너랑 가는거 아시면 뒤집어지실 거야 | neorang ganeungeo asimyeon dwijibeojisil geo ya | korpus-besar |
+| 1779 | 엄마가 어렸을땐 그런건 상상도 못했다고 잔소리 하실거야 | eommaga eoryeosseul ttaen geureongeon sangsangdo mot haetdago jansori hasilgeo ya | korpus-besar |
+| 1780 | 완전 수녀가 되려고 태어난 사람 같았다니까 | wanjeon sunyeoga doeryeogo taeeonan saram gatatdanikka | korpus-besar |
+| 1781 | 널 고상하게 키우려고 하시는 거야 | neol gosanghage kiuryeogo hasineun geo ya | korpus-besar |
+| 1782 | 별로 효과가 없네 | byeolro hyogwaga eopne | korpus-besar |
+| 1783 | 시계탑을 보존합시다! | sigyetabeul bojonhapsida! | korpus-besar |
+| 1784 | 시계탑을 보존해요! | sigyetabeul bojonhaeyo! | korpus-besar |
+| 1785 | 윌슨 시장이 시계를 바꾸려고 돈을 대기로 했단다 | wilseun sijangi sigyereul bakkuryeogo doneul daegiro haetdanda | korpus-besar |
+| 1786 | 우리 힐 밸리 사회보존 센터에선 우리 마을의 역사 보존을 위해 지금 모습 그대로 보존돼야 한다고 믿는단다 | uri hil baelri sahoebojon senteoeseon uri maeurui yeoksa bojoneul wihae jigeum moseup geudaero bojondwaeya handago mitneundanda | korpus-besar |
+| 1787 | 어디까지 했지? | eodikkaji haetji? | korpus-besar |
+| 1788 | 아빠셔, 가야 해 | appa syeo, gaya hae | korpus-besar |
+| 1789 | 여기, 전화번호 줄게 | yeogi, jeonhwabeonho julge | korpus-besar |
+| 1790 | 압수를 위해 견인중이다 들리면 응답하라 | ap sureul wihae gyeoninjungida deulrimyeon eungdaphara | korpus-besar |
+| 1791 | 사각지대가 있는 차를 말도 안하고 빌려줬다는 게 말이 돼? | sagakjidaega itneun chareul maldo an hago bilryeojwotdaneun ge mari dwae? | korpus-besar |
+| 1792 | 있었어, 저걸 어떻게 설명할래? | isseosseo, jeogeol eotteoke seolmyeonghalrae? | korpus-besar |
+| 1793 | 비프, 내 생각엔. | bipeu, nae saenggagen. | korpus-besar |
+| 1794 | 네 보험이 수리비를 지불하지 않을까? | ne boheomi suribireul jibulhaji aneulkka? | korpus-besar |
+| 1795 | 당연히 네 보험이 지불해야지 그리고 이건 누가 보상할건데? | dangyeonhi ne boheomi jibulhaeyaji geurigo igeon nuga bosanghalgeonde? | korpus-besar |
+| 1796 | 사고 났을 때 맥주를 다 쏟았단 말이야 | sago nasseul ttae maekjureul da ssodatdan mariya | korpus-besar |
+| 1797 | 세탁비는 누가 낼거야? | setak bineun nuga naelgeo ya? | korpus-besar |
+| 1798 | 그리고 보고서는 어디 있어? | geurigo bogoseoneun eodi isseo? | korpus-besar |
+| 1799 | 아직 다 끝내지 못했지만. | ajik da kkeutnaeji mothaetjiman. | korpus-besar |
+| 1800 | - 아직 마감일이 남았으니까. | - ajik magamiri namasseunikka. | korpus-besar |
+| 1801 | 나도 다시 타자칠 시간이 필요해 | nado dasi taja chil sigani piryohae | korpus-besar |
+| 1802 | 네 글씨체로 보고서를 제출하면 어떻게 되겠어? | ne geulssichero bogoseoreul jechulhamyeon eotteoke doegesseo? | korpus-besar |
+| 1803 | 내가 해고 당하잖아 그러기를 원해? | naega haego danghajana geureogireul wonhae? | korpus-besar |
+| 1804 | 당연히 그런 불상사가 생기면 안되지 | dangyeonhi geureon bulsangsaga saenggimyeon an doeji | korpus-besar |
+| 1805 | 이봐, 오늘 밤 안에 보고서를 끝내고 내일 아침 일찍 전해주면 안될까? | ibwa, oneul bam ane bogoseoreul kkeutnaego naeil achim iljjik jeonhaejumyeon an doelkka? | korpus-besar |
+| 1806 | 너무 일찍은 안돼 토요일엔 늦잠 자야 해 | neomu iljjigeun an dwae toyoiren neutjam jaya hae | korpus-besar |
+| 1807 | 맥플라이, 신발끈 풀렸다 | maekpeulrai, sinbal kkeun pulryeotda | korpus-besar |
+| 1808 | 너무 얼간이처럼 굴지마 | neomu eolganicheoreom guljima | korpus-besar |
+| 1809 | 그나 저나 집 수리 잘 했네 | geuna jeona jip suri jal haetne | korpus-besar |
+| 1810 | 차를 너희 집까지 견인시켜다 줬는데 기껏 맥주밖에 없냐? | chareul neohui jipkkaji gyeoninsikyeoda jwotneunde gikkeot maekjubakke eopnya? | korpus-besar |
+| 1811 | 뭘 봐, 또라이 자식아! | mwol bwa, ttorai jasiga! | korpus-besar |
+| 1812 | 엄마에게 안부 전해라 | eommaege anbu jeonhaera | korpus-besar |
+| 1813 | 무슨 말 할지 안다 네가 무조건 옳아 | museun mal halji anda nega mujogeon ora | korpus-besar |
+| 1814 | 비프가 아빠 상사이고. | bipeuga appa sangsaigo. | korpus-besar |
+| 1815 | 난 대립하는 건 질색을 하잖아 | nan daeriphaneun geon jilsaegeul hajana | korpus-besar |
+| 1816 | 저 사람이 차를 완전 폐차시켰잖아요 | jeo sarami chareul wanjeon pyechasikyeotjanayo | korpus-besar |
+| 1817 | 내일 밤 전 차가 필요하다고요! | naeil bam jeon chaga piryohadagoyo! | korpus-besar |
+| 1818 | 제게 얼마나 중요한 일인지 알기나 하세요? | jege eolmana jungyohan irinji algina haseyo? | korpus-besar |
+| 1819 | 알지만 내가 해줄 수 있는 말은. | aljiman naega haejul su itneun mareun. | korpus-besar |
+| 1820 | 땅콩 시리얼 내 말을 듣거라 댄스파티에서 연주하는 문제로 골치를 썩느니 안 하는 게 훨씬 낫단다 | ttangkong sirieol nae mareul deutgeora daenseu patieseo yeonjuhaneun munjero golchireul sseokneuni an haneun ge hwolssin natdanda | korpus-besar |
+| 1821 | 아빠 말이 맞아 | appa mari maja | korpus-besar |
+| 1822 | 골치 아픈 건 좋은게 아니야 | golchi apeun geon joeunge aniya | korpus-besar |
+| 1823 | 얘들아, 케이크를 우리끼리 먹어야 할 것 같구나 | yaedeura, keikeureul urikkiri meogeoya hal geot gatguna | korpus-besar |
+| 1824 | 조이 삼촌이 또 가석방이 안됐다더구나 | joi samchoni tto ga seokbangi an dwaetdadeoguna | korpus-besar |
+| 1825 | 모두 삼촌에게 편지를 한 통씩 써주렴 | modu samchonege pyeonjireul han tongssik sseojuryeom | korpus-besar |
+| 1826 | 상습범 조이 삼촌이요? | sangseupbeom joi samchoniyo? | korpus-besar |
+| 1827 | 엄마 동생이잖아요 | eomma dongsaengijanayo | korpus-besar |
+| 1828 | 삼촌이 감옥에 있는건 정말 창피한 일이에요 | samchoni gamoge itneungeon jeongmal changpihan irieyo | korpus-besar |
+| 1829 | 누구나 실수는 하는 거란다 | nuguna silsuneun haneun geo randa | korpus-besar |
+| 1830 | 가기 전에 와서 엄마한테 뽀뽀하고 가 | gagi jeone waseo eommahante ppoppohago ga | korpus-besar |
+| 1831 | 대충 빨리 해요 버스 놓친단 말이에요 | daechung ppalri haeyo beoseu nochindan marieyo | korpus-besar |
+| 1832 | 다녀올게요, 아빠 | danyeoolgeyo, appa | korpus-besar |
+| 1833 | 머리 기름 다른 걸로 바꿔요 | meori gireum dareun geolro bakkwoyo | korpus-besar |
+| 1834 | 내가 네 비서냐? | naega ne biseo nya? | korpus-besar |
+| 1835 | 너가 밖에서 차 때문에 찡얼거릴 동안 | neoga bakkeseo cha ttaemune jjing eol georil dongan | korpus-besar |
+| 1836 | 제니퍼가 두번이나 전화 했었어 | jenipeoga dubeonina jeonhwa haesseosseo | korpus-besar |
+| 1837 | 남자한테 전화하는 여자애는 됨됨이가 틀린 애다 | namjahante jeonhwahaneun yeojaaeneun doemdoemiga teulrin ae da | korpus-besar |
+| 1838 | 엄마, 남자한테 전화하는게 잘못된 건 아니에요 | eomma, namjahante jeonhwahaneunge jalmotdoen geon anieyo | korpus-besar |
+| 1839 | 여자가 남자를 쫓아다니는 건 잘못된 거야! | yeojaga namjareul jjochadanineun geon jalmotdoen geo ya! | korpus-besar |
+| 1840 | 내가 네 나이 땐 남자 뒷꽁무니를 따라다닌 적도 없고 같이 차 안에 앉아있던 적도 없었다 | naega ne nai ttaen namja dwit kkongmunireul ttara danin jeokdo eopgo gati cha ane anjaitdeon jeokdo eopseotda | korpus-besar |
+| 1841 | 그럼 어떻게 남자를 만나요? | geureom eotteoke namjareul mannayo? | korpus-besar |
+| 1842 | 내가 네 아빠를 만난 것처럼 | naega ne appareul mannan geotcheoreom | korpus-besar |
+| 1843 | 자연스럽게 만나게 된단다 | jayeonseureopge mannage doendanda | korpus-besar |
+| 1844 | 정말 바보같아요, 할아버지가 아빠를 차로 쳤잖아요 | jeongmal babo gatayo, harabeojiga appareul charo chyeotjanayo | korpus-besar |
+| 1845 | 다 뜻이 있었기 때문이란다 | da tteusi isseotgi ttaemuniranda | korpus-besar |
+| 1846 | 할아버지가 아빠를 치지 않았다면 너희들은 태어나지도 않았어 | harabeojiga appareul chiji anatdamyeon neohuideureun taeeonajido anasseo | korpus-besar |
+| 1847 | 아빠가 길거리에서 뭘 했는지 아직도 이해가 안가요 | appaga gilgeorieseo mwol haetneunji ajikdo ihaega an gayo | korpus-besar |
+| 1848 | 여보, 당신 뭘 했었지? | yeobo, dangsin mwol haesseotji? | korpus-besar |
+| 1849 | 새를 보고 있었나? | saereul bogo isseotna? | korpus-besar |
+| 1850 | 좌우지간 할아버지가 아빠를 차로 쳤고 집으로 데리고 들어오셨단다 | jwaujigan harabeojiga appareul charo chyeotgo jibeuro derigo deureoosyeotdanda | korpus-besar |
+| 1851 | 너무 가엾어 보였어. | neomu gayeopseo boyeosseo. | korpus-besar |
+| 1852 | 마치 길 잃은 강아지처럼. | machi gil ireun gangajicheoreom. | korpus-besar |
+| 1853 | - 내 마음이 끌려버렸지 | - nae maeumi kkeulryeobeoryeotji | korpus-besar |
+| 1854 | 귀에 못이 박히게 들었어요 불쌍해 보였다면서요 | gwie mosi bakhige deureosseoyo bulssanghae boyeotdamyeonseoyo | korpus-besar |
+| 1855 | 그래서 함께 바닷속 물고기 댄스파티에 함께 갔다고요 | geuraeseo hamkke badatsok mulgogi daenseu patie hamkke gatdagoyo | korpus-besar |
+| 1856 | 바닷속 마법댄스 파티였다 | badatsok mabeop daenseu patiyeotda | korpus-besar |
+| 1857 | 우리 첫 데이트였어 절대 못 잊을 거다 | uri cheot deiteuyeosseo jeoldae mot ijeul geo da | korpus-besar |
+| 1858 | 폭풍우가 치던 바로 그날 밤이었지, 여보, 기억나? | pokpunguga chideon baro geu nal bamieotji, yeobo, gieok na? | korpus-besar |
+| 1859 | 그곳에서 아빠가 처음으로 내게 키스를 했단다 | geugoseseo appaga cheoeumeuro naege kiseureul haetdanda | korpus-besar |
+| 1860 | 그리곤 그때 알 수 있었지. | geurigon geuttae al su isseotji. | korpus-besar |
+| 1861 | 이 남자와 평생을 함께 할 거란 것을. | i namjawa pyeongsaengeul hamkke hal geo ran geoseul. | korpus-besar |
+| 1862 | 바보 같은 말씀 마세요 | babo gateun malsseum maseyo | korpus-besar |
+| 1863 | 중요하니까 잘 들어 캠코더를 깜박 안 가져 왔어 | jungyohanikka jal deureo kaemkodeoreul kkambak an gajyeo wasseo | korpus-besar |
+| 1864 | 오는 길에 연구소에 들려서 가져다 줄 수 있겠니? | oneun gire yeongusoe deulryeoseo gajyeoda jul su itgetni? | korpus-besar |
+| 1865 | 박사님은 어디 계시니? | baksanimeun eodi gyesini? | korpus-besar |
+| 1866 | 오늘 실험에 온걸 환영한다 이 순간을 평생 기다려 왔지 | oneul silheome ongeol hwanyeonghanda i sunganeul pyeongsaeng gidaryeo watji | korpus-besar |
+| 1867 | 네 모든 질문에 답해 줄거야 시작할 테니 녹화 시작해 | ne modeun jilmune daphae julgeo ya sijakhal teni nokhwa sijakhae | korpus-besar |
+| 1868 | 안녕하세요, 브라운 박사입니다 트윈파인 쇼핑센터에 있습니다 | annyeonghaseyo, beuraun baksaipnida teuwinpain syoping senteoe itseupnida | korpus-besar |
+| 1869 | 아인슈타인, 이리와! | ainsyutain, iri wa! | korpus-besar |
+| 1870 | 차 안에 들어 가거라 | cha ane deureo gageora | korpus-besar |
+| 1871 | 그래, 잘했다, 앉아 | geurae, jalhaetda, anja | korpus-besar |
+| 1872 | 안전벨트를 매고 | anjeonbelteureul maego | korpus-besar |
+| 1873 | 아인슈타인의 시계는 내 시계와 정확하게 일치한다는 점을 잘 기억해 둬 | ainsyutainui sigyeneun nae sigyewa jeonghwakhage ilchihandaneun jeomeul jal gieokhae dwo | korpus-besar |
+| 1874 | 여행 잘 다녀 오거라 머리 조심해 | yeohaeng jal danyeo ogeora meori josimhae | korpus-besar |
+| 1875 | 차에 리모콘을? | chae rimokoneul? | korpus-besar |
+| 1876 | 정말 끝내주는 걸 보게 될거야 | jeongmal kkeutnaejuneun geol boge doelgeo ya | korpus-besar |
+| 1877 | 세상에, 박사님! | sesange, baksanim! | korpus-besar |
+| 1878 | 아인슈타인을 없앴잖아요 | ainsyutaineul eopsaetjanayo | korpus-besar |
+| 1879 | 진정해라, 마티 아무것도 없애지 않았어 | jinjeonghaera, mati amugeotdo eopsaeji anasseo | korpus-besar |
+| 1880 | 아인슈타인과 차의 분자는 모두 잘 붙어 있어! | ainsyutaingwa chaui bunjaneun modu jal buteo isseo! | korpus-besar |
+| 1881 | 어디 있는 거죠? | eodi itneun geo jyo? | korpus-besar |
+| 1882 | 정확한 질문은 현재 어디 있죠? | jeonghwakhan jilmuneun hyeonjae eodi itjyo? | korpus-besar |
+| 1883 | 아인슈타인이 세계 최초의 시간여행을 한 개란다! | ainsyutaini segye choechoui siganyeohaengeul han gaeranda! | korpus-besar |
+| 1884 | 미래로 보냈어! | miraero bonaesseo! | korpus-besar |
+| 1885 | 타임머신과 함께 나타날 거야 | taimmeosingwa hamkke natanal geo ya | korpus-besar |
+| 1886 | 잠깐만요, 박사님 | jamkkanmanyo, baksanim | korpus-besar |
+| 1887 | 드로리언을 가지고 타임머신을 만드셨어요? | deurorieoneul gajigo taimmeosineul mandeusyeosseoyo? | korpus-besar |
+| 1888 | 어차피 타임머신을 차의 모습으로 만들 거라면 기왕이면 멋진 차가 좋지않냐? | eochapi taim meosineul chaui moseubeuro mandeul geo ramyeon giwangimyeon meotjin chaga jochiannya? | korpus-besar |
+| 1889 | 그리고, 스테인리스 몸체가 분산의 흐름을. | geurigo, seuteinriseu momchega bunsanui heureumeul. | korpus-besar |
+| 1890 | 아인슈타인, 이 귀여운 녀석! | ainsyutain, i gwiyeoun nyeoseok! | korpus-besar |
+| 1891 | 무슨 일이 일어 났는지도 전혀 모르고 있어 | museun iri ireo natneunjido jeonhyeo moreugo isseo | korpus-besar |
+| 1892 | 아인슈타인에게 시간 여행은 순간적인 거였어 | ainsyutainege sigan yeohaengeun sunganjeogin geoyeosseo | korpus-besar |
+| 1893 | 따라와봐 어떻게 하는지 보여줄게 | ttarawabwa eotteoke haneunji boyeojulge | korpus-besar |
+| 1894 | 일단 시간 계기판에 전원을 켜야 해 | ildan sigan gyegipane jeonwoneul kyeoya hae | korpus-besar |
+| 1895 | 이건 네가 어떤 시간으로 가고 이건 현재를 알려주고 이건 네가 있던 곳의 시간이야 | i geon nega eotteon siganeuro gago igeon hyeonjaereul alryeojugo i geon nega itdeon gosui siganiya | korpus-besar |
+| 1896 | 일단 여기에 목적지 시간을 입력을 해야 해 | ildan yeogie mokjeokji siganeul ipryeogeul haeya hae | korpus-besar |
+| 1897 | 만약 독립 선언문에 서명하는 것을 본다고 하자 | manyak dokrip seoneonmune seomyeonghaneun geoseul bondago haja | korpus-besar |
+| 1898 | 과학 역사에 획을 그은 날짜는. | gwahak yeoksae hoegeul geueun naljjaneun. | korpus-besar |
+| 1899 | 무슨 말씀이세요? | museun malsseumiseyo? | korpus-besar |
+| 1900 | 그 날이 내가 타임머신을 발명한 날이야 | geu nari naega taimmeosineul balmyeonghan nariya | korpus-besar |
+| 1901 | 또렷하게 기억이 난단다 | ttoryeothage gieogi nandanda | korpus-besar |
+| 1902 | 변기 끝을 딛고 시계를 벽에 걸고 있었지 | byeongi kkeuteul ditgo sigyereul byeoge geolgo isseotji | korpus-besar |
+| 1903 | 변기가 젖어 있어서 미끄러지고 머리를 세면대에 부딪혔지 | byeongiga jeojeo isseoseo mikkeureojigo meorireul semyeondaee budithyeotji | korpus-besar |
+| 1904 | 깨어났을 땐 계시를 받았지 | kkaeeonasseul ttaen gyesireul badatji | korpus-besar |
+| 1905 | 머리속에 이것의 모습이 또렷하게 보였지 | meori soge igeosui moseubi ttoryeothage boyeotji | korpus-besar |
+| 1906 | 이게 시간여행을 가능하게 만드는 거야 | ige sigan yeohaengeul ganeunghage mandeuneun geo ya | korpus-besar |
+| 1907 | 유동 콘덴서요? | yudong kondenseoyo? | korpus-besar |
+| 1908 | 세상에, 그렇게 오래 됐나? | sesange, geureoke orae dwaetna? | korpus-besar |
+| 1909 | 여기도 모든게 변했지 | yeogido modeunge byeonhaetji | korpus-besar |
+| 1910 | 여긴 지평선까지 모두 밭이었는데 | yeogin jipyeongseonkkaji modu batieotneunde | korpus-besar |
+| 1911 | 피보디 아저씨 집안이 전부 소유하고 있었지 | pibodi ajeossi jibani jeonbu soyuhago isseotji | korpus-besar |
+| 1912 | 소나무로 여길 메우려 했지 | sonamuro yeogil meuryeo haetji | korpus-besar |
+| 1913 | 튼튼하고 아주 좋네요 | teunteunhago aju jonneyo | korpus-besar |
+| 1914 | 일반 휘발유로 차가 가나요? | ilban hwibaryuro chaga ganayo? | korpus-besar |
+| 1915 | 불행히도 그렇진 않아 더 큰 힘을 필요로 하지 | bulhaenghido geureochin ana deo keun himeul piryoro haji | korpus-besar |
+| 1916 | 잠깐만, 이게 완전 핵 폭탄이나 다름 없다는 건가요? | jamkkanman, ige wanjeon haek poktanina dareum eopdaneun geongayo? | korpus-besar |
+| 1917 | 계속 찍어 이건 전기로 움직여 | gyesok jjigeo igeon jeongiro umjigyeo | korpus-besar |
+| 1918 | 박사님, 그냥 가게 가서 플루토늄을 사는게 아니잖아요 | baksanim, geunyang gage gaseo peulrutonyumeul saneunge anijanayo | korpus-besar |
+| 1919 | 리비안 테러 단체한테서 훔쳤어 | ribian tereo danchehanteseo humchyeosseo | korpus-besar |
+| 1920 | 나한테 핵폭탄을 만들라고 해서 플루토늄을 빼내고 | nahante haekpoktaneul mandeulrago haeseo peulrutonyumeul ppaenaego | korpus-besar |
+| 1921 | 오락기 부속으로 만든 가짜 폭탄을 만들어 줬지 | orakgi busogeuro mandeun gajja poktaneul mandeureo jwotji | korpus-besar |
+| 1922 | 방사능 옷 줄게! | bangsaneung ot julge! | korpus-besar |
+| 1923 | 다음 여행 준비를 해야지! | daeum yeohaeng junbireul haeyaji! | korpus-besar |
+| 1924 | 이제 안전해 전부 납으로 보호했어 | ije anjeonhae jeonbu nabeuro bohohaesseo | korpus-besar |
+| 1925 | 카메라 계속 가지고 있어 또 녹화하려면 필요해 | kamera gyesok gajigo isseo tto nokhwaharyeomyeon piryohae | korpus-besar |
+| 1926 | 이거 여기 집어넣고 됐다 | igeo yeogi jibeoneoko dwaetda | korpus-besar |
+| 1927 | 내 짐가방을 잊을 뻔했군 | nae jim gabangeul ijeul ppeonhaetgun | korpus-besar |
+| 1928 | 미래에 면 속옷이 없을지도 모르잖아 | miraee myeon sogosi eopseuljido moreujana | korpus-besar |
+| 1929 | 난 합성제품엔 알레르기가 있어 | nan hapseong jepumen alrereugiga isseo | korpus-besar |
+| 1930 | 미래로 가시는 거예요? | miraero gasineun geo yeyo? | korpus-besar |
+| 1931 | 가면 제가 어떤지도 봐줘요 | gamyeon jega eotteon jido bwajwoyo | korpus-besar |
+| 1932 | 그럴 예정이다 촬영해 | geureol yejeongida chwaryeonghae | korpus-besar |
+| 1933 | 나 에메트 브라운 박사는 역사적인 여행을 떠나려고 하고 있습니다 | na emeteu beuraun baksaneun yeoksajeogin yeohaengeul tteonaryeogo hago itseupnida | korpus-besar |
+| 1934 | 무슨 생각을 하는거지? | museun saenggageul haneungeo ji? | korpus-besar |
+| 1935 | 예비 플루토늄을 깜박 했잖아 | yebi peulrutonyumeul kkambak haetjana | korpus-besar |
+| 1936 | 어떻게 돌아오려고 했지? | eotteoke doraoryeogo haetji? | korpus-besar |
+| 1937 | 한번에 하나가 필요하지 | hanbeone hanaga piryohaji | korpus-besar |
+| 1938 | 내가 미쳤었나 보군 | naega michyeosseotna bogun | korpus-besar |
+| 1939 | 어떻게 했는진 몰라도 놈들이 날 찾아냈어! | eotteoke haetneunjin molrado nomdeuri nal chajanaesseo! | korpus-besar |
+| 1940 | 리비아 놈들이지! | ribia nomdeuriji! | korpus-besar |
+| 1941 | 내가 놈들의 시선을 끌게! | naega nomdeurui siseoneul kkeulge! | korpus-besar |
+| 1942 | 박사님, 기다려요! | baksanim, gidaryeoyo! | korpus-besar |
+| 1943 | 비행기가 아니에요 이거 보세요! | bihaenggiga anieyo igeo boseyo! | korpus-besar |
+| 1944 | 헛간 부순 건 죄송해요 | heotgan busun geon joesonghaeyo | korpus-besar |
+| 1945 | 벌써 사람모습으로 변했어요! | beolsseo saram moseubeuro byeonhaesseoyo! | korpus-besar |
+| 1946 | 이거나 받아라! | igeona badara! | korpus-besar |
+| 1947 | 이 외계인 자식아! | i oegyein jasiga! | korpus-besar |
+| 1948 | 저 외계인 자식이 내 소나무를 죽였어! | jeo oegyein jasigi nae sonamureul jugyeosseo! | korpus-besar |
+| 1949 | 정신 차리자 이건 꿈이야 | jeongsin charija igeon kkumiya | korpus-besar |
+| 1950 | 그냥 좀 생생한 꿈일 뿐이야 | geunyang jom saengsaenghan kkumil ppuniya | korpus-besar |
+| 1951 | 이건 말도 안돼 | igeon maldo an dwae | korpus-besar |
+| 1952 | 미래는 여러분 손에 있습니다 | miraeneun yeoreobun sone itseupnida | korpus-besar |
+| 1953 | 공약 실천을 바란다면 토마스 시장을 재당선 시키세요 | gongyak silcheoneul barandamyeon tomaseu sijangeul jae dangseon sikiseyo | korpus-besar |
+| 1954 | 공약은 실천을 합니다 | gongyageun silcheoneul hapnida | korpus-besar |
+| 1955 | 토마스 시장의 공약 내용은 더 많은 일자리 창출과 보다 나은 교육환경 시민을 위한 개발과 낮은 세금입니다 | tomaseu sijangui gongyak naeyongeun deo maneun iljari changchulgwa boda naeun gyoyuk hwangyeong simineul wihan gaebalgwa najeun segeumipnida | korpus-besar |
+| 1956 | 투표일에 확인된 지도자 토마스 시장을 찍어주세요 | tupyoire hwagindoen jidoja tomaseu sijangeul jjigeojuseyo | korpus-besar |
+| 1957 | 토마스 시장을 재당선 시킵시다 | tomaseu sijangeul jae dangseon sikipsida | korpus-besar |
+| 1958 | 좋아, 아직 살아계시는군 | joa, ajik saragyesineungun | korpus-besar |
+| 1959 | 주문 안 할거냐? | jumun an halgeo nya? | korpus-besar |
+| 1960 | 해야죠 우롱차 주세요 | haeyajyo urong cha juseyo | korpus-besar |
+| 1961 | 날 우롱하려 드는거냐? | nal urongharyeo deuneungeo nya? | korpus-besar |
+| 1962 | 라이트 콜라 주세요 콜레라를 줘? | raiteu kolra juseyo kolrerareul jwo? | korpus-besar |
+| 1963 | 그냥 설탕 없는거 아무거나 주세요 | geunyang seoltang eopneungeo amugeona juseyo | korpus-besar |
+| 1964 | 설탕 없는 거라. | seoltang eopneun geo ra. | korpus-besar |
+| 1965 | 이봐, 맥플라이! | ibwa, maekpeulrai! | korpus-besar |
+| 1966 | 내 숙제는 다 끝냈어? | nae sukjeneun da kkeutnaesseo? | korpus-besar |
+| 1967 | 월요일까지만 끝내면 되니까. | woryoilkkajiman kkeutnaemyeon doenikka. | korpus-besar |
+| 1968 | 아무 생각도 없냐? | amu saenggakdo eopnya? | korpus-besar |
+| 1969 | 생각을 해, 맥플라이! | saenggageul hae, maekpeulrai! | korpus-besar |
+| 1970 | 나도 베낄 시간이 필요하잖아 | nado bekkil sigani piryohajana | korpus-besar |
+| 1971 | 네 글씨체로 숙제를 내면 내가 어떻게 되겠어? | ne geulssichero sukjereul naemyeon naega eotteoke doegesseo? | korpus-besar |
+| 1972 | 학교 짤린단 말이야 | hakgyo jjalrindan mariya | korpus-besar |
+| 1973 | 그러기를 바라는 거냐? | geureogireul baraneun geo nya? | korpus-besar |
+| 1974 | 비프, 이 자식 구명 조끼 입은거봐 | bipeu, i jasik gumyeong jokki ibeungeo bwa | korpus-besar |
+| 1975 | 물에 빠져 죽을까봐 걱정 되나봐 | mure ppajyeo jugeulkkabwa geokjeong doenabwa | korpus-besar |
+| 1976 | 내 숙제는 어떻게 할거야? | nae sukjeneun eotteoke halgeo ya? | korpus-besar |
+| 1977 | 알았어, 비프 오늘 밤 안에 끝내고 | arasseo, bipeu oneul bam ane kkeutnaego | korpus-besar |
+| 1978 | 내일 아침 일찍 가져 다 줄게 | naeil achim iljjik gajyeo da julge | korpus-besar |
+| 1979 | 너무 일찍은 안돼, 토요일은 늦잠 자야지, 신발끈 풀렸다 | neomu iljjigeun an dwae, toyoireun neutjam jayaji, sinbal kkeun pulryeotda | korpus-besar |
+| 1980 | 너무 얼간이처럼 굴지마 여기 절대 다시 오지 마 | neomu eolganicheoreom guljima yeogi jeoldae dasi oji ma | korpus-besar |
+| 1981 | 알았어, 잘 있어 | arasseo, jal isseo | korpus-besar |
+| 1982 | 그래, 넌 누구야? | geurae, neon nugu ya? | korpus-besar |
+| 1983 | 왜 저 놈들이 괴롭히는데 가만히 있는거야? | wae jeo nomdeuri goerophineunde gamanhi itneungeo ya? | korpus-besar |
+| 1984 | 저보다 크잖아요 | jeoboda keujanayo | korpus-besar |
+| 1985 | 맞서 싸워야지 자신을 아낄 줄 알아야지 | matseo ssawoyaji jasineul akkil jul arayaji | korpus-besar |
+| 1986 | 지금 괴롭히게 두면 평생 널 무시하고 괴롭힌단 말이야 | jigeum goerophige dumyeon pyeongsaeng neol musihago goerophindan mariya | korpus-besar |
+| 1987 | 날 봐, 내가 평생 이런 가게에서 일할 것 같아? | nal bwa, naega pyeongsaeng ireon gageeseo ilhal geot gata? | korpus-besar |
+| 1988 | 난 뭔가 될거야 야간학교 다니고 있어 | nan mwonga doelgeo ya yagan hakgyo danigo isseo | korpus-besar |
+| 1989 | 좋은 생각이야! | joeun saenggagiya! | korpus-besar |
+| 1990 | 시장이 될 수도 있겠어 | sijangi doel sudo itgesseo | korpus-besar |
+| 1991 | 흑인이 시장이 된다고? | heugini sijangi doendago? | korpus-besar |
+| 1992 | 세상 종말의 날이겠지 | sesang jongmarui narigetji | korpus-besar |
+| 1993 | 두고 봐요, 사장님 전 시장이 될겁니다 | dugo bwayo, sajangnim jeon sijangi doelgeopnida | korpus-besar |
+| 1994 | 힐 밸리에서 가장 권력자가 될 거예요 - 이 도시를 깨끗하게 만들겁니다 | hil baelrieseo gajang gwonryeokjaga doel geo yeyo - i dosireul kkaekkeuthage mandeulgeopnida | korpus-besar |
+| 1995 | 골디 윌슨 시장이라. | goldi wilseun sijangira. | korpus-besar |
+| 1996 | 아주 맘에 들어 | aju mame deureo | korpus-besar |
+| 1997 | 자전거 탄 사람! | jajeongeo tan saram! | korpus-besar |
+| 1998 | 몰래 훔쳐보고 있잖아 | molrae humchyeobogo itjana | korpus-besar |
+| 1999 | 또 어떤 자식이 내 차에 뛰어 들었어! | tto eotteon jasigi nae chae ttwieo deureosseo! | korpus-besar |
+| 2000 | 데리고 들어가게 도와줘! | derigo deureogage dowajwo! | korpus-besar |
+| 2001 | 끔찍한 악몽을 꿨어요 | kkeumjjikhan akmongeul kkwosseoyo | korpus-besar |
+| 2002 | 내가 과거로 갔던 꿈을 꿨어요 | naega gwageoro gatdeon kkumeul kkwosseoyo | korpus-besar |
+| 2003 | 정말 끔찍했어요 | jeongmal kkeumjjikhaesseoyo | korpus-besar |
+| 2004 | 로레인 베인스야 | rorein beinseu ya | korpus-besar |
+| 2005 | 편하게 쉬어, 캘빈 머리에 큰 멍이 들었어 | pyeonhage swieo, kaelbin meorie keun meongi deureosseo | korpus-besar |
+| 2006 | 캘빈, 난 보라색 속옷은 난생 처음 봤어 | kaelbin, nan borasaek sogoseun nansaeng cheoeum bwasseo | korpus-besar |
+| 2007 | 왜 자꾸 날 캘빈이라 부르지? | wae jakku nal kaelbinira bureuji? | korpus-besar |
+| 2008 | 그게 네 이름 아니야? | geuge ne ireum aniya? | korpus-besar |
+| 2009 | 네 속옷 사방에 적혀 있더라 | ne sogot sabange jeokhyeo itdeora | korpus-besar |
+| 2010 | 만나서 반가워, 캘빈. | mannaseo bangawo, kaelbin. | korpus-besar |
+| 2011 | 여기 앉아도 될까? | yeogi anjado doelkka? | korpus-besar |
+| 2012 | 멍이 크게 들었네 | meongi keuge deureotne | korpus-besar |
+| 2013 | 로레인, 위에 있니? | rorein, wie itni? | korpus-besar |
+| 2014 | 항구에는 얼마나 있었나? | hanggueneun eolmana isseotna? | korpus-besar |
+| 2015 | 그래서 구명조끼 입었잖아 | geuraeseo gumyeongjokki ibeotjana | korpus-besar |
+| 2016 | 여보, 당신이 차로 받은 청년 일어났는데 괜찮대요 | yeobo, dangsini charo badeun cheongnyeon ireonatneunde gwaenchantaeyo | korpus-besar |
+| 2017 | 그 나이에 길거리에서 뭐하고 있었나? | geu naie gilgeorieseo mwo hago isseotna? | korpus-besar |
+| 2018 | 신경 쓰지 마 기분이 안좋아서 저래 | singyeong sseuji ma gibuni an joaseo jeorae | korpus-besar |
+| 2019 | 그거랑 그만 씨름하고 와서 저녁이나 먹어요 | geugeorang geuman ssireumhago waseo jeonyeogina meogeoyo | korpus-besar |
+| 2020 | 어디 보자 로레인은 이미 알테고 | eodi boja roreineun imi altego | korpus-besar |
+| 2021 | 이쪽은 밀튼이고 여긴 샐리, 쟤는 토비 그리고 저기 울타리 안의 아기는 조이야 | ijjogeun milteunigo yeogin saelri, jyaeneun tobi geurigo jeogi ultari anui agineun joiya | korpus-besar |
+| 2022 | 삼촌 조이가 당신인가요? | samchon joiga dangsiningayo? | korpus-besar |
+| 2023 | 이 철장에 지금부터 익숙해져야 할거에요 | i cheoljange jigeumbuteo iksukhaejyeoya halgeo eyo | korpus-besar |
+| 2024 | 그래, 조이는 울타리 안에서 노는 것을 좋아하지 | geurae, joineun ultari aneseo noneun geoseul joahaji | korpus-besar |
+| 2025 | 데리고 나오면 울어서 늘 저 안에 가두어 두지 | derigo naomyeon ureoseo neul jeo ane gadueo duji | korpus-besar |
+| 2026 | 마티, 음식이 입에 맞았으면 좋겠네 | mati, eumsigi ibe majasseumyeon joketne | korpus-besar |
+| 2027 | 이제 밥 먹으면서 TV 볼 수 있다 | ije bap meogeumyeonseo TV bol su itda | korpus-besar |
+| 2028 | 우리 첫번째 TV야 | uri cheotbeonjjae TV ya | korpus-besar |
+| 2029 | 오늘 아빠가 사오셨어 | oneul appaga sa osyeosseo | korpus-besar |
+| 2030 | 너도 TV 있어? | neodo TV isseo? | korpus-besar |
+| 2031 | 형네 부자인가보다 | hyeongne bujaingaboda | korpus-besar |
+| 2032 | 이거 봤어요 완전 고전이죠 | igeo bwasseoyo wanjeon gojeonijyo | korpus-besar |
+| 2033 | 여기서 랄프가 우주인처럼 옷을 입죠 | yeogiseo ralpeuga ujuincheoreom oseul ipjyo | korpus-besar |
+| 2034 | 이미 봤다니 무슨 말이야? | imi bwatdani museun mariya? | korpus-besar |
+| 2035 | 오늘 처음 하는 방송인데 | oneul cheoeum haneun bangsonginde | korpus-besar |
+| 2036 | 그래, 재방송 봤어요 | geurae, jae bangsong bwasseoyo | korpus-besar |
+| 2037 | 재방송이 뭐야? | jae bangsongi mwo ya? | korpus-besar |
+| 2038 | 나중에 알게 될거야 | najunge alge doelgeo ya | korpus-besar |
+| 2039 | 이봐, 마티 어디서 많이 본듯 한데. | ibwa, mati eodiseo mani bondeut hande. | korpus-besar |
+| 2040 | 너희 엄마를 내가 아나? | neohui eommareul naega ana? | korpus-besar |
+| 2041 | 네, 그런것 같네요 | ne, geureongeot gatneyo | korpus-besar |
+| 2042 | 그럼 엄마께 전화를 드려야지 걱정 하시면 안되잖니 | geureom eommakke jeonhwareul deuryeoyaji geokjeong hasimyeon andoejanni | korpus-besar |
+| 2043 | 집에 아무도 없어요 | jibe amudo eopseoyo | korpus-besar |
+| 2044 | 혹시 리버사이드 길이 어딘지 아세요? | hoksi ribeosaideu giri eodinji aseyo? | korpus-besar |
+| 2045 | 매이플 길 한블록 지나서 마을 반대편에 있어 | maeipeul gil han beulrok jinaseo maeul bandaepyeone isseo | korpus-besar |
+| 2046 | 마을 동쪽 끝이야 | maeul dongjjok kkeutiya | korpus-besar |
+| 2047 | 매이플 길에서 한블록이면 존 F. | maeipeul gireseo han beulrogimyeon jon F. | korpus-besar |
+| 2048 | 케네디 길이잖아요 | kenedi girijanayo | korpus-besar |
+| 2049 | 케네디가 누구야? | kenediga nugu ya? | korpus-besar |
+| 2050 | 마티 부모님이 집에 안계시니까 오늘 밤은 여기서 자고 가라고 하는게 어때요? | mati bumonimi jibe an gyesinikka oneul bameun yeogiseo jago garago haneunge eottaeyo? | korpus-besar |
+| 2051 | 아빠가 차로 거의 죽일뻔 했잖아요 | appaga charo geoui jugilppeon haetjanayo | korpus-besar |
+| 2052 | 오늘은 여기서 자고 가라 우리도 책임 져야지 | oneureun yeogiseo jago gara urido chaegim jyeoyaji | korpus-besar |
+| 2053 | 멋지고 고마웠어요 모두 감사하고 나중에 봐요 | meotjigo gomawosseoyo modu gamsahago najunge bwayo | korpus-besar |
+| 2054 | 조금 이상한 아이구나 | jogeum isanghan ai guna | korpus-besar |
+| 2055 | 아마 부모피를 받았으니 부모도 또라이겠지 | ama bumo pireul badasseuni bumodo ttorai getji | korpus-besar |
+| 2056 | 로레인, 만약 나중에 네 애도 저러면 너랑 의절할거다 | rorein, manyak najunge ne aedo jeoreomyeon neorang uijeolhalgeo da | korpus-besar |
+| 2057 | 아무말도 하지마 | amu maldo hajima | korpus-besar |
+| 2058 | 네 이름이나 아무것도 알고싶지 않아 | ne ireumina amugeotdo algosipji ana | korpus-besar |
+| 2059 | 네 생각을 읽을거야 | ne saenggageul ilgeulgeo ya | korpus-besar |
+| 2060 | 어디보자, 아주 먼 곳에서 여길 왔군 | eodi boja, aju meon goseseo yeogil watgun | korpus-besar |
+| 2061 | 토요일 석간신문을 구독하라고 왔군 | toyoil seokgan sinmuneul gudokharago watgun | korpus-besar |
+| 2062 | 해군 예비 소년대에 기부금을 원하는군 | haegun yebi sonyeondaee gibugeumeul wonhaneungun | korpus-besar |
+| 2063 | 미래에서 왔어요 | miraeeseo wasseoyo | korpus-besar |
+| 2064 | 박사님이 발명한 타임머신을 타고 여기 왔어요 | baksanimi balmyeonghan taimmeosineul tago yeogi wasseoyo | korpus-besar |
+| 2065 | 그게 무슨 말인지 알아? | geuge museun marinji ara? | korpus-besar |
+| 2066 | 이게 실패작이란 말이지 | ige silpaejagiran mariji | korpus-besar |
+| 2067 | 도와주셔야 해요, 박사님만이 타임머신 작동법을 알아요 | dowajusyeoya haeyo, baksanimmani taimmeosin jakdong beobeul arayo | korpus-besar |
+| 2068 | 난 타임머신 같은 거 발명하지 않았어 | nan taimmeosin gateun geo balmyeonghaji anasseo | korpus-besar |
+| 2069 | 알았어요 증명을 해드리죠 | arasseoyo jeungmyeongeul haedeurijyo | korpus-besar |
+| 2070 | 제 생일을 보세요! | je saengireul boseyo! | korpus-besar |
+| 2071 | 전 아직 태어나지도 않았어요 | jeon ajik taeeonajido anasseoyo | korpus-besar |
+| 2072 | 이 사진을 보세요 | i sajineul boseyo | korpus-besar |
+| 2073 | 제 형과 누나와 저에요 | je hyeonggwa nunawa jeo eyo | korpus-besar |
+| 2074 | 네 형 머리도 잘렸구나 | ne hyeong meorido jalryeotguna | korpus-besar |
+| 2075 | 사실을 말하는 거예요 절 믿으셔야 해요 | sasireul malhaneun geo yeyo jeol mideusyeoya haeyo | korpus-besar |
+| 2076 | 그럼 부통령은 누구냐? | geureom butongryeongeun nugu nya? | korpus-besar |
+| 2077 | 제리 루이스냐? | jeri ruiseu nya? | korpus-besar |
+| 2078 | 그럼 여배우가 영부인이겠군! | geureom yeobaeuga yeongbuinigetgun! | korpus-besar |
+| 2079 | 잭 베니가 그럼 재무장관이겠군 | jaek beniga geureom jaemu janggwanigetgun | korpus-besar |
+| 2080 | 어떻게 생긴지 알아요 | eotteoke saengginji arayo | korpus-besar |
+| 2081 | 시계를 벽에 걸려고 변기위에 계셨죠 넘어지면서 머리를 세면대에 부딪히셨잖아요 | sigyereul byeoge geolryeogo byeongi wie gyesyeotjyo neomeojimyeonseo meorireul semyeondaee budithisyeotjanayo | korpus-besar |
+| 2082 | 그때 유동 콘덴서에 관한 생각이 떠오르셨고 그 덕에 시간여행이 가능하게 된거죠 | geuttae yudong kondenseoe gwanhan saenggagi tteooreusyeotgo geu deoge sigan yeohaengi ganeunghage doengeo jyo | korpus-besar |
+| 2083 | 시동기에 문제가 있어서 여기 숨겨뒀어요 | si donggie munjega isseoseo yeogi sumgyeodwosseoyo | korpus-besar |
+| 2084 | 변기에서 떨어진 후에. | byeongieseo tteoreojin hue. | korpus-besar |
+| 2085 | 유동 콘덴서네요 | yudong kondenseoneyo | korpus-besar |
+| 2086 | 드디어 작동하는 걸 발명했어! | deudieo jakdonghaneun geol balmyeonghaesseo! | korpus-besar |
+| 2087 | 당연히 작동하죠 | dangyeonhi jakdonghajyo | korpus-besar |
+| 2088 | 어떻게든 연구소로 몰래 가지고 들어가야 해 | eotteokedeun yeongusoro molrae gajigo deureogaya hae | korpus-besar |
+| 2089 | 널 집에 보내줘야지! | neol jibe bonaejwoyaji! | korpus-besar |
+| 2090 | 됐어요, 박사님 이거에요 | dwaesseoyo, baksanim igeo eyo | korpus-besar |
+| 2091 | 지금은 신경 쓰지 마 지금은 아니야 | jigeumeun singyeong sseuji ma jigeumeun aniya | korpus-besar |
+| 2092 | 왜 저게 나야 날 봐! | wae jeoge naya nal bwa! | korpus-besar |
+| 2093 | 완전 노친네잖아! | wanjeon nochinne jana! | korpus-besar |
+| 2094 | 브라운 박사입니다 트윈파인 쇼핑센터에 있습니다 | beuraun baksaipnida teuwinpain syoping senteoe itseupnida | korpus-besar |
+| 2095 | 다행히 아직 머리털은 있네! | dahaenghi ajik meoriteoreun itne! | korpus-besar |
+| 2096 | 내가 입고 있는게 도대체 뭐냐? | naega ipgo itneunge dodaeche mwo nya? | korpus-besar |
+| 2097 | 핵전쟁의 부산물이군 | haek jeonjaengui busanmurigun | korpus-besar |
+| 2098 | 이건 정말 놀라워 | igeon jeongmal nolrawo | korpus-besar |
+| 2099 | 휴대 방송국이군 | hyudae bangsonggugigun | korpus-besar |
+| 2100 | 배우가 대통령인게 이상하지 않아 TV에서 잘 보여야 할 테니 | baeuga daetongryeonginge isanghaji ana TVeseo jal boyeoya hal teni | korpus-besar |
+| 2101 | 여기에요 이 부분이에요 | yeogi eyo i bubunieyo | korpus-besar |
+| 2102 | 만들려면 핵분열이. | mandeulryeomyeon haek bunyeori. | korpus-besar |
+| 2103 | 지가 와트가 뭐예요? | jiga wateuga mwo yeyo? | korpus-besar |
+| 2104 | 어떻게 저렇게 무책임할 수 있지? | eotteoke jeoreoke mu chaegimhal su itji? | korpus-besar |
+| 2105 | 에디슨, 어떻게 하면 그런 힘을 만들어 내지? | ediseun, eotteoke hamyeon geureon himeul mandeureo naeji? | korpus-besar |
+| 2106 | 할 수 없는거 아니야? | hal su eopneungeo aniya? | korpus-besar |
+| 2107 | 우리가 필요한건 약간의 플루토늄만 있으면 되요 | uriga piryohangeon yakganui peulrutonyumman isseumyeon doeyo | korpus-besar |
+| 2108 | 마티, 미안하지만 여기서 평생 살아야 겠구나 | mati, mianhajiman yeogiseo pyeongsaeng saraya getguna | korpus-besar |
+| 2109 | 여기서 살아요? | yeogiseo sarayo? | korpus-besar |
+| 2110 | 절 많이 사랑해요 이걸 보세요 | jeol mani saranghaeyo igeol boseyo | korpus-besar |
+| 2111 | 여기 쓴걸 보세요 시계탑을 보존합시다 | yeogi sseungeol boseyo sigye tabeul bojonhapsida | korpus-besar |
+| 2112 | 두말이 필요없죠 | du mari piryo eopjyo | korpus-besar |
+| 2113 | 박사님만이 유일한 희망이에요 | baksanimmani yuilhan huimangieyo | korpus-besar |
+| 2114 | 번개밖에 없어 - 뭐라고 하셨어요? | beongaebakke eopseo - mwo rago hasyeosseoyo? | korpus-besar |
+| 2115 | 불행히도 언제 번개가 칠지를 모른다는 거지 | bulhaenghido eonje beongaega chiljireul moreundaneun geo ji | korpus-besar |
+| 2116 | 만약 어떻게든지 번개를 유동 콘덴서에 연결할 방법만 있다면. | manyak eotteokedeunji beongaereul yudong kondenseoe yeongyeolhal bangbeopman itdamyeon. | korpus-besar |
+| 2117 | 될지도 모르겠어 | doeljido moreugesseo | korpus-besar |
+| 2118 | 다음주 토요일 밤에 널 미래로 돌려보내 줄게! | daeum ju toyoil bame neol miraero dolryeo bonae julge! | korpus-besar |
+| 2119 | 좋아요 토요일이면 좋죠 | joayo toyoirimyeon jochyo | korpus-besar |
+| 2120 | 마티, 그건 절대 안돼 절대 집 밖을 나가지 마 | mati, geugeon jeoldae an dwae jeoldae jip bakkeul nagaji ma | korpus-besar |
+| 2121 | 아무도 보거나 말해선 안돼 | amudo bogeona malhaeseon an dwae | korpus-besar |
+| 2122 | 네 행동이 미래에 영향을 미칠 수 있어 | ne haengdongi miraee yeonghyangeul michil su isseo | korpus-besar |
+| 2123 | 오늘 나 외에 다른 사람들과 마주친 적 있니? | oneul na oee dareun saramdeulgwa majuchin jeok itni? | korpus-besar |
+| 2124 | 네, 제 부모님들과 약간 마주치긴 했죠 | ne, je bumonimdeulgwa yakgan majuchigin haetjyo | korpus-besar |
+| 2125 | 네 형 사진 좀 다시 보자 | ne hyeong sajin jom dasi boja | korpus-besar |
+| 2126 | 내 예상대로군 내 학설이 맞았어 | nae yesangdaero gun nae hakseori majasseo | korpus-besar |
+| 2127 | 머리가 없잖아 지워져 버렸어요 | meoriga eopjana jiwojyeo beoryeosseoyo | korpus-besar |
+| 2128 | 존재 자체가 지워졌어 | jonjae jachega jiwojyeosseo | korpus-besar |
+| 2129 | 엄청 깨끗하네! | eomcheong kkaekkeuthane! | korpus-besar |
+| 2130 | 잘 들어, 내 학설에 따르면 넌 네 부모님의 만남을 방해했어 | jal deureo, nae hakseore ttareumyeon neon ne bumonimui mannameul banghaehaesseo | korpus-besar |
+| 2131 | 만약 만남이 없으면 사랑에 빠져 결혼하고 애를 낳지 않아 | manyak mannami eopseumyeon sarange ppajyeo gyeolhonhago aereul nachi ana | korpus-besar |
+| 2132 | 그래서 네 형 모습이 사진에서 사라지고 누나도 그렇게 될거야 | geuraeseo ne hyeong moseubi sajineseo sarajigo nunado geureoke doelgeo ya | korpus-besar |
+| 2133 | 네가 빨리 바로 잡지 않으면 다음은 너야 | nega ppalri baro japji aneumyeon daeumeun neo ya | korpus-besar |
+| 2134 | 재미없어, 유치하잖아 날 차줘 | jaemieopseo, yuchihajana nal chajwo | korpus-besar |
+| 2135 | 너 입양됐나 보다 | neo ibyangdwaetna boda | korpus-besar |
+| 2136 | 좋아, 이 유치한 녀석들아! | joa, i yuchihan nyeoseokdeura! | korpus-besar |
+| 2137 | 스트릭랜드 선생이네 머리털도 있었네요? | seuteurikraendeu seonsaengi ne meoriteoldo isseotneyo? | korpus-besar |
+| 2138 | 평생 인생을 얼간이처럼 살래? | pyeongsaeng insaengeul eolganicheoreom salrae? | korpus-besar |
+| 2139 | 엄마가 뭘 보고 반하셨니? | eommaga mwol bogo banhasyeotni? | korpus-besar |
+| 2140 | 할아버지가 차로 받아서 동정심을 느꼈을 거예요 | harabeojiga charo badaseo dongjeongsimeul neukkyeosseul geo yeyo | korpus-besar |
+| 2141 | 저를 차로 받았어요 | jeoreul charo badasseoyo | korpus-besar |
+| 2142 | 나이팅게일 법칙구나 | naitinggeil beopchikguna | korpus-besar |
+| 2143 | 간호사가 환자들과 사랑에 빠진다는 법칙이지, 수고해 | ganhosaga hwanjadeulgwa sarange ppajindaneun beopchigiji, sugohae | korpus-besar |
+| 2144 | 사방으로 다니면서 널 찾았잖아 | sabangeuro danimyeonseo neol chajatjana | korpus-besar |
+| 2145 | 며칠 전에 널 구해줬잖아 | myeochil jeone neol guhaejwotjana | korpus-besar |
+| 2146 | 좋아, 소개해주고 싶은 사람이 있어 | joa, sogaehaejugo sipeun sarami isseo | korpus-besar |
+| 2147 | 내 친구 조지 맥플라이를 소개해 줄게 | nae chingu joji maekpeulraireul sogaehae julge | korpus-besar |
+| 2148 | 안녕, 만나서 정말 반가워 | annyeong, mannaseo jeongmal bangawo | korpus-besar |
+| 2149 | 네가 간 이후로 많이 걱정했어 괜찮은 거야? | nega gan ihuro mani geokjeonghaesseo gwaenchaneun geo ya? | korpus-besar |
+| 2150 | 잠깐, 엄마가 저한테 빠져있다는 말씀이세요? | jamkkan, eommaga jeohante ppajyeoitdaneun malsseumiseyo? | korpus-besar |
+| 2151 | 미래엔 중력에 문제가 생겨서 모든것이 무겁니? | miraeen jungryeoge munjega saenggyeoseo modeungeosi mugeopni? | korpus-besar |
+| 2152 | 둘이 사귀게 할 유일한 방법은 단 둘이 있게 만들어야 해 | duri sagwige hal yuilhan bangbeobeun dan duri itge mandeureoya hae | korpus-besar |
+| 2153 | 네 아빠와 엄마를 어떻게든 사회적 만남을 이끌어야 해 | ne appawa eommareul eotteoke deun sahoejeok mannameul ikkeureoya hae | korpus-besar |
+| 2154 | 네 부모님들이야 당연히 너가 알아야지 | ne bumonimdeuriya dangyeonhi neoga arayaji | korpus-besar |
+| 2155 | 둘이 같은 취미가 뭐야? | duri gateun chwimiga mwo ya? | korpus-besar |
+| 2156 | 뭘 같이 하시니? | mwol gati hasini? | korpus-besar |
+| 2157 | 아무것도 없어요 | amugeotdo eopseoyo | korpus-besar |
+| 2158 | 음악적인 행사가 곧 다가온다 물론이죠! | eumakjeogin haengsaga got dagaonda mulronijyo! | korpus-besar |
+| 2159 | 원래 두분이 이 댄스파티를 함께 가서 | wonrae dubuni i daenseu patireul hamkke gaseo | korpus-besar |
+| 2160 | 첫키스를 하신단 말이에요 | cheot kiseureul hasindan marieyo | korpus-besar |
+| 2161 | 아빠한테 붙어서 엄마를 파티에 데려가게 만들어 | appahante buteoseo eommareul patie deryeogage mandeureo | korpus-besar |
+| 2162 | 소개했던 여자애 로레인 기억나? | sogaehaetdeon yeoja ae rorein gieok na? | korpus-besar |
+| 2163 | 외계에서 지구로 오는 외계인에 관한 공상과학 얘기야 | oegyeeseo jiguro oneun oegyeine gwanhan gongsang gwahak yaegi ya | korpus-besar |
+| 2164 | 창조적인 것에 재능있는지 몰랐어, 읽어보자 | changjojeogin geose jaeneung itneunji molrasseo, ilgeoboja | korpus-besar |
+| 2165 | 아무한테도 보여준 적 없어 | amuhantedo boyeojun jeok eopseo | korpus-besar |
+| 2166 | 만약 맘에 안 들어 하면? | manyak mame an deureo hamyeon? | korpus-besar |
+| 2167 | 난 재능없다고 하면? | nan jaeneung eopdago hamyeon? | korpus-besar |
+| 2168 | 이런 말 하면 넌 전혀 이해가 안가겠지 | ireon mal hamyeon neon jeonhyeo ihaega an gagetji | korpus-besar |
+| 2169 | 아니, 전혀 그렇지 않아 | ani, jeonhyeo geureochi ana | korpus-besar |
+| 2170 | 조지, 로레인에 대한 얘기인데. | joji, roreine daehan yaegiinde. | korpus-besar |
+| 2171 | 널 좋아한대 네가 댄스파티 같이 가자고 물어보게 해달라고 부탁했어 | neol joahandae nega daenseu pati gati gajago mureoboge haedalrago butakhaesseo | korpus-besar |
+| 2172 | 여기 구내식당에서? | yeogi gunae sikdangeseo? | korpus-besar |
+| 2173 | 만약 거절하면? | manyak geojeolhamyeon? | korpus-besar |
+| 2174 | 거절 받으면 난 어쩌라고? | geojeol badeumyeon nan eojjeorago? | korpus-besar |
+| 2175 | 그리고 다른 애랑 가는게 훨씬 나을 거야 | geurigo dareun aerang ganeunge hwolssin naeul geo ya | korpus-besar |
+| 2176 | 너도 날 원하잖아 | neodo nal wonhajana | korpus-besar |
+| 2177 | 더러운 입 닥쳐! | deoreoun ip dakchyeo! | korpus-besar |
+| 2178 | 난 그런 여자 아니야! | nan geureon yeoja aniya! | korpus-besar |
+| 2179 | 어쩜 그런 여자인데 아직 모르는 걸지도 몰라 | eojjeom geureon yeojainde ajik moreuneun geoljido molra | korpus-besar |
+| 2180 | 더러운 손 치워! | deoreoun son chiwo! | korpus-besar |
+| 2181 | 넌 또 뭐야, 이 또라이야? | neon tto mwo ya, i ttorai ya? | korpus-besar |
+| 2182 | 싸움을 하고 싶어서 안달이 났군! | ssaumeul hago sipeoseo andari natgun! | korpus-besar |
+| 2183 | 여기 온지 얼마 안됐으니까 오늘은. | yeogi onji eolma an dwaesseunikka oneureun. | korpus-besar |
+| 2184 | 봐준다 그러니까 끽소리 하지 말고 당장 여기서 사라져! | bwajunda geureonikka kkik sori haji malgo dangjang yeogiseo sarajyeo! | korpus-besar |
+| 2185 | 왜 날 계속 따라다녀? | wae nal gyesok ttaradanyeo? | korpus-besar |
+| 2186 | 조지, 내 말을 들어 | joji, nae mareul deureo | korpus-besar |
+| 2187 | 로레인한테 파티 같이 가자고 안하면 평생 후회할거야 | roreinhante pati gati gajago an hamyeon pyeongsaeng huhoehalgeo ya | korpus-besar |
+| 2188 | 파티 못가, TV에서 과학의 세계 방송한단 말이야 | pati mot ga, TVeseo gwahagui segye bangsonghandan mariya | korpus-besar |
+| 2189 | 로레인이 너랑 가고 싶어 해! | roreini neorang gago sipeo hae! | korpus-besar |
+| 2190 | 소원 좀 들어줘! | sowon jom deureojwo! | korpus-besar |
+| 2191 | 로레인한테 파티 같이 가자고 묻기엔 준비가 안됐어 너를 포함해서 어느 누구도 내 맘을 바꾸진 못해 | roreinhante pati gati gajago mutgien junbiga an dwaesseo neoreul pohamhaeseo eoneu nugudo nae mameul bakkujin mothae | korpus-besar |
+| 2192 | 과학의 세계라. | gwahagui segye ra. | korpus-besar |
+| 2193 | 내 이름은 다스 베이더다 | nae ireumeun daseu beideo da | korpus-besar |
+| 2194 | 난 벌칸 행성에서 온 외계인이다 | nan beol kan haengseongeseo on oegyeinida | korpus-besar |
+| 2195 | 조지, 학교에 없던데 하루종일 어디 있었어? | joji, hakgyoe eopdeonde haru jongil eodi isseosseo? | korpus-besar |
+| 2196 | 도움이 필요해, 로레인한테 데이트 신청해야 하는데 모르겠어 | doumi piryohae, roreinhante deiteu sincheonghaeya haneunde moreugesseo | korpus-besar |
+| 2197 | 알았어, 침착해 로레인은 식당 안에 있어 | arasseo, chimchakhae roreineun sikdang ane isseo | korpus-besar |
+| 2198 | 근데 왜 맘이 바뀌었어? | geunde wae mami bakkwieosseo? | korpus-besar |
+| 2199 | 어젯밤에 벌칸 행성에서 다스 베이더가 와서 데이트 신청 안하면 내 뇌를 녹여버리겠대 | eojetbame beol kan haengseongeseo daseu beideoga waseo deiteu sincheong an hamyeon nae noereul nogyeobeorigetdae | korpus-besar |
+| 2200 | 그런 얘기는 우리끼리만 아는 걸로 하자, 알았지? | geureon yaegineun urikkiriman aneun geolro haja, aratji? | korpus-besar |
+| 2201 | 저기 있다 - 들어가서 물어봐 | jeogi itda - deureo gaseo mureobwa | korpus-besar |
+| 2202 | 머리에 떠오르는 대로 자연스럽게 말해 | meorie tteooreuneun daero jayeonseureopge malhae | korpus-besar |
+| 2203 | 가서 로레인한테 운명이 둘을 만나게 했고 | gaseo roreinhante unmyeongi dureul mannage haetgo | korpus-besar |
+| 2204 | 세상에서 가장 아름답다고 말해 | sesangeseo gajang areumdapdago malhae | korpus-besar |
+| 2205 | 여자들은 그런거 좋아해 뭐 하는 거야? | yeojadeureun geureongeo joahae mwo haneun geo ya? | korpus-besar |
+| 2206 | 받아 적고 있어 괜찮은 대사잖아 | bada jeokgo isseo gwaenchaneun daesa jana | korpus-besar |
+| 2207 | 알았어, 어서 들어가봐 | arasseo, eoseo deureogabwa | korpus-besar |
+| 2208 | 로레인, 팔자가 날 여기로 튀게 했어 | rorein, paljaga nal yeogiro twige haesseo | korpus-besar |
+| 2209 | 내가 말하려던 것은. | naega malharyeodeon geoseun. | korpus-besar |
+| 2210 | 우리 만난 적 있지 않나? | uri mannan jeok itji anna? | korpus-besar |
+| 2211 | 난 조지 맥플라이야 | nan joji maekpeulrai ya | korpus-besar |
+| 2212 | 네 운명적인 남자야 | ne unmyeongjeogin namja ya | korpus-besar |
+| 2213 | 여기 두 번 다시 나타나지 말라고 했잖아! | yeogi du beon dasi natanaji malrago haetjana! | korpus-besar |
+| 2214 | 너 혼날 줄 알아! | neo honnal jul ara! | korpus-besar |
+| 2215 | 돈 얼마나 있냐? | don eolmana itnya? | korpus-besar |
+| 2216 | 좋아, 이 자식아! | joa, i jasiga! | korpus-besar |
+| 2217 | 이런, 비프 저게 뭐야? | ireon, bipeu jeoge mwo ya? | korpus-besar |
+| 2218 | 캘빈 클라인이잖아 내 꿈속의 왕자님이야! | kaelbin keulrainijana nae kkumsogui wangjanimiya! | korpus-besar |
+| 2219 | 나중에 돌려 줄게 | najunge dolryeo julge | korpus-besar |
+| 2220 | 저 자식 뭉개버릴 거야 | jeo jasik munggaebeoril geo ya | korpus-besar |
+| 2221 | 고맙다, 꼬마야 | gomapda, kkomaya | korpus-besar |
+| 2222 | 저 자식 죽여버릴 거야 | jeo jasik jugyeobeoril geo ya | korpus-besar |
+| 2223 | 몰라, 하지만 알아 낼거야 | molra, hajiman ara naelgeo ya | korpus-besar |
+| 2224 | 놈들이 날 찾아냈어 | nomdeuri nal chajanaesseo | korpus-besar |
+| 2225 | 어떻게 했는진 몰라도 날 찾아냈어 | eotteoke haetneunjin molrado nal chajanaesseo | korpus-besar |
+| 2226 | 마티 왔구나 오는 소리도 못들었다 | mati watguna oneun sorido mot deureotda | korpus-besar |
+| 2227 | 이 비디오 장치는 정말 멋진 것 같아 | i bidio jangchineun jeongmal meotjin geot gata | korpus-besar |
+| 2228 | 촬영을 하던 날 생긴 얘기 못한 일이 있어요 | chwaryeongeul hadeon nal saenggin yaegi mot han iri isseoyo | korpus-besar |
+| 2229 | 내 미래에 대해 너무 많이 알면 내 존재가 위험해져 너처럼 말이야 | nae miraee daehae neomu mani almyeon nae jonjaega wiheomhaejyeo neocheoreom mariya | korpus-besar |
+| 2230 | 널 돌려보낼 내 계획을 보여줄게 | neol dolryeobonael nae gyehoegeul boyeojulge | korpus-besar |
+| 2231 | 모델이 엉망이라 미안해 정확하게 만들 시간이 없었어 | moderi eongmangira mianhae jeonghwakhage mandeul sigani eopseosseo | korpus-besar |
+| 2232 | 좋아, 공업용 전기줄을 시계탑 위에서 밑으로 연결하고 가로등 두개 사이에 연결을 할거야 | joa, gongeobyong jeongi jureul sigyetap wieseo miteuro yeongyeolhago garodeung dugae saie yeongyeoreul halgeo ya | korpus-besar |
+| 2233 | 그리고 타임머신에는 유동 콘덴서에 직접 연결한 긴 쇠 장대를 연결 할거야 | geurigo taimmeosineneun yudong kondenseoe jikjeop yeongyeolhan gin soe jangdaereul yeongyeol halgeo ya | korpus-besar |
+| 2234 | 계산된 순간에. | gyesandoen sungane. | korpus-besar |
+| 2235 | 내가 번개 효과를 맡을게 | naega beongae hyogwareul mateulge | korpus-besar |
+| 2236 | 엄청난 자신감을 보여주시는 것 같네요 | eomcheongnan jasingameul boyeojusineun geot gatneyo | korpus-besar |
+| 2237 | 걱정마, 번개는 내가 알아서 할테니 넌 네 아빠나 책임져 | geokjeongma, beongaeneun naega araseo halteni neon ne appana chaegimjyeo | korpus-besar |
+| 2238 | 그나저나 데이트 신청 했니? | geunajeona deiteu sincheong haetni? | korpus-besar |
+| 2239 | 널 미행해 왔어 | neol mihaenghae wasseo | korpus-besar |
+| 2240 | 타임머신 가리자 | taimmeosin garija | korpus-besar |
+| 2241 | 내가 여기 있는 건 어떻게 알았어? | naega yeogi itneun geon eotteoke arasseo? | korpus-besar |
+| 2242 | 우리 삼촌이셔 브라운 박사님이시지 | uri samchonisyeo beuraun baksanimisiji | korpus-besar |
+| 2243 | 마티, 너무 앞서나가는 건 아닌지 모르겠지만 혹시 너가 나한테. | mati, neomu apseonaganeun geon aninji moreugetjiman hoksi neoga nahante. | korpus-besar |
+| 2244 | 학교 댄스파티에 같이 가자고 물어봐 줬으면 좋겠어 | hakgyo daenseu patie gati gajago mureobwa jwosseumyeon jokesseo | korpus-besar |
+| 2245 | 아무도 너한테 같이 가자고 안했어? | amudo neohante gati gajago an haesseo? | korpus-besar |
+| 2246 | 조지 맥플라이? | joji maekpeulrai? | korpus-besar |
+| 2247 | 괜찮기는 하지만. | gwaenchankineun hajiman. | korpus-besar |
+| 2248 | 내 생각에 남자는 강해야 할 것 같아 그래서 스스로를 보호할 수 있고 사랑하는 여자도 보호해줘야지 | nae saenggage namjaneun ganghaeya hal geot gata geuraeseo seuseuroreul bohohal su itgo saranghaneun yeojado bohohaejwoyaji | korpus-besar |
+| 2249 | 맞아 아직도 이해가 안가 | maja ajikdo ihaega an ga | korpus-besar |
+| 2250 | 너랑 같이 가는데 내가 어떻게 물어볼 수 있다는 얘기야? | neorang gati ganeunde naega eotteoke mureobol su itdaneun yaegi ya? | korpus-besar |
+| 2251 | 너랑 가고 싶어 하니까 | neorang gago sipeo hanikka | korpus-besar |
+| 2252 | 아직 모를 뿐이야 | ajik moreul ppuniya | korpus-besar |
+| 2253 | 그러니까 조지 맥플라이는 강하다는 것을 보여줘야 해 | geureonikka joji maekpeulraineun ganghadaneun geoseul boyeojwoya hae | korpus-besar |
+| 2254 | 넌 자신을 보호하고 여자를 보호할 수 있는 사람이야 | neon jasineul bohohago yeojareul bohohal su itneun saramiya | korpus-besar |
+| 2255 | 하지만 난 평생 싸움은 한번도 안 해봤어 | hajiman nan pyeongsaeng ssaumeun hanbeondo an haebwasseo | korpus-besar |
+| 2256 | 싸움을 하는게 아니야 아빠. | ssaumeul haneunge aniya appa. | korpus-besar |
+| 2257 | 아빠같이 굴지 마 | appagati gulji ma | korpus-besar |
+| 2258 | 로레인을 구출하러 오는거야, 알았어? | roreineul guchulhareo oneungeo ya, arasseo? | korpus-besar |
+| 2259 | 댄스파티에 있어 | daenseu patie isseo | korpus-besar |
+| 2260 | 왜 화가 나있어? | wae hwaga naisseo? | korpus-besar |
+| 2261 | 왜냐하면 내가 덮치려고 할테니까 화나있지 | waenyahamyeon naega deopchiryeogo haltenikka hwa naitji | korpus-besar |
+| 2262 | 로레인을 만지고. | roreineul manjigo. | korpus-besar |
+| 2263 | 그냥 연극이야, 알았어? | geunyang yeongeugiya, arasseo? | korpus-besar |
+| 2264 | 차 안에서 싸우는 걸 발견하는 거야 | cha aneseo ssauneun geol balgyeonhaneun geo ya | korpus-besar |
+| 2265 | 걸어와서 문을 열고 말을 하는 거야 | georeowaseo muneul yeolgo mareul haneun geo ya | korpus-besar |
+| 2266 | 네 대사 해야지 | ne daesa haeyaji | korpus-besar |
+| 2267 | 야, 이 자식아 우라지게 더러운 손 치워! | ya, i jasiga ura jige deoreoun son chiwo! | korpus-besar |
+| 2268 | 욕을 해야 할까? | yogeul haeya halkka? | korpus-besar |
+| 2269 | 응, 물론이지 우라질! | eung, mulroniji urajil! | korpus-besar |
+| 2270 | 좋아, 너가 와서 내 배를 때려 | joa, neoga waseo nae baereul ttaeryeo | korpus-besar |
+| 2271 | 난 꼬꾸라 질거야, 알았어? | nan kkokkura jilgeo ya, arasseo? | korpus-besar |
+| 2272 | 그리고 로레인하고 평생 행복하게 사는거야 | geurigo roreinhago pyeongsaeng haengbokhage saneungeo ya | korpus-besar |
+| 2273 | 참 말은 쉽게 한다 | cham mareun swipge handa | korpus-besar |
+| 2274 | 나도 겁이 안났으면 좋겠어 | nado geobi an nasseumyeon jokesseo | korpus-besar |
+| 2275 | 겁먹을 필요 없어 약간의 자신감만 있으면 돼 | geopmeogeul piryo eopseo yakganui jasingamman isseumyeon dwae | korpus-besar |
+| 2276 | 하고자 하는 의지만 있으면 뭐든지 할 수 있어 | hagoja haneun uijiman isseumyeon mwo deunji hal su isseo | korpus-besar |
+| 2277 | 토요일 밤 약간의 구름이 끼지만 대체로 화창하겠습니다 | toyoil bam yakganui gureumi kkijiman daechero hwachanghagetseupnida | korpus-besar |
+| 2278 | 폭풍이 온다는 게 확실해? | pokpungi ondaneun ge hwaksilhae? | korpus-besar |
+| 2279 | 언제 일기예보가 맞았어요? | eonje ilgi yeboga majasseoyo? | korpus-besar |
+| 2280 | 미래에서 온 정보가 더 정확해요 | miraeeseo on jeongboga deo jeonghwakhaeyo | korpus-besar |
+| 2281 | 네가 가면 슬플 것 같아 | nega gamyeon seulpeul geot gata | korpus-besar |
+| 2282 | 내 인생에 변화를 줬어 인생의 목표를 정해줬어 | nae insaenge byeonhwareul jwosseo insaengui mokpyoreul jeonghaejwosseo | korpus-besar |
+| 2283 | 이걸 성공하고! | igeol seonggonghago! | korpus-besar |
+| 2284 | 시간 여행을 할 수 있게 되잖아! | sigan yeohaengeul hal su itge doejana! | korpus-besar |
+| 2285 | 정말 네가 그리울 거야 | jeongmal nega geuriul geo ya | korpus-besar |
+| 2286 | 저도 그리울 겁니다 | jeodo geuriul geopnida | korpus-besar |
+| 2287 | 마티, 이미 동의 했잖아 미래에 대한 정보는 굉장히 위험한 거야 | mati, imi dongui haetjana miraee daehan jeongboneun goengjanghi wiheomhan geo ya | korpus-besar |
+| 2288 | 네가 좋은 뜻으로 얘기를 한다 해도 미래를 엄청 바꾸어 놓을 수 있어 | nega joeun tteuseuro yaegireul handa haedo miraereul eomcheong bakkueo noeul su isseo | korpus-besar |
+| 2289 | 네가 말하려는게 뭐든. | nega malharyeoneunge mwo deun. | korpus-besar |
+| 2290 | 난 자연스런 시간의 흐름 속에서 알아 낼거야 | nan jayeonseureon siganui heureum sogeseo ara naelgeo ya | korpus-besar |
+| 2291 | 브라운 박사님께 | beuraun baksanimkke | korpus-besar |
+| 2292 | 제가 과거로 돌아가는 날 밤에 | jega gwageoro doraganeun nal bame | korpus-besar |
+| 2293 | 테러범들의 총에 맞아요 | tereobeomdeurui chonge majayo | korpus-besar |
+| 2294 | 테러범들에게 당하지 않기 위해서 | tereobeomdeurege danghaji anki wihaeseo | korpus-besar |
+| 2295 | 안녕하세요, 브라운 박사 이 전선들은 뭡니까? | annyeonghaseyo, beuraun baksa i jeonseondeureun mwopnikka? | korpus-besar |
+| 2296 | 그냥 기상 변화 실험입니다 | geunyang gisang byeonhwa silheomipnida | korpus-besar |
+| 2297 | 이 밑에 있는건 뭡니까? | i mite itneungeon mwopnikka? | korpus-besar |
+| 2298 | 특수 기상조사 기계예요 | teuksu gisang josa gigye yeyo | korpus-besar |
+| 2299 | 허가증은 있나요? | heogajeungeun itnayo? | korpus-besar |
+| 2300 | 잠시만요 찾아 볼게요 | jamsimanyo chaja bolgeyo | korpus-besar |
+| 2301 | 혹시 여기 잠깐. | hoksi yeogi jamkkan. | korpus-besar |
+| 2302 | 주차해도 괜찮을까? | juchahaedo gwaenchaneulkka? | korpus-besar |
+| 2303 | 좋은 생각이야 주차하는 거 좋아해 | joeun saenggagiya juchahaneun geo joahae | korpus-besar |
+| 2304 | 꽤 긴장한 것처럼 보여 어디 아파서 그래? | kkwae ginjanghan geotcheoreom boyeo eodi apaseo geurae? | korpus-besar |
+| 2305 | 로레인, 뭐 하는 거야? | rorein, mwo haneun geo ya? | korpus-besar |
+| 2306 | 엄마 술장에서 몰래 꺼내왔어 | eomma sul jangeseo molrae kkeonae wasseo | korpus-besar |
+| 2307 | 나중에 살면서. | najunge salmyeonseo. | korpus-besar |
+| 2308 | 너무 딱딱하게 굴지 마 | neomu ttakttakhage gulji ma | korpus-besar |
+| 2309 | 전부 술 마시는데 뭐 | jeonbu sul masineunde mwo | korpus-besar |
+| 2310 | 꼭 울 엄마처럼 잔소리 하네 | kkok ul eommacheoreom jansori hane | korpus-besar |
+| 2311 | 잠시 휴식을 취하고 올겁니다 아무도 가지 마세요 | jamsi hyusigeul chwihago olgeopnida amudo gaji maseyo | korpus-besar |
+| 2312 | 마티, 왜 이렇게 긴장해 있어? | mati, wae ireoke ginjanghae isseo? | korpus-besar |
+| 2313 | 뭔가 확실하게 맘을 먹었는데 | mwonga hwaksilhage mameul meogeotneunde | korpus-besar |
+| 2314 | 막상 닥치니까 자신이 없는 그런 경우 있어봤어? | maksang dakchinikka jasini eopneun geureon gyeongu isseobwasseo? | korpus-besar |
+| 2315 | 첫 데이트에서 어떻게 해야 하는지 같은거? | cheot deiteueseo eotteoke haeya haneunji gateungeo? | korpus-besar |
+| 2316 | 뭐 비슷한 거지 | mwo biseuthan geo ji | korpus-besar |
+| 2317 | 무슨 말인지 정확히 알겠어 | museun marinji jeonghwakhi algesseo | korpus-besar |
+| 2318 | 그런 상황에서 내가 뭘 해야 하는가 말이지? | geureon sanghwangeseo naega mwol haeya haneunga mariji? | korpus-besar |
+| 2319 | 잘 모르겠는데. | jal moreugetneunde. | korpus-besar |
+| 2320 | 마치 내가 내 남동생한테. | machi naega nae namdongsaenghante. | korpus-besar |
+| 2321 | 키스하는 기분이야 | kiseuhaneun gibuniya | korpus-besar |
+| 2322 | 내 말 믿어 정말 말 돼 | nae mal mideo jeongmal mal dwae | korpus-besar |
+| 2323 | 너한테서 어떻게든 뽑아낼 거야 잘 잡아 | neohanteseo eotteokedeun ppobanael geo ya jal jaba | korpus-besar |
+| 2324 | 세상에, 이게 누구야? | sesange, ige nugu ya? | korpus-besar |
+| 2325 | 나랑 여기 있자 | narang yeogi itja | korpus-besar |
+| 2326 | 나도 금방 갈 거야 | nado geumbang gal geo ya | korpus-besar |
+| 2327 | 누가 훔쳐보래! | nuga humchyeoborae! | korpus-besar |
+| 2328 | 내 헤어스타일을 망친 대가다! | nae heeoseutaireul mangchin daega da! | korpus-besar |
+| 2329 | 내차에 뭐 하는 거야? | nae chae mwo haneun geo ya? | korpus-besar |
+| 2330 | 신경 끄셔, 깜씨! | singyeong kkeusyeo, kkamssi! | korpus-besar |
+| 2331 | 상관없는 일이잖아 | sanggwaneopneun irijana | korpus-besar |
+| 2332 | 누굴 깜씨라고 불러? | nugul kkamssi rago bulreo? | korpus-besar |
+| 2333 | 이 풋내기 자식들아! | i putnaegi jasikdeura! | korpus-besar |
+| 2334 | 이봐요, 난 마약쟁이들하고 문제 일으키고 싶지 않아요 | ibwayo, nan mayakjaengideulhago munje ireukigo sipji anayo | korpus-besar |
+| 2335 | 가서 엄마 젖이나 더 먹어! | gaseo eomma jeojina deo meogeo! | korpus-besar |
+| 2336 | 나 좀 내보내 줘요 | na jom naebonae jwoyo | korpus-besar |
+| 2337 | 우라지게 더러운 손 치워. | ura jige deoreoun son chiwo. | korpus-besar |
+| 2338 | 차를 잘못 찾았어 | chareul jalmot chajasseo | korpus-besar |
+| 2339 | 그냥 돌아서서. | geunyang doraseoseo. | korpus-besar |
+| 2340 | 너 귀머거리냐? | neo gwimeogeori nya? | korpus-besar |
+| 2341 | 안돼, 비프 손 치워 | an dwae, bipeu son chiwo | korpus-besar |
+| 2342 | 좋아, 맥플라이 | joa, maekpeulrai | korpus-besar |
+| 2343 | 네가 자초하는 일이야 단단히 각오해 | nega jachohaneun iriya dandanhi gagohae | korpus-besar |
+| 2344 | 팔 부러뜨리겠어! | pal bureotteurigesseo! | korpus-besar |
+| 2345 | 조지 맥플라이야 | joji maekpeulrai ya | korpus-besar |
+| 2346 | 들어가서 댄스파티를 끝내야 해요 | deureogaseo daenseu patireul kkeutnaeya haeyo | korpus-besar |
+| 2347 | 마빈 손이 이래서 연주 못해 | mabin soni iraeseo yeonju mot hae | korpus-besar |
+| 2348 | 마빈, 연주 해야 해요 저기서 첫키스를 해야 해요 | mabin, yeonju haeya haeyo jeogiseo cheot kiseureul haeya haeyo | korpus-besar |
+| 2349 | 만약 음악이 없으면 춤을 못추고 그럼 키스도 못해요 | manyak eumagi eopseumyeon chumeul mot chugo geureom kiseudo mot haeyo | korpus-besar |
+| 2350 | 키스를 못하면 사랑도 안하고 그럼 난 사라져요 | kiseureul mot hamyeon sarangdo an hago geureom nan sarajyeoyo | korpus-besar |
+| 2351 | 누가 기타를 연주하지 않으면 댄스파티는 끝난 거야 | nuga gitareul yeonjuhaji aneumyeon daenseu patineun kkeutnan geo ya | korpus-besar |
+| 2352 | 이건 모든 연인 여러분을 위한 곡입니다 | i geon modeun yeonin yeoreobuneul wihan gogipnida | korpus-besar |
+| 2353 | 조지, 나한테 키스 안할거야? | joji, nahante kiseu an halgeo ya? | korpus-besar |
+| 2354 | 비켜, 맥플라이 나도 춤 추자 | bikyeo, maekpeulrai nado chum chuja | korpus-besar |
+| 2355 | 연주를 못하겠어요 | yeonjureul mot hagesseoyo | korpus-besar |
+| 2356 | 아니, 가야 해요 | ani, gaya haeyo | korpus-besar |
+| 2357 | 신나는 곡 하나 더 하자 | sinnaneun gok hana deo haja | korpus-besar |
+| 2358 | 신나는 곡이요. | sinnaneun gogiyo. | korpus-besar |
+| 2359 | 이건 오래된 곡인데. | i geon oraedoen goginde. | korpus-besar |
+| 2360 | 제가 온 데서는 오래된 곡이죠 | jega on deseoneun oraedoen gogijyo | korpus-besar |
+| 2361 | 블루스 반복 악절이에요 절 잘 보고 따라와요 | beulruseu banbok ak jeorieyo jeol jal bogo ttarawayo | korpus-besar |
+| 2362 | 비프를 한방에 보냈다며! | bipeureul hanbange bonaetdamyeo! | korpus-besar |
+| 2363 | 학생회장 선거에 나가보지 않을래? | haksaeng hoejang seongeoe nagaboji aneulrae? | korpus-besar |
+| 2364 | 척 삼촌, 저 마빈이에요 | cheok samchon, jeo ma binieyo | korpus-besar |
+| 2365 | 삼촌 조카 마빈 베리요! | samchon joka mabin beriyo! | korpus-besar |
+| 2366 | 새로운 음악을 찾고 있으시다고 했죠? | saeroun eumageul chatgo isseusidago haetjyo? | korpus-besar |
+| 2367 | 이거 들어 보세요 | igeo deureo boseyo | korpus-besar |
+| 2368 | 아직 이런 음악을 들을 준비가 안된 것 같군요 여러분 자녀들은 좋아할 겁니다 | ajik ireon eumageul deureul junbiga an doen geot gatgunyo yeoreobun janyeodeureun joahal geopnida | korpus-besar |
+| 2369 | 흥미로운 연주였어 | heungmiroun yeonjuyeosseo | korpus-besar |
+| 2370 | 응 조지가 날 집에까지 데려다 주겠대 | eung jojiga nal jibekkaji deryeoda jugetdae | korpus-besar |
+| 2371 | 아주 잘됐다 - 둘이 잘 될 것 같은 느낌이야 | aju jal dwaetda - duri jal doel geot gateun neukkimiya | korpus-besar |
+| 2372 | 이제 가야해 너희 둘을 만난건 정말. | ije gayahae neohui dureul mannangeon jeongmal. | korpus-besar |
+| 2373 | 또 만날 수 있겠지? | tto mannal su itgetji? | korpus-besar |
+| 2374 | 마티, 네 조언들 정말 고마워 | mati, ne joeondeul jeongmal gomawo | korpus-besar |
+| 2375 | 절대 잊지 않을게 | jeoldae itji aneulge | korpus-besar |
+| 2376 | 둘 다 잘 되길 바랄게 | dul da jal doegil baralge | korpus-besar |
+| 2377 | 만약 둘이 결혼해 애들이 생기면. | manyak duri gyeolhonhae aedeuri saenggimyeon. | korpus-besar |
+| 2378 | 사고로 거실 카페트에 불을 지르게 되면 | sagoro geosil kapeteue bureul jireuge doemyeon | korpus-besar |
+| 2379 | 괜찮은 이름이네 | gwaenchaneun ireumine | korpus-besar |
+| 2380 | 어디 있는 거야? | eodi itneun geo ya? | korpus-besar |
+| 2381 | 시간개념도 없냐? | sigan gaenyeomdo eopnya? | korpus-besar |
+| 2382 | 옷 갈아입었어요, 그런 촌스런 양복 입고 어떻게 돌아가요? | ot garaibeosseoyo, geureon chonseureon yangbok ipgo eotteoke doragayo? | korpus-besar |
+| 2383 | 아빠가 해냈어요 다 잘됐어요 | appaga haenaesseoyo da jal dwaesseoyo | korpus-besar |
+| 2384 | 한번도 덤빈적이 없었는데 이번에 비프를 한방에 날렸어요 | hanbeondo deombinjeogi eopseotneunde ibeone bipeureul hanbange nalryeosseoyo | korpus-besar |
+| 2385 | 뭐 잘못 됐어요? | mwo jalmot dwaesseoyo? | korpus-besar |
+| 2386 | 목적지 시간을 맞추자! | mokjeokji siganeul matchuja! | korpus-besar |
+| 2387 | 정확히 네가 떠난 시간이야 | jeonghwakhi nega tteonan siganiya | korpus-besar |
+| 2388 | 정확히 왔던 시간으로 돌려 보내줄게 | jeonghwakhi watdeon siganeuro dolryeo bonaejulge | korpus-besar |
+| 2389 | 왔던 흔적도 없을거야 | watdeon heunjeokdo eopseulgeo ya | korpus-besar |
+| 2390 | 길 저쪽에 하얀 선을 그어 놓았어 | gil jeojjoge hayan seoneul geueo noasseo | korpus-besar |
+| 2391 | 번개가 치는 시점으로부터 차의 가속력과 맞바람의 영향을 계산을 했더니 정확하게 | beongaega chineun sijeomeurobuteo chaui gasokryeokgwa matbaramui yeonghyangeul gyesaneul haetdeoni jeonghwakhage | korpus-besar |
+| 2392 | 시계가 울리면 그때 출발을 해 | sigyega ulrimyeon geuttae chulbareul hae | korpus-besar |
+| 2393 | 이게 전부인 것 같구나 | ige jeonbuin geot gatguna | korpus-besar |
+| 2394 | 그랬으면 좋겠네요 | geuraesseumyeon joketneyo | korpus-besar |
+| 2395 | 차에 연결된 고리로 번개가 치는 순간 전선에 닿게만 하면 | chae yeongyeoldoen goriro beongaega chineun sungan jeonseone dakeman hamyeon | korpus-besar |
+| 2396 | 모든게 잘 될거야 | modeunge jal doelgeo ya | korpus-besar |
+| 2397 | 미래에 관한 거냐? | miraee gwanhan geo nya? | korpus-besar |
+| 2398 | 이미 경고 했잖아 | imi gyeonggo haetjana | korpus-besar |
+| 2399 | 결과가 재앙이 될 수도 있어! | gyeolgwaga jaeangi doel sudo isseo! | korpus-besar |
+| 2400 | 그 정도 위험은 감수해야죠! | geu jeongdo wiheomeun gamsuhaeyajyo! | korpus-besar |
+| 2401 | 박사님 목숨이 걸렸어요! | baksanim moksumi geolryeosseoyo! | korpus-besar |
+| 2402 | 그런 건 거절할란다 | geureon geon geojeolhalranda | korpus-besar |
+| 2403 | 그럼 직접 말씀 드릴게요 | geureom jikjeop malsseum deurilgeyo | korpus-besar |
+| 2404 | 넌 전선을 가져와 난 위에서 밧줄을 던질게 | neon jeonseoneul gajyeowa nan wieseo batjureul deonjilge | korpus-besar |
+| 2405 | 미래에 대해서 말씀 드려야 해요 | miraee daehaeseo malsseum deuryeoya haeyo | korpus-besar |
+| 2406 | 제가 돌아가는 시간의 | jega doraganeun siganui | korpus-besar |
+| 2407 | 젠장, 박사님은 왜. | jenjang, baksanimeun wae. | korpus-besar |
+| 2408 | 왜 편지를 찢어버리신 거야? | wae pyeonjireul jjijeobeorisin geo ya? | korpus-besar |
+| 2409 | 시간만 더 있었다면. | siganman deo isseotdamyeon. | korpus-besar |
+| 2410 | 잠깐만, 시간은 있잖아! | jamkkanman, siganeun itjana! | korpus-besar |
+| 2411 | 타임머신이 있잖아! | taimmeosini itjana! | korpus-besar |
+| 2412 | 시간 장치도 켰고 | sigan jangchido kyeotgo | korpus-besar |
+| 2413 | 유동 콘덴서도 돌아가고 | yudong kondenseodo doragago | korpus-besar |
+| 2414 | 엔진도 돌고 다 좋군 | enjindo dolgo da jokun | korpus-besar |
+| 2415 | 이번엔 안돼 제발 걸려라! | ibeonen an dwae jebal geolryeora! | korpus-besar |
+| 2416 | 제발 부탁이다 시동아, 걸리자! | jebal butagida sidonga, geolrija! | korpus-besar |
+| 2417 | 음주 운전이라니. | eumju unjeonirani. | korpus-besar |
+| 2418 | 모두 좋아 보이네 | modu joa boine | korpus-besar |
+| 2419 | 아직 시간은 있어 세상에! | ajik siganeun isseo sesange! | korpus-besar |
+| 2420 | 리비아 놈들이네 | ribia nomdeurine | korpus-besar |
+| 2421 | 살아 계셨네요! | sara gyesyeotneyo! | korpus-besar |
+| 2422 | 방탄조끼잖아 어떻게 아셨어요? | bangtan jokki jana eotteoke asyeosseoyo? | korpus-besar |
+| 2423 | 말씀 드릴 기회도 없었는데. | malsseum deuril gihoedo eopseotneunde. | korpus-besar |
+| 2424 | 미래를 망친다던 말씀은 다 뭐죠? | miraereul mangchindadeon malsseumeun da mwo jyo? | korpus-besar |
+| 2425 | 우주 시간 연속체 개념은요? | uju sigan yeonsokche gaenyeomeunyo? | korpus-besar |
+| 2426 | 생각해 봤는데. | saenggakhae bwatneunde. | korpus-besar |
+| 2427 | 얼마나 미래로 가요? | eolmana miraero gayo? | korpus-besar |
+| 2428 | 네, 아인슈타인도 잘가라 | ne, ainsyutaindo jal gara | korpus-besar |
+| 2429 | 미래로 갈 때 조심하세요 길이 좀 험해요 | miraero gal ttae josimhaseyo giri jom heomhaeyo | korpus-besar |
+| 2430 | 폴이 전화오면 나 오늘 부티크에서 늦게까지 일한다고 해 | pori jeonhwa omyeon na oneul butikeueseo neutgekkaji ilhandago hae | korpus-besar |
+| 2431 | 난 네 비서가 아니야 그리고 그레그인지 크레이그인지 전화 왔었어 | nan ne biseoga aniya geurigo geuregeuinji keureigeuinji jeonhwa wasseosseo | korpus-besar |
+| 2432 | 또 옷 입고 잤냐? | tto ot ipgo jatnya? | korpus-besar |
+| 2433 | 형, 양복 입은거야? | hyeong, yangbok ibeungeo ya? | korpus-besar |
+| 2434 | 회사 갈 때 늘 양복 입잖아 | hoesa gal ttae neul yangbok ipjana | korpus-besar |
+| 2435 | 당신 속임수 썼어? | dangsin sogimsu sseosseo? | korpus-besar |
+| 2436 | 머리 부딪혔니? | meori budithyeotni? | korpus-besar |
+| 2437 | 좋아 보이시네요! | joa boisineyo! | korpus-besar |
+| 2438 | 엄마, 날씬해 보이세요 | eomma, nalssinhae boiseyo | korpus-besar |
+| 2439 | 잘 잤니, 잠꾸러기야 | jal jatni, jamkkureogi ya | korpus-besar |
+| 2440 | 마티, 제니퍼가 전화 했었다 | mati, jenipeoga jeonhwa haesseotda | korpus-besar |
+| 2441 | 착해서 정말 맘에 드는 애야 데이트가 오늘 밤이던가? | chakhaeseo jeongmal mame deuneun ae ya deiteuga oneul bamideonga? | korpus-besar |
+| 2442 | 오늘 밤 호수에 가지 않니? | oneul bam hosue gaji anni? | korpus-besar |
+| 2443 | 말했듯 어떻게 가요? | malhaetdeut eotteoke gayo? | korpus-besar |
+| 2444 | 차가 부숴졌잖아요 | chaga buswojyeotjanayo | korpus-besar |
+| 2445 | 언제 그랬는데? | eonje geuraetneunde? | korpus-besar |
+| 2446 | 비프가 왁스 바르고 있잖아 | bipeuga wakseu bareugo itjana | korpus-besar |
+| 2447 | 비프, 왁스는 한번이 아니라 두번 발라야 해 | bipeu, wakseuneun hanbeoni anira dubeon balraya hae | korpus-besar |
+| 2448 | 두 번째 왁스칠 끝나 가 나한테 덤비려 하지 마 | du beonjjae wakseu chil kkeutna ga nahante deombiryeo haji ma | korpus-besar |
+| 2449 | 미안해, 맥플라이 | mianhae, maekpeulrai | korpus-besar |
+| 2450 | 이제 두 번째 왁스칠을 하려던 참이란 말이지 | ije du beonjjae wakseu chireul haryeodeon chamiran mariji | korpus-besar |
+| 2451 | 비프는 완전 연구 대상이라니까 | bipeuneun wanjeon yeongu daesangira nikka | korpus-besar |
+| 2452 | 늘 뺀질거리려고만 하니. | neul ppaen jil georiryeogoman hani. | korpus-besar |
+| 2453 | 고등학교 시절 이후론 늘 내가 한수 위였지 | godeunghakgyo sijeol ihuron neul naega han su wiyeotji | korpus-besar |
+| 2454 | 그래도 비프가 아니었다면. | geuraedo bipeuga anieotdamyeon. | korpus-besar |
+| 2455 | 맥플라이, 이거 막 도착했어 안녕, 마티 | maekpeulrai, igeo mak dochakhaesseo annyeong, mati | korpus-besar |
+| 2456 | 새 책인 것 같아 | sae chaegin geot gata | korpus-besar |
+| 2457 | 우주에서의 결투 당신 첫번째 소설이야 | ujueseoui gyeoltu dangsin cheotbeonjjae soseoriya | korpus-besar |
+| 2458 | 말했듯이 하고자 하는 의지가 있다면 뭐든지 할 수 있어 | malhaetdeusi hagoja haneun uijiga itdamyeon mwo deunji hal su isseo | korpus-besar |
+| 2459 | 마티, 여기 네 차 열쇠 있다 | mati, yeogi ne cha yeolsoe itda | korpus-besar |
+| 2460 | 왁스칠 다 끝났어 데이트 준비 끝이야 | wakseu chil da kkeutnasseo deiteu junbi kkeutiya | korpus-besar |
+| 2461 | 드라이브 갈래? | deuraibeu galrae? | korpus-besar |
+| 2462 | 내 사랑스런 예쁜이! | nae sarangseureon yeppeuni! | korpus-besar |
+| 2463 | 날 일주일은 못 본 사람처럼 행동하네 | nal iljuireun mot bon saramcheoreom haengdonghane | korpus-besar |
+| 2464 | 전부 괜찮은거야? | jeonbu gwaenchaneungeo ya? | korpus-besar |
+| 2465 | 전부 끝내주게 좋아 | jeonbu kkeutnaejuge joa | korpus-besar |
+| 2466 | 마티, 나랑 돌아가야 해! | mati, narang doragaya hae! | korpus-besar |
+| 2467 | 서둘러 차에 타 | seodulreo chae ta | korpus-besar |
+| 2468 | 아니, 전 막 도착했어요 제니퍼도 있다고요 | ani, jeon mak dochakhaesseoyo jenipeodo itdagoyo | korpus-besar |
+| 2469 | 새 트럭타고 드라이브 하기로 했어요 | sae teureok tago deuraibeu hagiro haesseoyo | korpus-besar |
+| 2470 | 같이 데려가 제니퍼도 관련된 일이야 | gati deryeoga jenipeodo gwanryeondoen iriya | korpus-besar |
+| 2471 | 잠깐, 무슨 말씀이세요? | jamkkan, museun malsseumiseyo? | korpus-besar |
+| 2472 | 우리 미래에 무슨일이죠? | uri miraee museun irijyo? | korpus-besar |
+| 2473 | 너랑 제니퍼는 괜찮은데 너희 애들이 문제야 | neorang jenipeoneun gwaenchaneunde neohui aedeuri munje ya | korpus-besar |
+| 2474 | 네 아이들을 어떻게든 바로 잡아야 해 | ne aideureul eotteoke deun baro jabaya hae | korpus-besar |
+| 2475 | 우리가 가는 곳엔 길이 필요 없어 | uriga ganeun gosen giri piryo eopseo | korpus-besar |
+| 2476 | 내가 얘기했지? | naega yaegihaetji? | korpus-besar |
+| 2477 | 빠르게 터널을 파고, 그 뒤 계단을 올라가는거야. | ppareuge teoneoreul pago, geu dwi gyedaneul olraganeungeo ya. | korpus-besar |
+| 2478 | 난 여기있네, 홈즈. | nan yeogi itne, homjeu. | korpus-besar |
+| 2479 | 잡히면 교수형이라고! | japhimyeon gyosuhyeongirago! | korpus-besar |
+| 2480 | 저 악당들이 도망치지 못하게 하시오! | jeo akdangdeuri domangchiji mothage hasio! | korpus-besar |
+| 2481 | 난 경시청의 레스트레이드 경감이다. | nan gyeongsicheongui reseuteureideu gyeonggamida. | korpus-besar |
+| 2482 | 더 이상 도망칠 곳이 없다네, 친구. | deo isang domangchil gosi eopdane, chingu. | korpus-besar |
+| 2483 | 내가 존 클레이에게 해줄 수 있는 말은 | naega jon keulreiege haejul su itneun mareun | korpus-besar |
+| 2484 | 런던의 별 볼일 없는 도둑들 중 하나라는 것 뿐이지. | reondeonui byeol boril eopneun dodukdeul jung hana raneun geot ppuniji. | korpus-besar |
+| 2485 | 여기 내가 잡았네. | yeogi naega jabatne. | korpus-besar |
+| 2486 | 어떻게 된건진 모르겠지만, 어쨋든 자네가 또 한 건 올렸군. | eotteoke doengeonjin moreugetjiman, eojjaetdeun janega tto han geon olryeotgun. | korpus-besar |
+| 2487 | 당신과 같은 훌륭한 수사관에게서 나온, 정말 아낌없는 찬사로군. | dangsingwa gateun hulryunghan susagwanegeseo naon, jeongmal akkimeopneun chansa rogun. | korpus-besar |
+| 2488 | 그리고, 당신이 여기에 더 할 것이 없다면, | geurigo, dangsini yeogie deo hal geosi eopdamyeon, | korpus-besar |
+| 2489 | 이로써 이 사건이 종결되었다고. | irosseo i sageoni jonggyeoldoeeotdago. | korpus-besar |
+| 2490 | 선언 하고 싶네. | seoneon hago sipne. | korpus-besar |
+| 2491 | 이제 아침으로 훈제연어를 먹을 수 있겠어. | ije achimeuro hunje yeoneoreul meogeul su itgesseo. | korpus-besar |
+| 2492 | 잠시 실례하지. | jamsi silryehaji. | korpus-besar |
+| 2493 | 망할 빌어먹을 자식! | manghal bireomeogeul jasik! | korpus-besar |
+| 2494 | 내가 뭐라 했는데? | naega mwo ra haetneunde? | korpus-besar |
+| 2495 | 왓슨, 내가 뭐 잘못 말했나? | watseun, naega mwo jalmot malhaetna? | korpus-besar |
+| 2496 | 난 자네가 말한대로 했네. | nan janega malhandaero haetne. | korpus-besar |
+| 2497 | 정확하게 자네가 말한대로 했다고. | jeonghwakhage janega malhandaero haetdago. | korpus-besar |
+| 2498 | 그래, 나한테 화내는 이유가 뭔데? | geurae, nahante hwa naeneun iyuga mwonde? | korpus-besar |
+| 2499 | 나한테 그 이유를 말해주지 않았잖아? | nahante geu iyureul malhaejuji anatjana? | korpus-besar |
+| 2500 | 뭐가 잘못됬는지 알고싶단 거지? | mwoga jalmotdoetneunji algosipdan geoji? | korpus-besar |

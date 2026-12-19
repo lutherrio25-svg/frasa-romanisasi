@@ -62,3 +62,32 @@ Semua file di folder ini adalah data mentah sumber — bukan turunan mesin. Turu
 Lengkap · 57.150 bukti penutur · 834 pasangan bench ber-ID · panen SEA
 [PanLex CC0 + ALT CC BY 4.0] masuk `kamus/07-terverifikasi/<bahasa>-02.md` ·
 tahap-5: sumber glosa BARU ko/zh/th masuk `ekstrak-tahap5/`.
+
+## Sumber gelombang KORPUS BESAR (2026-12-19) — 9 bahasa LEMAH [ko zh th tl ms tet lo my km]
+Unduhan mentah di `laboratorium/korpus/unduhan-korpus/` [~890 MB] TIDAK di-commit
+[bisa diunduh ulang dari URL di bawah]; turunan panen yang di-commit:
+`kata-<bahasa>-korpusbesar.txt` + `korpus-besar/hasil-panen-*.json` + lapisan 01/02/03.
+- **Wikipedia dump XML** [CC BY-SA 4.0 — Wikimedia Foundation, `dumps.wikimedia.org`]:
+  `https://dumps.wikimedia.org/<kode>wiki/latest/<kode>wiki-latest-pages-articles.xml.bz2`
+  untuk kode `tet lo km tl my th` [3,5 MB · 9,9 MB · 33,6 MB · 91,3 MB · 77,8 MB · 516,7 MB].
+  Dipanen: teks artikel [markup dibersihkan] -> kata, kalimat, frasa.
+- **Leipzig Corpora Collection (Wortschatz Leipzig, Univ. Leipzig)** —
+  `https://downloads.wortschatz-leipzig.de/corpora/zho_news_2020_100K.tar.gz` [36,1 MB] dan
+  `https://downloads.wortschatz-leipzig.de/corpora/kor_news_2020_100K.tar.gz` [24,1 MB]
+  [masing-masing 100.000 kalimat berita]. Lisensi/syarat pakai: Terms of Usage Wortschatz
+  Leipzig [`wortschatz.uni-leipzig.de` — halaman Terms of Usage; pemakaian dgn sitasi
+  koleksi]. Frek kata dari berkas `-words.txt` = frek TERHITUNG korpus.
+- **OPUS OpenSubtitles v2018 [pasangan id-<kode>]** —
+  `https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2018/moses/id-<kode>.txt.zip` utk
+  `ko th ms tl` [18,8 MB · 56,4 MB · 43,4 MB · 0,2 MB]; sisi teks <kode> yang dipanen.
+  OPUS = the open collection of parallel corpora [Tiedemann 2016]; subtitle OpenSubtitles
+  dirilis opensubtitles.org [CC-BY] — atribusi via OPUS/OpenSubtitles. PASANGAN
+  `id-zh/id-km/id-lo/id-my/id-tet` TIDAK ada di v2018 [HTTP 404 — dicatat apa adanya].
+- **OPUS TED2020 v1 [pasangan id-zh]** —
+  `https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/id-zh.txt.zip` [0,6 MB], sisi `.zh`;
+  berkas `LICENSE` paket: "same license as the original sources" [transkrip TED = CC BY 4.0].
+- Panen: `laboratorium/panen/panen_korpus_besar.py` -> **01-kata** token baru
+  [huruf murni · len>=3 · frek>=2 · nkey dedupe global] dgn frek terhitung,
+  **02-kalimat** contoh pola taat [huruf+tanda baca, tanpa digit/URL/markup, 8-240 karakter],
+  **03 kandidat** frasa 2-4 gram baru [`mesin/kandidat-frasa-korpus-<bahasa>-1.jsonl`,
+  status PERLU VERIFIKASI]. N-gram TIDAK disalurkan ke 06 [fokus].

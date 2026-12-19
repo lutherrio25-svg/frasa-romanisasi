@@ -19,7 +19,7 @@
 | thai | 134.204 |
 | vietnamese | 91.617 |
 
-| Total | **4.530.714 kata** |
+| Total | **4.660.912 kata** |
 |---|---|
 
 - Urutan sumber: **T1 > T2 > T3** (prioritas tingkat kepercayaan).
