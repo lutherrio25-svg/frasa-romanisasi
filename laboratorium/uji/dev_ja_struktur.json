@@ -1,0 +1,182 @@
+[
+ {
+  "ja": "私は毎朝コーヒーを飲む。",
+  "harap": "minum kopi tiap pagi [subjek eksplisit 私]",
+  "sebelum": "saya minum kopi.",
+  "sesudah": "saya minum kopi."
+ },
+ {
+  "ja": "昨日映画を見た。",
+  "harap": "kemarin nonton film [pro-drop]",
+  "sebelum": "kemarin saya dulu pernah nonton film.",
+  "sesudah": "kemarin dulu pernah nonton film."
+ },
+ {
+  "ja": "彼は東京に住んでいる。",
+  "harap": "dia tinggal di Tokyo",
+  "sebelum": "dia tinggal di ada ke tokyo.",
+  "sesudah": "dia tinggal di ada ke tokyo."
+ },
+ {
+  "ja": "この本は面白いです。",
+  "harap": "buku ini menarik",
+  "sebelum": "buku ini lucu.",
+  "sesudah": "buku ini lucu."
+ },
+ {
+  "ja": "駅まで歩く。",
+  "harap": "berjalan sampai stasiun",
+  "sebelum": "saya jalan sampai sampai stasiun.",
+  "sesudah": "jalan sampai sampai stasiun."
+ },
+ {
+  "ja": "妹がピアノを弾く。",
+  "harap": "adik perempuan bermain piano",
+  "sebelum": "saudari busur piano.",
+  "sesudah": "saudari busur piano."
+ },
+ {
+  "ja": "雨が降っている。",
+  "harap": "sedang hujan",
+  "sebelum": "sedang turun hujan.",
+  "sesudah": "sedang turun hujan."
+ },
+ {
+  "ja": "明日図書館で勉強する。",
+  "harap": "besok belajar di perpustakaan",
+  "sebelum": "saya belajar di perpustakaan belajar di besok.",
+  "sesudah": "belajar di perpustakaan belajar di besok."
+ },
+ {
+  "ja": "母が夕食を作った。",
+  "harap": "ibu membuat makan malam",
+  "sebelum": "ibu makan malam aku membuat.",
+  "sesudah": "ibu makan malam aku membuat."
+ },
+ {
+  "ja": "電車で会社へ行く。",
+  "harap": "pergi ke kantor dengan kereta",
+  "sebelum": "saya melalui kantor pergi ke di kereta api.",
+  "sesudah": "melalui kantor pergi ke di kereta api."
+ },
+ {
+  "ja": "猫がソファの上で寝ている。",
+  "harap": "kucing tidur di atas sofa",
+  "sebelum": "kucing sedang di atas kursi.",
+  "sesudah": "kucing sedang di atas kursi."
+ },
+ {
+  "ja": "友達と公園で野球をした。",
+  "harap": "bermain bisbol di taman dengan teman",
+  "sebelum": "saya sudah bisbol dengan dengan teman temannya di taman.",
+  "sesudah": "sudah bisbol dengan dengan teman temannya di taman."
+ },
+ {
+  "ja": "ご飯を食べて、宿題をする。",
+  "harap": "makan nasi lalu mengerjakan PR [te-form]",
+  "sebelum": "saya makan melakukan beras pekerjaan rumah.",
+  "sesudah": "makan melakukan beras pekerjaan rumah."
+ },
+ {
+  "ja": "この景色を見慣れている。",
+  "harap": "terbiasa melihat pemandangan ini [見慣れる]",
+  "sebelum": "saya lihat terbiasa pemandangan ini sedang.",
+  "sesudah": "terbiasa melihat ada ini pemandangan."
+ },
+ {
+  "ja": "彼女を抱き寄せた。",
+  "harap": "memeluknya erat [抱き寄せる]",
+  "sebelum": "sudah dekat dia.",
+  "sesudah": "memeluk erat dia."
+ },
+ {
+  "ja": "何をしていますか。",
+  "harap": "sedang apa? [tanya]",
+  "sebelum": "apa saya ada.",
+  "sesudah": "apa ada."
+ },
+ {
+  "ja": "手紙を書いた。",
+  "harap": "menulis surat",
+  "sebelum": "saya telah menulis sebuah surat.",
+  "sesudah": "telah menulis sebuah surat."
+ },
+ {
+  "ja": "子供たちが庭で遊んでいる。",
+  "harap": "anak-anak bermain di halaman",
+  "sebelum": "sudah bermain ada anak di di taman.",
+  "sesudah": "sudah bermain ada anak di di taman."
+ },
+ {
+  "ja": "夜に静かに勉強した。",
+  "harap": "malam hari belajar dengan tenang",
+  "sebelum": "malam saya sudah diam belajar ke ke.",
+  "sesudah": "malam sudah diam belajar ke ke."
+ },
+ {
+  "ja": "新しい靴を買った。",
+  "harap": "membeli sepatu baru",
+  "sebelum": "sepatu baru.",
+  "sesudah": "sepatu baru."
+ },
+ {
+  "ja": "昼間の流れ星 電車で追いかけて",
+  "harap": "bintang jatuh siang hari, dikejar dengan kereta [CONTOH NYATA]",
+  "sebelum": "saya terjadi di kereta api meteor hari",
+  "sesudah": "kereta api bintang jatuh siang hari mengejar di"
+ },
+ {
+  "ja": "夕暮れ時の風に吹かれ",
+  "harap": "tersapu angin saat senja",
+  "sebelum": "senja ketika saya tiup ke angin",
+  "sesudah": "senja ketika tersapu ke angin"
+ },
+ {
+  "ja": "君の声を聞くと笑顔になる",
+  "harap": "mendengar suaramu jadi tersenyum",
+  "sebelum": "dengar menjadi kamu suara dengan ke senyuman",
+  "sesudah": "dengar menjadi kamu suara dengan ke senyuman"
+ },
+ {
+  "ja": "星が降る夜に君を思い出す",
+  "harap": "mengingatmu di malam bintang berjatuhan",
+  "sebelum": "malam bintang jatuh ingat kamu ke",
+  "sesudah": "malam bintang berjatuhan mengingat kamu ke"
+ },
+ {
+  "ja": "何度でもまた会えるように",
+  "harap": "agar bisa bertemu lagi berkali-kali",
+  "sebelum": "bagaimana saya bisa bertemu lagi ke untuk",
+  "sesudah": "agar bisa bertemu berkali-kali lagi"
+ },
+ {
+  "ja": "光の速さで駆け抜けていく",
+  "harap": "berlari menembus dengan kecepatan cahaya",
+  "sebelum": "saya berlari pergi di kelajuan cahaya",
+  "sesudah": "berlari menembus pergi di kecepatan cahaya"
+ },
+ {
+  "ja": "見慣れた街角で待ち合わせ",
+  "harap": "janjian di sudut jalan yang terbiasa kulihat",
+  "sebelum": "saya lihat terbiasa singgah di machikado",
+  "sesudah": "terbiasa melihat berjanji di sudut jalan"
+ },
+ {
+  "ja": "抱き寄せて君の温もり",
+  "harap": "meraihmu erat, kehangatanmu",
+  "sebelum": "menarik kamu kehangatan",
+  "sesudah": "meraih erat kamu kehangatan"
+ },
+ {
+  "ja": "遠い空の果てまで飛んでいけ",
+  "harap": "terbanglah sampai ujung langit yang jauh",
+  "sebelum": "saya terbang pergi di sampai ekstermitas langit jauh",
+  "sesudah": "terbang pergi di sampai ekstermitas langit jauh"
+ },
+ {
+  "ja": "涙がこぼれる前に手を握って",
+  "harap": "genggam tanganku sebelum air mata jatuh",
+  "sebelum": "air mata koboreru memegang angkat dahulu",
+  "sesudah": "air mata jatuh menggenggam angkat dahulu"
+ }
+]

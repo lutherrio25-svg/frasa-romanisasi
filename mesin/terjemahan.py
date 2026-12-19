@@ -382,10 +382,24 @@ def _ja_baca(baris):
         return None
     try:
         ws = [w for w in _TAGGER_JA(baris) if w.surface.strip()]
-        toks = [w.surface for w in ws]
-        gols = [_JA_POS.get(w.feature.pos1) for w in ws]
-        lem = [(w.feature.lemma or "").split("-")[0] or w.surface for w in ws]
-        kana = [_hiragana(w.feature.kanaBase or w.feature.kana) for w in ws]
+        toks, gols, lem, kana = [], [], [], []
+        for w in ws:
+            s = w.surface
+            g = _JA_POS.get(w.feature.pos1)
+            lm = (w.feature.lemma or "").split("-")[0] or s
+            kn = _hiragana(w.feature.kanaBase or w.feature.kana)
+            # [negasi ja 2026-12-19] negasi menempel [買わない/止まらない/
+            # 分からない] dilepas jadi [lemma, ない] — meniru pecahan alami
+            # 食べ|ない yang SUDAH benar ['tidak makan']; tanpa ini 'tidak'
+            # hilang [recall bench ja turun]. Gerbang: gol verba + lemma verba
+            # berbeda dari permukaan [kata sifat ない/つまらない tak tersentuh].
+            if (g == "kata kerja" and s.endswith("ない") and len(s) >= 3
+                    and lm != s and lm.endswith(("う", "る"))):
+                toks.append(lm); gols.append(g); lem.append(lm); kana.append(kn)
+                toks.append("ない"); gols.append(_JA_POS.get("助動詞"))
+                lem.append("無い"); kana.append("ない")
+            else:
+                toks.append(s); gols.append(g); lem.append(lm); kana.append(kn)
         return toks, gols, lem, kana
     except Exception:
         return None
@@ -1795,6 +1809,13 @@ def _artiku(kode, w):
     return ""
 
 
+# [SOV ja 2026-12-19] nomina waktu Jepang tak ber-partikel [明日図書館で...]
+# harus jadi K-Waktu di DEPAN [8 pola S-P-O-Pel-K], bukan objek/O-Pel.
+_WAKTU_JA = {"今日", "昨日", "明日", "今", "毎朝", "毎日", "毎晩", "朝", "昼",
+             "昼間", "夜", "夕方", "夕暮れ", "今朝", "今夜", "先週", "来週",
+             "先日", "午後", "午前", "時", "ときに", "最後", "まず"}
+
+
 def _chunk_reorder(slots, target, toks=None, gols=None, imperatif=False):
     # [audit-4.2] unit multi-kata [frasa belajar/FRASA] utuh: ganti sementara
     # dgn token penanda satu kata supaya _chunk_reorder_asli tak memotongnya
@@ -2032,12 +2053,12 @@ def _chunk_reorder_asli(slots, target, toks=None, gols=None, imperatif=False):
             elif peran in ("ke", "di", "dari", "dengan", "sampai"):
                 waktu = (any(_WAKTU_ID.search((h[1] or "").lower())
                              for h in c["hasil"]) or
-                         any((toks[i] or "").strip() in _WAKTU_SRC
+                         any((toks[i] or "").strip() in (_WAKTU_SRC | _WAKTU_JA)
                              for i in c["tok"]))
                 c["role"] = "Kw" if waktu else "K"
             elif (any(_WAKTU_ID.search((h[1] or "").lower())
                       for h in c["hasil"]) or
-                  any((toks[i] or "").strip() in _WAKTU_SRC
+                  any((toks[i] or "").strip() in (_WAKTU_SRC | _WAKTU_JA)
                       for i in c["tok"])):
                 c["role"] = "Kw"
             elif all(h[0] == "kata ganti" for h in c["hasil"]) and c["hasil"]:
@@ -2071,8 +2092,13 @@ def _chunk_reorder_asli(slots, target, toks=None, gols=None, imperatif=False):
             keluar += _olah(seg)
     ada_subjek = any(c.get("role") == "S" for seg in segmen for c in seg)
     # subjek implisit ja/ko/my -> 'saya' utk kalimat baku berpredikat
+    # [pro-drop ja 2026-12-19] JEPANG itu pro-drop: JANGAN sisip 'saya' bila
+    # tak ada 私/僕/俺 eksplisit — subjek Jepang sering tak ada; biarkan
+    # kosong [id juga pro-drop] atau pronomina eksplisit sudah tampil sendiri
+    # sbg 'kata ganti' [彼/彼女/あなた -> dia/kamu dari konteks partikel].
     if (any(h[0] in ("kata kerja", "kata bantu") for h in keluar)
             and not ada_subjek and not imperatif   # [audit-3.4] perintah/seru
+            and target != "ja"                     # [pro-drop ja] tanpa 'saya' paksa
             and not any(h[0] == "kata ganti" for h in keluar)):
         pos = next((n for n, h in enumerate(keluar)
                     if h[0] in ("kata kerja", "kata bantu")), None)
@@ -2569,6 +2595,35 @@ def _dari_id(teks, target):
     return keluar
 
 
+# [komposit ja 2026-12-19] kandidat compound 2-gram [流れ星, 見慣れる,
+# 抱き寄せて, ...] -> padanan Indonesia utuh. Dipasangkan lewat lookup frasa
+# 2-gram di _gabung_bank/_gabung_berpasangan/_gabung_kata + menang sbg
+# kurasi KATA_BAKU [arti benar konteks, bukan pecahan kamus per kata].
+_KOMPOSIT_JA = {
+    "流れ星": "bintang jatuh", "昼間": "siang hari", "昼": "siang",
+    "追いかける": "mengejar", "追いかけて": "mengejar", "追いかけ": "mengejar",
+    "追う": "mengejar",
+    "見慣れる": "terbiasa melihat", "見慣れた": "terbiasa melihat",
+    "見慣れて": "terbiasa melihat", "見慣れ": "terbiasa melihat",
+    "抱き寄せる": "memeluk erat", "抱き寄せた": "memeluk erat",
+    "抱き寄せて": "meraih erat", "抱き寄せ": "meraih erat",
+    "駆け抜ける": "berlari menembus", "駆け抜けて": "berlari menembus",
+    "駆け抜け": "berlari menembus", "思い出す": "mengingat", "思い出": "mengingat",
+    "待ち合わせ": "berjanji", "待ち合わせる": "berjanji",
+    "吹かれる": "tersapu", "吹かれ": "tersapu",
+    "こぼれる": "jatuh", "こぼれ": "jatuh",
+    "握って": "menggenggam", "握る": "menggenggam",
+    "降る": "berjatuhan", "降り": "turun",
+    "会える": "bertemu", "会えるように": "agar bisa bertemu",
+    "何度でも": "berkali-kali", "速さ": "kecepatan",
+    "夕食": "makan malam", "毎朝": "setiap pagi",
+    "街角": "sudut jalan", "夕暮れ": "senja",
+    # [konteks tanya] kata tanya jam/usia -> padanan utuh Indonesia
+    "何歳": "berapa umur", "何時": "jam berapa",
+}
+KATA_BAKU.setdefault("ja", {}).update(_KOMPOSIT_JA)
+
+
 def _gabung_bank(kode, toks, gols, lemmas):
     """Gabung token berdampingan bila CONCAT-nya ada di bank
     [Kiwi/morfologi memecah '건설하다' -> '건설'+'하다'] — array sejajar
@@ -2582,7 +2637,7 @@ def _gabung_bank(kode, toks, gols, lemmas):
         for n in (3, 2):                      # greedy: gabungan terpanjang dulu
             if i + n <= len(toks):
                 gab = "".join(toks[i:i + n])
-                if _kunci(kode, gab) in bank_keys(kode):
+                if _kunci(kode, gab) in bank_keys(kode) or                           (kode == "ja" and gab in _KOMPOSIT_JA):
                     cocok = n
                     break
         if cocok > 1:
@@ -2621,7 +2676,7 @@ def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
         for Lg in (3, 2):
             if i + Lg <= len(toks):
                 j = "".join(toks[i:i + Lg])
-                if kenal(_kunci(kode, j)):
+                if kenal(_kunci(kode, j)) or (kode == "ja" and j in _KOMPOSIT_JA):
                     gab = (Lg, j)
                     break
         if gab:
@@ -2652,7 +2707,7 @@ def _gabung_kata(kode, toks):
         for L in (3, 2):
             if i + L <= len(toks):
                 gab = "".join(toks[i:i + L])
-                if kenal(_kunci(kode, gab)):
+                if kenal(_kunci(kode, gab)) or (kode == "ja" and gab in _KOMPOSIT_JA):
                     out.append(gab)
                     i += L
                     g = True
