@@ -25,7 +25,10 @@ SONGID = Path(r"C:\Users\STAR Corps\Documents\song-id")
 if str(SONGID) not in sys.path:
     sys.path.insert(0, str(SONGID))
 
-import engines as E  # noqa: E402
+try:
+    import engines as E  # noqa: E402
+except ImportError:
+    E = None  # modul eksternal [alat ukur] opsional — jalur inti tak membutuhkannya
 
 HASIL_DIR = Path(__file__).resolve().parents[1] / "hasil"
 CACHE_DIR = HASIL_DIR / "cache"
