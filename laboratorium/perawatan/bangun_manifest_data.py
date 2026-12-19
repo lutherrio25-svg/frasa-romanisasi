@@ -7,7 +7,7 @@ Keluar: mesin/manifest_data.json = {"_meta", "bersama": [...],
         "bahasa": {kode: [...], ...}}  [relpath, pemisah '/']."""
 import io, os, re, json, glob, datetime
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(R, "mesin", "manifest_data.json")
 KODE_FILE = {"id": "indonesian", "en": "english", "ja": "japanese", "ko": "korean",
              "zh": "chinese", "th": "thai", "ms": "malay", "tl": "tagalog",

@@ -33,7 +33,7 @@ import subprocess
 import sys
 import zipfile
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DIST = os.path.join(R, "dist")
 MANIFEST = os.path.join(R, "manifest_data.json")
 VERSI_DATA = "1.0.0"

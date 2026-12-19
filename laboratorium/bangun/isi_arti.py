@@ -11,8 +11,9 @@ Provenance per kata tetap ada di 03/mesin/padanan-kandidat-<lang>-N.jsonl.
 Pakai: python isi_arti.py [--dry]"""
 import io, os, re, sys, json, unicodedata
 
-K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/07-terverifikasi"
-M3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/mesin"
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+K1 = os.path.join(R, "kamus/07-terverifikasi")
+M3 = os.path.join(R, "kamus/03-arti-dan-bukti/mesin")
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 LAYAK = {"russian": "ru", "chinese": "zh",
          "korean": "ko", "japanese": "ja",

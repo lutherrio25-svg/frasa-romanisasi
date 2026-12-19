@@ -5,7 +5,7 @@ mandiri dikurasi]; my tercemar kata Indonesia [inventaris korpus] — hanya
 aksara Burma asli; zh/en = kata fungsi inti [paling dibutuhkan penerjemah].
 Aturan: makna tunggal/jelas · rom mesin · idempoten."""
 import io, os, re, sys, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 def nkey(w):

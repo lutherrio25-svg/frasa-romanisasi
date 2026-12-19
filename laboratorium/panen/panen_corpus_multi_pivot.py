@@ -11,7 +11,7 @@ korpus-paralel yang ada. Aman dijalankan ulang kapan saja."""
 import io, os, re, json, bz2, tarfile, subprocess
 from collections import defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 T = os.path.join(R, "laboratorium", "sumber", "tatoeba")
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 os.makedirs(T, exist_ok=True)

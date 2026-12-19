@@ -7,7 +7,7 @@ Keluar: laboratorium/mesin/frasa-<lang>-N.jsonl [merge anti-dobel dgn isi lama].
 import io, os, re, json, sys, unicodedata
 from collections import Counter, defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 OUT = os.path.join(R, "laboratorium", "mesin")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", w.strip().lower()))

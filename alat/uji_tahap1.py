@@ -8,7 +8,7 @@
 Cepat: memakai romanisasi.py langsung + unicodedata, tanpa muat bank."""
 import io, os, re, sys, unicodedata
 
-R = os.path.dirname(os.path.abspath(__file__))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from romanisasi import _romanize_local
 

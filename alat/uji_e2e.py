@@ -116,14 +116,23 @@ def t_kelancaran():
     from terjemahan import skor_kelancaran
     random.seed(7)
     korpus = []
-    for f in os.listdir(os.path.join(AKAR, "laboratorium", "korpus")):
-        if f.endswith(".bz2") and "ind" in f:
-            try:
-                for ln in bz2.open(os.path.join(AKAR, "laboratorium", "korpus", f), "rt", encoding="utf-8"):
-                    sel = ln.rstrip().split(chr(9))
-                    if len(sel) >= 2: korpus.append(sel[-1])
-            except Exception:
-                pass
+    dir_korpus = os.path.join(AKAR, "laboratorium", "korpus")
+    if os.path.isdir(dir_korpus):
+        for f in os.listdir(dir_korpus):
+            if f.endswith(".bz2") and "ind" in f:
+                try:
+                    for ln in bz2.open(os.path.join(dir_korpus, f), "rt", encoding="utf-8"):
+                        sel = ln.rstrip().split(chr(9))
+                        if len(sel) >= 2: korpus.append(sel[-1])
+                except Exception:
+                    pass
+    if len(korpus) < 100:
+        # fallback [runner CI tanpa korpus lokal]: sisi IND 02-kalimat [ter-track]
+        p02 = os.path.join(AKAR, "kamus", "02-kalimat", "indonesian.md")
+        if os.path.isfile(p02):
+            for ln in io.open(p02, encoding="utf-8", errors="ignore"):
+                m = re.match(r"^\|\s*\d+\s*\|([^|]+)\|", ln)
+                if m: korpus.append(m.group(1).strip())
     if len(korpus) < 100:
         raise AssertionError("korpus terlalu kecil: %d" % len(korpus))
     sampel = random.sample(korpus, 200)

@@ -19,7 +19,7 @@ import shutil
 import subprocess
 from collections import Counter
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 MESIN = os.path.join(R, "laboratorium", "mesin")
 HASIL = os.path.join(R, "hasil", "bench-kamus")
 os.environ["TERJEMAH_ONLINE"] = "0"

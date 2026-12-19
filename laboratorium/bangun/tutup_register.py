@@ -5,7 +5,7 @@ struktural literal. Pakai: python laboratorium/bangun/tutup_register.py
 """
 import io, os, re, sys, json, subprocess
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 os.chdir(R)
 os.environ["TERJEMAH_ONLINE"] = "0"
 os.environ["FRASA_CEPAT"] = "0"

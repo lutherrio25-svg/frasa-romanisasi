@@ -20,7 +20,7 @@ Pakai: python laboratorium/bangun/bangun_frek_lisan.py"""
 import io, os, re, json, zipfile
 from collections import Counter
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KORPUS = R + "/laboratorium/korpus"
 UNDUH = KORPUS + "/unduhan-korpus"
 SANTAI = R + "/laboratorium/sumber/santai"

@@ -3,7 +3,7 @@
 Isi: tl/th kata fungsi+umum tier-2 · zh/en kata kerja inti · km/vi hanya
 kata mandiri [gap aslinya fragmen korpus]. Makna tunggal/jelas · idempoten."""
 import io, os, re, sys, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 def nkey(w):

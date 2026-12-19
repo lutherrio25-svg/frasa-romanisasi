@@ -8,7 +8,7 @@ antrean kandidat sering keliru ['the'->'dahulu'] jadi tak bisa dipakai
 langsung; gap km tercemar kata Indonesia [artefak korpus] — hanya kata
 aksara Khmer yang dikurasi."""
 import io, os, re, sys, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 def nkey(w):

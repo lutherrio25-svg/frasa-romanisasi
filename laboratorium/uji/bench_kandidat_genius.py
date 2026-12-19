@@ -5,7 +5,7 @@ aksharamukha) per bahasa titik lemah (zh th my). Keluar: tabel stdout.
 Pakai: python bench_kandidat_genius.py [zh th my]"""
 import sys, os, importlib
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 sys.path.insert(0, os.path.join(R, "alat"))
 sys.path.insert(0, os.path.join(R, "runner"))

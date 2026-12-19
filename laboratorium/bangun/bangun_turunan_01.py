@@ -30,7 +30,7 @@ def taat(nama, kode, kal):
         st, _ = {"ja": AU.cek_ja, "ko": AU.cek_ko, "my": AU.cek_my, "zh": AU.cek_zh,
                  "ru": AU.cek_ru}.get(kode, AU.cek_tl)(toks, kal)
     return st
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def nkey(w):
     w = unicodedata.normalize("NFKD", w.strip().lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")

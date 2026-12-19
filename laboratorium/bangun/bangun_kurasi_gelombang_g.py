@@ -11,7 +11,7 @@ Keluar: baris baru ditambahkan ke kamus/07-terverifikasi.
 Dipakai: python laboratorium/bangun/bangun_kurasi_gelombang_g.py
 """
 import io, os, re, sys, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 

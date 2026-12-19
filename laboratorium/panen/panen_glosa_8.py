@@ -9,7 +9,7 @@ Keluar: 07-terverifikasi/<lang>-N.md [merge] · mesin/padanan-kandidat-<lang>-N.
        [bagian lanjut, loader glob otomatis]."""
 import io, os, re, sys, json, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K1 = os.path.join(R, "kamus", "07-terverifikasi")

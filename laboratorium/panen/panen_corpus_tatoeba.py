@@ -8,7 +8,7 @@ Bahasa lingkup: ja zh ko th ms tl vi ru km lo my tet en."""
 import io, os, re, json, bz2, tarfile
 from collections import defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 T = os.path.join(R, "laboratorium", "sumber", "tatoeba")
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 LINGKUP = {"ind", "eng", "jpn", "cmn", "kor", "tha", "zsm", "tgl", "vie",

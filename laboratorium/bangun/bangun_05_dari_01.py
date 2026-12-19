@@ -12,7 +12,7 @@ LINGKARAN DIPUTUS: bangun_01_semua tidak lagi menjadikan inventaris sumber
 Dampak positif: _segmen_kamus [segmentasi km/lo/my] & gerbang tier kini
 melihat SELURUH kosakata, bukan sebagian. Idempoten: tulis ulang penuh."""
 import io, os, re
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
 NAMA = ["burmese","chinese","english","indonesian","japanese","khmer","korean",
         "lao","malay","russian","tagalog","tetum","thai","vietnamese"]

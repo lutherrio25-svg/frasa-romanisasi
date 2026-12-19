@@ -7,7 +7,7 @@
 5) Frek: pertahankan maknanya; lapor baris dgn Frek mencurigakan"""
 import io, os, re, sys, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, os.path.join(R, "mesin"))

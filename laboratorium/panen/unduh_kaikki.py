@@ -10,7 +10,7 @@ rename atomik setelah tuntas. Setelah unduh tuntas, jalankan:
 diabaikan, jadi aman 'panen yang sudah unduh, sisanya menyusul']."""
 import os, subprocess, sys
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TUJUAN = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 os.makedirs(TUJUAN, exist_ok=True)
 

@@ -11,7 +11,7 @@ Idempoten: tulis hanya bila belum ada / arti berbeda; jalankan ulang =
 hasil sama. Tidak menyentuh manifest_data.json / LICENSE / bangun_manifest.
 """
 import io, os, re, sys, json, glob, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris, tokenisasi
 

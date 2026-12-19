@@ -10,7 +10,7 @@ dipanen]. Aman dijalankan berulang. Pemakaian:
   python laboratorium/panen/panen_semua.py --skip-unduh  [utk uji cepat]"""
 import os, subprocess, sys
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LANGKAH = [
     ("unduh kaikki 14 bahasa", "laboratorium/panen/unduh_kaikki.py", True),
     ("korpus multi-pivot", "laboratorium/panen/panen_corpus_multi_pivot.py", True),

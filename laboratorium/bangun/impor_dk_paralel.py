@@ -13,7 +13,7 @@ Catatan jujur: file DK 'paralel-ms.tsv' berisi teks MALAYALAM [bukan Melayu]
 Pakai: python laboratorium/bangun/impor_dk_paralel.py"""
 import io, os, re, json, glob
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DK = "D:/KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN"
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 

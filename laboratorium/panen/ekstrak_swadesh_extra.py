@@ -3,7 +3,7 @@
 [Germanic col en · Japonic col ja · Kra-Dai col 01=Thai · Austro col 03=Viet]."""
 import io, os, re, json
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SW = os.path.join(R, "laboratorium", "sumber", "swadesh")
 
 def ekstrak(path, kolom):

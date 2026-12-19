@@ -9,7 +9,7 @@
 Anti-dobel [nkey] · frek: min antara sumber · cap 49.999/bagian · idempoten
 [tulis ulang penuh tiap jalan]. Keluar: kamus/01-kata/<lang>-N.md."""
 import io, os, re, json, glob, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def nkey(w):
     w = w.replace("​", "")
     w = unicodedata.normalize("NFKD", w.strip().lower())

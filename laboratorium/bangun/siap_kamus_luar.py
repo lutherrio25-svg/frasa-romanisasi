@@ -7,7 +7,7 @@
 Idempoten: tulis ulang penuh tiap jalan."""
 import io, os, re, html, json
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SUMBER = os.path.join(R, "laboratorium", "sumber", "kamus-luar")
 MESIN = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 FILE2LANG = {

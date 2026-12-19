@@ -12,7 +12,7 @@ Keluar: baris ditambahkan ke kamus/07-terverifikasi/<nama>-<bagian>.md
 [tulis lanjutan, nomor menyusul — dedupe_07 renumber di rantai].
 Pakai: python laboratorium/bangun/impor_dk_kurasi.py"""
 import io, os, re, sys, json, glob, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DK = "D:/KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN"
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

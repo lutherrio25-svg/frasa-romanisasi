@@ -23,7 +23,7 @@ Keluar tabel + rincian. Tanpa menulis apa pun.
 Pakai: python laboratorium/audit/audit_duplikat.py"""
 import io, os, re, json, glob, unicodedata, collections
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 NAMA = ["burmese", "chinese", "english", "indonesian", "japanese", "khmer", "korean",
         "lao", "malay", "russian", "tagalog", "tetum", "thai", "vietnamese"]
 SEP = re.compile(r"^\|[\s:-]+\|$")

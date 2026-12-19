@@ -12,7 +12,7 @@ Keluar: tulis ulang penuh tiap file terdampak. Idempoten.
 Pakai: python laboratorium/bangun/impor_dk_frasa.py"""
 import io, os, re, json, glob, unicodedata, collections
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DK = "D:/KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN"
 OUT = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 

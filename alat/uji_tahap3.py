@@ -8,7 +8,7 @@ Kasus: kalimat 02 nyata + kalimat kanonik operator ['dia kerja di tokyo' dll].""
 import io, os, re, sys, json, unicodedata
 import sys
 
-R = os.path.dirname(os.path.abspath(__file__))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 

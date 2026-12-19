@@ -6,7 +6,7 @@ bermakna TUNGGAL yang saya pastikan; ambigu = tidak dimasukkan.
 Keluar: bank bertambah + 04/frasa-umum.json + jejak 03."""
 import io, os, re, json, unicodedata, sys
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 K1 = os.path.join(R, "kamus", "07-terverifikasi")

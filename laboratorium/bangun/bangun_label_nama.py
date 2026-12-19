@@ -5,7 +5,7 @@ pola 'given name/surname/placename/family name/...' -> gabung ke label-<lang>.js
 Sumber: C:/tmp/kaikki/gloss_*.json + laboratorium/sumber/kaikki-baru (CC BY-SA)."""
 import io, os, re, json, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 K4 = os.path.join(R, "kamus", "04-tata-bahasa")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 POLA_NAMA = re.compile(r"(given name|surname|family name|male name|female name|unisex name|"

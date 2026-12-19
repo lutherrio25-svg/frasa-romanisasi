@@ -7,7 +7,7 @@ Pakai: python bangun_ibm1.py [--iter 8] [--bahasa ms,th]"""
 import io, os, sys, json, re, unicodedata
 from collections import defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, R)
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import tokenisasi

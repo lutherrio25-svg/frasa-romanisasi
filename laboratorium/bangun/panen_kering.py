@@ -34,7 +34,7 @@ import json
 import html
 import unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SUM = os.path.join(R, "laboratorium", "sumber")
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 K2 = os.path.join(R, "kamus", "02-kalimat")

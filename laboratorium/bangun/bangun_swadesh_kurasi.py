@@ -11,7 +11,7 @@ Sumber wiki: CC BY-SA 4.0 · Tatoeba CC BY 2.0 FR · Kurasi Sumber Lain = revisi
 penutur dipersilakan."""
 import io, os, re, sys, json, subprocess, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SW = os.path.join(R, "laboratorium", "sumber", "swadesh")
 K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K2 = os.path.join(R, "kamus", "02-kalimat")

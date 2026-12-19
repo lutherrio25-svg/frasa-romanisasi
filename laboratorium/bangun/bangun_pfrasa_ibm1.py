@@ -23,7 +23,7 @@ Pakai : python laboratorium/bangun/bangun_pfrasa_ibm1.py [--iter 5]
 import io, os, sys, json, math, re, unicodedata
 from collections import defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, R)
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import tokenisasi

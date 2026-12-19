@@ -34,7 +34,7 @@ import json
 import unicodedata
 from collections import Counter
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, R)
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris  # mesin romanisasi yang sama dengan bench

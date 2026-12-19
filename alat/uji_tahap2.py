@@ -8,7 +8,7 @@ Kasus dibangun dari label-<lang>.json sendiri + kalimat 02. Keluar: ringkasan.""
 import io, os, re, sys, json, unicodedata
 import sys
 
-R = os.path.dirname(os.path.abspath(__file__))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 

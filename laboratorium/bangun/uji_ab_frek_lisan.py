@@ -11,7 +11,7 @@ import re
 import sys
 from collections import Counter
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["TERJEMAH_ONLINE"] = "0"
 os.environ["FRASA_CEPAT"] = "0"
 sys.path.insert(0, os.path.join(R, "mesin"))

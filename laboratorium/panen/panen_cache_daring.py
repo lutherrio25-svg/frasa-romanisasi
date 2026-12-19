@@ -12,7 +12,7 @@ Idempoten: kata yang sudah ada di cache/bank dilewati. Aman diulang.
 Pakai: python laboratorium/panen/panen_cache_daring.py [jumlah=30 per bahasa]"""
 import io, os, re, sys, json, time
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 

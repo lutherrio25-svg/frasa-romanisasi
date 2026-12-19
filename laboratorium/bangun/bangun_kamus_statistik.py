@@ -7,7 +7,7 @@ Pakai: python bangun_kamus_statistik.py [--bahasa ms,th]"""
 import io, os, sys, json, re, unicodedata
 from collections import Counter, defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, R)
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import tokenisasi

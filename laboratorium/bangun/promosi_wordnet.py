@@ -5,7 +5,7 @@
 HANYA mengisi baris bank yang Arti-nya '—'. Jejak audit: 03/wordnet-id-promosi.md"""
 import io, os, re, zipfile, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OMW = R + "/laboratorium/sumber/omw"
 K1 = R + "/kamus/07-terverifikasi"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()

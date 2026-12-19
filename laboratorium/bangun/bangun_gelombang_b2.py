@@ -17,7 +17,7 @@ Pakai: python "laboratorium/bangun/bangun_gelombang_b2.py"
 import io, os, re, json, sys, unicodedata
 from collections import Counter, defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T                    # tokenizer dekoder ASLI
 

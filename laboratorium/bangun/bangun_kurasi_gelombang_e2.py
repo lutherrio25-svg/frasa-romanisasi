@@ -30,7 +30,7 @@ Dipakai: python "laboratorium/bangun/bangun_kurasi_gelombang_e2.py" [--kering]
 """
 import io, json, os, re, subprocess, sys, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 os.environ.setdefault("TERJEMAH_ONLINE", "0")
 import terjemahan as T

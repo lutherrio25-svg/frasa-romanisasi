@@ -4,7 +4,7 @@ Satu kata = satu baris; arti terbaik dipilih [bukan '—', lebih spesifik].
 Dipakai panen_semua sebelum bangun_01_semua [panen menulis baris baru yang
 bisa menabrak yang lama — pelajaran tahap7 P3 2026-12-15]. Idempoten."""
 import io, os, re, glob, unicodedata
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def nkey(w):
     w = w.replace("\u200b", "")
     w = unicodedata.normalize("NFKD", w.strip().lower())

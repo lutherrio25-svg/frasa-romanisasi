@@ -26,7 +26,7 @@ Pakai: python laboratorium/bangun/panen_sea_cc0.py
 [tahap ekstrak -> padanan-ind-<kode>.tsv; lalu panen -> <nama>-02.md]"""
 import io, os, re, sys, json, zipfile, sqlite3, unicodedata
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SUMBER = os.path.join(R, "laboratorium", "sumber")
 PANLEX = os.path.join(SUMBER, "panlex")
 ALT = os.path.join(SUMBER, "alt")

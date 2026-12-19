@@ -8,7 +8,7 @@ Lapisan: 01 bank [promosi subset 1-sinset x 1-arti, DIUKUR dulu] ·
 import io, os, re, json, zipfile, gzip, unicodedata
 from collections import defaultdict
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OMW = os.path.join(R, "laboratorium", "sumber", "omw")
 KL = os.path.join(R, "laboratorium", "sumber", "kamus-luar")
 M = os.path.join(R, "kamus", "04-tata-bahasa", "mesin")

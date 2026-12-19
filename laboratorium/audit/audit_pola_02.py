@@ -29,7 +29,7 @@ Tanpa menyunting file (audit read-only). Pakai:
   python laboratorium/audit/audit_pola_02.py [--semua]"""
 import io, os, re, sys, json, glob, unicodedata, collections
 
-R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(R, "mesin"))
 
 NAMA2KODE = {"indonesian": "id", "malay": "ms", "tetum": "tet", "thai": "th",
