@@ -13,7 +13,7 @@ A deterministic translation engine for 14 languages (**id · en · ja · zh · k
 | Metric | Value |
 |---|---|
 | Words (`01-kata`) | **4,530,714** (tiered T1 **100,210** > T2 **247,018** > T3 **4,183,486**) |
-| Verified senses (`07`) | **217,147** single-sense entries (07⊆01) |
+| Verified senses (`07`) | **217,177** single-sense entries (07⊆01) |
 | Sentences (`02`) | **96,233** |
 | Machine candidate rows (`03`) | **7,518,555** jsonl + **307,794** candidate md rows |
 | Labels + POS (`04`) | **1,008,594** labels + **1,636,583** POS (ja labels **641,232**) |
@@ -35,7 +35,7 @@ A deterministic translation engine for 14 languages (**id · en · ja · zh · k
 | `04-tata-bahasa` | POS + label-shield for names/toponyms | 1.6M POS · 1M labels |
 | `05-perluasan-frekuensi` | Frequency tiers T1/T2/T3 (exactly synced with 01) | lookup priority |
 | `06-kelancaran` | Fluency n-gram models (formal & casual) + O(1) OOV index | uni 209k · bi 239k · tri 1.02M |
-| `07-terverifikasi` | **The only home of meanings** — curated single senses | 217,147 entries (07⊆01 gate-enforced) |
+| `07-terverifikasi` | **The only home of meanings** — curated single senses | 217,177 entries (07⊆01 gate-enforced) |
 
 Integrity rules are enforced automatically by the gates: **07⊆01** (no meaning without a parent), **05 = 01** (frequencies in sync), **README = disk** (claimed numbers match physical facts).
 
@@ -48,7 +48,7 @@ Deterministic per-sentence cascade: **label-shield** (proper names untranslated)
 - **3 style registers**: `gaya="baku"` (default) | `"santai"` | `"gaul"` — contraction `membeli→beli`, intensifier `sangat enak→enak banget`, pragmatic particles (`ね→ya`, `หน่อย→dong`). Choose via the `gaya=` parameter or env `KATAID_GAYA` / CLI `--gaya`.
 - **Offline by default**: `TERJEMAH_ONLINE` is **OFF** — a purely offline product; online fallback is opt-in only.
 - **Fast read**: pickle compilation (`perawatan/kompilasi_cepat.py`) → cold start 4.17 s; automatic fallback to source paths when the bundle is missing/stale; kill-switch `KATAID_CEPAT=0`. Output is **proven byte-identical** (15/15 tests).
-- **Multi-script romanization** for 13 non-Latin scripts (uroman gated OFF `FRASA_UROMAN=1`; iuliia inert for zh).
+- **Multi-script romanization** for 13 non-Latin scripts (uroman gated OFF `KATAID_UROMAN=1`; iuliia inert for zh).
 
 ## Structure
 
@@ -73,7 +73,7 @@ python run_all.py ja           # a single language
 
 ```python
 # import the engine as a module
-from mesin import romanize, translate
+from kataid import romanize, translate
 romanize('プロバシ')
 translate('saya makan nasi', 'id', 'ms')
 translate('ここって、いつも寒いね。', 'ja', 'id', gaya='santai')   # casual register
@@ -137,7 +137,7 @@ Active · all gates green · per-language T1 coverage (top-10k words): en 95.5% 
 | 2026-12-19 | **Verified tier-sort** · 200-word native-verification list · repo topics · `.gitattributes` · A/B WSD PMI |
 | 2026-12-19 | **RELEASE v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: Lite sterility PASSED [33 files, zero forbidden patterns] · wheel `kataid` import proven · 4 assets |
 | 2026-12-19 | **Stage C — OPUS-MT distillation**: 8,421 teacher phrases · honest auto-rollback [vi/th/zh dropped — F1 regressed] |
-| 2026-12-19 | **T1-80 wave 4**: **ja 63.9→81.5%** · 07 = 217,147 · remaining ko/zh/th gaps without glosses filtered [honest] |
+| 2026-12-19 | **T1-80 wave 4**: **ja 63.9→81.5%** · 07 = 217,177 · remaining ko/zh/th gaps without glosses filtered [honest] |
 | 2026-12-19 | **RENAME → KATAID** + `frasa.*` import bugfix [silent no-op romanization] + env `KATAID_*` [fallback `FRASA_*`] |
 | 2026-12-19 | **T1-80 wave 3**: malay 33.3→**64.5%** · tetum → 60.5% · SEA labels · casual LM · romanization audit 13 scripts, 0 failures |
 | 2026-12-19 | **Fast read**: pickle bundle → cold start 24.7→**4.17 s**, byte-identical output 15/15 |

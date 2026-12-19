@@ -49,7 +49,7 @@ Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan
 - **Offline bawaan**: `TERJEMAH_ONLINE` default **OFF** — produk murni offline; fallback daring hanya opt-in.
 - **Baca-cepat**: kompilasi pickle (`perawatan/kompilasi_cepat.py`) → cold-start 4,17 dtk; fallback otomatis ke jalur sumber bila bundle absen/basi; kill-switch `KATAID_CEPAT=0`. Output **terbukti byte-identik** (15/15 uji).
 - **Penghalus kalimat** (`mesin/rephrase.py`) — keluaran mengalir alami [urutan 8 pola · frasa natural · kapitalisasi]; sacreBLEU 5,8→7,6. Kill-switch `KATAID_REPHRASE=0`.
-- **Romanisasi multi-skrip** untuk 13 skrip non-Latin (uroman gated OFF `FRASA_UROMAN=1`; iuliia inert untuk zh).
+- **Romanisasi multi-skrip** untuk 13 skrip non-Latin (uroman gated OFF `KATAID_UROMAN=1`; iuliia inert untuk zh).
 
 ## Struktur
 
@@ -74,7 +74,7 @@ python run_all.py ja           # satu bahasa
 
 ```python
 # impor mesin sebagai modul
-from mesin import romanize, translate
+from kataid import romanize, translate
 romanize('プロバシ')
 translate('saya makan nasi', 'id', 'ms')
 translate('ここって、いつも寒いね。', 'ja', 'id', gaya='santai')   # register santai
@@ -126,10 +126,10 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 
 | Berikutnya | Isi |
 |---|---|
-| Tahap C | Distilasi frasa 2–4 gram dari guru OPUS-MT (CC-BY 4.0) → phrase-table `frasa-*-guru` |
-| Tahap E | Rilis v1.0.0: wheel + arsip Lite/Full + SHA256SUMS → GitHub Releases |
-| T1-80 lanjutan | Dorong cakupan T1 ke 80% (sisa gap: ko 4.460 · zh 3.740 · th 2.971) |
-| Verifikasi penutur | Daftar 200 kata inti per bahasa untuk validasi penutur asli |
+| T1-80 lanjutan | Sisa gap: ko 4.460 · zh 3.740 · th 2.971 [butuh sumber glosa baru] |
+| Verifikasi penutur | Portal `docs/verifikasi/` + 13 lembar `verifikasi-penutur/validasi-*.md` — menunggu hasil penutur asli |
+
+Selesai: Tahap C [distilasi frasa guru] · Tahap E [rilis v1.0.0] — lihat Riwayat ringkas.
 
 ## Riwayat ringkas
 
@@ -138,10 +138,10 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 | 2026-12-19 | **Tier-sort terverifikasi** · daftar 200 kata inti verifikasi-penutur · topics repo · `.gitattributes` · A/B WSD PMI |
 | 2026-12-19 | **RILIS v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: sterilitas Lite LOLOS [33 berkas, nol pola terlarang] · wheel `kataid` import terbukti · 4 aset [lite 11,4 MB · full 339 MB · SHA256SUMS] |
 | 2026-12-19 | **Tahap C — distilasi OPUS-MT**: 8.421 frasa guru [ja +3.048 · tl +1.774 · ru +1.858 · ko +1.741] · auto-rollback jujur [vi/th/zh dibuang — F1 turun] · bench campuran tipis [recall −0,001 · prec +0,001 · bigram +0,003] |
-| 2026-12-19 | **Gelombang T1-80 tahap-4**: **ja 63,9→81,5%** [tembus 80%, +1.763] · 07 = 217.147 · sisa gap ko/zh/th tanpa glosa tersaring [jujur] |
+| 2026-12-19 | **Gelombang T1-80 tahap-4**: **ja 63,9→81,5%** [tembus 80%, +1.763] · 07 = 217.147 [kini 217.177] · sisa gap ko/zh/th tanpa glosa tersaring [jujur] |
 | 2026-12-19 | **Penghalus kalimat neural-style** [rephrase.py, deterministik tanpa jaringan]: sacreBLEU 5,8→**7,6** · recall 0,540 terjaga · struktur ja [pro-drop · SOV→SVO · komposit `流れ星`→bintang jatuh] |
 | 2026-12-19 | **Panen sastra ja**: Aozora Bunko 1.233 karya [domain publik] + Wiktionary sastra — `こなごな`→serpihan kecil · `しじま`→keheningan · +21 entri tersaring |
-| 2026-12-19 | **Multi-referensi** [`||` baku+santai] + **portal verifikasi penutur** [docs/verifikasi + 13 lembar] + label sumber dinetralkan |
+| 2026-12-19 | **Multi-referensi** [dua kunci: baku + santai] + **portal verifikasi penutur** [docs/verifikasi + 13 lembar] + label sumber dinetralkan |
 | 2026-12-19 | **RENAME -> KATAID** [github.com/lutherrio25-svg/kataid, paket wheel `kataid`] + fix bug impor `frasa.*` [silent no-op romanisasi] + env `KATAID_*` [fallback `FRASA_*`] |
 | 2026-12-19 | **Gelombang T1-80 tahap-3**: malay 33,3→**64,5%** · tetum → 60,5% [+3.261 arti → 07 = 215.383] · ekspansi 03 kandidat +11.864 [bahasa lemah] · label SEA km +2.136 · LM santai 2.000→3.806 kalimat [OASST2+NusaX] · audit romanisasi 13 skrip 260 kata 0 gagal |
 | 2026-12-19 | **Baca-cepat**: bundle pickle [kosakata · bank ×14 · ngram] → cold-start 24,7→**4,17 dtk**, output byte-identik 15/15, bench & gerbang identik |
