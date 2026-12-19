@@ -2676,7 +2676,17 @@ def _skor_seq(c):
     kata = [k for x in w for k in str(x).split()]
     n = max(len(kata), 1)
     bonus = 1.8 * n + 2.5 * sum(1 for x in w if len(str(x).split()) > 1)
-    return skor_kelancaran(kata) / (n ** 0.85) + bonus
+    return _bobot_skor() * skor_kelancaran(kata) / (n ** 0.85) + bonus
+
+
+def _bobot_skor():
+    """[tuning A/B 2026-12-19] FRASA_BOBOT_SKOR [0.5|1.0|1.5] = bobot istilah
+    kelancaran LM di _skor_seq [bonus frasa tetap]; 1.0 = perilaku lama."""
+    try:
+        v = float(os.environ.get("FRASA_BOBOT_SKOR") or 1.0)
+    except ValueError:
+        return 1.0
+    return v if v > 0 else 1.0
 
 
 def _nbest(kata, titik, beam=24, atas=5):
@@ -2739,7 +2749,7 @@ def _opsi_frasa(kode, toks, target="id"):
     return hasil
 
 
-def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
+def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=None, atas=5):
     """TAHAP-2 dekoder FRASA: beam segmentasi kalimat sumber ke unit frasa +
     pemilihan kombinasi padanan (tabel frasa 03 + belajar) dgn skor konteks LM
     Indonesia, lalu reorder akhir. [tuning 2026-12-17] kandidat dikembalikan
@@ -2749,6 +2759,12 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
     (baseline selalu ikut).
     Beam lebar kecil [4] supaya offline & cepat; deterministik murni
     [tanpa iterasi set — lihat windows-script-authoring #5]."""
+    if lebar is None:                    # [tuning A/B 2026-12-19] FRASA_BEAM_LEBAR
+        try:
+            lebar = int(os.environ.get("FRASA_BEAM_LEBAR") or 4)
+        except ValueError:
+            lebar = 4
+        lebar = lebar if lebar > 0 else 4
     if not toks or target != "id":
         return []
     opsi = _opsi_frasa(kode, toks, target)
