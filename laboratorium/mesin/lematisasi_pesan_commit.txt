@@ -1,0 +1,35 @@
+lematisasi: aturan morfologi baru id/ms/th/vi/ja/ko/ru/zh/tl + audit 200 kata/bahasa
+
+Aturan baru [mesin/lemmatizer.py, detail di kamus/04-tata-bahasa/aturan-lematisasi.md]:
+- Nusantara [id+ms, mesin _nusantara()]: meN-/peN- dgn restorasi simbol nasal
+  (memukul<pukul, menulis<tulis, menyapu<sapu, mengirim<kirim, penulis<tulis),
+  ber-/bel-/be- [belajar->ajar], ter-/di-, -kan/-an/-in/-i, klitik
+  -nya/-lah/-kah/-pun/-ku/-mu, reduplikasi penuh [buku-buku->buku],
+  daftar pengecualian 31 akar utuh [menteri, melati, menara, belanja, ...],
+  kandidat akar divalidasi di bank 07 lewat _pilih [anti over-stemming].
+- th: awalan ความ-/การ-/ผู้-/นัก-/อย่าง-/เจ้า- -> akar, reduplikasi Xๆ,
+  partikel aspek depan & belakang.
+- vi: partikel depan dgn pencocokan tanpa dấu [đã~da, không~khong, NFD],
+  reduplikasi X X [nhà nhà->nhà], awalan siêu-/vô-/bất-/tự-/phi-,
+  akhiran -hóa/-viên/-gia/-tử/-cơ.
+- ja: batang a-row/i-row/っ -> u-row [書か->書く, かえっ->かえる] + ます;
+  ko: 아요/어요/해요/네요/지않; ru: kini -ешь/-ет/-ют -> infinitif -ть/-ти;
+  zh: reduplikasi XX [令令->令]; tl: sisipan -um-/-in- pada kata vokal.
+
+Akurasi lemma vs bank 07 [200 kata berimbuhan per bahasa, harness terpisah
+laboratorium/mesin/lematisasi_uji.py yang memanggil lemmatizer langsung,
+bukan lewat mesin/terjemahan.py]:
+  id 0.0 -> 84.0 | ms 57.0 -> 91.0 | th 16.5 -> 99.0 | vi 0.0 -> 100.0
+  tl 81.5 -> 83.5 | ja 44.0 -> 54.5 | ko 38.0 -> 38.0 | ru 57.5 -> 57.5
+  zh 86.5 -> 100.0 | km 100 -> 100 | lo 100 -> 100
+Rincian: laboratorium/mesin/lematisasi_hasil_{sebelum,sesudah}.json.
+
+Uji asap: python mesin/lemmatizer.py -> 20/20 kasus + 3/3 regresi identik
+[en/tet/my tetap no-op]. python -m py_compile mesin/lemmatizer.py OK.
+
+Bukti 5 kasus lemma baru [semua ada di bank 07]:
+  - menyapu [id] -> lemma 'sapu' [bank 07: True] COCOK
+  - buku-buku [id] -> lemma 'buku' [bank 07: True] COCOK
+  - penulis [id] -> lemma 'tulis' [bank 07: True] COCOK
+  - ความสุข [th] -> lemma 'สุข' [bank 07: True] COCOK
+  - siêuabdullah [vi] -> lemma 'abdullah' [bank 07: True] COCOK

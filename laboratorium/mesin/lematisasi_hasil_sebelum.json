@@ -1,0 +1,324 @@
+{
+ "id": {
+  "total": 200,
+  "benar": 0,
+  "akurasi_persen": 0.0,
+  "lemma_di_bank_persen": 7.5,
+  "contoh_salah": [
+   {
+    "surface": "memainting",
+    "harap": "painting",
+    "dapat": "memainting"
+   },
+   {
+    "surface": "membagas",
+    "harap": "bagas",
+    "dapat": "membagas"
+   },
+   {
+    "surface": "menagihan",
+    "harap": "tagihan",
+    "dapat": "menagihan"
+   },
+   {
+    "surface": "mencairan",
+    "harap": "cairan",
+    "dapat": "mencairan"
+   },
+   {
+    "surface": "menyadari",
+    "harap": "sadari",
+    "dapat": "menyadari"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ms": {
+  "total": 200,
+  "benar": 114,
+  "akurasi_persen": 57.0,
+  "lemma_di_bank_persen": 64.5,
+  "contoh_salah": [
+   {
+    "surface": "memadang",
+    "harap": "padang",
+    "dapat": "kadang"
+   },
+   {
+    "surface": "menahiti",
+    "harap": "tahiti",
+    "dapat": "pahit"
+   },
+   {
+    "surface": "pemadang",
+    "harap": "padang",
+    "dapat": "pemadang"
+   },
+   {
+    "surface": "pembabak",
+    "harap": "babak",
+    "dapat": "pembabak"
+   },
+   {
+    "surface": "penahiti",
+    "harap": "tahiti",
+    "dapat": "penahiti"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "th": {
+  "total": 200,
+  "benar": 33,
+  "akurasi_persen": 16.5,
+  "lemma_di_bank_persen": 16.5,
+  "contoh_salah": [
+   {
+    "surface": "ความกก",
+    "harap": "กก",
+    "dapat": "ความกก"
+   },
+   {
+    "surface": "การกบเหลา",
+    "harap": "กบเหลา",
+    "dapat": "การกบเหลา"
+   },
+   {
+    "surface": "ผู้กรรมาชีพ",
+    "harap": "กรรมาชีพ",
+    "dapat": "ผู้กรรมาชีพ"
+   },
+   {
+    "surface": "นักกระฎุมพี",
+    "harap": "กระฎุมพี",
+    "dapat": "นักกระฎุมพี"
+   },
+   {
+    "surface": "อย่างกระท่อม",
+    "harap": "กระท่อม",
+    "dapat": "อย่างกระท่อม"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "vi": {
+  "total": 200,
+  "benar": 0,
+  "akurasi_persen": 0.0,
+  "lemma_di_bank_persen": 0.0,
+  "contoh_salah": [
+   {
+    "surface": "siêuCPU",
+    "harap": "CPU",
+    "dapat": "siêuCPU"
+   },
+   {
+    "surface": "phiPanamá",
+    "harap": "Panamá",
+    "dapat": "phiPanamá"
+   },
+   {
+    "surface": "vôVOA",
+    "harap": "VOA",
+    "dapat": "vôVOA"
+   },
+   {
+    "surface": "bấtafrikaans",
+    "harap": "afrikaans",
+    "dapat": "bấtafrikaans"
+   },
+   {
+    "surface": "tựakathist",
+    "harap": "akathist",
+    "dapat": "tựakathist"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "tl": {
+  "total": 200,
+  "benar": 163,
+  "akurasi_persen": 81.5,
+  "lemma_di_bank_persen": 85.5,
+  "contoh_salah": [
+   {
+    "surface": "aumgos",
+    "harap": "agos",
+    "dapat": "aumgos"
+   },
+   {
+    "surface": "ainhedres",
+    "harap": "ahedres",
+    "dapat": "ainhedres"
+   },
+   {
+    "surface": "aumakaksiyon",
+    "harap": "aksiyon",
+    "dapat": "aumakaksiyon"
+   },
+   {
+    "surface": "aumndar",
+    "harap": "andar",
+    "dapat": "aumndar"
+   },
+   {
+    "surface": "ainnghel",
+    "harap": "anghel",
+    "dapat": "ainnghel"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ja": {
+  "total": 200,
+  "benar": 88,
+  "akurasi_persen": 44.0,
+  "lemma_di_bank_persen": 84.5,
+  "contoh_salah": [
+   {
+    "surface": "くさない",
+    "harap": "くす",
+    "dapat": "臭い"
+   },
+   {
+    "surface": "でっちあげった",
+    "harap": "でっちあげる",
+    "dapat": "捏ち上げ"
+   },
+   {
+    "surface": "チャックすります",
+    "harap": "チャックする",
+    "dapat": "チャック-Chuck"
+   },
+   {
+    "surface": "欠伸すらない",
+    "harap": "欠伸する",
+    "dapat": "欠伸"
+   },
+   {
+    "surface": "浴びせった",
+    "harap": "浴びせる",
+    "dapat": "浴びる"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ko": {
+  "total": 200,
+  "benar": 76,
+  "akurasi_persen": 38.0,
+  "lemma_di_bank_persen": 75.0,
+  "contoh_salah": [
+   {
+    "surface": "(방아)찧었다",
+    "harap": "(방아)찧다",
+    "dapat": "방아"
+   },
+   {
+    "surface": "-리았다",
+    "harap": "-리다",
+    "dapat": "리았다"
+   },
+   {
+    "surface": "-어야 하는다",
+    "harap": "-어야 하다",
+    "dapat": "하다"
+   },
+   {
+    "surface": "-지ㅂ니다",
+    "harap": "-지다",
+    "dapat": "지"
+   },
+   {
+    "surface": "–당하습니다",
+    "harap": "–당하다",
+    "dapat": "당하다"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ru": {
+  "total": 200,
+  "benar": 115,
+  "akurasi_persen": 57.5,
+  "lemma_di_bank_persen": 57.5,
+  "contoh_salah": [
+   {
+    "surface": "-ал",
+    "harap": "-ать",
+    "dapat": "-ал"
+   },
+   {
+    "surface": "бию",
+    "harap": "бить",
+    "dapat": "бия"
+   },
+   {
+    "surface": "боязли́восет",
+    "harap": "боязли́вость",
+    "dapat": "боязли́восать"
+   },
+   {
+    "surface": "в чесут",
+    "harap": "в честь",
+    "dapat": "в чесут"
+   },
+   {
+    "surface": "ввози́ят",
+    "harap": "ввози́ть",
+    "dapat": "ввози́ить"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "zh": {
+  "total": 200,
+  "benar": 173,
+  "akurasi_persen": 86.5,
+  "lemma_di_bank_persen": 87.0,
+  "contoh_salah": [
+   {
+    "surface": "令令",
+    "harap": "令",
+    "dapat": "令令"
+   },
+   {
+    "surface": "切切",
+    "harap": "切",
+    "dapat": "切切"
+   },
+   {
+    "surface": "咯咯",
+    "harap": "咯",
+    "dapat": "咯咯"
+   },
+   {
+    "surface": "够够",
+    "harap": "够",
+    "dapat": "够够"
+   },
+   {
+    "surface": "柳柳",
+    "harap": "柳",
+    "dapat": "柳柳"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "km": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ },
+ "lo": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ }
+}

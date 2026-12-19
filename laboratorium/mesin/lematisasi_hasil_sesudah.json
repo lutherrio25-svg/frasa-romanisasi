@@ -1,0 +1,257 @@
+{
+ "id": {
+  "total": 200,
+  "benar": 168,
+  "akurasi_persen": 84.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [
+   {
+    "surface": "mencairan",
+    "harap": "cairan",
+    "dapat": "cair"
+   },
+   {
+    "surface": "menyadari",
+    "harap": "sadari",
+    "dapat": "sadar"
+   },
+   {
+    "surface": "pencairan",
+    "harap": "cairan",
+    "dapat": "cair"
+   },
+   {
+    "surface": "penyadari",
+    "harap": "sadari",
+    "dapat": "sadar"
+   },
+   {
+    "surface": "peracikan",
+    "harap": "racikan",
+    "dapat": "aci"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ms": {
+  "total": 200,
+  "benar": 182,
+  "akurasi_persen": 91.0,
+  "lemma_di_bank_persen": 98.5,
+  "contoh_salah": [
+   {
+    "surface": "berrambutan",
+    "harap": "rambutan",
+    "dapat": "rambut"
+   },
+   {
+    "surface": "membahan",
+    "harap": "bahan",
+    "dapat": "bah"
+   },
+   {
+    "surface": "menakungan",
+    "harap": "takungan",
+    "dapat": "takung"
+   },
+   {
+    "surface": "merambutan",
+    "harap": "rambutan",
+    "dapat": "rambut"
+   },
+   {
+    "surface": "pembahan",
+    "harap": "bahan",
+    "dapat": "bah"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "th": {
+  "total": 200,
+  "benar": 198,
+  "akurasi_persen": 99.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [
+   {
+    "surface": "ไม่ความหลัง",
+    "harap": "ความหลัง",
+    "dapat": "หลัง"
+   },
+   {
+    "surface": "นักศึกษาได้",
+    "harap": "นักศึกษา",
+    "dapat": "ศึกษา"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "vi": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ },
+ "tl": {
+  "total": 200,
+  "benar": 167,
+  "akurasi_persen": 83.5,
+  "lemma_di_bank_persen": 87.5,
+  "contoh_salah": [
+   {
+    "surface": "aumakaksiyon",
+    "harap": "aksiyon",
+    "dapat": "aumakaksiyon"
+   },
+   {
+    "surface": "aumananubing",
+    "harap": "anubing",
+    "dapat": "aumananubing"
+   },
+   {
+    "surface": "bumabae",
+    "harap": "babae",
+    "dapat": "bumabae"
+   },
+   {
+    "surface": "bumbabakla",
+    "harap": "bakla",
+    "dapat": "bumbabakla"
+   },
+   {
+    "surface": "bumbebeses",
+    "harap": "beses",
+    "dapat": "bumbebeses"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ja": {
+  "total": 200,
+  "benar": 109,
+  "akurasi_persen": 54.5,
+  "lemma_di_bank_persen": 95.0,
+  "contoh_salah": [
+   {
+    "surface": "くさない",
+    "harap": "くす",
+    "dapat": "臭い"
+   },
+   {
+    "surface": "チャックすります",
+    "harap": "チャックする",
+    "dapat": "チャック-Chuck"
+   },
+   {
+    "surface": "欠伸すらない",
+    "harap": "欠伸する",
+    "dapat": "欠伸"
+   },
+   {
+    "surface": "浴びせった",
+    "harap": "浴びせる",
+    "dapat": "浴びる"
+   },
+   {
+    "surface": "清潔にすります",
+    "harap": "清潔にする",
+    "dapat": "清潔"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ko": {
+  "total": 200,
+  "benar": 76,
+  "akurasi_persen": 38.0,
+  "lemma_di_bank_persen": 75.0,
+  "contoh_salah": [
+   {
+    "surface": "(방아)찧었다",
+    "harap": "(방아)찧다",
+    "dapat": "방아"
+   },
+   {
+    "surface": "-리았다",
+    "harap": "-리다",
+    "dapat": "리았다"
+   },
+   {
+    "surface": "-어야 하는다",
+    "harap": "-어야 하다",
+    "dapat": "하다"
+   },
+   {
+    "surface": "-지ㅂ니다",
+    "harap": "-지다",
+    "dapat": "지"
+   },
+   {
+    "surface": "–당하습니다",
+    "harap": "–당하다",
+    "dapat": "당하다"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "ru": {
+  "total": 200,
+  "benar": 115,
+  "akurasi_persen": 57.5,
+  "lemma_di_bank_persen": 57.5,
+  "contoh_salah": [
+   {
+    "surface": "-ал",
+    "harap": "-ать",
+    "dapat": "-ал"
+   },
+   {
+    "surface": "бию",
+    "harap": "бить",
+    "dapat": "бия"
+   },
+   {
+    "surface": "боязли́восет",
+    "harap": "боязли́вость",
+    "dapat": "боязли́восать"
+   },
+   {
+    "surface": "в чесут",
+    "harap": "в честь",
+    "dapat": "в чесут"
+   },
+   {
+    "surface": "ввози́ят",
+    "harap": "ввози́ть",
+    "dapat": "ввози́ить"
+   }
+  ],
+  "kata_uji": 200
+ },
+ "zh": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ },
+ "km": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ },
+ "lo": {
+  "total": 200,
+  "benar": 200,
+  "akurasi_persen": 100.0,
+  "lemma_di_bank_persen": 100.0,
+  "contoh_salah": [],
+  "kata_uji": 200
+ }
+}
