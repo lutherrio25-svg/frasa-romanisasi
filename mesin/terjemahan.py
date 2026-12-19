@@ -1091,10 +1091,12 @@ def _gol_frasa(padanan):
     return "kata keterangan"
 
 
-def _paling_lazim(kand):
-    """Di antara kandidat sepadan, pilih yang paling lazim dipakai bahasa Indonesia
-    (frekuensi korpus 1jt kalimat) — sinonim pilihan manusia cenderung kata umum."""
-    global _FREK_IND
+_FREK_LISAN = None      # tabel frekuensi register lisan [dimuat lazy]
+
+
+def _muat_frek():
+    """Muat frek-ind [tulisan] + frek-lisan [Tatoeba/dialog] — sekali pakai."""
+    global _FREK_IND, _FREK_LISAN
     if _FREK_IND is None:
         try:
             _FREK_IND = json.load(io.open(os.path.join(
@@ -1102,7 +1104,38 @@ def _paling_lazim(kand):
                 "laboratorium", "mesin", "frek-ind.json"), encoding="utf-8"))
         except Exception:
             _FREK_IND = {}
-    return max(kand, key=lambda c: _FREK_IND.get(c.lower(), 0)) if kand else None
+    if _FREK_LISAN is None:
+        try:
+            _FREK_LISAN = json.load(io.open(os.path.join(
+                _DATA,
+                "laboratorium", "mesin", "frek-lisan.json"), encoding="utf-8"))
+        except Exception:
+            _FREK_LISAN = {}
+
+
+def _skor_kata(w):
+    """Skor kewajaran kata Indonesia: frek_lisan^1.5 * frek_tulisan^0.5 —
+    register LISAN dominan [kunci bench Tatoeba = bahasa lisan; frek-ind =
+    bahasa tulis, terbukti salah-pilih: ngomong->bicara, banget->sangat].
+    Kata tak ada di frek-lisan -> fallback frek-ind [tulisan].
+    KATAID_FREK_LISAN=0 -> OFF: murni frek-ind [perilaku lama]."""
+    _muat_frek()
+    w = w.lower()
+    ft = (_FREK_IND or {}).get(w, 0)
+    if os.environ.get("KATAID_FREK_LISAN", "1") == "0":
+        return ft
+    fl = (_FREK_LISAN or {}).get(w, 0)
+    if not fl:
+        return ft
+    return (fl ** 1.5) * (max(ft, 1) ** 0.5)
+
+
+def _paling_lazim(kand):
+    """Di antara kandidat sepadan, pilih yang paling lazim dipakai bahasa Indonesia
+    — sinonim pilihan manusia cenderung kata umum; register lisan menang
+    [skor gabungan frek-lisan^1.5 * frek-ind^0.5]."""
+    _muat_frek()
+    return max(kand, key=lambda c: _skor_kata(c)) if kand else None
 
 
 def _rank_kand(kand, prev):
@@ -1119,14 +1152,13 @@ def _rank_kand(kand, prev):
     prev2 = _KONTEKS[-2].lower() if len(_KONTEKS) >= 2 else ""
     def s(c):
         c = c.lower()
-        _f = (_FREK_IND or {})
         if prev2:
             t = tri.get("%s %s %s" % (prev2, prev.lower(), c), 0)
             if t:
-                return (1, t, _f.get(c, 0))
-        return (0, bi.get("%s %s" % (prev.lower(), c), 0), _f.get(c, 0))
+                return (1, t, _skor_kata(c))
+        return (0, bi.get("%s %s" % (prev.lower(), c), 0), _skor_kata(c))
     terbaik = max(kand, key=s)
-    # [hukum 2026-12-19] bias kata umum: bukti LM sama -> frek-ind menang
+    # [hukum 2026-12-19] bias kata umum: bukti LM sama -> frek-lisan menang
     return terbaik if s(terbaik)[1] > 0 else _paling_lazim(kand)
 
 
