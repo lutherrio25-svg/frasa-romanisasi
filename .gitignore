@@ -46,3 +46,6 @@ hasil/bench-kamus/lt_*.html
 
 # artefak build kompilasi baca-cepat [perawatan/kompilasi_cepat.py]
 mesin/cepat/
+laboratorium/sumber/kaikki-*/
+laboratorium/sumber/aozora-bunko/teks/
+laboratorium/korpus/unduhan-korpus/
