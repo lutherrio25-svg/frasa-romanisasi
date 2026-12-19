@@ -335,8 +335,8 @@
         mesin   : tawa berhenti.
         manusia : Aku tidak bisa berhenti tertawa.   (recall 0.20 prec 0.50)
 [ja] sumber : 財布を失くしました。
-        mesin   : saya sudah kehilangan dompet.
-        manusia : Saya kehilangan dompet saya.   (recall 0.75 prec 0.75)
+        mesin   : sudah kehilangan dompet.
+        manusia : Saya kehilangan dompet saya.   (recall 0.50 prec 0.67)
 [ja] sumber : 私はユダヤ人です。
         mesin   : saya yahudi.
         manusia : Saya beragama Yahudi.   (recall 0.67 prec 1.00)
@@ -344,8 +344,8 @@
         mesin   : minuman manis tidak minum orang baik.
         manusia : Sebaiknya hindari minum minuman manis.   (recall 0.60 prec 0.50)
 [ja] sumber : 本を読む時間なんてないよ。
-        mesin   : saya membaca buku waktu untuk.
-        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.57 prec 0.80)
+        mesin   : membaca buku waktu untuk.
+        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.57 prec 1.00)
 [ja] sumber : チケットは無料です。
         mesin   : karcis gratis.
         manusia : Tiketnya gratis.   (recall 0.50 prec 0.50)
@@ -356,8 +356,8 @@
         mesin   : buah tidak menjual.
         manusia : Mereka tidak menjual buah.   (recall 0.75 prec 1.00)
 [ja] sumber : 月にはうさぎがいますか。
-        mesin   : bulan kelinci saya ada berapa.
-        manusia : Apakah di bulan ada kelinci?   (recall 0.60 prec 0.60)
+        mesin   : bulan kelinci ada berapa.
+        manusia : Apakah di bulan ada kelinci?   (recall 0.60 prec 0.75)
 [ja] sumber : この本は買わないよ。
         mesin   : buku ini membeli.
         manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 1.00)
@@ -365,11 +365,11 @@
         mesin   : mengapa kata bahasa jerman mengetahui ingin panjang derajat?
         manusia : Ingin tahu kenapa kosakata bahasa Jerman sepanjang itu?   (recall 0.38 prec 0.38)
 [ja] sumber : 大学には教室も寮もあります。
-        mesin   : saya ada universitas ruang kelas losmen.
-        manusia : Universitas memiliki ruang kelas dan juga asrama.   (recall 0.43 prec 0.50)
+        mesin   : ada universitas ruang kelas losmen.
+        manusia : Universitas memiliki ruang kelas dan juga asrama.   (recall 0.43 prec 0.60)
 [ja] sumber : 会議室で死んだゴキブリを見つけた。
-        mesin   : saya mati kecoak di pertemuan.
-        manusia : Saya menemukan seekor kecoa mati di dalam ruang rapat.   (recall 0.33 prec 0.60)
+        mesin   : mati kecoak di pertemuan.
+        manusia : Saya menemukan seekor kecoa mati di dalam ruang rapat.   (recall 0.22 prec 0.50)
 [ja] sumber : 何歳ですか？
         mesin   : apa?
         manusia : Kamu umur berapa?   (recall 0.00 prec 0.00)
@@ -377,8 +377,8 @@
         mesin   : buku ini keren.
         manusia : Buku ini bagus.   (recall 0.67 prec 0.67)
 [ja] sumber : ホテルに行きたい。
-        mesin   : saya pergi ingin ke hotel.
-        manusia : Aku ingin pergi ke sebuah hotel.   (recall 0.67 prec 0.80)
+        mesin   : pergi ingin ke hotel.
+        manusia : Aku ingin pergi ke sebuah hotel.   (recall 0.67 prec 1.00)
 [ja] sumber : トムは何も聞かなかった。
         mesin   : Tom tidak mendengar sama sekali.
         manusia : Tom tidak mendengar apapun.   (recall 0.75 prec 0.60)
@@ -413,14 +413,14 @@
         mesin   : kemarin tidak belajar sama sekali.
         manusia : Aku sama sekali tidak belajar kemarin.   (recall 0.83 prec 1.00)
 [ja] sumber : 私たちはオーストラリアで出会いました。
-        mesin   : saya sudah pertemuan saya di australia.
-        manusia : Kami bertemu di Australia.   (recall 0.50 prec 0.33)
+        mesin   : saya sudah pertemuan di australia.
+        manusia : Kami bertemu di Australia.   (recall 0.50 prec 0.40)
 [ja] sumber : 今日はその本を買う。
-        mesin   : saya membeli buku itu hari ini.
-        manusia : Kamu akan membeli buku itu hari ini.   (recall 0.71 prec 0.83)
+        mesin   : membeli itu hari ini buku.
+        manusia : Kamu akan membeli buku itu hari ini.   (recall 0.71 prec 1.00)
 [ja] sumber : 何時まで？
-        mesin   : kapan sampai?
-        manusia : Sampai jam berapa?   (recall 0.33 prec 0.50)
+        mesin   : sampai jam berapa?
+        manusia : Sampai jam berapa?   (recall 1.00 prec 1.00 · PERSIS)
 [ja] sumber : 古い。
         mesin   : tua.
         manusia : Tua.   (recall 1.00 prec 1.00 · PERSIS)
@@ -431,11 +431,11 @@
         mesin   : ini itu adalah.
         manusia : Itu adalah kehidupanku.   (recall 0.67 prec 0.67)
 [ja] sumber : 食べたら、まずは歯を磨く。
-        mesin   : saya makan menyikat gigi jika kau pertama-tama.
-        manusia : Setelah makan, hal pertama yang aku lakukan adalah menggosok gigi.   (recall 0.30 prec 0.38)
+        mesin   : makan menyikat gigi jika kau pertama-tama.
+        manusia : Setelah makan, hal pertama yang aku lakukan adalah menggosok gigi.   (recall 0.30 prec 0.43)
 [ja] sumber : 友達になりたいです。
-        mesin   : saya menjadi temannya ingin.
-        manusia : Aku sangat ingin jadi temanmu.   (recall 0.20 prec 0.25)
+        mesin   : menjadi temannya ingin.
+        manusia : Aku sangat ingin jadi temanmu.   (recall 0.20 prec 0.33)
 [ja] sumber : 正しい？
         mesin   : betul?
         manusia : Sudah betul?   (recall 0.50 prec 1.00)
@@ -494,8 +494,8 @@
         mesin   : saya absen sini.
         manusia : Aku tidak berada di sini.   (recall 0.20 prec 0.33)
 [ja] sumber : 十時間眠った。
-        mesin   : saya itu tidur sepuluh waktu.
-        manusia : Aku tidur sepuluh jam.   (recall 0.50 prec 0.40)
+        mesin   : itu tidur sepuluh waktu.
+        manusia : Aku tidur sepuluh jam.   (recall 0.50 prec 0.50)
 [ja] sumber : ここには何があったの？
         mesin   : sini apa yang ada?
         manusia : Di sini sebelumnya ada apa?   (recall 0.60 prec 0.75)
@@ -515,11 +515,11 @@
         mesin   : bahasa rusia itu?
         manusia : Itu bahasa Rusia?   (recall 1.00 prec 1.00)
 [ja] sumber : また会えるか分からないけど、今は「またね」と言ったほうがいい。
-        mesin   : bisa bertemu saya tidak mengerti lagi tetapi sekarang baik masyarakat dengan selamat tinggal.
-        manusia : Walaupun kita tidak tahu apakah akan berjumpa lagi, sebaiknya sekarang kita berkata "sampai jumpa".   (recall 0.21 prec 0.23)
+        mesin   : bertemu saya tidak mengerti lagi tetapi sekarang baik masyarakat dengan selamat tinggal.
+        manusia : Walaupun kita tidak tahu apakah akan berjumpa lagi, sebaiknya sekarang kita berkata "sampai jumpa".   (recall 0.21 prec 0.25)
 [ja] sumber : 「今何時？早く寝よう」「けど、あなたも寝ていないよね」
-        mesin   : apa sekarang dini akan tidur namamu tetapi kamu aku tertidur
-        manusia : "Sekarang sudah jam berapa? Ayo cepat tidur." "Tapi kamu sendiri juga masih bangun, kan?"   (recall 0.21 prec 0.30)
+        mesin   : sekarang jam berapa dini akan tidur namamu tetapi kamu aku tertidur
+        manusia : "Sekarang sudah jam berapa? Ayo cepat tidur." "Tapi kamu sendiri juga masih bangun, kan?"   (recall 0.36 prec 0.45)
 [ja] sumber : 夜中にメッセージしないで。
         mesin   : pesan ke tengah malam di dan bukannya.
         manusia : Jangan mengirim pesan di tengah malam.   (recall 0.67 prec 0.57)
@@ -536,8 +536,8 @@
         mesin   : semangka ini rasa bawang putih.
         manusia : Semangka ini rasanya seperti bawang putih.   (recall 0.67 prec 0.80)
 [ja] sumber : 最近友だちのプロジェクトを手伝っています。
-        mesin   : saya membantu proyek teman akhir-akhir ini.
-        manusia : Akhir-akhir ini aku membantu proyek temanku.   (recall 0.71 prec 0.71)
+        mesin   : membantu proyek teman akhir-akhir ini.
+        manusia : Akhir-akhir ini aku membantu proyek temanku.   (recall 0.71 prec 0.83)
 [ja] sumber : あら！彼に何があったんですか？足を引きずって歩いています。
         mesin   : menyeret berjalan sudah kaki ups dia apa yang ada ke.
         manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.22 prec 0.20)
@@ -560,8 +560,8 @@
         mesin   : ikan sudah mati apung ke permukaan air.
         manusia : Ikan yang mati mengapung ke permukaan air.   (recall 0.71 prec 0.71)
 [ja] sumber : ここって、いつも寒いね。
-        mesin   : sini dingin selalu.
-        manusia : Di sini selalu dingin, ya.   (recall 0.60 prec 1.00)
+        mesin   : sini dingin jam berapa.
+        manusia : Di sini selalu dingin, ya.   (recall 0.40 prec 0.50)
 [ja] sumber : みんな急いで外に出た。
         mesin   : semua orang cepat ke luar.
         manusia : Semua orang bergegas keluar.   (recall 0.50 prec 0.40)
@@ -599,8 +599,8 @@
         mesin   : anak pintar!
         manusia : Anak pintar!   (recall 1.00 prec 1.00 · PERSIS)
 [ja] sumber : 夢見たんだけど、忘れちゃった。
-        mesin   : saya sudah mimpi lupa aduh.
-        manusia : Aku punya mimpi, tapi aku sudah susah mengingatnya lagi.   (recall 0.22 prec 0.40)
+        mesin   : saya sudah mimpi lupa.
+        manusia : Aku punya mimpi, tapi aku sudah susah mengingatnya lagi.   (recall 0.22 prec 0.50)
 [ja] sumber : これからは、もう肉を食べない。
         mesin   : untuk kedepannya daging sudah tidak makan.
         manusia : Aku tidak akan memakan daging lagi.   (recall 0.33 prec 0.33)
@@ -2130,7 +2130,7 @@
         manusia : Aku punya masalah yang sama dengan Tom.   (recall 0.57 prec 0.57)
 
 === REKAP ===
-ja   n=100 · recall 0.491 · prec 0.542 · bigram 0.160 · cocok-persis 4 · sacreBLEU 6.1 · chrF 37.2
+ja   n=100 · recall 0.494 · prec 0.555 · bigram 0.171 · cocok-persis 5 · sacreBLEU 4.7 · chrF 37.2
 ko   n=100 · recall 0.447 · prec 0.477 · bigram 0.158 · cocok-persis 8 · sacreBLEU 2.9 · chrF 34.9
 ms   n=19 · recall 0.557 · prec 0.542 · bigram 0.274 · cocok-persis 2 · sacreBLEU 6.9 · chrF 45.2
 ru   n=100 · recall 0.499 · prec 0.516 · bigram 0.215 · cocok-persis 1 · sacreBLEU 9.2 · chrF 43.5
@@ -2138,5 +2138,5 @@ th   n=90 · recall 0.552 · prec 0.487 · bigram 0.156 · cocok-persis 1 · sac
 tl   n=100 · recall 0.669 · prec 0.657 · bigram 0.081 · cocok-persis 34 · sacreBLEU 6.7 · chrF 39.7
 vi   n=100 · recall 0.556 · prec 0.452 · bigram 0.176 · cocok-persis 5 · sacreBLEU 5.4 · chrF 40.3
 zh   n=100 · recall 0.558 · prec 0.489 · bigram 0.232 · cocok-persis 10 · sacreBLEU 5.4 · chrF 40.8
-TOTAL single-ref [referensi pertama] n=709 · recall 0.539 · prec 0.518 · bigram 0.171 · cocok-persis 65 · sacreBLEU 6.0 · chrF 39.4
-TOTAL multi-ref n=709 · recall 0.540 · prec 0.519 · bigram 0.172 · cocok-persis 65 · sacreBLEU 6.1 · chrF 39.4
+TOTAL single-ref [referensi pertama] n=709 · recall 0.540 · prec 0.520 · bigram 0.173 · cocok-persis 66 · sacreBLEU 5.8 · chrF 39.4
+TOTAL multi-ref n=709 · recall 0.540 · prec 0.521 · bigram 0.173 · cocok-persis 66 · sacreBLEU 5.8 · chrF 39.4

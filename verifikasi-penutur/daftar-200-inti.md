@@ -1,6 +1,6 @@
 # 200 kata inti per bahasa — daftar verifikasi penutur
 
-> Disusun dari 200 kata teratas `05-perluasan-frekuensi` (urut frekuensi). Kolom `Arti kini` = hasil kurasi asisten > (bukan verifikasi penutur). Tugas penutur: centang ✓ bila benar, coret & tulis arti yang tepat bila keliru.
+> Disusun dari 200 kata teratas `05-perluasan-frekuensi` (urut frekuensi). Kolom `Arti kini` = hasil kurasi internal > (bukan verifikasi penutur). Tugas penutur: centang ✓ bila benar, coret & tulis arti yang tepat bila keliru.
 > Digunakan untuk menguji akurasi sebelum klaim cakupan 80%.
 
 

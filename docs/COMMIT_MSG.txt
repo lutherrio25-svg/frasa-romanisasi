@@ -1,0 +1,25 @@
+feat(verifikasi): portal verifikasi penutur statis 200 kata x 14 bahasa
+
+Berkas:
+- docs/verifikasi/index.html — halaman statis tema gelap (konsisten dgn
+  docs/demo.html): tab 14 bahasa, tabel 200 kata (Kata · Romanisasi ·
+  Arti kini) dengan radio verifikasi (benar/salah) + input koreksi per
+  baris, counter progres per bahasa & total, tombol "Salin hasil" (JS
+  murni) yang menyalin ringkasan ke clipboard dgn format baris
+  `bahasa|kata|benar/salah|koreksi`. Tanpa backend; jawaban tersimpan di
+  localStorage; TIDAK ada klaim pengiriman otomatis — penutur menempel
+  hasil salinan ke email/chat operator.
+- verifikasi-penutur/VERIFIKASI.md — panduan: cara pakai utk penutur,
+  cara operator mengumpulkan hasil (simpan mentah ke
+  verifikasi-penutur/masukan/), format olah hasil + contoh olah Python.
+
+Sumber data: verifikasi-penutur/daftar-200-inti.md (2800 baris = 200 kata
+x 14 bahasa), disalin apa adanya ke DATA statis di index.html.
+
+Verifikasi: python alat/uji_tahap7.py -> SEMUA HIJAU (exit 0);
+node --check skrip JS halaman -> OK.
+
+Cara aktifkan GitHub Pages:
+Settings -> Pages -> Source: "Deploy from a branch" ->
+Branch: main, folder: /docs -> Save.
+Halaman tersedia di https://lutherrio25-svg.github.io/kataid/verifikasi/

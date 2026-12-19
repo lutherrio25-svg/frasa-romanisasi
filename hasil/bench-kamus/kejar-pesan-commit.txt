@@ -1,0 +1,55 @@
+kejar bench: perluasan frasa guru + tuning beam/skor terarah [8 bhs]
+
+angka bench 8 bahasa [recall/prec/bigram, n=709, TERJEMAH_ONLINE=0 FRASA_CEPAT=0]:
+  sebelum  [0.54, 0.517, 0.168] [konteks] | [0.539, 0.518, 0.171] [log bench lama]
+  sesudah  [0.539, 0.519, 0.173]
+
+per bahasa sebelum -> sesudah [recall/prec/bigram]:
+  ja  0.494/0.544/0.16 -> 0.491/0.542/0.16
+  ko  0.447/0.477/0.158 -> 0.445/0.476/0.162
+  ms  0.557/0.542/0.274 -> 0.557/0.542/0.274
+  ru  0.499/0.516/0.215 -> 0.499/0.516/0.215
+  th  0.551/0.486/0.156 -> 0.551/0.486/0.156
+  tl  0.669/0.657/0.081 -> 0.669/0.657/0.081
+  vi  0.556/0.452/0.176 -> 0.559/0.455/0.18
+  zh  0.558/0.489/0.232 -> 0.558/0.49/0.232
+
+parameter terpilih [A/B 60 kalimat tahanan ja/ko: lebar beam ja/ko 2/3/4 x
+bobot _skor_seq 0.5/1.0/1.5]: lebar beam=2 bobot _skor_seq=1.5 [F1 rata 0.4823]
+  lebar=2 bobot=0.5 f1_ja=0.4833 f1_ko=0.4808
+  lebar=2 bobot=1.0 f1_ja=0.4833 f1_ko=0.4808
+  lebar=2 bobot=1.5 f1_ja=0.4833 f1_ko=0.4813
+  lebar=3 bobot=0.5 f1_ja=0.4771 f1_ko=0.4808
+  lebar=3 bobot=1.0 f1_ja=0.4771 f1_ko=0.4808
+  lebar=3 bobot=1.5 f1_ja=0.4771 f1_ko=0.4813
+  lebar=4 bobot=0.5 f1_ja=0.4771 f1_ko=0.4808
+  lebar=4 bobot=1.0 f1_ja=0.4771 f1_ko=0.4808
+  lebar=4 bobot=1.5 f1_ja=0.4771 f1_ko=0.4813
+
+distilasi tl,ja,ko,ru --maks 60000 --sampel 1200 [auto-rollback: F1 uji turun = buang]:
+  tl: 2742 entri | ROLLBACK [F1 turun 0.664 -> 0.659] | F1 uji 0.6643 -> 0.6592 | tabel lama dipulihkan
+  ja: 3661 entri | LOLOS | F1 uji 0.4698 -> 0.4771
+  ko: 2347 entri | ROLLBACK [F1 turun 0.481 -> 0.475] | F1 uji 0.4808 -> 0.4752 | tabel lama dipulihkan
+  ru: 3014 entri | LOLOS | F1 uji 0.6455 -> 0.6455
+distilasi ulang vi,th,zh --dukungan 3 [filter presisi]:
+  vi: 4128 entri | ROLLBACK [F1 turun 0.614 -> 0.596] | F1 uji 0.6143 -> 0.5961
+  th: 3309 entri | ROLLBACK [F1 turun 0.666 -> 0.654] | F1 uji 0.6661 -> 0.6544
+  zh: 4332 entri | ROLLBACK [F1 turun 0.645 -> 0.641] | F1 uji 0.6448 -> 0.6412
+
+rollback dibuang [tabel baru dibuang; tabel lama dipulihkan bila ada]:
+  tl [ROLLBACK [F1 turun 0.664 -> 0.659]] -> tabel lama dipulihkan
+  ko [ROLLBACK [F1 turun 0.481 -> 0.475]] -> tabel lama dipulihkan
+  vi [ROLLBACK [F1 turun 0.614 -> 0.596]] -> tanpa tabel
+  th [ROLLBACK [F1 turun 0.666 -> 0.654]] -> tanpa tabel
+  zh [ROLLBACK [F1 turun 0.645 -> 0.641]] -> tanpa tabel
+
+gerbang sekali: uji_e2e rc=0 [SEMUA HIJAU] | uji_tahap7 rc=0 [SEMUA HIJAU]
+catatan: --maks 60000 bukan pengikat [yield dibatasi jumlah frasa unik];
+  ekstraksi dinaikkan --sampel 600 -> 1200 utk perluasan nyata.
+
+ubah [zona mesin/ + laboratorium/bangun/distilasi/ + frasa-*-guru.jsonl +
+hasil/bench-kamus/]: mesin/terjemahan.py [env FRASA_BEAM_LEBAR, FRASA_BOBOT_SKOR],
+laboratorium/bangun/distilasi/kejar_bench.py [orkestrasi A/B + auto-rollback],
+laboratorium/mesin/frasa-{ja,ru}-guru.jsonl [diperluas],
+hasil/bench-kamus/{uji-terjemahan.log, kejar-ringkasan.json}.
+TANPA push.

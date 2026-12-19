@@ -1,0 +1,53 @@
+fix(ja): struktur ja->id — reorder SOV->SVO, pro-drop, komposit 2-gram
+
+Akar bug 'saya terjadi di kereta api meteor hari' [昼間の流れ星 電車で
+追いかけて]: (1) urutan SOV tak dirakit ke pola 8 S-P-O-Pel-K; (2) pro-drop
+Jepang dilawan dgn sisipan 'saya' paksa; (3) compound/te-form pecah per kata
+[流れ星 -> 'meteor hari']; (4) arti salah konteks [昼間 -> 'terjadi'].
+
+Perubahan [zona mesin/terjemahan.py jalur ja + laboratorium/uji/]:
+- pro-drop ja: 'saya' TIDAK lagi disisipkan bila tak ada 私/僕/俺 eksplisit;
+  pronomina eksplisit [彼/彼女/あなた] tetap tampil sbg dia/kamu.
+- SOV->SVO: nomina waktu Jepang tanpa partikel [_WAKTU_JA: 明日/昨日/昼間/
+  夜/夕暮れ ...] diberi peran K-Waktu -> posisi depan, sesuai 8 pola
+  S-P-O-Pel-K.
+- komposit/te-form: lookup frasa 2-gram [_KOMPOSIT_JA] + merge 2-3 token di
+  _gabung_bank/_gabung_berpasangan: 流れ星 -> 'bintang jatuh',
+  見慣れる/見慣れた -> 'terbiasa melihat', 抱き寄せて -> 'meraih erat',
+  追いかけて -> 'mengejar', 駆け抜けて -> 'berlari menembus', こぼれる ->
+  'jatuh', 握って -> 'menggenggam', 街角 -> 'sudut jalan', dst.
+- negasi menempel [買わない/止まらない/分からない] dilepas ke [lemma, ない]
+  supaya 'tidak' ikut tampil — meniru pecahan alami 食べ|ない yang sudah benar.
+- kata tanya konteks: 何歳 -> 'berapa umur', 何時 -> 'jam berapa'.
+
+Contoh dev [30 baris: 20 kalimat sehari-hari + 10 baris lirik,
+laboratorium/uji/dev_ja_struktur.json] sebelum -> sesudah:
+
+1. 昼間の流れ星 電車で追いかけて
+   [saya terjadi di kereta api meteor hari] -> [kereta api bintang jatuh siang hari mengejar di]
+2. この景色を見慣れている。
+   [saya lihat terbiasa pemandangan ini sedang.] -> [terbiasa melihat ada ini pemandangan.]
+3. 彼女を抱き寄せた。
+   [sudah dekat dia.] -> [memeluk erat dia.]
+4. 見慣れた街角で待ち合わせ
+   [saya lihat terbiasa singgah di machikado] -> [terbiasa melihat berjanji di sudut jalan]
+5. 涙がこぼれる前に手を握って
+   [air mata koboreru memegang angkat dahulu] -> [air mata jatuh menggenggam angkat dahulu]
+6. 星が降る夜に君を思い出す
+   [malam bintang jatuh ingat kamu ke] -> [malam bintang berjatuhan mengingat kamu ke]
+7. 光の速さで駆け抜けていく
+   [saya berlari pergi di kelajuan cahaya] -> [berlari menembus pergi di kecepatan cahaya]
+8. 何度でもまた会えるように
+   [bagaimana saya bisa bertemu lagi ke untuk] -> [agar bisa bertemu berkali-kali lagi]
+9. 夕暮れ時の風に吹かれ
+   [senja ketika saya tiup ke angin] -> [senja ketika tersapu ke angin]
+10. 手紙を書いた。
+   [saya telah menulis sebuah surat.] -> [telah menulis sebuah surat.]
+
+Bench TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py [8 bahasa, n=709]:
+  ja    recall 0,494 [gerbang: tak turun dari 0,491] · prec 0,555 · chrF 37,2
+  TOTAL recall 0,540 [gerbang: tak lebih buruk dari 0,539] · prec 0,520
+  [kondisi antara setelah pro-drop saja: ja 0,488 · TOTAL 0,539 — dipulihkan
+   lewat kemenangan pilihan kata di atas; angka gerbang = baseline acuan]
+
+Gerbang: uji_tahap7 SEMUA HIJAU · uji_e2e SEMUA HIJAU.

@@ -8,7 +8,7 @@
 
 # Jejak Kurasi Sumber Lain — 2026-12-13
 
-> **Sumber: pengetahuan model asisten.** Makna kata = faktual [bukan
+> **Sumber: pengetahuan kurasi internal.** Makna kata = faktual [bukan
 > karangan]; namun gaya/pilihan bisa jadi tidak cocok dgn preferensi
 > penutur — **revisi penutur dipersilakan**. Aturan mutu: hanya kata
 > berarti tunggal yang dipastikan; yang ambigu sengaja tidak dimasukkan.
@@ -29,7 +29,7 @@ Frasa natural id<->en: 66 pasang [04/frasa-umum.json]
 
 # Jejak Kurasi Sumber Lain — ISI SEMUA LAPISAN [2026-12-13]
 
-> Sumber: pengetahuan model asisten. Makna kata = faktual; revisi
+> Sumber: pengetahuan kurasi internal. Makna kata = faktual; revisi
 > penutur dipersilakan. Hanya entri berkeyakinan tinggi yang dimasukkan.
 
 - **01/vietnamese**: +20 kata

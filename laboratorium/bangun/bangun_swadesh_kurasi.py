@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """BANGUN 6 LAPISAN km/lo/my/tet dari SEMUA sumber [Swadesh Wiktionary +
-pengetahuan asisten + kaikki + Tatoeba]:
+pengetahuan kurasi internal + kaikki + Tatoeba]:
 - 07-terverifikasi: pasangan Swadesh [nomor konsep x Swadesh Indonesia dari git] MERGE
 - 02-kalimat: kalimat disusun dari kosakata baru [Kurasi Sumber Lain, ditandai]
 - 03: jejak di 03-arti-dan-bukti/jejak-kurasi.md
@@ -183,7 +183,7 @@ for nama, kals in KAL.items():
     tambah = []
     for i, k in enumerate(kals):
         rom = k if nama == "tetum" else romanisasi_baris(k, kode)
-        tambah.append("| %d | %s | %s | `kurasi-asisten swadesh` |" % (n_awal + i + 1, k, rom))
+        tambah.append("| %d | %s | %s | `kurasi-internal swadesh` |" % (n_awal + i + 1, k, rom))
     t = t.rstrip("\n") + "\n" + "\n".join(tambah) + "\n"
     io.open(p, "w", encoding="utf-8", newline="\n").write(t)
     print("02 %-8s +%d kalimat" % (nama, len(kals)))

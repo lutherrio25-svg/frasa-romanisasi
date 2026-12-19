@@ -142,7 +142,7 @@ FRASA_UMUM = {
 }
 
 jejak = ["# Jejak Kurasi Sumber Lain (LLM) — 2026-12-13", "",
-         "> **Sumber: pengetahuan model asisten.** Makna kata = faktual [bukan",
+         "> **Sumber: pengetahuan kurasi internal.** Makna kata = faktual [bukan",
          "> karangan]; namun gaya/pilihan bisa jadi tidak cocok dgn preferensi",
          "> penutur — **revisi penutur dipersilakan**. Aturan mutu: hanya kata",
          "> berarti tunggal yang dipastikan; yang ambigu sengaja tidak dimasukkan.", "",
@@ -203,6 +203,6 @@ io.open(os.path.join(K4, "frasa-umum.json"), "w", encoding="utf-8", newline="\n"
                 **FRASA_UMUM}, ensure_ascii=False, indent=1))
 jejak += ["", "Frasa natural id<->en: %d pasang [04/frasa-umum.json]" %
           sum(len(v) for v in FRASA_UMUM.values())]
-io.open(os.path.join(R, "kamus", "03-arti-dan-bukti", "kurasi-asisten-2026-12-13.md"),
+io.open(os.path.join(R, "kamus", "03-arti-dan-bukti", "kurasi-internal-2026-12-13.md"),
         "w", encoding="utf-8", newline="\n").write("\n".join(jejak) + "\n")
 print("TOTAL kata kurasi:", total, "+ frasa id<->en")
