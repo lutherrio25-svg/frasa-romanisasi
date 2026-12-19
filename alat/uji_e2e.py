@@ -56,7 +56,9 @@ def t_romanisasi():
 
 def t_terjemahan():
     from terjemahan import terjemahkan
-    if terjemahkan("너는 사과를 좋아합니다.", "ko") != "kamu suka apel.":   # [audit-2A] titik menempel, artefak " ." hilang
+    # [penghalus 2026-12-19] kapitalisasi awal = perilaku produk; banding
+    # huruf kecil seperti baris ms di bawah. Titik tetap wajib [audit-2A].
+    if terjemahkan("너는 사과를 좋아합니다.", "ko").lower() != "kamu suka apel.":   # [audit-2A] titik menempel, artefak " ." hilang
         raise AssertionError("ko regress")
     if not terjemahkan("Mereka suka bernyanyi bersama.", "ms").lower().startswith("mereka suka"):
         raise AssertionError("ms regress")

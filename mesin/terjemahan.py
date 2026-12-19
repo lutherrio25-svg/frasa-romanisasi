@@ -3690,6 +3690,21 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
         if _tanda_akhir and baris_keluar and \
                 baris_keluar[-1] not in ".,!?。！？":
             baris_keluar += _tanda_akhir    # [audit-2A] tempel kembali
+        # [REPHRASE] penghalus kalimat Indonesia — deterministik, murni
+        # aturan + statistik [mesin/rephrase.py]. Default ON;
+        # kill-switch KATAID_REPHRASE=0 -> output mentah apa adanya.
+        if target == "id" and os.environ.get("KATAID_REPHRASE", "1") != "0":
+            try:
+                try:
+                    from .rephrase import haluskan
+                except ImportError:
+                    from rephrase import haluskan
+                baris_keluar = haluskan(
+                    baris_keluar,
+                    tanya=("?" in (_tanda_akhir or "")) or bool(
+                        re.search(r"\?[.!?。！？\s]*$", (teks or "").strip())))
+            except Exception:
+                pass    # penghalus gagal -> baris mentah tetap lolos
         keluar.append(baris_keluar)
     return "\n".join(x for x in keluar if x)
 
