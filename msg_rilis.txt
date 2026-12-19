@@ -1,0 +1,1 @@
+chore(data): regenerasi manifest_data.json sinkron disk [494 berkas, sha256 segar] untuk rilis v1.0.0

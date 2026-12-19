@@ -1,0 +1,8 @@
+sinkron audit lapisan + rekonsiliasi angka 02 & 07
+
+- perawatan/sinkron_audit_lapisan.py: celah-lapisan.md + peta-kata-silang.md disinkron (irisan 05&01=191596 · 04&01=30618 · 03&01=58832)
+- angka 02 final: 96.748 -> 96.233 baris `^| N |` kamus/02-kalimat (definisi P4 uji_tahap7); README.md + kamus/README.md = disk
+- angka 07: klaim README 212.122 -> 215.383 (disk, P4 gerbang) — root README + kamus/07-terverifikasi/README.md
+- README.md riwayat: entri 2026-12-19 (tier-sort terverifikasi · daftar 200 kata inti verifikasi-penutur · topics repo · .gitattributes · A/B WSD PMI)
+- mesin/README.md: dokumentasi parameter gaya= [baku|santai|gaul], FRASA_GAYA, FRASA_CEPAT=0, FRASA_WSD=0, TERJEMAH_ONLINE default OFF
+- alat/uji_tahap7.py: SEMUA HIJAU (P4 README=disk)

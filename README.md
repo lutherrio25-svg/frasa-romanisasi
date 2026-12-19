@@ -9,7 +9,7 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | Metrik | Nilai |
 |---|---|
 | Kata (`01-kata`) | **4.530.714** (terurut T1 **100.210** > T2 **247.018** > T3 **4.183.486**) |
-| Arti terverifikasi (`07`) | **215.383** makna tunggal (07⊆01) |
+| Arti terverifikasi (`07`) | **217.147** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **96.233** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
@@ -31,7 +31,7 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 | `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1,6 jt POS · 1 jt label |
 | `05-perluasan-frekuensi` | Tier frekuensi T1/T2/T3 (sinkron persis dengan 01) | prioritas lookup mesin |
 | `06-kelancaran` | Model ngram kelancaran (baku & santai) + indeks OOV O(1) | uni 209rb · bi 239rb · tri 1,02 jt |
-| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 215.383 entri (07⊆01 dijaga gerbang) |
+| `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 217.147 entri (07⊆01 dijaga gerbang) |
 
 Aturan integritas dijaga otomatis oleh gerbang: **07⊆01** (tak ada arti tanpa induk), **05 = 01** (frekuensi sinkron), **README = disk** (angka klaim = fakta fisik).
 
@@ -117,7 +117,7 @@ Bench bukan gerbang (hanya pengukuran) — angka dilaporkan apa adanya, termasuk
 
 ## Status & peta jalan
 
-Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · th 70,3% · zh 62,6% · ja 63,9% · **malay 64,5%** · tetum 60,5% · ko 55,4% — target **80%** semua bahasa.
+Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · **ja 81,5% [tembus 80%]** · th 70,3% · **malay 64,5%** · zh 62,6% · tetum 60,5% · ko 55,4% — target **80%** semua bahasa.
 
 | Berikutnya | Isi |
 |---|---|
@@ -131,6 +131,9 @@ Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95
 | Tanggal | Perubahan |
 |---|---|
 | 2026-12-19 | **Tier-sort terverifikasi** · daftar 200 kata inti verifikasi-penutur · topics repo · `.gitattributes` · A/B WSD PMI |
+| 2026-12-19 | **RILIS v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: sterilitas Lite LOLOS [33 berkas, nol pola terlarang] · wheel `kataid` import terbukti · 4 aset [lite 11,4 MB · full 339 MB · SHA256SUMS] |
+| 2026-12-19 | **Tahap C — distilasi OPUS-MT**: 8.421 frasa guru [ja +3.048 · tl +1.774 · ru +1.858 · ko +1.741] · auto-rollback jujur [vi/th/zh dibuang — F1 turun] · bench campuran tipis [recall −0,001 · prec +0,001 · bigram +0,003] |
+| 2026-12-19 | **Gelombang T1-80 tahap-4**: **ja 63,9→81,5%** [tembus 80%, +1.763] · 07 = 217.147 · sisa gap ko/zh/th tanpa glosa tersaring [jujur] |
 | 2026-12-19 | **RENAME -> KATAID** [github.com/lutherrio25-svg/kataid, paket wheel `kataid`] + fix bug impor `frasa.*` [silent no-op romanisasi] + env `KATAID_*` [fallback `FRASA_*`] |
 | 2026-12-19 | **Gelombang T1-80 tahap-3**: malay 33,3→**64,5%** · tetum → 60,5% [+3.261 arti → 07 = 215.383] · ekspansi 03 kandidat +11.864 [bahasa lemah] · label SEA km +2.136 · LM santai 2.000→3.806 kalimat [OASST2+NusaX] · audit romanisasi 13 skrip 260 kata 0 gagal |
 | 2026-12-19 | **Baca-cepat**: bundle pickle [kosakata · bank ×14 · ngram] → cold-start 24,7→**4,17 dtk**, output byte-identik 15/15, bench & gerbang identik |

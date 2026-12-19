@@ -225,6 +225,7 @@ cuma
 duduk
 di dalam
 kasih
+mendapat
 serta
 ok
 jikalau
@@ -236,6 +237,7 @@ bandar
 melayu
 kini
 mungkin
+tadi
 cinta
 depan
 kuat
@@ -282,14 +284,18 @@ tangan
 tanya
 kedua
 membawa
+to
 berlaku
 filem
 ketua
 rakyat
+si
 tentera
 kelas
+kira
 ramai
 seseorang
+ahli
 asal
 biar
 kuasa
@@ -297,6 +303,7 @@ lumpur
 patut
 pula
 raja
+saja
 tentang
 terbang
 berada
@@ -320,6 +327,7 @@ sakit
 sejak
 bermain
 ku
+lalu
 lepas
 melalui
 perkara
@@ -327,6 +335,7 @@ amerika
 cara
 jatuh
 keadaan
+rancangan
 belajar
 makanan
 menang
@@ -364,6 +373,7 @@ abang
 pesawat
 sentiasa
 undang
+akhirnya
 bagus
 kehidupan
 kematian
@@ -388,13 +398,3 @@ daerah
 hal
 iaitu
 kadang
-kebangsaan
-lupa
-sepanjang
-penuh
-pihak
-pukul
-sedang
-akhir
-berita
-bumi
