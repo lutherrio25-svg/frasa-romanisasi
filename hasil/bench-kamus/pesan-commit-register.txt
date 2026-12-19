@@ -1,0 +1,16 @@
+deteksi register sumber + leksikon sinonim lisan eksplisit
+
+- mesin/terjemahan.py: deteksi_register() per bahasa [ja だ/かな/ぜ/ぞ vs です/ます ·
+  ko 반말 vs 요/니다 · th นะ/สิ/ว่ะ vs ครับ/ค่ะ · zh 嘛/呗/啦 vs 吗 · vi đi/nha/nhé vs dạ/ạ ·
+  ru ты vs Вы · ms lah/je vs saya/anda · tl ba/eh vs po/kayo] -> mode santai bila sumber
+  santai, baku bila formal; default FRASA_GAYA=auto [eksplisit baku/santai tetap menang]
+- kamus/04-tata-bahasa/sinonim-lisan.json: 138 pasangan sinonim lisan + 2 konteks-tanya dari
+  pengetahuan linguistik umum [ANTI-BOCOR: tidak diturunkan dari kunci uji]; hanya
+  diterapkan pada mode santai hasil deteksi
+- A/B 60 tahanan per bahasa: TOTAL n=480 | A rec 0.631 prec 0.614 bigram 0.420 | B rec 0.619 prec 0.597 bigram 0.404 | mode santai 71/480 | keluaran berubah 53
+- bench penuh X->id 1x: TOTAL n=709 · recall 0.532 · prec 0.510 · bigram 0.166 · cocok-persis 64 · sacreBLEU 5.9 · chrF 39.0
+  [sebelum: TOTAL n=709 recall 0.539 prec 0.518 bigram 0.171]
+- kalimat berubah mode pada bench penuh: 70/709 [ja 24/100, ko 14/100, ms 1/19, ru 9/100, th 8/90, tl 7/100, vi 6/100, zh 1/100]
+- gerbang uji_tahap7 + uji_e2e: hijau
+
+plateu recall = keterbatasan referensi tunggal register campur

@@ -2939,6 +2939,133 @@ def _alias_kelas_tutup():
 
 
 
+# ==== DETEKSI REGISTER SUMBER [mode auto] + LEKSIKON SINONIM LISAN ====
+# Iyarat register per bahasa: ja [だ/かな/ぜ/ぞ vs です/ます], ko [반말 vs 요/니다],
+# th [นะ/สิ/ว่ะ vs ครับ/ค่ะ], zh [嘛/呗/啦 vs 吗], vi [đi/nha/nhé vs dạ/ạ],
+# ru [ты vs Вы], ms [lah/je vs saya/anda], tl [ba/eh vs po/kayo].
+import json as _json_reg
+_CUE_REGISTER = {
+    "ja": {"mode": "sub",
+        "santai": ["だよ", "だぜ", "だぞ", "だろ", "だっけ", "じゃん", "かな", "ってば", "てめえ", "お前", "俺", "あたし", "やべ", "っす", "ねえ", "ほら", "ちゃった", "だろう", "だもん"],
+        "formal": ["です", "ます", "ました", "ません", "ございます", "ください", "いただき", "いたし", "申し", "ましょう", "いらっしゃ", "ませ"],
+        "formal_kuat": ["です", "ます", "ございます"],
+        "akhir_santai": "[てでただよねぞぜなっ]", "akhir_formal": "(です|ます|ました|ません|でしょう|ましょう)"},
+    "ko": {"mode": "kata",
+        "santai": ["야", "너", "걔", "오빠", "언니", "완전", "진짜", "뭐야", "뭐지", "거든", "잖아", "거야"],
+        "formal": ["님", "께서", "선생님", "감사", "안녕"],
+        "formal_kuat": ["습니다", "니다", "세요", "해요", "입니다"],
+        "akhir_santai": "(해|야|지|어|거든|잖아|거야|데|네|하자|맞아)", "akhir_formal": "(요|니다|습니다|세요|까요|입니다|해요|하십시오)"},
+    "th": {"mode": "sub",
+        "santai": ["นะ", "สิ", "ว่ะ", "หรอ", "เหรอ", "แหละ", "แก", "กู", "มึง", "จัง", "อ่ะ", "เนี่ย", "หวะ"],
+        "formal": ["ครับ", "ค่ะ", "คะ", "ผม", "ดิฉัน", "กรุณา", "กระผม", "ท่าน"],
+        "formal_kuat": ["ครับ", "ค่ะ"],
+        "akhir_santai": "(นะ|สิ|ว่ะ|ล่ะ|หรอ|เหรอ|แหละ)", "akhir_formal": "(ครับ|ค่ะ|คะ)"},
+    "zh": {"mode": "sub",
+        "santai": ["嘛", "呗", "啦", "咯", "呀", "嘿", "咱", "俺", "啥", "咋", "蛮", "挺"],
+        "formal": ["您", "请", "吗"],
+        "formal_kuat": ["您"],
+        "akhir_santai": "(嘛|呗|啦|咯|呀|哦)", "akhir_formal": "(吗)"},
+    "vi": {"mode": "kata",
+        "santai": ["đi", "nha", "nhé", "tao", "mày", "tớ", "cậu", "nhỉ", "đấy"],
+        "formal": ["dạ", "vâng", "kính", "thưa", "xin", "quý", "ạ", "ông", "bà"],
+        "formal_kuat": ["dạ", "ạ"],
+        "akhir_santai": "(đi|nha|nhé|đấy|nhỉ)", "akhir_formal": "(dạ|ạ|vâng)"},
+    "ru": {"mode": "kata",
+        "santai": ["ты", "тебя", "тебе", "твой", "твоя", "твои", "тобой", "короче", "ваще", "блин"],
+        "formal": ["пожалуйста", "будьте", "господин", "госпожа", "уважаемый", "уважаемая"],
+        "formal_kuat": [],
+        "formal_kapital": ["Вы", "Вас", "Вам", "Ваш", "Ваша", "Ваше", "Ваши", "Пожалуйста", "Будьте", "Господин", "Госпожа", "Уважаемый", "Уважаемая"]},
+    "ms": {"mode": "kata",
+        "santai": ["lah", "je", "jer", "tak", "kau", "korang", "kan", "kot", "beb", "hape"],
+        "formal": ["saya", "anda", "sila", "mohon", "tuan", "puan", "sebarang", "pihak"],
+        "formal_kuat": ["sila", "mohon"]},
+    "tl": {"mode": "kata",
+        "santai": ["ba", "eh", "kasi", "raw", "ikaw", "mo", "tuloy"],
+        "formal": ["po", "ho", "kayo", "ninyo"],
+        "formal_kuat": ["po"]},
+}
+
+def _hitung_cue(teks, cue, mode, sensitif=False):
+    if sensitif or cue[:1].isupper():
+        pola = r"(?<![^\W\d_])" + re.escape(cue) + r"(?![^\W\d_])"
+        return len(re.findall(pola, teks))
+    if mode == "kata":
+        pola = r"(?<![^\W\d_])" + re.escape(cue.lower()) + r"(?![^\W\d_])"
+        return len(re.findall(pola, teks.lower()))
+    return teks.lower().count(cue.lower())
+
+def deteksi_register(kode, teks):
+    """Deteksi register sumber -> 'santai' bila sumber santai, 'baku' bila formal.
+    Dipakai mode auto: skor isyarat santai vs isyarat formal per bahasa."""
+    t = (teks or "").strip()
+    k = (kode or "").lower()
+    cfg = _CUE_REGISTER.get(k)
+    if not t or not cfg:
+        return "baku"
+    mode = cfg.get("mode", "kata")
+    s = f = 0
+    for c in cfg.get("santai", []):
+        s += _hitung_cue(t, c, mode)
+    for c in cfg.get("formal", []):
+        f += _hitung_cue(t, c, mode)
+    for c in cfg.get("formal_kuat", []):
+        f += _hitung_cue(t, c, mode)          # penanda sopan kuat: bobot 2
+    for c in cfg.get("formal_kapital", []):
+        f += _hitung_cue(t, c, mode, sensitif=True)
+    akhir = re.sub(r"[.!?。！？…\s]+$", "", t)
+    if cfg.get("akhir_formal") and re.search(cfg["akhir_formal"] + "$", akhir):
+        f += 2
+    if cfg.get("akhir_santai") and re.search(cfg["akhir_santai"] + "$", akhir):
+        s += 1
+    mode_hasil = "santai" if (s > f and s >= 1) else "baku"
+    _lg = os.environ.get("FRASA_REGISTER_LOG")
+    if _lg:
+        try:
+            with open(_lg, "a", encoding="utf-8") as fh:
+                fh.write("%s\t%s\n" % (k, mode_hasil))
+        except Exception:
+            pass
+    return mode_hasil
+
+_SINONIM_LISAN = None
+def _muat_sinonim_lisan():
+    global _SINONIM_LISAN
+    if _SINONIM_LISAN is None:
+        _data = os.environ.get("FRASA_DATA") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        _p = os.path.join(_data, "kamus", "04-tata-bahasa", "sinonim-lisan.json")
+        try:
+            with open(_p, encoding="utf-8") as fh:
+                _SINONIM_LISAN = _json_reg.load(fh)
+        except Exception:
+            _SINONIM_LISAN = {"santai": {}, "konteks": {}}
+    return _SINONIM_LISAN
+
+def _terapkan_sinonim_lisan(slots, tanya=False):
+    """Substitusi sinonim lisan eksplisit — HANYA utk mode santai hasil deteksi."""
+    cfg = _muat_sinonim_lisan()
+    peta = dict(cfg.get("santai", {}))
+    if tanya:
+        peta.update(cfg.get("konteks", {}).get("tanya", {}))
+    if not peta:
+        return slots
+    hasil = [list(x) for x in slots]
+    for item in hasil:
+        teks = item[1] or ""
+        if not teks:
+            continue
+        keluar = []
+        for w in re.split(r"(\s+)", teks):
+            lw = w.lower()
+            if not w.strip():
+                keluar.append(w)
+            elif lw in peta:
+                keluar.append(peta[lw])
+            else:
+                keluar.append(w)
+        item[1] = "".join(keluar)
+    return hasil
+# ==== AKHIR DETEKSI REGISTER + LEKSIKON SINONIM LISAN ====
+
 def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> str:
     if target not in ("id", "en") and kode != target:
         if kode == "id":
@@ -2951,6 +3078,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
     # _rank_kand, _skor_seq) memakai LM yang sama dengan register keluaran.
     global _GAYA_AKTIF
     _GAYA_AKTIF = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+    if _GAYA_AKTIF in ("auto", "deteksi"):
+        _GAYA_AKTIF = "baku"   # LM tetap model baku; register ditangani lapisan keluaran
     _siapkan_data(kode)          # data lokal ATAU tarik malas ke cache
     _alias_kelas_tutup()
     _id_data()
@@ -3476,7 +3605,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
         # penguat 'sangat->banget' + partikel pragmatik (ya/dong/sih/...)
         # dari partikel nada bahasa sumber. Hanya target id & register
         # santai/gaul — mode 'baku' lewat tanpa satu pun perubahan.
-        _mode_gaya = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
+        _mode_gaya = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "auto").strip().lower()
+        if target == "id" and _mode_gaya in ("auto", "deteksi"):
+            _mode_gaya = deteksi_register(kode, teks)
         if target == "id" and _mode_gaya in ("santai", "gaul"):
             try:
                 try:
@@ -3496,6 +3627,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
                     deteksi_partikel_akhir, terapkan_gaya = _mod.deteksi_partikel_akhir, _mod.terapkan_gaya
             _part = deteksi_partikel_akhir(kode, toks)
             kata = terapkan_gaya(kata, gaya=_mode_gaya, partikel_akhir=_part)
+            if _mode_gaya == "santai":
+                kata = _terapkan_sinonim_lisan(kata, tanya=bool(re.search(r"\?[.!?。！？\s]*$", (teks or "").strip())))
         baris_keluar = " ".join(x[1] for x in kata if x[1])
         if target == "en":
             baris_keluar = _poles_en(baris_keluar)
