@@ -3605,7 +3605,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
         # penguat 'sangat->banget' + partikel pragmatik (ya/dong/sih/...)
         # dari partikel nada bahasa sumber. Hanya target id & register
         # santai/gaul — mode 'baku' lewat tanpa satu pun perubahan.
-        _mode_gaya = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "auto").strip().lower()
+        _mode_gaya = (gaya or os.environ.get("KATAID_GAYA") or os.environ.get("FRASA_GAYA") or "baku").strip().lower()
         if target == "id" and _mode_gaya in ("auto", "deteksi"):
             _mode_gaya = deteksi_register(kode, teks)
         if target == "id" and _mode_gaya in ("santai", "gaul"):
