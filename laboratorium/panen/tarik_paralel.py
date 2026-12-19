@@ -6,7 +6,7 @@ Keluar: laboratorium/korpus-paralel/<kode>.jsonl (tidak di-commit).
 Pakai: python tarik_paralel.py [--jumlah 5000] [--bahasa ms]"""
 import io, os, sys, json, time, re, urllib.request, urllib.parse
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = R + "/laboratorium/korpus-paralel"
 os.makedirs(OUT, exist_ok=True)
 KODE = {"th": "tha", "ja": "jpn", "zh": "cmn", "ko": "kor",

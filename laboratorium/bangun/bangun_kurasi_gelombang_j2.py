@@ -29,7 +29,7 @@ Dipakai: python "laboratorium/bangun/bangun_kurasi_gelombang_j2.py" [--kering]
 """
 import io, json, os, re, sys, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRATCH = "C:/Users/STAR Corps/AppData/Local/hermes/profiles/joko/cache/scratch"
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

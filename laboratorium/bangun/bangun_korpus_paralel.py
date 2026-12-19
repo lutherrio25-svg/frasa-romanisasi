@@ -7,7 +7,7 @@ dgn pasangan API yang sudah ada, dedupe sid)."""
 import io, os, json, re, bz2
 from collections import defaultdict
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAT = R + "/laboratorium/sumber/tatoeba"
 PAR = R + "/laboratorium/korpus-paralel"
 os.makedirs(PAR, exist_ok=True)

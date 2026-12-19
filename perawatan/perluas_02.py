@@ -6,7 +6,7 @@ pertama tak disentuh — kontrak P2 tahap-2 memakai 25 baris awal].
 Romanisasi diisi mesin romanisasi [kecuali id: '—'].
 Target: total ~300 kalimat per bahasa. Idempoten [dedupe by kalimat]."""
 import io, os, json, re, glob, sys
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, R)
 from mesin import romanize as _romanize
 

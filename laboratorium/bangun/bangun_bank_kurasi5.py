@@ -11,7 +11,7 @@ Keluar: mesin/padanan-kandidat-{khmer,lao,burmese}-1.jsonl · 07-terverifikasi/<
 import io, os, re, sys, json, unicodedata
 from collections import Counter
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K1 = os.path.join(R, "kamus", "07-terverifikasi")

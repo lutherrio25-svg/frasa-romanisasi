@@ -20,7 +20,7 @@ Pakai: python laboratorium/bangun/bangun_paralel_dump.py
 import io, os, re, json, sys, tarfile, array
 from collections import defaultdict
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAT = os.path.join(R, "laboratorium", "sumber", "tatoeba")
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
 K3 = os.path.join(R, "kamus", "03-arti-dan-bukti")

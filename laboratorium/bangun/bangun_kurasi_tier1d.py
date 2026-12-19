@@ -4,7 +4,7 @@
 [gap aslinya morfen korpus hasil tokenisasi]; ms: kognat Melayu-Indonesia.
 Makna tunggal/jelas · idempoten · rom mesin."""
 import io, os, re, sys, unicodedata
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 def nkey(w):

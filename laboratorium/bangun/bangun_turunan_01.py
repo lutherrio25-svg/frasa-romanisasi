@@ -11,7 +11,7 @@
 Idempoten [tulis ulang penuh]; semua kata berasal dari 01 — tidak ada data
 karangan di luar pola kalimat yang dideklarasikan eksplisit di skrip ini."""
 import io, os, re, json, glob, sys, unicodedata
-sys.path.insert(0, os.path.join(R if False else 'C:/Users/STAR Corps/Documents/frasa', 'mesin'))
+sys.path.insert(0, os.path.join(R if False else os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'mesin'))
 from terjemahan import romanisasi_baris
 sys.path.insert(0, 'C:/Users/STAR Corps/Documents/frasa/laboratorium/audit')
 import audit_pola_02 as AU
@@ -30,7 +30,7 @@ def taat(nama, kode, kal):
         st, _ = {"ja": AU.cek_ja, "ko": AU.cek_ko, "my": AU.cek_my, "zh": AU.cek_zh,
                  "ru": AU.cek_ru}.get(kode, AU.cek_tl)(toks, kal)
     return st
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def nkey(w):
     w = unicodedata.normalize("NFKD", w.strip().lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")

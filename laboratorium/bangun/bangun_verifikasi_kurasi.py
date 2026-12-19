@@ -11,7 +11,7 @@ Status yang ditulis ke baris kandidat:
 Idempoten. Baris tidak ditemukan = dicatat, tidak merusak."""
 import io, os, re, json, glob, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 
 # (kata, arti-benar-atau-None) — None = karantina; string = koreksi arti

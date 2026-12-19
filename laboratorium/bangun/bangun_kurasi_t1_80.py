@@ -31,7 +31,7 @@ Dipakai: python "laboratorium/bangun/bangun_kurasi_t1_80.py" [--kering] [--bahas
 """
 import io, os, re, sys, json, glob, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 

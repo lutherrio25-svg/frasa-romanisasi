@@ -183,7 +183,7 @@ for nama in TARGET:
 if REGEN and not DRY:
     import subprocess
     subprocess.run([sys.executable, "C:/Users/STAR Corps/Documents/frasa/laboratorium/regen_rom.py"],
-                   cwd="C:/Users/STAR Corps/Documents/frasa")
+                   cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 io.open(LAPORAN, "w", encoding="utf-8", newline="\n").write("\n".join(lapor) + "\n")
 print("\n".join(lapor))
 print("->", LAPORAN)

@@ -11,7 +11,7 @@ Pengguna bertanggung jawab atas penggunaannya.
 Idempoten: kata yang sudah ada di 01 [frek nyata] dipertahankan; kata baru
 diberi Frek 999999 [belum terhitung korpus]."""
 import io, os, json, re, unicodedata
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def nkey(w):
     w = unicodedata.normalize("NFKD", w.strip().lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")

@@ -19,7 +19,7 @@ Idempoten. Pakai: python "laboratorium/panen/panen_korpus_besar.py" [--panen] [-
 import io, os, re, sys, json, bz2, zipfile, tarfile, unicodedata
 from collections import Counter
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(R, "laboratorium", "korpus", "unduhan-korpus")
 SUMBER = os.path.join(R, "laboratorium", "sumber")
 CACHE = os.path.join(SUMBER, "korpus-besar")

@@ -5,7 +5,7 @@ sentences.tar.bz2, atribusi CC BY 2.0 FR via ID kalimat. Format = sama dengan
 02/<lang>.md lain. Anti-bocor: ID yang ada di padanan-kalimat-tatoeba.md
 [ground-truth bench] DIKECUALIKAN."""
 import io, os, re, json, bz2, tarfile, sys
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 TAT = os.path.join(R, "laboratorium", "sumber", "tatoeba")

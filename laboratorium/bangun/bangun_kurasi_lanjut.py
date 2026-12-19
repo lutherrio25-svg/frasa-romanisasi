@@ -9,7 +9,7 @@ selain itu sentinel 999999. Baris yang kata-nya sudah di bank DILEWATI
 [idempoten]. Setelah jalan: file bank diurut-ulang otomatis."""
 import io, os, re, sys, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))

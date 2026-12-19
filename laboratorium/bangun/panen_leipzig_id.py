@@ -10,7 +10,7 @@ Idempoten: nol tambahan bila sudah terpasang semua."""
 import io, os, re, glob, unicodedata
 from collections import Counter
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEIPZIG = os.path.join(R, "laboratorium", "korpus", "leipzig_ind_news.txt")
 KELUAR = os.path.join(R, "laboratorium", "sumber", "kata-indonesian-leipzig.txt")
 

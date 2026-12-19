@@ -24,7 +24,7 @@ tidak mengarang.
 """
 import io, os, re, json, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K4 = os.path.join(R, "kamus", "04-tata-bahasa")
 MAKS_TAMBAH = 10 ** 9  # tanpa potong buatan: idempoten ketat, habis bila sumber habis
 

@@ -10,7 +10,7 @@ Pakai: python laboratorium/bangun/bangun_lm.py"""
 import io, os, re, json, bz2
 from collections import Counter
 
-K = "C:/Users/STAR Corps/Documents/frasa"
+K = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KORP = os.path.join(K, "laboratorium", "korpus")
 OUT = os.path.join(K, "kamus", "06-kelancaran")
 os.makedirs(OUT, exist_ok=True)

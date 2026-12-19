@@ -16,7 +16,7 @@ Pakai: python laboratorium/audit/cakupan_frasa.py
 """
 import io, os, re, sys
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 

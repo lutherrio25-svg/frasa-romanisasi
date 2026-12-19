@@ -7,7 +7,7 @@ per file [aturan: bagi file agar muat git]. Sumber: kaikki penuh CC BY-SA.
 Keluar: mesin/padanan-kandidat-<lang>-N.jsonl [nomor lanjut]."""
 import io, os, re, sys, json, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K1 = os.path.join(R, "kamus", "07-terverifikasi")

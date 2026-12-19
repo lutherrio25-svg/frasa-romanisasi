@@ -5,7 +5,7 @@ Keluar: laboratorium/mesin/frek-ind.json (50rb teratas)."""
 import io, os, re, json
 from collections import Counter
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KORPUS = R + "/laboratorium/korpus"
 OUT = R + "/laboratorium/mesin/frek-ind.json"
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

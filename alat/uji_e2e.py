@@ -116,10 +116,10 @@ def t_kelancaran():
     from terjemahan import skor_kelancaran
     random.seed(7)
     korpus = []
-    for f in os.listdir("laboratorium/korpus"):
+    for f in os.listdir(os.path.join(AKAR, "laboratorium", "korpus")):
         if f.endswith(".bz2") and "ind" in f:
             try:
-                for ln in bz2.open(os.path.join("laboratorium/korpus", f), "rt", encoding="utf-8"):
+                for ln in bz2.open(os.path.join(AKAR, "laboratorium", "korpus", f), "rt", encoding="utf-8"):
                     sel = ln.rstrip().split(chr(9))
                     if len(sel) >= 2: korpus.append(sel[-1])
             except Exception:

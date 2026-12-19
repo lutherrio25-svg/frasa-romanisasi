@@ -14,7 +14,7 @@
 Idempoten. Pakai: python laboratorium/perawatan/bersih_duplikat.py"""
 import io, os, re, json, glob, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAMA = ["burmese", "chinese", "english", "indonesian", "japanese", "khmer", "korean",
         "lao", "malay", "russian", "tagalog", "tetum", "thai", "vietnamese"]
 ROW = re.compile(r"^\| (\d+) \| (.*)$")

@@ -5,7 +5,7 @@ Kaidah skill: ambang >80% utk bank SAH; sampel tangan dicetak utk validasi alat 
 Keluar: hasil/bench-kamus/wordnet-id.md"""
 import io, os, re, json, zipfile, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OMW = R + "/laboratorium/sumber/omw"
 K3 = R + "/kamus/03-arti-dan-bukti"
 M3 = K3 + "/mesin"

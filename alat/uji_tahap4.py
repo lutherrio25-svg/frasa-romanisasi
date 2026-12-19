@@ -7,7 +7,7 @@
 Cepat: kasus terarah, tanpa baterai kalimat penuh."""
 import sys, os, re, io, unicodedata
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 nfc = lambda s: unicodedata.normalize("NFC", s)

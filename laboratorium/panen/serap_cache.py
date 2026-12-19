@@ -5,7 +5,7 @@
 Pakai: python serap_cache.py"""
 import io, os, re, json, unicodedata
 
-K = "C:/Users/STAR Corps/Documents/frasa"
+K = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(K, "kamus/03-arti-dan-bukti/mesin/online-cache.json")
 M3 = os.path.join(K, "kamus/03-arti-dan-bukti/mesin")
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",

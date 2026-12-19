@@ -6,7 +6,7 @@ dasar keputusan promosi bank (ambang >80%).
 Keluaran: hasil/bench-kamus/akurasi-online.md
 Pakai: python uji_online_kunci.py"""
 import io, os, re, json, unicodedata, sys
-sys.path.insert(0, "C:/Users/STAR Corps/Documents/frasa")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from terjemahan import _cari_online, muat
 
 K3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti"

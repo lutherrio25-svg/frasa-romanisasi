@@ -16,7 +16,7 @@ Frek = inventaris 05. Keluar: baris baru di kamus/07-terverifikasi.
 Dipakai: python laboratorium/bangun/bangun_kurasi_gelombang_f.py
 """
 import io, os, re, sys, json, unicodedata
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
 

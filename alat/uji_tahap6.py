@@ -7,7 +7,7 @@
   P3 LM BACKOFF — kalimat alami > kocokan [trigram->bigram->unigram bekerja]"""
 import sys, os, re, io
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(R, "mesin"))
 import terjemahan as T
 

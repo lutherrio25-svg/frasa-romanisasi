@@ -7,7 +7,7 @@ Pakai: python uji_domain_lirik.py [--google] [--bahasa ja,ko]"""
 import io, os, re, sys, json, time, urllib.request, urllib.parse
 from collections import Counter
 
-R = "C:/Users/STAR Corps/Documents/frasa"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, R)
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import terjemahkan, romanisasi_baris
