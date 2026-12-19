@@ -1114,7 +1114,7 @@ def _muat_frek():
 
 
 def _skor_kata(w):
-    """Skor kewajaran kata Indonesia: frek_lisan^1.5 * frek_tulisan^0.5 —
+    """Skor kewajaran kata Indonesia: frek_lisan^2.0 * frek_tulisan^0.3 —
     register LISAN dominan [kunci bench Tatoeba = bahasa lisan; frek-ind =
     bahasa tulis, terbukti salah-pilih: ngomong->bicara, banget->sangat].
     Kata tak ada di frek-lisan -> fallback frek-ind [tulisan].
@@ -1127,13 +1127,13 @@ def _skor_kata(w):
     fl = (_FREK_LISAN or {}).get(w, 0)
     if not fl:
         return ft
-    return (fl ** 1.5) * (max(ft, 1) ** 0.5)
+    return (fl ** 2.0) * (max(ft, 1) ** 0.3)
 
 
 def _paling_lazim(kand):
     """Di antara kandidat sepadan, pilih yang paling lazim dipakai bahasa Indonesia
     — sinonim pilihan manusia cenderung kata umum; register lisan menang
-    [skor gabungan frek-lisan^1.5 * frek-ind^0.5]."""
+    [skor gabungan frek-lisan^2.0 * frek-ind^0.3]."""
     _muat_frek()
     return max(kand, key=lambda c: _skor_kata(c)) if kand else None
 

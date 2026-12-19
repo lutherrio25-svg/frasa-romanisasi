@@ -1808,7 +1808,7 @@
         mesin   : daging ini mahal sangat.
         manusia : Ini daging mahal banget.   (recall 0.75 prec 0.75)
 [ms] sumber : Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut.
-        mesin   : apa ya tuhan berlaku berjalan padanya pincang pincang hingga.
+        mesin   : ya tuhan yang berlaku padanya hingga berjalan pincang pincang.
         manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.33 prec 0.33)
 [ms] sumber : Terjemahkan apa yang dikatakannya kepada saya.
         mesin   : terjemahkan katanya saya yang ia kepada.
@@ -2132,7 +2132,7 @@
 === REKAP ===
 ja   n=100 · recall 0.491 · prec 0.542 · bigram 0.160 · cocok-persis 4 · sacreBLEU 6.1 · chrF 37.2
 ko   n=100 · recall 0.447 · prec 0.477 · bigram 0.158 · cocok-persis 8 · sacreBLEU 2.9 · chrF 34.9
-ms   n=19 · recall 0.557 · prec 0.542 · bigram 0.274 · cocok-persis 2 · sacreBLEU 6.8 · chrF 45.4
+ms   n=19 · recall 0.557 · prec 0.542 · bigram 0.274 · cocok-persis 2 · sacreBLEU 6.9 · chrF 45.2
 ru   n=100 · recall 0.499 · prec 0.516 · bigram 0.215 · cocok-persis 1 · sacreBLEU 9.2 · chrF 43.5
 th   n=90 · recall 0.552 · prec 0.487 · bigram 0.156 · cocok-persis 1 · sacreBLEU 4.5 · chrF 38.0
 tl   n=100 · recall 0.669 · prec 0.657 · bigram 0.081 · cocok-persis 34 · sacreBLEU 6.7 · chrF 39.7
